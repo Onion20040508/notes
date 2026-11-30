@@ -24,8 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     # A good build takes 11–13 min. When the runner dies mid-build ("lost communication", memory),
     # GitHub can leave the run hanging for over an hour and every later push waits behind it
-    # (2026-11-24, 2026-11-29); stop it after 30 min so the next queued build starts.
-    timeout-minutes: 30
+    # (2026-11-24, 2026-11-29); stop it after 45 min (room for swapping) so the next queued build starts.
+    timeout-minutes: 45
     steps:
       - name: Check out the vault
         uses: actions/checkout@v4
@@ -54,6 +54,21 @@ jobs:
           cp vault/.quartz-site/quartz.config.yaml quartz/quartz.config.yaml
           cp vault/.quartz-site/custom.scss quartz/quartz/styles/custom.scss
           python3 vault/.quartz-site/prepare.py vault quartz/content
+
+      # The build peaks near the runner's 16 GB RAM and was OOM-"Killed" (2026-10-30, 2026-11-29).
+      # Extra swap lets it slow down instead of dying.
+      - name: Add swap space
+        run: |
+          dir=/mnt; [ -d /mnt ] && [ "$(df -BG --output=avail /mnt | tail -1 | tr -dc 0-9)" -gt 20 ] || dir=/
+          avail=$(df -BG --output=avail "$dir" | tail -1 | tr -dc 0-9)
+          size=$(( avail - 6 < 16 ? avail - 6 : 16 ))
+          if [ "$size" -ge 2 ]; then
+            sudo fallocate -l "${size}G" "$dir/extra-swapfile"
+            sudo chmod 600 "$dir/extra-swapfile"
+            sudo mkswap "$dir/extra-swapfile" >/dev/null
+            sudo swapon "$dir/extra-swapfile"
+          fi
+          free -h; swapon --show
 
       - name: Build
         working-directory: quartz
