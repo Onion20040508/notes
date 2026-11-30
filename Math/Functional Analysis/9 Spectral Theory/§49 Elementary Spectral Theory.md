@@ -5,7 +5,7 @@ chapter: 9
 section: 49
 tags: [functional-analysis, math556]
 ---
-← [[§48 The Resolvent and the Spectrum]] · ↑ [[· 9 Spectral Theory]] · [[§50 Bras, Kets, and the Riesz Map]] →
+← [[§48 The Resolvent and the Spectrum]] · ↑ [[· 9 Spectral Theory]] · [[§50 The Spectral Radius]] →
 
 *Stage: maps — Thread: invertibility. Operators near an invertible operator are invertible (geometric series); hence $\rho(M)$ is open, the resolvent is analytic on it, and Liouville's theorem shows that $\sigma(M)$ is not empty.*
 

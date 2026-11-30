@@ -1,0 +1,14 @@
+%% Figure from MATH 556 notes, section 50 (Lecture 23). ADDED (not from lecture; values computed).
+\begin{tikzpicture}[>=stealth, xscale=0.42, yscale=2.0]
+    \draw[->] (0,0) -- (25.2,0) node[right, font=\scriptsize] {$n$};
+    \draw[->] (0,0) -- (0,2.55);
+    \draw[dashed, blue!65!black] (0,0.8) -- (24.6,0.8);
+    \node[blue!65!black, font=\scriptsize, anchor=north east] at (24.6,0.78) {$|\sigma(M)| = 0.8$};
+    \draw[dashed, gray] (0,2.2039) -- (24.6,2.2039);
+    \node[gray, font=\scriptsize, anchor=north east] at (24.6,2.2039) {$\|M\| \approx 2.20$};
+    \foreach \n/\v in {1/2.2039,2/1.6397,3/1.3809,4/1.2382,5/1.1491,6/1.0886,7/1.0452,8/1.0126,9/0.9874,10/0.9673,11/0.9511,12/0.9376,13/0.9263,14/0.9167,15/0.9085,16/0.9013,17/0.8950,18/0.8895,19/0.8845,20/0.8801,21/0.8761,22/0.8725,23/0.8692,24/0.8662}
+        \node[circle, fill=red!70!black, inner sep=1.1pt] at (\n,\v) {};
+    \foreach \n in {1,5,10,15,20} { \draw (\n,0) -- (\n,0.03); \node[below, font=\scriptsize] at (\n,0) {$\n$}; }
+    \foreach \y in {1,2} { \draw (0,\y) -- (0.25,\y); \node[left, font=\scriptsize] at (0,\y) {$\y$}; }
+    \node[red!70!black, font=\scriptsize, anchor=west] at (4.2,1.5) {$\|M^n\|^{1/n}$};
+\end{tikzpicture}

@@ -18,6 +18,8 @@ tags: [functional-analysis, hub]
 ## Used in (Functional Analysis)
 - [[§49 Elementary Spectral Theory#^lem-49-4|Lemma §49.4: Perturbation of an Invertible Operator]]
 - [[§49 Elementary Spectral Theory#^prop-49-5|Proposition §49.5: The Resolvent Set is Open and Contains ∣lambda∣ > ∣M∣]]
+- [[§50 The Spectral Radius#^lem-50-1|Lemma §50.1: The Series of the Resolvent for ∣lambda∣ > ∣M∣]]
+- [[§50 The Spectral Radius#^cor-50-6|Corollary §50.6: Where the Series of the Resolvent Converges]]
 
 ## Connections
 - **What it says.** If $\|A\| < 1$ in $\mathcal{L}(X, X)$, $X$ a Banach space, then $I - A$ is invertible, $(I - A)^{-1} = \sum_n A^n$, and $\|(I - A)^{-1}\| \le 1/(1 - \|A\|)$: the geometric series $\frac{1}{1 - x} = \sum x^n$ for operators.

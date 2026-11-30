@@ -512,10 +512,11 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 
 ^rem-t35
 
-> [!example] Example T35: Applications (Lecture 22)
+> [!example] Example T35: Applications (Lectures 22–23)
 > - $\rho(M)$ is open and contains $|\lambda| > \|M\|$ (Proposition [[§49 Elementary Spectral Theory#^prop-49-5|§49.5]]).
 > - The local bound $\|(zI - M)^{-1}\| < 2\, \|(\lambda_0 I - M)^{-1}\|$ in the proof that the resolvent is analytic (Proposition [[§49 Elementary Spectral Theory#^prop-49-7|§49.7]]).
 > - The decay $\|(zI - M)^{-1}\| \le 1 / (|z| - \|M\|)$ used for Liouville's theorem (Theorem [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]]).
+> - The series $(\lambda I - M)^{-1} = \sum_n M^n / \lambda^{n+1}$ for $|\lambda| > \|M\|$, uniformly convergent on circles (Lemma [[§50 The Spectral Radius#^lem-50-1|§50.1]]); it converges exactly for $|\lambda| > |\sigma(M)|$ (Corollary [[§50 The Spectral Radius#^cor-50-6|§50.6]]).
 
 ^ex-t35
 
@@ -526,8 +527,22 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 
 ^rem-t36
 
-> [!example] Example T36: Applications (Lectures 21–22)
+> [!example] Example T36: Applications (Lectures 21–23)
 > - $\sigma(M) \neq \varnothing$ (Lecture 22, Theorem [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]]): Liouville's theorem for $\ell\bigl( (zI - M)^{-1} \bigr)$, then Corollary [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]].
 > - Dunford's theorem (Lecture 21, Theorem [[§47 Weak and Strong Analyticity#^thm-47-3|§47.3]]): Cauchy's integral formula for $\ell(f(z))$; there the return to vectors is the uniform boundedness principle.
+> - The spectral radius formula (Lecture 23, Lemma [[§50 The Spectral Radius#^lem-50-3|§50.3]] and Theorem [[§50 The Spectral Radius#^thm-50-4|§50.4]]): term-by-term integration and deformation of the contour for $\ell\bigl( (\zeta I - M)^{-1} \bigr) \zeta^n$; the return to operators is Theorem [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]], which turns the bound $|\ell(M^k)| \le \|\ell\|\, c\, r^{k+1}$ for all $\ell$ into $\|M^k\| \le c\, r^{k+1}$.
 
 ^ex-t36
+
+## Technique 37: Factor and Use Commuting Factors
+
+> [!remark] Remark: Strategy
+> Polynomials in one operator $M$ multiply like polynomials in a number, and they commute with one another. To pass information between $M$ and a polynomial $p(M)$, factor as for numbers, for instance $\lambda^n I - M^n = (\lambda I - M)(\lambda^{n-1} I + \lambda^{n-2} M + \cdots + M^{n-1})$, and use that commuting factors of an invertible product are invertible (Lemma [[§49 Elementary Spectral Theory#^lem-49-2|§49.2]](3)). Commutativity is the point: without it a factor of an invertible product need not be invertible (Example [[§49 Elementary Spectral Theory#^ex-49-1|§49.1]]).
+
+^rem-t37
+
+> [!example] Example T37: Applications (Lectures 22–23)
+> - $\lambda \in \sigma(M) \Rightarrow \lambda^n \in \sigma(M^n)$ (Lemma [[§50 The Spectral Radius#^lem-50-2|§50.2]]), the first half of the spectral radius formula.
+> - The resolvents $(\lambda I - M)^{-1}$ and $(\mu I - M)^{-1}$ commute (Lemma [[§49 Elementary Spectral Theory#^lem-49-6|§49.6]](2)).
+
+^ex-t37

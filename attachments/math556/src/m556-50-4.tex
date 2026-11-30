@@ -1,0 +1,14 @@
+%% Figure from MATH 556 notes, section 50 (Lecture 23). ADDED (not from lecture).
+\begin{tikzpicture}[>=stealth, scale=1.6]
+    \fill[blue!12] (0,0) circle (1);
+    \draw[line width=1.6pt, red!70!black] (0,0) circle (1);
+    \draw[->] (-1.6,0) -- (1.9,0) node[right, font=\scriptsize] {$\operatorname{Re} \lambda$};
+    \draw[->] (0,-1.35) -- (0,1.45) node[above, font=\scriptsize] {$\operatorname{Im} \lambda$};
+    \node[blue!65!black, font=\scriptsize, align=center] at (-0.35,0.35) {$\sigma_p(L)$:\\$|\lambda| < 1$};
+    \node[red!70!black, font=\scriptsize, anchor=west] at (0.8,0.85) {$\sigma_c(L)$: $|\lambda| = 1$};
+    \node[font=\scriptsize, anchor=east] at (-0.85,1.1) {$\rho(L)$: $|\lambda| > 1$};
+    \node[below right, font=\scriptsize] at (1,0) {$1$};
+    \fill[blue!65!black] (0.45,-0.4) circle (0.8pt) node[below, font=\scriptsize] {$\lambda$};
+    \draw[thin, blue!65!black] (0.48,-0.42) -- (1.2,-0.8);
+    \node[blue!65!black, font=\scriptsize, anchor=west] at (1.2,-0.8) {eigenvector $(1, \lambda, \lambda^2, \ldots)$};
+\end{tikzpicture}

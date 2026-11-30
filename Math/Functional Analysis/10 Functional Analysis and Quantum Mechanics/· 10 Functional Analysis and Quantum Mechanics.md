@@ -14,14 +14,14 @@ This chapter is a companion to the course, not part of it: nothing here was cove
 **Builds on (other subjects):** [[Linear Algebra]] (1), [[Measure Theory]] (3)
 
 ## Sections
-- [[§50 Bras, Kets, and the Riesz Map]]
-- [[§51 The Completeness Relation]]
-- [[§52 Position Eigenstates and Continuous Resolutions]]
-- [[§53 Bound States Need Not Be Complete꞉ Hydrogen]]
+- [[§51 Bras, Kets, and the Riesz Map]]
+- [[§52 The Completeness Relation]]
+- [[§53 Position Eigenstates and Continuous Resolutions]]
+- [[§54 Bound States Need Not Be Complete꞉ Hydrogen]]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§51 The Completeness Relation#^prop-51-1|Proposition §51.1: Finite Sums of Outer Products are Projections]]: 1 later result
-- [[§51 The Completeness Relation#^thm-51-2|Theorem §51.2: The Completeness Relation]]: 1 later result
-- [[§52 Position Eigenstates and Continuous Resolutions#^prop-52-1|Proposition §52.1: Orthonormal Sets in Separable Spaces are Countable]]: 1 later result
-- [[§53 Bound States Need Not Be Complete꞉ Hydrogen#^thm-53-1|Theorem §53.1: Spectrum of the Hydrogen Atom]]: 1 later result
+- [[§52 The Completeness Relation#^prop-52-1|Proposition §52.1: Finite Sums of Outer Products are Projections]]: 1 later result
+- [[§52 The Completeness Relation#^thm-52-2|Theorem §52.2: The Completeness Relation]]: 1 later result
+- [[§53 Position Eigenstates and Continuous Resolutions#^prop-53-1|Proposition §53.1: Orthonormal Sets in Separable Spaces are Countable]]: 1 later result
+- [[§54 Bound States Need Not Be Complete꞉ Hydrogen#^thm-54-1|Theorem §54.1: Spectrum of the Hydrogen Atom]]: 1 later result
