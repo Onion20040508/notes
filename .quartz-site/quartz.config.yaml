@@ -4,7 +4,9 @@ configuration:
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
-  analytics: null
+  analytics:
+    provider: goatcounter
+    websiteId: onion-notes
   locale: en-US
   baseUrl: onion20040508.github.io/notes
   ignorePatterns:
