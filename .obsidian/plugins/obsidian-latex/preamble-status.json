@@ -1,6 +1,6 @@
 {
   "loader": "v2 (2026-11-09)",
-  "started": "2026-11-27T06:00:56.578Z",
+  "started": "2026-11-30T06:13:11.759Z",
   "mathjaxVersion": "4.1.3",
   "tex2chtmlAtLoad": "function",
   "lookupApi": true,
@@ -9,10 +9,10 @@
   "mode": "define",
   "defines": 1,
   "defineFailures": 0,
-  "renders": 4651,
-  "rendersWithMacro": 7,
+  "renders": 398,
+  "rendersWithMacro": 0,
   "undefinedInOutput": 0,
   "rehooks": 0,
   "errors": [],
-  "updated": "2026-11-27T06:02:30.967Z"
+  "updated": "2026-11-30T06:13:13.631Z"
 }
