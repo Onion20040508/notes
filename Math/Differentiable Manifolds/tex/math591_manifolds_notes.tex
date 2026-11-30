@@ -38870,6 +38870,273 @@ induced by the time-$t$ map $\varphi_t : M \to M$ (Proposition~\ref{prop:cohomol
 \]
 At the level of forms, $\varphi_t^*\alpha - \alpha$ is exact, so its class is zero. Any $(k-1)$-form $\eta$ with this property will do, and the proof has to produce one. This is the beginning of the homotopy invariance property of de Rham cohomology: the time-$t$ map depends smoothly on $t$, and as $t$ changes back to $0$ it is deformed continuously, through the maps $\varphi_s$, to $\varphi_0 = \mathrm{id}_M$, which induces the identity on cohomology (in fact on forms). Because $\varphi_t$ can be connected smoothly to the identity, it also induces the identity in cohomology.
 
+% ============================================================================
+% Lecture 35 (Mon Nov 30, 2026): homotopy invariance of de Rham cohomology
+% ============================================================================
+
+\section{Homotopy Invariance of De Rham Cohomology}\label{sec:homotopy-invariance}
+
+\roadmark{Stage: forms}{The first application of Cartan's formula: the class of a closed form is constant along a smooth family of inclusions; homotopic maps induce the same map on cohomology; the homotopy type determines the Betti numbers, and the ball is as cohomologically trivial as a point.}
+
+\textit{(Lecture 35.)} This is the first application of Cartan's formula (Theorem~\ref{thm:cartan}), and it finishes the invariance program of \ref{sec:de-rham}: the Betti numbers announced there to be homotopy invariants (the remark after Definition~\ref{def:betti}) now are. The lecture called the following result the main lemma.
+
+\begin{lembox}[The Slice Cohomology Class Is Independent of the Height]\thmlabel{lem:slice-cohomology}
+Let $M$ be a manifold, $(a,b) \subseteq \mathbb{R}$ an open interval, and $\omega \in \Omega^k(M \times (a,b))$ a closed form, $d\omega = 0$. For each $t \in (a,b)$ let $i_t : M \to M \times (a,b)$ be the inclusion of $M$ at height $t$, $i_t(p) = (p, t)$. Then $i_t^*\omega$ is closed, so it defines a class $[i_t^*\omega] \in H^k(M)$, and this class is independent of $t$.
+\srcline{Lecture 35}
+\leeref{Lemma 17.9 (Existence of a Homotopy Operator)}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 35; the steps marked are filled in.)} First, $i_t^*\omega$ is closed: by naturality of $d$ (Theorem~\ref{thm:exterior-derivative}(4)), $d(i_t^*\omega) = i_t^*(d\omega) = i_t^*(0) = 0$, so $[i_t^*\omega] \in H^k(M)$ is well defined (Definition~\ref{def:de-rham}).
+
+It is enough to compute the derivative of the form $i_t^*\omega$ in the parameter $t$: if that derivative is exact for every $t$, then the difference of the forms at two heights is exact, and the classes agree. The derivative makes sense pointwise, because for each $p \in M$ the assignment $t \mapsto (i_t^*\omega)_p$ is a curve in the vector space $\Lambda^k T_p^*M$ (Definition~\ref{def:curve-derivative-vs}). It is a smooth curve: in coordinates the coefficients of $i_t^*\omega$ are smooth functions of $(x, t)$, smoothness being inherited by the pullback (Proposition~\ref{prop:pullback-k-form-properties}(5)). Write
+\[
+\dot\omega_t := \frac{d}{ds}\bigg|_{s=t} i_s^*\omega
+\]
+for the derivative of the curve $s \mapsto i_s^*\omega$, taken component by component at each $p$ (Definition~\ref{def:curve-derivative-vs}).
+
+\emph{1st: the derivative is a Lie derivative.} Introduce the vector field $\mathbf{X} = \partial/\partial t \in \mathfrak{X}(M \times (a,b))$, the unit field in the $t$-direction. Its flow is the translation $\varphi_s(p, t) = (p, t + s)$: for each $(p, t)$ the curve $s \mapsto (p, t+s)$ is an integral curve of $\mathbf{X}$ (Definition~\ref{def:integral-curve}), and the flow is unique (Proposition~\ref{prop:global-uniqueness}). Then $i_{t+s} = \varphi_s \circ i_t$, so by Lemma~\ref{lem:pullback-forms-functorial}(1),
+\[
+i_{t+s}^*\omega = i_t^*\big( \varphi_s^*\omega \big) .
+\]
+Differentiating in $s$ at $s = 0$ and using the linearity of the pullback $i_t^*$ (Proposition~\ref{prop:pullback-k-form-properties}(1)),
+\[
+\dot\omega_t = i_t^* \Big( \frac{d}{ds}\bigg|_{s=0} \varphi_s^*\omega \Big) = i_t^*(\mathcal{L}_\mathbf{X}\omega) ,
+\]
+the last equality by Definition~\ref{def:lie-derivative-form}: the derivative at $s = 0$ of $s \mapsto \varphi_s^*\omega$ is the Lie derivative of $\omega$ with respect to $\mathbf{X}$. This is the step the lecture flagged for a moment's thought: it is the definition of the Lie derivative of a form, read with the flow of $\mathbf{X}$ in place of $\varphi$.
+
+\emph{2nd: Cartan's formula.} Since $d\omega = 0$,
+\[
+\mathcal{L}_\mathbf{X}\omega = d\big( \iota_\mathbf{X}\omega \big) + \iota_\mathbf{X}(d\omega) = d\big( \iota_\mathbf{X}\omega \big)
+\]
+by Theorem~\ref{thm:cartan}. Applying $i_t^*$ and commuting it with $d$ (Theorem~\ref{thm:exterior-derivative}(4)),
+\[
+\dot\omega_t = d\big( i_t^*(\iota_\mathbf{X}\omega) \big) ,
+\]
+so $\dot\omega_t$ is exact for every $t$, as claimed.
+
+\emph{3rd: integrate in $t$.} Fix $t_0, t_1 \in (a,b)$. The fundamental theorem of calculus, applied to the curve $t \mapsto i_t^*\omega$ at each point $p$, component by component (Definition~\ref{def:curve-derivative-vs}), gives
+\[
+i_{t_1}^*\omega - i_{t_0}^*\omega = \int_{t_0}^{t_1} \dot\omega_s \, ds = \int_{t_0}^{t_1} d\big( i_s^*(\iota_\mathbf{X}\omega) \big) \, ds = d\Big( \int_{t_0}^{t_1} i_s^*(\iota_\mathbf{X}\omega) \, ds \Big) .
+\]
+\textit{(Filled in: $d$ commutes with the integral in $s$ because it is a componentwise derivative, and the integrand is a smooth curve of $(k{-}1)$-forms, so the integral is a smooth $(k{-}1)$-form; for $k = 0$ both sides are $0$, since $\Omega^{-1} = 0$ by convention in \ref{sec:de-rham}.)} Set
+\[
+\eta := \int_{t_0}^{t_1} i_s^*(\iota_\mathbf{X}\omega) \, ds \in \Omega^{k-1}(M) .
+\]
+Then $i_{t_1}^*\omega - i_{t_0}^*\omega = d\eta$ is exact, and the two pullbacks define the same class in $H^k(M)$ (Definition~\ref{def:de-rham}).
+\end{proof}
+
+The form $\eta$ is the homotopy operator between the two inclusions: it is the integral, along the $t$-direction, of the contraction of $\omega$. This is also the tool announced at the end of \ref{sec:cartan} for Corollary~\ref{cor:flow-identity-cohomology} (a flow acts trivially on cohomology): the placeholder proof of that corollary can now be filled in from the main lemma.
+
+The lemma is the engine; the definition that makes it a statement about maps is homotopy.
+
+\begin{defbox}[Homotopy]\deflabel{def:homotopy}
+Two smooth maps $F_0, F_1 : M \to N$ are \textbf{homotopic}, written $F_0 \sim F_1$, if there is a smooth map $\Phi : M \times [0,1] \to N$ such that
+\[
+F_i = \Phi \circ i_i \qquad \text{for } i = 0, 1,
+\]
+where $i_t : M \to M \times [0,1]$, $p \mapsto (p, t)$, is the inclusion at height $t$ (the $i_t$ of Lemma~\ref{lem:slice-cohomology}, with $(a,b) = (0,1)$). The map $\Phi$ is called a \textbf{homotopy from $F_0$ to $F_1$}; the name homotopy is reserved for $\Phi$.
+\srcline{Lecture 35}
+\leeref{p.~614}
+\end{defbox}
+
+\begin{center}
+\begin{tikzcd}[column sep=huge, row sep=small]
+M \arrow[rr, shift left=0.8, "F_1"'] \arrow[rr, shift right=0.8, "F_0"'] \arrow[r, shift left=0.8, "i_1"'] \arrow[r, shift right=0.8, "i_0"'] & M \times [0,1] \arrow[r, "\Phi"'] & N
+\end{tikzcd}
+\end{center}
+\textit{(Figure after the board.)} Definition~\ref{def:homotopy}: the two inclusions $i_0, i_1 : M \hookrightarrow M \times [0,1]$ at the two heights, the homotopy $\Phi : M \times [0,1] \to N$, and the two maps $F_i = \Phi \circ i_i$ they compose to.
+
+\begin{rembox}[Smoothness on a Closed Interval]\label{rem:closed-interval-smoothness}
+For the first time a closed interval appears as the domain of a coordinate. In the lecture, smoothness of a map $\Phi : M \times [0,1] \to N$ is taken to mean that $\Phi$ extends to a $C^\infty$ map on $M \times (-\varepsilon, 1+\varepsilon)$ for some $\varepsilon > 0$.
+\srcline{Lecture 35}
+\end{rembox}
+
+\begin{rembox}[Homotopy Is an Equivalence Relation]\label{rem:homotopy-equivalence}
+The relation $\sim$ on the set of smooth maps $M \to N$ is an equivalence relation.
+\begin{enumerate}[nosep]
+\item \emph{Reflexivity} is the constant homotopy $\Phi(p, t) = F(p)$.
+\item \emph{Symmetry} replaces $t$ by $1 - t$.
+\item \emph{Transitivity} glues two homotopies along the middle slice $M \times \{1/2\}$; in the smooth category the gluing must be done smoothly, which takes a little work.
+\end{enumerate}
+\srcline{Lecture 35 · stated, not proved}
+\end{rembox}
+
+\begin{thmbox}[Homotopic Maps Induce the Same Map on Cohomology]\thmlabel{thm:homotopy-cohomology}
+If $F_0 \sim F_1 : M \to N$ (Definition~\ref{def:homotopy}), then for every $k$ the maps
+\[
+F_0^*, \; F_1^* : H^k(N) \longrightarrow H^k(M)
+\]
+induced on de Rham cohomology (Proposition~\ref{prop:cohomology-maps}) are equal.
+\srcline{Lecture 35}
+\leeref{Proposition 17.10}
+\end{thmbox}
+
+\begin{proof}
+\textit{(Lecture 35; written out.)} Let $[\eta] \in H^k(N)$, so $d\eta = 0$, and let $\Phi : M \times [0,1] \to N$ be a homotopy from $F_0$ to $F_1$. Set $\omega := \Phi^*\eta \in \Omega^k(M \times [0,1])$. Then $d\omega = \Phi^*(d\eta) = 0$ by naturality of $d$ (Theorem~\ref{thm:exterior-derivative}(4)), so $\omega$ is closed and Lemma~\ref{lem:slice-cohomology} applies at the heights $0$ and $1$:
+\[
+[i_0^*\omega] = [i_1^*\omega] \in H^k(M) .
+\]
+But by Lemma~\ref{lem:pullback-forms-functorial}(1), $i_0^*\omega = (\Phi \circ i_0)^*\eta = F_0^*\eta$ and $i_1^*\omega = F_1^*\eta$. Hence $[F_0^*\eta] = [F_1^*\eta]$, and since $[\eta] \in H^k(N)$ was arbitrary, the two maps $F_0^* = F_1^*$ agree on all of $H^k(N)$.
+\end{proof}
+
+\begin{defbox}[Homotopy Type]\deflabel{def:homotopy-type}
+Two manifolds $M$ and $N$ \textbf{have the same homotopy type} (are \textbf{homotopy equivalent}) if there are smooth maps $F : M \to N$ and $G : N \to M$ such that
+\[
+G \circ F \sim \mathrm{id}_M, \qquad F \circ G \sim \mathrm{id}_N .
+\]
+Such maps $F$ and $G$ are \textbf{homotopy inverses} of each other. They are not required to be inverses of each other; that is the stronger notion of diffeomorphism (Definition~\ref{def:diffeomorphism}).
+\srcline{Lecture 35}
+\leeref{p.~614}
+\end{defbox}
+
+\begin{rembox}[Smooth versus Topological Homotopy]\label{rem:smooth-topological}
+The same definition works with continuous maps in place of smooth ones, and with homeomorphisms in place of diffeomorphisms; the two theories cover the same invariants, since by the Whitney smoothing theorems continuous homotopies and homotopy equivalences can be approximated by smooth ones. The trade-off the lecture drew: the smooth theory works only with smooth manifolds --- the nicest possible spaces --- while the topological theory also covers more general spaces such as CW complexes (MATH~592); in exchange, the smooth theory uses differential forms as its objects, and the forms themselves carry geometric information.
+\srcline{Lecture 35}
+\end{rembox}
+
+\begin{defbox}[Contractible]\deflabel{def:contractible}
+A manifold $M$ is \textbf{contractible} if $M$ has the same homotopy type as a point (Definition~\ref{def:homotopy-type}), that is, if $\mathrm{id}_M$ is homotopic to a constant map.
+\srcline{Lecture 35}
+\end{defbox}
+
+\begin{exbox}[The Ball Is Contractible]\exlabel{ex:ball-contractible}
+Let $B_R = \{ \bar{x} \in \mathbb{R}^m : |\bar{x}| < R \}$ be the open ball of radius $R > 0$. Then $B_R$ is contractible (Definition~\ref{def:contractible}).
+\srcline{Lecture 35}
+\end{exbox}
+
+\begin{proof}
+\textit{(Lecture 35; the two maps and the homotopy as on the board.)} Let $i : \{0\} \hookrightarrow B_R$ be the inclusion and $G : B_R \to \{0\}$ the unique map to the point, i.e.\ the constant map. Then $G \circ i = \mathrm{id}_{\{0\}}$ immediately. The other composition $i \circ G : B_R \to B_R$ is the constant map $\bar{x} \mapsto 0$, and it is homotopic to $\mathrm{id}_{B_R}$ by the homotopy
+\[
+\Phi(\bar{x}, t) = t\, \bar{x}, \qquad t \in [0,1].
+\]
+At $t = 1$ this is $\mathrm{id}_{B_R}$; at $t = 0$ it is the constant map. So $i \circ G \sim \mathrm{id}_{B_R}$, and $B_R \sim \{0\}$. In particular the same homotopy $\bar{x} \mapsto t\,\bar{x}$ works on all of $\mathbb{R}^m$, so $\mathbb{R}^m$ is contractible, and the point is contractible to itself. The lecture's point: the dimension $m$ is not a homotopy invariant, since $B_R$, $\mathbb{R}^m$ and $\{0\}$ all have the same homotopy type for every $m \ge 0$.
+\end{proof}
+
+\begin{exbox}[Punctured Space and Sphere]\exlabel{ex:punctured-sphere}
+For $m \ge 1$, $\mathbb{R}^m \setminus \{0\}$ has the same homotopy type as the sphere $S^{m-1}$.
+\srcline{Lecture 35 · not from lecture · filled in}
+\end{exbox}
+
+\begin{proof}
+\textit{(Not from lecture; filled in. The lecture stated the example by a scaling argument.)} Let $F : \mathbb{R}^m \setminus \{0\} \to S^{m-1}$ be $F(\bar{x}) = \bar{x}/|\bar{x}|$ and $G : S^{m-1} \hookrightarrow \mathbb{R}^m \setminus \{0\}$ the inclusion. Then $F \circ G = \mathrm{id}_{S^{m-1}}$ immediately. The other composition $G \circ F : \bar{x} \mapsto \bar{x}/|\bar{x}|$ is homotopic to $\mathrm{id}$ by the homotopy
+\[
+H(\bar{x}, t) = (1 - t)\, \bar{x} + t\, \frac{\bar{x}}{|\bar{x}|} .
+\]
+Writing $\bar{x} = r\, \hat{x}$ with $r = |\bar{x}| > 0$ and $\hat{x} \in S^{m-1}$, this is $H(\bar{x}, t) = \big( (1-t)\, r + t \big)\, \hat{x}$, whose coefficient $(1-t)\, r + t > 0$ for all $t \in [0,1]$ (since $r > 0$); so $H$ never vanishes and is a homotopy through maps into $\mathbb{R}^m \setminus \{0\}$. At $t = 1$ it is $G \circ F$; at $t = 0$ it is $\mathrm{id}$.
+\end{proof}
+
+\begin{thmbox}[Cohomology Is a Homotopy Invariant]\thmlabel{thm:homotopy-type-cohomology}
+If $M$ and $N$ have the same homotopy type (Definition~\ref{def:homotopy-type}), then for every $k$,
+\[
+H^k(M) \cong H^k(N) .
+\]
+In particular $M$ and $N$ have the same Betti numbers (Definition~\ref{def:betti}).
+\srcline{Lecture 35}
+\leeref{Theorem 17.11 (Homotopy Invariance of de Rham Cohomology); Corollary 17.12}
+\end{thmbox}
+
+\begin{proof}
+\textit{(Lecture 35; written out.)} Let $F : M \to N$ and $G : N \to M$ be homotopy inverses, so $G \circ F \sim \mathrm{id}_M$ and $F \circ G \sim \mathrm{id}_N$. By Theorem~\ref{thm:homotopy-cohomology},
+\[
+(G \circ F)^* = (\mathrm{id}_M)^* = \mathrm{id}_{H^k(M)}, \qquad (F \circ G)^* = (\mathrm{id}_N)^* = \mathrm{id}_{H^k(N)} .
+\]
+By Proposition~\ref{prop:cohomology-maps}, $(G \circ F)^* = F^* \circ G^*$ and $(F \circ G)^* = G^* \circ F^*$. Hence
+\[
+F^* \circ G^* = \mathrm{id}_{H^k(N)}, \qquad G^* \circ F^* = \mathrm{id}_{H^k(M)},
+\]
+so $F^* : H^k(N) \to H^k(M)$ is a linear isomorphism with inverse $G^*$.
+\end{proof}
+
+\begin{corbox}[The Poincaré Lemma]\thmlabel{cor:poincare-lemma-ball}
+Let $B \subseteq \mathbb{R}^m$ be an open ball. Then
+\[
+H^k(B) = \begin{cases} \mathbb{R}, & k = 0, \\ 0, & k > 0. \end{cases}
+\]
+\srcline{Lecture 35}
+\leeref{Theorem 17.14 (The Poincaré Lemma); Corollary 17.16}
+\end{corbox}
+
+\begin{proof}
+\textit{(Lecture 35; written out.)} By Example~\ref{ex:ball-contractible} the ball $B$ has the same homotopy type as the point, so by Theorem~\ref{thm:homotopy-type-cohomology}, $H^k(B) \cong H^k(\{0\})$ for every $k$. On the point, the tangent space is $\{0\}$, so $\Lambda^k T^*\{0\} = 0$ for $k > 0$ and hence $H^k(\{0\}) = 0$ for $k > 0$. And $H^0(\{0\}) = \mathbb{R}$, since $\{0\}$ is connected and $b_0$ is the number of connected components (Proposition~\ref{prop:h0}).
+\end{proof}
+
+\textit{(Lecture 35.)} The lecture called this the Poincaré lemma and flagged it as a result that will be used in a later proof. In Lee the statement is for star-shaped open sets (Theorem 17.14), of which the ball is the first case; the ball case is the one proved here, by homotopy.
+
+% ============================================================================
+% Lecture 35 (Mon Nov 30, 2026): orientability (introduction)
+% ============================================================================
+
+\section{Orientability}\label{sec:orientability}
+
+\roadmark{Stage: forms}{The sign that the wedge product keeps for you: the change of variables for top-degree forms carries the Jacobian determinant without absolute value; the integral of a top-degree form on $\mathbb{R}^m$, invariant under the diffeomorphisms with positive Jacobian; and the atlas whose transition maps all have that property --- an orientation.}
+
+\textit{(Lecture 35, second half.)} The next topic is orientability, which leads to the integration of top-degree forms. The motivation is the change of variables for functions, which the calculus formula already forces.
+
+\begin{rembox}[Change of Variables for Functions]\label{rem:change-of-variables-functions}
+Let $f \in C^\infty_0(\mathbb{R}^m)$ (Definition~\ref{def:compact-support}) and $x = x(y)$ be a $C^1$ change of variables on $\mathbb{R}^m$. The calculus formula is
+\[
+\int_{\mathbb{R}^m} f(x)\, dx^1 \cdots dx^m \;=\; \int_{\mathbb{R}^m} f(x(y)) \; \left| \det \frac{\partial(x^1, \ldots, x^m)}{\partial(y^1, \ldots, y^m)} \right| \; dy^1 \cdots dy^m ,
+\]
+with the \textbf{absolute value} of the Jacobian determinant (Definition~\ref{def:jacobian}). The absolute value is what the formula needs: if $f \geq 0$, then $\int f \geq 0$, and the integrand on the right must stay nonnegative, so the Jacobian factor is taken positive.
+\srcline{Lecture 35}
+\end{rembox}
+
+Now let the same change of variables act on a top-degree form, instead of on a function. Let $F : \mathbb{R}^m \to \mathbb{R}^m$ be a diffeomorphism (Definition~\ref{def:diffeomorphism}), written $x = F(y)$, and let $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ be a top-degree form. By the pullback formula (Proposition~\ref{prop:pullback-k-form-properties}(4)), in top degree there is a single wedge and the relevant minor is the full Jacobian determinant,
+\[
+F^*\omega \;=\; (f \circ F)\; \det(DF)\; dy^1 \wedge \cdots \wedge dy^m ,
+\]
+where $DF = \left( \frac{\partial F^i}{\partial y^j} \right)$ is the Jacobian matrix (Definition~\ref{def:jacobian}). The formula looks like the calculus one, with one difference that is minor in appearance and substantial in effect: there is \textbf{no absolute value}, and the determinant may be negative. The lecture's point: keeping track of that sign is something the forms do for you, because the wedges already carry the Jacobian.
+
+\begin{defbox}[Integral of a Top-Degree Form on $\mathbb{R}^m$]\deflabel{def:integral-Rm}
+For every $f \in C^\infty_0(\mathbb{R}^m)$, define
+\[
+\int_{\mathbb{R}^m} f\, dx^1 \wedge \cdots \wedge dx^m \;:=\; \int_{\mathbb{R}^m} f ,
+\]
+the ordinary multiple integral of the function $f$.
+\srcline{Lecture 35}
+\leeref{Ch.~16, \emph{Integration on Manifolds} (integral over a domain of integration)}
+\end{defbox}
+
+\textit{(Lecture 35.)} The wedges are not decorative: once the $dx^i$ are written in order they define a top-degree form, and the definition is ``erase the wedges and take the calculus integral.'' The order of the $dx^i$ is part of the form.
+
+\begin{propbox}[Invariance of the Integral on $\mathbb{R}^m$]\thmlabel{prop:integral-invariance}
+Let $\omega = f\, dx^1 \wedge \cdots \wedge dx^m \in \Omega^m(\mathbb{R}^m)$ with $f \in C^\infty_0(\mathbb{R}^m)$, and let $F : \mathbb{R}^m \to \mathbb{R}^m$ be a diffeomorphism with $\det(DF) > 0$ everywhere. Then
+\[
+\int_{\mathbb{R}^m} F^*\omega \;=\; \int_{\mathbb{R}^m} \omega .
+\]
+\srcline{Lecture 35}
+\leeref{Proposition 16.1}
+\end{propbox}
+
+\begin{proof}
+\textit{(Lecture 35; written out.)} By Proposition~\ref{prop:pullback-k-form-properties}(4), $F^*\omega = (f \circ F)\, \det(DF)\, dy^1 \wedge \cdots \wedge dy^m$, so by Definition~\ref{def:integral-Rm},
+\[
+\int_{\mathbb{R}^m} F^*\omega = \int_{\mathbb{R}^m} (f \circ F)\, \det(DF)\, dy^1 \cdots dy^m .
+\]
+Since $\det(DF) > 0$, the absolute value in the change-of-variables formula for functions (the remark \emph{Change of Variables for Functions} above) is redundant, and the formula gives
+\[
+\int_{\mathbb{R}^m} (f \circ F)\, \det(DF)\, dy^1 \cdots dy^m = \int_{\mathbb{R}^m} f\, dx^1 \cdots dx^m = \int_{\mathbb{R}^m} \omega .
+\]
+\end{proof}
+
+\textit{(Lecture 35.)} The reason the hypothesis $\det(DF) > 0$ is imposed is exactly so that, when this integral is used to define integrals on a manifold through coordinate charts and partitions of unity, the number is independent of the coordinate changes: one must only allow coordinate changes whose Jacobian has positive sign, and that is a demand placed on the manifold's atlas.
+
+\begin{defbox}[Orientation]\deflabel{def:orientation}
+An \textbf{orientation} of a manifold $M$ is a maximal atlas $\mathcal{A}$ (Definition~\ref{def:maximal-atlas}) such that for all charts $(U_\alpha, \varphi_\alpha)$ and $(U_\beta, \varphi_\beta)$ of $\mathcal{A}$ with $U_\alpha \cap U_\beta \neq \emptyset$, the Jacobian of the transition map is positive:
+\[
+\det D(\varphi_\alpha \circ \varphi_\beta^{-1}) > 0
+\]
+on $\varphi_\beta(U_\alpha \cap U_\beta)$.
+\srcline{Lecture 35}
+\leeref{Proposition 15.6 (The Orientation Determined by a Coordinate Atlas)}
+\end{defbox}
+
+\begin{rembox}[Not Every Manifold Is Orientable]\label{rem:not-all-orientable}
+Not every manifold admits an orientation; deciding which do is the subject of the next lecture (Lecture 36).
+\srcline{Lecture 35}
+\end{rembox}
+
 \appendix
 \chapter{Concordance with Lee}\label{app:lee}
 
@@ -38983,6 +39250,8 @@ Linear algebra & The toolkit of \ref{sec:vector-spaces}, including the pairing t
 \ref{sec:contraction}\ Contraction by vector fields & Chapter 14, \emph{Interior Multiplication} (Lemma 14.13), Proposition 14.29; Proposition 14.32 (the formula for $k$-forms, assigned as reading, stated) \\
 \ref{sec:lie-derivative-forms}\ Lie derivatives of forms & Chapter 12, \emph{Lie Derivatives of Tensor Fields} ((12.8), Lemma 12.30, Propositions 12.32 and 12.36, Theorem 12.37); Chapter 14, Proposition 14.33 \\
 \ref{sec:cartan}\ Cartan's magic formula & Chapter 14, \emph{Lie Derivatives of Differential Forms} (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, \emph{Homotopy Invariance} \\
+\ref{sec:homotopy-invariance}\ Homotopy invariance of de Rham cohomology & Chapter 17, \emph{Homotopy Invariance} (Proposition 17.8, Lemma 17.9, Proposition 17.10, Theorem 17.11, Corollary 17.12, Theorem 17.13, Theorem 17.14, Corollary 17.16) \\
+\ref{sec:orientability}\ Orientability & Chapter 15, \emph{Orientations of Manifolds} (Proposition 15.5, Proposition 15.6); Chapter 16, \emph{Integration on Manifolds} (the integral of an $n$-form over a domain, Proposition 16.1) \\
 \bottomrule
 \end{longtable}
 

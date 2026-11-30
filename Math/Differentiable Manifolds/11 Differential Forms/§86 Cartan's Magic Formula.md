@@ -5,7 +5,7 @@ chapter: 11
 section: 86
 tags: [differentiable-manifolds, math591]
 ---
-← [[§85 Lie Derivatives of Forms]] · ↑ [[· 11 Differential Forms]]
+← [[§85 Lie Derivatives of Forms]] · ↑ [[· 11 Differential Forms]] · [[§87 Homotopy Invariance of De Rham Cohomology]] →
 
 *Stage: forms — The Lie derivative of forms written with $d$ and the contraction alone: $\mathcal{L}_\mathbf{X} = d\,\iota_\mathbf{X} + \iota_\mathbf{X}\, d$. A chain homotopy, and the first step to homotopy invariance of de Rham cohomology.*
 
