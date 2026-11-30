@@ -22,6 +22,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # A good build takes 11–13 min. When the runner dies mid-build ("lost communication", memory),
+    # GitHub can leave the run hanging for over an hour and every later push waits behind it
+    # (2026-11-24, 2026-11-29); stop it after 30 min so the next queued build starts.
+    timeout-minutes: 30
     steps:
       - name: Check out the vault
         uses: actions/checkout@v4
