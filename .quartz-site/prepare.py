@@ -12,27 +12,51 @@ Run by the GitHub Actions workflow:  python3 prepare.py <vault dir> <quartz cont
 - rewrites two math spellings that Obsidian (MathJax) accepts but Quartz's math parser does not:
   a multi-line $$ block with formula text on its $$ lines gets each $$ on a line of its own,
   and \\$ inside math becomes {\\char36}.
+- leaves out course solution notes (problem sets, homework/problem-set drills, worksheets and
+  their solutions, practice midterms: PRIVATE_DIRS / PRIVATE_NAMES below) and any note with
+  `publish: false` in its frontmatter; links to them in the published notes become plain text,
+  embeds of them are dropped. They stay in the vault and the repo, only the website omits them.
 Only the copy in content/ is changed; the vault itself is never touched.
 """
-import os, re, shutil, sys
+import fnmatch, os, re, shutil, sys
 from urllib.parse import quote
 
 vault, content = (os.path.abspath(p) for p in sys.argv[1:3])
 SKIP_DIRS = {'.git', '.obsidian', '.github', '.quartz-site', '.trash', 'templates'}
+# Course solutions (题解) are not published. Folder names, and note-name patterns (fnmatch).
+PRIVATE_DIRS = {'Problem Sets'}
+PRIVATE_NAMES = ['* Problem Set *.md', '* HW Drill.md', '* PS Drill.md', '* Worksheet*.md',
+                 '* Practice Midterm*.md', '*(Solutions).md']
+PUBLISH_FALSE = re.compile(r'\A---\n(?:.*\n)*?publish:\s*false\s*\n(?:.*\n)*?---\n')
+HIDDEN_LINK = re.compile(r'(!?)\[\[([^\[\]#|\\]+?)(#[^\[\]|\\]*)?(\\?\|[^\[\]]*)?\]\]')
 IMG = re.compile(r'!\[\[([^\]|#]+?\.(?:svg|png|jpe?g|gif|webp))(?:\|[^\]]*)?\]\]', re.I)
 LINK = re.compile(r'(?<!!)\[\[([^\]#|\\]+?)(\\?\|[^\]]*)?\]\]')
 FENCE = re.compile(r'^[ \t>]*(```|~~~)')
 DISPLAY = re.compile(r'^([ \t>]*)\$\$(.+?)\$\$', re.M | re.S)
 DOLLAR = '{\\char36}'
 
+def is_private(src, f):
+    if not f.endswith('.md'):
+        return False
+    if any(fnmatch.fnmatch(f, p) for p in PRIVATE_NAMES):
+        return True
+    with open(src, encoding='utf-8') as fh:
+        return bool(PUBLISH_FALSE.match(fh.read(4000)))
+
+
 shutil.rmtree(content, ignore_errors=True)
 by_name = {}
 folder_notes = {}  # lower-case note name -> folder path, for notes named like their folder
+hidden = set()     # lower-case names of the notes left out of the site
 for root, dirs, files in os.walk(vault):
     dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+    in_private_dir = bool(PRIVATE_DIRS & set(os.path.relpath(root, vault).split(os.sep)))
     for f in files:
         src = os.path.join(root, f)
         rel = os.path.relpath(src, vault)
+        if f.endswith('.md') and (in_private_dir or is_private(src, f)):
+            hidden.add(f[:-3].lower())
+            continue
         dst = os.path.join(content, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy2(src, dst)
@@ -40,7 +64,21 @@ for root, dirs, files in os.walk(vault):
         if f.endswith('.md') and f[:-3] == os.path.basename(root):
             folder_notes[f[:-3].lower()] = os.path.dirname(rel).replace(os.sep, '/')
 
-counts = dict(figures=0, missing=0, folder_links=0, fences=0, dollars=0)
+counts = dict(figures=0, missing=0, folder_links=0, fences=0, dollars=0, hidden_links=0)
+
+
+def unlink_hidden(line):
+    """[[hidden note#anchor|text]] -> text, [[hidden note]] -> its name; embeds of it are dropped."""
+    def repl(m):
+        name = m.group(2).strip().split('/')[-1]
+        if name.lower().removesuffix('.md') not in hidden:
+            return m.group(0)
+        counts['hidden_links'] += 1
+        if m.group(1):
+            return ''
+        alias = m.group(4)
+        return alias[2:] if alias and alias.startswith('\\|') else alias[1:] if alias else name
+    return HIDDEN_LINK.sub(repl, line)
 
 
 def fix_figure(m):
@@ -108,7 +146,7 @@ def fix_text(text):
     parts = DISPLAY.split(text)  # [text, prefix, body, text, prefix, body, ...]
     res = []
     for k in range(0, len(parts), 3):
-        res.append('\n'.join(fix_inline(fix_links(l)) for l in parts[k].split('\n')))
+        res.append('\n'.join(fix_inline(fix_links(unlink_hidden(l))) for l in parts[k].split('\n')))
         if k + 2 < len(parts):
             res.append(fix_display(parts[k + 1], parts[k + 2]))
     return ''.join(res)
@@ -147,4 +185,5 @@ if os.path.exists(home):
         s = '---\ntitle: Home\n---\n' + re.sub(r'\A# Home\n+', '', s)
     open(os.path.join(content, 'index.md'), 'w', encoding='utf-8').write(s)
 print('copied vault; rewrote {figures} figure embeds ({missing} not found), {folder_links} folder-note links, '
-      '{fences} $$ blocks with formula text on the $$ lines, {dollars} \\$ inside math'.format(**counts))
+      '{fences} $$ blocks with formula text on the $$ lines, {dollars} \\$ inside math; '
+      'left out {n} course-solution notes, unlinked {hidden_links} links to them'.format(n=len(hidden), **counts))
