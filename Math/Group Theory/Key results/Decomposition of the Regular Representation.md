@@ -1,0 +1,25 @@
+---
+subject: math
+type: theorem
+source: "[[Group Theory]]"
+aliases: ["MATH 493 74.3", "every simple representation occurs in the regular representation", "CG as a sum of simples"]
+tags: [group-theory, hub]
+---
+![[§74 The Regular Representation and Its Decomposition#^prop-74-3]]
+
+## Treated in
+- [[§74 The Regular Representation and Its Decomposition#^prop-74-3|Proposition §74.3: Decomposition of the Regular Representation]], in [[§74 The Regular Representation and Its Decomposition]]
+
+## Its proof uses
+- [[§67 Characters of Representations#^lem-67-3|Lemma §67.3: Isomorphic Representations Have the Same Character]]
+- [[§68 Homomorphisms Between Representations#^thm-68-6|Theorem §68.6: Dimension of Hom_G(V, W)]]
+- [[§70 Schur's Lemma and Multiplicities#^cor-70-3|Corollary §70.3: Decomposition into Simple Representations with Multiplicities]]
+- [[§70 Schur's Lemma and Multiplicities#^cor-70-9|Corollary §70.9: Multiplicities over ℂ]]
+- [[§72 Representations of Cyclic Groups#^cor-72-6|Corollary §72.6: Every Complex Representation of ℤ/Nℤ Is a Direct Sum of One-Dimensional Representations]]
+- [[§74 The Regular Representation and Its Decomposition#^prop-74-2|Proposition §74.2: Every Simple Representation Occurs in ℂG]]
+
+## Used in (Group Theory)
+- [[§74 The Regular Representation and Its Decomposition#^cor-74-4|Corollary §74.4: The Sum of the Squares of the Dimensions]]
+
+## Connections
+- TODO

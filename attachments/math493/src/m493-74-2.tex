@@ -1,0 +1,28 @@
+% Figure from MATH 493 notes, section 74. Compile with the notes preamble.
+\begin{tikzpicture}[>=Stealth, font=\small]
+\foreach \xs/\which in {0/r, 6.2/s} {
+\begin{scope}[xshift=\xs cm]
+  \coordinate (P1) at (110:1.5); \coordinate (P2) at (70:1.5);
+  \coordinate (P3) at (350:1.5); \coordinate (P4) at (310:1.5);
+  \coordinate (P5) at (230:1.5); \coordinate (P6) at (190:1.5);
+  \fill[black!6] (P1)--(P2)--(P3)--(P4)--(P5)--(P6)--cycle;
+  \draw[thick] (P1)--(P2)--(P3)--(P4)--(P5)--(P6)--cycle;
+  \foreach \p in {P1,P2,P3,P4,P5,P6} { \fill (\p) circle (1.6pt); }
+  \node[above left] at (P1) {$e$}; \node[above right] at (P2) {$s$};
+  \node[right] at (P3) {$r^2$}; \node[below right] at (P4) {$r^2s$};
+  \node[below left] at (P5) {$r$}; \node[left] at (P6) {$rs$};
+\end{scope}
+}
+\begin{scope}
+  \foreach \a/\b in {110/230, 230/350, 350/110} { \draw[->, blue!70!black, thick, shorten <=4pt, shorten >=4pt] (\a:1.5) to[bend left=22] (\b:1.5); }
+  \foreach \a/\b in {70/190, 190/310, 310/70} { \draw[->, red!70!black, thick, shorten <=4pt, shorten >=4pt] (\a:1.5) to[bend left=22] (\b:1.5); }
+  \node at (0,-2.25) {left multiplication by $r$: \ $g \mapsto rg$};
+  \node[font=\scriptsize] at (0,-2.7) {rotation by $120^\circ$; no vertex is fixed};
+\end{scope}
+\begin{scope}[xshift=6.2cm]
+  \draw[black!45, dashed] (0,-1.85) -- (0,1.85);
+  \foreach \a/\b in {110/70, 350/190, 310/230} { \draw[<->, orange!85!black, thick, shorten <=4pt, shorten >=4pt] (\a:1.5) -- (\b:1.5); }
+  \node at (0,-2.25) {left multiplication by $s$: \ $g \mapsto sg$};
+  \node[font=\scriptsize] at (0,-2.7) {reflection in the dashed axis; no vertex is fixed};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% Figure from MATH 591 notes §87 (Lecture 35; after the board): slices of M x (a,b)
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+\draw[thick, blue!60!black] (0,0) ellipse (1.6 and 0.4);
+\draw[blue!60!black, fill=white] (-0.45,0.00) .. controls (-0.15,0.16) and (0.15,0.16) .. (0.45,0.00) .. controls (0.15,-0.12) and (-0.15,-0.12) .. (-0.45,0.00);
+\draw[thick, blue!60!black] (-1.6,0) -- (-1.6,3.2); \draw[thick, blue!60!black] (1.6,0) -- (1.6,3.2);
+\draw[thick, blue!60!black] (0,3.2) ellipse (1.6 and 0.4);
+\draw[blue!60!black, fill=white] (-0.45,3.20) .. controls (-0.15,3.36) and (0.15,3.36) .. (0.45,3.20) .. controls (0.15,3.08) and (-0.15,3.08) .. (-0.45,3.20);
+\draw[thick, orange!85!black, fill=orange!12] (0,1.0) ellipse (1.6 and 0.4);
+\draw[orange!85!black, fill=white] (-0.45,1.00) .. controls (-0.15,1.16) and (0.15,1.16) .. (0.45,1.00) .. controls (0.15,0.88) and (-0.15,0.88) .. (-0.45,1.00);
+\draw[thick, red!70!black, fill=red!10] (0,2.2) ellipse (1.6 and 0.4);
+\draw[red!70!black, fill=white] (-0.45,2.20) .. controls (-0.15,2.36) and (0.15,2.36) .. (0.45,2.20) .. controls (0.15,2.08) and (-0.15,2.08) .. (-0.45,2.20);
+\node[orange!85!black, font=\scriptsize, anchor=west] at (1.65,1.0) {$i_{t_0}(M)$};
+\node[red!70!black, font=\scriptsize, anchor=west] at (1.65,2.2) {$i_{t_1}(M)$};
+\foreach \x in {-1.1,1.1} { \draw[->, gray!70!black] (\x,0.2) -- (\x,0.7); \draw[->, gray!70!black] (\x,1.4) -- (\x,1.9); }
+\node[gray!50!black, font=\scriptsize, fill=white, inner sep=1pt] at (-0.85,1.6) {$\mathbf{X} = \partial_t$};
+\node[font=\small, blue!60!black] at (-2.4,3.4) {$M \times (a, b)$};
+\draw[->, thick] (4.0,1.6) -- (5.3,1.6) node[midway, above, font=\scriptsize] {$i_t^*$};
+\draw[thick] (6.6,1.6) ellipse (1.1 and 0.32);
+\draw[black, fill=white] (6.28,1.60) .. controls (6.49,1.76) and (6.71,1.76) .. (6.92,1.60) .. controls (6.71,1.48) and (6.49,1.48) .. (6.28,1.60);
+\node[font=\small] at (6.6,2.15) {$M$};
+\node[font=\scriptsize, align=center] at (6.6,0.9) {$[i_{t_0}^*\omega] = [i_{t_1}^*\omega]$};
+\end{tikzpicture}

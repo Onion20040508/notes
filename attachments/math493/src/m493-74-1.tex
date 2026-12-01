@@ -1,0 +1,17 @@
+% Figure from MATH 493 notes, section 74. Compile with the notes preamble.
+\begin{tikzpicture}[scale=0.95, every node/.style={font=\small}]
+  \def\hexa#1#2#3{%
+    \begin{scope}[shift={(#1,0)}]
+      \coordinate (P1) at (110:1); \coordinate (P2) at (70:1);
+      \coordinate (P3) at (350:1); \coordinate (P4) at (310:1);
+      \coordinate (P5) at (230:1); \coordinate (P6) at (190:1);
+      \fill[black!6] (P1)--(P2)--(P3)--(P4)--(P5)--(P6)--cycle;
+      \draw[thick] (P1)--(P2)--(P3)--(P4)--(P5)--(P6)--cycle;
+      \foreach \i/\lab/\pos in {#2} \node[\pos] at (P\i) {$\lab$};
+      \node at (0,-1.45) {#3};
+    \end{scope}}
+  \hexa{0}{1/1/above left, 2/1/above right, 3/1/right, 4/1/below right, 5/1/below left, 6/1/left}{trivial}
+  \hexa{3.4}{1/-1/above left, 2/1/above right, 3/-1/right, 4/1/below right, 5/-1/below left, 6/1/left}{sign}
+  \hexa{6.8}{1/a/above left, 2/a/above right, 3/b/right, 4/b/below right, 5/c/below left, 6/c/left}{$a + b + c = 0$}
+  \hexa{10.2}{1/z/above left, 2/x/above right, 3/x/right, 4/y/below right, 5/y/below left, 6/z/left}{$x + y + z = 0$}
+\end{tikzpicture}

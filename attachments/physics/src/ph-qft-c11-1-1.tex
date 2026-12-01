@@ -1,0 +1,40 @@
+% ADDED figure (2026-11-30): time slicing of the path integral, x_0 = x_a and x_N = x_b fixed, x_1 ... x_{N-1} integrated, one momentum per interval; qft-C/tools/l23 (Lecture 23, slides 13-14)
+\begin{tikzpicture}[font=\small, >=Stealth, x=1.55cm, y=1.0cm]
+  \fill[gray!8] (3,-0.2) rectangle (4,3.55);
+  % time slices
+  \foreach \i in {0,...,6} {
+    \draw[gray!60, line width=0.4pt] (\i,-0.2)--(\i,3.55);
+  }
+  \foreach \i/\lab in {0/{t_0 = 0},1/{t_1 = \epsilon},2/{t_2 = 2\epsilon},3/{t_3},4/{t_{N-2}},5/{t_{N-1}},6/{t_N = T}} {
+    \node[below, font=\scriptsize] at (\i,-0.2) {$\lab$};
+  }
+  \node[font=\scriptsize] at (3.5,-0.42) {$\cdots$};
+  \draw[->, gray] (-0.45,-0.2)--(6.55,-0.2) node[right, font=\scriptsize] {$t$};
+  \draw[->, gray] (-0.45,-0.2)--(-0.45,3.7) node[above, font=\scriptsize] {$x$};
+  % a second path (faint)
+  \draw[figG!70, line width=0.7pt, dashed] (0,0.9)--(1,2.6)--(2,0.5)--(3,1.4);
+  \draw[figG!70, line width=0.7pt, dashed] (4,3.1)--(5,1.2)--(6,2.4);
+  \draw[figG!80, line width=0.8pt, dotted] (3,1.4)--(4,3.1);
+  % the main path
+  \coordinate (P0) at (0,0.9); \coordinate (P1) at (1,1.7); \coordinate (P2) at (2,1.1); \coordinate (P3) at (3,2.3);
+  \coordinate (P4) at (4,1.9); \coordinate (P5) at (5,2.9); \coordinate (P6) at (6,2.4);
+  \draw[figB, line width=1.1pt] (P0)--(P1)--(P2)--(P3);
+  \draw[figB, line width=1.1pt] (P4)--(P5)--(P6);
+  \draw[figB!60, line width=1.1pt, dotted] (P3)--(P4);
+  \node[gray, font=\scriptsize, align=center] at (3.5,0.35) {slices\\omitted};
+  % integrated intermediate points
+  \foreach \p/\lab/\dy in {P1/{x_1}/0.18,P2/{x_2}/-0.3,P3/{x_3}/0.18,P4/{x_{N-2}}/-0.3,P5/{x_{N-1}}/0.18} {
+    \fill[figB] (\p) circle (2.2pt);
+    \node[figB, right, font=\scriptsize] at ($(\p)+(0.02,\dy)$) {$\lab$};
+  }
+  \foreach \i in {1,...,5} { \draw[<->, figB!60, line width=0.5pt] (\i-0.09,0.05)--(\i-0.09,3.35); }
+  % fixed end points
+  \fill[figR] (P0) circle (2.8pt); \node[figR, left] at (P0) {$x_0 = x_a$};
+  \fill[figR] (P6) circle (2.8pt); \node[figR, right] at (P6) {$x_N = x_b$};
+  % momenta per interval
+  \foreach \i/\lab in {0/{p_0},1/{p_1},2/{p_2},3/{\cdots\cdots},4/{p_{N-2}},5/{p_{N-1}}} {
+    \node[figO, font=\scriptsize] at (\i+0.5,3.85) {$\lab$};
+  }
+  \node[figO, font=\scriptsize, anchor=west] at (-0.4,4.35) {one momentum $p_i$ per interval $[t_i, t_{i+1}]$: $N$ integrals $\int dp_i/2\pi$};
+  \node[figB, font=\scriptsize, anchor=west] at (-0.4,-1.0) {interior points $x_1, \dots, x_{N-1}$: each integrated over $\mathbb R$ ($N - 1$ integrals); end points fixed; dashed: another path};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+% Figure from MATH 591 notes §88 (Lecture 35; not from lecture): frames under orientation-preserving and reversing maps
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+\begin{scope}
+\fill[gray!10] (0,0) rectangle (1.4,1.4);
+\draw[->, very thick, blue!70!black] (0,0) -- (1.4,0) node[below, font=\scriptsize] {$e_1$};
+\draw[->, very thick, red!70!black] (0,0) -- (0,1.4) node[left, font=\scriptsize] {$e_2$};
+\draw[->, gray!60!black] (0.95,0.35) arc (0:90:0.55);
+\node[font=\scriptsize] at (0.7,-0.75) {$y$-plane};
+\end{scope}
+\draw[->, thick] (2.0,0.7) -- (3.2,1.4) node[midway, above left=-2pt, font=\scriptsize] {$F_+$};
+\draw[->, thick] (2.0,0.7) -- (3.2,0.0) node[midway, below left=-2pt, font=\scriptsize] {$F_-$};
+\begin{scope}[shift={(4.2,1.3)}]
+\fill[gray!10] (0,0) -- (1.3,0.45) -- (0.85,1.75) -- (-0.45,1.3) -- cycle;
+\draw[->, very thick, blue!70!black] (0,0) -- (1.3,0.45);
+\draw[->, very thick, red!70!black] (0,0) -- (-0.45,1.3);
+\draw[->, gray!60!black] (0.85,0.3) arc (19:109:0.5);
+\node[font=\scriptsize, anchor=west] at (1.5,0.8) {$\det DF_+ > 0$: the turn from the first to the second vector is kept};
+\end{scope}
+\begin{scope}[shift={(4.2,-1.4)}]
+\fill[gray!10] (0,0) -- (1.3,-0.45) -- (1.75,0.85) -- (0.45,1.3) -- cycle;
+\draw[->, very thick, blue!70!black] (0,0) -- (0.45,1.3);
+\draw[->, very thick, red!70!black] (0,0) -- (1.3,-0.45);
+\draw[->, gray!60!black] (0.25,0.75) arc (71:-19:0.5);
+\node[font=\scriptsize, anchor=west] at (2.0,0.4) {$\det DF_- < 0$: the turn is reversed};
+\end{scope}
+\end{tikzpicture}

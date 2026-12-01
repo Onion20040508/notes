@@ -106,6 +106,8 @@ Each row is expanded in a **Comparison with Lee** paragraph at the place indicat
 | [[§84 Contraction by Vector Fields\|§84]] Contraction by vector fields | Chapter 14, *Interior Multiplication* (Lemma 14.13), Proposition 14.29; Proposition 14.32 (the formula for $k$-forms, assigned as reading, stated) |
 | [[§85 Lie Derivatives of Forms\|§85]] Lie derivatives of forms | Chapter 12, *Lie Derivatives of Tensor Fields* ((12.8), Lemma 12.30, Propositions 12.32 and 12.36, Theorem 12.37); Chapter 14, Proposition 14.33 |
 | [[§86 Cartan's Magic Formula\|§86]] Cartan's magic formula | Chapter 14, *Lie Derivatives of Differential Forms* (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, *Homotopy Invariance* |
+| [[§87 Homotopy Invariance of De Rham Cohomology\|§87]] Homotopy invariance of de Rham cohomology | Chapter 17, *Homotopy Invariance* (Lemma 17.9, Proposition 17.10, Theorem 17.11) and *Computations Using Homotopy Invariance* (Theorems 17.13 and 17.14); Appendix A, *Homotopy and the Fundamental Group*; Theorems 6.26 and 6.29 |
+| [[§88 Orientability\|§88]] Orientability | Chapter 15, *Orientations of Manifolds* (consistently oriented atlases, Proposition 15.6); Chapter 16, *Integration of Differential Forms* (Proposition 16.1) |
 
 ## A.4 Index from Lee to these notes
 
@@ -296,12 +298,19 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 14.33 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]] |
 | Theorem 14.35 | [[§86 Cartan's Magic Formula#^thm-86-2\|Thm. §86.2]] |
 | Corollary 14.36 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]], [[§86 Cartan's Magic Formula#^cor-86-3\|Cor. §86.3]] |
+| Proposition 15.6 | [[§88 Orientability#^def-88-3\|Def. §88.3]] |
+| Proposition 16.1 | [[§88 Orientability#^prop-88-2\|Prop. §88.2]] |
 | Theorem 16.34 | [[§73 Stokes' Theorem in Calculus III#^thm-73-2\|Thm. §73.2]] |
 | Example 17.1 | [[§83 The First Cohomology of the Circle#^ex-83-2\|Ex. §83.2]] |
 | Proposition 17.2 | [[§82 De Rham Cohomology#^prop-82-2\|Prop. §82.2]] |
 | Corollary 17.4 | [[§82 De Rham Cohomology#^prop-82-2\|Prop. §82.2]] |
 | Proposition 17.5 | [[§82 De Rham Cohomology#^prop-82-3\|Prop. §82.3]] |
 | Proposition 17.6 | [[§82 De Rham Cohomology#^prop-82-3\|Prop. §82.3]] |
+| Lemma 17.9 | [[§87 Homotopy Invariance of De Rham Cohomology#^lem-87-1\|Lem. §87.1]] |
+| Proposition 17.10 | [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-5\|Thm. §87.5]], [[§87 Homotopy Invariance of De Rham Cohomology#^lem-87-1\|Lem. §87.1]] |
+| Theorem 17.11 | [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-7\|Thm. §87.7]] |
+| Theorem 17.13 | [[§87 Homotopy Invariance of De Rham Cohomology#^cor-87-8\|Cor. §87.8]] |
+| Theorem 17.14 | [[§87 Homotopy Invariance of De Rham Cohomology#^cor-87-9\|Cor. §87.9]] |
 | Theorem 17.21 | [[§83 The First Cohomology of the Circle#^prop-83-4\|Prop. §83.4]] |
 | Theorem 17.26 | [[§2 Topological Manifolds#^thm-2-1\|Thm. §2.1]] |
 | Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]] |

@@ -166,7 +166,7 @@ How does a field theory produce its equations of motion? The particle version is
 > \delta S_R[\phi; \eta] = 0 \qquad\text{for every test function } \eta \text{ supported inside } R .
 > $$
 >
-> *Domain:* classical fields with a local action ([[§C1b.3 Mass Dimension, Locality and Power Counting#^pr-c1b-3-4|Principle §C1b.3.4]]). The name "least action" is historical: the condition is stationarity. In the quantum theory every configuration contributes with weight $e^{iS}$, and stationarity selects the dominant ones as $\hbar \to 0$ (QFT C11, planned).
+> *Domain:* classical fields with a local action ([[§C1b.3 Mass Dimension, Locality and Power Counting#^pr-c1b-3-4|Principle §C1b.3.4]]). The name "least action" is historical: the condition is stationarity. In the quantum theory every configuration contributes with weight $e^{iS}$, and stationarity selects the dominant ones as $\hbar \to 0$ ([[§C11.3 The Path Integral for a Scalar Field#^thm-c11-3-8|Theorem §C11.3.8]]).
 >
 > *Source: the user's PHY 513 notes, Ch. 3 §3.3 (Principle "Principle of least action") · PS §2.2, p. 15 · Yu §1.6.2 · the user's pre-course notes, §1.6 (Keypoint "Action principle") · PHY 513 Lecture 3, Part A*
 

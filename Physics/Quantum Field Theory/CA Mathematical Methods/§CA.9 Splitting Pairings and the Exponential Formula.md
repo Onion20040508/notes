@@ -7,7 +7,7 @@ section: CA.9
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
 ---
-← [[§CA.8 Pairings, Diagrams and Symmetry Factors]] · ↑ [[· CA Mathematical Methods]]
+← [[§CA.8 Pairings, Diagrams and Symmetry Factors]] · ↑ [[· CA Mathematical Methods]] · [[§CA.10 Weyl Ordering and the Midpoint Rule]] →
 
 *Sources: the user's PHY 513 notes, Ch. 14 §14.7 (Derivation "The factorization at second order") · Peskin & Schroeder, An Introduction to Quantum Field Theory, §4.4, pp. 96–98, eqs. (4.50)–(4.52) · Yu Zhao-Huan, 量子场论讲义, §10.5.1, eqs. (10.192)–(10.196) · the user's note "Symmetry Factors and the Orbit–Stabilizer Theorem" (Oct 2026), §6, §8 · PHY 513, Problem Set 8, Problems 1(b), 2(c), 3(c) · the user's PHY 513 notes, Appendix B "Feynman Rules from the Lagrangian" (2026-11-14), section "Why it works" (Lemma §CA.9.5) · proofs written here; every count checked by enumeration (`qft-C/tools/l14/enumerate_pairings.py`).*
 

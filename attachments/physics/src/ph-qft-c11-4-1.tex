@@ -1,0 +1,31 @@
+% ADDED figure (2026-11-30): the two-point path integral split at the two special times into three evolution factors (Lecture 23, slides 23-24); qft-C/tools/l23
+\begin{tikzpicture}[font=\small, >=Stealth, x=1.0cm, y=1.0cm]
+  % time axis
+  \draw[->, gray] (-0.6,0)--(11.4,0) node[right, font=\scriptsize] {$x^0$};
+  \draw[->, gray] (-0.6,0)--(-0.6,2.9) node[left, font=\scriptsize] {$\mathbf x$};
+  \foreach \t/\lab in {0/{-T},3.5/{x_1^0},7.0/{x_2^0},10.5/{T}} {
+    \draw[gray!70, line width=0.5pt] (\t,0)--(\t,3.1);
+    \node[below, font=\scriptsize] at (\t,0) {$\lab$};
+  }
+  % field configurations as profiles over space (drawn sideways)
+  \draw[figR, line width=1.0pt, smooth, samples=40, domain=0.2:3.0, variable=\y] plot ({0.0 + 0.35*sin(140*\y) + 0.15*sin(330*\y)}, \y);
+  \draw[figR, line width=1.0pt, smooth, samples=40, domain=0.2:3.0, variable=\y] plot ({10.5 + 0.3*sin(200*\y+40) - 0.12*sin(420*\y)}, \y);
+  \draw[figB, line width=1.0pt, smooth, samples=40, domain=0.2:3.0, variable=\y] plot ({3.5 + 0.32*sin(170*\y+70) + 0.1*sin(500*\y)}, \y);
+  \draw[figB, line width=1.0pt, smooth, samples=40, domain=0.2:3.0, variable=\y] plot ({7.0 + 0.3*sin(120*\y-30) + 0.14*sin(380*\y)}, \y);
+  \node[figR, above, font=\scriptsize] at (0.0,3.15) {$\phi_a(\mathbf x)$ fixed};
+  \node[figR, above, font=\scriptsize] at (10.5,3.15) {$\phi_b(\mathbf x)$ fixed};
+  \node[figB, above, font=\scriptsize] at (3.5,3.15) {$\phi_1(\mathbf x)$: $\int\mathcal D\phi_1$};
+  \node[figB, above, font=\scriptsize] at (7.0,3.15) {$\phi_2(\mathbf x)$: $\int\mathcal D\phi_2$};
+  % insertion points
+  \coordinate (I1) at ({3.5 + 0.32*sin(170*2.4+70) + 0.1*sin(500*2.4)},2.4); \draw[figO, dotted] (3.5,2.4)--(I1); \fill[figO] (I1) circle (2.4pt); \node[figO, right, font=\scriptsize] at ($(I1)+(0.1,0)$) {$\phi_1(\mathbf x_1)$}; \node[gray, left, font=\scriptsize] at (3.45,2.4) {$\mathbf x_1$};
+  \coordinate (I2) at ({7.0 + 0.3*sin(120*1.2-30) + 0.14*sin(380*1.2)},1.2); \draw[figO, dotted] (7.0,1.2)--(I2); \fill[figO] (I2) circle (2.4pt); \node[figO, right, font=\scriptsize] at ($(I2)+(0.1,0)$) {$\phi_2(\mathbf x_2)$}; \node[gray, left, font=\scriptsize] at (6.95,1.2) {$\mathbf x_2$};
+  % evolution factors
+  \draw[decorate, decoration={brace, amplitude=5pt, mirror}, gray] (0.1,-0.55)--(3.4,-0.55);
+  \draw[decorate, decoration={brace, amplitude=5pt, mirror}, gray] (3.6,-0.55)--(6.9,-0.55);
+  \draw[decorate, decoration={brace, amplitude=5pt, mirror}, gray] (7.1,-0.55)--(10.4,-0.55);
+  \node[font=\scriptsize] at (1.75,-1.05) {$\langle\phi_1|e^{-iH(x_1^0 + T)}|\phi_a\rangle$};
+  \node[font=\scriptsize] at (5.25,-1.05) {$\langle\phi_2|e^{-iH(x_2^0 - x_1^0)}|\phi_1\rangle$};
+  \node[font=\scriptsize] at (8.75,-1.05) {$\langle\phi_b|e^{-iH(T - x_2^0)}|\phi_2\rangle$};
+  % operator form
+  \node[anchor=west, font=\scriptsize] at (-0.6,-1.85) {after $\int\mathcal D\phi_1\int\mathcal D\phi_2$: \ $\langle\phi_b|\,e^{-iH(T - x_2^0)}\,\textcolor{figO}{\hat\phi_S(\mathbf x_2)}\,e^{-iH(x_2^0 - x_1^0)}\,\textcolor{figO}{\hat\phi_S(\mathbf x_1)}\,e^{-iH(x_1^0 + T)}\,|\phi_a\rangle$ \quad (later times to the left; $x_2^0 > x_1^0$)};
+\end{tikzpicture}

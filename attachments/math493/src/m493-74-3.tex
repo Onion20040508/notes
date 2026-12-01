@@ -1,0 +1,19 @@
+% Figure from MATH 493 notes, section 74. Compile with the notes preamble.
+\begin{tikzpicture}[font=\scriptsize, x=0.42cm, y=0.42cm]
+\def\sq#1#2#3{\fill[#3!22] (#1,0) rectangle ++(#2,#2); \draw[#3, thick] (#1,0) rectangle ++(#2,#2); \draw[#3!50, very thin, step=1] (#1,0) grid ++(#2,#2);}
+\begin{scope}[yshift=0cm]
+\node[anchor=east] at (-0.6,0.5) {$\mathbb{Z}/4\mathbb{Z}$:};
+\sq{0}{1}{blue!70!black} \sq{2}{1}{blue!70!black} \sq{4}{1}{blue!70!black} \sq{6}{1}{blue!70!black}
+\node[anchor=west] at (16.5,0.5) {$4 = 1^2 + 1^2 + 1^2 + 1^2$};
+\end{scope}
+\begin{scope}[yshift=-1.4cm]
+\node[anchor=east] at (-0.6,1) {$S_3$:};
+\sq{0}{1}{blue!70!black} \sq{2}{1}{blue!70!black} \sq{4}{2}{red!70!black}
+\node[anchor=west] at (16.5,1) {$6 = 1^2 + 1^2 + 2^2$};
+\end{scope}
+\begin{scope}[yshift=-3.6cm]
+\node[anchor=east] at (-0.6,1.5) {$S_4$:};
+\sq{0}{1}{blue!70!black} \sq{2}{1}{blue!70!black} \sq{4}{3}{orange!85!black} \sq{8}{3}{orange!85!black} \sq{12}{2}{red!70!black}
+\node[anchor=west] at (16.5,1.5) {$24 = 1^2 + 1^2 + 3^2 + 3^2 + 2^2$};
+\end{scope}
+\end{tikzpicture}

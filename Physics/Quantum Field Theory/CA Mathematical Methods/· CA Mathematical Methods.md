@@ -6,10 +6,10 @@ chapter: CA
 tags: [chapter, quantum-field-theory]
 ---
 # CA Mathematical Methods
-← [[· C9 Discrete Symmetries and Majorana Fields]] · ↑ [[Quantum Field Theory]] · [[· CB Lie Groups, Lie Algebras and Representations]] →
+← [[· C11 Path-Integral Quantization]] · ↑ [[Quantum Field Theory]] · [[· CB Lie Groups, Lie Algebras and Representations]] →
 
-**Builds on:** [[· C1a Preliminaries|C1a Preliminaries]] (2), [[· C1b Classical Field Theory|C1b Classical Field Theory]] (3), [[· C2a The Quantum Scalar Field|C2a The Quantum Scalar Field]] (6), [[· C2b Two-Point Functions, Causality and Propagators|C2b Two-Point Functions, Causality and Propagators]] (44), [[· C6a Interactions and Correlation Functions|C6a Interactions and Correlation Functions]] (12), [[· C6c Feynman Rules for Amplitudes|C6c Feynman Rules for Amplitudes]] (1)
-**Used by:** [[· C1a Preliminaries|C1a Preliminaries]] (52), [[· C1b Classical Field Theory|C1b Classical Field Theory]] (34), [[· C2a The Quantum Scalar Field|C2a The Quantum Scalar Field]] (220), [[· C2b Two-Point Functions, Causality and Propagators|C2b Two-Point Functions, Causality and Propagators]] (484), [[· C3 Poincaré Symmetry and Covariant Fields|C3 Poincaré Symmetry and Covariant Fields]] (9), [[· C4 The Quantum Vector Field|C4 The Quantum Vector Field]] (146), [[· C5a Spinors and the Dirac Equation|C5a Spinors and the Dirac Equation]] (7), [[· C5b The Quantum Spinor Field|C5b The Quantum Spinor Field]] (133), [[· C6a Interactions and Correlation Functions|C6a Interactions and Correlation Functions]] (113), [[· C6b The S-Matrix and Observables|C6b The S-Matrix and Observables]] (67), [[· C6c Feynman Rules for Amplitudes|C6c Feynman Rules for Amplitudes]] (66), [[· C6d Feynman Rules for Fermions|C6d Feynman Rules for Fermions]] (31), [[· C8a Quantum Electrodynamics|C8a Quantum Electrodynamics]] (20), [[· C8b Spin, Helicity and Chirality|C8b Spin, Helicity and Chirality]] (10), [[· C9 Discrete Symmetries and Majorana Fields|C9 Discrete Symmetries and Majorana Fields]] (42), [[· CB Lie Groups, Lie Algebras and Representations|CB Lie Groups, Lie Algebras and Representations]] (2)
+**Builds on:** [[· C1a Preliminaries|C1a Preliminaries]] (2), [[· C1b Classical Field Theory|C1b Classical Field Theory]] (3), [[· C2a The Quantum Scalar Field|C2a The Quantum Scalar Field]] (6), [[· C2b Two-Point Functions, Causality and Propagators|C2b Two-Point Functions, Causality and Propagators]] (44), [[· C6a Interactions and Correlation Functions|C6a Interactions and Correlation Functions]] (12), [[· C6c Feynman Rules for Amplitudes|C6c Feynman Rules for Amplitudes]] (1), [[· C11 Path-Integral Quantization|C11 Path-Integral Quantization]] (2)
+**Used by:** [[· C1a Preliminaries|C1a Preliminaries]] (52), [[· C1b Classical Field Theory|C1b Classical Field Theory]] (34), [[· C2a The Quantum Scalar Field|C2a The Quantum Scalar Field]] (220), [[· C2b Two-Point Functions, Causality and Propagators|C2b Two-Point Functions, Causality and Propagators]] (484), [[· C3 Poincaré Symmetry and Covariant Fields|C3 Poincaré Symmetry and Covariant Fields]] (9), [[· C4 The Quantum Vector Field|C4 The Quantum Vector Field]] (146), [[· C5a Spinors and the Dirac Equation|C5a Spinors and the Dirac Equation]] (7), [[· C5b The Quantum Spinor Field|C5b The Quantum Spinor Field]] (133), [[· C6a Interactions and Correlation Functions|C6a Interactions and Correlation Functions]] (113), [[· C6b The S-Matrix and Observables|C6b The S-Matrix and Observables]] (67), [[· C6c Feynman Rules for Amplitudes|C6c Feynman Rules for Amplitudes]] (66), [[· C6d Feynman Rules for Fermions|C6d Feynman Rules for Fermions]] (31), [[· C8a Quantum Electrodynamics|C8a Quantum Electrodynamics]] (20), [[· C8b Spin, Helicity and Chirality|C8b Spin, Helicity and Chirality]] (10), [[· C9 Discrete Symmetries and Majorana Fields|C9 Discrete Symmetries and Majorana Fields]] (42), [[· C11 Path-Integral Quantization|C11 Path-Integral Quantization]] (20), [[· CB Lie Groups, Lie Algebras and Representations|CB Lie Groups, Lie Algebras and Representations]] (2)
 
 ## Sections
 - [[§CA.1 Exchanging Limits, Derivatives and Integrals]] — 513 notes App. A §A.1
@@ -21,6 +21,7 @@ tags: [chapter, quantum-field-theory]
 - [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions]] — 513 notes App. A §§A.4–A.5, Ch. 6 §§6.2–6.3, §6.9
 - [[§CA.8 Pairings, Diagrams and Symmetry Factors]] — 513 notes Ch. 14 §§14.2, 14.5; 493 notes §25–§30, §41, §55; the user's note on symmetry factors (Oct 2026)
 - [[§CA.9 Splitting Pairings and the Exponential Formula]] — 513 notes Ch. 14 §14.7; Yu §10.5.1
+- [[§CA.10 Weyl Ordering and the Midpoint Rule]] — Yu 11.1, (11.18)–(11.34); PS 9.1, p. 281; PHY 513 Lecture 23, slide 15
 
 ## Theorems
 - [[§CA.1 Exchanging Limits, Derivatives and Integrals#^thm-ca-1-1|§CA.1.1]] Dominated Convergence and Differentiation under the Integral
@@ -88,3 +89,6 @@ tags: [chapter, quantum-field-theory]
 - [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|§CA.9.3]] The Exponential Formula
 - [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-4|§CA.9.4]] Orbit Counting for General Vertices
 - [[§CA.9 Splitting Pairings and the Exponential Formula#^lem-ca-9-5|§CA.9.5]] The Symmetric Coefficient Array of a Homogeneous Polynomial
+- [[§CA.10 Weyl Ordering and the Midpoint Rule#^lem-ca-10-1|§CA.10.1]] Symmetrized Monomials Are the Coefficients of a Power
+- [[§CA.10 Weyl Ordering and the Midpoint Rule#^thm-ca-10-2|§CA.10.2]] The Midpoint Rule for Weyl-Ordered Operators
+- [[§CA.10 Weyl Ordering and the Midpoint Rule#^thm-ca-10-3|§CA.10.3]] Every Operator Polynomial Has a Weyl Symbol
