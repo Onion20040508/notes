@@ -1,0 +1,45 @@
+% figure (2026-12-02): the two full contractions of the Bhabha operator string, after the user's contraction pictures in PHY 513 Problem Set 12, Problem 2(a); source qft-C/tools/hw12/figs/
+\tikzset{
+  fdl/.style={line width=0.8pt, black},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+  fdS/.style={font=\small},
+  fline/.style={line width=0.8pt, black, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  sline/.style={line width=0.8pt, black, dash pattern=on 3.5pt off 2.2pt},
+  pline/.style={line width=0.8pt, black, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+}
+\providecommand{\mom}{}
+\renewcommand{\mom}[5][0.22cm]{\draw[fdmom] ($($(#2)!0.3!(#3)$)!#1!#5:(#3)$) -- ($($(#2)!0.62!(#3)$)!#1!#5:(#3)$); \node[fdlab] at ($($(#2)!0.46!(#3)$)!0.5cm!#5:(#3)$) {$#4$};}
+\begin{tikzpicture}[font=\small]
+  \tikzset{arc/.style={line width=0.8pt, figB}, parc/.style={line width=0.8pt, figR, dash pattern=on 3pt off 2pt}}
+  \newcommand{\cstring}[1]{%
+    \node[anchor=base] (L#1) at (0,0) {$\langle0|$};
+    \node[anchor=base] (ok#1) at (0.9,0) {$\hat b_{k'}$}; \node[anchor=base] (op#1) at (1.75,0) {$\hat a_{p'}$};
+    \node[anchor=base] at (2.35,0) {$\bigl($};
+    \node[anchor=base] (b1#1) at (2.7,0) {$\hat{\bar\psi}$}; \node[anchor=base] (f1#1) at (3.3,0) {$\hat\psi$}; \node[anchor=base] (s1#1) at (3.9,0) {$\hat A$};
+    \node[anchor=base] at (4.6,0) {$\bigr)(z_1)$};
+    \node[anchor=base] at (5.35,0) {$\bigl($};
+    \node[anchor=base] (b2#1) at (5.7,0) {$\hat{\bar\psi}$}; \node[anchor=base] (f2#1) at (6.3,0) {$\hat\psi$}; \node[anchor=base] (s2#1) at (6.9,0) {$\hat A$};
+    \node[anchor=base] at (7.6,0) {$\bigr)(z_2)$};
+    \node[anchor=base] (ip#1) at (8.5,0) {$\hat a^\dagger_p$}; \node[anchor=base] (ik#1) at (9.35,0) {$\hat b^\dagger_k$};
+    \node[anchor=base] at (10.1,0) {$|0\rangle$};}
+  \newcommand{\carc}[4]{\draw[#4] ([yshift=1pt]#1.north) -- ++(0,#3) -| ([yshift=1pt]#2.north);}
+  \newcommand{\carcb}[4]{\draw[#4] ([yshift=-1pt]#1.south) -- ++(0,-#3) -| ([yshift=-1pt]#2.south);}
+  % t-channel
+  \begin{scope}
+    \cstring{t}
+    \carc{opt}{b1t}{0.3}{arc} \carc{f1t}{ipt}{0.62}{arc} \carc{s1t}{s2t}{0.3}{parc}
+    \carcb{okt}{f2t}{0.55}{arc} \carcb{b2t}{ikt}{0.3}{arc}
+    \node[anchor=east] at (-0.6,0.08) {$t$-channel:};
+    \node[fdS,anchor=west,align=left] at (10.8,0.08) {5 exchanges: sign $-$};
+  \end{scope}
+  % s-channel
+  \begin{scope}[yshift=-2.9cm]
+    \cstring{s}
+    \carc{b1s}{iks}{0.78}{arc} \carc{f1s}{ips}{0.54}{arc} \carc{s1s}{s2s}{0.3}{parc}
+    \carcb{oks}{f2s}{0.6}{arc} \carcb{ops}{b2s}{0.33}{arc}
+    \node[anchor=east] at (-0.6,0.08) {$s$-channel:};
+    \node[fdS,anchor=west,align=left] at (10.8,0.08) {8 exchanges: sign $+$};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+% ADDED figure (2026-12-02): massless Bhabha scattering, the spin-averaged squared amplitude in units of e^4 against cos(theta), with its three pieces (s-channel squared, t-channel squared, interference); not in the sources; source qft-C/tools/hw12/figs/
+\begin{tikzpicture}
+\begin{axis}[nfig, width=0.74\textwidth, height=0.46\textwidth, xmin=-1, xmax=0.62, ymin=-18, ymax=62,
+  xlabel={$\cos\theta$}, ylabel={$\frac14\sum|\mathcal M|^2\,/\,e^4$},
+  xtick={-1,-0.5,0,0.5}, ytick={-10,0,10,20,30,40,50,60}, extra y ticks={0}, extra y tick style={grid=major, grid style={black!35, thin}}, extra y tick labels={},
+  legend style={at={(0.03,0.97)}, anchor=north west, draw=none, fill=none, font=\scriptsize, row sep=1pt}, legend cell align=left,
+  samples=160, domain=-1:0.55, restrict y to domain=-18:62, clip=true]
+  \addplot[black, line width=1.2pt] {(3+x^2)^2/(1-x)^2};
+  \addlegendentry{total: $\bigl(\frac{3+\cos^2\theta}{1-\cos\theta}\bigr)^2$}
+  \addplot[figR, line width=0.9pt] {2*(4+(1+x)^2)/(1-x)^2};
+  \addlegendentry{$t$-channel squared: $\frac{2[4+(1+\cos\theta)^2]}{(1-\cos\theta)^2}$}
+  \addplot[figB, line width=0.9pt] {1+x^2};
+  \addlegendentry{$s$-channel squared: $1+\cos^2\theta$}
+  \addplot[figG, line width=0.9pt, dash pattern=on 4pt off 2pt] {-2*(1+x)^2/(1-x)};
+  \addlegendentry{interference: $-\frac{2(1+\cos\theta)^2}{1-\cos\theta}$}
+\end{axis}
+\end{tikzpicture}
