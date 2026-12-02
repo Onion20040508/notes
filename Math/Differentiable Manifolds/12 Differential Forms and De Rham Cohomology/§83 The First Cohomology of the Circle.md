@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 11
+chapter: 12
 section: 83
 tags: [differentiable-manifolds, math591]
 ---
-← [[§82 De Rham Cohomology]] · ↑ [[· 11 Differential Forms]] · [[§84 Contraction by Vector Fields]] →
+← [[§82 De Rham Cohomology]] · ↑ [[· 12 Differential Forms and De Rham Cohomology]] · [[§84 Contraction by Vector Fields]] →
 
 *Stage: forms — The first nonzero cohomology class in positive degree: the angle form on the punctured plane is closed but not exact; on the circle, integration identifies $H^1(S^1)$ with $\mathbb{R}$.*
 

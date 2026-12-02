@@ -108,6 +108,8 @@ Each row is expanded in a **Comparison with Lee** paragraph at the place indicat
 | [[§86 Cartan's Magic Formula\|§86]] Cartan's magic formula | Chapter 14, *Lie Derivatives of Differential Forms* (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, *Homotopy Invariance* |
 | [[§87 Homotopy Invariance of De Rham Cohomology\|§87]] Homotopy invariance of de Rham cohomology | Chapter 17, *Homotopy Invariance* (Lemma 17.9, Proposition 17.10, Theorem 17.11) and *Computations Using Homotopy Invariance* (Theorems 17.13 and 17.14); Appendix A, *Homotopy and the Fundamental Group*; Theorems 6.26 and 6.29 |
 | [[§88 Orientability\|§88]] Orientability | Chapter 15, *Orientations of Manifolds* (consistently oriented atlases, Proposition 15.6); Chapter 16, *Integration of Differential Forms* (Proposition 16.1) |
+| [[§89 Integration of Forms on Oriented Manifolds\|§89]] Integration of forms on oriented manifolds | Chapter 16, *Integration of Differential Forms* and *Integration on Manifolds* ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 |
+| [[§90 Orientation Forms\|§90]] Orientation forms | Chapter 15, *Orientations of Vector Spaces* (Proposition 15.3) and *Orientations of Manifolds* (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) |
 
 ## A.4 Index from Lee to these notes
 
@@ -298,8 +300,17 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 14.33 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]] |
 | Theorem 14.35 | [[§86 Cartan's Magic Formula#^thm-86-2\|Thm. §86.2]] |
 | Corollary 14.36 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]], [[§86 Cartan's Magic Formula#^cor-86-3\|Cor. §86.3]] |
-| Proposition 15.6 | [[§88 Orientability#^def-88-3\|Def. §88.3]] |
+| Proposition 15.3 | [[§90 Orientation Forms#^prop-90-6\|Prop. §90.6]], [[§90 Orientation Forms#^def-90-3\|Def. §90.3]] |
+| Proposition 15.5 | [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]], [[§90 Orientation Forms#^prop-90-2\|Prop. §90.2]], [[§90 Orientation Forms#^cor-90-3\|Cor. §90.3]] |
+| Proposition 15.6 | [[§88 Orientability#^def-88-3\|Def. §88.3]], [[§89 Integration of Forms on Oriented Manifolds#^lem-89-3\|Lem. §89.3]], [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]] |
+| Proposition 15.9 | [[§90 Orientation Forms#^prop-90-4\|Prop. §90.4]] |
+| Exercise 15.14 | [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1\|Lem. §89.1]] |
+| Proposition 15.19 | [[§90 Orientation Forms#^ex-90-2\|Ex. §90.2]] |
+| Proposition 15.21 | [[§90 Orientation Forms#^ex-90-1\|Ex. §90.1]] |
+| Proposition 15.23 | [[§90 Orientation Forms#^ex-90-1\|Ex. §90.1]] |
 | Proposition 16.1 | [[§88 Orientability#^prop-88-2\|Prop. §88.2]] |
+| Proposition 16.3 | [[§89 Integration of Forms on Oriented Manifolds#^thm-89-2\|Thm. §89.2]] |
+| Proposition 16.5 | [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4\|Prop. §89.4]] |
 | Theorem 16.34 | [[§73 Stokes' Theorem in Calculus III#^thm-73-2\|Thm. §73.2]] |
 | Example 17.1 | [[§83 The First Cohomology of the Circle#^ex-83-2\|Ex. §83.2]] |
 | Proposition 17.2 | [[§82 De Rham Cohomology#^prop-82-2\|Prop. §82.2]] |

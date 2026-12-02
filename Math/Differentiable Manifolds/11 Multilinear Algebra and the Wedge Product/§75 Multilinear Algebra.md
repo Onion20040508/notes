@@ -5,7 +5,7 @@ chapter: 11
 section: 75
 tags: [differentiable-manifolds, math591]
 ---
-← [[§74 The Integrand Is a Two-Form]] · ↑ [[· 11 Differential Forms]] · [[§76 Shuffles]] →
+← [[§74 The Integrand Is a Two-Form]] · ↑ [[· 11 Multilinear Algebra and the Wedge Product]] · [[§76 Shuffles]] →
 
 *Stage: forms — Alternating multilinear forms on a vector space: the pointwise objects that differential forms are made of.*
 

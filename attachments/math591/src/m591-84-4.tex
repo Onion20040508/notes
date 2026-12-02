@@ -1,0 +1,11 @@
+% Figure from MATH 591 notes §90 (Lecture 36; after the board): an orientation of a surface as a sense of rotation
+\begin{tikzpicture}[>=Stealth]
+\fill[gray!8] (-0.3,-0.2) -- (5.6,-0.2) -- (6.4,1.9) -- (0.5,1.9) -- cycle;
+\draw (-0.3,-0.2) -- (5.6,-0.2) -- (6.4,1.9) -- (0.5,1.9) -- cycle;
+\foreach \x in {1.4,3.0,4.6} {
+  \draw[->, thick, blue!70!black] (\x+0.35,0.85) arc (0:300:0.35);
+  \draw[->, red!70!black] (\x,0.5) -- (\x+0.55,0.5);
+  \draw[->, red!70!black] (\x,0.5) -- (\x+0.15,1.15);
+}
+\node[font=\scriptsize] at (5.95,0.15) {$M$};
+\end{tikzpicture}

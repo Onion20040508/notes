@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 11
+chapter: 12
 section: 85
 tags: [differentiable-manifolds, math591]
 ---
-← [[§84 Contraction by Vector Fields]] · ↑ [[· 11 Differential Forms]] · [[§86 Cartan's Magic Formula]] →
+← [[§84 Contraction by Vector Fields]] · ↑ [[· 12 Differential Forms and De Rham Cohomology]] · [[§86 Cartan's Magic Formula]] →
 
 *Stage: forms — Differentiating a form along the flow of a vector field: the definition, the model computation in straightening coordinates, and four properties; a form with zero Lie derivative is invariant under the flow.*
 

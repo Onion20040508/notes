@@ -26,6 +26,7 @@ tags: [differentiable-manifolds, hub]
 - [[§65 Partitions of Unity#^prop-65-10|Proposition §65.10: Extension of Smooth Functions from a Closed Submanifold]]
 - [[§65 Partitions of Unity#^thm-65-11|Theorem §65.11: Extension of Vector Fields from a Submanifold]]
 - [[§65 Partitions of Unity#^prop-65-13|Proposition §65.13: Exhaustion Functions Exist]]
+- [[§90 Orientation Forms#^lem-90-1|Lemma §90.1: Orientation Forms Exist]]
 
 ## Connections
 - Built from [[§65 Partitions of Unity#^lem-65-3|plateau functions]] (the bump-function construction of [[§56 Vector Fields#^cor-56-7|§56.7]]) and [[Manifolds Are Paracompact|paracompactness]].

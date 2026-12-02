@@ -5,7 +5,7 @@ chapter: 11
 section: 77
 tags: [differentiable-manifolds, math591]
 ---
-← [[§76 Shuffles]] · ↑ [[· 11 Differential Forms]] · [[§78 Properties of the Wedge Product]] →
+← [[§76 Shuffles]] · ↑ [[· 11 Multilinear Algebra and the Wedge Product]] · [[§78 Properties of the Wedge Product]] →
 
 *Stage: forms — Multiplying a $k$-form and an $l$-form into a $(k + l)$-form, by a signed sum over shuffles; why the product is alternating; the first cases computed.*
 

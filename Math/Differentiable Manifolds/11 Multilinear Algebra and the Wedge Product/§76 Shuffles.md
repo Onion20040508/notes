@@ -5,7 +5,7 @@ chapter: 11
 section: 76
 tags: [differentiable-manifolds, math591]
 ---
-← [[§75 Multilinear Algebra]] · ↑ [[· 11 Differential Forms]] · [[§77 The Wedge Product]] →
+← [[§75 Multilinear Algebra]] · ↑ [[· 11 Multilinear Algebra and the Wedge Product]] · [[§77 The Wedge Product]] →
 
 *Stage: forms — The permutations that interleave two ordered piles: one for each choice of the places taken by the first pile, and one in each coset of $S_k \times S_l$.*
 

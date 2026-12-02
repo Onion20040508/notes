@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 11
+chapter: 12
 section: 81
 tags: [differentiable-manifolds, math591]
 ---
-← [[§80 Differential Forms on Manifolds]] · ↑ [[· 11 Differential Forms]] · [[§82 De Rham Cohomology]] →
+← [[§80 Differential Forms on Manifolds]] · ↑ [[· 12 Differential Forms and De Rham Cohomology]] · [[§82 De Rham Cohomology]] →
 
 *Stage: forms — The operator $d$ on forms of every degree, characterized by four axioms; constructed on open subsets of $\mathbb{R}^m$ by a forced formula, then on manifolds through charts.*
 

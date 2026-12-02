@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 11
+chapter: 12
 section: 82
 tags: [differentiable-manifolds, math591]
 ---
-← [[§81 The Exterior Derivative]] · ↑ [[· 11 Differential Forms]] · [[§83 The First Cohomology of the Circle]] →
+← [[§81 The Exterior Derivative]] · ↑ [[· 12 Differential Forms and De Rham Cohomology]] · [[§83 The First Cohomology of the Circle]] →
 
 *Stage: forms — The kernel of $d$ modulo the image of $d$: real vector spaces attached to a manifold, invariant under homotopy; in degree zero, one dimension for each connected component.*
 

@@ -5,7 +5,7 @@ chapter: 11
 section: 73
 tags: [differentiable-manifolds, math591]
 ---
-← [[§72 Lie Derivatives]] · ↑ [[· 11 Differential Forms]] · [[§74 The Integrand Is a Two-Form]] →
+← [[§72 Lie Derivatives]] · ↑ [[· 11 Multilinear Algebra and the Wedge Product]] · [[§74 The Integrand Is a Two-Form]] →
 
 *Stage: forms — The theorem to be generalized, recalled from Calculus III: parametrized surfaces, orientation by a unit normal, surface integrals, the induced orientation of the boundary, and Stokes' theorem in $\mathbb{R}^3$.*
 

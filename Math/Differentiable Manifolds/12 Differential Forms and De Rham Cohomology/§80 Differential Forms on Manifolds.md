@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 11
+chapter: 12
 section: 80
 tags: [differentiable-manifolds, math591]
 ---
-← [[§79 Pullbacks of Linear Forms]] · ↑ [[· 11 Differential Forms]] · [[§81 The Exterior Derivative]] →
+← [[§79 Pullbacks of Linear Forms]] · ↑ [[· 12 Differential Forms and De Rham Cohomology]] · [[§81 The Exterior Derivative]] →
 
 *Stage: forms — A $k$-form on a manifold is a linear $k$-form on each tangent space; smoothness through chart components; the bundle $\Lambda^k T^{\ast}M$; pullbacks by smooth maps, computed by substitution.*
 

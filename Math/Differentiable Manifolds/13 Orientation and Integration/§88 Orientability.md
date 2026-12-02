@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 11
+chapter: 13
 section: 88
 tags: [differentiable-manifolds, math591]
 ---
-← [[§87 Homotopy Invariance of De Rham Cohomology]] · ↑ [[· 11 Differential Forms]]
+← [[§87 Homotopy Invariance of De Rham Cohomology]] · ↑ [[· 13 Orientation and Integration]] · [[§89 Integration of Forms on Oriented Manifolds]] →
 
 *Stage: forms — The sign that forms keep: a top-degree form changes under a diffeomorphism by the Jacobian determinant itself, not its absolute value; so the integral of a top-degree form on $\mathbb{R}^m$ is invariant only under diffeomorphisms with positive Jacobian, and integrating on a manifold needs an atlas whose transition maps all have that property, an orientation.*
 
@@ -23,7 +23,6 @@ tags: [differentiable-manifolds, math591]
 > *Source: Lecture 35 · stated, not proved*
 
 ^thm-88-1
-
 
 > [!remark]- Connections
 > - The theorem in MATH 452, with proof: [[§25 Change of Variables on General Domains#^thm-25-6|452 Thm. §25.6]]; polar coordinates, [[§22 Properties of the Integral#^thm-22-6|452 Thm. §22.6]].
@@ -112,7 +111,6 @@ To integrate forms on a manifold, they will be written in charts and the pieces 
 > *Lee: Proposition 15.6*
 
 ^def-88-3
-
 
 > [!remark]- Connections
 > - Orientation of a surface in $\mathbb{R}^3$ by a unit normal, and positive parametrizations: [[§73 Stokes' Theorem in Calculus III#^def-73-3|Def. §73.3]], [[§73 Stokes' Theorem in Calculus III#^def-73-4|Def. §73.4]]; the area form defined with a unit normal: [[§80 Differential Forms on Manifolds#^def-80-10|Def. §80.10]].

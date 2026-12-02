@@ -5,7 +5,7 @@ chapter: 11
 section: 74
 tags: [differentiable-manifolds, math591]
 ---
-← [[§73 Stokes' Theorem in Calculus III]] · ↑ [[· 11 Differential Forms]] · [[§75 Multilinear Algebra]] →
+← [[§73 Stokes' Theorem in Calculus III]] · ↑ [[· 11 Multilinear Algebra and the Wedge Product]] · [[§75 Multilinear Algebra]] →
 
 *Stage: forms — Reading the Calculus III surface integrand as a two-form: the $2 \times 2$ minors $dx^i \wedge dx^j$ fed the two tangent vectors; and the shape of the general Stokes theorem.*
 

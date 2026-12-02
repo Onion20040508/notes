@@ -5,7 +5,7 @@ chapter: 11
 section: 78
 tags: [differentiable-manifolds, math591]
 ---
-← [[§77 The Wedge Product]] · ↑ [[· 11 Differential Forms]] · [[§79 Pullbacks of Linear Forms]] →
+← [[§77 The Wedge Product]] · ↑ [[· 11 Multilinear Algebra and the Wedge Product]] · [[§79 Pullbacks of Linear Forms]] →
 
 *Stage: forms — The wedge product is bilinear, associative and graded anticommutative; a product of one-forms is a determinant.*
 

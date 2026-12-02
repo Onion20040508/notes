@@ -10,7 +10,7 @@ tags: [chapter, differentiable-manifolds]
 
 
 **Builds on:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (5), [[· 3 Smooth Structures|3 Smooth Structures]] (41), [[· 4 Tangent and Cotangent Spaces|4 Tangent and Cotangent Spaces]] (62), [[· 5 Submersions, Immersions and Submanifolds|5 Submersions, Immersions and Submanifolds]] (28), [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (23)
-**Used by:** [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (1), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (7), [[· 9 Sard's Theorem|9 Sard's Theorem]] (10), [[· 11 Differential Forms|11 Differential Forms]] (13)
+**Used by:** [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (1), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (7), [[· 9 Sard's Theorem|9 Sard's Theorem]] (10), [[· 11 Multilinear Algebra and the Wedge Product|11 Differential Forms]] (13)
 **Builds on (other subjects):** [[Multivariable Analysis]] (1)
 
 ## Sections
@@ -20,7 +20,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§53 One-Forms#^prop-53-1|Proposition §53.1: One-Forms in Coordinates]]: 60 later results
-- [[§53 One-Forms#^prop-53-2|Proposition §53.2: Sums and Function Multiples of One-Forms]]: 60 later results
-- [[§53 One-Forms#^prop-53-3|Proposition §53.3: The Differential of a Function Is a One-Form]]: 51 later results
-- [[§53 One-Forms#^prop-53-6|Proposition §53.6: Pullbacks in Coordinates]]: 31 later results
+- [[§53 One-Forms#^prop-53-1|Proposition §53.1: One-Forms in Coordinates]]: 62 later results
+- [[§53 One-Forms#^prop-53-2|Proposition §53.2: Sums and Function Multiples of One-Forms]]: 62 later results
+- [[§53 One-Forms#^prop-53-3|Proposition §53.3: The Differential of a Function Is a One-Form]]: 53 later results
+- [[§53 One-Forms#^prop-53-6|Proposition §53.6: Pullbacks in Coordinates]]: 33 later results

@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 11
+chapter: 12
 section: 84
 tags: [differentiable-manifolds, math591]
 ---
-← [[§83 The First Cohomology of the Circle]] · ↑ [[· 11 Differential Forms]] · [[§85 Lie Derivatives of Forms]] →
+← [[§83 The First Cohomology of the Circle]] · ↑ [[· 12 Differential Forms and De Rham Cohomology]] · [[§85 Lie Derivatives of Forms]] →
 
 *Stage: forms — Inserting a vector field into the first slot of a form lowers the degree by one; full contraction evaluates the form on fields; the global formula for $d$ on one-forms.*
 

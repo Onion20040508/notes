@@ -5,7 +5,7 @@ chapter: 11
 section: 79
 tags: [differentiable-manifolds, math591]
 ---
-← [[§78 Properties of the Wedge Product]] · ↑ [[· 11 Differential Forms]] · [[§80 Differential Forms on Manifolds]] →
+← [[§78 Properties of the Wedge Product]] · ↑ [[· 11 Multilinear Algebra and the Wedge Product]] · [[§80 Differential Forms on Manifolds]] →
 
 *Stage: forms — A linear map pulls $k$-forms back; in bases the pullback is given by the $k \times k$ minors of its matrix, and in top degree by its determinant.*
 

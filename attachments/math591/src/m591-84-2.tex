@@ -1,0 +1,22 @@
+% Figure from MATH 591 notes §89 (Lecture 36; after the board): two charts, the overlap W_ij and the transition map F_ij
+\begin{tikzpicture}[>=Stealth]
+\draw[blue!70!black, thick] (0,0) ellipse (1.1 and 0.85);
+\draw[red!70!black, thick] (1.4,0) ellipse (1.1 and 0.85);
+\begin{scope}
+\clip (0,0) ellipse (1.1 and 0.85);
+\fill[gray!22] (1.4,0) ellipse (1.1 and 0.85);
+\end{scope}
+\fill[orange!40] (0.7,0.05) ellipse (0.2 and 0.38);
+\node[font=\scriptsize] at (0.7,-1.15) {$\operatorname{supp}\eta_{ij} \subseteq W_{ij}$};
+\node[blue!70!black, font=\small] at (-0.55,0.2) {$U_i$};
+\node[red!70!black, font=\small] at (1.95,0.2) {$V_j$};
+\draw[->, thick, blue!70!black] (-0.3,-0.9) -- node[left, font=\scriptsize] {$\varphi_i$} (-0.9,-2.05);
+\draw[->, thick, red!70!black] (1.7,-0.9) -- node[right, font=\scriptsize] {$\psi_j$} (2.3,-2.05);
+\draw[blue!70!black, thick, fill=blue!6] (-1.2,-2.65) ellipse (0.8 and 0.5);
+\fill[orange!40] (-0.95,-2.6) ellipse (0.25 and 0.2);
+\node[font=\scriptsize] at (-1.2,-3.4) {$\varphi_i(U_i)$};
+\draw[red!70!black, thick, fill=red!6] (2.6,-2.65) ellipse (0.8 and 0.5);
+\fill[orange!40] (2.35,-2.65) ellipse (0.22 and 0.25);
+\node[font=\scriptsize] at (2.6,-3.4) {$\psi_j(V_j)$};
+\draw[->, thick] (-0.2,-2.65) -- node[above, font=\scriptsize] {$F_{ij} = \psi_j \circ \varphi_i^{-1}$} (1.6,-2.65);
+\end{tikzpicture}

@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 11
+chapter: 12
 section: 87
 tags: [differentiable-manifolds, math591]
 ---
-← [[§86 Cartan's Magic Formula]] · ↑ [[· 11 Differential Forms]] · [[§88 Orientability]] →
+← [[§86 Cartan's Magic Formula]] · ↑ [[· 12 Differential Forms and De Rham Cohomology]] · [[§88 Orientability]] →
 
 *Stage: forms — The first application of Cartan's formula: the class of a closed form is the same on every slice of a product with an interval; homotopic maps induce the same map on cohomology; the homotopy type determines the Betti numbers, and the ball has the cohomology of a point.*
 

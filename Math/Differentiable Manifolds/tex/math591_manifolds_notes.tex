@@ -39285,6 +39285,439 @@ Not every manifold has an orientation; which ones do is the subject of the next 
 \srcline{Lecture 35}
 \end{rembox}
 
+% ============================================================================
+% Lecture 36 (Wed Dec 2, 2026): integration of forms; orientation forms
+% ============================================================================
+
+\section{Integration of Forms on Oriented Manifolds}\label{sec:integration-forms}
+
+\roadmark{Stage: forms}{Orientation-preserving diffeomorphisms leave integrals of top-degree forms unchanged; positive charts and a partition of unity then define the integral of a compactly supported top-degree form on an oriented manifold, independently of the choices.}
+
+\textit{(Lecture 36.)} The first topic is the integration of forms on manifolds, using the definitions of \ref{sec:orientability}. The lecture opened with a question from the class, whether integration on a manifold depends on a metric; the answer is the remark \emph{Other Theories of Integration} below.
+
+\begin{rembox}[Notation of Lecture 36]\label{rem:notation-lecture-36}
+\begin{itemize}[nosep]
+\item \emph{Compact supports.} $\Omega^k_0(M)$ is the space of smooth $k$-forms with compact support (Definition~\ref{def:compact-support-form}); the board writes ``$\Omega^m_0$, compact supp''.
+\item \emph{Jacobians.} The board writes $F'(p)$ for the Jacobian matrix, as in Definition~\ref{def:jacobian} and Theorem~\ref{thm:tangent-kernel}; \ref{sec:orientability} writes $DF$. They are the same matrix.
+\item \emph{o.p.} abbreviates orientation preserving (Definition~\ref{def:orientation-preserving}).
+\item \emph{Two sets of data.} The integral is defined from finitely many positive charts $(U_i, \varphi_i)_{i \in I}$ and a partition of unity $(\chi_i)_{i \in I}$; a second choice is $(V_j, \psi_j)_{j \in J}$ with $(\sigma_j)_{j \in J}$. Here $\sigma_j$ is a function, not a permutation.
+\item \emph{Charts of an atlas.} In \ref{sec:orientation-forms} the charts of an atlas are $\varphi_\alpha = (x_\alpha^1, \ldots, x_\alpha^m)$, $\alpha \in \mathcal{A}$, with coordinate fields $\partial/\partial x_\alpha^j$ on $U_\alpha$. The index $\alpha$ names a chart; it is not a form.
+\item \emph{Orientation forms} are written $\nu$ (Lee: $\omega$). Tangent vectors are $v^1, \ldots, v^m$ (the board: $v_1, \ldots, v_m$).
+\item \emph{Bases.} In the last part the board writes $b_i = \sum_j m_i^{\,j} f_j$ for a change of basis; since $m$ is the dimension, the notes write $a_i^{\,j}$.
+\end{itemize}
+\end{rembox}
+
+\begin{rembox}[Other Theories of Integration]\label{rem:integration-theories}
+There are other theories of integration on manifolds, which integrate other objects. One can integrate densities; a Riemannian metric gives a natural density, so on a Riemannian manifold one can integrate functions. MATH~591 covers the integration of forms. These are different objects, and forms need no metric: one only needs to orient the manifold.
+\srcline{Lecture 36 · question in class}
+\end{rembox}
+
+\begin{defbox}[Support of a Form]\deflabel{def:compact-support-form}
+The \textbf{support} of a $k$-form $\omega$ on $M$ is the closure $\operatorname{supp}\omega = \overline{\{p \in M : \omega_p \neq 0\}}$, as for functions (Definition~\ref{def:support}). The space of smooth $k$-forms with compact support is written $\Omega^k_0(M)$; the board writes ``compact supp'' over the index $0$.
+\srcline{Lecture 36 · filled in}
+\end{defbox}
+
+\begin{defbox}[Integral over an Open Subset of $\mathbb{R}^m$]\deflabel{def:integral-open}
+Let $U \subseteq \mathbb{R}^m$ be open and $\omega = f\, dx^1 \wedge \cdots \wedge dx^m \in \Omega^m_0(U)$. Then
+\[
+\int_U \omega := \int_U f\; dx^1 \cdots dx^m ,
+\]
+the ordinary integral of the function $f$.
+\srcline{Lecture 35 · Lecture 36}
+\leeref{Ch.~16, \emph{Integration of Differential Forms}}
+\end{defbox}
+
+Forms are always integrated in the degree equal to the dimension. In the notation $\int_U \omega$ there are no $d$'s: all of them are inside the form, already implicit. \textit{(Filled in.)} Extending $f$ by zero outside $\operatorname{supp} f$ gives a function in $C^\infty_0(\mathbb{R}^m)$, and $\int_U \omega$ is the integral of Definition~\ref{def:integral-Rm} of the extended form. The integral is linear in $\omega$.
+
+\begin{defbox}[Orientation-Preserving Diffeomorphism]\deflabel{def:orientation-preserving}
+Let $U, V \subseteq \mathbb{R}^m$ be open and $F : V \to U$ a diffeomorphism. $F$ is \textbf{orientation preserving} (o.p.) if $\det F'(p) > 0$ for every $p \in V$, where $F'(p)$ is the Jacobian matrix (Definition~\ref{def:jacobian}). It is \textbf{orientation reversing} if $\det F'(p) < 0$ for every $p \in V$.
+\srcline{Lecture 36}
+\leeref{Ch.~15, \emph{Orientations of Manifolds}; Exercise 15.14}
+\end{defbox}
+
+\begin{lembox}[Orientation-Preserving Diffeomorphisms Compose]\thmlabel{lem:op-compose}
+Let $F : V \to U$ and $G : U \to W$ be orientation-preserving diffeomorphisms between open subsets of $\mathbb{R}^m$.
+\begin{enumerate}[nosep]
+\item $G \circ F$ is orientation preserving.
+\item $F^{-1}$ is orientation preserving.
+\end{enumerate}
+\srcline{Lecture 36 · filled in}
+\leeref{Exercise 15.14}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 36 stated (1), as the observation that makes the theory self-consistent; (2) is filled in.)} \emph{(1)} By the chain rule (Corollary~\ref{cor:chain-rule-coords}), $(G \circ F)'(p) = G'(F(p))\, F'(p)$; the determinant of a product is the product of the determinants, and a product of positive numbers is positive. \emph{(2)} $(F^{-1})'(F(p)) = F'(p)^{-1}$ has determinant $1/\det F'(p) > 0$.
+\end{proof}
+
+\begin{thmbox}[Integrals Are Invariant under Orientation-Preserving Diffeomorphisms]\thmlabel{thm:op-invariance}
+Let $F : V \to U$ be a diffeomorphism between open subsets of $\mathbb{R}^m$ and $\omega \in \Omega^m_0(U)$.
+\begin{enumerate}[nosep]
+\item If $F$ is orientation preserving, then $\displaystyle\int_V F^*\omega = \int_U \omega$.
+\item If $F$ is orientation reversing, then $\displaystyle\int_V F^*\omega = -\int_U \omega$.
+\end{enumerate}
+\srcline{Lecture 36 · filled in}
+\leeref{Proposition 16.3}
+\end{thmbox}
+
+\begin{proof}
+\textit{(Lecture 36 stated (1), as the change of variables formula plus $\det F' > 0$, and mentioned (2) without writing it; written out as in Proposition~\ref{prop:integral-invariance}.)} Write $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ with $f \in C^\infty_0(U)$. By Corollary~\ref{cor:top-degree-pullback-manifold}, $F^*\omega = (f \circ F)\, \det F'\; dy^1 \wedge \cdots \wedge dy^m$, whose coefficient vanishes outside the compact set $F^{-1}(\operatorname{supp} f)$; so $F^*\omega \in \Omega^m_0(V)$, and by Definition~\ref{def:integral-open} $\int_V F^*\omega = \int_V (f \circ F)\, \det F'\; dy^1 \cdots dy^m$. If $\det F' > 0$, the absolute value in the change of variables formula (Theorem~\ref{thm:change-of-variables}) disappears, and the right-hand side is $\int_U f\; dx^1 \cdots dx^m = \int_U \omega$. If $\det F' < 0$, then $\det F' = -|\det F'|$ and the same theorem gives $-\int_U \omega$.
+\end{proof}
+
+On a manifold, $F$ will be replaced by the transition maps between coordinate patches, and that prompts the definition of \ref{sec:orientability}.
+
+\emph{Orientable and oriented} (Lecture 36). $M$ is orientable if there exists a $C^\infty$ atlas $\mathcal{A} = (\varphi_\alpha)_{\alpha \in \mathcal{A}}$ such that for all $\alpha, \beta$, the transition map $\varphi_\alpha \circ \varphi_\beta^{-1}$ is an o.p.\ diffeomorphism where defined:
+\[
+(*) \qquad \det\big( \varphi_\alpha \circ \varphi_\beta^{-1} \big)' > 0 \quad \text{on } \varphi_\beta(U_\alpha \cap U_\beta) .
+\]
+This is an oriented atlas (Definition~\ref{def:oriented-atlas}). Not all manifolds are orientable. The next lemma shows that this agrees with Definition~\ref{def:orientable}, where an orientable manifold is one with an orientation, an oriented atlas that is maximal among oriented atlases.
+
+\begin{lembox}[An Oriented Atlas Determines an Orientation]\thmlabel{lem:oriented-atlas-extends}
+Let $\mathcal{A}_0$ be an oriented atlas of $M$. Let $\mathcal{A}$ be the set of all smooth charts $(U, \varphi)$ of $M$ such that $\varphi \circ \varphi_\alpha^{-1}$ and $\varphi_\alpha \circ \varphi^{-1}$ are o.p.\ for every $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$. Then $\mathcal{A}$ is an orientation containing $\mathcal{A}_0$, and it is the only orientation containing $\mathcal{A}_0$. In particular, $M$ has an oriented atlas if and only if it has an orientation.
+\srcline{not from lecture · filled in}
+\leeref{Proposition 15.6}
+\end{lembox}
+
+\begin{proof}
+\textit{(Not from lecture; filled in. It reconciles the two forms of the definition.)} $\mathcal{A}_0 \subseteq \mathcal{A}$, since $\mathcal{A}_0$ is oriented (the inverses are o.p.\ by Lemma~\ref{lem:op-compose}(2)), so $\mathcal{A}$ is an atlas. \emph{$\mathcal{A}$ is oriented.} Let $(U, \varphi), (V, \psi) \in \mathcal{A}$ and $p \in U \cap V$; choose $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$ at $p$. Near $\psi(p)$, $\varphi \circ \psi^{-1} = (\varphi \circ \varphi_\alpha^{-1}) \circ (\varphi_\alpha \circ \psi^{-1})$, a composite of o.p.\ maps, so its Jacobian determinant is positive at $\psi(p)$ (Lemma~\ref{lem:op-compose}(1)). \emph{Maximal and unique.} If $\mathcal{A}'$ is any oriented atlas containing $\mathcal{A}_0$, every chart of $\mathcal{A}'$ has o.p.\ transitions with the charts of $\mathcal{A}_0$, so $\mathcal{A}' \subseteq \mathcal{A}$. Hence $\mathcal{A}$ is contained in no strictly larger oriented atlas, and an orientation containing $\mathcal{A}_0$ is contained in $\mathcal{A}$, and therefore equals it by its own maximality.
+\end{proof}
+
+\begin{defbox}[Oriented Manifold]\deflabel{def:oriented-manifold}
+An \textbf{oriented manifold} is a pair $(M, \mathcal{A})$, where $\mathcal{A}$ is an orientation of $M$ (Definition~\ref{def:orientation}): an atlas with property~$(*)$, maximal among the atlases with that property. The charts in $\mathcal{A}$ are called \textbf{positive charts}.
+\srcline{Lecture 36}
+\leeref{Ch.~15, \emph{Orientations of Manifolds}}
+\end{defbox}
+
+\textbf{Transcription notes (Lecture 36).} The handwritten notes write ``$M$ is oriented iff $\exists$ a $C^\infty$ atlas \ldots''; the property defined is orientability (``$M$ is orientable if and only if there exists''), and an oriented manifold is the pair. They also write ``a maximal $C^\infty$ atlas s.t.\ $(*)$ holds''; as in the transcription note of \ref{sec:orientability}, the atlas is maximal among those satisfying $(*)$, since a maximal atlas in the sense of Definition~\ref{def:maximal-atlas} never satisfies $(*)$ (Example~\ref{ex:maximal-atlas-not-oriented}).
+
+Lecture~36 announced here, for later, that a connected orientable manifold has exactly two orientations, and one with $25$ connected components, each orientable, has $2^{25}$. This is Proposition~\ref{prop:two-orientations}.
+
+\emph{Integrating a form.} To close the circle of ideas, here is the definition of the integral, before returning to orientability. Positive charts cover $M$, so the support of a compactly supported form is covered by finitely many of them.
+
+\begin{defbox}[Integral of a Top-Degree Form on an Oriented Manifold]\deflabel{def:integral-manifold}
+Let $(M, \mathcal{A})$ be an oriented manifold of dimension $m$ and $\omega \in \Omega^m_0(M)$. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(U_i, \varphi_i)_{i \in I}$, and let $(\chi_i)_{i \in I}$ be a partition of unity of $\bigcup_{i \in I} U_i$ subordinate to $\{U_i\}$ (Theorem~\ref{thm:partition-of-unity}), so that $\operatorname{supp}\chi_i \subseteq U_i$ for every $i$. Define
+\[
+\int_M \omega = \sum_{i \in I} \int_{\varphi_i(U_i)} \big(\varphi_i^{-1}\big)^*\big(\chi_i\,\omega\big) .
+\]
+\srcline{Lecture 36}
+\leeref{Ch.~16, \emph{Integration on Manifolds} (16.2)}
+\end{defbox}
+
+\textit{(Filled in: each term makes sense.)} For each $i$, the form $\chi_i\omega$ localizes $\omega$ to $U_i$: its support lies in $\operatorname{supp}\chi_i \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, hence compact, and contained in $U_i$. So $\chi_i\omega \in \Omega^m_0(U_i)$, and its pullback by the parametrization $\varphi_i^{-1} : \varphi_i(U_i) \to U_i$ (going from the bottom up) is a top-degree form in Euclidean space, compactly supported in $\varphi_i(U_i)$, which is integrated as in Definition~\ref{def:integral-open}. The sum is finite. Also $\omega = \sum_i \chi_i\omega$ on $M$: on $\bigcup U_i$ because $\sum_i \chi_i = 1$, and outside it both sides vanish.
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[thick, fill=gray!5] plot[smooth cycle] coordinates {(-0.5,-0.6) (1.6,-1.0) (4.4,-0.8) (5.3,0.4) (4.2,1.5) (1.4,1.6) (-0.3,0.9)};
+\node[font=\small] at (5.05,1.25) {$M$};
+\fill[orange!25] plot[smooth cycle] coordinates {(0.8,0.1) (2.0,-0.35) (3.5,-0.15) (3.8,0.5) (2.5,0.85) (1.1,0.7)};
+\node[font=\scriptsize, orange!70!black] at (2.35,0.25) {$\operatorname{supp}\omega$};
+\draw[blue!70!black, thick] (1.05,0.25) ellipse (0.75 and 0.8);
+\draw[blue!70!black, thick] (2.35,0.2) ellipse (0.8 and 0.85);
+\draw[blue!70!black, thick] (3.55,0.25) ellipse (0.75 and 0.8);
+\node[blue!70!black, font=\scriptsize] at (0.55,0.95) {$U_1$};
+\node[blue!70!black, font=\scriptsize] at (2.35,1.2) {$U_2$};
+\node[blue!70!black, font=\scriptsize] at (4.15,0.95) {$U_3$};
+\draw[->, thick] (2.35,-0.75) -- node[right, font=\scriptsize] {$\varphi_2$} (2.35,-1.75);
+\draw[gray!70] (1.0,-3.3) rectangle (3.7,-1.9);
+\node[font=\scriptsize, gray!60!black] at (3.4,-2.1) {$\mathbb{R}^m$};
+\draw[blue!70!black, thick, fill=blue!8] (2.35,-2.6) ellipse (0.85 and 0.5);
+\fill[orange!35] (2.25,-2.6) ellipse (0.45 and 0.25);
+\node[font=\scriptsize] at (2.35,-3.55) {$(\varphi_2^{-1})^*(\chi_2\,\omega)$ on $\varphi_2(U_2)$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} Definition~\ref{def:integral-manifold}. The support of $\omega$ is covered by finitely many positive charts. Each piece $\chi_i\omega$ is supported in one chart domain $U_i$; it is pulled back to $\varphi_i(U_i) \subseteq \mathbb{R}^m$ by the parametrization $\varphi_i^{-1}$, integrated there as in Definition~\ref{def:integral-open}, and the finitely many numbers are added.
+%% <<< END ADDED
+
+\begin{propbox}[The Integral Does Not Depend on the Choices]\thmlabel{prop:integral-well-defined}
+The number $\int_M \omega$ of Definition~\ref{def:integral-manifold} does not depend on the choice of the positive charts $(U_i, \varphi_i)$ and the partition of unity $(\chi_i)$.
+\srcline{Lecture 36 · filled in}
+\leeref{Proposition 16.5}
+\end{propbox}
+
+\begin{proof}
+\textit{(Lecture 36; details filled in where marked.)} Let $(V_j, \psi_j, \sigma_j)_{j \in J}$ be another choice, with $J$ finite. Localize both choices into common domains: consider
+\[
+\eta_{ij} = \chi_i\, \sigma_j\, \omega , \qquad \text{supported in } W_{ij} = U_i \cap V_j .
+\]
+\textit{(Filled in: $\operatorname{supp}\eta_{ij}$ is a closed subset of $\operatorname{supp}\omega$, hence compact, and lies in $\operatorname{supp}\chi_i \cap \operatorname{supp}\sigma_j \subseteq W_{ij}$.)}
+
+\emph{Claim: for all $i, j$,}
+\[
+A_{ij} := \int_{\varphi_i(U_i)} \big(\varphi_i^{-1}\big)^*\eta_{ij} \;=\; \int_{\psi_j(V_j)} \big(\psi_j^{-1}\big)^*\eta_{ij} =: B_{ij} .
+\]
+Both sides integrate the same form $\eta_{ij}$, on the left through $\varphi_i$, on the right through $\psi_j$; this is the change of variables formula again. Let $F_{ij} = \psi_j \circ \varphi_i^{-1} : \varphi_i(W_{ij}) \to \psi_j(W_{ij})$ be the transition map. Following the diagram, $\psi_j^{-1} \circ F_{ij} = \varphi_i^{-1}$ on $\varphi_i(W_{ij})$, so by Lemma~\ref{lem:pullback-forms-functorial}(1)
+\[
+F_{ij}^*\Big( \big(\psi_j^{-1}\big)^*\eta_{ij} \Big) = \big(\varphi_i^{-1}\big)^*\eta_{ij} .
+\]
+Very importantly, $F_{ij}$ is orientation preserving, because both charts $\varphi_i$ and $\psi_j$ are positive. So the claim follows from Theorem~\ref{thm:op-invariance}. This is where orientability is needed. \textit{(Filled in: the two integrands are compactly supported in $\varphi_i(W_{ij})$ and $\psi_j(W_{ij})$, so the integrals over $\varphi_i(U_i)$ and $\psi_j(V_j)$ are the integrals over these open subsets, to which the theorem applies.)}
+
+\emph{Summing.} Fix $i$ and sum over $j$. The Euclidean integrals are linear and the sums are finite, so the sum can be brought inside:
+\[
+\sum_{j \in J} A_{ij} = \int_{\varphi_i(U_i)} \big(\varphi_i^{-1}\big)^*\Big( \chi_i \Big( \sum_{j \in J} \sigma_j \Big) \omega \Big) = \int_{\varphi_i(U_i)} \big(\varphi_i^{-1}\big)^*\big( \chi_i\,\omega \big) ,
+\]
+since $\sum_j \sigma_j = 1$ on $\bigcup_j V_j \supseteq \operatorname{supp}\omega$ \textit{(filled in: and $\omega$ vanishes elsewhere)}. Summing now over $i$, $\sum_{i, j} A_{ij}$ is $\int_M \omega$ computed with the data $(\varphi_i, U_i, \chi_i)$. In the same way, summing first over $i$, $\sum_{i, j} B_{ij}$ is $\int_M \omega$ computed with the data $(\psi_j, V_j, \sigma_j)$. Since $A_{ij} = B_{ij}$, the two numbers agree.
+\end{proof}
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[blue!70!black, thick] (0,0) ellipse (1.1 and 0.85);
+\draw[red!70!black, thick] (1.4,0) ellipse (1.1 and 0.85);
+\begin{scope}
+\clip (0,0) ellipse (1.1 and 0.85);
+\fill[gray!22] (1.4,0) ellipse (1.1 and 0.85);
+\end{scope}
+\fill[orange!40] (0.7,0.05) ellipse (0.2 and 0.38);
+\node[font=\scriptsize] at (0.7,-1.15) {$\operatorname{supp}\eta_{ij} \subseteq W_{ij}$};
+\node[blue!70!black, font=\small] at (-0.55,0.2) {$U_i$};
+\node[red!70!black, font=\small] at (1.95,0.2) {$V_j$};
+\draw[->, thick, blue!70!black] (-0.3,-0.9) -- node[left, font=\scriptsize] {$\varphi_i$} (-0.9,-2.05);
+\draw[->, thick, red!70!black] (1.7,-0.9) -- node[right, font=\scriptsize] {$\psi_j$} (2.3,-2.05);
+\draw[blue!70!black, thick, fill=blue!6] (-1.2,-2.65) ellipse (0.8 and 0.5);
+\fill[orange!40] (-0.95,-2.6) ellipse (0.25 and 0.2);
+\node[font=\scriptsize] at (-1.2,-3.4) {$\varphi_i(U_i)$};
+\draw[red!70!black, thick, fill=red!6] (2.6,-2.65) ellipse (0.8 and 0.5);
+\fill[orange!40] (2.35,-2.65) ellipse (0.22 and 0.25);
+\node[font=\scriptsize] at (2.6,-3.4) {$\psi_j(V_j)$};
+\draw[->, thick] (-0.2,-2.65) -- node[above, font=\scriptsize] {$F_{ij} = \psi_j \circ \varphi_i^{-1}$} (1.6,-2.65);
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} The proof of Proposition~\ref{prop:integral-well-defined}. The form $\eta_{ij} = \chi_i\sigma_j\omega$ is supported in the overlap $W_{ij} = U_i \cap V_j$ (grey), and its two coordinate expressions are related by the transition map $F_{ij}$ between the images of $W_{ij}$; $F_{ij}$ is orientation preserving because both charts are positive.
+%% <<< END ADDED
+
+\begin{rembox}[Computing Integrals in Practice]\label{rem:integrals-in-practice}
+In practical terms, partitions of unity are never used to actually compute an integral, because one can never write them down; they are very useful for theoretical reasons, as in the proof above. To compute an integral over a manifold, use charts, and throw away the boundaries between charts, which have measure zero, as in Calculus~III.
+\srcline{Lecture 36}
+\end{rembox}
+
+\section{Orientation Forms}\label{sec:orientation-forms}
+
+\roadmark{Stage: forms}{An oriented manifold has a top-degree form that is positive on every positive coordinate frame, and conversely a nowhere-vanishing top-degree form determines a unique orientation: orientable means having such a form. Examples: regular level sets and Lie groups. Pointwise, an orientation is one of the two classes of ordered bases.}
+
+\textit{(Lecture 36.)} Back to orientability. The definition by atlases is unwieldy: it asks for the existence of a complicated atlas. There is an equivalent definition using \emph{orientation forms}. Throughout, $(M, \mathcal{A})$ is an oriented manifold of dimension $m \ge 1$, with positive charts $\varphi_\alpha = (x_\alpha^1, \ldots, x_\alpha^m)$, $\alpha \in \mathcal{A}$. For a chart, $\nu\big(\frac{\partial}{\partial x_\alpha^1}, \ldots, \frac{\partial}{\partial x_\alpha^m}\big)$ is the function on $U_\alpha$ obtained by evaluating $\nu$ on the moving frame of the chart, a multiple contraction (Proposition~\ref{prop:full-contraction}).
+
+\begin{lembox}[Orientation Forms Exist]\thmlabel{lem:orientation-form-exists}
+Let $(M, \mathcal{A})$ be an oriented manifold.
+\begin{enumerate}[nosep]
+\item There exists $\nu \in \Omega^m(M)$ such that for every $\alpha \in \mathcal{A}$,
+\[
+(**) \qquad \nu\Big( \frac{\partial}{\partial x_\alpha^1}, \ldots, \frac{\partial}{\partial x_\alpha^m} \Big) > 0 \quad \text{on } U_\alpha .
+\]
+\item If $\nu_1, \nu_2$ are any two such forms, there is $f \in C^\infty(M)$ with $f > 0$ and $\nu_2 = f\, \nu_1$.
+\end{enumerate}
+\srcline{Lecture 36 · filled in}
+\leeref{Proposition 15.5; Proposition 15.6}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 36; the check of $(**)$ was left as an exercise and answered in class; details filled in.)}
+
+(1) \emph{Existence.} Let $(\chi_\alpha)_{\alpha \in \mathcal{A}}$ be a partition of unity subordinate to the cover $\{U_\alpha\}_{\alpha \in \mathcal{A}}$ (Theorem~\ref{thm:partition-of-unity}), and put
+\[
+\nu = \sum_{\alpha \in \mathcal{A}} \chi_\alpha\; dx_\alpha^1 \wedge \cdots \wedge dx_\alpha^m .
+\]
+On each coordinate patch, $dx_\alpha^1 \wedge \cdots \wedge dx_\alpha^m$ is a perfectly nice smooth form on $U_\alpha$, which evaluates to $1$ on the frame of $\varphi_\alpha$ (Lemma~\ref{lem:wedge-one-forms-det}). \textit{(Filled in.)} Each term, extended by zero outside $U_\alpha$, is smooth on $M$, because $\operatorname{supp}\chi_\alpha$ is closed in $M$ and contained in $U_\alpha$ (as when extending vector fields in the homework). Recall that the sum is locally finite: near each point only finitely many terms are nonzero. So $\nu$ is well defined and smooth.
+
+\emph{Checking $(**)$.} Fix $\beta \in \mathcal{A}$ and $p \in U_\beta$. On an overlap there are contributions from other coordinate systems: for every $\alpha$ with $p \in U_\alpha$, Lemma~\ref{lem:wedge-one-forms-det} and Proposition~\ref{prop:df-derivation} give
+\[
+\big( dx_\alpha^1 \wedge \cdots \wedge dx_\alpha^m \big)\Big( \frac{\partial}{\partial x_\beta^1}, \ldots, \frac{\partial}{\partial x_\beta^m} \Big)(p) = \det\Big( \frac{\partial x_\alpha^i}{\partial x_\beta^j}(p) \Big)_{i, j} = \det\big( \varphi_\alpha \circ \varphi_\beta^{-1} \big)'\big(\varphi_\beta(p)\big) > 0 ,
+\]
+the Jacobian of the transition map, which is positive because the transition maps are orientation preserving. In other words, the change of basis matrix from the frame $\partial/\partial x_\beta$ to the frame $\partial/\partial x_\alpha$ has positive determinant, and when it is applied inside the form the determinant comes out. Hence
+\[
+\nu\Big( \frac{\partial}{\partial x_\beta^1}, \ldots, \frac{\partial}{\partial x_\beta^m} \Big)(p) = \sum_{\alpha : p \in U_\alpha} \chi_\alpha(p)\, \det\Big( \frac{\partial x_\alpha^i}{\partial x_\beta^j}(p) \Big) > 0 ,
+\]
+a sum of nonnegative terms, at least one of them positive, since $\chi_\alpha \ge 0$ and $\sum_\alpha \chi_\alpha(p) = 1$.
+
+(2) At every $p$, $\Lambda^m T_p^*M$ is one-dimensional (Proposition~\ref{prop:dim-k-forms}), and $(\nu_1)_p \neq 0$ by $(**)$, so $(\nu_2)_p = f(p)\, (\nu_1)_p$ for a unique number $f(p)$. \textit{(Filled in.)} On $U_\alpha$, evaluating both forms on the frame of the chart,
+\[
+f = \frac{\nu_2\big(\partial/\partial x_\alpha^1, \ldots, \partial/\partial x_\alpha^m\big)}{\nu_1\big(\partial/\partial x_\alpha^1, \ldots, \partial/\partial x_\alpha^m\big)} ,
+\]
+a quotient of positive smooth functions; so $f$ is smooth and positive.
+\end{proof}
+
+\begin{defbox}[Orientation Form]\deflabel{def:orientation-form}
+Any $\nu \in \Omega^m(M)$ with property $(**)$ of Lemma~\ref{lem:orientation-form-exists} is called an \textbf{orientation form} for $(M, \mathcal{A})$.
+\srcline{Lecture 36}
+\leeref{Ch.~15, \emph{Orientations of Manifolds} (orientation form)}
+\end{defbox}
+
+An orientation form vanishes nowhere, since at each point it is nonzero on a basis. Conversely, and this is why the formulation is so nice:
+
+\begin{propbox}[A Nowhere-Vanishing Form Determines an Orientation]\thmlabel{prop:orientation-from-form}
+Let $\nu \in \Omega^m(M)$ with $\nu_p \neq 0 \in \Lambda^m T_p^*M$ for every $p \in M$. Then $M$ is orientable, and there is a unique orientation of $M$ for which $\nu$ is an orientation form.
+\srcline{Lecture 36 · filled in}
+\leeref{Proposition 15.5}
+\end{propbox}
+
+\begin{proof}
+\textit{(Lecture 36: the positive charts have to be singled out; details filled in.)} Call a smooth chart $\varphi = (x^1, \ldots, x^m)$ \emph{positive} if and only if $\nu\big(\frac{\partial}{\partial x^1}, \ldots, \frac{\partial}{\partial x^m}\big) > 0$ on its domain, and let $\mathcal{A}_\nu$ be the set of positive charts.
+
+\emph{Enough charts} \textit{(a question in class)}. Let $p \in M$ and take a chart at $p$ with connected domain. The function $\nu(\partial_{x^1}, \ldots, \partial_{x^m})$ is continuous and nowhere zero there, so it has one sign. If the sign is negative, relabel the first two coordinates, which changes the sign (the evaluation is alternating); for $m = 1$, replace $x^1$ by $-x^1$. So every chart with connected domain is positive or becomes positive after this change, and $\mathcal{A}_\nu$ is an atlas.
+
+\emph{Transition maps.} By the same argument as before: if $\varphi_\alpha, \varphi_\beta \in \mathcal{A}_\nu$ and $p \in U_\alpha \cap U_\beta$, then $\frac{\partial}{\partial x_\beta^j} = \sum_i \frac{\partial x_\alpha^i}{\partial x_\beta^j}\, \frac{\partial}{\partial x_\alpha^i}$ (the universal formula of Theorem~\ref{thm:tangent-basis}, applied to $D = \partial/\partial x_\beta^j|_p$ in the chart $\varphi_\alpha$), and since $\nu_p$ is an alternating $m$-form on an $m$-dimensional space (Proposition~\ref{prop:top-degree-pullback}),
+\[
+\nu\Big( \frac{\partial}{\partial x_\beta^1}, \ldots, \frac{\partial}{\partial x_\beta^m} \Big) = \det\Big( \frac{\partial x_\alpha^i}{\partial x_\beta^j} \Big)\; \nu\Big( \frac{\partial}{\partial x_\alpha^1}, \ldots, \frac{\partial}{\partial x_\alpha^m} \Big)
+\]
+at $p$. Both evaluations are positive, so the Jacobian of $\varphi_\alpha \circ \varphi_\beta^{-1}$ is positive: $\mathcal{A}_\nu$ is an oriented atlas.
+
+\emph{Maximal.} If a chart $\varphi$ has o.p.\ transition maps with all charts of $\mathcal{A}_\nu$, the same identity, with a positive chart $\varphi_\alpha$ at each point, shows that $\varphi$ is positive. So $\mathcal{A}_\nu$ is an orientation, and $\nu$ is an orientation form for it by definition. \emph{Unique.} If $\nu$ is an orientation form for an orientation $\mathcal{A}'$, every chart of $\mathcal{A}'$ is positive, so $\mathcal{A}' \subseteq \mathcal{A}_\nu$, and $\mathcal{A}' = \mathcal{A}_\nu$ by the maximality of $\mathcal{A}'$.
+\end{proof}
+
+\begin{corbox}[Orientability and Nowhere-Vanishing Forms]\thmlabel{cor:orientable-iff-form}
+$M$ is orientable if and only if there exists a nowhere-vanishing smooth top-degree form $\nu \in \Omega^m(M)$.
+\srcline{Lecture 36}
+\leeref{Proposition 15.5}
+\end{corbox}
+
+\begin{proof}
+If $M$ is orientable, an orientation form (Lemma~\ref{lem:orientation-form-exists}) vanishes nowhere; the converse is Proposition~\ref{prop:orientation-from-form}.
+\end{proof}
+
+So the complicated existence of an atlas reduces to the existence of a single form, and this gives a better sense of how to show that something is orientable.
+
+\begin{propbox}[A Connected Orientable Manifold Has Two Orientations]\thmlabel{prop:two-orientations}
+Let $M$ be orientable, of dimension $m \ge 1$.
+\begin{enumerate}[nosep]
+\item If $M$ is connected and $\nu$ is an orientation form for an orientation $\mathcal{A}$, then $M$ has exactly two orientations: $\mathcal{A} = \mathcal{A}_\nu$ and $\mathcal{A}_{-\nu}$, in the notation of the proof of Proposition~\ref{prop:orientation-from-form}.
+\item If $M$ has $n$ connected components, it has exactly $2^n$ orientations.
+\end{enumerate}
+\srcline{Lecture 36 · proof filled in}
+\leeref{Proposition 15.9}
+\end{propbox}
+
+\begin{proof}
+\textit{(Announced in Lecture 36 for later; filled in from the orientation forms.)} \emph{(1)} $-\nu$ vanishes nowhere, so $\mathcal{A}_{-\nu}$ is an orientation, and $\mathcal{A}_\nu = \mathcal{A}$ by the uniqueness in Proposition~\ref{prop:orientation-from-form}. They are different: a chart cannot be positive for both $\nu$ and $-\nu$. Let $\mathcal{A}'$ be any orientation, with an orientation form $\nu'$. As in Lemma~\ref{lem:orientation-form-exists}(2), $\nu' = f\nu$ with $f$ smooth and nowhere zero ($f = \nu'(\partial_{x^1}, \ldots)/\nu(\partial_{x^1}, \ldots)$ in any chart). Since $M$ is connected and $f$ is continuous, $f > 0$ everywhere or $f < 0$ everywhere. If $f > 0$, every chart positive for $\nu'$ is positive for $\nu$, so $\mathcal{A}' \subseteq \mathcal{A}_\nu$, and $\mathcal{A}' = \mathcal{A}_\nu$ by maximality; if $f < 0$, likewise $\mathcal{A}' = \mathcal{A}_{-\nu}$.
+
+\emph{(2)} Let $M_1, \ldots, M_n$ be the components; they are open (Corollary~\ref{cor:manifold-components}), and each is orientable: restrict a nowhere-vanishing top-degree form of $M$ (Corollary~\ref{cor:orientable-iff-form}). By Proposition~\ref{prop:orientation-from-form}, the orientations of $M$ correspond to the nowhere-vanishing forms $\nu' \in \Omega^m(M)$ up to multiplication by positive functions, and as in (1), $\nu' = f\nu$ for a fixed orientation form $\nu$ and a smooth nowhere-zero $f$, which has a constant sign on each $M_i$. Two such forms give the same orientation exactly when their $f$'s have the same sign on every component, and every choice of signs occurs (take $f = \pm 1$ on each $M_i$, a smooth function because the $M_i$ are open). So there are $2^n$ orientations.
+\end{proof}
+
+\emph{Examples of orientable manifolds.} The first one: the regular level sets of the beginning of the semester (Theorem~\ref{thm:regular-value}). The domain of $F$ could also be just an open set.
+
+\begin{exbox}[Regular Level Sets Are Orientable]\exlabel{ex:level-set-orientable}
+Let $F = (F^1, \ldots, F^k) : \mathbb{R}^{m+k} \to \mathbb{R}^k$ be smooth and $c \in \mathbb{R}^k$ a regular value, so that $M = F^{-1}(c)$ is an $m$-dimensional manifold, with $T_pM = \ker F'(p) \subseteq \mathbb{R}^{m+k}$ (Theorem~\ref{thm:tangent-kernel}). For $p \in M$ and $v^1, \ldots, v^m \in T_pM$, thought of as vectors in the ambient space, define
+\[
+\nu_p\big(v^1, \ldots, v^m\big) = \det\big( \nabla F^1(p), \ldots, \nabla F^k(p), v^1, \ldots, v^m \big) ,
+\]
+the $(m+k) \times (m+k)$ determinant of the matrix with these columns. Then $\nu$ is a nowhere-vanishing smooth $m$-form on $M$, so $M$ is orientable.
+\srcline{Lecture 36}
+\leeref{Proposition 15.23 ($k = 1$); Proposition 15.21 (a hypersurface with a transverse field)}
+\end{exbox}
+
+\begin{proof}[Justification]
+\textit{(Lecture 36: the gradients are linearly independent because $c$ is a regular value, so $\nu$ vanishes nowhere; details filled in.)} $\nu_p$ is multilinear and alternating in $(v^1, \ldots, v^m)$, because the determinant is linear in each column and changes sign when two columns are exchanged. \emph{Nowhere vanishing.} The gradients $\nabla F^i(p)$ are the rows of $F'(p)$, which has rank $k$, so they are linearly independent; and $T_pM = \ker F'(p)$ consists of the vectors orthogonal to all of them. Let $v^1, \ldots, v^m$ be a basis of $T_pM$. If $\sum_i a_i \nabla F^i(p) + \sum_j b_j v^j = 0$, the first sum is orthogonal to $T_pM$ and equals minus the second, which lies in $T_pM$; so both vanish, and all $a_i$ and $b_j$ are zero. The $m + k$ columns are linearly independent and $\nu_p \neq 0$. \emph{Smooth.} On $\mathbb{R}^{m+k}$ the same formula, with $v^j \in \mathbb{R}^{m+k}$, defines an $m$-form $\tilde\nu$. It is a repeated contraction of the volume form (Definition~\ref{def:volume-form-rm}) by the smooth vector fields $\nabla F^1, \ldots, \nabla F^k$:
+\[
+\tilde\nu = \iota_{\nabla F^k} \cdots \iota_{\nabla F^1}\big( dx^1 \wedge \cdots \wedge dx^{m+k} \big) ,
+\]
+since each contraction inserts its field in the first free slot (Definition~\ref{def:contraction}), and the volume form on $m + k$ vectors is the determinant of the matrix with these columns (Lemma~\ref{lem:wedge-one-forms-det}). So $\tilde\nu$ is smooth (Lemma~\ref{lem:contraction-smooth}), and $\nu = \iota^*\tilde\nu$ for the inclusion $\iota : M \hookrightarrow \mathbb{R}^{m+k}$ is smooth (Proposition~\ref{prop:pullback-k-form-properties}(5)).
+\end{proof}
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\fill[gray!8] plot[smooth] coordinates {(-1.8,-0.6) (-0.6,-0.9) (0.8,-0.85) (2.0,-0.4)} -- plot[smooth] coordinates {(2.4,0.9) (1.1,0.6) (-0.4,0.65) (-1.5,0.9)} -- cycle;
+\draw[thick] plot[smooth] coordinates {(-1.8,-0.6) (-0.6,-0.9) (0.8,-0.85) (2.0,-0.4)};
+\draw[thick] plot[smooth] coordinates {(-1.5,0.9) (-0.4,0.65) (1.1,0.6) (2.4,0.9)};
+\draw[thick] (-1.8,-0.6) -- (-1.5,0.9); \draw[thick] (2.0,-0.4) -- (2.4,0.9);
+\fill (0.2,-0.1) circle (1.4pt) node[below left=-1pt, font=\scriptsize] {$p$};
+\draw[->, very thick, red!70!black] (0.2,-0.1) -- (0.55,1.55) node[above, font=\scriptsize] {$\nabla F(p)$};
+\draw[->, very thick, blue!70!black] (0.2,-0.1) -- (1.25,0.05) node[right, font=\scriptsize] {$v^1$};
+\draw[->, very thick, blue!70!black] (0.2,-0.1) -- (-0.45,0.35) node[left, font=\scriptsize] {$v^2$};
+\node[font=\scriptsize] at (2.6,-0.65) {$M = F^{-1}(c)$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board; $k = 1$, $m = 2$.)} Example~\ref{ex:level-set-orientable}: the gradient is normal to the level set, and $\nu_p(v^1, v^2) = \det\big(\nabla F(p), v^1, v^2\big)$ is the signed volume of the parallelepiped spanned by the normal and the two tangent vectors; it is nonzero exactly when $v^1, v^2$ is a basis of $T_pM$.
+%% <<< END ADDED
+
+For $k = 1$ this is the construction of the area form of Assignment~9 (Definition~\ref{def:area-form}), where instead of the gradient of a single function there was a unit normal: for a surface $M = F^{-1}(c) \subseteq \mathbb{R}^3$ with $\mathbf{n} = \nabla F/|\nabla F|$, moving the first column to the last place is an even permutation of three columns, so $\nu_p(v, w) = \det(\nabla F(p), v, w) = |\nabla F(p)|\, \det(v, w, \mathbf{n}_p)$, and $\nu = |\nabla F|\, \alpha$. For instance, the spheres $S^m = F^{-1}(1)$, $F(x) = |x|^2$, are orientable.
+
+\begin{rembox}[The Klein Bottle]\label{rem:klein-bottle}
+The Klein bottle is not orientable; this has not been proved in the course. It can be embedded in $\mathbb{R}^4$. By Example~\ref{ex:level-set-orientable}, an embedded Klein bottle therefore cannot be written as $F^{-1}(c)$ for a regular value $c$ of a smooth $F : \mathbb{R}^4 \to \mathbb{R}^2$. Results of this kind are a first use of orientability.
+\srcline{Lecture 36 · stated, not proved}
+\end{rembox}
+
+\begin{exbox}[Lie Groups Are Orientable]\exlabel{ex:lie-group-orientable}
+Let $G$ be a Lie group of dimension $m$ with Lie algebra $\mathfrak{g} = T_eG$. Take a nonzero $\nu_e \in \Lambda^m\mathfrak{g}^*$ and extend $\nu_e$ to a left-invariant form $\nu$ (Proposition~\ref{prop:left-invariant-forms-iso}, from the homework). It never vanishes, so $G$ is orientable.
+\srcline{Lecture 36}
+\leeref{Proposition 15.19}
+\end{exbox}
+
+\begin{proof}[Justification]
+\textit{(Filled in.)} By Proposition~\ref{prop:left-invariant-forms-iso}, $\nu = \omega^{\nu_e}$ is smooth, with $\nu_g = \big(d(L_{g^{-1}})_g\big)^*\nu_e$. Since $d(L_{g^{-1}})_g$ is an isomorphism (Lemma~\ref{lem:left-invariant-form-pointwise}(2)), it carries a basis of $T_gG$ to a basis of $\mathfrak{g}$, on which $\nu_e \neq 0$ is nonzero; so $\nu_g \neq 0$. Apply Corollary~\ref{cor:orientable-iff-form}.
+\end{proof}
+
+\textbf{Transcription note (Lecture 36).} The handwritten notes write $\nu_e \in \Lambda^m \mathfrak{g}$; a top-degree form at $e$ is an element of $\Lambda^m\mathfrak{g}^* = \Lambda^m T_e^*G$.
+
+\begin{propbox}[Tangent and Cotangent Bundles Are Orientable]\thmlabel{prop:tm-orientable}
+For any manifold $M$, orientable or not, the manifolds $TM$ and $T^*M$ are orientable.
+\srcline{Lecture 36 · stated, not proved}
+\end{propbox}
+
+\begin{proof}[Proof (to be filled after the homework)]
+Lecture~36 announced this as a homework problem coming soon; the proof is written here after that homework is handed in.
+\end{proof}
+
+\emph{More thoughts on orientability.} Orientability is a little subtle. For a surface, one can think of an orientation as a sense of rotation, chosen consistently from point to point: the kind of thing one does with Stokes' theorem, going around a curve one way. To make this precise, think in terms of bases of tangent spaces. Let $V$ be an abstract $m$-dimensional vector space, $m \ge 1$, and let
+\[
+\mathcal{B} = \{ \text{all ordered bases } (b_1, \ldots, b_m) \text{ of } V \} \subseteq V^m = V \times \cdots \times V .
+\]
+An element of $\mathcal{B}$ is an $m$-tuple of linearly independent vectors; the order matters. $\mathcal{B}$ is open in $V^m$.
+
+\begin{defbox}[Consistently Oriented Bases]\deflabel{def:consistently-oriented}
+Two ordered bases $(b_1, \ldots, b_m)$ and $(f_1, \ldots, f_m)$ of $V$ are \textbf{equivalent}, or \emph{consistently oriented}, written $(b_1, \ldots, b_m) \sim (f_1, \ldots, f_m)$, if the change of basis matrix has positive determinant: writing $b_i = \sum_j a_i^{\,j} f_j$ with $a_i^{\,j} \in \mathbb{R}$, $\det\big(a_i^{\,j}\big) > 0$.
+\srcline{Lecture 36}
+\leeref{Ch.~15, \emph{Orientations of Vector Spaces}}
+\end{defbox}
+
+\begin{propbox}[Two Classes of Bases]\thmlabel{prop:two-classes-bases}
+Let $V$ be a real vector space of dimension $m \ge 1$ and $\mathcal{B}$ the set of its ordered bases.
+\begin{enumerate}[nosep]
+\item $\sim$ is an equivalence relation on $\mathcal{B}$ with exactly two equivalence classes.
+\item If $\nu \in \Lambda^m V^*$ is nonzero, the bases with $\nu(b_1, \ldots, b_m) > 0$ form one class: a nonzero top-degree form picks one of the two classes by the positivity condition.
+\item Each class is open and closed in $\mathcal{B}$. So $\mathcal{B}$ is not connected.
+\end{enumerate}
+\srcline{Lecture 36 · filled in}
+\leeref{Proposition 15.3}
+\end{propbox}
+
+\begin{proof}
+\textit{(Lecture 36 stated these; the proofs are filled in.)} Write $[a]_{b, f}$ for the matrix $(a_i^{\,j})$ with $b_i = \sum_j a_i^{\,j} f_j$; it is invertible, since both are bases. \emph{(1)} $[a]_{b, b} = I$, $[a]_{f, b} = [a]_{b, f}^{-1}$ and $[a]_{b, g} = [a]_{b, f}\,[a]_{f, g}$, so the determinants are multiplicative, and $\sim$ is reflexive, symmetric and transitive. Fix a basis $f$. Every basis $b$ has $\det [a]_{b, f} > 0$ or $< 0$, and $b \sim b'$ exactly when the two signs agree; both signs occur (exchange $f_1$ and $f_2$, or negate $f_1$ if $m = 1$), so there are exactly two classes. \emph{(2)} $\nu(b_1, \ldots, b_m) = \det\big(a_i^{\,j}\big)\, \nu(f_1, \ldots, f_m)$ by Proposition~\ref{prop:top-degree-pullback}, and $\nu(f_1, \ldots, f_m) \neq 0$ because $\nu \neq 0$; so the sign of $\nu$ on a basis is constant on each class and opposite on the two. \emph{(3)} The function $b \mapsto \det [a]_{b, f}$ is continuous on $\mathcal{B}$ (a polynomial in the coordinates of the $b_i$ in the basis $f$) and nowhere zero. The two classes are the preimages of $(0, \infty)$ and $(-\infty, 0)$, so both are open, and each is the complement of the other, hence closed.
+\end{proof}
+
+\begin{thmbox}[The Two Classes Are the Connected Components]\thmlabel{thm:bases-two-components}
+$\mathcal{B}$ has exactly two connected components, the two classes of Proposition~\ref{prop:two-classes-bases}. Nothing distinguishes one from the other.
+\srcline{Lecture 36 · stated, not proved}
+\end{thmbox}
+
+\begin{proof}
+\textit{(Lecture 36 stated this as a claim; the reduction to the general linear group is filled in.)} By Proposition~\ref{prop:two-classes-bases}(3) there are at least two components, each contained in a class. It remains to see that each class is connected. Fix a basis $f$. The map $b \mapsto [a]_{b, f}$ is the restriction to $\mathcal{B}$ of a linear isomorphism $V^m \to \operatorname{Mat}(m, \mathbb{R})$ (the coordinates of the $b_i$ in the basis $f$), and it maps $\mathcal{B}$ onto the invertible matrices, since $(b_1, \ldots, b_m)$ is a basis exactly when its coordinate matrix is invertible. So it is a homeomorphism $\mathcal{B} \to \GL(m, \mathbb{R})$, and it carries the two classes onto $\det^{-1}(0, \infty)$ and $\det^{-1}(-\infty, 0)$. These are connected by Theorem~\ref{thm:GL-two-components}, whose proof is not in these notes.
+\end{proof}
+
+\begin{defbox}[Orientation of a Vector Space]\deflabel{def:orientation-vector-space}
+An \textbf{orientation} of $V$ is a choice of one of the two equivalence classes of ordered bases (Definition~\ref{def:consistently-oriented}, Proposition~\ref{prop:two-classes-bases}).
+\srcline{Lecture 36}
+\leeref{Ch.~15, \emph{Orientations of Vector Spaces}; Proposition 15.3}
+\end{defbox}
+
+So at every point $p$ of a manifold there are two choices of orientation of $T_pM$, and an orientation form tells you, at every point, which bases are positive: a nowhere-vanishing $m$-form picks one of the two classes of $T_pM$ at each $p$, continuously in $p$.
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\fill[gray!8] (-0.3,-0.2) -- (5.6,-0.2) -- (6.4,1.9) -- (0.5,1.9) -- cycle;
+\draw (-0.3,-0.2) -- (5.6,-0.2) -- (6.4,1.9) -- (0.5,1.9) -- cycle;
+\foreach \x in {1.4,3.0,4.6} {
+  \draw[->, thick, blue!70!black] (\x+0.35,0.85) arc (0:300:0.35);
+  \draw[->, red!70!black] (\x,0.5) -- (\x+0.55,0.5);
+  \draw[->, red!70!black] (\x,0.5) -- (\x+0.15,1.15);
+}
+\node[font=\scriptsize] at (5.95,0.15) {$M$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} On a surface, an orientation as a sense of rotation: at each point the positive ordered bases $(v^1, v^2)$ (red) turn the same way as the chosen rotation (blue), consistently from point to point.
+%% <<< END ADDED
+
+Next: the beginnings of degree theory.
+
 \appendix
 \chapter{Concordance with Lee}\label{app:lee}
 
@@ -39400,6 +39833,8 @@ Linear algebra & The toolkit of \ref{sec:vector-spaces}, including the pairing t
 \ref{sec:cartan}\ Cartan's magic formula & Chapter 14, \emph{Lie Derivatives of Differential Forms} (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, \emph{Homotopy Invariance} \\
 \ref{sec:homotopy-invariance}\ Homotopy invariance of de Rham cohomology & Chapter 17, \emph{Homotopy Invariance} (Lemma 17.9, Proposition 17.10, Theorem 17.11) and \emph{Computations Using Homotopy Invariance} (Theorems 17.13 and 17.14); Appendix A, \emph{Homotopy and the Fundamental Group}; Theorems 6.26 and 6.29 \\
 \ref{sec:orientability}\ Orientability & Chapter 15, \emph{Orientations of Manifolds} (consistently oriented atlases, Proposition 15.6); Chapter 16, \emph{Integration of Differential Forms} (Proposition 16.1) \\
+\ref{sec:integration-forms}\ Integration of forms on oriented manifolds & Chapter 16, \emph{Integration of Differential Forms} and \emph{Integration on Manifolds} ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 \\
+\ref{sec:orientation-forms}\ Orientation forms & Chapter 15, \emph{Orientations of Vector Spaces} (Proposition 15.3) and \emph{Orientations of Manifolds} (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) \\
 \bottomrule
 \end{longtable}
 
@@ -39597,8 +40032,17 @@ Proposition 14.32 & Thm.~\ref{thm:global-d-k} \\
 Proposition 14.33 & Thm.~\ref{thm:lie-derivative-form-properties} \\
 Theorem 14.35 & Thm.~\ref{thm:cartan} \\
 Corollary 14.36 & Thm.~\ref{thm:lie-derivative-form-properties}, Cor.~\ref{cor:lie-linear-in-X} \\
-Proposition 15.6 & Def.~\ref{def:orientation} \\
+Proposition 15.3 & Prop.~\ref{prop:two-classes-bases}, Def.~\ref{def:orientation-vector-space} \\
+Proposition 15.5 & Lem.~\ref{lem:orientation-form-exists}, Prop.~\ref{prop:orientation-from-form}, Cor.~\ref{cor:orientable-iff-form} \\
+Proposition 15.6 & Def.~\ref{def:orientation}, Lem.~\ref{lem:oriented-atlas-extends}, Lem.~\ref{lem:orientation-form-exists} \\
+Proposition 15.9 & Prop.~\ref{prop:two-orientations} \\
+Exercise 15.14 & Lem.~\ref{lem:op-compose} \\
+Proposition 15.19 & Ex.~\ref{ex:lie-group-orientable} \\
+Proposition 15.21 & Ex.~\ref{ex:level-set-orientable} \\
+Proposition 15.23 & Ex.~\ref{ex:level-set-orientable} \\
 Proposition 16.1 & Prop.~\ref{prop:integral-invariance} \\
+Proposition 16.3 & Thm.~\ref{thm:op-invariance} \\
+Proposition 16.5 & Prop.~\ref{prop:integral-well-defined} \\
 Theorem 16.34 & Thm.~\ref{thm:stokes-calc3} \\
 Example 17.1 & Ex.~\ref{ex:angle-form-cohomology} \\
 Proposition 17.2 & Prop.~\ref{prop:cohomology-maps} \\

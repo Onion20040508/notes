@@ -8,7 +8,7 @@ tags: [chapter, differentiable-manifolds]
 ↑ [[Differentiable Manifolds]]
 
 **Builds on:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (4), [[· 2 Topological Groups and Homogeneous Spaces|2 Topological Groups and Homogeneous Spaces]] (1), [[· 3 Smooth Structures|3 Smooth Structures]] (4), [[· 4 Tangent and Cotangent Spaces|4 Tangent and Cotangent Spaces]] (9), [[· 5 Submersions, Immersions and Submanifolds|5 Submersions, Immersions and Submanifolds]] (34), [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (9), [[· 7 One-Forms and Morse Functions|7 One-Forms and Morse Functions]] (10), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (10)
-**Used by:** [[· 11 Differential Forms|11 Differential Forms]] (1)
+**Used by:** [[· 11 Multilinear Algebra and the Wedge Product|11 Differential Forms]] (3)
 **Builds on (other subjects):** —
 
 ## Sections
@@ -31,4 +31,4 @@ Ranked by how many later results depend on them (through the proofs' citations).
 - [[§62 Sets of Measure Zero#^lem-62-1|Lemma §62.1: Basic Properties of Measure Zero]]: 20 later results
 - [[§62 Sets of Measure Zero#^lem-62-2|Lemma §62.2: Smooth Maps Preserve Measure Zero]]: 19 later results
 - [[§62 Sets of Measure Zero#^lem-62-3|Lemma §62.3: Countable Subcovers]]: 18 later results
-- [[§62 Sets of Measure Zero#^prop-62-4|Proposition §62.4: Measure Zero Is Seen in Every Chart]]: 17 later results
+- [[§65 Partitions of Unity#^lem-65-4|Lemma §65.4: Exhaustion by Compact Sets]]: 18 later results
