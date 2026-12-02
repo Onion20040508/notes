@@ -457,9 +457,10 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 
 ^rem-t31
 
-> [!example] Example T31: Applications (Lecture 19)
+> [!example] Example T31: Applications (Lectures 19 and 24)
 > - Helly's theorem, Step 1 (Theorem [[§44 Weak Sequential Compactness#^thm-44-1|§44.1]]): a bounded sequence of functionals has a subsequence that converges at every point of a countable dense set; a uniform bound then extends the convergence to the whole space (Technique 19).
 > - Eberlein's theorem (Theorem [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]]) uses the diagonal process through Helly's theorem, after passing to the closed linear span of the sequence to make the space separable (Lemma [[§44 Weak Sequential Compactness#^lem-44-3|§44.3]]).
+> - A set that has a finite cover by balls of radius $\varepsilon$ for every $\varepsilon > 0$ is precompact (Proposition [[§51 Compact Operators#^prop-51-1|§51.1]], (3) $\Rightarrow$ (1)): the $k$-th subsequence lies in one ball of radius $\frac1k$, and the diagonal sequence is Cauchy. The Arzelà–Ascoli theorem (Theorem [[§51 Compact Operators#^thm-51-8|§51.8]]) is proved by the same process.
 
 ^ex-t31
 
@@ -546,3 +547,29 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 > - The resolvents $(\lambda I - M)^{-1}$ and $(\mu I - M)^{-1}$ commute (Lemma [[§49 Elementary Spectral Theory#^lem-49-6|§49.6]](2)).
 
 ^ex-t37
+
+## Technique 38: A Subsequence of Every Subsequence
+
+> [!remark] Remark: Strategy
+> To show $y_n \to y$ when only subsequences can be extracted: show that every subsequence of $\{y_n\}$ has a further subsequence that converges to the same $y$. Then the whole sequence converges to $y$, for otherwise some subsequence would stay at distance at least $\eta > 0$ from $y$. Compactness supplies the convergent subsequences; a weaker notion of convergence, in which the whole sequence is already known to converge, identifies their limit.
+
+^rem-t38
+
+> [!example] Example T38: Applications (Lecture 24)
+> - A compact operator maps a weakly convergent sequence to a strongly convergent one (Proposition [[§51 Compact Operators#^prop-51-10|§51.10]]): the subsequences of $\{A x_n\}$ have strongly convergent subsequences, and their limits are $A x_0$ because $A x_n \rightharpoonup A x_0$ and weak limits are unique.
+
+^ex-t38
+
+## Technique 39: A Finite Net, Transferred by an Approximation
+
+> [!remark] Remark: Strategy
+> To show that a set $S$ is precompact, cover it by finitely many balls of radius $\varepsilon$, for every $\varepsilon > 0$. If $S$ is within $\frac{\varepsilon}{2}$ of a set that is known to be precompact, cover that set by balls of radius $\frac{\varepsilon}{2}$ and double the radii: the same centers work for $S$. For operators: approximate $A$ in the operator norm by operators that are known to be compact, for instance by operators of finite rank.
+
+^rem-t39
+
+> [!example] Example T39: Applications (Lecture 24)
+> - The compact operators are closed in $\mathcal{L}(X, Y)$ (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](3)).
+> - Limits of operators of finite rank are compact (Corollary [[§51 Compact Operators#^cor-51-7|§51.7]]); the diagonal operator with $d_j \to 0$ (Example [[§51 Compact Operators#^ex-51-3|§51.3]]).
+> - Precompact sets are bounded (Lemma [[§51 Compact Operators#^lem-51-2|§51.2]]): one net, with $\varepsilon = 1$.
+
+^ex-t39

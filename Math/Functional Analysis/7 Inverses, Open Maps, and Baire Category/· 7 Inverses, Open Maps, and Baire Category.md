@@ -30,7 +30,7 @@ The previous chapter studied bounded linear functionals in depth. This chapter r
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§40 The Baire Category Theorem#^lem-40-1|Lemma §40.1: Nowhere Dense via Balls]]: 26 later results
-- [[§40 The Baire Category Theorem#^lem-40-2|Lemma §40.2: Smaller Balls Also Work]]: 25 later results
-- [[Baire Category Theorem|Theorem §40.4: Baire Category Theorem]]: 24 later results
-- [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-1|Theorem §41.1: The Image of the Unit Ball Contains a Ball About 0]]: 23 later results
+- [[§40 The Baire Category Theorem#^lem-40-1|Lemma §40.1: Nowhere Dense via Balls]]: 27 later results
+- [[§40 The Baire Category Theorem#^lem-40-2|Lemma §40.2: Smaller Balls Also Work]]: 26 later results
+- [[Baire Category Theorem|Theorem §40.4: Baire Category Theorem]]: 25 later results
+- [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-1|Theorem §41.1: The Image of the Unit Ball Contains a Ball About 0]]: 24 later results

@@ -1,0 +1,22 @@
+%% Figure from MATH 556 notes, section 51 (Lecture 24). ADDED (not from lecture).
+\begin{tikzpicture}[>=stealth, scale=1.0]
+    \begin{scope}
+        \foreach \x/\y in {-0.9/0.35, -0.1/0.6, 0.75/0.4, -0.55/-0.4, 0.35/-0.35, 1.1/-0.3}
+            \draw[blue!55!black, fill=blue!8] (\x,\y) circle (0.62);
+        \draw[thick, fill=gray!25, fill opacity=0.6] plot[smooth cycle, tension=0.8] coordinates {(-1.25,0.25) (-0.6,0.85) (0.5,0.75) (1.45,0.1) (1.0,-0.65) (-0.2,-0.7) (-0.95,-0.5)};
+        \foreach \x/\y in {-0.9/0.35, -0.1/0.6, 0.75/0.4, -0.55/-0.4, 0.35/-0.35, 1.1/-0.3}
+            \fill[blue!55!black] (\x,\y) circle (1pt);
+        \node at (0.1,0.05) {$S$};
+        \node[font=\scriptsize] at (0.1,-1.45) {finitely many balls of radius $\varepsilon$ cover $S$};
+    \end{scope}
+    \begin{scope}[shift={(6.2,0)}]
+        \draw[thick, gray] (-2.1,-1.0) rectangle (2.1,1.0);
+        \foreach \x/\y/\n in {-1.5/0.4/1, -0.4/-0.5/2, 0.6/0.5/3, 1.6/-0.4/4}
+        {
+            \draw[red!65!black, dashed] (\x,\y) circle (0.45);
+            \fill[red!65!black] (\x,\y) circle (1.2pt) node[above, font=\scriptsize] {$y_{\n}$};
+        }
+        \node[red!65!black, font=\scriptsize] at (2.45,0.1) {$\cdots$};
+        \node[font=\scriptsize] at (0,-1.45) {$d(y_i, y_j) \ge \varepsilon_0$: no convergent subsequence};
+    \end{scope}
+\end{tikzpicture}

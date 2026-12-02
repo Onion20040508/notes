@@ -1,0 +1,501 @@
+---
+type: section
+subject: "[[Functional Analysis]]"
+chapter: 9
+section: 51
+tags: [functional-analysis, math556]
+---
+← [[§50 The Spectral Radius]] · ↑ [[· 9 Spectral Theory]] · [[§52 Bras, Kets, and the Riesz Map]] →
+
+*Stage: maps — Thread: compactness. A compact operator maps bounded sets to precompact sets: bounded sequences get convergent subsequences after the operator is applied. Operators of finite rank, their limits, and integral operators with continuous kernel are compact; a compact operator turns weak convergence into strong convergence.*
+
+*Lecture 24 (Tue Dec 1). Source: handwritten notes of the lecture from classmates; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax Ch. 21, §22.1 and §22.2. In the lecture the criteria for precompactness and the two reformulations of the definition of a compact operator are remarks; here they are propositions with proofs.*
+
+In an infinite-dimensional space a bounded sequence need not have a convergent subsequence (Theorem [[§20 Compactness and the Unit Ball#^thm-20-5|§20.5]]). Chapter [[· 8 Weak Convergence|Chapter 8]] recovered a convergent subsequence by weakening the notion of convergence. This section keeps convergence in the norm and restricts the operators instead: a compact operator is one that sends every bounded sequence to a sequence with a convergent subsequence. Such operators are the closest relatives of matrices among the operators on a Banach space.
+
+## Precompact Sets
+
+> [!definition] Definition §51.1: Precompact Set
+> Let $(X, d)$ be a complete metric space and $S \subset X$. The set $S$ is **precompact** if every sequence $\{x_n\}_{n=1}^\infty$ in $S$ has a subsequence $\{x_{n_k}\}_{k=1}^\infty$ which converges to a point in $X$.
+>
+> *Lax: Ch. 21, opening, criterion (a) (there ``precompact'' is defined by: the closure is compact)*
+
+^def-51-1
+
+> [!remark]- Connections
+> - Compact and sequentially compact sets: [[§20 Compactness and the Unit Ball#^def-20-1|Def. §20.1]], [[§20 Compactness and the Unit Ball#^def-20-4|Def. §20.4]]; they agree in metric spaces, [[§20 Compactness and the Unit Ball#^thm-20-1|Thm. §20.1]].
+> - In $\mathbb{R}^n$: closed and bounded sets are compact, [[Heine–Borel Theorem]]; bounded sequences have convergent subsequences, [[Bolzano–Weierstrass Theorem]].
+
+The limit is required to lie in $X$, not in $S$: this is the difference from a sequentially compact set (Definition [[§20 Compactness and the Unit Ball#^def-20-1|§20.1]]). Every subset of a precompact set is precompact.
+
+> [!theorem] Proposition §51.1: Criteria for Precompactness
+> Let $(X, d)$ be a complete metric space and $S \subset X$. The following are equivalent:
+>
+> 1. $S$ is precompact;
+> 2. the closure $\overline{S}$ is compact;
+> 3. for every $\varepsilon > 0$ there are finitely many balls $B(y_1, \varepsilon), \ldots, B(y_N, \varepsilon)$ such that $S \subset \bigcup_{i=1}^N B(y_i, \varepsilon)$.
+>
+> *Lax: Ch. 21, opening, criteria (a) and (b)*
+
+^prop-51-1
+
+> [!proof]+ Proof
+> If $S = \varnothing$ all three statements hold; let $S \neq \varnothing$.
+>
+> (1) $\Rightarrow$ (2). Let $\{x_n\}$ be a sequence in $\overline{S}$. For each $n$ choose $s_n \in S$ with $d(s_n, x_n) < \frac1n$. By (1) a subsequence $\{s_{n_k}\}$ converges to some $x \in X$. Then $d(x_{n_k}, x) \le d(x_{n_k}, s_{n_k}) + d(s_{n_k}, x) \to 0$, and $x \in \overline{S}$ because $\overline{S}$ is closed. So $\overline{S}$ is sequentially compact, hence compact (Theorem [[§20 Compactness and the Unit Ball#^thm-20-1|§20.1]]).
+>
+> (2) $\Rightarrow$ (1). A sequence in $S$ is a sequence in the compact set $\overline{S}$, which is sequentially compact (Theorem [[§20 Compactness and the Unit Ball#^thm-20-1|§20.1]]); so it has a subsequence converging to a point of $\overline{S} \subset X$.
+>
+> (1) $\Rightarrow$ (3). Suppose (3) fails: there is $\varepsilon_0 > 0$ such that no finite number of balls of radius $\varepsilon_0$ covers $S$. Take $y_1 \in S$. Then $B(y_1, \varepsilon_0) \not\supset S$, so take $y_2 \in S \setminus B(y_1, \varepsilon_0)$. Again $B(y_1, \varepsilon_0) \cup B(y_2, \varepsilon_0) \not\supset S$. Continuing, when $y_1, \ldots, y_n$ are chosen, $B(y_1, \varepsilon_0) \cup \cdots \cup B(y_n, \varepsilon_0) \not\supset S$, and we take
+>
+> $$
+> y_{n+1} \in S \setminus \bigcup_{i=1}^n B(y_i, \varepsilon_0) .
+> $$
+>
+> Then $d(y_i, y_j) \ge \varepsilon_0$ for all $i \neq j$. No subsequence of $\{y_n\}$ is a Cauchy sequence, so none converges, and $S$ is not precompact.
+>
+> (3) $\Rightarrow$ (1). Let $\{x_n\}$ be a sequence in $S$. Cover $S$ by finitely many balls of radius $1$; one of them contains $x_n$ for infinitely many $n$, which gives a subsequence $\{x^{(1)}_n\}$ lying in one ball of radius $1$. Cover $S$ by finitely many balls of radius $\frac12$; one of them contains infinitely many terms of $\{x^{(1)}_n\}$, which gives a subsequence $\{x^{(2)}_n\}$ of $\{x^{(1)}_n\}$ lying in one ball of radius $\frac12$. Continuing, for every $k$ there is a subsequence $\{x^{(k)}_n\}$ of $\{x^{(k-1)}_n\}$ lying in one ball of radius $\frac1k$. Let $z_k = x^{(k)}_k$ be the diagonal sequence; it is a subsequence of $\{x_n\}$, and for $j, m \ge k$ both $z_j$ and $z_m$ are terms of $\{x^{(k)}_n\}$, so $d(z_j, z_m) < \frac2k$. Thus $\{z_k\}$ is a Cauchy sequence, and it converges to a point of $X$ because $X$ is complete.
+
+^pf-51-1
+
+*Uses:* [[§20 Compactness and the Unit Ball#^thm-20-1|§20.1]]
+
+> [!remark]- Connections
+> - The diagonal subsequence: [[Functional Analysis Problem-Solving Techniques#^rem-t31|Technique 31]]; finite nets: [[Functional Analysis Problem-Solving Techniques#^rem-t39|Technique 39]].
+
+![[m556-51-1.svg]]
+
+Left: criterion (3), a finite cover by balls of radius $\varepsilon$, for every $\varepsilon > 0$. Right: if some $\varepsilon_0$ admits no finite cover, the construction in the proof gives points $y_1, y_2, \ldots$ of $S$ at mutual distance at least $\varepsilon_0$. (Not from lecture; figure added.)
+
+> [!theorem] Lemma §51.2: Precompact Sets are Bounded
+> Let $X$ be a Banach space and $S \subset X$ precompact. Then $S$ is bounded: there is $M < \infty$ with $\|x\| \le M$ for all $x \in S$.
+
+^lem-51-2
+
+> [!proof]+ Proof
+> Choose $\varepsilon = 1$ in Proposition [[§51 Compact Operators#^prop-51-1|§51.1]](3): there are finitely many balls such that
+>
+> $$
+> S \subset \bigcup_{i=1}^N B(y_i, 1) .
+> $$
+>
+> For $x \in S$ there is $y_i$ with $\|x - y_i\| < 1$, so
+>
+> $$
+> \|x\| \le \|x - y_i\| + \|y_i\| \le 1 + \|y_i\| \le 1 + \max_{1 \le i \le N} \|y_i\| .
+> $$
+>
+> Choose $M := 1 + \max_{1 \le i \le N} \|y_i\| < \infty$. Then $\|x\| \le M$ for all $x \in S$.
+
+^pf-51-2
+
+*Uses:* [[§51 Compact Operators#^prop-51-1|§51.1]]
+
+> [!theorem] Lemma §51.3: Bounded Sets in Finite Dimensions are Precompact
+> Let $Y$ be a Banach space, $F \subset Y$ a finite-dimensional linear subspace, and $S \subset F$ a bounded set. Then $S$ is precompact in $Y$.
+>
+> *Source: filled in*
+
+^lem-51-3
+
+> [!proof]+ Proof
+> If $F = \{0\}$ there is nothing to prove. Otherwise let $e_1, \ldots, e_d$ be a basis of $F$ and write $x = \sum_{i=1}^d a_i(x)\, e_i$ for $x \in F$. On the finite-dimensional space $F$ the norm of $Y$ is equivalent to $\|x\|_1 = \sum_{i=1}^d |a_i(x)|$ (Theorem [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]): there are $c, C > 0$ with $c\, \|x\|_1 \le \|x\| \le C\, \|x\|_1$ for $x \in F$. Let $\{x_n\}$ be a sequence in $S$, with $\|x_n\| \le R$ for all $n$. Then $|a_i(x_n)| \le \|x_n\|_1 \le \frac{R}{c}$ for every $i$ and $n$: the $d$ coordinate sequences are bounded sequences of numbers. Applying the [[Bolzano–Weierstrass Theorem|Bolzano–Weierstrass theorem]] $d$ times, each time to a subsequence of the previous one, gives a subsequence $\{x_{n_k}\}$ whose coordinates converge, $a_i(x_{n_k}) \to \alpha_i$ for $i = 1, \ldots, d$. With $x_0 = \sum_i \alpha_i e_i \in F \subset Y$,
+>
+> $$
+> \|x_{n_k} - x_0\| \le C\, \|x_{n_k} - x_0\|_1 = C \sum_{i=1}^d |a_i(x_{n_k}) - \alpha_i| \to 0 .
+> $$
+>
+> So every sequence in $S$ has a subsequence that converges to a point of $Y$.
+
+^pf-51-3
+
+*Uses:* [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]
+
+> [!example] Example §51.1: The Unit Ball: Precompact Only in Finite Dimensions
+> Let $X$ be a Banach space and $B(0,1) = \{ x \in X : \|x\| < 1 \}$.
+>
+> 1. If $\dim X < \infty$, then $B(0,1)$ is precompact, by Lemma [[§51 Compact Operators#^lem-51-3|§51.3]] with $F = X$.
+> 2. If $\dim X = \infty$, then $B(0,1)$ is bounded and not precompact. Indeed, the closed unit ball is not compact (Theorem [[§20 Compactness and the Unit Ball#^thm-20-5|§20.5]]); it is the closure of $B(0,1)$, so $B(0,1)$ is not precompact by Proposition [[§51 Compact Operators#^prop-51-1|§51.1]].
+>
+> So the converse of Lemma [[§51 Compact Operators#^lem-51-2|§51.2]] holds exactly in finite dimensions. In $\ell^2$ the unit vectors $e_n$ make this concrete: $\|e_n - e_m\| = \sqrt2$ for $n \neq m$, so $\{e_n\}$ is a bounded sequence without a convergent subsequence.
+>
+> *Source: not from lecture · filled in*
+
+^ex-51-1
+
+> [!remark]- Connections
+> - [[The Unit Ball of an Infinite-Dimensional Space Is Not Compact]]; in finite dimensions, [[All Norms on a Finite-Dimensional Space Are Equivalent]].
+
+## Compact Operators
+
+> [!definition] Definition §51.2: Compact Operator
+> Let $X, Y$ be Banach spaces and $A : X \to Y$ a linear operator. $A$ is a **compact operator** if for every bounded sequence $\{x_n\}_{n=1}^\infty \subset X$ there is a subsequence $\{x_{n_k}\}_{k=1}^\infty$ such that the sequence of images $\{A x_{n_k}\}_{k=1}^\infty$ converges in $Y$. We write $A \in \mathcal{C}(X, Y)$.
+>
+> *Lax: §21.1, Definition (there: the image of the unit ball is precompact)*
+
+^def-51-2
+
+> [!remark]- Connections
+> - The other way to recover convergent subsequences, by weakening convergence: [[§43 Weak and Weak-Star Convergence|§43]], [[Eberlein's Theorem]].
+> - In finite dimensions every linear map is compact ([[§51 Compact Operators#^prop-51-6|Prop. §51.6]]).
+
+> [!theorem] Proposition §51.4: Compactness through the Image of the Unit Ball
+> Let $X, Y$ be Banach spaces and $A : X \to Y$ a linear operator. The following are equivalent:
+>
+> 1. $A$ is compact;
+> 2. $A(B(0,1))$ is precompact in $Y$, where $B(0,1) = \{ x \in X : \|x\| < 1 \}$;
+> 3. for every bounded set $B \subset X$, $A(B)$ is precompact in $Y$.
+>
+> *Lax: §21.1, Definition*
+
+^prop-51-4
+
+> [!proof]+ Proof
+> (1) $\Rightarrow$ (3). Let $B \subset X$ be bounded and $\{y_n\}$ a sequence in $A(B)$, say $y_n = A x_n$ with $x_n \in B$. The sequence $\{x_n\}$ is bounded, so by (1) a subsequence $\{A x_{n_k}\} = \{y_{n_k}\}$ converges in $Y$. So $A(B)$ is precompact (Definition [[§51 Compact Operators#^def-51-1|§51.1]]).
+>
+> (3) $\Rightarrow$ (2). The ball $B(0,1)$ is a bounded set.
+>
+> (2) $\Rightarrow$ (1). Let $\{x_n\}$ be a bounded sequence in $X$, $\|x_n\| \le R$ with $R > 0$. Then $u_n = \frac{1}{2R}\, x_n \in B(0,1)$, so $\{A u_n\}$ is a sequence in the precompact set $A(B(0,1))$, and a subsequence $\{A u_{n_k}\}$ converges in $Y$, to $y$ say. By linearity $A x_{n_k} = 2R\, A u_{n_k} \to 2R\, y$.
+
+^pf-51-4
+
+*Uses:* [[§51 Compact Operators#^def-51-1|Def. §51.1]]
+
+> [!theorem] Proposition §51.5: Properties of Compact Operators
+> Assume $X, Y$ are Banach spaces over $\mathbb{F}$ ($\mathbb{F} = \mathbb{C}$ or $\mathbb{R}$).
+>
+> 1. If $A \in \mathcal{C}(X, Y)$, then $A \in \mathcal{L}(X, Y)$.
+> 2. If $A_1, A_2 \in \mathcal{C}(X, Y)$ and $c_1, c_2 \in \mathbb{F}$, then $c_1 A_1 + c_2 A_2 \in \mathcal{C}(X, Y)$.
+> 3. $\mathcal{C}(X, Y)$ is a closed subset of $\mathcal{L}(X, Y)$: if $A_n \in \mathcal{C}(X, Y)$, $A \in \mathcal{L}(X, Y)$ and $\lim_{n \to \infty} \|A_n - A\| = 0$, then $A \in \mathcal{C}(X, Y)$.
+> 4. Let $Z$ be a Banach space. If $A \in \mathcal{C}(X, Y)$ and $M \in \mathcal{L}(Y, Z)$, then $MA \in \mathcal{C}(X, Z)$. If $A \in \mathcal{C}(X, Y)$ and $T \in \mathcal{L}(Z, X)$, then $AT \in \mathcal{C}(Z, Y)$.
+>
+> *Lax: §21.1, Thm 1*
+
+^prop-51-5
+
+> [!proof]+ Proof
+> (1) Let $A \in \mathcal{C}(X, Y)$. The closed unit ball $\overline{B(0,1)}$ is a bounded set, so $A(\overline{B(0,1)})$ is precompact (Proposition [[§51 Compact Operators#^prop-51-4|§51.4]](3)), and a precompact set is bounded (Lemma [[§51 Compact Operators#^lem-51-2|§51.2]]). Recall $\|A\| = \sup_{\|x\| \le 1} \|Ax\|$. Hence
+>
+> $$
+> \|A\| = \sup_{\|x\| \le 1} \|Ax\| = \sup_{y \in A(\overline{B(0,1)})} \|y\| < \infty ,
+> $$
+>
+> that is, $A \in \mathcal{L}(X, Y)$.
+>
+> (2) Let $\{x_n\}$ be a bounded sequence in $X$. Since $A_1$ is compact, there is a subsequence $\{x_{n_k}\}$ with $A_1 x_{n_k} \to y_1$ in $Y$. The sequence $\{x_{n_k}\}$ is still bounded, and $A_2$ is compact, so there is a further subsequence $\{x_{n_{k_j}}\}$ with $A_2 x_{n_{k_j}} \to y_2$. Along this subsequence $A_1 x_{n_{k_j}} \to y_1$ as well, so $(c_1 A_1 + c_2 A_2) x_{n_{k_j}} \to c_1 y_1 + c_2 y_2$. The operator $c_1 A_1 + c_2 A_2$ is linear, so it is compact.
+>
+> (3) Let $A_n \in \mathcal{C}(X, Y)$ and $A \in \mathcal{L}(X, Y)$, and assume $\lim_{n \to \infty} \|A_n - A\|_{\mathcal{L}(X, Y)} = 0$. *What has to be shown:* $A \in \mathcal{C}(X, Y)$, that is, $A(B(0,1))$ is precompact (Proposition [[§51 Compact Operators#^prop-51-4|§51.4]](2)); by Proposition [[§51 Compact Operators#^prop-51-1|§51.1]](3) it suffices to show that for every $\varepsilon > 0$ there are finitely many balls with $A(B(0,1)) \subset \bigcup_{i=1}^N B(y_i, \varepsilon)$.
+>
+> Let $\varepsilon > 0$ be given. There is $A_k$ such that
+>
+> $$
+> \sup_{\|x\| \le 1} \|A_k x - A x\| = \|A_k - A\|_{\mathcal{L}(X, Y)} < \frac{\varepsilon}{2} .
+> $$
+>
+> Since $A_k$ is compact, $A_k(B(0,1))$ is precompact, so (for the given $\varepsilon$) there are $y_1, \ldots, y_N \in Y$ with
+>
+> $$
+> A_k(B(0,1)) \subset \bigcup_{i=1}^N B\bigl( y_i, \tfrac{\varepsilon}{2} \bigr) .
+> $$
+>
+> Now let $x \in B(0,1)$. Then $\|Ax - A_k x\| < \frac{\varepsilon}{2}$, and $A_k x$ lies in the cover, so there is $y_j$ with $\|A_k x - y_j\| < \frac{\varepsilon}{2}$. By the triangle inequality
+>
+> $$
+> \|Ax - y_j\| \le \|Ax - A_k x\| + \|A_k x - y_j\| < \varepsilon .
+> $$
+>
+> So for any $x \in B(0,1)$ we can choose some $y_j \in \{ y_1, \ldots, y_N \}$ with $\|Ax - y_j\| < \varepsilon$, that is,
+>
+> $$
+> A(B(0,1)) \subset \bigcup_{i=1}^N B(y_i, \varepsilon) .
+> $$
+>
+> (4) *$MA$.* Let $\{x_n\}$ be a bounded sequence in $X$. There is a subsequence with $A x_{n_k} \to y$ in $Y$, and $M$ is continuous, so $MA x_{n_k} \to My$ in $Z$. *$AT$.* Let $\{z_n\}$ be a bounded sequence in $Z$, $\|z_n\| \le R$. Then $\|T z_n\| \le \|T\|\, R$, so $\{T z_n\}$ is a bounded sequence in $X$, and since $A$ is compact there is a subsequence with $A(T z_{n_k})$ convergent in $Y$. Both $MA$ and $AT$ are linear.
+
+^pf-51-5
+
+*Uses:* [[§51 Compact Operators#^prop-51-4|§51.4]], [[§51 Compact Operators#^lem-51-2|§51.2]], [[§51 Compact Operators#^prop-51-1|§51.1]]
+
+> [!remark]- Connections
+> - Operator norm and products: [[§30 Boundedness and Continuity#^prop-30-1|Prop. §30.1]], [[§46 The Transpose#^prop-46-9|Prop. §46.9]](1).
+> - Consequence for the spectrum: a compact operator on an infinite-dimensional space is not invertible, so $0 \in \sigma(A)$ ([[§48 The Resolvent and the Spectrum#^def-48-3|Def. §48.3]]).
+
+> [!remark] Remark: A Closed Ideal
+> By (1)–(3), $\mathcal{C}(X, Y)$ is a closed linear subspace of the Banach space $\mathcal{L}(X, Y)$, hence itself a Banach space in the operator norm. For $Y = X$, part (4) says that the product of a compact operator with any bounded operator, on either side, is compact: in the language of algebra the compact operators form a closed two-sided ideal of $\mathcal{L}(X, X)$, as Lax remarks after his Theorem 1. In particular a compact operator on an infinite-dimensional space is never invertible: if $A$ were compact with $A^{-1} \in \mathcal{L}(X, X)$, then $I = A^{-1} A$ would be compact, which Example [[§51 Compact Operators#^ex-51-2|§51.2]] excludes.
+
+^rem-51-1
+
+## Operators of Finite Rank
+
+> [!definition] Definition §51.3: Operator of Finite Rank
+> Let $X, Y$ be Banach spaces and $A \in \mathcal{L}(X, Y)$. If $\dim R(A) < \infty$, then $A$ is said to be of **finite rank**. We write $A \in \mathcal{F}(X, Y)$.
+>
+> *Lax: §21.1, Exercise 2 (there such a map is called degenerate)*
+
+^def-51-3
+
+> [!remark]- Connections
+> - In finite dimensions: range and rank of a linear map, [[§8 Null Spaces and Ranges#^ladr-3-16|LADR 3.16]].
+
+> [!theorem] Proposition §51.6: Operators of Finite Rank are Compact
+> Let $X, Y$ be Banach spaces and $A \in \mathcal{L}(X, Y)$. If $\dim R(A) < \infty$, then $A \in \mathcal{C}(X, Y)$.
+>
+> *Lax: §21.1, Exercise 2*
+
+^prop-51-6
+
+> [!proof]+ Proof
+> Assume $\dim R(A) = d < \infty$. For $\|x\| < 1$, $\|Ax\| \le \|A\|$, so $A(B(0,1))$ is a bounded set in the finite-dimensional space $R(A)$. A bounded set in a finite-dimensional subspace is precompact in $Y$ (Lemma [[§51 Compact Operators#^lem-51-3|§51.3]]). So $A(B(0,1))$ is precompact in $Y$, and $A$ is compact by Proposition [[§51 Compact Operators#^prop-51-4|§51.4]](2).
+
+^pf-51-6
+
+*Uses:* [[§51 Compact Operators#^lem-51-3|§51.3]], [[§51 Compact Operators#^prop-51-4|§51.4]]
+
+The margin of the notes asks whether $A(B(0,1))$ is precompact because its closure is closed and bounded. It is: in a finite-dimensional normed space a closed and bounded set is compact (as for the closed unit ball in Example [[§20 Compactness and the Unit Ball#^ex-20-1|§20.1]]), and a set with compact closure is precompact (Proposition [[§51 Compact Operators#^prop-51-1|§51.1]](2)). Lemma [[§51 Compact Operators#^lem-51-3|§51.3]] is the same statement in terms of sequences. In an infinite-dimensional space “closed and bounded” does not give compactness (Example [[§51 Compact Operators#^ex-51-1|§51.1]]).
+
+> [!theorem] Corollary §51.7: Limits of Operators of Finite Rank are Compact
+> Let $X, Y$ be Banach spaces, $A \in \mathcal{L}(X, Y)$, and $A_n \in \mathcal{F}(X, Y)$ with $\|A_n - A\| \to 0$. Then $A \in \mathcal{C}(X, Y)$.
+>
+> *Source: not from lecture · filled in*
+
+^cor-51-7
+
+> [!proof]+ Proof
+> Each $A_n$ is compact (Proposition [[§51 Compact Operators#^prop-51-6|§51.6]]), and a limit in the operator norm of compact operators is compact (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](3)).
+
+^pf-51-7
+
+*Uses:* [[§51 Compact Operators#^prop-51-6|§51.6]], [[§51 Compact Operators#^prop-51-5|§51.5]]
+
+> [!example] Example §51.2: The Identity is Compact Only in Finite Dimensions
+> Let $X$ be a Banach space and $I : X \to X$ the identity. Then $I(B(0,1)) = B(0,1)$, so by Proposition [[§51 Compact Operators#^prop-51-4|§51.4]](2) $I$ is compact if and only if the unit ball is precompact, that is, if and only if $\dim X < \infty$ (Example [[§51 Compact Operators#^ex-51-1|§51.1]]). So on an infinite-dimensional space there are bounded operators that are not compact, and $\mathcal{C}(X, X) \neq \mathcal{L}(X, X)$.
+>
+> *Source: not from lecture · filled in*
+
+^ex-51-2
+
+> [!example] Example §51.3: A Diagonal Operator on $\ell^2$
+> Let $d = (d_1, d_2, \ldots)$ be a bounded sequence of numbers and $D : \ell^2 \to \ell^2$, $D(a_1, a_2, \ldots) = (d_1 a_1, d_2 a_2, \ldots)$. Then $D \in \mathcal{L}(\ell^2, \ell^2)$ with $\|D\| = \sup_j |d_j|$ (the bound $\|Da\| \le \sup_j |d_j|\, \|a\|$ is clear, and $\|D e_j\| = |d_j|$), and:
+>
+> 1. If $d_j \to 0$, then $D$ is compact. Let $D_N a = (d_1 a_1, \ldots, d_N a_N, 0, 0, \ldots)$. The range of $D_N$ lies in the span of $e_1, \ldots, e_N$, so $D_N$ is of finite rank, and
+>
+> $$
+> \|(D - D_N) a\|^2 = \sum_{j > N} |d_j|^2 |a_j|^2 \le \Bigl( \sup_{j > N} |d_j| \Bigr)^2 \|a\|^2 , \qquad \text{so} \qquad \|D - D_N\| \le \sup_{j > N} |d_j| \to 0 .
+> $$
+>
+> By Corollary [[§51 Compact Operators#^cor-51-7|§51.7]], $D$ is compact.
+> 2. If $d_j \not\to 0$, then $D$ is not compact. There are $\delta > 0$ and indices $j_1 < j_2 < \cdots$ with $|d_{j_k}| \ge \delta$. The sequence $\{e_{j_k}\}$ is bounded, and $\|D e_{j_k} - D e_{j_m}\|^2 = |d_{j_k}|^2 + |d_{j_m}|^2 \ge 2\delta^2$ for $k \neq m$, so $\{D e_{j_k}\}$ has no convergent subsequence.
+>
+> For $d_j = \frac1j$ the image of the unit ball is squeezed more and more in the directions $e_j$ with large $j$; this is how a compact operator makes room for a finite cover by small balls.
+>
+> *Source: not from lecture · filled in*
+
+^ex-51-3
+
+![[m556-51-2.svg]]
+
+A compact operator flattens the unit ball. For the diagonal operator of Example [[§51 Compact Operators#^ex-51-3|§51.3]] the image is thin in all but finitely many directions, so finitely many small balls cover it; the unit ball itself, round in infinitely many directions, has no such cover. (Not from lecture; figure added.)
+
+## An Integral Operator with Continuous Kernel
+
+> [!definition] Definition §51.4: Equicontinuous Sequence
+> Let $\Omega \subset \mathbb{R}^n$ and let $\{g_n\}$ be a sequence of functions on $\Omega$. The sequence is **equicontinuous** if for every $\varepsilon > 0$ there is $\delta > 0$, independent of $n$, such that for all $x, y \in \Omega$ and all $n$,
+>
+> $$
+> |x - y| < \delta \quad \Longrightarrow \quad |g_n(x) - g_n(y)| < \varepsilon .
+> $$
+>
+> *Lax: §22.1, Definition (for a collection of functions on a Hausdorff space, point by point)*
+
+^def-51-4
+
+A single continuous function on a compact set satisfies this condition with a $\delta$ of its own. For an equicontinuous sequence one $\delta$ serves all the functions: they are continuous in an equal way.
+
+> [!theorem] Theorem §51.8: Arzelà–Ascoli Theorem
+> Let $\Omega$ be a compact subset of $\mathbb{R}^n$ and assume $\{g_n\}$ is a sequence in $C(\Omega)$ such that
+>
+> 1. (uniformly bounded) $\sup_n \|g_n\|_{C(\Omega)} < \infty$, where $\|g\|_{C(\Omega)} = \max_{x \in \Omega} |g(x)|$;
+> 2. (equicontinuous) $\{g_n\}$ is equicontinuous (Definition [[§51 Compact Operators#^def-51-4|§51.4]]).
+>
+> Then there is a subsequence $\{g_{n_k}\}_{k=1}^\infty$ that converges in $C(\Omega)$.
+>
+> *Lax: §22.1, Thm 1 (for a compact Hausdorff space; no proof there either)*
+
+^thm-51-8
+
+> [!remark]- Connections
+> - The proof uses the same diagonal process as [[Helly's Theorem]] ([[Functional Analysis Problem-Solving Techniques#^rem-t31|Technique 31]]).
+> - Uniform continuity on compact sets: [[§19 Uniform Continuity]] (Single Variable Analysis).
+
+> [!proof]+ Proof (not given in this course)
+> The theorem was quoted in the lecture. A proof takes a countable dense subset of $\Omega$, extracts by a diagonal process a subsequence that converges at each of its points, and uses equicontinuity to show that this subsequence is uniformly Cauchy; see a text on real analysis.
+
+^pf-51-8
+
+In the language of this section the theorem says: a uniformly bounded, equicontinuous set of functions is precompact in $C(\Omega)$.
+
+![[m556-51-3.svg]]
+
+Uniform boundedness alone is not enough. The functions $\sin(mx)$ on $[0, 2\pi]$ are bounded by $1$, but they oscillate faster and faster, no $\delta$ serves all of them, and no subsequence converges in $C[0, 2\pi]$: a uniform limit $g$ would also be the limit in $L^2$, hence equal to the weak limit $0$ (Example [[§43 Weak and Weak-Star Convergence#^ex-43-2|§43.2]]), while $\max |\sin(mx)| = 1$ for every $m$. (Not from lecture; figure added.)
+
+> [!example] Example §51.4: An Integral Operator with Continuous Kernel is Compact
+> Let $\Omega \subset \mathbb{R}^n$ be a compact subset and $K \in C(\Omega \times \Omega)$. Define
+>
+> $$
+> A f(x) = \int_\Omega K(x, y)\, f(y)\, dy \qquad \text{for all } f \in C(\Omega) .
+> $$
+>
+> Then $A \in \mathcal{C}\bigl( C(\Omega), C(\Omega) \bigr)$.
+>
+> *Lax: §22.2, Thms 3 and 3$'$*
+
+^ex-51-4
+
+> [!proof]+ Proof
+> Write $\|K\| = \max_{\Omega \times \Omega} |K|$, which exists because $K$ is continuous on the compact set $\Omega \times \Omega$, and $|\Omega| = \int_\Omega dy$ for the volume of $\Omega$, which is finite because $\Omega$ is bounded. Since $K$ is continuous on the compact set $\Omega \times \Omega \subset \mathbb{R}^n \times \mathbb{R}^n$, it is [[§19 Uniform Continuity|uniformly continuous]]: for every $\varepsilon > 0$ there is $\delta > 0$ such that
+>
+> $$
+> |x_1 - x_2| < \delta \quad \Longrightarrow \quad |K(x_1, y) - K(x_2, y)| < \varepsilon \qquad \text{for all } y \in \Omega . \tag{$\ast$}
+> $$
+>
+> *$A$ maps $C(\Omega)$ to $C(\Omega)$ and is linear.* For $f \in C(\Omega)$ and $|x_1 - x_2| < \delta$, by $(\ast)$,
+>
+> $$
+> |A f(x_1) - A f(x_2)| = \Bigl| \int_\Omega \bigl( K(x_1, y) - K(x_2, y) \bigr) f(y)\, dy \Bigr| \le \varepsilon\, |\Omega|\, \|f\|_{C(\Omega)} ,
+> $$
+>
+> so $Af$ is continuous. Linearity of $A$ is linearity of the integral.
+>
+> Let $\{f_n\}_{n=1}^\infty$ be a bounded sequence in $C(\Omega)$, that is,
+>
+> $$
+> M = \sup_n \|f_n\|_{C(\Omega)} = \sup_n \max_{x \in \Omega} |f_n(x)| < \infty .
+> $$
+>
+> *What has to be shown:* $\{A f_n\}$ has a convergent subsequence in $C(\Omega)$. By the Arzelà–Ascoli theorem (Theorem [[§51 Compact Operators#^thm-51-8|§51.8]]) it suffices to show that $\{A f_n\}$ is uniformly bounded and equicontinuous.
+>
+> **Uniformly bounded.** Since $\max_{x \in \Omega} |f_n(x)| \le M$ for all $n$,
+>
+> $$
+> |A f_n(x)| \le \int_\Omega |K(x, y)|\, |f_n(y)|\, dy \le M \int_\Omega |K(x, y)|\, dy \le M\, \|K\|\, |\Omega| .
+> $$
+>
+> (The last step: $|K(x, y)| \le \|K\|$ for all $x, y$, and the integral of the constant $\|K\|$ over $\Omega$ is $\|K\|\, |\Omega|$.) Hence
+>
+> $$
+> \max_{x \in \Omega} |A f_n(x)| \le M\, \|K\|_{C(\Omega \times \Omega)}\, |\Omega| < \infty \qquad \text{for all } n .
+> $$
+>
+> **Equicontinuous.** For $x_1, x_2 \in \Omega$,
+>
+> $$
+> |A f_n(x_1) - A f_n(x_2)| = \Bigl| \int_\Omega \bigl( K(x_1, y) - K(x_2, y) \bigr) f_n(y)\, dy \Bigr| \le M \int_\Omega |K(x_1, y) - K(x_2, y)|\, dy .
+> $$
+>
+> Let $\varepsilon > 0$ and take $\delta > 0$ as in $(\ast)$. Then
+>
+> $$
+> |A f_n(x_1) - A f_n(x_2)| \le M\, \varepsilon\, |\Omega| \qquad \text{provided } |x_1 - x_2| < \delta ,
+> $$
+>
+> for every $n$, with $\delta$ independent of $n$. Since $\varepsilon > 0$ is arbitrary, $\{A f_n\}$ is equicontinuous.
+>
+> **Conclusion.** $\{A f_n\}$ is equicontinuous and uniformly bounded in $C(\Omega)$, so by the Arzelà–Ascoli theorem there is a subsequence $\{A f_{n_k}\}$ which converges in $C(\Omega)$. By Definition [[§51 Compact Operators#^def-51-2|§51.2]], $A$ is compact.
+
+^pf-ex-51-4
+
+*Uses:* [[§51 Compact Operators#^thm-51-8|§51.8]], [[§51 Compact Operators#^def-51-2|Def. §51.2]]
+
+> [!remark]- Connections
+> - The same kind of operator on $L^2$, with square integrable kernel: [[Hilbert–Schmidt Operators Are Bounded]], [[§46 The Transpose#^def-46-2|Def. §46.2]].
+> - $C(\Omega)$ with the maximum norm: [[Continuous Functions with the Sup Norm Form a Banach Space]].
+
+> [!remark] Remark: Why Integral Operators are Compact
+> The proof uses nothing of $f_n$ except the bound $M$: the continuity of $A f_n$ comes entirely from the kernel. An integral operator with continuous kernel replaces a function by a weighted average, and averaging smooths; a bounded set of functions, however wildly oscillating, is mapped to functions that all vary at the same slow rate. The operators of this kind on $L^2$, with square integrable kernel, are the Hilbert–Schmidt operators (Definition [[§46 The Transpose#^def-46-2|§46.2]]); they are compact as well (Lax §22.2, Thm 4), which was not covered in the lecture. In contrast, multiplication by $t$ on $L^2[0,1]$ (Example [[§48 The Resolvent and the Spectrum#^ex-48-4|§48.4]]) does no averaging, and it is not compact: for an orthonormal sequence $\{f_n\}$ of functions that vanish on $[0, \frac12]$, $\|M f_n - M f_m\| \ge \frac12 \|f_n - f_m\| = \frac{\sqrt2}{2}$ for $n \neq m$, so $\{M f_n\}$ has no convergent subsequence.
+
+^rem-51-2
+
+## Compact Operators and Weak Convergence
+
+> [!theorem] Lemma §51.9: Bounded Operators Preserve Weak Convergence
+> Let $X, Y$ be normed linear spaces, $A \in \mathcal{L}(X, Y)$, and $x_n \rightharpoonup x_0$ in $X$. Then $A x_n \rightharpoonup A x_0$ in $Y$.
+
+^lem-51-9
+
+> [!proof]+ Proof
+> Let $\ell \in Y'$. *What has to be shown:* $\ell(A x_n) \to \ell(A x_0)$ in $\mathbb{F}$. With the transpose $A' \in \mathcal{L}(Y', X')$ (Definition [[§46 The Transpose#^def-46-1|§46.1]]),
+>
+> $$
+> \ell(Ax) = \langle Ax, \ell \rangle = \langle x, A'\ell \rangle = (A'\ell)(x) \qquad \text{for all } x \in X ,
+> $$
+>
+> and $\ell \in Y'$, $A' \in \mathcal{L}(Y', X')$ give $A'\ell \in X'$. Since $x_n \rightharpoonup x_0$, applying the functional $A'\ell \in X'$,
+>
+> $$
+> (A'\ell)(x_n) \to (A'\ell)(x_0) \quad \text{in } \mathbb{F} , \qquad \text{that is,} \qquad \ell(A x_n) \to \ell(A x_0) .
+> $$
+
+^pf-51-9
+
+*Uses:* [[§46 The Transpose#^def-46-1|Def. §46.1]]
+
+> [!theorem] Proposition §51.10: Compact Operators Turn Weak Convergence into Strong Convergence
+> Let $X, Y$ be Banach spaces and $A \in \mathcal{C}(X, Y)$. Assume $\{x_n\}_{n=1}^\infty \subset X$ and $x_n \rightharpoonup x_0$. Then $A x_n \to A x_0$ in $Y$.
+>
+> *Lax: §21.2, Thm 9 (its proof is Exercise 10(i))*
+
+^prop-51-10
+
+> [!proof]+ Proof
+> **Step 1: $A x_n \rightharpoonup A x_0$ in $Y$.** A compact operator is bounded (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](1)), so this is Lemma [[§51 Compact Operators#^lem-51-9|§51.9]].
+>
+> **Step 2: strong convergence.** Since $x_n \rightharpoonup x_0$, $\{x_n\}$ is a bounded sequence in $X$ (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]). Hence $\{A x_n\}_{n=1}^\infty$ is precompact in $Y$ (Proposition [[§51 Compact Operators#^prop-51-4|§51.4]](3)), and so is every subsequence of it. So every subsequence of $\{A x_n\}$ has a subsequence that converges in $Y$, to $y$ say. Strong convergence implies weak convergence (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1)), so that subsequence converges weakly to $y$; by Step 1 it also converges weakly to $A x_0$; and weak limits are unique (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](2)). So $y = A x_0$: strong and weak limits are the same. Thus every subsequence of $\{A x_n\}$ has a subsequence that converges to $A x_0$.
+>
+> It follows that $A x_n \to A x_0$ as $n \to \infty$ in $Y$. Otherwise there would be $\eta > 0$ and a subsequence with $\|A x_{n_k} - A x_0\| \ge \eta$ for all $k$; this subsequence would have no subsequence converging to $A x_0$.
+
+^pf-51-10
+
+*Uses:* [[§51 Compact Operators#^prop-51-5|§51.5]], [[§51 Compact Operators#^lem-51-9|§51.9]], [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]], [[§51 Compact Operators#^prop-51-4|§51.4]], [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]]
+
+> [!remark]- Connections
+> - Weakly convergent sequences are bounded: [[§43 Weak and Weak-Star Convergence#^thm-43-6|Thm. §43.6]]; weak limits are unique: [[§43 Weak and Weak-Star Convergence#^prop-43-1|Prop. §43.1]].
+> - Method: [[Functional Analysis Problem-Solving Techniques#^rem-t38|Technique 38]] (a subsequence of every subsequence).
+
+> [!theorem] Proposition §51.11: The Converse in a Reflexive Space
+> Let $X$ be a reflexive Banach space, $Y$ a Banach space, and $A : X \to Y$ a linear operator such that $A x_n \to A x_0$ in $Y$ whenever $x_n \rightharpoonup x_0$ in $X$. Then $A$ is compact.
+>
+> *Source: not from lecture · filled in*
+>
+> *Lax: §21.2, Exercise 10(ii) (the question of the converse)*
+
+^prop-51-11
+
+> [!proof]+ Proof
+> Let $\{x_n\}$ be a bounded sequence in $X$. Since $X$ is reflexive, a subsequence converges weakly, $x_{n_k} \rightharpoonup x_0$ for some $x_0 \in X$ (Theorem [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]]). By assumption $A x_{n_k} \to A x_0$ in $Y$. So $A$ is compact (Definition [[§51 Compact Operators#^def-51-2|§51.2]]).
+
+^pf-51-11
+
+*Uses:* [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]], [[§51 Compact Operators#^def-51-2|Def. §51.2]]
+
+> [!remark]- Connections
+> - [[Eberlein's Theorem]]: bounded sequences in a reflexive space have weakly convergent subsequences.
+
+> [!example] Example §51.5: Weak to Strong: The Unit Vectors of $\ell^2$
+> In $\ell^2$ the unit vectors satisfy $e_n \rightharpoonup 0$ and $\|e_n\| = 1$ (Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]]).
+>
+> 1. For the diagonal operator $D$ with $d_j \to 0$ (Example [[§51 Compact Operators#^ex-51-3|§51.3]]), $D e_n = d_n e_n$ and $\|D e_n\| = |d_n| \to 0$: the compact operator $D$ maps the weakly convergent sequence $\{e_n\}$ to a strongly convergent one, as Proposition [[§51 Compact Operators#^prop-51-10|§51.10]] says.
+> 2. For the identity, $I e_n = e_n$ does not converge strongly. By Proposition [[§51 Compact Operators#^prop-51-10|§51.10]] this shows once more that the identity of $\ell^2$ is not compact (Example [[§51 Compact Operators#^ex-51-2|§51.2]]).
+> 3. For the right shift $S$ (Example [[§45 Convergence of Operators#^ex-45-2|§45.2]]), $S e_n = e_{n+1}$ does not converge strongly either, so $S$ is not compact; the same holds for the left shift, since $T e_{n+1} = e_n$.
+>
+> *Source: not from lecture · filled in*
+
+^ex-51-5
+
+![[m556-51-a1.gif|460]]
+
+*(Not from lecture; animation added, vault only.)* Parts (1) and (2) of the example for $d_j = \frac1j$ and $n = 1, \ldots, 18$. Top: $e_n$ (blue), a unit bar that moves out to the $n$-th place; its norm stays $1$, so it converges only weakly. Bottom: $D e_n = \frac1n e_n$ (red), the same bar scaled by $d_n$. Right: $\|e_n\| = 1$ and $\|D e_n\| = \frac1n \to 0$: the compact operator turns the weakly convergent sequence into one that converges in norm.
+
+> [!remark] Remark: A Test for Compactness
+> Proposition [[§51 Compact Operators#^prop-51-10|§51.10]] is the usual way to show that an operator is *not* compact: exhibit a weakly convergent sequence whose images do not converge in norm. On a reflexive space, in particular on a Hilbert space, the two properties are equivalent (Proposition [[§51 Compact Operators#^prop-51-11|§51.11]]). An operator that maps weakly convergent sequences to strongly convergent ones is called completely continuous; this was the older name for compact operators, which Lax records in the note at the end of his Chapter 21. Without reflexivity the converse can fail; the standard example is the identity of $\ell^1$, by a theorem of Schur that is not part of these notes.
+
+^rem-51-3

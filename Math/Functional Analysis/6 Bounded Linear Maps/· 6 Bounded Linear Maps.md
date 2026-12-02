@@ -42,7 +42,7 @@ Linear functionals take values in the scalars. The next objects are linear maps 
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[Hahn–Banach Theorem for Normed Spaces|Theorem §36.1: Hahn–Banach for Normed Spaces]]: 42 later results
-- [[§30 Boundedness and Continuity#^prop-30-1|Proposition §30.1: The Operator Norm]]: 41 later results
-- [[The Norm as a Maximum over the Dual|Theorem §36.2: The Norm as a Maximum over the Dual]]: 38 later results
-- [[Bounded Linear Maps Are Continuous|Proposition §30.2: Continuous if and only if Bounded]]: 25 later results
+- [[Hahn–Banach Theorem for Normed Spaces|Theorem §36.1: Hahn–Banach for Normed Spaces]]: 44 later results
+- [[§30 Boundedness and Continuity#^prop-30-1|Proposition §30.1: The Operator Norm]]: 43 later results
+- [[The Norm as a Maximum over the Dual|Theorem §36.2: The Norm as a Maximum over the Dual]]: 40 later results
+- [[Bounded Linear Maps Are Continuous|Proposition §30.2: Continuous if and only if Bounded]]: 26 later results

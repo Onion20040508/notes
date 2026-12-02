@@ -35,7 +35,7 @@ A norm measures length. An inner product measures length *and* angle, and in par
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|Theorem §23.1: Cauchy–Schwarz]]: 70 later results
-- [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-2|Theorem §23.2: The Inner Product Induces a Norm]]: 60 later results
-- [[§24 The Parallelogram Law and Jordan–von Neumann#^prop-24-1|Proposition §24.1: Parallelogram Law and Polarization]]: 58 later results
-- [[§25 Projection and Orthogonal Decomposition#^lem-25-1|Lemma §25.1: The Inner Product is Continuous]]: 58 later results
+- [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|Theorem §23.1: Cauchy–Schwarz]]: 71 later results
+- [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-2|Theorem §23.2: The Inner Product Induces a Norm]]: 61 later results
+- [[§24 The Parallelogram Law and Jordan–von Neumann#^prop-24-1|Proposition §24.1: Parallelogram Law and Polarization]]: 59 later results
+- [[§25 Projection and Orthogonal Decomposition#^lem-25-1|Lemma §25.1: The Inner Product is Continuous]]: 59 later results

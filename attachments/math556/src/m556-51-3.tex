@@ -1,0 +1,18 @@
+%% Figure from MATH 556 notes, section 51 (Lecture 24). ADDED (not from lecture).
+\begin{tikzpicture}[>=stealth]
+    \begin{scope}[xscale=0.72, yscale=0.9]
+        \draw[->] (0,-1.3) -- (0,1.5);
+        \draw[->] (0,0) -- (6.6,0) node[right, font=\scriptsize] {$x$};
+        \foreach \a/\p in {0.9/0.0, 0.75/0.9, 0.6/1.9, 0.85/2.8}
+            \draw[thick, blue!65!black, domain=0:6.283, samples=60, smooth] plot (\x, {\a*sin((\x+\p) r)});
+        \node[font=\scriptsize, align=center] at (3.2,-1.75) {equicontinuous:\\slopes bounded by one constant};
+    \end{scope}
+    \begin{scope}[shift={(6.4,0)}, xscale=0.72, yscale=0.9]
+        \draw[->] (0,-1.3) -- (0,1.5);
+        \draw[->] (0,0) -- (6.6,0) node[right, font=\scriptsize] {$x$};
+        \draw[thick, red!35!white, domain=0:6.283, samples=60, smooth] plot (\x, {sin(\x r)});
+        \draw[thick, red!60!white, domain=0:6.283, samples=120, smooth] plot (\x, {sin(3*\x r)});
+        \draw[thick, red!75!black, domain=0:6.283, samples=300, smooth] plot (\x, {sin(9*\x r)});
+        \node[font=\scriptsize, align=center] at (3.2,-1.75) {$\sin(mx)$, $m = 1, 3, 9$: uniformly bounded,\\not equicontinuous};
+    \end{scope}
+\end{tikzpicture}

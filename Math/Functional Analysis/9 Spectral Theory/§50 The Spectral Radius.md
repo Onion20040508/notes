@@ -5,7 +5,7 @@ chapter: 9
 section: 50
 tags: [functional-analysis, math556]
 ---
-← [[§49 Elementary Spectral Theory]] · ↑ [[· 9 Spectral Theory]] · [[§51 Bras, Kets, and the Riesz Map]] →
+← [[§49 Elementary Spectral Theory]] · ↑ [[· 9 Spectral Theory]] · [[§51 Compact Operators]] →
 
 *Stage: maps — Thread: invertibility. The largest $|\lambda|$ in the spectrum is $\lim \|M^n\|^{1/n}$: one inequality from $\lambda^n \in \sigma(M^n)$, the other from a contour integral for $M^n$. The left shift on $\ell^2$: every point of the open unit disk is an eigenvalue, the unit circle is continuous spectrum.*
 
