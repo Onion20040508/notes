@@ -7,7 +7,7 @@ section: C8a.17
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
 ---
-← [[§C8a.16 The Ward Identity and the Sum over Photon Polarizations|§C8a.16]] · ↑ [[· C8a Quantum Electrodynamics]] · [[§C8a.20★ Derivative Couplings and Scalar QED|§C8a.20★]] →
+← [[§C8a.16 The Ward Identity and the Sum over Photon Polarizations|§C8a.16]] · ↑ [[· C8a Quantum Electrodynamics]] · [[§C8a.18 Bhabha Scattering꞉ the Two Diagrams and Their Relative Sign|§C8a.18]] →
 
 *Sources: PHY 513 Lecture 22 (Larsen, 23 Nov 2026, "Compton Scattering"), slides 20–27 (Part C), and transcript · the user's PHY 513 notes, Lecture 22 update, §22.3 "Physics of Compton scattering" (subsections "The lab frame: the photon as a particle" with Principle "The Compton formula", "The Klein–Nishina formula" with Derivations "Two-body phase space in the lab frame (filled in)", "The Klein–Nishina formula (filled in)" and Principle "Klein–Nishina and Thomson", "High energy in the center of mass" with paragraphs "The physical origin", "Asked in the lecture: what about the mass?" and Principle "High-energy total cross section"), §22.4 "Summary" (Principle "Compton scattering"), Caution "Slips in the slides", paragraph "Correspondence with Yu" · Peskin & Schroeder, An Introduction to Quantum Field Theory, §5.5, pp. 162–164, eqs. (5.88)–(5.96) (page images checked) · Yu Zhao-Huan, 量子场论讲义, §8.6, eqs. (8.319)–(8.320); §8.6.2, eqs. (8.384)–(8.401), Figures 8.13–8.14; §8.6.3, eqs. (8.402)–(8.411) (page images and text of the current build checked).*
 

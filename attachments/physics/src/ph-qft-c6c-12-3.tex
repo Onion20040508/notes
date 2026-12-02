@@ -1,0 +1,74 @@
+% ADDED figure (2026-12-02): matching: the exchange of a heavy C between two cubic vertices becomes a contact vertex for M^2 >> |q^2|; the three quartic vertices of the effective theory and the number of channels each replaces; not in the sources; source qft-C/tools/hw12/figs/
+\tikzset{
+  fl/.style={line width=0.9pt, figB},
+  fC/.style={line width=0.9pt, figR, densely dashed},
+  cv/.style={circle, fill=figO, draw=figO, inner sep=0pt, minimum size=5pt},
+  qv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5.5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.2pt},
+  fdS/.style={font=\small},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+}
+\providecommand{\mom}{}
+\renewcommand{\mom}[5][0.2cm]{\draw[fdmom] ($($(#2)!0.25!(#3)$)!#1!#5:(#3)$) -- ($($(#2)!0.6!(#3)$)!#1!#5:(#3)$); \node[fdlab] at ($($(#2)!0.42!(#3)$)!0.46cm!#5:(#3)$) {$#4$};}
+\providecommand{\dS}{}\providecommand{\dT}{}\providecommand{\dU}{}
+\renewcommand{\dS}[4]{%
+  \coordinate (a) at (-1.8,1.05); \coordinate (b) at (-1.8,-1.05); \coordinate (c) at (1.8,1.05); \coordinate (d) at (1.8,-1.05);
+  \coordinate (z1) at (-0.65,0); \coordinate (z2) at (0.65,0);
+  \draw[fl] (a)--(z1); \draw[fl] (b)--(z1); \draw[fl] (z2)--(c); \draw[fl] (z2)--(d); \draw[fC] (z1)--(z2);
+  \node[cv] at (z1) {}; \node[cv] at (z2) {};
+  \mom{a}{z1}{p_1}{90} \mom{b}{z1}{p_2}{-90} \mom{z2}{c}{p_3}{90} \mom{z2}{d}{p_4}{-90}
+  \node[left] at (a) {$#1$}; \node[left] at (b) {$#2$}; \node[right] at (c) {$#3$}; \node[right] at (d) {$#4$};
+  \node[fdlab,above] at (0,0.05) {$C$};}
+\renewcommand{\dT}[4]{%
+  \coordinate (a) at (-1.8,1.05); \coordinate (b) at (-1.8,-1.05); \coordinate (c) at (1.8,1.05); \coordinate (d) at (1.8,-1.05);
+  \coordinate (z1) at (0,0.65); \coordinate (z2) at (0,-0.65);
+  \draw[fl] (a)--(z1); \draw[fl] (z1)--(c); \draw[fl] (b)--(z2); \draw[fl] (z2)--(d); \draw[fC] (z1)--(z2);
+  \node[cv] at (z1) {}; \node[cv] at (z2) {};
+  \mom{a}{z1}{p_1}{90} \mom{z1}{c}{p_3}{90} \mom{b}{z2}{p_2}{-90} \mom{z2}{d}{p_4}{-90}
+  \node[left] at (a) {$#1$}; \node[left] at (b) {$#2$}; \node[right] at (c) {$#3$}; \node[right] at (d) {$#4$};
+  \node[fdlab,right] at (0.05,0) {$C$};}
+\renewcommand{\dU}[4]{%
+  \coordinate (a) at (-1.8,1.05); \coordinate (b) at (-1.8,-1.05); \coordinate (c) at (1.8,1.05); \coordinate (d) at (1.8,-1.05);
+  \coordinate (z1) at (-0.45,0.65); \coordinate (z2) at (-0.45,-0.65);
+  \draw[fl] (a)--(z1); \draw[fl] (b)--(z2); \draw[fl] (z1)--(d); \draw[fl] (z2)--(c); \draw[fC] (z1)--(z2);
+  \node[cv] at (z1) {}; \node[cv] at (z2) {};
+  \mom{a}{z1}{p_1}{90} \mom{b}{z2}{p_2}{-90}
+  \node[left] at (a) {$#1$}; \node[left] at (b) {$#2$}; \node[right] at (c) {$#3\,(p_3)$}; \node[right] at (d) {$#4\,(p_4)$};
+  \node[fdlab,left] at (-0.5,0) {$C$};}
+\begin{tikzpicture}[font=\small]
+  % left: exchange
+  \begin{scope}
+    \draw[fl] (-1.7,1.0)--(-0.6,0); \draw[fl] (-1.7,-1.0)--(-0.6,0); \draw[fl] (0.6,0)--(1.7,1.0); \draw[fl] (0.6,0)--(1.7,-1.0);
+    \draw[fC] (-0.6,0)--(0.6,0); \node[cv] at (-0.6,0) {}; \node[cv] at (0.6,0) {};
+    \node[fdlab,above] at (0,0.05) {$C,\ q$};
+    \node[fdS] at (0,-1.7) {$(-2ig)^2\,\dfrac{i}{q^2 - M^2}$};
+    \node[fdS] at (0,2.0) {full theory};
+    \node[fdlab] at (0,1.5) {range of the exchange $\sim 1/M$};
+  \end{scope}
+  \node at (3.0,0.35) {$\xrightarrow{\ M^2 \gg |q^2|\ }$};
+  \node[fdS] at (3.0,-1.7) {$\simeq\ \dfrac{4ig^2}{M^2}$};
+  % right: contact
+  \begin{scope}[xshift=6cm]
+    \draw[fl] (-1.2,1.0)--(0,0); \draw[fl] (-1.2,-1.0)--(0,0); \draw[fl] (0,0)--(1.2,1.0); \draw[fl] (0,0)--(1.2,-1.0);
+    \node[qv] at (0,0) {};
+    \node[fdS] at (0,-1.7) {one channel};
+    \node[fdS] at (0,2.0) {effective theory};
+    \node[fdlab] at (0,1.5) {a point};
+  \end{scope}
+  % effective vertices
+  \begin{scope}[xshift=10.2cm, yshift=1.45cm]
+    \draw[fl] (-0.6,0.5)--(0,0); \draw[fl] (-0.6,-0.5)--(0,0); \draw[fl] (0,0)--(0.6,0.5); \draw[fl] (0,0)--(0.6,-0.5); \node[qv] at (0,0) {};
+    \node[fdlab,left] at (-0.6,0.5) {$A$}; \node[fdlab,left] at (-0.6,-0.5) {$A$}; \node[fdlab,right] at (0.6,0.5) {$A$}; \node[fdlab,right] at (0.6,-0.5) {$A$};
+    \node[fdS,anchor=west] at (1.2,0) {$24i\lambda_A = 3\cdot\dfrac{4ig^2}{M^2}$};
+  \end{scope}
+  \begin{scope}[xshift=10.2cm, yshift=0cm]
+    \draw[fl] (-0.6,0.5)--(0,0); \draw[fl] (-0.6,-0.5)--(0,0); \draw[fl] (0,0)--(0.6,0.5); \draw[fl] (0,0)--(0.6,-0.5); \node[qv] at (0,0) {};
+    \node[fdlab,left] at (-0.6,0.5) {$B$}; \node[fdlab,left] at (-0.6,-0.5) {$B$}; \node[fdlab,right] at (0.6,0.5) {$B$}; \node[fdlab,right] at (0.6,-0.5) {$B$};
+    \node[fdS,anchor=west] at (1.2,0) {$24i\lambda_B = 3\cdot\dfrac{4ig^2}{M^2}$};
+  \end{scope}
+  \begin{scope}[xshift=10.2cm, yshift=-1.45cm]
+    \draw[fl] (-0.6,0.5)--(0,0); \draw[fl] (-0.6,-0.5)--(0,0); \draw[fl] (0,0)--(0.6,0.5); \draw[fl] (0,0)--(0.6,-0.5); \node[qv] at (0,0) {};
+    \node[fdlab,left] at (-0.6,0.5) {$A$}; \node[fdlab,left] at (-0.6,-0.5) {$A$}; \node[fdlab,right] at (0.6,0.5) {$B$}; \node[fdlab,right] at (0.6,-0.5) {$B$};
+    \node[fdS,anchor=west] at (1.2,0) {$4i\lambda = 1\cdot\dfrac{4ig^2}{M^2}$};
+  \end{scope}
+\end{tikzpicture}

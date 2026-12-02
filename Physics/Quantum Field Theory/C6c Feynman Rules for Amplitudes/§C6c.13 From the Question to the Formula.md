@@ -7,7 +7,7 @@ section: C6c.13
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
 ---
-← [[§C6c.11 Feynman Rules from the Lagrangian]] · ↑ [[· C6c Feynman Rules for Amplitudes]] · [[§C6d.1 Yukawa Theory]] →
+← [[§C6c.12 Effective Field Theory꞉ a Heavy Scalar as a Contact Interaction]] · ↑ [[· C6c Feynman Rules for Amplitudes]] · [[§C6d.1 Yukawa Theory]] →
 
 *Sources: PHY 513, Problem Set 8, Problems 2(a), 3(a), 3(d)–(e) and 4 (statements, and the user's solutions, submitted 2026-10-30) · Peskin & Schroeder, An Introduction to Quantum Field Theory, §4.5, pp. 106–108, eqs. (4.79), (4.84)–(4.86) (page images checked) · Yu Zhao-Huan, 量子场论讲义, §6.5.5, eqs. (6.383), (6.385) (page image checked, PDF p. 261) · PHY 513 Lecture 17, slides 19–20, 23 (Example 6) · PHY 513, Problem Set 10, Problems 2–3 (statements, and the user's solution, 2026-11-13; Example §C6c.13.7) · the homes cited in each step.*
 
@@ -435,3 +435,4 @@ A problem states a question in words: a probability, a lifetime, a cross section
 > - Example 4's correlator becomes Example 3's amplitude by amputation; the precise statement with $\sqrt Z$ is the LSZ formula (Lecture 16; QFT C10, planned) — [[§C6c.1 Amplitudes from Correlation Functions#^thm-c6c-1-1|Theorem §C6c.1.1]].
 > - Problem Set 10 adds two kinds of question to the six worked above. Several fields with an internal index: which terms of the vertex survive for given types, and which total cross section carries the $\frac12$ — [[§C6c.8 The Linear Sigma Model꞉ Fields with an Internal Index#^ex-c6c-8-2|Example §C6c.8.2]], [[§C6c.8 The Linear Sigma Model꞉ Fields with an Internal Index#^thm-c6c-8-5|Theorem §C6c.8.5]]; and, for $m^2 < 0$, that the question can only be asked after the fields are expanded around a minimum of the potential — [[§C6c.9 The Linear Sigma Model꞉ the Broken Phase#^thm-c6c-9-1|Theorem §C6c.9.1]], [[§C6c.9 The Linear Sigma Model꞉ the Broken Phase#^def-c6c-9-2|Def. §C6c.9.2]], [[§C6c.10 The Linear Sigma Model꞉ Explicit Symmetry Breaking#^thm-c6c-10-2|Theorem §C6c.10.2]]. A fixed target is Example §C6c.13.7.
 > - The recurring computations are procedures: symmetry factors [[P5 Symmetry Factor of a Diagram|P5]], tree amplitudes [[P6 Tree Amplitude from a Lagrangian|P6]], cross sections and widths [[P7 From ℳ to σ or Γ|P7]].
+> - A question about which theory to use: at energies far below the mass of a heavy field, the amplitudes of the light particles are those of an effective theory with contact interactions (PHY 513, Problem Set 12, Problem 3) — [[§C6c.12 Effective Field Theory꞉ a Heavy Scalar as a Contact Interaction#^def-c6c-12-1|Def. §C6c.12.1]], [[§C6c.12 Effective Field Theory꞉ a Heavy Scalar as a Contact Interaction#^thm-c6c-12-11|Theorem §C6c.12.11]].
