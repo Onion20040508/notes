@@ -1,0 +1,27 @@
+% Figure from MATH 493 notes, section 76. Compile with the notes preamble.
+\begin{tikzpicture}[font=\scriptsize, x=0.62cm, y=0.62cm]
+\begin{scope}
+\draw[black!35, very thin, step=1] (0,0) grid (6,6);
+\fill[blue!70!black!20] (0,5) rectangle (1,6); \draw[blue!70!black, thick] (0,5) rectangle (1,6);
+\fill[orange!85!black!28] (1,4) rectangle (2,5); \draw[orange!85!black, thick] (1,4) rectangle (2,5);
+\fill[red!70!black!18] (2,2) rectangle (4,4); \draw[red!70!black, thick] (2,2) rectangle (4,4);
+\fill[red!70!black!18] (4,0) rectangle (6,2); \draw[red!70!black, thick] (4,0) rectangle (6,2);
+\draw[thick] (0,0) rectangle (6,6);
+\node[blue!70!black, anchor=east] at (-0.2,5.5) {$\phi_{\mathrm{triv}}(x)$};
+\node[orange!85!black, anchor=east] at (-0.2,4.5) {$\phi_{\mathrm{sign}}(x)$};
+\node[red!70!black] at (3,3) {$\phi_U(x)$}; \node[red!70!black] at (5,1) {$\phi_U(x)$};
+\node[black!55] at (4.6,4.6) {\normalsize $0$}; \node[black!55] at (1.4,1.4) {\normalsize $0$};
+\node[align=center] at (3,6.9) {$\phi_{\mathbb{C}S_3}(x)$ on $\mathbb{C}S_3 \cong \mathrm{triv} \oplus \mathrm{sign} \oplus U \oplus U$};
+\node[align=center] at (3,-1.15) {for $x = \sum_g \operatorname{sgn}(g)\,e_g$: blocks $0$, \textcolor{orange!85!black}{$6$}, $0$, $0$\\so $\phi_{\mathbb{C}S_3}(x) \neq 0$};
+\end{scope}
+\begin{scope}[xshift=7.6cm, yshift=0.93cm]
+\draw[black!35, very thin, step=1] (0,0) grid (3,3);
+\fill[blue!70!black!20] (0,2) rectangle (1,3); \draw[blue!70!black, thick] (0,2) rectangle (1,3);
+\fill[red!70!black!18] (1,0) rectangle (3,2); \draw[red!70!black, thick] (1,0) rectangle (3,2);
+\draw[thick] (0,0) rectangle (3,3);
+\node[blue!70!black, anchor=east] at (-0.2,2.5) {$\phi_{\mathrm{triv}}(x)$};
+\node[red!70!black] at (2,1) {$\phi_U(x)$};
+\node[align=center] at (1.5,5.4) {$\phi_V(x)$ on $V = \mathbb{C}\{1,2,3\} \cong \mathrm{triv} \oplus U$};
+\node[align=center] at (1.5,-2.65) {for the same $x$: blocks $0$, $0$\\so $\phi_V(x) = 0$; no block sees the sign};
+\end{scope}
+\end{tikzpicture}

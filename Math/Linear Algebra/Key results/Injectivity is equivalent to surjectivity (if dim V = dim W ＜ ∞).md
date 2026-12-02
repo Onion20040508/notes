@@ -25,6 +25,9 @@ tags: [linear-algebra, hub]
 - [[§25 The Geometric Tangent Space#^cor-25-4|Corollary §25.4: Three Descriptions of the Geometric Tangent Space]]
 - [[§36 Submersions#^prop-36-1|Proposition §36.1: Dimension Constraints]]
 
+## Used in (Group Theory)
+- [[§76 The Peter–Weyl Theorem#^thm-76-6|Theorem §76.6: The Peter–Weyl Theorem for Finite Groups]]
+
 ## Connections
 - Matrix and operator consequences: [[§10 Invertibility and Isomorphisms#^ladr-3-68|ST = I ⟺ TS = I (on vector spaces of the same dimension)]]. Eigenvalue criterion: [[§14 Invariant Subspaces#^ladr-5-7|Equivalent conditions to be an eigenvalue]].
 - **Also proved in [[Logic and Proofs]]:** [[§11 Properties of Finite Sets#^thm-11-7|250 Thm. §11.7]] (the finite-set analogue: for |X| = |Y| finite, a function X → Y is injective if and only if it is surjective).

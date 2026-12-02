@@ -18,7 +18,7 @@ tags: [group-theory, hub]
 - [[§10 Invertibility and Isomorphisms#^ladr-3-72|LADR 3.72 Dim L(V, W) = (dim V)(dim W)]]
 
 ## Used in (Group Theory)
-- (not cited later in the course)
+- [[§76 The Peter–Weyl Theorem#^thm-76-6|Theorem §76.6: The Peter–Weyl Theorem for Finite Groups]]
 
 ## Connections
 - TODO

@@ -14059,13 +14059,13 @@ the two-dimensional one & $2$ & $2$ & $-1$ & $-1$ & isomorphic to $\rho_\omega \
 \end{exbox}
 
 % ============================================================================
-% CHAPTER 13: THE REGULAR REPRESENTATION (lecture and Worksheet 19, Mon Nov 30)
+% CHAPTER 13: THE REGULAR REPRESENTATION (lectures and Worksheet 19, Mon Nov 30 and Wed Dec 2)
 % ============================================================================
 \chapter{The Regular Representation}\label{ch:regular-representation}
 
-\textit{Source: Lecture and Worksheet 19 (Mon Nov 30); WS 19.5--19.6 continue on Wed Dec 2; Problem Set 11, Problem 11.3.}
+\textit{Source: Lectures and Worksheet 19 (Mon Nov 30, Wed Dec 2); Problem Set 11, Problem 11.3.}
 
-Chapters~\ref{ch:representations} and~\ref{ch:rep-characters} developed the tools: decomposition into simple representations, characters, the dimension formula for $\operatorname{Hom}_G$, Schur's Lemma and the orthogonality of the rows of the character table. This chapter puts them together, over $\mathbb{C}$, through one representation in which, in the lecture's phrase, every simple representation is hiding: the group acting on itself. Its character is $|G|$ at $e$ and $0$ elsewhere, so it contains every simple representation $S$, with multiplicity $\dim S$, and $|G| = \sum_i (\dim S_i)^2$ (\ref{sec:regular-decomposition}). Regarded as a representation of $G \times G$, it is the domain of the Peter--Weyl map to $\bigoplus_i \operatorname{Hom}(S_i, S_i)$ (\ref{sec:peter-weyl}). In the form of functions on $G$, the regular representation contains subrepresentations $V_j$ whose characters count conjugates; they show that two elements with the same character values are conjugate, and from this that there are exactly as many simple representations as conjugacy classes (\ref{sec:characters-separate-classes}).
+Chapters~\ref{ch:representations} and~\ref{ch:rep-characters} developed the tools: decomposition into simple representations, characters, the dimension formula for $\operatorname{Hom}_G$, Schur's Lemma and the orthogonality of the rows of the character table. This chapter puts them together, over $\mathbb{C}$, through one representation in which, in the lecture's phrase, every simple representation is hiding: the group acting on itself. Its character is $|G|$ at $e$ and $0$ elsewhere, so it contains every simple representation $S$, with multiplicity $\dim S$, and $|G| = \sum_i (\dim S_i)^2$ (\ref{sec:regular-decomposition}). Regarded as a representation of $G \times G$, it is the domain of the Peter--Weyl map to $\bigoplus_i \operatorname{Hom}(S_i, S_i)$, which is an isomorphism of representations of $G \times G$: an element of $\mathbb{C}G$ that acts by $0$ on every simple representation is $0$ (\ref{sec:peter-weyl}). In the form of functions on $G$, the regular representation contains subrepresentations $V_j$ whose characters count conjugates; they show that two elements with the same character values are conjugate, and from this that there are exactly as many simple representations as conjugacy classes (\ref{sec:characters-separate-classes}).
 
 \section{The Regular Representation and Its Decomposition}\label{sec:regular-decomposition}
 
@@ -14149,6 +14149,8 @@ Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$
 \[ \dim\operatorname{Hom}_G(S_i, \mathbb{C}G) = \dim\operatorname{Hom}_G\Big(S_i, \bigoplus_{j=1}^r S_j^{\oplus a_j}\Big) = a_i, \]
 where the second equality is Multiplicities over $\mathbb{C}$ (WS 17.5, Corollary~\ref{cor:multiplicities-complex}), applied with one copy of $S_i$ in the first argument. By WS 19.2 (Proposition~\ref{prop:simple-in-regular}) the left side is $\dim S_i$. Hence $a_i = \dim S_i$, and $a_i \geq 1$ because a simple representation is not $\{0\}$.
 \end{proof}
+
+The lecture of 12/2 named the use of this result: simple representations are defined abstractly, and the regular representation is one concrete place in which all of them are found. If a simple representation of $G$ exists, it occurs inside $\mathbb{C}G$.
 
 \begin{corbox}[{The Sum of the Squares of the Dimensions}]\label{cor:sum-of-squares}
 Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Then
@@ -14313,9 +14315,11 @@ Hence $L + U_s + U_\ell + \mathbb{C}\sigma$ has dimension $5 + 1 = 6$, which is 
 
 \section{The Peter--Weyl Theorem}\label{sec:peter-weyl}
 
-\textit{Source: Worksheet 19 (Mon Nov 30), from a photo of the printed sheet; WS 19.5--19.6 were not reached and continue in the lecture of Wed Dec 2.}
+\textit{Source: Worksheet 19 (Mon Nov 30, Wed Dec 2), from a photo of the printed sheet; for WS 19.5--19.6 and the two board examples, the lecture of Wed Dec 2 (board page and transcript). The general solution of WS 19.6 is to be discussed in class on Fri Dec 4.}
 
 Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once. To make more progress, Worksheet 19 regards $\mathbb{C}G$ as a representation of $G \times G$, not only of $G$.
+
+\subsection{The Two-Sided Action and the Peter--Weyl Map}\label{sub:pw-map}
 
 \begin{lembox}[{$G \times G$ Acts on $G$ by Multiplication on Both Sides}]\label{lem:two-sided-action}
 Let $G$ be a group. The rule
@@ -14355,12 +14359,11 @@ with $\phi_{S_i}$ as in Definition~\ref{def:phi-v}. The target is the external d
 \srcline{WS 19}
 \end{defbox}
 
-\begin{thmbox}[{The Peter--Weyl Theorem for Finite Groups}]\label{thm:peter-weyl}
-Let $G$ be a finite group. The Peter--Weyl map $\mathrm{PW}: \mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$ (Definition~\ref{def:peter-weyl-map}) is an isomorphism of representations of $G \times G$.
-\srcline{WS 19}
-\end{thmbox}
+\subsection{The Goal and the Plan}\label{sub:pw-plan}
 
-\proofpending
+The goal of Worksheet 19, in the form the lecture of 12/2 gave it, is
+\[ \mathbb{C}G \cong \bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i) \qquad \text{as representations of } G \times G, \]
+through the map $\mathrm{PW}$ (Theorem~\ref{thm:peter-weyl}). This is a sharper form of WS 19.3 (Proposition~\ref{prop:regular-decomposition}), which only sees $G$ acting on the left (Lemma~\ref{lem:hom-left-multiplication}).
 
 The worksheet's plan. Both sides have dimension $|G|$, by WS 19.4 (Corollary~\ref{cor:sum-of-squares}). A linear map between spaces of the same finite dimension is bijective as soon as it is injective (Axler 3.65). So it is enough to show that $\mathrm{PW}$ is a homomorphism of representations of $G \times G$ (WS 19.5) and that it is injective (WS 19.6). The worksheet refers to the homework for a direct proof of surjectivity.
 
@@ -14370,10 +14373,58 @@ Let $G$ be a finite group.
     \item For every representation $V$ of $G$ over $\mathbb{C}$, $\phi_V: \mathbb{C}G \to \operatorname{Hom}(V, V)$ is a homomorphism of representations of $G \times G$ (Definition~\ref{def:homomorphism-representations}).
     \item $\mathrm{PW}: \mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$ is a homomorphism of representations of $G \times G$.
 \end{enumerate}
-\srcline{WS 19.5}
+\srcline{WS 19.5; worksheet session 12/2}
 \end{propbox}
 
-\proofpending
+\begin{proof}
+\textit{Idea:} $\rho_V$ is a homomorphism, so $\rho_V(h_1gh_2^{-1})$ is the product $\rho_V(h_1)\,\rho_V(g)\,\rho_V(h_2)^{-1}$.\par
+\textit{(Worksheet session 12/2; written out.)} \textbf{(1)} $\phi_V$ is linear by Definition~\ref{def:phi-v}. It remains to show that
+\[ \phi_V\big((h_1, h_2) \star x\big) = (h_1, h_2) \ast \phi_V(x) \qquad \text{for all } (h_1, h_2) \in G \times G,\ x \in \mathbb{C}G, \]
+where $\star$ is the action on $\mathbb{C}G$ (Definition~\ref{def:regular-g-times-g}) and $\ast$ the action on $\operatorname{Hom}(V, V)$ described after Definition~\ref{def:phi-v}. Let $x = \sum_g a_ge_g$. Then $(h_1, h_2) \star x = \sum_g a_g e_{h_1gh_2^{-1}}$, and $\phi_V$ is linear with $\phi_V(e_k) = \rho_V(k)$ for every $k \in G$. So
+\[ \begin{aligned} \phi_V\big((h_1, h_2) \star x\big) &= \sum_{g \in G} a_g\,\rho_V(h_1gh_2^{-1}) = \sum_{g \in G} a_g\,\rho_V(h_1)\,\rho_V(g)\,\rho_V(h_2)^{-1} \\ &= \rho_V(h_1) \circ \Big(\sum_{g \in G} a_g\,\rho_V(g)\Big) \circ \rho_V(h_2)^{-1}. \end{aligned} \]
+The second equality holds because $\rho_V$ is a homomorphism, so that $\rho_V(h_2^{-1}) = \rho_V(h_2)^{-1}$; the third because composition of linear maps is linear in each factor. The right side is $\rho_V(h_1) \circ \phi_V(x) \circ \rho_V(h_2)^{-1} = (h_1, h_2) \ast \phi_V(x)$.
+
+\textbf{(2)} $G \times G$ acts on the external direct sum $\bigoplus_i \operatorname{Hom}(S_i, S_i)$ on each coordinate (Definition~\ref{def:external-direct-sum-representations}), and the $i$-th coordinate of $\mathrm{PW}$ is $\phi_{S_i}$ (Definition~\ref{def:peter-weyl-map}). $\mathrm{PW}$ is linear because every $\phi_{S_i}$ is, and by (1) with $V = S_i$,
+\[ \mathrm{PW}\big((h_1, h_2) \star x\big) = \big(\phi_{S_i}((h_1, h_2) \star x)\big)_{i} = \big((h_1, h_2) \ast \phi_{S_i}(x)\big)_{i} = (h_1, h_2) \ast \mathrm{PW}(x). \]
+\end{proof}
+
+\subsection{Injectivity}\label{sub:pw-injective}
+
+WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is zero. The lecture of 12/2 described the idea with two bases of one representation. In a basis adapted to a decomposition into simple representations, the matrix of $\phi_V(x)$ is block diagonal with blocks $\phi_{S_i}(x)$, so it vanishes when all $\phi_{S_i}(x)$ do; this holds for every $V$. For $V = \mathbb{C}G$ in its permutation basis, the same matrix shows the coefficients of $x$. The two lemmas below are these two steps.
+
+\begin{lembox}[{$\phi_V$ under Isomorphisms and Direct Sums}]\label{lem:phi-v-iso-sum}
+Let $G$ be a finite group, $x \in \mathbb{C}G$, and let $V$, $W$, $V_1, \ldots, V_m$ be finite-dimensional complex representations of $G$.
+\begin{enumerate}
+    \item If $T: V \to W$ is an isomorphism of representations (Definition~\ref{def:isomorphism-representations}), then $\phi_W(x) = T \circ \phi_V(x) \circ T^{-1}$. In particular $\phi_V(x) = 0$ exactly when $\phi_W(x) = 0$.
+    \item Let $E = V_1 \oplus \cdots \oplus V_m$ be the external direct sum (Definition~\ref{def:external-direct-sum-representations}). Then $\phi_E(x)$ acts on each coordinate, $\phi_E(x)(v_1, \ldots, v_m) = \big(\phi_{V_1}(x)(v_1), \ldots, \phi_{V_m}(x)(v_m)\big)$, and in a basis of $E$ made from bases of $V_1, \ldots, V_m$ its matrix is block diagonal with the blocks $\phi_{V_1}(x), \ldots, \phi_{V_m}(x)$. In particular $\phi_E(x) = 0$ exactly when $\phi_{V_k}(x) = 0$ for all $k$.
+\end{enumerate}
+\srcline{board 12/2}
+\end{lembox}
+
+\begin{proof}
+\textit{(Board 12/2: ``any $V$ is $\cong \bigoplus S_i$, so $\phi_V$ is block diagonal with all blocks $\phi_{S_i}(x)$''; written out.)} Let $x = \sum_g a_ge_g$.
+
+\textbf{(1)} $T$ is a homomorphism of representations, so $T \circ \rho_V(g) = \rho_W(g) \circ T$, that is, $\rho_W(g) = T \circ \rho_V(g) \circ T^{-1}$ for every $g \in G$. Multiplying by $a_g$ and adding over $g$,
+\[ \phi_W(x) = \sum_{g \in G} a_g\,T \circ \rho_V(g) \circ T^{-1} = T \circ \Big(\sum_{g \in G} a_g\,\rho_V(g)\Big) \circ T^{-1} = T \circ \phi_V(x) \circ T^{-1}, \]
+since composition is linear in each factor. If $\phi_V(x) = 0$, the right side is $0$. Conversely $\phi_V(x) = T^{-1} \circ \phi_W(x) \circ T$, so $\phi_W(x) = 0$ gives $\phi_V(x) = 0$.
+
+\textbf{(2)} Every $g$ acts on $E$ on each coordinate: $\rho_E(g)(v_1, \ldots, v_m) = \big(\rho_{V_1}(g)(v_1), \ldots, \rho_{V_m}(g)(v_m)\big)$. Multiplying by $a_g$ and adding over $g$, coordinate by coordinate, gives the formula for $\phi_E(x)$. For the matrix, let $\iota_k(v) \in E$ be the tuple with $v \in V_k$ in position $k$ and $0$ elsewhere, and let $B_k$ be a basis of $V_k$; the tuples $\iota_k(b)$, $b \in B_k$, $1 \leq k \leq m$, form a basis of $E$ (Proposition~\ref{prop:character-external-direct-sum}(1) and its proof). By the formula, $\phi_E(x)\big(\iota_k(b)\big) = \iota_k\big(\phi_{V_k}(x)(b)\big)$, a combination of the $\iota_k(b')$, $b' \in B_k$, with the coefficients of the matrix of $\phi_{V_k}(x)$ in the basis $B_k$. So the matrix of $\phi_E(x)$ is block diagonal with these blocks. Finally, if every $\phi_{V_k}(x)$ is $0$, the formula gives $\phi_E(x) = 0$; and if $\phi_E(x) = 0$, then $\iota_k\big(\phi_{V_k}(x)(v)\big) = \phi_E(x)\big(\iota_k(v)\big) = 0$ for all $v \in V_k$, so $\phi_{V_k}(x) = 0$.
+\end{proof}
+
+\begin{lembox}[{$x$ Is Recovered from Its Action on $\mathbb{C}G$}]\label{lem:regular-recovers-x}
+Let $G$ be a finite group with identity $e$. For every $x \in \mathbb{C}G$,
+\[ \phi_{\mathbb{C}G}(x)(e_e) = x. \]
+In particular the linear map $\phi_{\mathbb{C}G}: \mathbb{C}G \to \operatorname{Hom}(\mathbb{C}G, \mathbb{C}G)$ (Definition~\ref{def:phi-v}) is injective: an element of $\mathbb{C}G$ that acts by $0$ on the regular representation is $0$.
+\srcline{WS 19.6(2); board 12/2}
+\end{lembox}
+
+\begin{proof}
+\textit{(Board 12/2 for $\mathbb{Z}/4\mathbb{Z}$, Example~\ref{ex:peter-weyl-z4}; the general case follows the worksheet's hint and is written out.)} Let $x = \sum_g a_ge_g$. In the regular representation $g$ sends the basis vector $e_e$ to $e_{ge} = e_g$ (Definition~\ref{def:regular-representation}). So
+\[ \phi_{\mathbb{C}G}(x)(e_e) = \sum_{g \in G} a_g\,\rho_{\mathbb{C}G}(g)(e_e) = \sum_{g \in G} a_g\,e_g = x. \]
+If $\phi_{\mathbb{C}G}(x) = 0$, the left side is $0$, so $x = 0$; a linear map with kernel $\{0\}$ is injective.
+\end{proof}
+
+In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vector $e_e$ lists the coefficients $a_g$ of $x$. This uses that $G$ acts on itself; for another permutation representation, $\phi_V$ can have a kernel (Example~\ref{ex:phi-kernel-s3}).
 
 \begin{propbox}[{The Peter--Weyl Map Is Injective}]\label{prop:peter-weyl-injective}
 Let $G$ be a finite group and $x = \sum_g a_ge_g \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$.
@@ -14381,12 +14432,166 @@ Let $G$ be a finite group and $x = \sum_g a_ge_g \in \mathbb{C}G$ with $\mathrm{
     \item $\phi_V(x) = 0$ for every finite-dimensional complex representation $V$ of $G$.
     \item $x = 0$.
 \end{enumerate}
-\srcline{WS 19.6}
+\srcline{WS 19.6; board 12/2}
 \end{propbox}
 
-\proofpending
+\begin{proof}
+\textit{Idea:} break $V$ into simple components (the worksheet's hint for (1)), then apply (1) to $V = \mathbb{C}G$ (its hint for (2)).\par
+\textit{(Board 12/2; written out with Lemmas~\ref{lem:phi-v-iso-sum} and~\ref{lem:regular-recovers-x}.)} \textbf{(1)} $\mathrm{PW}(x) = 0$ means $\phi_{S_i}(x) = 0$ for every $i$ (Definition~\ref{def:peter-weyl-map}). Since $|G| \neq 0$ in $\mathbb{C}$, $V$ is isomorphic to an external direct sum $E = W_1 \oplus \cdots \oplus W_m$ of simple representations (Corollary~\ref{cor:decomposition-multiplicities}, written out as a direct sum of $m = a_1 + \cdots + a_r$ simple summands; $m = 0$ and $E = \{0\}$ when $V = \{0\}$). Each $W_k$ is isomorphic to one of $S_1, \ldots, S_r$, because the list contains every isomorphism class of simple representations. So $\phi_{W_k}(x) = 0$ for every $k$ (Lemma~\ref{lem:phi-v-iso-sum}(1)), hence $\phi_E(x) = 0$ (Lemma~\ref{lem:phi-v-iso-sum}(2)), hence $\phi_V(x) = 0$ (Lemma~\ref{lem:phi-v-iso-sum}(1) again).
 
-The worksheet's hints: for (1), break $V$ into simple components; for (2), apply (1) to $V = \mathbb{C}G$.
+\textbf{(2)} $\mathbb{C}G$ is a finite-dimensional complex representation of $G$, so $\phi_{\mathbb{C}G}(x) = 0$ by (1). Then $x = 0$ by Lemma~\ref{lem:regular-recovers-x}.
+\end{proof}
+
+\subsection{The Theorem}\label{sub:pw-theorem}
+
+\begin{thmbox}[{The Peter--Weyl Theorem for Finite Groups}]\label{thm:peter-weyl}
+Let $G$ be a finite group. The Peter--Weyl map $\mathrm{PW}: \mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$ (Definition~\ref{def:peter-weyl-map}) is an isomorphism of representations of $G \times G$.
+\srcline{WS 19; lecture 12/2}
+\end{thmbox}
+
+\begin{proof}
+\textit{Idea:} an injective linear map between spaces of the same finite dimension is bijective.\par
+\textit{(Assembled from WS 19.4--19.6, following the worksheet's plan.)} $\mathrm{PW}$ is a homomorphism of representations of $G \times G$ (WS 19.5, Proposition~\ref{prop:phi-v-equivariant}(2)). Its kernel is $\{0\}$ (WS 19.6, Proposition~\ref{prop:peter-weyl-injective}(2)), so it is injective. Its domain $\mathbb{C}G$ has dimension $|G|$. Its target has dimension $\sum_i \dim\operatorname{Hom}(S_i, S_i)$ (Proposition~\ref{prop:character-external-direct-sum}(1)), which is $|G|$ by WS 19.4 (Corollary~\ref{cor:sum-of-squares}). An injective linear map between spaces of the same finite dimension is bijective (Axler 3.65). So $\mathrm{PW}$ is an invertible homomorphism of representations of $G \times G$, that is, an isomorphism (Definition~\ref{def:isomorphism-representations}).
+\end{proof}
+
+By the theorem, every family of linear maps $\alpha_i: S_i \to S_i$, one for each $i$, is $\big(\phi_{S_1}(x), \ldots, \phi_{S_r}(x)\big)$ for exactly one $x \in \mathbb{C}G$.
+
+The theorem contains WS 19.3. On the subgroup $G \times \{e\}$ the action on $\mathbb{C}G$ is the regular representation, and the action on $\operatorname{Hom}(S_i, S_i)$ is $\alpha \mapsto \rho_{S_i}(h) \circ \alpha$, which the next lemma identifies.
+
+\begin{lembox}[{$\operatorname{Hom}(S, S)$ under Multiplication on the Left}]\label{lem:hom-left-multiplication}
+Let $S$ be a representation of a group $G$ of finite dimension $d$, and let $G$ act on $\operatorname{Hom}(S, S)$ by $h \ast \alpha = \rho_S(h) \circ \alpha$. With this action,
+\[ \operatorname{Hom}(S, S) \cong S^{\oplus d} \]
+as representations of $G$ (Definition~\ref{def:repeated-direct-sum}).
+\srcline{not from class}
+\end{lembox}
+
+\begin{proof}
+\textit{(Not from class.)} The rule is an action by linear maps: $e \ast \alpha = \alpha$, $h \ast (k \ast \alpha) = \rho_S(h) \circ \rho_S(k) \circ \alpha = (hk) \ast \alpha$, and $\alpha \mapsto \rho_S(h) \circ \alpha$ is linear. Choose a basis $v_1, \ldots, v_d$ of $S$ and put
+\[ \Theta: \operatorname{Hom}(S, S) \to S^{\oplus d}, \qquad \Theta(\alpha) = \big(\alpha(v_1), \ldots, \alpha(v_d)\big). \]
+$\Theta$ is linear. It is bijective, because for every choice of $w_1, \ldots, w_d \in S$ there is exactly one linear map $\alpha$ with $\alpha(v_j) = w_j$ for all $j$ (Axler 3.4). It commutes with $G$:
+\[ \Theta(h \ast \alpha) = \big(\rho_S(h)(\alpha(v_1)), \ldots, \rho_S(h)(\alpha(v_d))\big) = h\,\Theta(\alpha), \]
+since $G$ acts on $S^{\oplus d}$ on each coordinate. In matrices, $\Theta$ lists the $d$ columns of $\alpha$, and multiplying on the left by $\rho_S(h)$ multiplies each column.
+\end{proof}
+
+So, as representations of $G = G \times \{e\}$, the Peter--Weyl theorem reads $\mathbb{C}G \cong \bigoplus_i \operatorname{Hom}(S_i, S_i) \cong \bigoplus_i S_i^{\oplus \dim S_i}$, which is WS 19.3 (Proposition~\ref{prop:regular-decomposition}); the theorem records in addition what multiplication on the right does. It is not a second proof of WS 19.3: the proof of the theorem uses WS 19.4, which was deduced from WS 19.3.
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, font=\scriptsize, x=0.7cm, y=0.7cm]
+\foreach \k/\g in {0/{e}, 1/{(1\,2\,3)}, 2/{(1\,3\,2)}, 3/{(1\,2)}, 4/{(2\,3)}, 5/{(1\,3)}} {
+  \draw[thick, fill=black!6] (0,-\k) rectangle (2.4,-\k+0.8); \node at (1.2,-\k+0.4) {$e_{\g}$};
+}
+\node at (1.2,1.5) {$\mathbb{C}S_3$: $6$ basis vectors};
+\node[align=center] at (1.2,-6.0) {$(h_1, h_2)$ moves $e_g$\\to $e_{h_1gh_2^{-1}}$};
+\draw[->, thick] (3.1,-2.1) -- node[above] {$\mathrm{PW}$} (5.3,-2.1);
+\begin{scope}[xshift=4.5cm]
+\fill[blue!70!black!20] (0,0) rectangle (1,1); \draw[blue!70!black, thick] (0,0) rectangle (1,1);
+\node[anchor=west] at (1.3,0.5) {$\operatorname{Hom}(\mathrm{triv}, \mathrm{triv})$: $1 \times 1$};
+\fill[blue!70!black!20] (0,-1.9) rectangle (1,-0.9); \draw[blue!70!black, thick] (0,-1.9) rectangle (1,-0.9);
+\node[anchor=west] at (1.3,-1.4) {$\operatorname{Hom}(\mathrm{sign}, \mathrm{sign})$: $1 \times 1$};
+\fill[red!70!black!18] (0,-4.8) rectangle (2,-2.8); \draw[red!70!black, thick] (0,-4.8) rectangle (2,-2.8); \draw[red!70!black!60, very thin] (1,-4.8) -- (1,-2.8) (0,-3.8) -- (2,-3.8);
+\node[anchor=west] at (2.3,-3.8) {$\operatorname{Hom}(U, U)$: $2 \times 2$};
+\node at (2.6,1.5) {$1 + 1 + 4 = 6$ matrix entries};
+\node[align=center] at (2.6,-6.0) {$(h_1, h_2)$ sends each block $\alpha$\\to $\rho(h_1)\,\alpha\,\rho(h_2)^{-1}$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\textit{(Not from lecture; figure added.)} Theorem~\ref{thm:peter-weyl} for $S_3$. The six basis vectors $e_g$ of $\mathbb{C}S_3$ on the left; on the right the target of $\mathrm{PW}$, three square matrices with $1 + 1 + 4 = 6$ entries in all, for the trivial representation, the sign representation and $U$ (Example~\ref{ex:s3-all-simple}). The map $\mathrm{PW}$ is a linear bijection between the two six-dimensional spaces, and it turns multiplication of $g$ by $h_1$ on the left and by $h_2^{-1}$ on the right into multiplication of each matrix by $\rho(h_1)$ on the left and by $\rho(h_2)^{-1}$ on the right.
+%% <<< END ADDED
+
+\subsection{Two Examples from the Board}\label{sub:pw-examples}
+
+\begin{exbox}[{Peter--Weyl for $\mathbb{Z}/4\mathbb{Z}$}]\label{ex:peter-weyl-z4}
+Let $G = \mathbb{Z}/4\mathbb{Z} = \{0, 1, 2, 3\}$; the identity is $0$. In the permutation basis $e_0, e_1, e_2, e_3$ of $\mathbb{C}G$, the element $j$ sends $e_k$ to $e_{j+k}$, so $\rho_{\mathbb{C}G}(0) = \mathrm{Id}$ and
+\[ \rho_{\mathbb{C}G}(1) = \begin{pmatrix} 0&0&0&1 \\ 1&0&0&0 \\ 0&1&0&0 \\ 0&0&1&0 \end{pmatrix}, \quad \rho_{\mathbb{C}G}(2) = \begin{pmatrix} 0&0&1&0 \\ 0&0&0&1 \\ 1&0&0&0 \\ 0&1&0&0 \end{pmatrix}, \quad \rho_{\mathbb{C}G}(3) = \begin{pmatrix} 0&1&0&0 \\ 0&0&1&0 \\ 0&0&0&1 \\ 1&0&0&0 \end{pmatrix}. \]
+The simple representations are the four one-dimensional representations $S_k = \mathbb{C}_k$, $0 \leq k \leq 3$, with $\rho_k(j) = [i^{jk}]$ (Proposition~\ref{prop:cyclic-one-dimensional} for $N = 4$, where $e^{2\pi i/4} = i$; Theorem~\ref{thm:cyclic-simple-complex}). Each occurs once in $\mathbb{C}G$ (Proposition~\ref{prop:regular-decomposition}), so in a basis adapted to $\mathbb{C}G \cong S_0 \oplus S_1 \oplus S_2 \oplus S_3$ the same representation is diagonal:
+\[ \rho(0) = \mathrm{Id}, \quad \rho(1) = \operatorname{diag}(1, i, -1, -i), \quad \rho(2) = \operatorname{diag}(1, -1, 1, -1), \quad \rho(3) = \operatorname{diag}(1, -i, -1, i). \]
+Such a basis is $f_k = \sum_{j=0}^{3} i^{-jk}e_j$, $0 \leq k \leq 3$: shifting the index, $\rho_{\mathbb{C}G}(1)(f_k) = \sum_j i^{-jk}e_{j+1} = i^k f_k$.
+
+\emph{The map $\mathrm{PW}$.} Each $\operatorname{Hom}(S_k, S_k)$ consists of $1 \times 1$ matrices, and $\phi_{S_k}(x) = \big[\sum_j i^{jk}a_j\big]$. Reading off the diagonal entries above, for $x = a_0e_0 + a_1e_1 + a_2e_2 + a_3e_3$,
+\[ \mathrm{PW}(x) = \big([a_0 + a_1 + a_2 + a_3],\ [a_0 + ia_1 - a_2 - ia_3],\ [a_0 - a_1 + a_2 - a_3],\ [a_0 - ia_1 - a_2 + ia_3]\big). \]
+
+\emph{The matrix of $x$ on $\mathbb{C}G$.} In the permutation basis, adding up the four permutation matrices with the coefficients $a_j$,
+\[ \phi_{\mathbb{C}G}(x) = \begin{pmatrix} a_0&a_3&a_2&a_1 \\ a_1&a_0&a_3&a_2 \\ a_2&a_1&a_0&a_3 \\ a_3&a_2&a_1&a_0 \end{pmatrix}. \]
+
+\emph{WS 19.6 in this example.} Suppose the four entries of $\mathrm{PW}(x)$ vanish. In the adapted basis, $\phi_{\mathbb{C}G}(x)$ is the diagonal matrix with these four entries (Lemma~\ref{lem:phi-v-iso-sum}), so it is $0$; this is step (1). The matrix in the permutation basis is then $0$ as well, and its first column is $\phi_{\mathbb{C}G}(x)(e_0) = (a_0, a_1, a_2, a_3)$ (Lemma~\ref{lem:regular-recovers-x}); so $x = 0$, which is step (2). The lecture chose an abelian group so that all blocks are $1 \times 1$; for $S_3$ the adapted basis gives blocks of sizes $1$, $1$, $2$, $2$ (Proposition~\ref{prop:regular-decomposition}, Example~\ref{ex:s3-hexagon}).
+\srcline{board 12/2}
+\end{exbox}
+
+\textbf{Transcription note (board page 12/2).} The handwritten page has $i$ and $-i$ as the last diagonal entries of $\rho(1)$ and $\rho(3)$, and $-a_3$ in the second entry of $\mathrm{PW}(x)$. The entries are $i^{jk}$, which gives $-i$, $i$ and $-ia_3$; the transcript of the lecture has ``one, $i$, negative one, negative $i$'' for $\rho(1)$, and the fourth entry on the page, $a_0 - ia_1 - a_2 + ia_3$, agrees with this.
+
+\textit{(Not from class.)} A direct check of injectivity in Example~\ref{ex:peter-weyl-z4}: the four entries of $\mathrm{PW}(x)$ are the products of the rows of the matrix $(i^{jk})_{0 \leq k, j \leq 3}$ with $(a_0, a_1, a_2, a_3)$, and this matrix is invertible, because its rows $\chi_0, \ldots, \chi_3$ are orthogonal for $\langle \chi, \psi \rangle = \sum_j \chi(j)\,\overline{\psi(j)}$ (Lemma~\ref{lem:sum-roots-of-unity}). The map $x \mapsto \mathrm{PW}(x)$ for a cyclic group is called the discrete Fourier transform.
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, font=\small, x=0.85cm, y=0.62cm]
+\begin{scope}
+\fill[red!70!black!14] (-0.42,-3.45) rectangle (0.42,0.45);
+\foreach \r/\a/\b/\c/\d in {0/a_0/a_3/a_2/a_1, 1/a_1/a_0/a_3/a_2, 2/a_2/a_1/a_0/a_3, 3/a_3/a_2/a_1/a_0} {
+  \node[red!70!black] at (0,-\r) {$\a$}; \node at (1,-\r) {$\b$}; \node at (2,-\r) {$\c$}; \node at (3,-\r) {$\d$};
+}
+\draw[thick] (-0.5,0.5) to[bend right=14] (-0.5,-3.5); \draw[thick] (3.5,0.5) to[bend left=14] (3.5,-3.5);
+\node[red!70!black, font=\scriptsize] at (0,1.0) {$\phi_{\mathbb{C}G}(x)(e_0) = x$};
+\node[align=center, font=\scriptsize] at (1.5,-4.6) {permutation basis $e_0, e_1, e_2, e_3$:\\the first column lists the coefficients of $x$};
+\end{scope}
+\draw[<->, thick] (4.3,-1.5) -- node[above, font=\scriptsize, align=center] {same linear map,\\another basis} (7.5,-1.5);
+\begin{scope}[xshift=7.4cm]
+\foreach \r in {0,1,2,3} { \foreach \c in {0,1,2,3} { \ifnum\r=\c \else \node[black!45] at (\c,-\r) {$0$}; \fi } }
+\foreach \k in {0,1,2,3} { \fill[blue!70!black!14] (\k-0.42,-\k-0.45) rectangle (\k+0.42,-\k+0.45); \node[blue!70!black] at (\k,-\k) {$p_\k$}; }
+\draw[thick] (-0.5,0.5) to[bend right=14] (-0.5,-3.5); \draw[thick] (3.5,0.5) to[bend left=14] (3.5,-3.5);
+\node[blue!70!black, font=\scriptsize] at (1.5,1.0) {$p_k = \phi_{S_k}(x) = \sum_j i^{jk}a_j$};
+\node[align=center, font=\scriptsize] at (1.5,-4.6) {basis adapted to $S_0 \oplus S_1 \oplus S_2 \oplus S_3$:\\the diagonal lists the entries of $\mathrm{PW}(x)$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\textit{(Not from lecture; figure added.)} The two bases in Example~\ref{ex:peter-weyl-z4}. Left: the matrix of $\phi_{\mathbb{C}G}(x)$ in the permutation basis; its first column (red) is $x$. Right: the same linear map in the basis adapted to the simple representations; its diagonal (blue) lists the four entries of $\mathrm{PW}(x)$. If the entries on the right vanish, the map is $0$, so the matrix on the left is $0$, and with it its first column.
+%% <<< END ADDED
+
+\begin{exbox}[{$\phi_V$ Has a Kernel for $S_3$ Acting on $\{1, 2, 3\}$}]\label{ex:phi-kernel-s3}
+Step (2) of WS 19.6 uses that $G$ acts on itself (Lemma~\ref{lem:regular-recovers-x}). For another permutation representation the statement fails. Let $S_3$ act on $\{1, 2, 3\}$, let $V = \mathbb{C}\{1, 2, 3\}$ (Definition~\ref{def:permutation-representation-g-set}), and let
+\[ x = a\,e_{e} + b\,e_{(1\,2\,3)} + c\,e_{(1\,3\,2)} + d\,e_{(1\,2)} + e'\,e_{(2\,3)} + f\,e_{(1\,3)} \in \mathbb{C}S_3; \]
+on the board the coefficient of $e_{(2\,3)}$ is called $e$. Adding up the six permutation matrices with these coefficients,
+\[ \phi_V(x) = \begin{pmatrix} a + e' & c + d & b + f \\ b + d & a + f & c + e' \\ c + f & b + e' & a + d \end{pmatrix}. \]
+For $a = b = c = 1$ and $d = e' = f = -1$ this is the zero matrix, although $x \neq 0$: the element $x = \sum_g \sgn(g)\,e_g$ is in the kernel of $\phi_V$.
+
+This does not contradict WS 19.6: $x$ is not in the kernel of $\mathrm{PW}$. On the sign representation (Example~\ref{ex:one-dimensional-representations}) it acts by $\phi_{\mathrm{sign}}(x) = \big[\sum_g \sgn(g)^2\big] = [6]$. It is invisible in $V$ because $V$ is the direct sum of the trivial representation and $U$ (Proposition~\ref{prop:k123-direct-sum}, Example~\ref{ex:s3-three-simple}), in which the sign representation does not occur; and $\phi_{\mathrm{triv}}(x) = \big[\sum_g \sgn(g)\big] = [0]$ and $\phi_U(x) = 0$, because it is the restriction of $\phi_V(x) = 0$ to the subrepresentation $U$.
+\srcline{board 12/2}
+\end{exbox}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, x=0.62cm, y=0.62cm]
+\begin{scope}
+\draw[black!35, very thin, step=1] (0,0) grid (6,6);
+\fill[blue!70!black!20] (0,5) rectangle (1,6); \draw[blue!70!black, thick] (0,5) rectangle (1,6);
+\fill[orange!85!black!28] (1,4) rectangle (2,5); \draw[orange!85!black, thick] (1,4) rectangle (2,5);
+\fill[red!70!black!18] (2,2) rectangle (4,4); \draw[red!70!black, thick] (2,2) rectangle (4,4);
+\fill[red!70!black!18] (4,0) rectangle (6,2); \draw[red!70!black, thick] (4,0) rectangle (6,2);
+\draw[thick] (0,0) rectangle (6,6);
+\node[blue!70!black, anchor=east] at (-0.2,5.5) {$\phi_{\mathrm{triv}}(x)$};
+\node[orange!85!black, anchor=east] at (-0.2,4.5) {$\phi_{\mathrm{sign}}(x)$};
+\node[red!70!black] at (3,3) {$\phi_U(x)$}; \node[red!70!black] at (5,1) {$\phi_U(x)$};
+\node[black!55] at (4.6,4.6) {\normalsize $0$}; \node[black!55] at (1.4,1.4) {\normalsize $0$};
+\node[align=center] at (3,6.9) {$\phi_{\mathbb{C}S_3}(x)$ on $\mathbb{C}S_3 \cong \mathrm{triv} \oplus \mathrm{sign} \oplus U \oplus U$};
+\node[align=center] at (3,-1.15) {for $x = \sum_g \operatorname{sgn}(g)\,e_g$: blocks $0$, \textcolor{orange!85!black}{$6$}, $0$, $0$\\so $\phi_{\mathbb{C}S_3}(x) \neq 0$};
+\end{scope}
+\begin{scope}[xshift=7.6cm, yshift=0.93cm]
+\draw[black!35, very thin, step=1] (0,0) grid (3,3);
+\fill[blue!70!black!20] (0,2) rectangle (1,3); \draw[blue!70!black, thick] (0,2) rectangle (1,3);
+\fill[red!70!black!18] (1,0) rectangle (3,2); \draw[red!70!black, thick] (1,0) rectangle (3,2);
+\draw[thick] (0,0) rectangle (3,3);
+\node[blue!70!black, anchor=east] at (-0.2,2.5) {$\phi_{\mathrm{triv}}(x)$};
+\node[red!70!black] at (2,1) {$\phi_U(x)$};
+\node[align=center] at (1.5,5.4) {$\phi_V(x)$ on $V = \mathbb{C}\{1,2,3\} \cong \mathrm{triv} \oplus U$};
+\node[align=center] at (1.5,-2.65) {for the same $x$: blocks $0$, $0$\\so $\phi_V(x) = 0$; no block sees the sign};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\textit{(Not from lecture; figure added.)} Example~\ref{ex:phi-kernel-s3} in blocks (Lemma~\ref{lem:phi-v-iso-sum}). Left: in a basis adapted to $\mathbb{C}S_3 \cong \mathrm{triv} \oplus \mathrm{sign} \oplus U \oplus U$, the matrix of $\phi_{\mathbb{C}S_3}(x)$ has four blocks, and every simple representation has a block. Right: on $V = \mathbb{C}\{1, 2, 3\}$ there are only the blocks of the trivial representation and of $U$. The element $x = \sum_g \sgn(g)\,e_g$ acts by $6$ on the sign representation and by $0$ on the other two, so it acts by $0$ on $V$ and not on $\mathbb{C}S_3$.
+%% <<< END ADDED
 
 % ============================================================================
 % SECTION: CHARACTERS SEPARATE CONJUGACY CLASSES (Problem Set 11, Problem 11.3)
@@ -14730,6 +14935,7 @@ So over $\mathbb{C}$ the inequality of Corollary~\ref{cor:simples-at-most-classe
     \item \textbf{To build a character table ($G$ finite, $\mathbb{Q} \subseteq k$).} List the conjugacy classes and their sizes, $|\operatorname{Conj}(g)| = |G|/|C_G(g)|$. Start with the trivial representation, the one-dimensional representations and the permutation representations; subtract the characters of known summands; multiply characters ($\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\chi_W(g)$, in particular twist by the sign). A row with $\langle \chi, \chi \rangle = 1$ is simple (Lemma~\ref{lem:simplicity-test}). The multiplicity of a simple $S$ in $V$ is $\langle \chi_V, \chi_S \rangle / \langle \chi_S, \chi_S \rangle$, and $\langle \chi_V, \chi_V \rangle = \sum_i a_i^2\langle \chi_{S_i}, \chi_{S_i} \rangle$ (Proposition~\ref{prop:multiplicities-from-character}); what is left after subtracting the known summands is the character of a representation. When there are as many pairwise non-isomorphic simple rows as conjugacy classes, the table is complete (Corollary~\ref{cor:simples-at-most-classes}; for $S_4$, Theorem~\ref{thm:character-table-s4}).
     \item \textbf{To check that a list of simple complex representations is complete ($G$ finite).} The squares of their dimensions must add up to $|G|$ (Corollary~\ref{cor:sum-of-squares}); for $S_4$, $1 + 1 + 9 + 9 + 4 = 24$. Every simple representation occurs in the regular representation $\mathbb{C}G$, whose character is $|G|$ at $e$ and $0$ elsewhere (Propositions~\ref{prop:character-regular} and~\ref{prop:regular-decomposition}).
     \item \textbf{To find the one-dimensional representations of $G$.} They are the homomorphisms $\rho: G \to k^\times$. Such a $\rho$ is constant on conjugacy classes and equal to $1$ on commutators (Propositions~\ref{prop:characters-constant-conjugacy-classes} and~\ref{prop:characters-kill-commutators}), and $\rho(g)^n = 1$ when $g^n = e$; this bounds the candidates. To show that a candidate exists, write it as a homomorphism out of an abelian quotient of $G$ (for $A_4$: three of them, through $A_4/V_4 \cong \mathbb{Z}/3\mathbb{Z}$, Proposition~\ref{prop:a4-one-dimensional}).
+    \item \textbf{To show that $x = \sum_g a_ge_g \in \mathbb{C}G$ is zero.} Let $x$ act on $\mathbb{C}G$ itself and apply the result to $e_e$: $\phi_{\mathbb{C}G}(x)(e_e) = x$ (Lemma~\ref{lem:regular-recovers-x}). So $x = 0$ as soon as $x$ acts by $0$ on every simple representation, because then it acts by $0$ on every representation (WS 19.6, Proposition~\ref{prop:peter-weyl-injective}).
     \item \textbf{To show a homomorphism out of a simple group is injective.} Show it is not trivial (WS 7.1, \ref{sec:simple}).
     \item \textbf{To show a nontrivial $N \trianglelefteq A_n$ ($n \geq 5$) is all of $A_n$.} Use a commutator $g(i\,j\,k)g^{-1}(i\,j\,k)^{-1}$ to get a $3$-cycle into $N$; conjugation then brings all $3$-cycles, which generate $A_n$ (\ref{sec:simple}).
     \item \textbf{To show $h$ is not a commutator.} Find a character $\chi$ with $\chi(h) \neq e_A$ (\ref{sec:commutators}); in $S_n$, use $\sgn$.
@@ -14786,6 +14992,7 @@ Here $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$. Further facts: the r
     \item The pairing has $\chi(g^{-1})$ in the first factor. The inverse may be dropped when every $g$ is conjugate to $g^{-1}$, as in $S_n$ (Lemma~\ref{lem:permutation-conjugate-inverse}), or over $\mathbb{R}$; in general it may not. For $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{C}$ and the row $\chi_1 = (1, i, -1, -i)$, the sum without inverses is $\frac14(1 + i^2 + 1 + i^2) = 0$, while $\langle \chi_1, \chi_1 \rangle = 1$ (Example~\ref{ex:cyclic-rows-orthonormal}).
     \item The regular representation is not simple (for $|G| > 1$), and a simple representation $S$ occurs in it $\dim S$ times, not once: in $\mathbb{C}S_3$ the two-dimensional $U$ occurs twice, on the short and on the long edges of the hexagon (Example~\ref{ex:s3-hexagon}).
     \item A real character does not mean real matrices: the two-dimensional representation $W$ of $Q_8$ has the real character $(2, -2, 0, 0, 0, 0, 0, 0)$ and cannot be written with real matrices (Corollary~\ref{cor:q8-not-real}). And a conjugacy class of $G$ can split in a normal subgroup: the $3$-cycles are one class of $S_4$ and two classes of $A_4$ (Proposition~\ref{prop:a4-classes}).
+    \item An element $x \neq 0$ of $\mathbb{C}G$ can act by $0$ on a representation $V$: $\sum_g \sgn(g)\,e_g \in \mathbb{C}S_3$ acts by $0$ on $\mathbb{C}\{1, 2, 3\}$ (Example~\ref{ex:phi-kernel-s3}). Only the regular representation, or all simple representations together, detect every $x$ (Lemma~\ref{lem:regular-recovers-x}, Proposition~\ref{prop:peter-weyl-injective}).
 \end{enumerate}
 
 \chapter{Course Chronology}\label{ch:chronology}
@@ -14842,7 +15049,8 @@ Wed Nov 18 \newline lecture; Worksheet 18 & The character table: one column per 
 Thu Nov 19 \newline Problem Set 10 (submitted) & Elements of a finite group act diagonalizably over $\mathbb{C}$, and $\chi_V(g^{-1}) = \overline{\chi_V(g)}$; annihilators, $V$ simple iff $V^\vee$ simple; $\operatorname{Hom}(V, W)$ as a representation of $G \times H$, simple over $\mathbb{C}$; the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ & \ref{sec:hom-representation} (10.1), \ref{sec:dual-representations} (10.2), \ref{sec:schur-multiplicities} (10.3), \ref{sec:character-table} (10.4) \\
 Fri Nov 20 \newline lecture & Representations of $\mathbb{Z}/N\mathbb{Z}$ as matrices with $g^N = \mathrm{Id}$; roots of unity, the $N$ one-dimensional complex representations and the character tables for $N = 5$ and $N = 4$; these are all the simple complex representations, so a complex matrix with $g^N = \mathrm{Id}$ is diagonalizable; $\operatorname{Tr}(g^{-1}) = \overline{\operatorname{Tr}(g)}$ (WS 16.4--16.5); rotation by $90^\circ$ over $\mathbb{C}$; a representation of $\mathbb{Z}/p\mathbb{Z}$ in characteristic $p$ & \ref{sec:cyclic-representations}; \ref{sec:hom-representation} (16.4--16.5) \\
 Mon Nov 23 \newline lecture & Conjugacy classes of $S_4$; the character table of $S_4$: trivial, sign, $V_2$ (from the permutation representation), its twist by the sign, and a two-dimensional representation found by decomposing $\chi_2^2$; completeness; the two-dimensional representation comes from $S_4/K \cong S_3$; the regular representation (definition) & \ref{sec:character-table-s4} \\
-Mon Nov 30 \newline lecture; Worksheet 19 & Summary of the theory and the two facts still missing; the regular representation and its character; every simple representation occurs, with multiplicity its dimension; $|G| = \sum_i (\dim S_i)^2$; $S_3$ on a hexagon; $\mathbb{C}G$ as a representation of $G \times G$ and the Peter--Weyl map (statement) & \ref{sec:regular-decomposition} (19.1--19.4), \ref{sec:peter-weyl} \\
+Mon Nov 30 \newline lecture; Worksheet 19 & Summary of the theory and the two facts still missing; the regular representation and its character; every simple representation occurs, with multiplicity its dimension; $|G| = \sum_i (\dim S_i)^2$; $S_3$ on a hexagon; the Peter--Weyl map (statement) & \ref{sec:regular-decomposition} (19.1--19.4), \ref{sec:peter-weyl} \\
+Wed Dec 2 \newline lecture; Worksheet 19 & $\mathbb{C}G$ as a representation of $G \times G$; $\phi_V$ and $\mathrm{PW}$ commute with $G \times G$; $\mathrm{PW}$ is injective; the Peter--Weyl theorem; $\mathbb{Z}/4\mathbb{Z}$ worked out in two bases; $\phi_V$ has a kernel for $S_3$ on $\{1, 2, 3\}$ & \ref{sec:peter-weyl} (19.5--19.6) \\
 Thu Dec 10 \newline Problem Set 11 (submitted Dec 1) & The quaternion group $Q_8$: the character of its two-dimensional representation, simplicity, no real form; $A_4$: conjugacy classes, the three one-dimensional representations, a three-dimensional simple representation; two elements with equal character values in all representations are conjugate, through the representations $V_j \subseteq \mathbb{C}^G$ & \ref{sec:q8-a4} (11.1, 11.2), \ref{sec:characters-separate-classes} (11.3) \\
 Tue Oct 13 \newline Problem Set 6 (submitted) & Normality is not transitive; simple abelian groups; groups of order $p^2$; the order of $GL_n(\mathbb{F}_p)$ & \ref{sec:normal-sources} (6.1), \ref{sec:simple} (6.2), \ref{sec:p-groups} (6.3, 6.4) \\
 \end{longtable}}
@@ -15787,6 +15995,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em Homomorphisms Preserve Identity and Inverses\dotfill \pageref{prop:homomorphisms-preserve-identity-inverses}\par
 \noindent\hangindent=1em Homomorphisms That Leave $A_N$\dotfill \pageref{lem:leave-an}\par
 \noindent\hangindent=1em Homomorphisms $\mathbb{Z}/p\mathbb{Z} \to \operatorname{Aut}(\mathbb{Z}/q\mathbb{Z})$\dotfill \pageref{prop:hom-zp-aut-zq}\par
+\noindent\hangindent=1em $\operatorname{Hom}(S, S)$ under Multiplication on the Left\dotfill \pageref{lem:hom-left-multiplication}\par
 \noindent\hangindent=1em $\operatorname{Hom}(V, W)$ Is a Representation\dotfill \pageref{prop:hom-is-representation}\par
 \noindent\hangindent=1em $\operatorname{Hom}(V, W)$ Is a Representation of $G \times H$\dotfill \pageref{prop:hom-product-representation}\par
 \noindent\hangindent=1em $\operatorname{Hom}(V, W)$ Is Simple over $\mathbb{C}$\dotfill \pageref{prop:hom-product-simple}\par
@@ -15858,6 +16067,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em Permutations of the Basis Give Invertible Linear Maps\dotfill \pageref{cor:permutations-basis-give-invertible-linear-maps}\par
 \noindent\hangindent=1em $p$-Groups Are Solvable\dotfill \pageref{cor:p-groups-solvable}\par
 \noindent\hangindent=1em $\phi_V$ and the Peter--Weyl Map Commute with $G \times G$\dotfill \pageref{prop:phi-v-equivariant}\par
+\noindent\hangindent=1em $\phi_V$ under Isomorphisms and Direct Sums\dotfill \pageref{lem:phi-v-iso-sum}\par
 \noindent\hangindent=1em Pointwise Products of Homomorphisms\dotfill \pageref{prop:pointwise-products-homomorphisms}\par
 \noindent\hangindent=1em Preimages and Images of Normal Subgroups\dotfill \pageref{prop:preimages-images-normal-subgroups}\par
 \noindent\hangindent=1em Preimages of Subgroups of $G/N$\dotfill \pageref{prop:preimages-subgroups-quotient}\par
@@ -16037,6 +16247,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em When Two Group Elements Move $x$ to the Same Place\dotfill \pageref{prop:when-two-group-elements-move-x-same-place}\par
 \noindent\hangindent=1em Which $A_n$ Are Simple\dotfill \pageref{cor:which-an-simple}\par
 \noindent\hangindent=1em Words in a Single Generator\dotfill \pageref{lem:words-single-generator-collapse}\par
+\noindent\hangindent=1em $x$ Is Recovered from Its Action on $\mathbb{C}G$\dotfill \pageref{lem:regular-recovers-x}\par
 \noindent\hangindent=1em $\mathbb{Z}$ Has No Composition Series\dotfill \pageref{prop:z-no-composition-series}\par
 \noindent\hangindent=1em $\mathbb{Z}/4\mathbb{Z} \cong U_5$\dotfill \pageref{prop:z-4z-iso-u5}\par
 \noindent\hangindent=1em $\mathbb{Z}/n\mathbb{Z}$ Is a Field if and only if $n$ Is Prime\dotfill \pageref{prop:z-nz-field-if-only-if-n-prime}\par

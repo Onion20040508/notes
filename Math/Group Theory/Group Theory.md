@@ -74,7 +74,7 @@ graph TD
   X1 -.->|2| C9
   X1 -.->|8| C11
   X1 -.->|15| C12
-  X1 -.->|2| C13
+  X1 -.->|4| C13
   X2 -.->|10| C1
   X2 -.->|5| C2
   X2 -.->|2| C4
@@ -96,7 +96,7 @@ graph TD
 - [[· 13 The Regular Representation]]
 
 ## Planned topics (syllabus)
-First half (before fall break): groups and group actions ✓; the orbit–stabilizer theorem ✓; normal subgroups and quotient groups ✓; the isomorphism theorems (first ✓, second ✓, third stated); the Sylow theorems ✓ (§54–§55); solvable groups ✓ (§48–§49); composition series and the Jordan–Hölder theorem ✓ (§50–§52); simplicity of alternating groups ✓ and of $PSL_n(F)$ (stated); classification of small simple groups ✓ (orders ≤ 100, §56; orders 30, 56, 90 and 60 on Problem Sets 7 and 8); solvable and nilpotent groups; direct and semidirect products ✓ (§57–§60); central and abelian extensions, ideally culminating in the Schur–Zassenhaus theorem. Second half: the representation theory of finite groups (begun: §61–§77; Maschke's theorem ✓, Schur's Lemma ✓, characters and the character table ✓; the character tables of the cyclic groups ✓, of $S_4$ ✓ and of $A_4$ ✓; the regular representation ✓, the Peter–Weyl theorem stated; as many simple complex representations as conjugacy classes ✓).
+First half (before fall break): groups and group actions ✓; the orbit–stabilizer theorem ✓; normal subgroups and quotient groups ✓; the isomorphism theorems (first ✓, second ✓, third stated); the Sylow theorems ✓ (§54–§55); solvable groups ✓ (§48–§49); composition series and the Jordan–Hölder theorem ✓ (§50–§52); simplicity of alternating groups ✓ and of $PSL_n(F)$ (stated); classification of small simple groups ✓ (orders ≤ 100, §56; orders 30, 56, 90 and 60 on Problem Sets 7 and 8); solvable and nilpotent groups; direct and semidirect products ✓ (§57–§60); central and abelian extensions, ideally culminating in the Schur–Zassenhaus theorem. Second half: the representation theory of finite groups (begun: §61–§77; Maschke's theorem ✓, Schur's Lemma ✓, characters and the character table ✓; the character tables of the cyclic groups ✓, of $S_4$ ✓ and of $A_4$ ✓; the regular representation ✓, the Peter–Weyl theorem ✓; as many simple complex representations as conjugacy classes ✓).
 
 ## Central results
 - [[Cancellation Laws in Groups]] (§2.1)
@@ -154,7 +154,7 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Character Table of A4]] (§74.9)
 - [[Decomposition of the Regular Representation]] (§75.3)
 - [[Sum of Squares of the Dimensions]] (§75.4)
-- [[Peter–Weyl Theorem for Finite Groups]] (§76.2)
+- [[Peter–Weyl Theorem for Finite Groups]] (§76.6)
 - [[Characters Separate Conjugacy Classes]] (§77.6)
 - [[Number of Simple Representations Equals Number of Conjugacy Classes]] (§77.9)
 
@@ -171,7 +171,7 @@ The results from other subjects that this course's proofs and definitions cite m
 **[[Linear Algebra]]**
 - [[§37 Determinants#^ladr-9-49|Theorem 9.49: Determinant is multiplicative]] (4)
 - [[§37 Determinants#^ladr-9-50|Theorem 9.50: Invertible ⟺ nonzero determinant]] (4)
-- [[§7 Vector Space of Linear Maps#^ladr-3-4|Lemma 3.4: Linear map lemma]] (3)
+- [[§7 Vector Space of Linear Maps#^ladr-3-4|Lemma 3.4: Linear map lemma]] (4)
 - [[§37 Determinants#^ladr-9-57|Theorem 9.57: Helpful results in evaluating determinants]] (3)
 - [[§9 Matrices#^ladr-3-43|Theorem 3.43: Matrix of product of linear maps]] (2)
 - [[Gram–Schmidt procedure]] (2)

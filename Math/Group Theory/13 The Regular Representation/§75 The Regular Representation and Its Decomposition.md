@@ -141,6 +141,8 @@ Simplicity of $S$ is not used: by the same computation, every finite-dimensional
 
 *Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§67 Characters of Representations#^lem-67-3|§67.3]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^cor-70-9|§70.9]], [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]
 
+The lecture of 12/2 named the use of this result: simple representations are defined abstractly, and the regular representation is one concrete place in which all of them are found. If a simple representation of $G$ exists, it occurs inside $\mathbb{C}G$.
+
 > [!theorem] Corollary §75.4: The Sum of the Squares of the Dimensions
 > Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Then
 >

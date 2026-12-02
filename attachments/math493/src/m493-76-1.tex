@@ -1,0 +1,20 @@
+% Figure from MATH 493 notes, section 76. Compile with the notes preamble.
+\begin{tikzpicture}[>=Stealth, font=\small, x=0.85cm, y=0.62cm]
+\begin{scope}
+\fill[red!70!black!14] (-0.42,-3.45) rectangle (0.42,0.45);
+\foreach \r/\a/\b/\c/\d in {0/a_0/a_3/a_2/a_1, 1/a_1/a_0/a_3/a_2, 2/a_2/a_1/a_0/a_3, 3/a_3/a_2/a_1/a_0} {
+  \node[red!70!black] at (0,-\r) {$\a$}; \node at (1,-\r) {$\b$}; \node at (2,-\r) {$\c$}; \node at (3,-\r) {$\d$};
+}
+\draw[thick] (-0.5,0.5) to[bend right=14] (-0.5,-3.5); \draw[thick] (3.5,0.5) to[bend left=14] (3.5,-3.5);
+\node[red!70!black, font=\scriptsize] at (0,1.0) {$\phi_{\mathbb{C}G}(x)(e_0) = x$};
+\node[align=center, font=\scriptsize] at (1.5,-4.6) {permutation basis $e_0, e_1, e_2, e_3$:\\the first column lists the coefficients of $x$};
+\end{scope}
+\draw[<->, thick] (4.3,-1.5) -- node[above, font=\scriptsize, align=center] {same linear map,\\another basis} (7.5,-1.5);
+\begin{scope}[xshift=7.4cm]
+\foreach \r in {0,1,2,3} { \foreach \c in {0,1,2,3} { \ifnum\r=\c \else \node[black!45] at (\c,-\r) {$0$}; \fi } }
+\foreach \k in {0,1,2,3} { \fill[blue!70!black!14] (\k-0.42,-\k-0.45) rectangle (\k+0.42,-\k+0.45); \node[blue!70!black] at (\k,-\k) {$p_\k$}; }
+\draw[thick] (-0.5,0.5) to[bend right=14] (-0.5,-3.5); \draw[thick] (3.5,0.5) to[bend left=14] (3.5,-3.5);
+\node[blue!70!black, font=\scriptsize] at (1.5,1.0) {$p_k = \phi_{S_k}(x) = \sum_j i^{jk}a_j$};
+\node[align=center, font=\scriptsize] at (1.5,-4.6) {basis adapted to $S_0 \oplus S_1 \oplus S_2 \oplus S_3$:\\the diagonal lists the entries of $\mathrm{PW}(x)$};
+\end{scope}
+\end{tikzpicture}
