@@ -26,7 +26,7 @@ Three substantial applications of the homomorphism language, mostly from Problem
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§20 Polynomial Rings, Permutation Matrices, and Representations#^thm-20-2|Theorem §20.2: Linear Extension]]: 68 later results
-- [[§20 Polynomial Rings, Permutation Matrices, and Representations#^cor-20-3|Corollary §20.3: Permutations of the Basis Give Invertible Linear Maps]]: 67 later results
-- [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-1|Proposition §20.1: Compatibility of the Action with Composition]]: 64 later results
-- [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-5|Proposition §20.5: σ ↦ M(σ) Is an Injective Homomorphism Sₙ → GLₙ(k)]]: 60 later results
+- [[§20 Polynomial Rings, Permutation Matrices, and Representations#^thm-20-2|Theorem §20.2: Linear Extension]]: 70 later results
+- [[§20 Polynomial Rings, Permutation Matrices, and Representations#^cor-20-3|Corollary §20.3: Permutations of the Basis Give Invertible Linear Maps]]: 69 later results
+- [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-1|Proposition §20.1: Compatibility of the Action with Composition]]: 66 later results
+- [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-5|Proposition §20.5: σ ↦ M(σ) Is an Injective Homomorphism Sₙ → GLₙ(k)]]: 62 later results

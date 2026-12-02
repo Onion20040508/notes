@@ -1,0 +1,19 @@
+% Figure from MATH 493 notes, section 74. Compile with the notes preamble.
+\begin{tikzpicture}[>=Stealth, font=\scriptsize]
+\draw[->, black!55, thin] (-2.1,0) -- (2.3,0);
+\draw[->, black!55, thin] (0,-2.1) -- (0,2.3);
+\draw[black!40] (0,0) circle (1.6);
+\node[anchor=north west, black!60] at (1.6,0) {$R_0 = \mathrm{Id}_2$};
+\fill[black!60] (1.6,0) circle (1.6pt);
+\fill[orange!85!black] (-1.6,0) circle (2.2pt) node[anchor=south east] {$R_\pi = -\mathrm{Id}_2$};
+\fill[blue!70!black] (0,1.6) circle (2.2pt) node[anchor=south west] {$R = R_{\pi/2}$};
+\fill[red!70!black] (0,-1.6) circle (2.2pt) node[anchor=north west] {$-R = R_{3\pi/2}$};
+\draw[->, blue!70!black, thick] (0.25,1.58) to[bend right=40] (-1.55,0.3);
+\draw[->, red!70!black, thick] (-0.25,-1.58) to[bend left=40] (-1.55,-0.3);
+\node[blue!70!black] at (-1.55,1.45) {squaring};
+\node[red!70!black] at (-1.55,-1.45) {squaring};
+\node[anchor=west, align=left] at (3.4,1.5) {the rotations $R_\theta$ of the plane, drawn at the angle $\theta$;\\squaring doubles the angle: $R_\theta^2 = R_{2\theta}$};
+\node[anchor=west, align=left] at (3.4,0.35) {$R_\theta^2 = -\mathrm{Id}_2$ only for $\theta = \pi/2$ and $\theta = 3\pi/2$};
+\node[anchor=west, align=left] at (3.4,-0.45) {a reflection $S_\theta$ has $S_\theta^2 = \mathrm{Id}_2$};
+\node[anchor=west, align=left] at (3.4,-1.45) {so $\rho(I)$, $\rho(J) \in \{R, -R\}$, and these commute;\\but $IJ = -JI$ in $Q_8$};
+\end{tikzpicture}

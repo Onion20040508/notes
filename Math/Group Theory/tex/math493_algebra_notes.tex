@@ -336,6 +336,9 @@ $V_2$, $V_3$, $V_4$; \ $\chi_0, \ldots, \chi_4$ & The simple representations of 
 $\varphi^\ast V$ & Pullback of a representation $V$ of $H$ along a homomorphism $\varphi: G \to H$: the space $V$ with $g$ acting by $\rho_V(\varphi(g))$ (\ref{sec:character-table-s4}). \\
 $kG$ & Regular representation of a finite group $G$: basis $e_h$, $h \in G$, with $g \star e_h = e_{gh}$ (\ref{sec:character-table-s4}). \\
 $\phi_V$, \ $\mathrm{PW}$ & The linear map $\mathbb{C}G \to \operatorname{Hom}(V, V)$, $\sum_g a_ge_g \mapsto \sum_g a_g\rho_V(g)$; the Peter--Weyl map $\mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$, $x \mapsto (\phi_{S_1}(x), \ldots, \phi_{S_r}(x))$ (\ref{sec:peter-weyl}). \\
+$Q_8$, \ $W$ & The quaternion group $\{\pm\mathrm{Id}_2, \pm I, \pm J, \pm K\} \subseteq SL_2(\mathbb{C})$ and its representation on $\mathbb{C}^2$ by these matrices; in that subsection $I$, $J$, $K$ are three matrices (\ref{sec:q8-a4}). \\
+$D$, \ $C_+$, \ $C_-$; \ $\rho_c$, \ $U$ & The conjugacy classes of $A_4$ other than $\{e\}$: the double transpositions and the two classes of $3$-cycles; the one-dimensional representations $\rho_1, \rho_\omega, \rho_{\omega^2}$ and the three-dimensional simple representation of $A_4$ (\ref{sec:q8-a4}). \\
+$\mathbb{C}^G$, \ $V_j$, \ $n_e(g)$ & Functions $G \to \mathbb{C}$ with $(g \ast \phi)(h) = \phi(g^{-1}h)$, a form of the regular representation; its subrepresentation $\{\phi : \phi(hg_1) = \zeta^j\phi(h)\}$ for $g_1$ of order $m$ and $\zeta = e^{2\pi i/m}$; the number of $h$ with $h^{-1}gh = g_1^e$ (\ref{sec:characters-separate-classes}). \\
 $\operatorname{Tr}$ & Trace of a matrix or of a linear map (\ref{sec:invariants}). \\
 $N \rtimes_\varphi S$, \ $S \ltimes_\varphi N$ & Semidirect product, $N$ normal, $S$ acting on $N$ via $\varphi: S \to \operatorname{Aut}(N)$ (\ref{sec:semidirect-products}). \\
 $\sigma_{(g, \lambda)}$, \ $\operatorname{Aff}(V)$ & The affine map $x \mapsto gx + \lambda$; the group of all affine maps of $V$, $\cong V \rtimes GL(V)$ (\ref{sec:affine-maps}). \\
@@ -10446,9 +10449,9 @@ Representation theory also proves theorems about groups. A first example: every 
 % ============================================================================
 \chapter{Characters}\label{ch:rep-characters}
 
-\textit{Source: Lecture and Worksheet 15 (Mon Nov 9); lecture and Worksheet 16 (Wed Nov 11); lecture (Fri Nov 13); lecture and Worksheet 17 (Mon Nov 16); lecture and Worksheet 18 (Wed Nov 18); lecture (Fri Nov 20); lecture (Mon Nov 23); Problem Set 10.}
+\textit{Source: Lecture and Worksheet 15 (Mon Nov 9); lecture and Worksheet 16 (Wed Nov 11); lecture (Fri Nov 13); lecture and Worksheet 17 (Mon Nov 16); lecture and Worksheet 18 (Wed Nov 18); lecture (Fri Nov 20); lecture (Mon Nov 23); Problem Sets 10 and 11.}
 
-By Chapter~\ref{ch:representations} (\ref{sec:simple-representations}), finite-dimensional representations of a finite group over $\mathbb{R}$ break into simple pieces (Corollary~\ref{cor:direct-sum-of-simples}; over any field in which $|G| \neq 0$, Corollary~\ref{cor:direct-sum-of-simples-general}), and the remaining question is what the simple representations are. The main tool is the character, the function $g \mapsto \operatorname{Tr} \rho_V(g)$ (\ref{sec:characters-of-representations}). The chapter starts with a first use of it: the dimension of the space of invariant vectors is the average of the traces, when the field contains $\mathbb{Q}$ (\ref{sec:invariants}). The same count, applied to the representation $\operatorname{Hom}(V, W)$, gives the number of independent homomorphisms between two representations (\ref{sec:hom-representation}). The factor $\chi_V(g^{-1})$ in this count is the character of the dual representation $V^\vee$ (\ref{sec:dual-representations}). Combined with the decomposition into simple representations, the count becomes a dot product of multiplicities: by Schur's Lemma, non-isomorphic simple representations admit only the zero homomorphism, and over $\mathbb{C}$ the homomorphisms from a simple representation to itself are the multiples of the identity (\ref{sec:schur-multiplicities}). In the character table, with one column per conjugacy class and one row per simple representation, this says that the rows are orthogonal for a pairing of class functions; hence they are linearly independent, and there are at most as many simple representations as conjugacy classes (\ref{sec:character-table}). For the cyclic group $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ this bound is attained by $N$ one-dimensional representations, one for each $N$-th root of unity, so every complex representation of $\mathbb{Z}/N\mathbb{Z}$ is a direct sum of one-dimensional ones and every complex matrix with $g^N = \mathrm{Id}$ is diagonalizable (\ref{sec:cyclic-representations}). For $S_4$ the same tools find the simple representations: starting from the trivial, the sign and the permutation representation, products of characters and the pairing produce five simple representations, of dimensions $1$, $1$, $3$, $3$, $2$, one for each conjugacy class (\ref{sec:character-table-s4}).
+By Chapter~\ref{ch:representations} (\ref{sec:simple-representations}), finite-dimensional representations of a finite group over $\mathbb{R}$ break into simple pieces (Corollary~\ref{cor:direct-sum-of-simples}; over any field in which $|G| \neq 0$, Corollary~\ref{cor:direct-sum-of-simples-general}), and the remaining question is what the simple representations are. The main tool is the character, the function $g \mapsto \operatorname{Tr} \rho_V(g)$ (\ref{sec:characters-of-representations}). The chapter starts with a first use of it: the dimension of the space of invariant vectors is the average of the traces, when the field contains $\mathbb{Q}$ (\ref{sec:invariants}). The same count, applied to the representation $\operatorname{Hom}(V, W)$, gives the number of independent homomorphisms between two representations (\ref{sec:hom-representation}). The factor $\chi_V(g^{-1})$ in this count is the character of the dual representation $V^\vee$ (\ref{sec:dual-representations}). Combined with the decomposition into simple representations, the count becomes a dot product of multiplicities: by Schur's Lemma, non-isomorphic simple representations admit only the zero homomorphism, and over $\mathbb{C}$ the homomorphisms from a simple representation to itself are the multiples of the identity (\ref{sec:schur-multiplicities}). In the character table, with one column per conjugacy class and one row per simple representation, this says that the rows are orthogonal for a pairing of class functions; hence they are linearly independent, and there are at most as many simple representations as conjugacy classes (\ref{sec:character-table}). For the cyclic group $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ this bound is attained by $N$ one-dimensional representations, one for each $N$-th root of unity, so every complex representation of $\mathbb{Z}/N\mathbb{Z}$ is a direct sum of one-dimensional ones and every complex matrix with $g^N = \mathrm{Id}$ is diagonalizable (\ref{sec:cyclic-representations}). For $S_4$ the same tools find the simple representations: starting from the trivial, the sign and the permutation representation, products of characters and the pairing produce five simple representations, of dimensions $1$, $1$, $3$, $3$, $2$, one for each conjugacy class (\ref{sec:character-table-s4}). Problem Set 11 adds two groups: the quaternion group $Q_8$, with a simple two-dimensional representation whose character is real although it cannot be written with real matrices, and $A_4$, with four conjugacy classes and simple representations of dimensions $1$, $1$, $1$, $3$ (\ref{sec:q8-a4}).
 
 % ============================================================================
 % SECTION: INVARIANT VECTORS (Worksheet 15; lecture Mon Nov 9)
@@ -13611,13 +13614,458 @@ Let $G$ be a finite group. $G$ acts on the set $G$ by left multiplication, $g \s
 That left multiplication is an action is checked in the proof of Cayley's Theorem (Theorem~\ref{thm:cayleys-theorem}). The lecture closes with two questions to think about over the break: what is the character of the regular representation, and why does every simple representation of $G$ occur in it. The lecture of 11/30 answers both: the character is $|G|$ at $e$ and $0$ elsewhere (Proposition~\ref{prop:character-regular}), and every simple representation occurs in $\mathbb{C}G$, with multiplicity equal to its dimension (Proposition~\ref{prop:regular-decomposition}).
 
 % ============================================================================
+% SECTION: THE GROUPS Q_8 AND A_4 (Problem Set 11, Problems 11.1 and 11.2)
+% ============================================================================
+\section{\texorpdfstring{The Groups $Q_8$ and $A_4$}{The Groups Q₈ and A₄}}\label{sec:q8-a4}
+
+\textit{Source: Problem Set 11, Problems 11.1 and 11.2 (submitted). In the submitted proofs, ``part ($k$)'' means part ($k$) of the same problem, and (11.1.1), (11.2.1), (11.2.2) are the numbered equations of the submission.}
+
+Two more groups are treated with the tools of this chapter. For the quaternion group $Q_8$ the problem set studies one representation: its character is real, it is simple, and yet it cannot be written with real matrices. For the alternating group $A_4$ it finds the conjugacy classes and four simple representations; since there are four conjugacy classes, these are all (Corollary~\ref{cor:character-table-a4}).
+
+\subsection{\texorpdfstring{The Quaternion Group $Q_8$}{The Quaternion Group Q₈}}\label{sub:q8}
+
+\begin{defbox}[{The Quaternion Group $Q_8$}]\label{def:quaternion-group}
+Let
+\[ I = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}, \qquad J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}, \qquad K = \begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}, \]
+three complex $2 \times 2$ matrices. The \textbf{quaternion group} is
+\[ Q_8 = \{\pm \mathrm{Id}_2,\ \pm I,\ \pm J,\ \pm K\}, \]
+a subgroup of $SL_2(\mathbb{C})$ with eight elements (Lemma~\ref{lem:q8-subgroup}). The problem set calls it the quaternion eight group.
+\srcline{PS 11.1}
+\end{defbox}
+
+In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is not the identity matrix, which is written $\mathrm{Id}_2$; $J$ is the negative of the rotation matrix called $J$ in Example~\ref{ex:z4-real-complex}; and $K$ is not the Klein four-group.
+
+\begin{lembox}[{$Q_8$ Is a Subgroup of $SL_2(\mathbb{C})$}]\label{lem:q8-subgroup}
+The matrices of Definition~\ref{def:quaternion-group} satisfy
+\[ I^2 = J^2 = K^2 = -\mathrm{Id}_2, \qquad IJ = K = -JI, \qquad JK = I = -KJ, \qquad KI = J = -IK, \]
+and each of them has determinant $1$. Consequently $Q_8$ is a subgroup of $SL_2(\mathbb{C})$, it has exactly eight elements, and it is not abelian.
+\srcline{PS 11.1; not from class}
+\end{lembox}
+
+\begin{proof}
+\textit{(The problem set states that $Q_8$ is a subgroup; the check is filled in.)} \emph{The products.} Multiplying the matrices,
+\[ I^2 = \begin{pmatrix} i^2 & 0 \\ 0 & (-i)^2 \end{pmatrix} = -\mathrm{Id}_2, \qquad J^2 = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix} = -\mathrm{Id}_2, \qquad K^2 = \begin{pmatrix} i^2 & 0 \\ 0 & i^2 \end{pmatrix} = -\mathrm{Id}_2, \]
+\[ IJ = \begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix} = K, \qquad JI = \begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix} = -K, \qquad JK = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} = I, \]
+\[ KJ = \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix} = -I, \qquad KI = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = J, \qquad IK = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} = -J. \]
+The determinants are $\det I = i \cdot (-i) = 1$, $\det J = 0 - (1)(-1) = 1$ and $\det K = 0 - i \cdot i = 1$; also $\det(-A) = \det A$ for a $2 \times 2$ matrix. So $Q_8 \subseteq SL_2(\mathbb{C})$.
+
+\emph{Subgroup.} $Q_8$ contains $\mathrm{Id}_2$. A product of two elements of $Q_8$ is $\pm AB$ with $A, B \in \{\mathrm{Id}_2, I, J, K\}$, and by the products above $AB \in Q_8$; so $Q_8$ is closed under products. The inverses are $(\pm \mathrm{Id}_2)^{-1} = \pm \mathrm{Id}_2$ and $(\pm A)^{-1} = \mp A$ for $A \in \{I, J, K\}$, since $A \cdot (-A) = -A^2 = \mathrm{Id}_2$. So $Q_8$ is a subgroup (Proposition~\ref{prop:equivalent-subgroup-criteria}).
+
+\emph{Eight elements, not abelian.} The eight matrices are different: they are $\pm$ four matrices with different positions or values of their nonzero entries. And $IJ = K \neq -K = JI$.
+\end{proof}
+
+\begin{defbox}[{The Representation $W$ of $Q_8$}]\label{def:q8-defining-representation}
+The \textbf{representation $W$} of $Q_8$ (Definition~\ref{def:quaternion-group}) is $\mathbb{C}^2$ with each $g \in Q_8$ acting by the matrix $g$ itself: $\rho_W(g) = g$. It is the representation that $Q_8$ has because it is defined as a group of $2 \times 2$ matrices.
+\srcline{PS 11.1}
+\end{defbox}
+
+\begin{propbox}[{The Character of $W$}]\label{prop:q8-character}
+The character (Definition~\ref{def:character-representation}) of the representation $W$ of $Q_8$ (Definition~\ref{def:q8-defining-representation}) is
+\[ \chi_W(\mathrm{Id}_2) = 2, \qquad \chi_W(-\mathrm{Id}_2) = -2, \qquad \chi_W(g) = 0 \ \text{ for } g \in \{\pm I, \pm J, \pm K\}. \]
+\srcline{PS 11.1(1)}
+\end{propbox}
+
+\begin{proof}
+\textit{(Problem Set 11, Problem 11.1(1), as submitted.)} \textbf{The representation.} The group operation of $Q_8$ is matrix multiplication, since $Q_8$ is a subgroup of $\operatorname{SL}_2(\mathbb{C}) \subseteq \operatorname{GL}_2(\mathbb{C})$. The representation $W$ is $\mathbb{C}^2$ with
+\[
+\rho_W \colon Q_8 \to \operatorname{GL}_2(\mathbb{C}) = \operatorname{GL}(\mathbb{C}^2), \qquad \rho_W(g) = g ,
+\]
+i.e.\ $g$ acts on $v \in \mathbb{C}^2$ by $g \ast v = g\,v$. This is the inclusion map, a group homomorphism since $\rho_W(gh) = gh = \rho_W(g)\,\rho_W(h)$. Hence
+\[
+\chi_W(g) = \operatorname{Tr}\big(\rho_W(g)\big) = \operatorname{Tr}(g) , \qquad g \in Q_8 .
+\]
+
+\textbf{The traces.} Directly from the matrices,
+\[
+\operatorname{Tr}(\mathrm{Id}_2) = 1 + 1 = 2 , \quad \operatorname{Tr}(I) = i + (-i) = 0 , \quad \operatorname{Tr}(J) = 0 + 0 = 0 , \quad \operatorname{Tr}(K) = 0 + 0 = 0 .
+\]
+Since the trace is linear, $\operatorname{Tr}(-g) = -\operatorname{Tr}(g)$ for every $g$.
+
+\textbf{The character.} Therefore
+\[
+\begin{array}{c|cccccccc}
+g & \mathrm{Id}_2 & -\mathrm{Id}_2 & I & -I & J & -J & K & -K \\ \hline
+\chi_W(g) & 2 & -2 & 0 & 0 & 0 & 0 & 0 & 0
+\end{array}
+\]
+\end{proof}
+
+\begin{propbox}[{$W$ Is Simple}]\label{prop:q8-simple}
+For the representation $W$ of $Q_8$ (Definition~\ref{def:q8-defining-representation}), $\dim\operatorname{Hom}_{Q_8}(W, W) = 1$, and $W$ is simple (Definition~\ref{def:simple-representation}).
+\srcline{PS 11.1(2)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} in the dimension formula only $\pm\mathrm{Id}_2$ contribute, each with $4$; then the simplicity test applies.\par
+\textit{(Problem Set 11, Problem 11.1(2), as submitted. The simplicity test is Lemma~\ref{lem:simplicity-test}.)} \textbf{The dimension of $\operatorname{Hom}_{Q_8}(W, W)$.} We use the dimension formula for spaces of homomorphisms (Worksheet 16, Theorem~\ref{thm:dim-hom-g}): for a finite group $G$ and finite-dimensional representations $V, W$ of $G$ over a field containing $\mathbb{Q}$,
+\[
+\dim \operatorname{Hom}_G(V, W) = \frac{1}{|G|} \sum_{g \in G} \chi_V(g^{-1})\, \chi_W(g) .
+\]
+Here $Q_8$ is finite of order $8$, $\mathbb{C}$ contains $\mathbb{Q}$, and $W = \mathbb{C}^2$ is finite-dimensional. Taking $V = W$,
+\[
+\dim \operatorname{Hom}_{Q_8}(W, W) = \frac{1}{8} \sum_{g \in Q_8} \chi_W(g^{-1})\, \chi_W(g) . \tag{11.1.1}
+\]
+
+\textbf{The inverses.} Since $(\pm\mathrm{Id}_2)^2 = \mathrm{Id}_2$, we have $(\pm\mathrm{Id}_2)^{-1} = \pm\mathrm{Id}_2$. From the matrices, $I^2 = J^2 = K^2 = -\mathrm{Id}_2$, so $I^{-1} = -I$, $J^{-1} = -J$, $K^{-1} = -K$, and likewise $(-I)^{-1} = I$, $(-J)^{-1} = J$, $(-K)^{-1} = K$.
+
+\textbf{The sum.} By part (1), $\chi_W(g) = 0$ for $g \in \{\pm I, \pm J, \pm K\}$, so these six terms of (11.1.1) vanish. The remaining two terms are
+\[
+\chi_W(\mathrm{Id}_2^{-1})\, \chi_W(\mathrm{Id}_2) = 2 \cdot 2 = 4 , \qquad \chi_W\big((-\mathrm{Id}_2)^{-1}\big)\, \chi_W(-\mathrm{Id}_2) = (-2)(-2) = 4 .
+\]
+Hence
+\[
+\dim \operatorname{Hom}_{Q_8}(W, W) = \frac{1}{8}(4 + 4) = 1 .
+\]
+
+\textbf{Simplicity.} By the simplicity test: if $G$ is a finite group, $k$ a field containing $\mathbb{Q}$, and $V$ a finite-dimensional representation of $G$ over $k$ with $\dim \operatorname{Hom}_G(V, V) = 1$, then $V$ is simple. Its hypotheses hold for $G = Q_8$, $k = \mathbb{C}$ and $V = W$, so $W$ is simple.
+\end{proof}
+
+\begin{propbox}[{No Real Two-Dimensional Representation of $Q_8$ with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$}]\label{prop:q8-no-real}
+There is no representation $\rho: Q_8 \to GL_2(\mathbb{R})$ with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$.
+\srcline{PS 11.1(3)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} one may assume that $\rho$ takes values in $O(2)$; there the only elements with square $-\mathrm{Id}_2$ are the rotations by $\pm 90^\circ$, which commute, but $I$ and $J$ do not commute even up to the sign that $\rho$ would have to respect.\par
+\textit{(Problem Set 11, Problem 11.1(3), as submitted. The reduction to orthogonal matrices is Corollary~\ref{cor:orthogonal-matrices}.)} Suppose, for contradiction, that $\rho \colon Q_8 \to \operatorname{GL}_2(\mathbb{R})$ is a representation with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$.
+
+\textbf{Reduction to orthogonal matrices.} By the averaged inner product (Worksheet 14), a real representation of a finite group acts by orthogonal matrices in a suitable basis: there is $P \in \operatorname{GL}_2(\mathbb{R})$ with $P\rho(g)P^{-1} \in O(2)$ for all $g \in Q_8$. Then $\rho'(g) = P\rho(g)P^{-1}$ is a representation $Q_8 \to \operatorname{GL}_2(\mathbb{R})$ with $\rho'(-\mathrm{Id}_2) = P(-\mathrm{Id}_2)P^{-1} = -\mathrm{Id}_2$. Replacing $\rho$ by $\rho'$, we may assume $\rho(g) \in O(2)$ for all $g \in Q_8$.
+
+\textbf{Elements of $O(2)$ squaring to $-\mathrm{Id}_2$.} Every element of $O(2)$ is a rotation or a reflection,
+\[
+R_\theta = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix} , \qquad S_\theta = \begin{pmatrix} \cos\theta & \sin\theta \\ \sin\theta & -\cos\theta \end{pmatrix} .
+\]
+A reflection satisfies $S_\theta^2 = \mathrm{Id}_2$, since $\cos^2\theta + \sin^2\theta = 1$, so it does not square to $-\mathrm{Id}_2$. For rotations, $R_\theta^2 = R_{2\theta}$, and $R_{2\theta} = -\mathrm{Id}_2$ if and only if $2\theta \equiv \pi \pmod{2\pi}$, i.e.\ $\theta \equiv \pi/2 \pmod{\pi}$. Hence, with $R = R_{\pi/2}$,
+\[
+A \in O(2) , \ A^2 = -\mathrm{Id}_2 \quad \Longrightarrow \quad A \in \{R, -R\} .
+\]
+
+\textbf{$\rho(I)$ and $\rho(J)$ commute.} Since $I^2 = J^2 = -\mathrm{Id}_2$ in $Q_8$,
+\[
+\rho(I)^2 = \rho(I^2) = \rho(-\mathrm{Id}_2) = -\mathrm{Id}_2 , \qquad \rho(J)^2 = \rho(J^2) = -\mathrm{Id}_2 ,
+\]
+so $\rho(I), \rho(J) \in \{R, -R\}$ by the previous step. Any two elements of $\{R, -R\}$ commute, so $\rho(I)\rho(J) = \rho(J)\rho(I)$.
+
+\textbf{The contradiction.} Multiplying the matrices, $IJ = K$ and $JI = -K = (-\mathrm{Id}_2)K$ in $Q_8$. Hence
+\[
+\rho(K) = \rho(IJ) = \rho(I)\rho(J) = \rho(J)\rho(I) = \rho(JI) = \rho(-\mathrm{Id}_2)\,\rho(K) = -\rho(K) ,
+\]
+so $\rho(K) = 0$, contradicting $\rho(K) \in \operatorname{GL}_2(\mathbb{R})$. Therefore no representation $\rho \colon Q_8 \to \operatorname{GL}_2(\mathbb{R})$ with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$ exists.
+\end{proof}
+
+\textbf{Transcription note (PS 11.1(3)).} The printed problem set breaks off after ``where $\rho(-\mathrm{Id}_2)$''. The submitted solution reads the condition as $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$, which is the property that the representation $W$ has.
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, font=\scriptsize]
+\draw[->, black!55, thin] (-2.1,0) -- (2.3,0);
+\draw[->, black!55, thin] (0,-2.1) -- (0,2.3);
+\draw[black!40] (0,0) circle (1.6);
+\node[anchor=north west, black!60] at (1.6,0) {$R_0 = \mathrm{Id}_2$};
+\fill[black!60] (1.6,0) circle (1.6pt);
+\fill[orange!85!black] (-1.6,0) circle (2.2pt) node[anchor=south east] {$R_\pi = -\mathrm{Id}_2$};
+\fill[blue!70!black] (0,1.6) circle (2.2pt) node[anchor=south west] {$R = R_{\pi/2}$};
+\fill[red!70!black] (0,-1.6) circle (2.2pt) node[anchor=north west] {$-R = R_{3\pi/2}$};
+\draw[->, blue!70!black, thick] (0.25,1.58) to[bend right=40] (-1.55,0.3);
+\draw[->, red!70!black, thick] (-0.25,-1.58) to[bend left=40] (-1.55,-0.3);
+\node[blue!70!black] at (-1.55,1.45) {squaring};
+\node[red!70!black] at (-1.55,-1.45) {squaring};
+\node[anchor=west, align=left] at (3.4,1.5) {the rotations $R_\theta$ of the plane, drawn at the angle $\theta$;\\squaring doubles the angle: $R_\theta^2 = R_{2\theta}$};
+\node[anchor=west, align=left] at (3.4,0.35) {$R_\theta^2 = -\mathrm{Id}_2$ only for $\theta = \pi/2$ and $\theta = 3\pi/2$};
+\node[anchor=west, align=left] at (3.4,-0.45) {a reflection $S_\theta$ has $S_\theta^2 = \mathrm{Id}_2$};
+\node[anchor=west, align=left] at (3.4,-1.45) {so $\rho(I)$, $\rho(J) \in \{R, -R\}$, and these commute;\\but $IJ = -JI$ in $Q_8$};
+\end{tikzpicture}
+\end{center}
+
+\textit{(Not from lecture; figure added.)} The middle step of the proof of Proposition~\ref{prop:q8-no-real}. The rotations $R_\theta$ form a circle, and squaring doubles the angle. Only the rotations by $90^\circ$ and by $270^\circ$ square to $-\mathrm{Id}_2$, and a reflection squares to $\mathrm{Id}_2$. So $\rho(I)$ and $\rho(J)$ would both lie in $\{R, -R\}$ and would commute.
+%% <<< END ADDED
+
+\begin{corbox}[{$W$ Cannot Be Written with Real Matrices}]\label{cor:q8-not-real}
+All values of the character $\chi_W$ are real (Proposition~\ref{prop:q8-character}). Nevertheless there is no basis of $\mathbb{C}^2$ in which all the matrices of $\rho_W(g)$, $g \in Q_8$, are real: there is no $S \in GL_2(\mathbb{C})$ with $SgS^{-1} \in GL_2(\mathbb{R})$ for all $g \in Q_8$.
+\srcline{PS 11.1; not from class}
+\end{corbox}
+
+\begin{proof}
+\textit{(The problem set states this as the point of part (3); the deduction is filled in.)} Suppose there were such an $S$. Then $\rho(g) = SgS^{-1}$ is a homomorphism $Q_8 \to GL_2(\mathbb{R})$, since $S(gh)S^{-1} = (SgS^{-1})(ShS^{-1})$, and $\rho(-\mathrm{Id}_2) = S(-\mathrm{Id}_2)S^{-1} = -\mathrm{Id}_2$. This contradicts Proposition~\ref{prop:q8-no-real}.
+\end{proof}
+
+Compare the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ (Example~\ref{ex:z4-rotation-worked}): that is a real representation which is simple over $\mathbb{R}$ and splits over $\mathbb{C}$. Here the situation is the opposite one: $W$ is simple over $\mathbb{C}$, its character is real, and it does not come from a real representation.
+
+\subsection{\texorpdfstring{The Alternating Group $A_4$}{The Alternating Group A₄}}\label{sub:a4-representations}
+
+Notation of the submitted solution. It writes $V_4$ for the Klein four-group, which consists of $e$ and the three double transpositions and is called $K$ in the rest of these notes (Definition~\ref{def:klein-four-group}); here $V_4$ is not the representation $V_4$ of $S_4$ in \ref{sec:character-table-s4}. It writes $Z_G(g)$ for the centralizer, called $C_G(g)$ in these notes (Definition~\ref{def:centralizer}), and it composes permutations from right to left, as these notes do.
+
+\begin{propbox}[{The Conjugacy Classes of $A_4$}]\label{prop:a4-classes}
+The alternating group $A_4$ has exactly four conjugacy classes (Definition~\ref{def:conjugacy-class}):
+\begin{enumerate}
+    \item $\{e\}$, of size $1$;
+    \item $D = \{(1\,2)(3\,4),\ (1\,3)(2\,4),\ (1\,4)(2\,3)\}$, of size $3$;
+    \item $C_+ = \{(1\,2\,3),\ (1\,4\,2),\ (1\,3\,4),\ (2\,4\,3)\}$, of size $4$;
+    \item $C_- = \{(1\,3\,2),\ (1\,2\,4),\ (1\,4\,3),\ (2\,3\,4)\}$, of size $4$.
+\end{enumerate}
+So the eight $3$-cycles, which form one conjugacy class of $S_4$, fall into two conjugacy classes of $A_4$, and $C_-$ consists of the inverses of the elements of $C_+$.
+\srcline{PS 11.2(1)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} conjugation in $S_4$ relabels the entries of a cycle; the centralizer of $(1\,2\,3)$ in $S_4$ lies in $A_4$, so $s(1\,2\,3)s^{-1}$ is conjugate to $(1\,2\,3)$ inside $A_4$ exactly when $s$ is even.\par
+\textit{(Problem Set 11, Problem 11.2(1), as submitted.)} Conjugacy classes of $A_4$ are taken with respect to conjugation by elements of $A_4$: the class of $g \in A_4$ is $\{hgh^{-1} : h \in A_4\}$.
+
+\textbf{The elements of $\boldsymbol{A_4}$.} The $12$ even permutations of $\{1, 2, 3, 4\}$ are
+\begin{center}
+\begin{tabular}{lll}
+cycle type & elements & number \\ \hline
+identity & $e$ & $1$ \\
+double transpositions & $(12)(34),\ (13)(24),\ (14)(23)$ & $3$ \\
+$3$-cycles & $(123),\ (132),\ (124),\ (142),\ (134),\ (143),\ (234),\ (243)$ & $8$
+\end{tabular}
+\end{center}
+
+\textbf{Conjugating cycles.} For $\sigma \in S_4$ and distinct $a_1, \dots, a_k$,
+\[
+\sigma\,(a_1\ a_2\ \cdots\ a_k)\,\sigma^{-1} = \big(\sigma(a_1)\ \sigma(a_2)\ \cdots\ \sigma(a_k)\big) , \tag{11.2.1}
+\]
+since both sides send $\sigma(a_m)$ to $\sigma(a_{m+1})$ (indices mod $k$) and fix every other point. Applying (11.2.1) to each cycle of a product of disjoint cycles, conjugation preserves cycle type.
+
+\textbf{The class of $e$.} Since $heh^{-1} = e$ for all $h$, the class of $e$ is $\{e\}$.
+
+\textbf{The double transpositions.} Let $D = \{(12)(34), (13)(24), (14)(23)\}$. By (11.2.1), for $\sigma \in A_4$,
+\[
+\sigma\,(12)(34)\,\sigma^{-1} = \big(\sigma(1)\ \sigma(2)\big)\big(\sigma(3)\ \sigma(4)\big) ,
+\]
+and since $\sigma$ is a bijection the four entries are distinct, so this is a double transposition; hence the class of $(12)(34)$ is contained in $D$. Conversely, the even permutations $(123)$ and $(132)$ give
+\begin{align*}
+(123)\,(12)(34)\,(123)^{-1} &= (23)(14) = (14)(23) , \\
+(132)\,(12)(34)\,(132)^{-1} &= (31)(24) = (13)(24) .
+\end{align*}
+Therefore $D$ is a single conjugacy class, of size $3$.
+
+\textbf{The $3$-cycles: the centralizer of $(123)$.} Let $Z_{S_4}\big((123)\big) = \{z \in S_4 : z(123)z^{-1} = (123)\}$. By (11.2.1), $z(123)z^{-1} = \big(z(1)\ z(2)\ z(3)\big)$, which equals $(123)$ if and only if $\big(z(1), z(2), z(3)\big)$ is a cyclic rotation of $(1, 2, 3)$. In that case $z$ maps $\{1, 2, 3\}$ onto itself, hence $z(4) = 4$. Thus
+\[
+Z_{S_4}\big((123)\big) = \{e,\ (123),\ (132)\} \subseteq A_4 .
+\]
+
+\textbf{The $3$-cycles: a parity criterion.} Every $3$-cycle $(abc)$ equals $s(123)s^{-1}$ for some $s \in S_4$, namely any $s$ with $s(1) = a$, $s(2) = b$, $s(3) = c$, by (11.2.1). We claim: for $s \in S_4$,
+\[
+s(123)s^{-1} \text{ is conjugate to } (123) \text{ in } A_4 \iff s \text{ is even} .
+\]
+If $s$ is even, then $s \in A_4$ and the statement holds by definition. Conversely, suppose $s(123)s^{-1} = t(123)t^{-1}$ for some $t \in A_4$. Then $(s^{-1}t)(123)(s^{-1}t)^{-1} = (123)$, so $s^{-1}t \in Z_{S_4}\big((123)\big) \subseteq A_4$. Hence $s^{-1}t$ is even, and since $t$ is even, so is $s$.
+
+\textbf{The $3$-cycles: two classes.} Let
+\[
+C_+ = \{s(123)s^{-1} : s \in S_4 \text{ even}\} , \qquad C_- = \{s(123)s^{-1} : s \in S_4 \text{ odd}\} .
+\]
+These cover all eight $3$-cycles, and they are disjoint by the parity criterion. The set $C_+$ is the class of $(123)$. The set $C_-$ is the class of $(12)(123)(12)^{-1} = (213) = (132)$: an odd $s$ factors as $s = a\,(12)$ with $a = s(12)$ even, so $s(123)s^{-1} = a\,(132)\,a^{-1}$; conversely $a(132)a^{-1} = \big(a(12)\big)(123)\big(a(12)\big)^{-1}$ with $a(12)$ odd.
+
+\textbf{Sizes.} The action of $A_4$ on itself by conjugation has the class of $(123)$ as an orbit, with stabilizer $Z_{A_4}\big((123)\big) = Z_{S_4}\big((123)\big) \cap A_4 = \{e, (123), (132)\}$. By the orbit--stabilizer theorem, $|C_+| = 12/3 = 4$, and then $|C_-| = 8 - 4 = 4$. Explicitly, conjugating $(123)$ by $e$ and by the three double transpositions via (11.2.1) gives four distinct elements of $C_+$, hence all of $C_+$; and $C_-$, the class of $(132) = (123)^{-1}$, consists of their inverses, since conjugation commutes with taking inverses:
+\[
+C_+ = \{(123),\ (142),\ (134),\ (243)\} , \qquad C_- = \{(132),\ (124),\ (143),\ (234)\} .
+\]
+
+\textbf{Conclusion.} $A_4$ has four conjugacy classes:
+\[
+\begin{array}{l|cccc}
+\text{class} & \{e\} & D & C_+ \ni (123) & C_- \ni (132) \\ \hline
+\text{size} & 1 & 3 & 4 & 4
+\end{array}
+\]
+and $1 + 3 + 4 + 4 = 12 = |A_4|$.
+\end{proof}
+
+The problem set points to Problem 5.2 for this part. That problem gives the general criterion (Proposition~\ref{prop:conjugacy-normal-subgroup}): for $N \trianglelefteq G$ and $g \in N$, the element $hgh^{-1}$ is conjugate to $g$ in $N$ exactly when $h \in C_G(g)N$. The submitted proof derives the case $N = A_4$, $g = (1\,2\,3)$ directly: there $C_{S_4}(g) \subseteq A_4$, so $C_{S_4}(g)A_4 = A_4$.
+
+\begin{propbox}[{The One-Dimensional Representations of $A_4$}]\label{prop:a4-one-dimensional}
+Let $\omega = e^{2\pi i/3}$. For $c \in \{1, \omega, \omega^2\}$ let $\rho_c: A_4 \to \mathbb{C}^\times$ be the function with
+\[ \rho_c(g) = 1 \ \text{ for } g \in \{e\} \cup D, \qquad \rho_c(g) = c \ \text{ for } g \in C_+, \qquad \rho_c(g) = c^{-1} \ \text{ for } g \in C_-, \]
+with the classes of Proposition~\ref{prop:a4-classes}. Then $\rho_1$, $\rho_\omega$, $\rho_{\omega^2}$ are homomorphisms, and they are all the homomorphisms $A_4 \to \mathbb{C}^\times$. So, up to isomorphism, $A_4$ has exactly three one-dimensional complex representations; they are simple (Definition~\ref{def:simple-representation}) and pairwise non-isomorphic.
+\srcline{PS 11.2(2)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} a homomorphism to $\mathbb{C}^\times$ is constant on conjugacy classes and trivial on commutators, and $(1\,2)(3\,4)$ is a commutator; so only the value $c$ at $(1\,2\,3)$ is free, with $c^3 = 1$. The three candidates exist because they factor through $A_4/V_4$, a cyclic group of order $3$.\par
+\textit{(Problem Set 11, Problem 11.2(2), as submitted.)}
+
+\textbf{$1$-dimensional representations.} A $1$-dimensional representation of $A_4$ over $\mathbb{C}$ is $V = \mathbb{C}$ with a homomorphism $\rho \colon A_4 \to \operatorname{GL}_1(\mathbb{C}) = \mathbb{C}^\times$, $g$ acting by multiplication by $\rho(g)$. It is automatically simple, since $V \neq 0$ and the only subspaces of $V$ are $0$ and $V$. Two such representations $\rho, \rho'$ are isomorphic if and only if $\rho = \rho'$: an isomorphism is multiplication by some $c \in \mathbb{C}^\times$, and $c\,\rho(g)\,c^{-1} = \rho(g)$ since $\mathbb{C}^\times$ is commutative. Hence the $1$-dimensional simple representations of $A_4$, up to isomorphism, are exactly the homomorphisms $\rho \colon A_4 \to \mathbb{C}^\times$. For such $\rho$ the trace of the $1 \times 1$ matrix $\rho(g)$ is $\rho(g)$ itself, so $\chi_V = \rho$ is a homomorphism into the abelian group $\mathbb{C}^\times$, i.e.\ a character in the sense of Problem 2.4.
+
+Fix a homomorphism $\rho \colon A_4 \to \mathbb{C}^\times$.
+
+\textbf{Constant on conjugacy classes.} By Problem 2.4(a), $\rho$ is constant on each conjugacy class. By part (1), $\rho$ is therefore determined by its values on $e$, $(12)(34) \in D$, $(123) \in C_+$ and $(132) \in C_-$.
+
+\textbf{The identity.} Since $\rho$ is a homomorphism, $\rho(e) = 1$.
+
+\textbf{The double transpositions.} With $g = (123)$ and $h = (124)$, both in $A_4$, formula (11.2.1) gives $ghg^{-1} = \big(g(1)\ g(2)\ g(4)\big) = (234)$, and composing (right to left) with $h^{-1} = (142)$,
+\[
+g\,h\,g^{-1}h^{-1} = (234)(142) = (12)(34) ,
+\]
+since $(234)(142)$ sends $1 \mapsto 4 \mapsto 2$, $2 \mapsto 1 \mapsto 1$, $3 \mapsto 3 \mapsto 4$ and $4 \mapsto 2 \mapsto 3$. Thus $(12)(34)$ is a commutator in $A_4$, and by Problem 2.4(b),
+\[
+\rho\big((12)(34)\big) = \rho(g)\,\rho(h)\,\rho(g)^{-1}\rho(h)^{-1} = 1 .
+\]
+Hence $\rho = 1$ on $D$.
+
+\textbf{The $3$-cycles.} Let $c = \rho\big((123)\big)$. Since $(123)(132) = e$, $\rho\big((132)\big) = c^{-1}$. Since $(123)^3 = e$,
+\[
+c^3 = \rho\big((123)^3\big) = \rho(e) = 1 ,
+\]
+so $c \in \{1, \omega, \omega^2\}$, where $\omega = e^{2\pi i/3}$.
+
+\textbf{At most three.} Therefore $\rho = \rho_c$ for some $c \in \{1, \omega, \omega^2\}$, where
+\[
+\rho_c(g) = \begin{cases} 1 , & g \in \{e\} \cup D , \\ c , & g \in C_+ , \\ c^{-1} , & g \in C_- , \end{cases} \tag{11.2.2}
+\]
+and $A_4$ has at most three $1$-dimensional representations. The case $c = 1$ is the trivial representation.
+
+\textbf{The subgroup $V_4$.} Let $V_4 = \{e\} \cup D$. Each element of $D$ is its own inverse, and composing right to left,
+\begin{align*}
+(12)(34)\,(13)(24) &= (13)(24)\,(12)(34) = (14)(23) , \\
+(12)(34)\,(14)(23) &= (14)(23)\,(12)(34) = (13)(24) , \\
+(13)(24)\,(14)(23) &= (14)(23)\,(13)(24) = (12)(34) ;
+\end{align*}
+for instance, in $(12)(34)\,(13)(24)$ the points move as $1 \mapsto 3 \mapsto 4$, $4 \mapsto 2 \mapsto 1$, $2 \mapsto 4 \mapsto 3$, $3 \mapsto 1 \mapsto 2$, and the other five products are checked in the same way. Hence $V_4$ contains $e$ and is closed under products and inverses, so it is a subgroup of $A_4$. By part (1) it is a union of conjugacy classes, so $hV_4h^{-1} = V_4$ for all $h \in A_4$, and $V_4$ is a normal subgroup of $A_4$.
+
+\textbf{The quotient $A_4/V_4$.} By Lagrange's theorem, $|A_4/V_4| = 12/4 = 3$. A group of prime order is cyclic: any non-identity element generates a subgroup whose order divides the group order and is not $1$. Hence $A_4/V_4$ is cyclic, generated by $x = (123)V_4 \neq V_4$, and in particular abelian. Let $\pi \colon A_4 \to A_4/V_4$ be the quotient homomorphism.
+
+\textbf{The classes are cosets.} For $g, h \in A_4$, since $A_4/V_4$ is abelian,
+\[
+\pi(hgh^{-1}) = \pi(h)\,\pi(g)\,\pi(h)^{-1} = \pi(g) ,
+\]
+so each conjugacy class lies in a single coset of $V_4$. Since $(123) \in C_+$, $C_+ \subseteq (123)V_4$, and both sets have $4$ elements, by part (1) and $|V_4| = 4$. Hence $C_+ = (123)V_4 = x$, and likewise $C_- = (132)V_4 = x^{-1} = x^2$.
+
+\textbf{Existence.} Let $c \in \{1, \omega, \omega^2\}$ and define $\psi_c \colon A_4/V_4 \to \mathbb{C}^\times$ by $\psi_c(x^k) = c^k$. This is well-defined: if $x^k = x^{k'}$, then $k \equiv k' \pmod 3$, so $c^k = c^{k'}$ since $c^3 = 1$. It is a homomorphism: $\psi_c(x^k x^{k'}) = c^{k+k'} = \psi_c(x^k)\,\psi_c(x^{k'})$. The composition $\psi_c \circ \pi \colon A_4 \to \mathbb{C}^\times$ is a homomorphism, and by the previous step it equals $1$ on $V_4$, $c$ on $C_+$ and $c^2 = c^{-1}$ on $C_-$; that is, $\psi_c \circ \pi = \rho_c$ as in (11.2.2). Hence each $\rho_c$ is a $1$-dimensional representation of $A_4$.
+
+\textbf{Conclusion.} The three representations $\rho_1, \rho_\omega, \rho_{\omega^2}$ take the distinct values $1, \omega, \omega^2$ at $(123)$, so they are pairwise distinct, hence pairwise non-isomorphic; each is $1$-dimensional, hence simple. Together with the bound above, the $1$-dimensional simple representations of $A_4$ are, up to isomorphism, exactly
+\[
+\begin{array}{c|cccc}
+ & \{e\} & D & C_+ & C_- \\ \hline
+\rho_1 & 1 & 1 & 1 & 1 \\
+\rho_\omega & 1 & 1 & \omega & \omega^2 \\
+\rho_{\omega^2} & 1 & 1 & \omega^2 & \omega
+\end{array}
+\]
+\end{proof}
+
+\textbf{Transcription note (PS 11.2(2)).} ``Problem 2.4(a)'' and ``Problem 2.4(b)'' in the submitted proof are parts (1) and (2) of Problem 2.4: Characters Are Constant on Conjugacy Classes (Proposition~\ref{prop:characters-constant-conjugacy-classes}) and Characters Kill Commutators (Proposition~\ref{prop:characters-kill-commutators}). That $V_4$ is normal in $A_4$ with $A_4/V_4 \cong \mathbb{Z}/3\mathbb{Z}$ is also part of Proposition~\ref{prop:pair-partition-homomorphism-s4-to-s3}; the submitted proof shows it directly.
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, font=\scriptsize]
+\draw[rounded corners=3pt, blue!70!black, thick, fill=blue!70!black!8] (0,0) rectangle (4.6,1.5);
+\draw[rounded corners=3pt, red!70!black, thick, fill=red!70!black!8] (5.0,0) rectangle (9.0,1.5);
+\draw[rounded corners=3pt, orange!85!black, thick, fill=orange!85!black!10] (9.4,0) rectangle (13.4,1.5);
+\node[blue!70!black] at (2.3,1.85) {$V_4 = \{e\} \cup D$};
+\node[red!70!black] at (7.0,1.85) {$C_+ = (1\,2\,3)\,V_4$};
+\node[orange!85!black] at (11.4,1.85) {$C_- = (1\,3\,2)\,V_4$};
+\node at (2.3,1.05) {$e$, \ $(1\,2)(3\,4)$,};
+\node at (2.3,0.5) {$(1\,3)(2\,4)$, \ $(1\,4)(2\,3)$};
+\node at (7.0,1.05) {$(1\,2\,3)$, \ $(1\,4\,2)$,};
+\node at (7.0,0.5) {$(1\,3\,4)$, \ $(2\,4\,3)$};
+\node at (11.4,1.05) {$(1\,3\,2)$, \ $(1\,2\,4)$,};
+\node at (11.4,0.5) {$(1\,4\,3)$, \ $(2\,3\,4)$};
+\node[anchor=east] at (-0.2,-0.55) {in $A_4/V_4$:};
+\node at (2.3,-0.55) {$1$}; \node at (7.0,-0.55) {$x$}; \node at (11.4,-0.55) {$x^2$};
+\node[anchor=east] at (-0.2,-1.1) {$\rho_c$:};
+\node at (2.3,-1.1) {$1$}; \node at (7.0,-1.1) {$c$}; \node at (11.4,-1.1) {$c^2 = c^{-1}$};
+\node[anchor=east] at (-0.2,-1.65) {$\chi_U$:};
+\node at (1.15,-1.65) {$3$ at $e$,}; \node at (3.2,-1.65) {$-1$ on $D$}; \node at (7.0,-1.65) {$0$}; \node at (11.4,-1.65) {$0$};
+\end{tikzpicture}
+\end{center}
+
+\textit{(Not from lecture; figure added.)} Propositions~\ref{prop:a4-classes}--\ref{prop:a4-three-dimensional} in one picture. The twelve elements of $A_4$ fall into the three cosets of $V_4$; the first coset is the union of the classes $\{e\}$ and $D$, the other two are the classes $C_+$ and $C_-$. A one-dimensional representation $\rho_c$ is constant on each coset, with the values $1$, $c$, $c^2$. The last row gives the character of the three-dimensional representation $U$.
+%% <<< END ADDED
+
+\begin{propbox}[{A Three-Dimensional Simple Representation of $A_4$}]\label{prop:a4-three-dimensional}
+Let $A_4$ act on $P = \mathbb{C}^4$ by permuting the coordinates, and let
+\[ U = \Big\{\sum_{i=1}^4 x_ie_i \in \mathbb{C}^4 : x_1 + x_2 + x_3 + x_4 = 0\Big\}. \]
+Then $U$ is a subrepresentation of dimension $3$, its character is
+\[ \chi_U = (3, -1, 0, 0) \qquad \text{on the classes } \{e\},\ D,\ C_+,\ C_- \]
+of Proposition~\ref{prop:a4-classes}, and $U$ is simple (Definition~\ref{def:simple-representation}).
+\srcline{PS 11.2(3)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} the permutation representation is the trivial line plus $U$, so $\chi_U$ is the number of fixed points minus $1$; then $\dim\operatorname{Hom}_{A_4}(U, U) = \frac{1}{12}(9 + 3) = 1$.\par
+\textit{(Problem Set 11, Problem 11.2(3), as submitted.)} \textbf{The permutation representation.} Let $e_1, e_2, e_3, e_4$ be the standard basis of $P = \mathbb{C}^4$, and let $g \in A_4$ act by the linear map $\rho_P(g)$ determined by
+\[
+\rho_P(g)\, e_i = e_{g(i)} , \qquad i = 1, 2, 3, 4 .
+\]
+This is a representation: $\rho_P(e) = \mathrm{Id}$, and $\rho_P(g)\,\rho_P(h)\, e_i = e_{g(h(i))} = \rho_P(gh)\, e_i$ for all $i$, so $\rho_P(g)\rho_P(h) = \rho_P(gh)$. On coordinates, $\rho_P(g) \sum_i x_i e_i = \sum_i x_i e_{g(i)}$, i.e.\ $\rho_P(g)$ permutes the coordinates.
+
+\textbf{Two subrepresentations.} Let
+\[
+L = \operatorname{span}\{e_1 + e_2 + e_3 + e_4\} , \qquad U = \Big\{\sum_{i=1}^4 x_i e_i \in \mathbb{C}^4 : x_1 + x_2 + x_3 + x_4 = 0\Big\} .
+\]
+Since $\rho_P(g)$ permutes the coordinates, it fixes $e_1 + e_2 + e_3 + e_4$ and preserves the sum of the coordinates. Hence $L$ and $U$ are subrepresentations, and $g$ acts trivially on $L$. We have $\dim L = 1$, and $\dim U = 3$, since $U$ is the kernel of the nonzero linear functional $\sum_i x_i e_i \mapsto \sum_i x_i$. Moreover $L \cap U = 0$, because the coordinates of $e_1 + e_2 + e_3 + e_4$ sum to $4 \neq 0$. Since $\dim L + \dim U = 4$,
+\[
+P = L \oplus U .
+\]
+
+\textbf{The character of $U$.} The matrix of $\rho_P(g)$ in the standard basis is a permutation matrix whose $(i, i)$ entry is $1$ if $g(i) = i$ and $0$ otherwise, so $\chi_P(g)$ is the number of fixed points of $g$ on $\{1, 2, 3, 4\}$. In a basis of $P$ consisting of a basis of $L$ followed by a basis of $U$, the matrix of $\rho_P(g)$ is block diagonal with blocks $\rho_L(g) = 1$ and $\rho_U(g)$, so $\chi_P = \chi_L + \chi_U = 1 + \chi_U$. Using the classes of part (1),
+\[
+\begin{array}{l|cccc}
+\text{class} & \{e\} & D & C_+ & C_- \\ \hline
+\text{size} & 1 & 3 & 4 & 4 \\
+\chi_P & 4 & 0 & 1 & 1 \\
+\chi_U = \chi_P - 1 & 3 & -1 & 0 & 0
+\end{array}
+\]
+
+\textbf{The dimension of $\operatorname{Hom}_{A_4}(U, U)$.} Since $g^{-1}$ fixes exactly the points that $g$ fixes, $\chi_U(g^{-1}) = \chi_U(g)$. By the dimension formula for spaces of homomorphisms used in Problem 11.1(2) ($A_4$ is finite, $\mathbb{C}$ contains $\mathbb{Q}$, $U$ is finite-dimensional),
+\[
+\dim \operatorname{Hom}_{A_4}(U, U) = \frac{1}{12} \sum_{g \in A_4} \chi_U(g)^2 = \frac{1}{12}\big(1 \cdot 3^2 + 3 \cdot (-1)^2 + 4 \cdot 0^2 + 4 \cdot 0^2\big) = \frac{12}{12} = 1 .
+\]
+
+\textbf{Simplicity.} By the simplicity test used in Problem 11.1(2), $U$ is a simple representation of $A_4$ of dimension $3$.
+\end{proof}
+
+\begin{corbox}[{The Character Table of $A_4$}]\label{cor:character-table-a4}
+Up to isomorphism, the simple complex representations of $A_4$ are exactly $\rho_1$, $\rho_\omega$, $\rho_{\omega^2}$ (Proposition~\ref{prop:a4-one-dimensional}) and $U$ (Proposition~\ref{prop:a4-three-dimensional}). The character table (Definition~\ref{def:character-table}) of $A_4$ over $\mathbb{C}$, with $\omega = e^{2\pi i/3}$, is
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{l|cccc}
+class & $\{e\}$ & $D \ni (1\,2)(3\,4)$ & $C_+ \ni (1\,2\,3)$ & $C_- \ni (1\,3\,2)$ \\
+class size & $1$ & $3$ & $4$ & $4$ \\ \hline
+$\rho_1$ (trivial) & $1$ & $1$ & $1$ & $1$ \\
+$\rho_\omega$ & $1$ & $1$ & $\omega$ & $\omega^2$ \\
+$\rho_{\omega^2}$ & $1$ & $1$ & $\omega^2$ & $\omega$ \\
+$U$ & $3$ & $-1$ & $0$ & $0$
+\end{tabular}
+\end{center}
+\srcline{not from class}
+\end{corbox}
+
+\begin{proof}
+\textit{(Not part of the problem set; it completes Problem 11.2.)} The four representations are simple (Propositions~\ref{prop:a4-one-dimensional} and~\ref{prop:a4-three-dimensional}), and their characters are four different rows, so no two of them are isomorphic (Lemma~\ref{lem:isomorphic-same-character}). $A_4$ has four conjugacy classes (Proposition~\ref{prop:a4-classes}), so by WS 18.4(2) (Corollary~\ref{cor:simples-at-most-classes}) there are at most four pairwise non-isomorphic simple representations over $\mathbb{C}$. Hence every simple representation is isomorphic to one of the four.
+\end{proof}
+
+\begin{exbox}[{Restricting the Representations of $S_4$ to $A_4$}]\label{ex:s4-restricted-to-a4}
+A representation $V$ of $S_4$ is also a representation of $A_4$: only the elements of $A_4$ are allowed to act. This is the pullback of $V$ along the inclusion $A_4 \to S_4$ (Definition~\ref{def:pullback-representation}), and its character is the character of $V$ at the elements of $A_4$ (Lemma~\ref{lem:pullback-character}(1)). On the classes $\{e\}$, $D$, $C_+$, $C_-$ of $A_4$ the five simple representations of $S_4$ (Theorem~\ref{thm:character-table-s4}, over $\mathbb{C}$) have the characters
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{l|cccc|l}
+on $A_4$ & $\{e\}$ & $D$ & $C_+$ & $C_-$ & as a representation of $A_4$ \\ \hline
+trivial & $1$ & $1$ & $1$ & $1$ & $\rho_1$ \\
+sign & $1$ & $1$ & $1$ & $1$ & $\rho_1$ \\
+$V_2$ & $3$ & $-1$ & $0$ & $0$ & $U$ \\
+$V_3 = \operatorname{Hom}(\mathrm{sign}, V_2)$ & $3$ & $-1$ & $0$ & $0$ & isomorphic to $U$ \\
+the two-dimensional one & $2$ & $2$ & $-1$ & $-1$ & isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$
+\end{tabular}
+\end{center}
+\begin{enumerate}
+    \item The sign is $1$ on $A_4$, so the sign representation becomes trivial, and $V_3$, on which $\sigma$ acts by $\operatorname{sgn}(\sigma)\rho_{V_2}(\sigma)$ (Lemma~\ref{lem:twist-by-sign}(1)), becomes the same as $V_2$.
+    \item $V_2$ is the space $U$ of Proposition~\ref{prop:a4-three-dimensional}, for $k = \mathbb{C}$. It stays simple on $A_4$.
+    \item The two-dimensional simple representation of $S_4$ (Proposition~\ref{prop:s4-hom-v2-v2}) has the values $2$, $2$, $-1$, $-1$ on $A_4$, because both $C_+$ and $C_-$ consist of $3$-cycles. This is $\rho_\omega + \rho_{\omega^2}$, since $\omega + \omega^2 = -1$. Representations of $A_4$ with the same character are isomorphic (Corollary~\ref{cor:same-character-isomorphic}), so on $A_4$ it is isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$: a representation that is simple for $S_4$ and not simple for the subgroup $A_4$.
+\end{enumerate}
+\srcline{not from class}
+\end{exbox}
+
+% ============================================================================
 % CHAPTER 13: THE REGULAR REPRESENTATION (lecture and Worksheet 19, Mon Nov 30)
 % ============================================================================
 \chapter{The Regular Representation}\label{ch:regular-representation}
 
-\textit{Source: Lecture and Worksheet 19 (Mon Nov 30); WS 19.5--19.6 continue on Wed Dec 2.}
+\textit{Source: Lecture and Worksheet 19 (Mon Nov 30); WS 19.5--19.6 continue on Wed Dec 2; Problem Set 11, Problem 11.3.}
 
-Chapters~\ref{ch:representations} and~\ref{ch:rep-characters} developed the tools: decomposition into simple representations, characters, the dimension formula for $\operatorname{Hom}_G$, Schur's Lemma and the orthogonality of the rows of the character table. This chapter puts them together, over $\mathbb{C}$, through one representation in which, in the lecture's phrase, every simple representation is hiding: the group acting on itself. Its character is $|G|$ at $e$ and $0$ elsewhere, so it contains every simple representation $S$, with multiplicity $\dim S$, and $|G| = \sum_i (\dim S_i)^2$ (\ref{sec:regular-decomposition}). Regarded as a representation of $G \times G$, it is the domain of the Peter--Weyl map to $\bigoplus_i \operatorname{Hom}(S_i, S_i)$ (\ref{sec:peter-weyl}).
+Chapters~\ref{ch:representations} and~\ref{ch:rep-characters} developed the tools: decomposition into simple representations, characters, the dimension formula for $\operatorname{Hom}_G$, Schur's Lemma and the orthogonality of the rows of the character table. This chapter puts them together, over $\mathbb{C}$, through one representation in which, in the lecture's phrase, every simple representation is hiding: the group acting on itself. Its character is $|G|$ at $e$ and $0$ elsewhere, so it contains every simple representation $S$, with multiplicity $\dim S$, and $|G| = \sum_i (\dim S_i)^2$ (\ref{sec:regular-decomposition}). Regarded as a representation of $G \times G$, it is the domain of the Peter--Weyl map to $\bigoplus_i \operatorname{Hom}(S_i, S_i)$ (\ref{sec:peter-weyl}). In the form of functions on $G$, the regular representation contains subrepresentations $V_j$ whose characters count conjugates; they show that two elements with the same character values are conjugate, and from this that there are exactly as many simple representations as conjugacy classes (\ref{sec:characters-separate-classes}).
 
 \section{The Regular Representation and Its Decomposition}\label{sec:regular-decomposition}
 
@@ -13647,7 +14095,7 @@ Over $\mathbb{C}$, two basic facts about the representations of a finite group a
     \item the number of simple representations, up to isomorphism, \emph{equals} the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem~\ref{thm:cyclic-simple-complex}, Example~\ref{ex:s3-all-simple}, Theorem~\ref{thm:character-table-s4});
     \item the columns of the character table are orthogonal.
 \end{enumerate}
-This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation, which the lecture described as essentially the first fact. According to the lecture, both facts also follow from a more general statement, the Peter--Weyl theorem (\ref{sec:peter-weyl}). The main tool is the regular representation.
+This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem~\ref{thm:characters-separate-classes}), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem~\ref{thm:simples-equal-classes}. According to the lecture, both facts also follow from a more general statement, the Peter--Weyl theorem (\ref{sec:peter-weyl}). The main tool is the regular representation.
 \srcline{lecture 11/30}
 \end{rembox}
 
@@ -13747,6 +14195,15 @@ The formula also checks a table: had the computation for $S_4$ missed the two-di
 
 \textit{(Not from lecture; figure added.)} Corollary~\ref{cor:sum-of-squares} as areas. Each simple representation $S$ contributes a square of side $\dim S$, the dimension of $\operatorname{Hom}(S, S)$; the squares of one group have total area $|G|$. One-dimensional representations are blue, two-dimensional red, three-dimensional orange.
 %% <<< END ADDED
+
+\begin{exbox}[{The Sum of Squares for $A_4$ and $Q_8$}]\label{ex:sum-of-squares-a4-q8}
+Two more instances of Corollary~\ref{cor:sum-of-squares}, for the groups of Problem Set 11 (\ref{sec:q8-a4}).
+\begin{enumerate}
+    \item \emph{$A_4$.} The four simple representations have the dimensions $1$, $1$, $1$, $3$ (Corollary~\ref{cor:character-table-a4}), and $12 = 1^2 + 1^2 + 1^2 + 3^2$.
+    \item \emph{$Q_8$.} The representation $W$ is simple of dimension $2$ (Proposition~\ref{prop:q8-simple}) and the trivial representation is simple of dimension $1$. The squares of the dimensions of the remaining simple representations add up to $8 - 4 - 1 = 3$, and a square of a positive integer that is at most $3$ is $1$. So there are exactly three more simple representations, all one-dimensional: $Q_8$ has five simple complex representations, of dimensions $1$, $1$, $1$, $1$, $2$, and $W$ is its only simple representation of dimension greater than $1$.
+\end{enumerate}
+\srcline{not from class}
+\end{exbox}
 
 \subsection{\texorpdfstring{$S_3$ Acting on a Hexagon}{S₃ Acting on a Hexagon}}\label{sub:s3-hexagon}
 
@@ -13931,6 +14388,305 @@ Let $G$ be a finite group and $x = \sum_g a_ge_g \in \mathbb{C}G$ with $\mathrm{
 
 The worksheet's hints: for (1), break $V$ into simple components; for (2), apply (1) to $V = \mathbb{C}G$.
 
+% ============================================================================
+% SECTION: CHARACTERS SEPARATE CONJUGACY CLASSES (Problem Set 11, Problem 11.3)
+% ============================================================================
+\section{Characters Separate Conjugacy Classes}\label{sec:characters-separate-classes}
+
+\textit{Source: Problem Set 11, Problem 11.3 (submitted). In the submitted proofs, ``part ($k$)'' means part ($k$) of Problem 11.3, and (11.3.1) is the numbered equation of the submission.}
+
+Conjugate elements have the same character value in every representation (WS 18.1, Proposition~\ref{prop:character-class-function}(2)). Problem 11.3 proves the converse over $\mathbb{C}$: if two elements have the same character value in every representation, they are conjugate. The lecture of 11/30 described this as essentially the first of the two missing facts (the remark \emph{The Two Facts Still Missing} in \ref{sec:regular-decomposition}); that fact is deduced from it at the end of this section (Theorem~\ref{thm:simples-equal-classes}).
+
+Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of order $m$, and $\zeta = e^{2\pi i/m}$. As in the problem set, the letter $e$ is used in two ways: for the identity of $G$, and for an exponent of $g_1$.
+
+\subsection{\texorpdfstring{The Representations $V_j$}{The Representations V_j}}\label{sub:vj}
+
+\begin{defbox}[{The Representation $\mathbb{C}^G$ of Functions on $G$}]\label{def:function-representation}
+Let $G$ be a finite group. $\mathbb{C}^G$ is the vector space of all functions $\phi: G \to \mathbb{C}$, with pointwise addition and scalar multiplication, and $G$ acts on it by
+\[ (g \ast \phi)(h) = \phi(g^{-1}h). \]
+\srcline{PS 11.3}
+\end{defbox}
+
+\begin{defbox}[{The Subspaces $V_j$}]\label{def:vj}
+Let $g_1 \in G$ have order $m$ and $\zeta = e^{2\pi i/m}$. For an integer $j$,
+\[ V_j = \{\phi \in \mathbb{C}^G : \phi(hg_1) = \zeta^j\,\phi(h) \ \text{ for all } h \in G\}, \]
+a subset of $\mathbb{C}^G$ (Definition~\ref{def:function-representation}). It depends only on $j$ modulo $m$, because $\zeta^m = 1$.
+\srcline{PS 11.3}
+\end{defbox}
+
+\begin{propbox}[{$\mathbb{C}^G$ Is a Representation and $V_j$ a Subrepresentation}]\label{prop:vj-subrepresentation}
+The rule of Definition~\ref{def:function-representation} makes $\mathbb{C}^G$ a representation of $G$ (Definition~\ref{def:representation}), and every $V_j$ (Definition~\ref{def:vj}) is a subrepresentation (Definition~\ref{def:subrepresentation}).
+\srcline{PS 11.3(1)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} $g$ acts by changing the argument on the left, and the condition defining $V_j$ concerns multiplication on the right; the two do not interfere.\par
+\textit{(Problem Set 11, Problem 11.3(1), as submitted.)} $\mathbb{C}^G$ is a vector space under the pointwise operations $(\phi + \psi)(h) = \phi(h) + \psi(h)$ and $(c\phi)(h) = c\,\phi(h)$. We check the axioms of a representation for $(g \ast \phi)(h) = \phi(g^{-1}h)$. Let $\phi, \psi \in \mathbb{C}^G$, $c \in \mathbb{C}$, $a, b, g, h \in G$.
+
+\textbf{Action axioms.} We have $(e \ast \phi)(h) = \phi(e^{-1}h) = \phi(h)$, so $e \ast \phi = \phi$, and
+\[
+\big(a \ast (b \ast \phi)\big)(h) = (b \ast \phi)(a^{-1}h) = \phi\big(b^{-1}a^{-1}h\big) = \phi\big((ab)^{-1}h\big) = \big((ab) \ast \phi\big)(h) ,
+\]
+so $a \ast (b \ast \phi) = (ab) \ast \phi$.
+
+\textbf{Linearity axioms.} By the pointwise operations, evaluated at $g^{-1}h$,
+\begin{align*}
+\big(g \ast (\phi + \psi)\big)(h) &= (\phi + \psi)(g^{-1}h) = \phi(g^{-1}h) + \psi(g^{-1}h) = (g \ast \phi)(h) + (g \ast \psi)(h) , \\
+\big(g \ast (c\phi)\big)(h) &= c\,\phi(g^{-1}h) = c\,(g \ast \phi)(h) .
+\end{align*}
+Hence $\mathbb{C}^G$ is a representation of $G$.
+
+\textbf{$V_j$ is a subspace.} The zero function lies in $V_j$. If $\phi, \psi \in V_j$ and $c \in \mathbb{C}$, then for all $h \in G$,
+\[
+(\phi + c\psi)(hg_1) = \phi(hg_1) + c\,\psi(hg_1) = \zeta^j\phi(h) + c\,\zeta^j\psi(h) = \zeta^j\,(\phi + c\psi)(h) ,
+\]
+so $\phi + c\psi \in V_j$.
+
+\textbf{$V_j$ is stable.} Let $\phi \in V_j$ and $g \in G$. The condition defining $V_j$ holds at every element of $G$, in particular at $g^{-1}h$, so for all $h \in G$,
+\[
+(g \ast \phi)(hg_1) = \phi\big((g^{-1}h)\,g_1\big) = \zeta^j\,\phi(g^{-1}h) = \zeta^j\,(g \ast \phi)(h) .
+\]
+Hence $g \ast \phi \in V_j$, and $V_j$ is a subrepresentation of $\mathbb{C}^G$.
+\end{proof}
+
+\begin{lembox}[{$\mathbb{C}^G$ Is the Regular Representation}]\label{lem:function-rep-regular}
+For $g \in G$ let $\delta_g \in \mathbb{C}^G$ be the function with $\delta_g(g) = 1$ and $\delta_g(h) = 0$ for $h \neq g$. Then $x \ast \delta_g = \delta_{xg}$ for all $x, g \in G$, and the linear map $\mathbb{C}G \to \mathbb{C}^G$ with $e_g \mapsto \delta_g$ is an isomorphism of representations (Definition~\ref{def:isomorphism-representations}) from the regular representation (Definition~\ref{def:regular-representation}) to $\mathbb{C}^G$ (Definition~\ref{def:function-representation}).
+\srcline{not from class}
+\end{lembox}
+
+\begin{proof}
+\textit{(Not from class.)} The functions $\delta_g$, $g \in G$, form a basis of $\mathbb{C}^G$: every $\phi$ is $\sum_g \phi(g)\,\delta_g$, and the coefficients are determined by $\phi$. So $e_g \mapsto \delta_g$ is a linear bijection. For $x, g, h \in G$, $(x \ast \delta_g)(h) = \delta_g(x^{-1}h)$, which is $1$ exactly when $x^{-1}h = g$, that is, when $h = xg$; so $x \ast \delta_g = \delta_{xg}$. This matches $x \star e_g = e_{xg}$, so the map commutes with $G$ on the basis vectors, hence on all of $\mathbb{C}G$ by linearity.
+\end{proof}
+
+So the inverse in $(g \ast \phi)(h) = \phi(g^{-1}h)$ is what makes the functions move in the same way as the basis vectors $e_g$ of the regular representation.
+
+\begin{propbox}[{The Dimension of $V_j$}]\label{prop:vj-dimension}
+Let $N = |G|/m$, and let $h_1, \ldots, h_N$ be representatives of the left cosets of $\langle g_1 \rangle$ in $G$. For $r = 1, \ldots, N$ let $\phi_r: G \to \mathbb{C}$ be the function with
+\[ \phi_r(h_sg_1^k) = \delta_{rs}\,\zeta^{jk} \qquad \text{for } s = 1, \ldots, N \text{ and } k \in \mathbb{Z}. \]
+Then $\phi_1, \ldots, \phi_N$ is a basis of $V_j$ (Definition~\ref{def:vj}). In particular
+\[ \dim V_j = \frac{|G|}{m}. \]
+\srcline{PS 11.3(2)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} a function in $V_j$ is determined by its value at one point of each coset of $\langle g_1 \rangle$, and these values are arbitrary.\par
+\textit{(Problem Set 11, Problem 11.3(2), as submitted.)} \textbf{Cosets.} The subgroup $\langle g_1 \rangle = \{e, g_1, \dots, g_1^{m-1}\}$ has $m$ elements, since $g_1$ has order $m$. By Lagrange's theorem it has $N = |G|/m$ left cosets; choose representatives $h_1, \dots, h_N$. Every element of $G$ lies in exactly one coset, so it can be written as $h_r g_1^k$ with $r$ unique and $k$ unique modulo $m$: indeed $h_r g_1^k = h_r g_1^{k'}$ if and only if $g_1^{k - k'} = e$, if and only if $k \equiv k' \pmod m$.
+
+\textbf{Elements of $V_j$ on a coset.} Iterating the condition defining $V_j$, every $\phi \in V_j$ satisfies
+\[
+\phi(h_r g_1^k) = \zeta^{jk}\,\phi(h_r) , \qquad k \geq 0 . \tag{11.3.1}
+\]
+In particular, if $\psi \in V_j$ and $\psi(h_r) = 0$ for all $r$, then $\psi = 0$.
+
+\textbf{Basis functions.} For $r = 1, \dots, N$ define $\phi_r \colon G \to \mathbb{C}$ by
+\[
+\phi_r(h_s g_1^k) = \delta_{rs}\, \zeta^{jk} , \qquad s = 1, \dots, N , \quad k \in \mathbb{Z} .
+\]
+This is well-defined: $s$ is determined by the element, and if $h_s g_1^k = h_s g_1^{k'}$, then $k' = k + lm$ for some $l \in \mathbb{Z}$, so $\zeta^{jk'} = \zeta^{jk}\big(\zeta^m\big)^{jl} = \zeta^{jk}$ since $\zeta^m = e^{2\pi i} = 1$. Moreover $\phi_r \in V_j$: for $h = h_s g_1^k$ we have $hg_1 = h_s g_1^{k+1}$, so
+\[
+\phi_r(hg_1) = \delta_{rs}\, \zeta^{j(k+1)} = \zeta^j\, \phi_r(h) .
+\]
+
+\textbf{Independence.} Suppose $\sum_r c_r \phi_r = 0$. Evaluating at $h_s$, where $\phi_r(h_s) = \delta_{rs}$, gives $c_s = 0$ for every $s$.
+
+\textbf{Spanning.} Let $\phi \in V_j$ and $\psi = \phi - \sum_r \phi(h_r)\, \phi_r \in V_j$. Then $\psi(h_s) = \phi(h_s) - \phi(h_s) = 0$ for every $s$, so $\psi = 0$ by (11.3.1), i.e.\ $\phi = \sum_r \phi(h_r)\, \phi_r$.
+
+\textbf{Conclusion.} The functions $\phi_1, \dots, \phi_N$ form a basis of $V_j$, so
+\[
+\dim V_j = N = \frac{|G|}{m} .
+\]
+\end{proof}
+
+\subsection{\texorpdfstring{The Character of $V_j$}{The Character of V_j}}\label{sub:vj-character}
+
+$G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle g_1 \rangle = gh\langle g_1 \rangle$, and $(G/\langle g_1 \rangle)^g$ denotes the set of cosets fixed by $g$.
+
+\begin{propbox}[{The Character of $V_j$ by Fixed Cosets}]\label{prop:vj-character-cosets}
+Let $g \in G$. If $g$ fixes the coset $h\langle g_1 \rangle$, that is, $gh\langle g_1 \rangle = h\langle g_1 \rangle$, then there is an integer $e(g, h)$ with $gh = h\,g_1^{e(g, h)}$; it is unique modulo $m$ and depends, modulo $m$, only on the coset $h\langle g_1 \rangle$. The character (Definition~\ref{def:character-representation}) of $V_j$ (Definition~\ref{def:vj}) is
+\[ \chi_{V_j}(g) = \sum_{h\langle g_1 \rangle \in (G/\langle g_1 \rangle)^g} \zeta^{-j\,e(g, h)}. \]
+\srcline{PS 11.3(3)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} in the basis $\phi_1, \ldots, \phi_N$, the element $g$ maps each basis vector to a multiple of one basis vector; a diagonal entry is nonzero only for a coset that $g$ fixes, and there it is $\zeta^{-j\,e(g, h)}$.\par
+\textit{(Problem Set 11, Problem 11.3(3), as submitted.)} We compute the trace of $g \in G$ acting on $V_j$ in the basis $\phi_1, \dots, \phi_N$ of part (2).
+
+\textbf{The support of $g \ast \phi_r$.} By the definition of $\phi_r$, its value at $h_s g_1^k$ is $\delta_{rs}\,\zeta^{jk}$, and $\zeta^{jk} \neq 0$ since $|\zeta^{jk}| = 1$. Hence, for $y \in G$,
+\[
+\phi_r(y) \neq 0 \iff y \in h_r\langle g_1 \rangle .
+\]
+Applying this at $y = g^{-1}x$ and using $(g \ast \phi_r)(x) = \phi_r(g^{-1}x)$,
+\[
+(g \ast \phi_r)(x) \neq 0 \iff g^{-1}x \in h_r\langle g_1 \rangle \iff x \in g h_r\langle g_1 \rangle .
+\]
+Thus $g \ast \phi_r$ is supported on the single coset $g h_r\langle g_1 \rangle$.
+
+\textbf{$g \ast \phi_r$ is a multiple of one basis vector.} Let $s$ be the index with $h_s\langle g_1 \rangle = g h_r\langle g_1 \rangle$. By part (1), $\psi = g \ast \phi_r \in V_j$, so by the spanning step of part (2), $\psi = \sum_{t=1}^N \psi(h_t)\,\phi_t$. Each $h_t$ lies in the coset $h_t\langle g_1 \rangle$, and distinct cosets are disjoint, so $h_t \in h_s\langle g_1 \rangle$ only for $t = s$; for $t \neq s$, $h_t$ lies outside the support of $\psi$ and $\psi(h_t) = 0$. Hence
+\[
+g \ast \phi_r = (g \ast \phi_r)(h_s)\; \phi_s .
+\]
+In the basis $\phi_1, \dots, \phi_N$, the $r$-th column of the matrix of $\rho_{V_j}(g)$ therefore has a single nonzero entry, in row $s$.
+
+\textbf{The diagonal entries.} If $g h_r\langle g_1 \rangle \neq h_r\langle g_1 \rangle$, then $s \neq r$ and the $(r, r)$ entry is $0$. If $g h_r\langle g_1 \rangle = h_r\langle g_1 \rangle$, then $s = r$, and by the definition of the exponent, $g h_r = h_r\, g_1^{e(g, h_r)}$. Multiplying on the left by $g^{-1}$ and on the right by $g_1^{-e(g, h_r)}$ gives
+\[
+g^{-1} h_r = h_r\, g_1^{-e(g, h_r)} ,
+\]
+so the $(r, r)$ entry is
+\[
+(g \ast \phi_r)(h_r) = \phi_r(g^{-1} h_r) = \phi_r\big(h_r\, g_1^{-e(g, h_r)}\big) = \zeta^{-j\, e(g, h_r)} .
+\]
+
+\textbf{The trace.} Summing the diagonal entries, only the $r$ with $g h_r\langle g_1 \rangle = h_r\langle g_1 \rangle$ contribute. Each coset of $\langle g_1 \rangle$ has exactly one representative among $h_1, \dots, h_N$, so these $r$ correspond bijectively to the cosets fixed by $g$. The term $\zeta^{-j\, e(g, h)}$ depends only on the coset $h\langle g_1 \rangle$: if $h' = h g_1^a$, then $h'^{-1} g h' = g_1^{-a}\,(h^{-1} g h)\,g_1^{a} = h^{-1} g h$, since $h^{-1} g h \in \langle g_1 \rangle$ commutes with $g_1$, so $e(g, h') \equiv e(g, h) \pmod m$. Therefore
+\[
+\chi_{V_j}(g) = \operatorname{Tr} \rho_{V_j}(g) = \sum_{h\langle g_1 \rangle \in (G/\langle g_1 \rangle)^g} \zeta^{-j\, e(g, h)} .
+\]
+\end{proof}
+
+\begin{propbox}[{The Character of $V_j$ by Conjugates}]\label{prop:vj-character-conjugates}
+For $g \in G$ and an integer $e$ let $n_e(g) = \#\{h \in G : h^{-1}gh = g_1^e\}$. Then the character of $V_j$ (Definition~\ref{def:vj}) is
+\[ \chi_{V_j}(g) = \frac{1}{m}\sum_{e=0}^{m-1} n_e(g)\,\zeta^{-ej}. \]
+\srcline{PS 11.3(4)}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} $g$ fixes the coset of $h$ exactly when $h^{-1}gh$ is a power $g_1^e$ of $g_1$; each fixed coset has $m$ elements $h$, all with the same $e$.\par
+\textit{(Problem Set 11, Problem 11.3(4), as submitted.)} \textbf{Fixed cosets and conjugates.} For $h \in G$, $g$ fixes $h\langle g_1 \rangle$ if and only if $gh \in h\langle g_1 \rangle$, i.e.\ $gh = h g_1^{e}$ for some integer $e$. Multiplying on the left by $h^{-1}$, and back by $h$,
+\[
+gh = h g_1^{e} \iff h^{-1} g h = g_1^{e} .
+\]
+Hence $g$ fixes $h\langle g_1 \rangle$ if and only if $h^{-1} g h \in \langle g_1 \rangle$, and in that case $h^{-1} g h = g_1^{e(g, h)}$. In particular,
+\[
+n_e(g) = \#\{h \in G : h^{-1} g h = g_1^{e}\} = \#\{h \in G : g \text{ fixes } h\langle g_1 \rangle \text{ and } e(g, h) \equiv e \!\!\pmod m\} .
+\]
+
+\textbf{From cosets to elements.} Each fixed coset $h\langle g_1 \rangle$ has $m$ elements, all of which represent the same fixed coset, and by the last step of part (3) they all give the same term $\zeta^{-j\, e(g, h)}$. Hence, by part (3),
+\[
+\chi_{V_j}(g) = \sum_{h\langle g_1 \rangle \in (G/\langle g_1 \rangle)^g} \zeta^{-j\, e(g, h)} = \frac{1}{m} \sum_{\substack{h \in G \\ h^{-1} g h \in \langle g_1 \rangle}} \zeta^{-j\, e(g, h)} .
+\]
+
+\textbf{Grouping by exponent.} The elements of $\langle g_1 \rangle$ are $g_1^{e}$ for $e = 0, 1, \dots, m - 1$, each exactly once. Grouping the $h$ in the last sum according to the value $h^{-1} g h = g_1^{e}$, exactly $n_e(g)$ elements contribute the term $\zeta^{-je}$. Therefore
+\[
+\chi_{V_j}(g) = \frac{1}{m} \sum_{e=0}^{m-1} n_e(g)\, \zeta^{-ej} .
+\]
+\end{proof}
+
+\begin{exbox}[{The Representations $V_j$ for $S_3$ and $g_1 = (1\,2\,3)$}]\label{ex:vj-s3}
+Let $G = S_3$ and $g_1 = (1\,2\,3)$, so $m = 3$, $\zeta = \omega = e^{2\pi i/3}$, and $\langle g_1 \rangle = A_3$ has the two cosets $A_3$ and $sA_3$ with $s = (1\,2)$. Each $V_j$ has dimension $6/3 = 2$ (Proposition~\ref{prop:vj-dimension}).
+\begin{enumerate}
+    \item \emph{The numbers $n_e$.} $n_e(e) = 6$ for $e = 0$ and $0$ for $e = 1, 2$. For $g = g_1$: $h^{-1}g_1h = g_1$ for the three $h \in A_3$ and $h^{-1}g_1h = g_1^2$ for the three transpositions $h$, so $n_0 = 0$, $n_1 = 3$, $n_2 = 3$. A transposition is not conjugate to a power of $g_1$, so all its $n_e$ are $0$.
+    \item \emph{The characters.} By Proposition~\ref{prop:vj-character-conjugates}, on the classes of $e$, $(1\,2)$, $(1\,2\,3)$,
+    \[ \chi_{V_j} = \big(2,\ 0,\ \omega^{-j} + \omega^{-2j}\big) = \begin{cases} (2, 0, 2) & j = 0, \\ (2, 0, -1) & j = 1, 2. \end{cases} \]
+    \item \emph{Which representations.} $(2, 0, 2) = (1, 1, 1) + (1, -1, 1)$, so $V_0$ is isomorphic to the sum of the trivial and the sign representation, and $(2, 0, -1) = \chi_U$, so $V_1$ and $V_2$ are both isomorphic to $U$ (Example~\ref{ex:characters-s3}, Corollary~\ref{cor:same-character-isomorphic}).
+    \item \emph{The sum.} $\chi_{V_0} + \chi_{V_1} + \chi_{V_2} = (6, 0, 0)$, the character of the regular representation (Proposition~\ref{prop:character-regular}): the trivial and the sign representation once, and $U$ twice, as on the hexagon (Example~\ref{ex:s3-hexagon}).
+\end{enumerate}
+\srcline{not from class}
+\end{exbox}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, font=\scriptsize, x=1.5cm, y=0.95cm]
+\foreach \xs/\lab/\va/\vb/\vc/\wa/\wb/\wc in {0/{\phi_1}/{1}/{\zeta^{j}}/{\zeta^{2j}}/{0}/{0}/{0}, 5.0/{\phi_2}/{0}/{0}/{0}/{1}/{\zeta^{j}}/{\zeta^{2j}}} {
+\begin{scope}[xshift=\xs*1.5cm]
+\draw[blue!70!black, thick, rounded corners=3pt, fill=blue!70!black!7] (-0.45,0.55) rectangle (2.45,1.45);
+\draw[red!70!black, thick, rounded corners=3pt, fill=red!70!black!7] (-0.45,-0.45) rectangle (2.45,0.45);
+\node at (0,1.22) {$e$}; \node at (1,1.22) {$g_1$}; \node at (2,1.22) {$g_1^2$};
+\node at (0,0.22) {$s$}; \node at (1,0.22) {$sg_1$}; \node at (2,0.22) {$sg_1^2$};
+\node[blue!70!black] at (0,0.8) {$\va$}; \node[blue!70!black] at (1,0.8) {$\vb$}; \node[blue!70!black] at (2,0.8) {$\vc$};
+\node[red!70!black] at (0,-0.2) {$\wa$}; \node[red!70!black] at (1,-0.2) {$\wb$}; \node[red!70!black] at (2,-0.2) {$\wc$};
+\node at (1,-0.85) {the values of $\lab$};
+\end{scope}
+}
+\node[blue!70!black, anchor=east] at (-0.6,1.0) {$\langle g_1 \rangle$};
+\node[red!70!black, anchor=east] at (-0.6,0.0) {$s\langle g_1 \rangle$};
+\draw[->, black!60] (0.2,1.75) -- (1.8,1.75) node[midway, above] {multiply on the right by $g_1$: the value is multiplied by $\zeta^j$};
+\end{tikzpicture}
+\end{center}
+
+\textit{(Not from lecture; figure added.)} The basis $\phi_1$, $\phi_2$ of $V_j$ in Example~\ref{ex:vj-s3}, with $h_1 = e$ and $h_2 = s$ (Proposition~\ref{prop:vj-dimension}). Each $\phi_r$ lives on one coset of $\langle g_1 \rangle$: there its values are $1$, $\zeta^j$, $\zeta^{2j}$, and on the other coset it is $0$. An element $g$ moves $\phi_r$ to a multiple of the basis function that lives on the coset $gh_r\langle g_1 \rangle$.
+%% <<< END ADDED
+
+\subsection{The Theorem and Two Consequences}\label{sub:separate-theorem}
+
+\begin{thmbox}[{Characters Separate Conjugacy Classes}]\label{thm:characters-separate-classes}
+Let $G$ be a finite group, and let $g_1, g_2 \in G$ satisfy $\chi_V(g_1) = \chi_V(g_2)$ for every finite-dimensional complex representation $V$ of $G$. Then $n_e(g_1) = n_e(g_2)$ for every $0 \leq e \leq m - 1$ (with $n_e$ as in Proposition~\ref{prop:vj-character-conjugates}), and $g_2$ is conjugate to $g_1$.
+\srcline{PS 11.3(5)}
+\end{thmbox}
+
+\begin{proof}
+\textit{Idea:} the characters of $V_0, \ldots, V_{m-1}$ at $g$ are $m$ linear combinations of the numbers $n_e(g)$, with an invertible Vandermonde matrix of coefficients; so equal characters give equal $n_e$, and $n_1(g_1) \geq 1$.\par
+\textit{(Problem Set 11, Problem 11.3(5), as submitted.)} \textbf{A linear system for $n_e(g_1) - n_e(g_2)$.} For $j = 0, 1, \dots, m - 1$, the representation $V_j$ is a finite-dimensional complex representation of $G$, so by hypothesis $\chi_{V_j}(g_1) = \chi_{V_j}(g_2)$. Applying part (4) with $g = g_1$ and with $g = g_2$, and setting $d_e = n_e(g_1) - n_e(g_2)$,
+\[
+\sum_{e=0}^{m-1} \zeta^{-ej}\, d_e = 0 , \qquad j = 0, 1, \dots, m - 1 .
+\]
+In matrix form, $A d = 0$, where $d = (d_0, \dots, d_{m-1})^T$ and $A$ is the $m \times m$ matrix with entries $A_{je} = \zeta^{-ej} = (\zeta^{-j})^e$.
+
+\textbf{$A$ is invertible.} $A$ is the Vandermonde matrix with nodes $x_j = \zeta^{-j}$, $j = 0, \dots, m - 1$, so
+\[
+\det A = \prod_{0 \leq j < k \leq m-1} (x_k - x_j) .
+\]
+Since $\zeta = e^{2\pi i/m}$ has order exactly $m$, the nodes $1, \zeta^{-1}, \dots, \zeta^{-(m-1)}$ are distinct, so $\det A \neq 0$. Hence $d = 0$, i.e.
+\[
+n_e(g_1) = n_e(g_2) \qquad \text{for every } 0 \leq e \leq m - 1 .
+\]
+
+\textbf{Conjugacy.} Let $e_0 \in \{0, \dots, m - 1\}$ with $e_0 \equiv 1 \pmod m$, so that $g_1^{e_0} = g_1$. Taking $h$ to be the identity in the definition of $n_{e_0}(g_1) = \#\{h \in G : h^{-1} g_1 h = g_1\}$ shows $n_{e_0}(g_1) \geq 1$. Hence $n_{e_0}(g_2) = n_{e_0}(g_1) \geq 1$, so there is $h \in G$ with
+\[
+h^{-1} g_2 h = g_1^{e_0} = g_1 .
+\]
+Therefore $g_2$ is conjugate to $g_1$.
+\end{proof}
+
+Only the $m$ representations $V_0, \ldots, V_{m-1}$ are used in the proof, not all representations of $G$.
+
+\begin{corbox}[{Conjugate Exactly When All Characters Agree}]\label{cor:conjugate-iff-characters}
+Let $G$ be a finite group and $g_1, g_2 \in G$. Then $g_1$ and $g_2$ are conjugate if and only if $\chi_V(g_1) = \chi_V(g_2)$ for every finite-dimensional complex representation $V$ of $G$; and also if and only if $\chi_S(g_1) = \chi_S(g_2)$ for every finite-dimensional simple complex representation $S$.
+\srcline{not from class}
+\end{corbox}
+
+\begin{proof}
+\textit{(Not from class.)} If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition~\ref{prop:character-class-function}(2)). The converse for all $V$ is Theorem~\ref{thm:characters-separate-classes}. Finally, every character is a sum of characters of simple representations (Proposition~\ref{prop:multiplicities-from-character}(1), with Corollary~\ref{cor:decomposition-multiplicities}); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
+\end{proof}
+
+The next lemma replaces the tensor product, which these notes have only in outline.
+
+\begin{lembox}[{The Product of Two Characters Is a Character}]\label{lem:product-characters}
+Let $V$ and $W$ be finite-dimensional representations of a group $G$ over a field $k$. Then the representation $\operatorname{Hom}(V^\vee, W)$ (Definitions~\ref{def:dual-representation} and~\ref{def:hom-representation}) has the character
+\[ \chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_V(g)\,\chi_W(g). \]
+\srcline{not from class}
+\end{lembox}
+
+\begin{proof}
+\textit{(Not from class.)} By The Character of $\operatorname{Hom}(V, W)$ (Proposition~\ref{prop:character-hom}), applied to $V^\vee$ and $W$, $\chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_W(g)\,\chi_{V^\vee}(g^{-1})$. By The Character of the Dual Representation (Proposition~\ref{prop:character-dual}), $\chi_{V^\vee}(g^{-1}) = \chi_V\big((g^{-1})^{-1}\big) = \chi_V(g)$.
+\end{proof}
+
+For $G = S_n$ this was Lemma~\ref{lem:product-characters-sn}, where $V$ itself could be used in place of $V^\vee$.
+
+\begin{thmbox}[{The Number of Simple Representations Equals the Number of Conjugacy Classes}]\label{thm:simples-equal-classes}
+Let $G$ be a finite group with $c$ conjugacy classes, and let $S_1, \ldots, S_r$ be its finite-dimensional simple complex representations, each isomorphism class listed once. Then
+\begin{enumerate}
+    \item the characters $\chi_{S_1}, \ldots, \chi_{S_r}$ form a basis of the space $\operatorname{Cl}(G)$ of complex class functions (Definition~\ref{def:class-function});
+    \item $r = c$.
+\end{enumerate}
+\srcline{lecture 11/30 (stated as still missing); not from class}
+\end{thmbox}
+
+\begin{proof}
+\textit{Idea:} the span of all characters is closed under products and separates the conjugacy classes, so it contains the function that is $1$ on one class and $0$ on the others.\par
+\textit{(Not from class. The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The lecture's own route is through the Peter--Weyl theorem.)} Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
+
+\emph{Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.} Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary~\ref{cor:decomposition-multiplicities}), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition~\ref{prop:multiplicities-from-character}(1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition~\ref{prop:characters-independent}).
+
+\emph{Step 2: $A$ contains the constant function $1$ and is closed under products.} The constant $1$ is the character of the trivial representation. The product of two characters is a character (Lemma~\ref{lem:product-characters}), and a product of two linear combinations of characters is a linear combination of products of characters.
+
+\emph{Step 3: $A$ contains the indicator function of every conjugacy class.} Let $C$ be a conjugacy class and $g \in C$. For every other class $C'$ choose $g' \in C'$. Then $g$ and $g'$ are not conjugate, so by Theorem~\ref{thm:characters-separate-classes} there is a representation $V$ with $\chi_V(g) \neq \chi_V(g')$. The function
+\[ f_{C'} = \frac{\chi_V - \chi_V(g') \cdot 1}{\chi_V(g) - \chi_V(g')} \]
+lies in $A$; it is a class function with the value $1$ on $C$ and $0$ on $C'$. By Step 2 the product of the functions $f_{C'}$ over all classes $C' \neq C$ lies in $A$ (for $c = 1$ the empty product is the constant $1$). It is $1$ on $C$ and $0$ on every other class.
+
+\emph{Conclusion.} The indicator functions of the $c$ classes form a basis of $\operatorname{Cl}(G)$ (Proposition~\ref{prop:dimension-class-functions}), so $A = \operatorname{Cl}(G)$. By Step 1, $\chi_{S_1}, \ldots, \chi_{S_r}$ is a basis of $\operatorname{Cl}(G)$, and $r = \dim\operatorname{Cl}(G) = c$.
+\end{proof}
+
+So over $\mathbb{C}$ the inequality of Corollary~\ref{cor:simples-at-most-classes} is always an equality, and the character table is a square table. Over $\mathbb{R}$ this fails: $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes and three simple real representations (Proposition~\ref{prop:z4-real-simples}). The proof above uses $\mathbb{C}$ through Theorem~\ref{thm:characters-separate-classes}, where the $m$-th roots of unity are needed.
+
 
 \appendix
 \chapter{Review: Toolkits, Standard Examples, and Traps}\label{ch:review}
@@ -13973,6 +14729,7 @@ The worksheet's hints: for (1), break $V$ into simple components; for (2), apply
     \item \textbf{To show a representation is simple.} Rule out subrepresentations other than $\{0\}$ and $V$; in dimension $2$ these are invariant lines, i.e.\ common eigenvectors of all $\rho(g)$ (a rotation by $120^\circ$ has no real eigenvector; Example~\ref{ex:s3-r3-simples}). Under Maschke's hypotheses, simple is the same as irreducible (not a direct sum of two nonzero subrepresentations; Proposition~\ref{prop:simple-iff-irreducible}), and every representation is a direct sum of simple ones (Corollary~\ref{cor:direct-sum-of-simples}). With characters ($G$ finite, $\mathbb{Q} \subseteq k$): compute $\dim\operatorname{Hom}_G(V, V) = \frac{1}{|G|}\sum_g \chi_V(g^{-1})\chi_V(g)$; if it is $1$, then $V$ is simple (Lemma~\ref{lem:simplicity-test}), and over $\mathbb{C}$ the converse holds (Corollary~\ref{cor:simple-iff-hom-one-complex}).
     \item \textbf{To build a character table ($G$ finite, $\mathbb{Q} \subseteq k$).} List the conjugacy classes and their sizes, $|\operatorname{Conj}(g)| = |G|/|C_G(g)|$. Start with the trivial representation, the one-dimensional representations and the permutation representations; subtract the characters of known summands; multiply characters ($\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\chi_W(g)$, in particular twist by the sign). A row with $\langle \chi, \chi \rangle = 1$ is simple (Lemma~\ref{lem:simplicity-test}). The multiplicity of a simple $S$ in $V$ is $\langle \chi_V, \chi_S \rangle / \langle \chi_S, \chi_S \rangle$, and $\langle \chi_V, \chi_V \rangle = \sum_i a_i^2\langle \chi_{S_i}, \chi_{S_i} \rangle$ (Proposition~\ref{prop:multiplicities-from-character}); what is left after subtracting the known summands is the character of a representation. When there are as many pairwise non-isomorphic simple rows as conjugacy classes, the table is complete (Corollary~\ref{cor:simples-at-most-classes}; for $S_4$, Theorem~\ref{thm:character-table-s4}).
     \item \textbf{To check that a list of simple complex representations is complete ($G$ finite).} The squares of their dimensions must add up to $|G|$ (Corollary~\ref{cor:sum-of-squares}); for $S_4$, $1 + 1 + 9 + 9 + 4 = 24$. Every simple representation occurs in the regular representation $\mathbb{C}G$, whose character is $|G|$ at $e$ and $0$ elsewhere (Propositions~\ref{prop:character-regular} and~\ref{prop:regular-decomposition}).
+    \item \textbf{To find the one-dimensional representations of $G$.} They are the homomorphisms $\rho: G \to k^\times$. Such a $\rho$ is constant on conjugacy classes and equal to $1$ on commutators (Propositions~\ref{prop:characters-constant-conjugacy-classes} and~\ref{prop:characters-kill-commutators}), and $\rho(g)^n = 1$ when $g^n = e$; this bounds the candidates. To show that a candidate exists, write it as a homomorphism out of an abelian quotient of $G$ (for $A_4$: three of them, through $A_4/V_4 \cong \mathbb{Z}/3\mathbb{Z}$, Proposition~\ref{prop:a4-one-dimensional}).
     \item \textbf{To show a homomorphism out of a simple group is injective.} Show it is not trivial (WS 7.1, \ref{sec:simple}).
     \item \textbf{To show a nontrivial $N \trianglelefteq A_n$ ($n \geq 5$) is all of $A_n$.} Use a commutator $g(i\,j\,k)g^{-1}(i\,j\,k)^{-1}$ to get a $3$-cycle into $N$; conjugation then brings all $3$-cycles, which generate $A_n$ (\ref{sec:simple}).
     \item \textbf{To show $h$ is not a commutator.} Find a character $\chi$ with $\chi(h) \neq e_A$ (\ref{sec:commutators}); in $S_n$, use $\sgn$.
@@ -13993,7 +14750,7 @@ $S_3$ & $6$ & no / no & $\{e\}$ & sizes $1, 3, 2$ & $\{e\}$, $A_3 = \langle (1\,
 $S_4$ & $24$ & no / no & $\{e\}$ & sizes $1, 6, 3, 8, 6$ (types $1^4, 2\,1^2, 2^2, 3\,1, 4$) & $\{e\}$, $K$, $A_4$, $S_4$ (\ref{sec:normal-sources}) \\
 \end{longtable}}
 
-Here $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$. Further facts: the rotation group of the cube has order $24$ and embeds in $S_6$ (\ref{sec:action-examples}); groups of prime-power order have nontrivial center (\ref{sec:center}); abelian simple groups are exactly the $\mathbb{Z}/p\mathbb{Z}$, and $S_n$ is not simple for $n \geq 3$ (\ref{sec:simple}); $[S_n, S_n] = A_n$ (\ref{sec:commutators}); $S_n/A_n \cong \{\pm 1\}$ and $GL_n(k)/SL_n(k) \cong k^\times$ (\ref{sec:first-iso}); $S_4/K \cong S_3$, $A_4/K \cong \mathbb{Z}/3\mathbb{Z}$, and $A_n$ is simple exactly for $n = 3$ and $n \geq 5$ (\ref{sec:simple}). $S_n$ is solvable exactly for $n \leq 4$ (\ref{sec:derived-series}); $S_3$ has $3$ Sylow $2$-subgroups and $1$ Sylow $3$-subgroup, and $S_4$ has $3$ (of order $8$) and $4$ (\ref{sec:p-groups}); a simple group of order $\leq 100$ is $\mathbb{Z}/p\mathbb{Z}$ or has order $60$ (\ref{sec:small-simple-groups}); $\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/5\mathbb{Z} \times \mathbb{Z}/3\mathbb{Z}$, $S_3 \cong \mathbb{Z}/3\mathbb{Z} \rtimes \mathbb{Z}/2\mathbb{Z}$, and $\mathbb{Z}/7\mathbb{Z} \rtimes \mathbb{Z}/3\mathbb{Z}$ is a non-abelian group of order $21$ (\ref{sec:internal-direct-products}, \ref{sec:semidirect-products}); the composition factors of $S_4$ are $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/3, \mathbb{Z}/2$, and $\mathbb{Z}$ has no composition series (\ref{sec:composition-series}); over a field containing $\mathbb{Q}$, $S_4$ has five simple representations, of dimensions $1, 1, 3, 3, 2$ (\ref{sec:character-table-s4}); over $\mathbb{C}$, $\mathbb{C}G \cong \bigoplus_i S_i^{\oplus \dim S_i}$ and $|G| = \sum_i (\dim S_i)^2$, e.g.\ $6 = 1^2 + 1^2 + 2^2$ for $S_3$ (\ref{sec:regular-decomposition}).
+Here $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$. Further facts: the rotation group of the cube has order $24$ and embeds in $S_6$ (\ref{sec:action-examples}); groups of prime-power order have nontrivial center (\ref{sec:center}); abelian simple groups are exactly the $\mathbb{Z}/p\mathbb{Z}$, and $S_n$ is not simple for $n \geq 3$ (\ref{sec:simple}); $[S_n, S_n] = A_n$ (\ref{sec:commutators}); $S_n/A_n \cong \{\pm 1\}$ and $GL_n(k)/SL_n(k) \cong k^\times$ (\ref{sec:first-iso}); $S_4/K \cong S_3$, $A_4/K \cong \mathbb{Z}/3\mathbb{Z}$, and $A_n$ is simple exactly for $n = 3$ and $n \geq 5$ (\ref{sec:simple}). $S_n$ is solvable exactly for $n \leq 4$ (\ref{sec:derived-series}); $S_3$ has $3$ Sylow $2$-subgroups and $1$ Sylow $3$-subgroup, and $S_4$ has $3$ (of order $8$) and $4$ (\ref{sec:p-groups}); a simple group of order $\leq 100$ is $\mathbb{Z}/p\mathbb{Z}$ or has order $60$ (\ref{sec:small-simple-groups}); $\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/5\mathbb{Z} \times \mathbb{Z}/3\mathbb{Z}$, $S_3 \cong \mathbb{Z}/3\mathbb{Z} \rtimes \mathbb{Z}/2\mathbb{Z}$, and $\mathbb{Z}/7\mathbb{Z} \rtimes \mathbb{Z}/3\mathbb{Z}$ is a non-abelian group of order $21$ (\ref{sec:internal-direct-products}, \ref{sec:semidirect-products}); the composition factors of $S_4$ are $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/3, \mathbb{Z}/2$, and $\mathbb{Z}$ has no composition series (\ref{sec:composition-series}); over a field containing $\mathbb{Q}$, $S_4$ has five simple representations, of dimensions $1, 1, 3, 3, 2$ (\ref{sec:character-table-s4}); over $\mathbb{C}$, $\mathbb{C}G \cong \bigoplus_i S_i^{\oplus \dim S_i}$ and $|G| = \sum_i (\dim S_i)^2$, e.g.\ $6 = 1^2 + 1^2 + 2^2$ for $S_3$ (\ref{sec:regular-decomposition}); $A_4$ has the conjugacy classes of sizes $1, 3, 4, 4$ and simple complex representations of dimensions $1, 1, 1, 3$, and $Q_8$ has a simple two-dimensional representation with real character that cannot be written with real matrices (\ref{sec:q8-a4}); over $\mathbb{C}$ a finite group has as many simple representations as conjugacy classes (\ref{sec:characters-separate-classes}).
 
 \section*{Exam Traps}\phantomsection
 \addcontentsline{toc}{section}{Exam Traps}\label{sec:traps}
@@ -14028,6 +14785,7 @@ Here $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$. Further facts: the r
     \item Maschke's theorem needs $|G| \neq 0$ in $k$, and ``$g^N = \mathrm{Id}$ implies diagonalizable'' needs the field $\mathbb{C}$. Over $\mathbb{Z}/p\mathbb{Z}$, $j \mapsto \left(\begin{smallmatrix} 1 & j \\ 0 & 1 \end{smallmatrix}\right)$ is a representation of $\mathbb{Z}/p\mathbb{Z}$ whose invariant line $ke_1$ has no invariant complement (Example~\ref{ex:maschke-fails-char-p}). Over $\mathbb{R}$, the rotation $J$ by $90^\circ$ has $J^4 = I$ and no real eigenvector (Example~\ref{ex:z4-rotation-worked}); it becomes diagonalizable over $\mathbb{C}$ (Example~\ref{ex:z4-rotation-complexified}).
     \item The pairing has $\chi(g^{-1})$ in the first factor. The inverse may be dropped when every $g$ is conjugate to $g^{-1}$, as in $S_n$ (Lemma~\ref{lem:permutation-conjugate-inverse}), or over $\mathbb{R}$; in general it may not. For $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{C}$ and the row $\chi_1 = (1, i, -1, -i)$, the sum without inverses is $\frac14(1 + i^2 + 1 + i^2) = 0$, while $\langle \chi_1, \chi_1 \rangle = 1$ (Example~\ref{ex:cyclic-rows-orthonormal}).
     \item The regular representation is not simple (for $|G| > 1$), and a simple representation $S$ occurs in it $\dim S$ times, not once: in $\mathbb{C}S_3$ the two-dimensional $U$ occurs twice, on the short and on the long edges of the hexagon (Example~\ref{ex:s3-hexagon}).
+    \item A real character does not mean real matrices: the two-dimensional representation $W$ of $Q_8$ has the real character $(2, -2, 0, 0, 0, 0, 0, 0)$ and cannot be written with real matrices (Corollary~\ref{cor:q8-not-real}). And a conjugacy class of $G$ can split in a normal subgroup: the $3$-cycles are one class of $S_4$ and two classes of $A_4$ (Proposition~\ref{prop:a4-classes}).
 \end{enumerate}
 
 \chapter{Course Chronology}\label{ch:chronology}
@@ -14085,6 +14843,7 @@ Thu Nov 19 \newline Problem Set 10 (submitted) & Elements of a finite group act 
 Fri Nov 20 \newline lecture & Representations of $\mathbb{Z}/N\mathbb{Z}$ as matrices with $g^N = \mathrm{Id}$; roots of unity, the $N$ one-dimensional complex representations and the character tables for $N = 5$ and $N = 4$; these are all the simple complex representations, so a complex matrix with $g^N = \mathrm{Id}$ is diagonalizable; $\operatorname{Tr}(g^{-1}) = \overline{\operatorname{Tr}(g)}$ (WS 16.4--16.5); rotation by $90^\circ$ over $\mathbb{C}$; a representation of $\mathbb{Z}/p\mathbb{Z}$ in characteristic $p$ & \ref{sec:cyclic-representations}; \ref{sec:hom-representation} (16.4--16.5) \\
 Mon Nov 23 \newline lecture & Conjugacy classes of $S_4$; the character table of $S_4$: trivial, sign, $V_2$ (from the permutation representation), its twist by the sign, and a two-dimensional representation found by decomposing $\chi_2^2$; completeness; the two-dimensional representation comes from $S_4/K \cong S_3$; the regular representation (definition) & \ref{sec:character-table-s4} \\
 Mon Nov 30 \newline lecture; Worksheet 19 & Summary of the theory and the two facts still missing; the regular representation and its character; every simple representation occurs, with multiplicity its dimension; $|G| = \sum_i (\dim S_i)^2$; $S_3$ on a hexagon; $\mathbb{C}G$ as a representation of $G \times G$ and the Peter--Weyl map (statement) & \ref{sec:regular-decomposition} (19.1--19.4), \ref{sec:peter-weyl} \\
+Thu Dec 10 \newline Problem Set 11 (submitted Dec 1) & The quaternion group $Q_8$: the character of its two-dimensional representation, simplicity, no real form; $A_4$: conjugacy classes, the three one-dimensional representations, a three-dimensional simple representation; two elements with equal character values in all representations are conjugate, through the representations $V_j \subseteq \mathbb{C}^G$ & \ref{sec:q8-a4} (11.1, 11.2), \ref{sec:characters-separate-classes} (11.3) \\
 Tue Oct 13 \newline Problem Set 6 (submitted) & Normality is not transitive; simple abelian groups; groups of order $p^2$; the order of $GL_n(\mathbb{F}_p)$ & \ref{sec:normal-sources} (6.1), \ref{sec:simple} (6.2), \ref{sec:p-groups} (6.3, 6.4) \\
 \end{longtable}}
 
@@ -14586,6 +15345,73 @@ If you want an additional challenge, generalize all of these results to $\mathbb
 \end{hwbox}
 \textit{Treated in \ref{sec:character-table} (Example~\ref{ex:z4-rotation-worked}; the lecture's table is Example~\ref{ex:z4-real-complex}). The additional challenge is not worked out.}
 
+\section*{Problem Set 11}
+\phantomsection
+\addcontentsline{toc}{section}{Problem Set 11}
+
+\textit{Due Thursday, December 10; submitted. Each problem is treated in the main text, at the location indicated.}
+
+\begin{hwbox}[{The Quaternion Group $Q_8$}]{11.1}\label{hw:11.1}
+Define the following $2 \times 2$ complex matrices:
+\[
+I = \begin{bmatrix} i & 0 \\ 0 & -i \end{bmatrix}, \quad J = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}, \quad K = \begin{bmatrix} 0 & i \\ i & 0 \end{bmatrix} .
+\]
+We define
+\[
+Q_8 = \{\pm \mathrm{Id}_2,\ \pm I,\ \pm J,\ \pm K\} .
+\]
+This is a subgroup of $\operatorname{SL}_2(\mathbb{C})$. Since we have defined $Q_8$ as a subgroup of $2 \times 2$ matrices, it comes automatically with a representation on $\mathbb{C}^2$; I'll call that representation $W$.
+\begin{enumerate}
+\item Compute the character of $W$.
+\item Use that character to check that $W$ is simple.
+\end{enumerate}
+The group $Q_8$ is called the \textbf{\emph{quaternion eight group}}. One of the interesting properties of this representation is that, although all the values of $\chi_W$ are real, this representation cannot be written with real matrices.
+\begin{enumerate}[resume]
+\item Show that there does not exist a representation $\rho \colon Q_8 \to \operatorname{GL}_2(\mathbb{R})$ where $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$.
+You may find it helpful to use that a real representation can always be assumed to act by orthogonal matrices.
+\end{enumerate}
+\end{hwbox}
+\textit{Treated in \ref{sec:q8-a4} (Definitions~\ref{def:quaternion-group} and~\ref{def:q8-defining-representation}, Propositions~\ref{prop:q8-character}, \ref{prop:q8-simple} and~\ref{prop:q8-no-real}). The printed problem set breaks off in part (3) after ``where $\rho(-\mathrm{Id}_2)$''; the condition is $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$.}
+
+\begin{hwbox}[{The Representations of $A_4$}]{11.2}\label{hw:11.2}
+The aim of this problem is to work out the representation theory of $A_4$ over $\mathbb{C}$.
+\begin{enumerate}
+\item List the conjugacy classes of $A_4$, and how large each of them is. You should find that there are four of them, Problem 5.2 may help.
+\item Describe the $1$-dimensional simple representations of $A_4$ (and prove that you have found them all). You should find that there are three of them. Problem 2.4 may help.
+\item Find a $3$-dimensional simple representation of $A_4$, and check that it is simple.
+\end{enumerate}
+\end{hwbox}
+\textit{Treated in \ref{sec:q8-a4} (Propositions~\ref{prop:a4-classes}, \ref{prop:a4-one-dimensional} and~\ref{prop:a4-three-dimensional}; the complete table is Corollary~\ref{cor:character-table-a4}).}
+
+\begin{hwbox}[{Characters Separate Conjugacy Classes}]{11.3}\label{hw:11.3}
+Let $G$ be a finite group and let $g_1$ and $g_2$ be two elements of $G$ with the following property: for every finite dimensional complex representation $V$ of $G$, we have $\chi_V(g_1) = \chi_V(g_2)$. We will show that this implies that $g_1$ and $g_2$ are conjugate. In other words, this is the converse to Worksheet Problem 18.1.
+
+We first set up notation. Let $m$ be the order of $g_1$ and let $\zeta = e^{2\pi i/m}$. Let $\mathbb{C}^G$ be the set of functions $G \to \mathbb{C}$. Let
+\[
+V_j = \{\phi \in \mathbb{C}^G : \phi(h g_1) = \zeta^j \phi(h)\ \forall h \in G\} .
+\]
+\begin{enumerate}
+\item Let $G$ act on $\mathbb{C}^G$ by $(g \ast \phi)(h) = \phi(g^{-1}h)$. Check that this is a representation of $G$, and check that $V_j$ is a sub-representation of $\mathbb{C}^G$.
+\item Show that $\dim V_j = |G|/m$.
+\end{enumerate}
+Our first task is to compute the character of $V_j$. Our description will be in terms of the set of fixed points of $g$ acting on $G/\langle g_1 \rangle$. For any $g \in G$, and any coset $h\langle g_1 \rangle$ in $G/\langle g_1 \rangle$, if $gh\langle g_1 \rangle = h\langle g_1 \rangle$, then there is some exponent $e(g, h\langle g_1 \rangle)$ such that $gh = h g_1^{e(g, h)}$.
+\begin{enumerate}[resume]
+\item Show that
+\[
+\chi_{V_j}(g) = \sum_{h\langle g_1 \rangle \in (G/\langle g_1 \rangle)^g} \zeta^{-j e(g, h)} .
+\]
+\end{enumerate}
+We now prove an alternate formula for $\chi_{V_j}(g)$: For each integer $e$, let $n_e(g) = \#\{h : h^{-1} g h = g_1^e\}$.
+\begin{enumerate}[resume]
+\item Show that
+\[
+\chi_{V_j}(g) = \frac{1}{m} \sum_{e=0}^{m-1} n_e(g)\, \zeta^{-ej} .
+\]
+\item Now, remember our hypothesis that $\chi_V(g_1) = \chi_V(g_2)$ for all $V$. Deduce that $n_e(g_1) = n_e(g_2)$ for every $0 \leq e \leq m-1$, and deduce that $g_2$ is conjugate to $g_1$.
+\end{enumerate}
+\end{hwbox}
+\textit{Treated in \ref{sec:characters-separate-classes} (Definitions~\ref{def:function-representation} and~\ref{def:vj}, Propositions~\ref{prop:vj-subrepresentation}, \ref{prop:vj-dimension}, \ref{prop:vj-character-cosets} and~\ref{prop:vj-character-conjugates}, Theorem~\ref{thm:characters-separate-classes}).}
+
 \chapter{Index of Definitions and Results}\label{ch:index}
 
 Terms defined in the definition boxes, and named theorems, propositions, lemmas and corollaries, with the page where each appears.
@@ -14729,6 +15555,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em $p$-subgroup\dotfill \pageref{def:p-subgroup}\par
 \noindent\hangindent=1em pullback\dotfill \pageref{def:pullback-representation}\par
 \noindent\hangindent=1em quasi-composition series\dotfill \pageref{def:quasi-composition-series}\par
+\noindent\hangindent=1em quaternion group\dotfill \pageref{def:quaternion-group}\par
 \noindent\hangindent=1em quotient\dotfill \pageref{def:quotient-remainder-a-n}\par
 \noindent\hangindent=1em quotient group\dotfill \pageref{def:quotient-group}\par
 \noindent\hangindent=1em quotients of a subnormal series\dotfill \pageref{def:subnormal-series}\par
@@ -14742,6 +15569,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em repeated direct sum\dotfill \pageref{def:repeated-direct-sum}\par
 \noindent\hangindent=1em representation\dotfill \pageref{def:representation-permutation-representation}, \pageref{def:representation}\par
 \noindent\hangindent=1em representation on $\operatorname{Hom}(V, W)$\dotfill \pageref{def:hom-representation}\par
+\noindent\hangindent=1em representation $W$\dotfill \pageref{def:q8-defining-representation}\par
 \noindent\hangindent=1em representative\dotfill \pageref{def:residue-classes}\par
 \noindent\hangindent=1em residue class\dotfill \pageref{def:residue-classes}\par
 \noindent\hangindent=1em right action\dotfill \pageref{def:right-action}, \pageref{def:arrow-notation}\par
@@ -14768,6 +15596,8 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em symmetric\dotfill \pageref{def:symmetric-polynomial}, \pageref{def:equivalence-relation}\par
 \noindent\hangindent=1em symmetric group\dotfill \pageref{def:symmetric-groups-sx-sn}\par
 \noindent\hangindent=1em The Map $\phi_V$\dotfill \pageref{def:phi-v}\par
+\noindent\hangindent=1em The Representation $\mathbb{C}^G$ of Functions on $G$\dotfill \pageref{def:function-representation}\par
+\noindent\hangindent=1em The Subspaces $V_j$\dotfill \pageref{def:vj}\par
 \noindent\hangindent=1em trace\dotfill \pageref{def:trace-matrix}, \pageref{def:trace-linear-map}\par
 \noindent\hangindent=1em transitive\dotfill \pageref{def:equivalence-relation}, \pageref{def:transitive-action}\par
 \noindent\hangindent=1em transposition\dotfill \pageref{def:cycle-notation}\par
@@ -14798,6 +15628,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em A Simplicity Test\dotfill \pageref{lem:simplicity-test}\par
 \noindent\hangindent=1em A Subrepresentation Gives Block Triangular Matrices\dotfill \pageref{prop:subrepresentation-block-triangular}\par
 \noindent\hangindent=1em A Subset That Is a Group Is a Subgroup\dotfill \pageref{prop:subset-group-subgroup}\par
+\noindent\hangindent=1em A Three-Dimensional Simple Representation of $A_4$\dotfill \pageref{prop:a4-three-dimensional}\par
 \noindent\hangindent=1em A Unique Sylow Subgroup Rules Out Simplicity\dotfill \pageref{cor:unique-sylow-not-simple}\par
 \noindent\hangindent=1em $A_5$ Is Simple\dotfill \pageref{prop:a5-simple}\par
 \noindent\hangindent=1em $A_5$ Is the Smallest Non-Abelian Simple Group\dotfill \pageref{thm:a5-smallest-non-abelian-simple-group}\par
@@ -14827,6 +15658,8 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em Cauchy's Theorem\dotfill \pageref{thm:cauchys-theorem}\par
 \noindent\hangindent=1em Cayley's Theorem\dotfill \pageref{thm:cayleys-theorem}\par
 \noindent\hangindent=1em Central iff Singleton Conjugacy Class\dotfill \pageref{prop:central-iff-singleton-conjugacy-class}\par
+\noindent\hangindent=1em $\mathbb{C}^G$ Is a Representation and $V_j$ a Subrepresentation\dotfill \pageref{prop:vj-subrepresentation}\par
+\noindent\hangindent=1em $\mathbb{C}^G$ Is the Regular Representation\dotfill \pageref{lem:function-rep-regular}\par
 \noindent\hangindent=1em Character Sums for Simple Representations\dotfill \pageref{prop:character-sums-simple}\par
 \noindent\hangindent=1em Characterizations of Abelian Groups\dotfill \pageref{prop:characterizations-abelian-groups}\par
 \noindent\hangindent=1em Characterizations of Abelian Groups, Worksheet Form\dotfill \pageref{prop:characterizations-abelian-groups-worksheet-form}\par
@@ -14837,6 +15670,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em Characters Kill Commutators\dotfill \pageref{prop:characters-kill-commutators}\par
 \noindent\hangindent=1em Characters of $A_n$ Are Trivial for $n \geq 5$\dotfill \pageref{thm:characters-an-trivial}\par
 \noindent\hangindent=1em Characters of Non-Isomorphic Simple Representations Are Linearly Independent\dotfill \pageref{prop:characters-independent}\par
+\noindent\hangindent=1em Characters Separate Conjugacy Classes\dotfill \pageref{thm:characters-separate-classes}\par
 \noindent\hangindent=1em Chinese Remainder Theorem\dotfill \pageref{thm:chinese-remainder-theorem}\par
 \noindent\hangindent=1em Class Sizes Divide the Group Order\dotfill \pageref{cor:class-sizes-divide-group-order}\par
 \noindent\hangindent=1em Classification of Cyclic Groups\dotfill \pageref{thm:classification-cyclic-groups}\par
@@ -14853,6 +15687,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em Conjugacy Class of a Diagonal Matrix\dotfill \pageref{prop:conjugacy-class-diagonal-matrix}\par
 \noindent\hangindent=1em Conjugacy Classes in $S_n$ Are Cycle Types\dotfill \pageref{thm:conjugacy-classes-sn-cycle-types}\par
 \noindent\hangindent=1em Conjugacy Relative to a Normal Subgroup\dotfill \pageref{prop:conjugacy-normal-subgroup}\par
+\noindent\hangindent=1em Conjugate Exactly When All Characters Agree\dotfill \pageref{cor:conjugate-iff-characters}\par
 \noindent\hangindent=1em Conjugate Matrices Have the Same Trace\dotfill \pageref{cor:trace-conjugation}\par
 \noindent\hangindent=1em Conjugation Is an Automorphism\dotfill \pageref{prop:conjugation-automorphism}\par
 \noindent\hangindent=1em Conjugation Permutes the Sylow $p$-Subgroups\dotfill \pageref{lem:conjugation-permutes-sylow-subgroups}\par
@@ -15000,6 +15835,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em Multiplying Through Representatives\dotfill \pageref{prop:multiplying-through-representatives}\par
 \noindent\hangindent=1em $N \rtimes_\varphi S$ Is a Group\dotfill \pageref{thm:semidirect-group}\par
 \noindent\hangindent=1em No Bilinear Form on a Complex Space Is Positive Definite\dotfill \pageref{lem:no-positive-definite-complex-bilinear}\par
+\noindent\hangindent=1em No Real Two-Dimensional Representation of $Q_8$ with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$\dotfill \pageref{prop:q8-no-real}\par
 \noindent\hangindent=1em No Zero Divisors in a Field\dotfill \pageref{prop:no-zero-divisors-field}\par
 \noindent\hangindent=1em Non-Isomorphic Simple Representations Have Only the Zero Homomorphism\dotfill \pageref{cor:hom-nonisomorphic-simples}\par
 \noindent\hangindent=1em Normal Subgroups Are Unions of Conjugacy Classes\dotfill \pageref{prop:normal-subgroups-unions-conjugacy-classes}\par
@@ -15035,6 +15871,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em $p$-Subgroups and Conjugates of a Sylow Subgroup\dotfill \pageref{prop:p-subgroups-conjugates-sylow}\par
 \noindent\hangindent=1em $p$-Subgroups Lie in a Conjugate of a Sylow Subgroup\dotfill \pageref{lem:p-subgroup-in-conjugate-sylow}\par
 \noindent\hangindent=1em $p$-Subgroups of $GL_n(\mathbb{F}_p)$ Are Conjugate into Unitriangular Matrices\dotfill \pageref{cor:p-subgroups-gln-unitriangular}\par
+\noindent\hangindent=1em $Q_8$ Is a Subgroup of $SL_2(\mathbb{C})$\dotfill \pageref{lem:q8-subgroup}\par
 \noindent\hangindent=1em Quotients Along the Correspondence\dotfill \pageref{prop:quotients-along-correspondence}\par
 \noindent\hangindent=1em Quotients of Solvable Groups Are Solvable\dotfill \pageref{prop:quotients-solvable}\par
 \noindent\hangindent=1em Real Characters Are Invariant under Inversion\dotfill \pageref{prop:character-inverse-real}\par
@@ -15090,12 +15927,17 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em The Character of $\operatorname{Hom}(V, W)$ as a Representation of $G \times H$\dotfill \pageref{prop:hom-product-character}\par
 \noindent\hangindent=1em The Character of the Dual Representation\dotfill \pageref{prop:character-dual}\par
 \noindent\hangindent=1em The Character of the Regular Representation\dotfill \pageref{prop:character-regular}\par
+\noindent\hangindent=1em The Character of $V_j$ by Conjugates\dotfill \pageref{prop:vj-character-conjugates}\par
+\noindent\hangindent=1em The Character of $V_j$ by Fixed Cosets\dotfill \pageref{prop:vj-character-cosets}\par
+\noindent\hangindent=1em The Character of $W$\dotfill \pageref{prop:q8-character}\par
+\noindent\hangindent=1em The Character Table of $A_4$\dotfill \pageref{cor:character-table-a4}\par
 \noindent\hangindent=1em The Character Table of $S_4$\dotfill \pageref{thm:character-table-s4}\par
 \noindent\hangindent=1em The Class Equation\dotfill \pageref{thm:class-equation}\par
 \noindent\hangindent=1em The Class Equation, Reciprocal Form\dotfill \pageref{cor:class-equation-reciprocal-form}\par
 \noindent\hangindent=1em The Commutator Subgroup and Characters of $S_n$\dotfill \pageref{thm:commutator-subgroup-sn}\par
 \noindent\hangindent=1em The Commutators of the Block Group Are the Matrices of Rank at Most $2q$\dotfill \pageref{prop:block-group-commutators-rank}\par
 \noindent\hangindent=1em The Complementary Idempotent\dotfill \pageref{lem:complementary-idempotent}\par
+\noindent\hangindent=1em The Conjugacy Classes of $A_4$\dotfill \pageref{prop:a4-classes}\par
 \noindent\hangindent=1em The Conjugation Action\dotfill \pageref{prop:conjugation-action}\par
 \noindent\hangindent=1em The Conjugation Homomorphism $G \to S_{n_p}$\dotfill \pageref{prop:conjugation-hom-sylow}\par
 \noindent\hangindent=1em The Correspondence Theorem\dotfill \pageref{thm:correspondence}\par
@@ -15105,6 +15947,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em The Dimension Formula as a Pairing\dotfill \pageref{cor:dim-hom-pairing}\par
 \noindent\hangindent=1em The Dimension of the Annihilator\dotfill \pageref{prop:annihilator-dimension}\par
 \noindent\hangindent=1em The Dimension of the Space of Class Functions\dotfill \pageref{prop:dimension-class-functions}\par
+\noindent\hangindent=1em The Dimension of $V_j$\dotfill \pageref{prop:vj-dimension}\par
 \noindent\hangindent=1em The Dual Basis Is a Basis\dotfill \pageref{prop:dual-basis-is-basis}\par
 \noindent\hangindent=1em The Dual Map Has the Transpose Matrix\dotfill \pageref{prop:dual-map-transpose}\par
 \noindent\hangindent=1em The Dual Representation Is a Representation\dotfill \pageref{prop:dual-is-representation}\par
@@ -15118,8 +15961,10 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em The Multiplicities $a_k$ from the Character\dotfill \pageref{prop:cyclic-multiplicities}\par
 \noindent\hangindent=1em The Normal Core\dotfill \pageref{prop:normal-core}\par
 \noindent\hangindent=1em The $N$-th Roots of Unity\dotfill \pageref{lem:roots-of-unity}\par
+\noindent\hangindent=1em The Number of Simple Representations Equals the Number of Conjugacy Classes\dotfill \pageref{thm:simples-equal-classes}\par
 \noindent\hangindent=1em The Number of Sylow Subgroups Divides $|G|$\dotfill \pageref{cor:sylow-number-divides}\par
 \noindent\hangindent=1em The One-Dimensional Complex Representations of $\mathbb{Z}/N\mathbb{Z}$\dotfill \pageref{prop:cyclic-one-dimensional}\par
+\noindent\hangindent=1em The One-Dimensional Representations of $A_4$\dotfill \pageref{prop:a4-one-dimensional}\par
 \noindent\hangindent=1em The Orbit Bijection\dotfill \pageref{prop:orbit-bijection}\par
 \noindent\hangindent=1em The Orbit Relation\dotfill \pageref{prop:orbit-relation}\par
 \noindent\hangindent=1em The Order of a Power\dotfill \pageref{prop:order-power}\par
@@ -15134,6 +15979,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em The Peter--Weyl Theorem for Finite Groups\dotfill \pageref{thm:peter-weyl}\par
 \noindent\hangindent=1em The Product and Its Universal Property\dotfill \pageref{prop:product-universal-property}\par
 \noindent\hangindent=1em The Product Formula\dotfill \pageref{prop:product-formula}\par
+\noindent\hangindent=1em The Product of Two Characters Is a Character\dotfill \pageref{lem:product-characters}\par
 \noindent\hangindent=1em The Quotient by $N$\dotfill \pageref{prop:semidirect-quotient}\par
 \noindent\hangindent=1em The Quotient by $N_1 \cap N_2$ Is a Direct Product\dotfill \pageref{cor:two-simple-quotients-product}\par
 \noindent\hangindent=1em The Quotients of the Image Chain in $G/N$\dotfill \pageref{prop:image-chain-quotients-g-mod-n}\par
@@ -15184,6 +16030,8 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em $V$ Is Simple If and Only If $V^\vee$ Is Simple\dotfill \pageref{prop:dual-simple}\par
 \noindent\hangindent=1em $V_2$ Is Simple\dotfill \pageref{prop:s4-v2-simple}\par
 \noindent\hangindent=1em $V^G$ Is a Subrepresentation\dotfill \pageref{lem:invariants-subrepresentation}\par
+\noindent\hangindent=1em $W$ Cannot Be Written with Real Matrices\dotfill \pageref{cor:q8-not-real}\par
+\noindent\hangindent=1em $W$ Is Simple\dotfill \pageref{prop:q8-simple}\par
 \noindent\hangindent=1em When Coset Multiplication Is Well Defined\dotfill \pageref{prop:when-coset-multiplication-well-defined}\par
 \noindent\hangindent=1em When $k\{1,2,3\} = U_1 \oplus U_2$\dotfill \pageref{prop:k123-direct-sum}\par
 \noindent\hangindent=1em When Two Group Elements Move $x$ to the Same Place\dotfill \pageref{prop:when-two-group-elements-move-x-same-place}\par

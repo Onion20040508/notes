@@ -5,7 +5,7 @@ chapter: 12
 section: 73
 tags: [group-theory, math493]
 ---
-← [[§72 Representations of Cyclic Groups]] · ↑ [[· 12 Characters]] · [[§74 The Regular Representation and Its Decomposition]] →
+← [[§72 Representations of Cyclic Groups]] · ↑ [[· 12 Characters]] · [[§74 The Groups Q₈ and A₄]] →
 
 *Source: Lecture (Mon Nov 23), from the board page and the transcript; there was no worksheet.*
 
@@ -530,4 +530,4 @@ The lecture ends with a representation, defined for every finite group, in which
 
 ^def-73-2
 
-That left multiplication is an action is checked in the proof of Cayley's Theorem (Theorem [[§25 Actions#^thm-25-5|§25.5]]). The lecture closes with two questions to think about over the break: what is the character of the regular representation, and why does every simple representation of $G$ occur in it. The lecture of 11/30 answers both: the character is $|G|$ at $e$ and $0$ elsewhere (Proposition [[§74 The Regular Representation and Its Decomposition#^prop-74-1|§74.1]]), and every simple representation occurs in $\mathbb{C}G$, with multiplicity equal to its dimension (Proposition [[§74 The Regular Representation and Its Decomposition#^prop-74-3|§74.3]]).
+That left multiplication is an action is checked in the proof of Cayley's Theorem (Theorem [[§25 Actions#^thm-25-5|§25.5]]). The lecture closes with two questions to think about over the break: what is the character of the regular representation, and why does every simple representation of $G$ occur in it. The lecture of 11/30 answers both: the character is $|G|$ at $e$ and $0$ elsewhere (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]]), and every simple representation occurs in $\mathbb{C}G$, with multiplicity equal to its dimension (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]).

@@ -2,13 +2,13 @@
 subject: math
 type: theorem
 source: "[[Group Theory]]"
-aliases: ["MATH 493 75.2", "Peter-Weyl theorem", "Peter–Weyl map"]
+aliases: ["MATH 493 76.2", "Peter-Weyl theorem", "Peter–Weyl map"]
 tags: [group-theory, hub]
 ---
-![[§75 The Peter–Weyl Theorem#^thm-75-2]]
+![[§76 The Peter–Weyl Theorem#^thm-76-2]]
 
 ## Treated in
-- [[§75 The Peter–Weyl Theorem#^thm-75-2|Theorem §75.2: The Peter–Weyl Theorem for Finite Groups]], in [[§75 The Peter–Weyl Theorem]]
+- [[§76 The Peter–Weyl Theorem#^thm-76-2|Theorem §76.2: The Peter–Weyl Theorem for Finite Groups]], in [[§76 The Peter–Weyl Theorem]]
 
 ## Its proof uses
 - (only definitions)

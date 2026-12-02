@@ -23,8 +23,9 @@ tags: [group-theory, hub]
 - [[§70 Schur's Lemma and Multiplicities#^lem-70-11|Lemma §70.11: A Simplicity Test]]
 - [[§70 Schur's Lemma and Multiplicities#^prop-70-15|Proposition §70.15: dimHom_G × H(X, X) Is a Product]]
 - [[§71 The Character Table#^cor-71-4|Corollary §71.4: The Dimension Formula as a Pairing]]
-- [[§74 The Regular Representation and Its Decomposition#^prop-74-2|Proposition §74.2: Every Simple Representation Occurs in ℂG]]
-- [[§74 The Regular Representation and Its Decomposition#^prop-74-3|Proposition §74.3: Decomposition of the Regular Representation]]
+- [[§74 The Groups Q₈ and A₄#^prop-74-3|Proposition §74.3: W Is Simple]]
+- [[§75 The Regular Representation and Its Decomposition#^prop-75-2|Proposition §75.2: Every Simple Representation Occurs in ℂG]]
+- [[§75 The Regular Representation and Its Decomposition#^prop-75-3|Proposition §75.3: Decomposition of the Regular Representation]]
 
 ## Connections
 - TODO

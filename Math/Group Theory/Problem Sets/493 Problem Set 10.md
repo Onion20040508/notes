@@ -4,7 +4,7 @@ subject: "[[Group Theory]]"
 problem_set: 10
 tags: [group-theory, math493]
 ---
-← [[493 Problem Set 9]] · ↑ [[Group Theory]]
+← [[493 Problem Set 9]] · ↑ [[Group Theory]] · [[493 Problem Set 11]] →
 
 # Problem Set 10
 
