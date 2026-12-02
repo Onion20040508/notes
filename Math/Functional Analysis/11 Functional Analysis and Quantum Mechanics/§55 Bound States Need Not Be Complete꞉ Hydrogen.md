@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Functional Analysis]]"
-chapter: 10
+chapter: 11
 section: 55
 tags: [functional-analysis, math556, companion]
 ---
-← [[§54 Position Eigenstates and Continuous Resolutions]] · ↑ [[· 10 Functional Analysis and Quantum Mechanics]]
+← [[§54 Position Eigenstates and Continuous Resolutions]] · ↑ [[· 11 Functional Analysis and Quantum Mechanics]]
 
 *Companion — Thread: dimension. Discrete and continuous spectrum.*
 

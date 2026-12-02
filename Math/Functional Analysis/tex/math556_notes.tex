@@ -11747,7 +11747,7 @@ Since this holds for all $x \in X$, $(NM)'\ell = M'(N'\ell)$; since it holds for
 \chapter{Spectral Theory}\label{ch:spectral}
 
 %% >>> ADDED: chapter introduction (Claude)
-The eigenvalues of a matrix $A$ are the numbers $\lambda$ for which $\lambda I - A$ fails to be invertible. In infinite dimensions $\lambda I - M$ can fail to be invertible in more than one way, and the set of such $\lambda$, the spectrum of $M$, takes over the role of the eigenvalues. The inverse $(\lambda I - M)^{-1}$, where it exists, is a function of the complex variable $\lambda$ with values in the Banach space $\mathcal{L}(X, X)$, and complex analysis for functions with values in a Banach space is the tool for studying it. \ref{sec:analytic} provides the tool: such a function can be tested for analyticity in the norm or through functionals, as convergence was in Chapter~\ref{ch:weak}, and here the two tests agree (Dunford's theorem). \ref{sec:spectrum} defines the resolvent set, the resolvent and the spectrum, divides the spectrum into its point, continuous and residual parts, and computes them for multiplication by $t$ on $C[0,1]$ and on $L^2[0,1]$. \ref{sec:spectral-theory} proves the first general facts about the spectrum of a bounded operator: operators close to an invertible operator are invertible, so the resolvent set is open; the resolvent is an analytic function on it; and the spectrum is a nonempty, closed and bounded subset of $\mathbb{C}$. \ref{sec:spectral-radius} measures the size of the spectrum: the largest absolute value of its points, the spectral radius, equals $\lim_n \|M^n\|^{1/n}$; the left shift on $\ell^2$ is worked out as an example, with a disk of eigenvalues and a circle of continuous spectrum. \ref{sec:compact-operators} introduces the compact operators, which map bounded sequences to sequences with convergent subsequences: operators of finite rank, their limits in the operator norm, and integral operators with continuous kernel; a compact operator turns weak convergence into strong convergence.
+The eigenvalues of a matrix $A$ are the numbers $\lambda$ for which $\lambda I - A$ fails to be invertible. In infinite dimensions $\lambda I - M$ can fail to be invertible in more than one way, and the set of such $\lambda$, the spectrum of $M$, takes over the role of the eigenvalues. The inverse $(\lambda I - M)^{-1}$, where it exists, is a function of the complex variable $\lambda$ with values in the Banach space $\mathcal{L}(X, X)$, and complex analysis for functions with values in a Banach space is the tool for studying it. \ref{sec:analytic} provides the tool: such a function can be tested for analyticity in the norm or through functionals, as convergence was in Chapter~\ref{ch:weak}, and here the two tests agree (Dunford's theorem). \ref{sec:spectrum} defines the resolvent set, the resolvent and the spectrum, divides the spectrum into its point, continuous and residual parts, and computes them for multiplication by $t$ on $C[0,1]$ and on $L^2[0,1]$. \ref{sec:spectral-theory} proves the first general facts about the spectrum of a bounded operator: operators close to an invertible operator are invertible, so the resolvent set is open; the resolvent is an analytic function on it; and the spectrum is a nonempty, closed and bounded subset of $\mathbb{C}$. \ref{sec:spectral-radius} measures the size of the spectrum: the largest absolute value of its points, the spectral radius, equals $\lim_n \|M^n\|^{1/n}$; the left shift on $\ell^2$ is worked out as an example, with a disk of eigenvalues and a circle of continuous spectrum.
 %% <<< END ADDED
 
 % ============================================================================
@@ -13256,6 +13256,16 @@ The spectrum of the left shift is a whole disk, and it has uncountably many eige
 %% <<< END ADDED
 
 % ============================================================================
+% CHAPTER 10: COMPACT OPERATORS (from Lecture 24)
+% ============================================================================
+
+\chapter{Compact Operators}\label{ch:compact}
+
+%% >>> ADDED: chapter introduction (Claude)
+A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm, integral operators with continuous kernel, and the fact that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence.
+%% <<< END ADDED
+
+% ============================================================================
 % SECTION: COMPACT OPERATORS (Lecture 24)
 % Lecture 24 (2026-12-01). Source: handwritten notes of the lecture from classmates (four pages, dated 12/01); no recording.
 % Checked against Lax Ch. 21 (opening (a)-(e); 21.1 Definition, Thm 1, Exercise 2; 21.2 Thm 9, Exercise 10), 22.1 (Definition, Thm 1)
@@ -13689,7 +13699,7 @@ Proposition~\ref{prop:compact-weak-strong} is the usual way to show that an oper
 %% <<< END ADDED
 
 % ============================================================================
-% CHAPTER 10: FUNCTIONAL ANALYSIS AND QUANTUM MECHANICS
+% CHAPTER 11: FUNCTIONAL ANALYSIS AND QUANTUM MECHANICS
 % ============================================================================
 % Companion chapter, not lecture material. Started after Lecture 8 (2026-09-24);
 % to be extended as the course covers operators, adjoints, and spectral theory.

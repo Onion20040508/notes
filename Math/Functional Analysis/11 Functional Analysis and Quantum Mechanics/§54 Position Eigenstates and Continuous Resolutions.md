@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Functional Analysis]]"
-chapter: 10
+chapter: 11
 section: 54
 tags: [functional-analysis, math556, companion]
 ---
-← [[§53 The Completeness Relation]] · ↑ [[· 10 Functional Analysis and Quantum Mechanics]] · [[§55 Bound States Need Not Be Complete꞉ Hydrogen]] →
+← [[§53 The Completeness Relation]] · ↑ [[· 11 Functional Analysis and Quantum Mechanics]] · [[§55 Bound States Need Not Be Complete꞉ Hydrogen]] →
 
 *Companion — Thread: dimension. Why $|x\rangle$ is not a vector, and what $\int |x\rangle\langle x|\,dx$ means.*
 

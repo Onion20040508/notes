@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Functional Analysis]]"
-chapter: 9
+chapter: 10
 section: 51
 tags: [functional-analysis, math556]
 ---
-← [[§50 The Spectral Radius]] · ↑ [[· 9 Spectral Theory]] · [[§52 Bras, Kets, and the Riesz Map]] →
+← [[§50 The Spectral Radius]] · ↑ [[· 10 Compact Operators]] · [[§52 Bras, Kets, and the Riesz Map]] →
 
 *Stage: maps — Thread: compactness. A compact operator maps bounded sets to precompact sets: bounded sequences get convergent subsequences after the operator is applied. Operators of finite rank, their limits, and integral operators with continuous kernel are compact; a compact operator turns weak convergence into strong convergence.*
 

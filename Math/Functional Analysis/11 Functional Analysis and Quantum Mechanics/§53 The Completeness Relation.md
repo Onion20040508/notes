@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Functional Analysis]]"
-chapter: 10
+chapter: 11
 section: 53
 tags: [functional-analysis, math556, companion]
 ---
-← [[§52 Bras, Kets, and the Riesz Map]] · ↑ [[· 10 Functional Analysis and Quantum Mechanics]] · [[§54 Position Eigenstates and Continuous Resolutions]] →
+← [[§52 Bras, Kets, and the Riesz Map]] · ↑ [[· 11 Functional Analysis and Quantum Mechanics]] · [[§54 Position Eigenstates and Continuous Resolutions]] →
 
 *Companion — Threads: dimension, completeness. $\sum_n |e_n\rangle\langle e_n| = \mathbf{1}$ holds strongly, not in norm.*
 

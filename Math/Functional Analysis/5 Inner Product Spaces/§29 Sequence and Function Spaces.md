@@ -285,7 +285,7 @@ In $L^2[-1,1]$ the even and the odd functions are closed subspaces, each the ort
 
 ![[§25 Projection and Orthogonal Decomposition#^prop-25-9]]
 
-*Chain:* [[§53 The Completeness Relation#^ex-53-1|Chapter 10 (parity)]] →
+*Chain:* [[§53 The Completeness Relation#^ex-53-1|Chapter 11 (parity)]] →
 
 ## The Fourier Basis
 
@@ -295,4 +295,4 @@ The functions $e^{inx}/\sqrt{2\pi}$, $n \in \mathbb{Z}$, form an orthonormal bas
 
 ![[§27 Orthonormal Sets and Bases#^cor-27-12]]
 
-*Chain:* [[§30 Boundedness and Continuity#^ex-30-2|Chapter 6 (the Fourier transform)]] · [[§53 The Completeness Relation#^ex-53-2|Chapter 10 (a particle on a ring)]] →
+*Chain:* [[§30 Boundedness and Continuity#^ex-30-2|Chapter 6 (the Fourier transform)]] · [[§53 The Completeness Relation#^ex-53-2|Chapter 11 (a particle on a ring)]] →

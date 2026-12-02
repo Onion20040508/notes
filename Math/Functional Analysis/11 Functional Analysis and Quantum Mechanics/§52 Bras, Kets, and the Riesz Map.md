@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Functional Analysis]]"
-chapter: 10
+chapter: 11
 section: 52
 tags: [functional-analysis, math556, companion]
 ---
-← [[§51 Compact Operators]] · ↑ [[· 10 Functional Analysis and Quantum Mechanics]] · [[§53 The Completeness Relation]] →
+← [[§51 Compact Operators]] · ↑ [[· 11 Functional Analysis and Quantum Mechanics]] · [[§53 The Completeness Relation]] →
 
 *Companion — Thread: functionals. Bras as elements of the dual space.*
 
