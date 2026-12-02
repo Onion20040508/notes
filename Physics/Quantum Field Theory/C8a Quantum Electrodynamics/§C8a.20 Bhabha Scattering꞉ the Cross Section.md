@@ -6,6 +6,7 @@ chapter: C8a
 section: C8a.20
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
+publish: false
 ---
 ← [[§C8a.19 Bhabha Scattering꞉ the Spin Average|§C8a.19]] · ↑ [[· C8a Quantum Electrodynamics]] · [[§C8a.21★ Derivative Couplings and Scalar QED|§C8a.21★]] →
 
