@@ -8,7 +8,7 @@ tags: [chapter, differentiable-manifolds]
 ↑ [[Differentiable Manifolds]]
 
 **Builds on:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (26), [[· 2 Topological Groups and Homogeneous Spaces|2 Topological Groups and Homogeneous Spaces]] (6), [[· 3 Smooth Structures|3 Smooth Structures]] (65), [[· 4 Tangent and Cotangent Spaces|4 Tangent and Cotangent Spaces]] (46), [[· 5 Submersions, Immersions and Submanifolds|5 Submersions, Immersions and Submanifolds]] (53), [[· 7 One-Forms and Morse Functions|7 One-Forms and Morse Functions]] (1)
-**Used by:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (1), [[· 7 One-Forms and Morse Functions|7 One-Forms and Morse Functions]] (23), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (12), [[· 9 Sard's Theorem|9 Sard's Theorem]] (9), [[· 10 Integral Curves and Flows|10 Integral Curves and Flows]] (2), [[· 11 Multilinear Algebra and the Wedge Product|11 Differential Forms]] (8)
+**Used by:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (1), [[· 7 One-Forms and Morse Functions|7 One-Forms and Morse Functions]] (23), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (12), [[· 9 Sard's Theorem|9 Sard's Theorem]] (9), [[· 10 Integral Curves and Flows|10 Integral Curves and Flows]] (2), [[· 12 Differential Forms and De Rham Cohomology|12 Differential Forms and De Rham Cohomology]] (8)
 **Builds on (other subjects):** [[Topology]] (2)
 
 ## Sections

@@ -100,7 +100,7 @@ $$
 
 So the thing integrated in a surface integral is a two-form: at every point, evaluate the coefficients $g^i$ to get scalars and combine the three basic forms; then feed it the two tangent vectors $\vec r_s, \vec r_t$, and integrate the result over $D$. In Calculus III one does exactly this in Stokes' theorem without saying so. By Lemma [[§74 The Integrand Is a Two-Form#^lem-74-1|§74.1]](4), $\omega_{\vec G}(\vec r_s, \vec r_t)\, ds\, dt$ weighs the shadows of the small parallelogram on the three coordinate planes by the components of $\vec G$.
 
-*Where this is going: the general Stokes theorem.* *(In the lecture this came right after Stokes' theorem in $\mathbb{R}^3$.)* The theorem of this chapter will read
+*Where this is going: the general Stokes theorem.* *(In the lecture this came right after Stokes' theorem in $\mathbb{R}^3$.)* The theorem these three chapters lead to will read
 
 $$
 \int_{\partial S} \alpha = \int_S d\alpha .

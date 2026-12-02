@@ -10,7 +10,7 @@ tags: [chapter, differentiable-manifolds]
 
 
 **Builds on:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (5), [[· 3 Smooth Structures|3 Smooth Structures]] (41), [[· 4 Tangent and Cotangent Spaces|4 Tangent and Cotangent Spaces]] (62), [[· 5 Submersions, Immersions and Submanifolds|5 Submersions, Immersions and Submanifolds]] (28), [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (23)
-**Used by:** [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (1), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (7), [[· 9 Sard's Theorem|9 Sard's Theorem]] (10), [[· 11 Multilinear Algebra and the Wedge Product|11 Differential Forms]] (13)
+**Used by:** [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (1), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (7), [[· 9 Sard's Theorem|9 Sard's Theorem]] (10), [[· 12 Differential Forms and De Rham Cohomology|12 Differential Forms and De Rham Cohomology]] (13)
 **Builds on (other subjects):** [[Multivariable Analysis]] (1)
 
 ## Sections

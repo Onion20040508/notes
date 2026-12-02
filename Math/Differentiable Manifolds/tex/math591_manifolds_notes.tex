@@ -34646,9 +34646,9 @@ The $i$-th entry of the row $V(p)A$ is $\sum_j V^j(p)\, a_{ji}$.
 % ============================================================================
 % CHAPTER: DIFFERENTIAL FORMS (Lecture 28, Mon Nov 9, 2026)
 % ============================================================================
-\chapter{Differential Forms}
+\chapter{Multilinear Algebra and the Wedge Product}
 
-\textit{Lecture 28. This chapter, planned to run until Thanksgiving, is differential forms and Stokes' theorem. It will need manifolds with boundary, orientations, integrals of forms, and the general Stokes theorem. It opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}.}
+\textit{Lecture 28. This chapter and the two that follow, planned to run until Thanksgiving, are differential forms and Stokes' theorem. They will need manifolds with boundary, orientations, integrals of forms, and the general Stokes theorem. This chapter opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}. The rest of the chapter is the algebra of forms on one vector space: shuffles (\ref{sec:shuffles}), the wedge product and its properties (\ref{sec:wedge-product}, \ref{sec:wedge-properties}), and pullbacks by linear maps (\ref{sec:linear-pullback}).}
 
 % ============================================================================
 % SECTION: STOKES' THEOREM IN CALCULUS III
@@ -35034,7 +35034,7 @@ By Lemma~\ref{lem:flux-determinant}, $\iint_S \vec G \cdot d\vec S$ is the integ
 
 So the thing integrated in a surface integral is a two-form: at every point, evaluate the coefficients $g^i$ to get scalars and combine the three basic forms; then feed it the two tangent vectors $\vec r_s, \vec r_t$, and integrate the result over $D$. In Calculus~III one does exactly this in Stokes' theorem without saying so. By Lemma~\ref{lem:dx-wedge-properties}(4), $\omega_{\vec G}(\vec r_s, \vec r_t)\, ds\, dt$ weighs the shadows of the small parallelogram on the three coordinate planes by the components of $\vec G$.
 
-\emph{Where this is going: the general Stokes theorem.} \textit{(In the lecture this came right after Stokes' theorem in $\mathbb{R}^3$.)} The theorem of this chapter will read
+\emph{Where this is going: the general Stokes theorem.} \textit{(In the lecture this came right after Stokes' theorem in $\mathbb{R}^3$.)} The theorem these three chapters lead to will read
 \[
 \int_{\partial S} \alpha = \int_S d\alpha .
 \]
@@ -36690,6 +36690,10 @@ For $k = 0$ or $l = 0$ this is the linearity of $F^*$, since the wedge product w
 % Lecture 31 (Mon Nov 16, 2026): differential forms on manifolds
 % ============================================================================
 
+\chapter{Differential Forms and De Rham Cohomology}
+
+\textit{Lectures 31--35. The linear algebra of the previous chapter is now put on the tangent spaces of a manifold: differential forms and their pullbacks (\ref{sec:forms-manifolds}), the exterior derivative (\ref{sec:exterior-derivative}), and the de Rham cohomology it defines (\ref{sec:de-rham}, \ref{sec:h1-circle}). Contraction by a vector field (\ref{sec:contraction}) and the Lie derivative of forms (\ref{sec:lie-derivative-forms}) combine in Cartan's formula (\ref{sec:cartan}), which gives the homotopy invariance of de Rham cohomology (\ref{sec:homotopy-invariance}).}
+
 \section{Differential Forms on Manifolds}\label{sec:forms-manifolds}
 
 \roadmark{Stage: forms}{A $k$-form on a manifold is a linear $k$-form on each tangent space; smoothness through chart components; the bundle $\Lambda^k T^*M$; pullbacks by smooth maps, computed by substitution.}
@@ -37253,7 +37257,7 @@ In addition to the remark \emph{Notation of Lecture 31} (\ref{sec:linear-pullbac
 \item \emph{Coordinates.} On an open subset $U \subseteq \mathbb{R}^m$, Step~I uses the board's $x^1, \ldots, x^m$ for the standard coordinates (the identity chart, whose coordinates the notes elsewhere call $r^i$), and $y^1, \ldots, y^n$ on an open subset of $\mathbb{R}^n$. In Step~II, where a chart $\varphi = (x^1, \ldots, x^m)$ of $M$ appears, the standard coordinates of $\mathbb{R}^m$ are $r^1, \ldots, r^m$ again, and $x^i = r^i \circ \varphi$.
 \item \emph{One letter for many operators.} All the operators $d : \Omega^k(M) \to \Omega^{k+1}(M)$, for all $k$ and all manifolds, are written $d$; they have different domains and targets, and the context says which is meant. Where it matters, $d_M$ is the one on $M$.
 \item \emph{Degree.} $|\alpha|$ is the degree of $\alpha$ (Definition~\ref{def:form-degree}); in the product rule $\alpha$ has a single degree $k$.
-\item \emph{Betti numbers.} The board writes $\beta_k$ for the $k$-th Betti number (\ref{sec:de-rham}). Since $\beta$ denotes a form throughout this chapter, these notes write $b_k$.
+\item \emph{Betti numbers.} The board writes $\beta_k$ for the $k$-th Betti number (\ref{sec:de-rham}). Since $\beta$ denotes a form throughout these chapters, these notes write $b_k$.
 \item \emph{Cohomology.} The board's $H^k(M)$ is Lee's $H^k_{\mathrm{dR}}(M)$.
 \end{itemize}
 \end{rembox}
@@ -39157,6 +39161,10 @@ $H^1(\mathbb{R}^2 \setminus \{0\}) \cong H^1(S^1) \cong \mathbb{R}$, and $H^k(\m
 \begin{proof}[Working out the example]
 \textit{(Not from lecture; filled in.)} By Example~\ref{ex:punctured-sphere} and Theorem~\ref{thm:homotopy-type-cohomology}, $H^k(\mathbb{R}^m \setminus \{0\}) \cong H^k(S^{m-1})$, the isomorphism being the pullback by the inclusion $S^{m-1} \hookrightarrow \mathbb{R}^m \setminus \{0\}$. For $m = 2$ and $k = 1$, $H^1(S^1) \cong \mathbb{R}$ by Proposition~\ref{prop:h1-circle}. This explains Example~\ref{ex:angle-form-cohomology}: the angle form is closed and not exact on the punctured plane, and every closed one-form there is a multiple of it plus an exact form, because its class is determined by its integral around the unit circle.
 \end{proof}
+
+\chapter{Orientation and Integration}
+
+\textit{Lectures 35--36 and after. Integrating a top-degree form needs a consistent choice of sign, an orientation (\ref{sec:orientability}). On an oriented manifold the integral is defined with positive charts and a partition of unity (\ref{sec:integration-forms}), and orientations are the same thing as nowhere-vanishing top-degree forms, up to positive factors (\ref{sec:orientation-forms}). The general Stokes theorem announced in \ref{sec:stokes-calc3} belongs to this chapter.}
 
 \section{Orientability}\label{sec:orientability}
 

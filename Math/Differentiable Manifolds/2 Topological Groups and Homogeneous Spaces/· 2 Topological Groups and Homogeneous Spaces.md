@@ -10,7 +10,7 @@ tags: [chapter, differentiable-manifolds]
 
 
 **Builds on:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (72), [[· 3 Smooth Structures|3 Smooth Structures]] (4), [[· 4 Tangent and Cotangent Spaces|4 Tangent and Cotangent Spaces]] (1)
-**Used by:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (6), [[· 3 Smooth Structures|3 Smooth Structures]] (23), [[· 4 Tangent and Cotangent Spaces|4 Tangent and Cotangent Spaces]] (9), [[· 5 Submersions, Immersions and Submanifolds|5 Submersions, Immersions and Submanifolds]] (12), [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (6), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (6), [[· 9 Sard's Theorem|9 Sard's Theorem]] (1), [[· 10 Integral Curves and Flows|10 Integral Curves and Flows]] (3), [[· 11 Multilinear Algebra and the Wedge Product|11 Differential Forms]] (10)
+**Used by:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (6), [[· 3 Smooth Structures|3 Smooth Structures]] (23), [[· 4 Tangent and Cotangent Spaces|4 Tangent and Cotangent Spaces]] (9), [[· 5 Submersions, Immersions and Submanifolds|5 Submersions, Immersions and Submanifolds]] (12), [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (6), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (6), [[· 9 Sard's Theorem|9 Sard's Theorem]] (1), [[· 10 Integral Curves and Flows|10 Integral Curves and Flows]] (3), [[· 11 Multilinear Algebra and the Wedge Product|11 Multilinear Algebra and the Wedge Product]] (9), [[· 13 Orientation and Integration|13 Orientation and Integration]] (1)
 **Builds on (other subjects):** [[Linear Algebra]] (16), [[Topology]] (15), [[Single Variable Analysis]] (1), [[Multivariable Analysis]] (6)
 
 ## Sections

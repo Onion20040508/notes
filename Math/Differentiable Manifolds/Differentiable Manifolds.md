@@ -36,7 +36,9 @@ graph TD
   C8["8 Vector Fields and Lie Groups"]
   C9["9 Sard's Theorem"]
   C10["10 Integral Curves and Flows"]
-  C11["11 Differential Forms"]
+  C11["11 Multilinear Algebra and the Wedge Product"]
+  C12["12 Differential Forms and De Rham Cohomology"]
+  C13["13 Orientation and Integration"]
   X1["Topology (590)"]
   X2["Multivariable Analysis (452)"]
   X3["Linear Algebra (LADR)"]
@@ -47,12 +49,15 @@ graph TD
   C3 --> C4
   C4 --> C5
   C5 --> C6
+  C5 --> C11
   C6 --> C7
   C7 --> C8
   C8 --> C9
   C8 --> C10
-  C9 --> C11
-  C10 --> C11
+  C9 --> C12
+  C10 --> C12
+  C11 --> C12
+  C12 --> C13
   C2 -.->|on credit| C1
   C3 -.->|on credit| C1
   C3 -.->|on credit| C2
@@ -99,6 +104,8 @@ graph TD
 - [[· 9 Sard's Theorem]]
 - [[· 10 Integral Curves and Flows]]
 - [[· 11 Multilinear Algebra and the Wedge Product]]
+- [[· 12 Differential Forms and De Rham Cohomology]]
+- [[· 13 Orientation and Integration]]
 
 ## Planned topics (syllabus)
 Smooth manifolds ✓; tangent and cotangent bundles ✓; vector fields ✓ (§56, as derivations of $C^\infty(M)$; differential operators, §57; the Lie bracket, §58; related vector fields, §59); one-forms ✓ (§53; differential forms of higher degree to come); submanifolds ✓; immersions/submersions ✓ (immersion normal form stated); Sard's theorem ✓ (§62–§63; parametric transversality §64, partitions of unity and exhaustion functions §65, Whitney embedding §66); integral curves and flows (begun, §67–§68); transversality (in Euclidean space, §26); Lie groups and algebras (begun: Lie groups, left-invariant vector fields and the Lie algebra of a Lie group, §60; Lie group morphisms and linear groups, §61; classical matrix groups and their tangent spaces at $I$); Stokes' theorem; de Rham cohomology; other topics time permitting.

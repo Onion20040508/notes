@@ -17,7 +17,7 @@ tags: [differentiable-manifolds, math591]
 > - *Coordinates.* On an open subset $U \subseteq \mathbb{R}^m$, Step I uses the board's $x^1, \ldots, x^m$ for the standard coordinates (the identity chart, whose coordinates the notes elsewhere call $r^i$), and $y^1, \ldots, y^n$ on an open subset of $\mathbb{R}^n$. In Step II, where a chart $\varphi = (x^1, \ldots, x^m)$ of $M$ appears, the standard coordinates of $\mathbb{R}^m$ are $r^1, \ldots, r^m$ again, and $x^i = r^i \circ \varphi$.
 > - *One letter for many operators.* All the operators $d : \Omega^k(M) \to \Omega^{k+1}(M)$, for all $k$ and all manifolds, are written $d$; they have different domains and targets, and the context says which is meant. Where it matters, $d_M$ is the one on $M$.
 > - *Degree.* $|\alpha|$ is the degree of $\alpha$ (Definition [[§80 Differential Forms on Manifolds#^def-80-2|§80.2]]); in the product rule $\alpha$ has a single degree $k$.
-> - *Betti numbers.* The board writes $\beta_k$ for the $k$-th Betti number ([[§82 De Rham Cohomology|§82]]). Since $\beta$ denotes a form throughout this chapter, these notes write $b_k$.
+> - *Betti numbers.* The board writes $\beta_k$ for the $k$-th Betti number ([[§82 De Rham Cohomology|§82]]). Since $\beta$ denotes a form throughout these chapters, these notes write $b_k$.
 > - *Cohomology.* The board's $H^k(M)$ is Lee's $H^k_{\mathrm{dR}}(M)$.
 
 ^rem-81-1
