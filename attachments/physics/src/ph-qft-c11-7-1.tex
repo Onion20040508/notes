@@ -1,0 +1,38 @@
+% ADDED figure (2026-12-02): the diagrams of the two-point function of phi^4 theory to first order, as produced by the generating functional (Example C11.7.1); qft-C/tools/l24/figs
+\tikzset{
+  fdl/.style={line width=0.9pt, black},
+  fdx/.style={circle, fill=black, draw=black, inner sep=0pt, minimum size=3.6pt},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+}
+\begin{tikzpicture}[font=\small, x=1cm, y=1cm]
+  % (a) free line
+  \begin{scope}
+    \node[fdx] (a1) at (0,0) {}; \node[fdx] (a2) at (2.4,0) {}; \draw[fdl] (a1)--(a2);
+    \node[below, font=\scriptsize] at (a1) {$x_1$}; \node[below, font=\scriptsize] at (a2) {$x_2$};
+    \node at (1.2,-1.5) {$D_{12}$};
+    \node[font=\scriptsize] at (1.2,-2.15) {order $\lambda^0$};
+  \end{scope}
+  % (b) line times figure-eight
+  \begin{scope}[xshift=4.6cm]
+    \node[fdx] (b1) at (0,0) {}; \node[fdx] (b2) at (2.4,0) {}; \draw[fdl] (b1)--(b2);
+    \node[below, font=\scriptsize] at (b1) {$x_1$}; \node[below, font=\scriptsize] at (b2) {$x_2$};
+    \node[fdv] (bz) at (1.2,1.25) {};
+    \draw[fdl] (bz) .. controls +(-1.15,0.85) and +(-1.15,-0.85) .. (bz);
+    \draw[fdl] (bz) .. controls +(1.15,0.85) and +(1.15,-0.85) .. (bz);
+    \node[fdv] at (1.2,1.25) {};
+    \node[above, font=\scriptsize] at (1.2,1.4) {$z$};
+    \node at (1.2,-1.5) {$-i\lambda\cdot\dfrac18\displaystyle\int_zD_{12}\,D_{zz}^2$};
+    \node[font=\scriptsize] at (1.2,-2.35) {$S = 8$; cancelled by $Z_{\phi^4}(0)$};
+  \end{scope}
+  % (c) tadpole
+  \begin{scope}[xshift=9.6cm]
+    \node[fdx] (c1) at (0,0) {}; \node[fdx] (c2) at (2.4,0) {}; \node[fdv] (cz) at (1.2,0) {};
+    \draw[fdl] (c1)--(cz)--(c2);
+    \draw[fdl] (cz) .. controls +(-0.95,1.5) and +(0.95,1.5) .. (cz);
+    \node[fdv] at (1.2,0) {};
+    \node[below, font=\scriptsize] at (c1) {$x_1$}; \node[below, font=\scriptsize] at (c2) {$x_2$}; \node[below, font=\scriptsize] at (cz) {$z$};
+    \node at (1.2,-1.5) {$-i\lambda\cdot\dfrac12\displaystyle\int_zD_{1z}\,D_{zz}\,D_{z2}$};
+    \node[font=\scriptsize] at (1.2,-2.35) {$S = 2$; the tadpole};
+  \end{scope}
+  \node at (3.5,0) {$+$}; \node at (8.5,0) {$+$};
+\end{tikzpicture}

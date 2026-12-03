@@ -7,7 +7,7 @@ section: CA.10
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
 ---
-← [[§CA.9 Splitting Pairings and the Exponential Formula|§CA.9]] · ↑ [[· CA Mathematical Methods]]
+← [[§CA.9 Splitting Pairings and the Exponential Formula|§CA.9]] · ↑ [[· CA Mathematical Methods]] · [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives|§CA.11]] →
 
 *Sources: Yu Zhao-Huan, 量子场论讲义, §11.1, eqs. (11.18)–(11.34) (Weyl ordering by Fourier transform, the example (11.20), and the proof by induction of the midpoint rule for powers of $\xi q + \eta p$; page images of the current build checked) · Peskin & Schroeder, An Introduction to Quantum Field Theory, §9.1, p. 281 (the example $\frac14(q^2p^2 + 2qp^2q + p^2q^2)$ and the statement that reordering introduces extra terms) · PHY 513 Lecture 23 (Larsen, 30 Nov 2026), slide 15 · the kernel formulation, Lemma §CA.10.1, Theorem §CA.10.3 and the proofs written here; every identity checked symbolically and on test functions (`qft-C/tools/l23/verify.py`).*
 
@@ -195,3 +195,4 @@ The bra–ket notation is only notation here; no eigenvectors are assumed. A **p
 > - Fourier's plane-wave representation of $\delta$ is what turns a kernel supported on the diagonal into an integral over a momentum — [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-3|Theorem §CA.4.3]].
 > - Weyl ordering is the symmetric choice among the orderings of a quantum operator whose classical form is given; the same question for fields, which ordering of $\hat\pi$ and $\hat\phi$ the Hamiltonian has, is settled in the course by normal ordering — [[§C2a.3 Energy, Momentum and the Zero-Point Energy#^def-c2a-3-1|Def. §C2a.3.1]] (a physics pointer, on which nothing here rests).
 > - **Used in** (C11 places): Definition §CA.10.1 — [[§C11.1 The Path Integral in Quantum Mechanics꞉ Sum over Paths and the Phase-Space Form#^def-c11-1-3|Def. §C11.1.3]]; Theorem §CA.10.2 — [[§C11.1 The Path Integral in Quantum Mechanics꞉ Sum over Paths and the Phase-Space Form#^thm-c11-1-9|Theorem §C11.1.9]]; Theorem §CA.10.3 — [[§C11.1 The Path Integral in Quantum Mechanics꞉ Sum over Paths and the Phase-Space Form#^ex-c11-1-2|Example §C11.1.2]]; Lemma §CA.10.1, Theorems §CA.10.2–§CA.10.3 — [[§C11.1 The Path Integral in Quantum Mechanics꞉ Sum over Paths and the Phase-Space Form|§C11.1]] (Mathematical background).
+> - The other mathematical tool of the path-integral chapter, Gaussian integrals in many variables and functional derivatives — [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives|§CA.11]].

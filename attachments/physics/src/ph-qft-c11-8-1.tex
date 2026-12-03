@@ -1,0 +1,22 @@
+% ADDED figure (2026-12-02): rotating the contour of the time integral: real time, the i epsilon tilt, an intermediate angle, and the Wick rotation (Theorem C11.8.3); qft-C/tools/l24/figs
+\begin{tikzpicture}[font=\small, >=Stealth, x=1cm, y=1cm]
+  \draw[->, gray] (-4.2,0)--(4.6,0) node[right, font=\scriptsize, black] {$\operatorname{Re}t$};
+  \draw[->, gray] (0,-4.2)--(0,1.9) node[above, font=\scriptsize, black] {$\operatorname{Im}t$};
+  % real axis
+  \draw[gray!70, line width=2.2pt] (-3.6,0)--(3.6,0);
+  \node[gray!50!black, font=\scriptsize, anchor=south west] at (1.5,0.12) {$\theta = 0$: \ $e^{iS}$, a pure phase};
+  % tilt
+  \draw[figB, line width=1.1pt] (-3.55,0.56)--(3.55,-0.56);
+  \node[figB, font=\scriptsize, anchor=west] at (3.65,-0.62) {$\theta = \epsilon$: \ $e^{iS}\,e^{-\epsilon S_E}$};
+  % intermediate
+  \draw[black, dashed, line width=0.8pt] ({-3.6*cos(40)},{3.6*sin(40)})--({3.6*cos(40)},{-3.6*sin(40)});
+  \node[font=\scriptsize, anchor=west] at ({3.6*cos(40)+0.1},{-3.6*sin(40)-0.05}) {$t = e^{-i\theta}\tau$: \ $e^{i\cos\theta\,S}\,e^{-\sin\theta\,S_E}$};
+  % Wick
+  \draw[figR, line width=1.3pt] (0,1.5)--(0,-3.6);
+  \node[figR, font=\scriptsize, anchor=west] at (0.12,-3.85) {$\theta = \frac\pi2$: \ $t = -ix^0$, \ $e^{-S_E}$};
+  % arc
+  \draw[->, figO, line width=0.8pt] (2.2,0) arc[start angle=0, end angle=-90, radius=2.2];
+  \node[figO, font=\scriptsize] at (1.05,-1.25) {$\theta$};
+  \draw[figO, line width=0.6pt] (1.2,0) arc[start angle=0, end angle=-40, radius=1.2];
+  \node[font=\scriptsize, align=left, anchor=north west] at (-4.2,-1.6) {clockwise:\\ $\operatorname{Re}(iS) = -\sin\theta\;S_E \le 0$};
+\end{tikzpicture}

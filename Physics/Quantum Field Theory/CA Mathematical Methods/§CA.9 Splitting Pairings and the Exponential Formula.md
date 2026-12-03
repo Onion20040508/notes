@@ -353,3 +353,4 @@ A vertex factor read off a Lagrangian by differentiating it ([[§C6c.11 Feynman 
 > - **Used in** (C6d places, Lecture 17): Def. §CA.9.2, Theorem §CA.9.4 — the Yukawa vertex has three legs of three kinds, $|G_n| = n!$, and every diagram with external points has $S = 1$, bubbles $S = 2$ ([[§C6d.4 First Order#^thm-c6d-4-7|Theorem §C6d.4.7]]).
 > - **Used in** (Procedures): Theorem §CA.9.4 — [[P5 Symmetry Factor of a Diagram#^p5-2|P5, step 2]], [[P5 Symmetry Factor of a Diagram#^p5-3|P5, step 3]], [[P5 Symmetry Factor of a Diagram#^p5-4|P5, step 4]].
 > - **Used in** (C8a places): Lemma §CA.9.5 — [[§C8a.21★ Derivative Couplings and Scalar QED|§C8a.21★]] (Mathematical background).
+> - **Used in** (Lecture 24 places): Theorem §CA.9.2 — the division by $Z(0)$ removes the vacuum diagrams ([[§C11.7 Feynman Rules from the Path Integral#^thm-c11-7-5|Theorem §C11.7.5]]).

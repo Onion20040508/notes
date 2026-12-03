@@ -1,0 +1,29 @@
+% ADDED figure (2026-12-02): the tilted time contour of T -> infinity(1 - i epsilon) and the corresponding k^0 line (Lecture 24, slide 8; Theorem C11.5.4); qft-C/tools/l24/figs
+\begin{tikzpicture}[font=\small, >=Stealth, x=1cm, y=1cm]
+  % left: t-plane
+  \begin{scope}
+    \draw[->, gray] (-3.3,0)--(3.5,0) node[right, font=\scriptsize, black] {$\operatorname{Re}t$};
+    \draw[->, gray] (0,-2.3)--(0,2.0) node[above, font=\scriptsize, black] {$\operatorname{Im}t$};
+    \draw[gray!70, line width=2.2pt] (-2.8,0)--(2.8,0);
+    \draw[figB, line width=1.1pt, postaction={decorate}, decoration={markings, mark=at position 0.3 with {\arrow{Stealth[length=6pt]}}, mark=at position 0.8 with {\arrow{Stealth[length=6pt]}}}] (-2.8,0.62)--(2.8,-0.62);
+    \fill[figB] (-2.8,0.62) circle (1.6pt) node[above, font=\scriptsize] {$-T(1 - i\epsilon)$};
+    \fill[figB] (2.8,-0.62) circle (1.6pt) node[below right, font=\scriptsize, xshift=-8pt] {$T(1 - i\epsilon)$};
+    \node[figB, font=\scriptsize] at (-1.0,1.55) {$t = (1 - i\epsilon)\,\tau$};
+    \node[gray!60!black, font=\scriptsize] at (1.7,0.3) {real time};
+    \draw[->, dashed, gray!60!black] (2.35,-0.75) arc[start angle=-17, end angle=-80, radius=2.45];
+    \node[gray!60!black, font=\scriptsize, align=left] at (2.55,-1.85) {on to\\ $t = -ix^0$};
+    \node[font=\small] at (0.0,-2.75) {time contour: slopes downwards};
+  \end{scope}
+  % right: k0-plane
+  \begin{scope}[xshift=8.6cm]
+    \draw[->, gray] (-3.3,0)--(3.5,0) node[right, font=\scriptsize, black] {$\operatorname{Re}k^0$};
+    \draw[->, gray] (0,-2.3)--(0,2.0) node[above, font=\scriptsize, black] {$\operatorname{Im}k^0$};
+    \draw[figB, line width=1.1pt, postaction={decorate}, decoration={markings, mark=at position 0.3 with {\arrow{Stealth[length=6pt]}}, mark=at position 0.8 with {\arrow{Stealth[length=6pt]}}}] (-2.8,-0.62)--(2.8,0.62);
+    \fill[figR] (-1.6,0) circle (2.2pt) node[above, font=\scriptsize, yshift=1pt] {$-E_{\mathbf k}$};
+    \fill[figR] (1.6,0) circle (2.2pt) node[below, font=\scriptsize, yshift=-1pt] {$+E_{\mathbf k}$};
+    \node[figB, font=\scriptsize] at (1.75,1.15) {$k^0 = \dfrac{s}{1 - i\epsilon} \simeq s\,(1 + i\epsilon)$};
+    \node[font=\scriptsize, align=center] at (-1.6,-1.35) {line passes\\ below $-E_{\mathbf k}$};
+    \node[font=\scriptsize, align=center] at (1.75,-1.35) {and above $+E_{\mathbf k}$};
+    \node[font=\small] at (0.0,-2.75) {$k^0$ line: slopes upwards, $k^0t = s\tau$ real};
+  \end{scope}
+\end{tikzpicture}
