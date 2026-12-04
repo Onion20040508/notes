@@ -13262,7 +13262,7 @@ The spectrum of the left shift is a whole disk, and it has uncountably many eige
 \chapter{Compact Operators}\label{ch:compact}
 
 %% >>> ADDED: chapter introduction (Claude)
-A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm, integral operators with continuous kernel, and the fact that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence.
+A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm, integral operators with continuous kernel, and the fact that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence. \ref{sec:schauder} proves Schauder's theorem: an operator is compact if and only if its transpose is. \ref{sec:finite-rank-approx} shows that into a Hilbert space every compact operator is a limit of operators of finite rank, which fails in general Banach spaces. \ref{sec:spectrum-transpose} shows that an operator and its transpose have the same spectrum, in preparation for the spectral theory of compact operators.
 %% <<< END ADDED
 
 % ============================================================================
@@ -13696,6 +13696,587 @@ In $\ell^2$ the unit vectors satisfy $e_n \rightharpoonup 0$ and $\|e_n\| = 1$ (
 \begin{rembox}[A Test for Compactness]\label{rem:compact-test}
 Proposition~\ref{prop:compact-weak-strong} is the usual way to show that an operator is \emph{not} compact: exhibit a weakly convergent sequence whose images do not converge in norm. On a reflexive space, in particular on a Hilbert space, the two properties are equivalent (Proposition~\ref{prop:weak-strong-compact}). An operator that maps weakly convergent sequences to strongly convergent ones is called completely continuous; this was the older name for compact operators, which Lax records in the note at the end of his Chapter~21. Without reflexivity the converse can fail; the standard example is the identity of $\ell^1$, by a theorem of Schur that is not part of these notes.
 \end{rembox}
+%% <<< END ADDED
+
+% ============================================================================
+% SECTION: SCHAUDER'S THEOREM (Lecture 25)
+% Lecture 25 (2026-12-03). Source: handwritten notes of the lecture (Week 14/556notes2.pdf, five pages, dated 12/03); no recording.
+% The user's pieces file Week 14/lecture25.tex (written against an older numbering) was read as a second reader.
+% Checked against Lax 21.1 Thm 2, 21.2 Thm 7 and 22.1 Thm 1, read in the book.
+% ============================================================================
+
+\section{Schauder's Theorem}\label{sec:schauder}
+
+\roadmark{Stage: maps}{Thread: compactness $\times$ functionals. $A$ is compact if and only if its transpose $A'$ is compact. One direction is the Arzel\`a--Ascoli theorem for functionals on the compact set $\overline{A(\overline{B(0,1)})}$; the other goes up to the second transpose, which extends $A$.}
+
+\textit{Lecture 25 (Thu Dec 3), first part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax \S21.1, \S21.2 and \S22.1. In the lecture the theorem is stated first and the proposition and the lemma are proved between the two steps of its proof; here they come first.}
+
+%% >>> ADDED: opening paragraph (Claude)
+For a matrix $A$, the transpose $A^T$ has the same rank, so the two are of finite rank together. Compact operators are limits of operators of finite rank in many spaces (\ref{sec:finite-rank-approx}), and the question is whether compactness, too, passes between an operator $A \in \mathcal{L}(X, Y)$ and its transpose $A' \in \mathcal{L}(Y', X')$ (Definition~\ref{def:transpose}). It does, in both directions. The norm of $A'\ell$ only sees the values of $\ell$ on the image of the unit ball, which is precompact when $A$ is compact; on a compact set a bounded sequence of functionals has a uniformly convergent subsequence. For the way back, the second transpose $A''$ is compact and extends $A$.
+%% <<< END ADDED
+
+\subsection{Two Tools}
+
+The proof of Step~1 below applies the Arzel\`a--Ascoli theorem on a compact subset of a Banach space, not of $\mathbb{R}^n$ as in Theorem~\ref{thm:arzela-ascoli}.
+
+%% >>> ADDED: theorem (not from lecture; the lecture applies the theorem in this form)
+\begin{thmbox}[{{Arzel\`a--Ascoli Theorem on a Compact Metric Space}}]\boxlabel{thm:arzela-ascoli-metric}
+Let $(K, d)$ be a compact metric space and $\{g_n\}$ a sequence of continuous functions $g_n : K \to \mathbb{F}$ such that
+\begin{enumerate}[label=(\arabic*)]
+    \item (uniformly bounded) $\sup_n \max_{y \in K} |g_n(y)| < \infty$;
+    \item (equicontinuous) for every $\varepsilon > 0$ there is $\delta > 0$, independent of $n$, such that $|g_n(y_1) - g_n(y_2)| < \varepsilon$ for all $n$ whenever $d(y_1, y_2) < \delta$ (Definition~\ref{def:equicontinuous}, with $d(y_1, y_2)$ in place of $|x - y|$).
+\end{enumerate}
+Then there is a subsequence $\{g_{n_k}\}_{k=1}^\infty$ that converges uniformly on $K$; in particular, for every $\varepsilon > 0$ there is $N$ with $\max_{y \in K} |g_{n_j}(y) - g_{n_k}(y)| < \varepsilon$ for all $j, k > N$.
+\srcline{not from lecture · stated, not proved}
+\laxref{\S22.1, Thm~1 (for a compact Hausdorff space)}
+\end{thmbox}
+
+\begin{proof}[Proof (not given in this course)]
+The proof sketched for Theorem~\ref{thm:arzela-ascoli} uses of $\Omega \subset \mathbb{R}^n$ only that it is a compact metric space with a countable dense subset. A compact metric space has one: by Proposition~\ref{prop:precompact-criteria}, (2) $\Rightarrow$ (3), for each $k$ it is covered by finitely many balls of radius $\frac1k$, and the centres of all these balls, $k = 1, 2, \ldots$, form a countable dense set.
+\end{proof}
+
+%% <<< END ADDED
+
+%% >>> ADDED: lemma (not from lecture; the lecture uses the fact in Step 2, and it is Step 2 of the proof of Theorem thm:reflexive-dual)
+\begin{lembox}[{{The Canonical Image of a Banach Space is Closed}}]\boxlabel{lem:canonical-image-closed}
+Let $X$ be a Banach space and $i : X \to X''$ the isometric embedding of Proposition~\ref{prop:canonical-embedding}. Then $i(X)$ is a closed linear subspace of $X''$, and it is a Banach space with the norm of $X''$.
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+$i$ is linear, so $i(X)$ is a linear subspace of $X''$. \emph{$i(X)$ is complete.} Let $\{i(x_n)\}$ be a Cauchy sequence in $i(X)$. Since $i$ is an isometry, $\|x_n - x_m\| = \|i(x_n) - i(x_m)\|$, so $\{x_n\}$ is Cauchy in $X$, and $x_n \to x$ for some $x \in X$, as $X$ is complete. Then $\|i(x_n) - i(x)\| = \|x_n - x\| \to 0$, so $i(x_n) \to i(x) \in i(X)$. \emph{$i(X)$ is closed:} a complete subset of a normed linear space is closed (Lemma~\ref{lem:complete-closed}).
+\end{proof}
+%% <<< END ADDED
+
+\subsection{The Second Transpose Extends the Operator}
+
+The plan for the converse direction of Schauder's theorem (Step~2 below) is to apply the first direction to $A'$:
+\[
+A' \in \mathcal{C}(Y', X') \implies A'' \in \mathcal{C}(X'', Y'') \overset{?}{\implies} A \in \mathcal{C}(X, Y) .
+\]
+The question mark is answered by regarding $A''$ as an extension of $A$.
+
+\begin{propbox}[{{The Second Transpose Extends the Operator}}]\boxlabel{prop:double-transpose}
+Let $X, Y$ be normed linear spaces, $T \in \mathcal{L}(X, Y)$, and let $i : X \to X''$ and $j : Y \to Y''$ be the isometric embeddings (Proposition~\ref{prop:canonical-embedding}). Then
+\[
+j(Tx) = T''(i(x)) \qquad \text{for all } x \in X ,
+\]
+that is, $T''$ can be regarded as an extension of $T$ from $X$ to $X''$.
+\srcline{Lecture 25}
+\end{propbox}
+
+\begin{proof}
+\emph{The pairings.} For $u \in X$ and $m \in X'$ write $\langle u, m \rangle = m(u)$, and for $m \in X'$ and $\eta \in X''$ write $\langle m, \eta \rangle = \eta(m)$; likewise for $Y$. By the definition of $i$ (Proposition~\ref{prop:canonical-embedding}),
+\[
+\langle u, m \rangle = m(u) = i(u)(m) = \langle m, i(u) \rangle \qquad \text{for } u \in X,\ m \in X' ,
+\]
+and in the same way $\langle v, \ell \rangle = \langle \ell, j(v) \rangle$ for $v \in Y$, $\ell \in Y'$.
+
+Let $x \in X$ and $\ell \in Y'$. By the definition of the transpose (Definition~\ref{def:transpose}), $\langle Tx, \ell \rangle = \langle x, T'\ell \rangle$. Rewrite both sides with the identity just shown: on the left with $v = Tx \in Y$, on the right with $u = x$ and $m = T'\ell \in X'$:
+\[
+\langle Tx, \ell \rangle = \langle \ell, j(Tx) \rangle , \qquad \langle x, T'\ell \rangle = \langle T'\ell, i(x) \rangle .
+\]
+The transpose of $T' \in \mathcal{L}(Y', X')$ is $T'' \in \mathcal{L}(X'', Y'')$, defined by $\langle T'\ell, \eta \rangle = \langle \ell, T''\eta \rangle$ for $\ell \in Y'$, $\eta \in X''$. With $\eta = i(x)$,
+\[
+\langle \ell, j(Tx) \rangle = \langle T'\ell, i(x) \rangle = \langle \ell, T''(i(x)) \rangle \qquad \text{for all } \ell \in Y',\ x \in X .
+\]
+So the two elements $j(Tx)$ and $T''(i(x))$ of $Y'' = (Y')'$ take the same value at every $\ell \in Y'$; they are the same functional: $j(Tx) = T''(i(x))$.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=stealth]
+    \node (X) at (0,0) {$X$};
+    \node (Y) at (3.6,0) {$Y$};
+    \node (XX) at (0,-2.2) {$X''$};
+    \node (YY) at (3.6,-2.2) {$Y''$};
+    \draw[->, thick, blue!60!black] (X) -- node[above] {$T$} (Y);
+    \draw[->, thick, red!65!black] (XX) -- node[below] {$T''$} (YY);
+    \draw[->] (X) -- node[left] {$i$} (XX);
+    \draw[->] (Y) -- node[right] {$j$} (YY);
+    \node[font=\scriptsize, align=center] at (1.8,-1.1) {$j \circ T = T'' \circ i$};
+    \begin{scope}[shift={(7.6,-1.1)}]
+        \draw[thick, gray] (-1.7,-1.0) rectangle (1.7,1.0);
+        \node[font=\scriptsize, gray] at (1.35,0.78) {$X''$};
+        \draw[thick, blue!60!black] (-1.4,-0.55) -- (1.4,0.55);
+        \node[font=\scriptsize, blue!60!black] at (1.05,0.15) {$i(X)$};
+        \fill[blue!60!black] (-0.4,-0.157) circle (1.3pt) node[above left, font=\scriptsize] {$i(x)$};
+        \node[font=\scriptsize, align=center] at (0,-1.4) {$T''$ is defined on all of $X''$;\\ on the closed subspace $i(X)$ it is $T$};
+    \end{scope}
+\end{tikzpicture}
+\end{center}
+Left: Proposition~\ref{prop:double-transpose} as a commuting square: going right then down equals going down then right. Right: $X$ sits in $X''$ as the closed subspace $i(X)$ (Lemma~\ref{lem:canonical-image-closed}), and $T''$ restricted to it is $T$, read through $i$ and $j$. (Not from lecture; figure added.)
+%% <<< END ADDED
+
+\begin{lembox}[{{Restriction of a Compact Operator}}]\boxlabel{lem:compact-restriction}
+Let $X, Y$ be Banach spaces and $X_0$ a closed linear subspace of $X$. If $A \in \mathcal{C}(X, Y)$, then the restriction $A|_{X_0} : X_0 \to Y$ is compact.
+\srcline{Lecture 25}
+\laxref{\S21.1, Thm~2(i)}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 25: ``clear by the definition''; written out.)} $X_0$ is a Banach space: a Cauchy sequence in $X_0$ converges in $X$, and its limit lies in $X_0$ because $X_0$ is closed. So Definition~\ref{def:compact-operator} applies to $A|_{X_0}$. Let $\{x_n\}$ be a bounded sequence in $X_0$. It is a bounded sequence in $X$, so, $A$ being compact, there is a subsequence $\{x_{n_k}\}$ such that $\{A x_{n_k}\} = \{A|_{X_0} x_{n_k}\}$ converges in $Y$. So $A|_{X_0}$ is compact.
+\end{proof}
+
+\subsection{Schauder's Theorem}
+
+\begin{thmbox}[{{Schauder's Theorem}}]\boxlabel{thm:schauder}
+Let $X, Y$ be Banach spaces and $A \in \mathcal{L}(X, Y)$. Then $A \in \mathcal{C}(X, Y)$ if and only if $A' \in \mathcal{C}(Y', X')$.
+\srcline{Lecture 25}
+\laxref{\S21.2, Thm~7}
+\end{thmbox}
+
+\begin{proof}
+$X'$ and $Y'$ are Banach spaces (Corollary~\ref{cor:dual-banach}), so Definition~\ref{def:compact-operator} applies to $A' \in \mathcal{L}(Y', X')$ (Proposition~\ref{prop:transpose-props}(1)).
+
+\textbf{Step 1: $A \in \mathcal{C}(X, Y) \Rightarrow A' \in \mathcal{C}(Y', X')$.}
+
+\emph{Idea.} Let $\{\ell_n\}$ be a sequence in $Y'$ with $\|\ell_n\| \le 1$. What has to be shown is that some subsequence $\{A'\ell_{n_j}\}_{j=1}^\infty$ converges in $X'$; since $X'$ is complete, it is enough that $\{A'\ell_{n_j}\}$ is Cauchy in $X'$. By the definition of the norm of $X'$ (Proposition~\ref{prop:op-norm}(a)) and of $A'$ (Definition~\ref{def:transpose}),
+\[
+\|A'\ell_n - A'\ell_m\| = \sup_{\substack{x \in X \\ \|x\| \le 1}} \bigl| (A'\ell_n - A'\ell_m)(x) \bigr| = \sup_{\substack{x \in X \\ \|x\| \le 1}} |\ell_n(Ax) - \ell_m(Ax)| = \sup_{y \in A(\overline{B(0,1)})} |\ell_n(y) - \ell_m(y)| .
+\]
+So what is needed is that the $\ell_n$ converge uniformly on the set $A(\overline{B(0,1)})$, along a subsequence: a job for the Arzel\`a--Ascoli theorem.
+
+\emph{Proof.} Since $A \in \mathcal{C}(X, Y)$, the set $A(\overline{B(0,1)})$ is precompact in $Y$ (Proposition~\ref{prop:compact-equiv}(3); the closed unit ball is bounded).
+%% FILL-IN: the Arzela-Ascoli theorem needs a compact set; the notes apply it on the closure.
+Let $K = \overline{A(\overline{B(0,1)})}$; it is compact (Proposition~\ref{prop:precompact-criteria}, (1) $\Rightarrow$ (2)), a compact metric space with the distance $\|y_1 - y_2\|$ of $Y$. Let $\{\ell_n\}_{n=1}^\infty$ be a bounded sequence in $Y'$. Without loss of generality $\|\ell_n\| \le 1$ for all $n$ (if $c = \sup_n \|\ell_n\| > 0$, replace $\ell_n$ by $\ell_n / c$; a subsequence along which $A'(\ell_n / c)$ converges is one along which $A'\ell_n$ converges; if $c = 0$, all $\ell_n = 0$). Each $\ell_n$, restricted to $K$, is a continuous function on $K$. What has to be shown is that the sequence $\{\ell_n\}$ is uniformly bounded and equicontinuous on $K$.
+
+\emph{Uniformly bounded.} For $y \in K$, $|\ell_n(y)| \le \|\ell_n\|\, \|y\| \le \|y\|$, so
+\[
+\sup_{y \in K} |\ell_n(y)| \le \sup_{y \in K} \|y\| < \infty \qquad \text{for all } n ,
+\]
+since the compact set $K$ is bounded (Lemma~\ref{lem:precompact-bounded}). So $\{\ell_n\}$ is uniformly bounded on $K$.
+
+\emph{Equicontinuous.} Let $\varepsilon > 0$. For all $y_1, y_2 \in K$ and all $n$,
+\[
+|\ell_n(y_1) - \ell_n(y_2)| = |\ell_n(y_1 - y_2)| \le \|\ell_n\|\, \|y_1 - y_2\| \le \|y_1 - y_2\| < \varepsilon \qquad \text{provided } \|y_1 - y_2\| < \varepsilon ,
+\]
+so $\delta = \varepsilon$ works, independently of $n$.
+
+By the Arzel\`a--Ascoli theorem (Theorem~\ref{thm:arzela-ascoli-metric}) there is a subsequence $\{\ell_{n_j}\}$ which is Cauchy in $C(K)$: for every $\varepsilon > 0$ there is $N > 0$ such that for all $j, k > N$,
+\[
+\sup_{y \in K} |\ell_{n_j}(y) - \ell_{n_k}(y)| < \varepsilon .
+\]
+Since $A(\overline{B(0,1)}) \subset K$, the identity of the Idea gives, for $j, k > N$,
+\[
+\|A'\ell_{n_j} - A'\ell_{n_k}\| = \sup_{\substack{x \in X \\ \|x\| \le 1}} |\ell_{n_j}(Ax) - \ell_{n_k}(Ax)| = \sup_{y \in A(\overline{B(0,1)})} |\ell_{n_j}(y) - \ell_{n_k}(y)| \le \sup_{y \in K} |\ell_{n_j}(y) - \ell_{n_k}(y)| < \varepsilon .
+\]
+So $\{A'\ell_{n_j}\}$ is Cauchy in $X'$, and it converges since $X'$ is complete. Every bounded sequence $\{\ell_n\}$ in $Y'$ thus has a subsequence whose image under $A'$ converges: $A' \in \mathcal{C}(Y', X')$ (Definition~\ref{def:compact-operator}).
+
+\textbf{Step 2: $A' \in \mathcal{C}(Y', X') \Rightarrow A \in \mathcal{C}(X, Y)$.} Step~1, applied to the operator $A' \in \mathcal{C}(Y', X')$ between the Banach spaces $Y'$ and $X'$, gives $A'' = (A')' \in \mathcal{C}(X'', Y'')$. By Lemma~\ref{lem:canonical-image-closed}, $i(X)$ is a closed linear subspace of $X''$, so by Lemma~\ref{lem:compact-restriction} the restriction $A''|_{i(X)} : i(X) \to Y''$ is compact. By Proposition~\ref{prop:double-transpose} this restriction is $A$, read through $i$ and $j$: $A''(i(x)) = j(Ax)$. Hence $A \in \mathcal{C}(X, Y)$.
+%% FILL-IN: the step from the restriction back to A, through j.
+In detail: let $\{x_n\}$ be a bounded sequence in $X$. Since $\|i(x_n)\| = \|x_n\|$, $\{i(x_n)\}$ is a bounded sequence in $i(X)$, so a subsequence $\{A''(i(x_{n_k}))\} = \{j(A x_{n_k})\}$ converges in $Y''$, and is Cauchy there. As $j$ is an isometry, $\|A x_{n_k} - A x_{n_l}\| = \|j(A x_{n_k}) - j(A x_{n_l})\|$, so $\{A x_{n_k}\}$ is Cauchy in $Y$, and it converges since $Y$ is complete.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=stealth]
+    \begin{scope}
+        \draw[thick, fill=blue!8] (0,0) circle (0.9);
+        \node[font=\scriptsize] at (0,0) {$\overline{B(0,1)}$};
+        \node[font=\scriptsize, gray] at (-0.95,1.0) {$X$};
+    \end{scope}
+    \draw[->, thick] (1.15,0) -- node[above] {$A$} (2.35,0);
+    \begin{scope}[shift={(3.6,0)}]
+        \draw[thick, fill=red!10] plot[smooth cycle, tension=0.9] coordinates {(-0.95,-0.05) (-0.45,0.35) (0.45,0.3) (0.95,0.0) (0.5,-0.3) (-0.5,-0.32)};
+        \node[font=\scriptsize] at (0,0) {$K$};
+        \node[font=\scriptsize, gray] at (-0.95,1.0) {$Y$};
+        \node[font=\scriptsize, align=center] at (0,-1.05) {$K = \overline{A(\overline{B(0,1)})}$\\ compact};
+    \end{scope}
+    \begin{scope}[shift={(6.3,-0.9)}]
+        \draw[->] (0,0) -- (4.1,0) node[right, font=\scriptsize] {$y \in K$};
+        \draw[->] (0,-0.1) -- (0,2.0);
+        \draw[very thick, red!65!black] (0.2,0) -- (3.8,0);
+        \foreach \a/\b/\c in {0.5/0.25/blue!70!black, 1.1/-0.2/blue!50, 1.5/0.15/blue!35, 0.8/0.05/blue!60}
+            \draw[\c, thick, domain=0.2:3.8, samples=60] plot (\x, {\a + 0.18*\b*\x + 0.22*sin(deg(\x*1.4 + 3*\b))});
+        \node[font=\scriptsize, align=center] at (2.0,2.35) {$\ell_n$ on $K$: $|\ell_n(y_1) - \ell_n(y_2)| \le \|y_1 - y_2\|$};
+    \end{scope}
+\end{tikzpicture}
+\end{center}
+Step~1 of the proof of Schauder's theorem. A compact $A$ maps the closed unit ball to a set with compact closure $K$. On $K$ the functionals $\ell_n$, $\|\ell_n\| \le 1$, are functions that are bounded by $\max_K \|y\|$ and have slopes at most $1$ (drawn schematically over a line); by the Arzel\`a--Ascoli theorem a subsequence converges uniformly on $K$, and uniform convergence on $K$ is convergence of $A'\ell_n$ in the norm of $X'$. (Not from lecture; figure added.)
+%% <<< END ADDED
+
+%% >>> ADDED: example (not from lecture)
+\begin{exbox}[{{The Transpose of an Operator of Finite Rank Has Finite Rank}}]\boxlabel{ex:finite-rank-transpose}
+Let $X, Y$ be normed linear spaces and $A \in \mathcal{F}(X, Y)$ with $\dim R(A) = r$ (Definition~\ref{def:finite-rank}). Then $\dim R(A') \le r$. In particular, for Banach spaces $X, Y$, $A' \in \mathcal{F}(Y', X') \subset \mathcal{C}(Y', X')$, in agreement with Schauder's theorem.
+\srcline{not from lecture · filled in}
+\end{exbox}
+
+\begin{proof}
+For $\ell \in Y'$ and $x \in X$, $(A'\ell)(x) = \ell(Ax)$ depends only on the values of $\ell$ on $R(A)$. Let $e_1, \ldots, e_r$ be a basis of $R(A)$ and write $Ax = \sum_{k=1}^r c_k(x)\, e_k$; the coefficients $c_k(x)$ are uniquely determined, and $x \mapsto c_k(x)$ is linear. Then
+\[
+(A'\ell)(x) = \ell\Bigl( \sum_{k=1}^r c_k(x)\, e_k \Bigr) = \sum_{k=1}^r \ell(e_k)\, c_k(x) ,
+\]
+so $A'\ell = \sum_{k=1}^r \ell(e_k)\, c_k$, a linear combination of the $r$ fixed functionals $c_1, \ldots, c_r$ (each $c_k$ lies in $X'$, since $A'\ell \in X'$ for every $\ell$ and, the functional $\sum_m a_m e_m \mapsto a_k$ on $R(A)$ is bounded, as every linear functional on a finite-dimensional normed space is (by Proposition~\ref{prop:norms-equiv}), and by Hahn--Banach (Theorem~\ref{thm:hb-normed}) it extends: there are $\ell_k \in Y'$ with $\ell_k(e_m) = \delta_{km}$, giving $c_k = A'\ell_k$). Hence $R(A') \subset \operatorname{span}\{c_1, \ldots, c_r\}$ and $\dim R(A') \le r$. By Proposition~\ref{prop:finite-rank-compact}, $A'$ is compact when $X, Y$ are Banach spaces.
+\end{proof}
+%% <<< END ADDED
+
+% ============================================================================
+% SECTION: APPROXIMATION BY OPERATORS OF FINITE RANK (Lecture 25)
+% Lecture 25 (2026-12-03), second part. Source: handwritten notes of the lecture (Week 14/556notes2.pdf, page 3).
+% Not found in Lax (searched for "degenerate" and "finite rank" in Ch. 21-22, 28).
+% ============================================================================
+
+\section{Approximation by Operators of Finite Rank}\label{sec:finite-rank-approx}
+
+\roadmark{Stage: maps}{Thread: compactness $\times$ inner products. Into a Hilbert space, the compact operators are exactly the limits of operators of finite rank in the operator norm: project onto the span of a finite $\varepsilon$-net. In a general Banach space this fails.}
+
+\textit{Lecture 25 (Thu Dec 3), second part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. In the lecture the definition of an operator of finite rank is given again; here it is the one of \ref{sec:compact-operators}.}
+
+\subsection{The Question}
+
+Recall from \ref{sec:compact-operators}: an operator $A \in \mathcal{L}(X, Y)$ is of finite rank if $\dim R(A) < \infty$, and the operators of finite rank form $\mathcal{F}(X, Y)$ (Definition~\ref{def:finite-rank}). We know
+\[
+\mathcal{F}(X, Y) \subsetneq \mathcal{C}(X, Y) , \qquad \overline{\mathcal{F}(X, Y)} \subset \overline{\mathcal{C}(X, Y)} = \mathcal{C}(X, Y) ,
+\]
+with the closures taken in the norm of $\mathcal{L}(X, Y)$: operators of finite rank are compact (Proposition~\ref{prop:finite-rank-compact}), not every compact operator has finite rank (the diagonal operator of Example~\ref{ex:diagonal-compact}), and $\mathcal{C}(X, Y)$ is closed (Proposition~\ref{prop:compact-props}(3)), so limits of operators of finite rank are compact (Corollary~\ref{cor:finite-rank-limit}).
+
+\emph{Question:} is $\overline{\mathcal{F}(X, Y)} = \mathcal{C}(X, Y)$, that is, is every compact operator a limit of operators of finite rank? \emph{Answer:} not in general (Theorem~\ref{thm:enflo} below), but it is when $Y$ is a Hilbert space.
+
+\subsection{Compact Operators into a Hilbert Space}
+
+%% >>> ADDED: lemma (not from lecture; the lecture uses these properties of the projection inside the proof)
+\begin{lembox}[{{The Projection onto a Closed Subspace is Linear with Norm at Most 1}}]\boxlabel{lem:proj-contraction}
+Let $H$ be a Hilbert space and $Y \subset H$ a closed linear subspace. For $x \in H$ let $Px$ be the element of $Y$ in the decomposition $x = Px + (x - Px)$ with $Px \in Y$, $x - Px \in Y^\perp$ (Theorem~\ref{thm:orth-decomp}(1)). Then:
+\begin{enumerate}[label=(\arabic*)]
+    \item $P : H \to H$ is linear, and $R(P) = Y$;
+    \item $Py = y$ for every $y \in Y$;
+    \item $\|Px\| \le \|x\|$ for every $x \in H$; so $P \in \mathcal{L}(H, H)$ and $\|P\| \le 1$.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+(1) Let $x_1, x_2 \in H$ and $c_1, c_2 \in \mathbb{F}$. Then
+\[
+c_1 x_1 + c_2 x_2 = \bigl( c_1 P x_1 + c_2 P x_2 \bigr) + \bigl( c_1 (x_1 - P x_1) + c_2 (x_2 - P x_2) \bigr) ,
+\]
+where the first bracket lies in $Y$ and the second in $Y^\perp$, both being linear subspaces. By the uniqueness in Theorem~\ref{thm:orth-decomp}(1), the first bracket is $P(c_1 x_1 + c_2 x_2)$. So $P$ is linear. $R(P) \subset Y$ by definition, and $R(P) = Y$ by (2).
+
+(2) For $y \in Y$, $y = y + 0$ with $y \in Y$ and $0 \in Y^\perp$; by uniqueness, $Py = y$.
+
+(3) $Px \in Y$ and $x - Px \in Y^\perp$ are orthogonal, so by Pythagoras (Lemma~\ref{lem:pythagoras}(a)) $\|x\|^2 = \|Px\|^2 + \|x - Px\|^2 \ge \|Px\|^2$. Hence $\|Px\| \le \|x\|$, and $\|P\| = \sup_{\|x\| \le 1} \|Px\| \le 1$.
+\end{proof}
+
+The map $P$ is the orthogonal projection onto $Y$; the notation $P_Y$ for it is introduced in Definition~\ref{def:orth-proj}, where it is used for quantum mechanics.
+%% <<< END ADDED
+
+\begin{thmbox}[{{Compact Operators into a Hilbert Space are Limits of Operators of Finite Rank}}]\boxlabel{thm:compact-finite-rank}
+Let $X$ be a Banach space and $Y = H$ a Hilbert space. Then
+\[
+\overline{\mathcal{F}(X, H)} = \mathcal{C}(X, H) ,
+\]
+that is, for every compact operator $A : X \to H$ there is a sequence of operators $A_n : X \to H$ of finite rank such that $\lim_{n \to \infty} \|A_n - A\|_{\mathcal{L}(X, H)} = 0$.
+\srcline{Lecture 25}
+\end{thmbox}
+
+\begin{proof}
+The inclusion $\overline{\mathcal{F}(X, H)} \subset \mathcal{C}(X, H)$ holds for every Banach space in place of $H$ (Corollary~\ref{cor:finite-rank-limit}). What has to be shown is $\mathcal{C}(X, H) \subset \overline{\mathcal{F}(X, H)}$.
+
+Let $A \in \mathcal{C}(X, H)$; then $A(\overline{B(0,1)})$ is precompact in $H$ (Proposition~\ref{prop:compact-equiv}(3)). Let $\varepsilon > 0$ be given. By Proposition~\ref{prop:precompact-criteria}, (1) $\Rightarrow$ (3), there are $y_1, \ldots, y_N \in H$ such that
+\[
+A(\overline{B(0,1)}) \subset \bigcup_{i=1}^N B(y_i, \varepsilon) .
+\]
+Let $H_\varepsilon = \operatorname{span}\{y_1, \ldots, y_N\}$. It is finite-dimensional, hence closed (Corollary~\ref{cor:findim-closed}), so by Theorem~\ref{thm:orth-decomp}
+\[
+H = H_\varepsilon \oplus H_\varepsilon^\perp ,
+\]
+with unique decomposition. Let $P_\varepsilon : H \to H_\varepsilon$ be the projection, i.e.\ for every $x \in H$, $P_\varepsilon x$ is the unique element of $H_\varepsilon$ such that
+\[
+x = \underbrace{P_\varepsilon x}_{\in H_\varepsilon} + \underbrace{(x - P_\varepsilon x)}_{\in H_\varepsilon^\perp} .
+\]
+By Lemma~\ref{lem:proj-contraction}, $P_\varepsilon$ is linear, $\|P_\varepsilon x\| \le \|x\|$, so $\|P_\varepsilon\| \le 1$, and $P_\varepsilon y = y$ for $y \in H_\varepsilon$.
+
+\emph{An operator of finite rank.} Let $A_\varepsilon = P_\varepsilon A$. It is linear and bounded, with $\|A_\varepsilon x\| \le \|P_\varepsilon\|\, \|Ax\| \le \|A\|\, \|x\|$, and $R(A_\varepsilon) \subset R(P_\varepsilon) = H_\varepsilon$, so $\dim R(A_\varepsilon) \le N < \infty$: $A_\varepsilon \in \mathcal{F}(X, H)$.
+
+\emph{The distance to $A$.} By the definition of the operator norm,
+\[
+\|A_\varepsilon - A\| = \sup_{\|x\| \le 1} \|A_\varepsilon x - Ax\| = \sup_{\|x\| \le 1} \|P_\varepsilon(Ax) - Ax\| .
+\]
+Let $\|x\| \le 1$. Since $Ax \in A(\overline{B(0,1)}) \subset \bigcup_{i=1}^N B(y_i, \varepsilon)$, there is $y_j$ with $\|Ax - y_j\| < \varepsilon$. Since $y_j \in H_\varepsilon$, $P_\varepsilon y_j = y_j$, and by linearity of $P_\varepsilon$,
+\[
+P_\varepsilon(Ax) - Ax = P_\varepsilon(Ax - y_j) + P_\varepsilon y_j - (Ax - y_j) - y_j = P_\varepsilon(Ax - y_j) - (Ax - y_j) .
+\]
+Hence, by the triangle inequality and $\|P_\varepsilon\| \le 1$,
+\[
+\|P_\varepsilon(Ax) - Ax\| \le \|P_\varepsilon(Ax - y_j)\| + \|Ax - y_j\| \le 2\, \|Ax - y_j\| < 2\varepsilon .
+\]
+Taking the supremum over $\|x\| \le 1$,
+\[
+\|A_\varepsilon - A\| = \sup_{\|x\| \le 1} \|P_\varepsilon(Ax) - Ax\| \le 2\varepsilon .
+\]
+%% FILL-IN: the sequence.
+With $\varepsilon = \frac1n$, the operators $A_n = A_{1/n}$ have finite rank and $\|A_n - A\| \le \frac2n \to 0$. So $A \in \overline{\mathcal{F}(X, H)}$.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=1.2]
+    \draw[thick, blue!55!black] (-4.3,0) -- (4.3,0) node[right, font=\scriptsize] {$H_\varepsilon$};
+    \draw[thick, fill=gray!25, fill opacity=0.7] plot[smooth cycle, tension=0.75] coordinates {(-3.6,0.15) (-2.4,0.55) (-1.0,0.35) (0.4,0.62) (1.8,0.4) (3.2,0.5) (3.7,0.05) (2.6,-0.4) (1.0,-0.3) (-0.6,-0.5) (-2.2,-0.35) (-3.3,-0.3)};
+    \foreach \x in {-3.0,-1.5,0.0,1.5,3.0}
+    {
+        \draw[red!65!black, dashed] (\x,0) circle (0.85);
+        \fill[red!65!black] (\x,0) circle (1.4pt);
+    }
+    \node[red!65!black, font=\scriptsize] at (-3.0,-1.1) {$y_1$};
+    \node[red!65!black, font=\scriptsize] at (3.0,-1.1) {$y_N$};
+    \node[red!65!black, font=\scriptsize] at (1.5,-1.1) {$y_j$};
+    \fill (1.95,0.38) circle (1.5pt);
+    \node[font=\scriptsize] at (2.15,0.62) {$Ax$};
+    \draw[densely dotted, thick] (1.95,0.38) -- (1.95,0);
+    \fill[blue!55!black] (1.95,0) circle (1.4pt);
+    \node[font=\scriptsize, blue!55!black] at (2.35,-0.22) {$P_\varepsilon A x$};
+    \node[font=\scriptsize, gray!60!black] at (-1.0,0.95) {$A(\overline{B(0,1)})$};
+\end{tikzpicture}
+\end{center}
+The proof of Theorem~\ref{thm:compact-finite-rank}, schematically, with the span $H_\varepsilon$ seen edge-on as a line. The precompact set $A(\overline{B(0,1)})$ (grey) is covered by finitely many balls of radius $\varepsilon$ with centres $y_1, \ldots, y_N$ (red). Their span $H_\varepsilon$ (blue) is finite-dimensional, and the orthogonal projection onto it moves a point $Ax$ no farther than twice its distance to the nearest centre, since the centre itself does not move. (Not from lecture; figure added.)
+%% <<< END ADDED
+
+%% >>> ADDED: remark (Claude commentary)
+\begin{rembox}[Where the Hilbert Space is Used]\label{rem:finite-rank-hilbert}
+The inner product enters only through the projection $P_\varepsilon$: a linear map onto the span of the net that fixes the net and has norm at most $1$ (Lemma~\ref{lem:proj-contraction}). In a Banach space a finite-dimensional subspace $F$ still has bounded linear projections onto it (by Hahn--Banach), but their norms cannot always be kept bounded as $F$ grows, and the estimate $\|P_\varepsilon(Ax) - Ax\| \le 2\, \|Ax - y_j\|$ becomes $\le (1 + \|P_\varepsilon\|)\, \|Ax - y_j\|$, which gives nothing unless $\varepsilon\, \|P_\varepsilon\| \to 0$. In the spaces met in this course ($\ell^p$ and $L^p$ for $1 \le p < \infty$, $C[0,1]$) every compact operator into the space is still a limit of operators of finite rank, by a different construction; the counterexample of the next theorem is a space built for the purpose.
+\end{rembox}
+%% <<< END ADDED
+
+%% >>> ADDED: theorem (not from lecture; the lecture answers "not in general" without a reference)
+\begin{thmbox}[{{Not Every Compact Operator is a Limit of Operators of Finite Rank}}]\boxlabel{thm:enflo}
+There are Banach spaces $X$ and $Y$ and a compact operator $A \in \mathcal{C}(X, Y)$ with $A \notin \overline{\mathcal{F}(X, Y)}$.
+\srcline{not from lecture · stated, not proved}
+\end{thmbox}
+
+\begin{proof}[Proof (not given in this course)]
+This is P.~Enflo's solution of the approximation problem (Acta Math.\ 130 (1973)): he constructed a separable Banach space $Y$ without the approximation property, and for such a $Y$ there is, by a theorem of Grothendieck, a Banach space $X$ and a compact operator from $X$ to $Y$ that is not a limit of operators of finite rank. The construction is long and is not part of the course.
+\end{proof}
+%% <<< END ADDED
+
+% ============================================================================
+% SECTION: THE SPECTRUM OF THE TRANSPOSE (Lecture 25)
+% Lecture 25 (2026-12-03), third part. Source: handwritten notes of the lecture (Week 14/556notes2.pdf, pages 4-5).
+% Checked against Lax 20.1 Thm 3 (with the observation in its proof) and 20.2 (12), Thm 4, Exercise 2, read in the book.
+% The direction "M invertible => M' invertible" is HW12 in the lecture; left as "Proof (to be filled)".
+% ============================================================================
+
+\section{The Spectrum of the Transpose}\label{sec:spectrum-transpose}
+
+\roadmark{Stage: maps}{Thread: invertibility $\times$ functionals. $M$ is invertible if and only if $M'$ is, so $\sigma(M) = \sigma(M')$. The way back from $M'$ to $M$ goes through $M''$ (injective, closed range) and Hahn--Banach (onto). The parts of the spectrum need not agree: for the shifts, eigenvalues of one are residual spectrum of the other.}
+
+\textit{Lecture 25 (Thu Dec 3), third part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax \S20.1 and \S20.2. The spectral theory of compact operators compares a compact operator with its transpose, and this section supplies the comparison of the spectra.}
+
+\subsection{Invertibility Passes Between $M$ and $M'$}
+
+For Banach spaces $X, Y$, an operator $M \in \mathcal{L}(X, Y)$ is called \textbf{invertible} if it is one-to-one and onto, as for $\lambda I - M$ in Definition~\ref{def:resolvent-set}; its inverse $M^{-1} : Y \to X$ is then linear and bounded, by Banach's inverse mapping theorem (Theorem~\ref{thm:banach-inverse}).
+
+\begin{lembox}[{{If $M$ is Invertible, so is $M'$}}]\boxlabel{lem:invertible-transpose-hw}
+Let $X, Y$ be Banach spaces and $M \in \mathcal{L}(X, Y)$ invertible. Then $M' : Y' \to X'$ is invertible, and $(M')^{-1} = (M^{-1})'$.
+\srcline{Lecture 25 · HW12 · filled in}
+\laxref{\S20.1, proof of Thm~3, (9)--(9$'$)}
+\end{lembox}
+
+\begin{proof}
+\textit{(HW12. Not from lecture; filled in.)} \emph{The inverse of $M$ is bounded.} $M$ is one-to-one and onto, and $X, Y$ are Banach spaces, so $M^{-1} : Y \to X$ is linear and bounded (Theorem~\ref{thm:banach-inverse}): $M^{-1} \in \mathcal{L}(Y, X)$, with
+\[
+M M^{-1} = I_Y , \qquad M^{-1} M = I_X ,
+\]
+where $I_X$, $I_Y$ are the identities of $X$ and $Y$. By Proposition~\ref{prop:transpose-props}(1), $(M^{-1})' \in \mathcal{L}(X', Y')$; it is the candidate for the inverse of $M' \in \mathcal{L}(Y', X')$.
+
+\emph{The transpose of an identity is the identity.} For $m \in X'$ and $x \in X$, by the definition of the transpose (Definition~\ref{def:transpose}), $\langle x, (I_X)'m \rangle = \langle I_X x, m \rangle = \langle x, m \rangle$; two functionals that agree at every $x$ are equal, so $(I_X)' m = m$ and $(I_X)' = I_{X'}$. In the same way $(I_Y)' = I_{Y'}$.
+
+\emph{Transposing the two identities.} By Proposition~\ref{prop:composition}(2), $(NM)' = M'N'$ for composable bounded maps. Applied to $M M^{-1} = I_Y$ (first $M^{-1} : Y \to X$, then $M : X \to Y$) and to $M^{-1} M = I_X$ (first $M$, then $M^{-1}$),
+\[
+(M^{-1})'\, M' = (M M^{-1})' = (I_Y)' = I_{Y'} , \qquad M'\, (M^{-1})' = (M^{-1} M)' = (I_X)' = I_{X'} .
+\]
+
+\emph{Conclusion.} The first identity says that $(M^{-1})'$ is a left inverse of $M'$, so $M'$ is one-to-one: if $M'\ell = 0$, then $\ell = (M^{-1})' M' \ell = 0$. The second says that it is a right inverse, so $M'$ is onto: every $m \in X'$ equals $M'\bigl( (M^{-1})' m \bigr)$. So $M' : Y' \to X'$ is invertible, and its inverse is the two-sided inverse $(M^{-1})'$.
+\end{proof}
+
+\begin{propbox}[{{$M$ is Invertible if and only if $M'$ is}}]\boxlabel{prop:invertible-transpose}
+Let $X, Y$ be Banach spaces and $M \in \mathcal{L}(X, Y)$. Then $M : X \to Y$ is invertible if and only if $M' : Y' \to X'$ is invertible.
+\srcline{Lecture 25}
+\laxref{\S20.1, the observation in the proof of Thm~3}
+\end{propbox}
+
+\begin{proof}
+\textbf{($\Rightarrow$)} This is Lemma~\ref{lem:invertible-transpose-hw}.
+
+\textbf{($\Leftarrow$)} Assume $M' : Y' \to X'$ is invertible. $Y'$ and $X'$ are Banach spaces (Corollary~\ref{cor:dual-banach}), so Lemma~\ref{lem:invertible-transpose-hw}, applied to $M' \in \mathcal{L}(Y', X')$, gives that $M'' : X'' \to Y''$ is invertible. Let $i : X \to X''$ and $j : Y \to Y''$ be the isometric embeddings; by Proposition~\ref{prop:double-transpose},
+\[
+M''(i(x)) = j(Mx) \qquad \text{for all } x \in X .
+\]
+What has to be shown: $M : X \to Y$ is one-to-one and onto.
+
+\textbf{Step 1: $M$ is one-to-one.} Assume $Mx = 0$. Then $M''(i(x)) = j(Mx) = j(0) = 0$, so $i(x) = 0$ since $M''$ is one-to-one, and $x = 0$ since $\|x\| = \|i(x)\|$.
+
+\textbf{Step 2: $R(M)$ is closed.} That is: if $Mx_n \to y$ for some $y \in Y$, then $y = Mx_0$ for some $x_0 \in X$. It is enough to show that $\{x_n\}$ is Cauchy in $X$; norms in $X$ can be computed in $X''$, since $\|x_n - x_m\|_X = \|i(x_n) - i(x_m)\|_{X''}$. Since $M'' : X'' \to Y''$ is invertible and $X'', Y''$ are Banach spaces, its inverse $B = (M'')^{-1}$ belongs to $\mathcal{L}(Y'', X'')$ (Theorem~\ref{thm:banach-inverse}), and $BM'' = I$. Then, by linearity of $i$, $j$, $M$ and the identity above,
+\[
+i(x_n - x_m) = BM''\, i(x_n - x_m) = B\, j\, M(x_n - x_m) ,
+\]
+so, as $i$ and $j$ are isometries,
+\[
+\|x_n - x_m\|_X = \|i(x_n - x_m)\|_{X''} = \|B\, j(Mx_n - Mx_m)\|_{X''} \le \|B\|\, \|j(Mx_n - Mx_m)\|_{Y''} = \|B\|\, \|Mx_n - Mx_m\|_Y .
+\]
+Since $\{Mx_n\}$ converges, it is Cauchy, and so $\{x_n\}$ is Cauchy. $X$ is complete, so there is $x_0 \in X$ with $x_n \to x_0$. Since $M \in \mathcal{L}(X, Y)$ is continuous, $Mx_n \to Mx_0$, and by uniqueness of limits $y = Mx_0 \in R(M)$.
+
+\textbf{Step 3: $R(M) = Y$.} Assume not: $R(M) \subsetneq Y$. Choose $y_0 \in Y$ with $y_0 \notin R(M)$; then $y_0 \neq 0$, since $0 = M0 \in R(M)$. Let
+\[
+Y_1 = \operatorname{span}\{y_0, R(M)\} = \{ a y_0 + z : a \in \mathbb{F},\ z \in R(M) \} ,
+\]
+and define $\ell_0$ on $Y_1$ by
+\[
+\ell_0(y_0) = 1, \qquad \ell_0(y) = 0 \quad \text{for all } y \in R(M) ,
+\]
+that is, $\ell_0(a y_0 + z) = a$.
+%% FILL-IN: well-definedness and linearity.
+This is well defined: if $a y_0 + z = a' y_0 + z'$ with $z, z' \in R(M)$ and $a \neq a'$, then $y_0 = (z' - z)/(a - a') \in R(M)$, which is false; so $a = a'$ (and then $z = z'$). It is linear, since $(a y_0 + z) + c\,(a' y_0 + z') = (a + c a') y_0 + (z + c z')$.
+
+\emph{$\ell_0 \in Y_1'$.} Let $y = a y_0 + z \in Y_1$, $a \in \mathbb{F}$, $z \in R(M)$, so that $\ell_0(y) = a$. Let
+\[
+d = \operatorname{dist}(y_0, R(M)) = \inf_{z' \in R(M)} \|y_0 - z'\| .
+\]
+Then $d > 0$, since $R(M)$ is closed (Step 2) and $y_0 \notin R(M)$: if $d = 0$, there would be $z_n' \in R(M)$ with $z_n' \to y_0$, and then $y_0 \in \overline{R(M)} = R(M)$. Assume $a \neq 0$. Since $-z/a \in R(M)$,
+\[
+\|a y_0 + z\| = |a|\, \Bigl\| y_0 + \frac{z}{a} \Bigr\| \ge |a| \operatorname{dist}(y_0, R(M)) = |a|\, d .
+\]
+Hence
+\[
+|\ell_0(a y_0 + z)| = |a| = \frac1d\, |a|\, d \le \frac1d\, \|a y_0 + z\| ,
+\]
+and the inequality also holds for $a = 0$, when its left side is $0$. So $\ell_0$ is bounded on $Y_1$, with $\|\ell_0\| \le \frac1d$: $\ell_0 \in Y_1'$.
+
+\emph{Extension.} By Hahn--Banach (Theorem~\ref{thm:hb-normed}), $\ell_0$ can be extended to $Y$ as a bounded linear functional, called $\ell$: $\ell \in Y'$, $\ell(z) = 0$ for all $z \in R(M)$, and $\ell \neq 0$ since $\ell(y_0) = 1$. Then
+\[
+\ell(Mx) = 0 \quad \forall x \in X \implies \langle Mx, \ell \rangle = \langle x, M'\ell \rangle = 0 \quad \forall x \in X \implies M'\ell = 0 \implies \ell = 0 ,
+\]
+where the last step holds because $M'$ is one-to-one. This contradicts $\ell \neq 0$. So $R(M) = Y$.
+
+By Steps 1 and 3, $M$ is one-to-one and onto: $M$ is invertible.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=1.0]
+    \draw[thick, blue!60!black] (-3.2,-0.8) -- (3.2,0.8) node[right, font=\scriptsize] {$R(M)$};
+    \draw[red!65!black, dashed] (-3.4,0.75) -- (2.6,2.25) node[right, font=\scriptsize] {$\ell_0 = 1$};
+    \fill[red!65!black] (-0.6,1.55) circle (1.4pt) node[above left, font=\scriptsize] {$y_0$};
+    \coordinate (F) at ($(-3.2,-0.8)!(-0.6,1.55)!(3.2,0.8)$);
+    \draw[densely dotted, thick] (-0.6,1.55) -- (F) node[midway, right, font=\scriptsize] {$d$};
+    \fill[blue!60!black] (F) circle (1.2pt);
+    \node[font=\scriptsize, blue!60!black] at (1.9,0.15) {$\ell_0 = 0$};
+    \node[font=\scriptsize, align=center] at (0,-1.45) {$R(M)$ closed and $y_0 \notin R(M)$: $d = \operatorname{dist}(y_0, R(M)) > 0$, so $|\ell_0(y)| \le \frac1d \|y\|$ on $\operatorname{span}\{y_0, R(M)\}$};
+\end{tikzpicture}
+\end{center}
+Step~3 of the proof. The functional $\ell_0$ vanishes on $R(M)$ and equals $1$ at $y_0$; its level sets are the translates of $R(M)$. It is bounded because $y_0$ keeps a positive distance $d$ from the closed set $R(M)$ (Step~2); if $R(M)$ were not closed, $d$ could be $0$, and then $\ell_0$ would not be bounded. (Not from lecture; figure added.)
+%% <<< END ADDED
+
+%% >>> ADDED: remarks (Claude commentary)
+\begin{rembox}[Step 3 and the Closure of the Range]\label{rem:invertible-transpose-range}
+Step~3 is a special case of the closure of the range (Corollary~\ref{cor:closure-range}(1)): $\overline{R(M)} = {}^\perp N(M') = {}^\perp \{0\} = Y$, because $M'$ is one-to-one; with Step~2, $R(M) = Y$. Its proof, through Theorem~\ref{thm:distance}, is the same Hahn--Banach argument. So the direction ($\Leftarrow$) has two halves of different kinds: the injectivity of $M'$ makes $R(M)$ dense, and the bound $\|x\| \le \|B\|\, \|Mx\|$ coming from $M''$ makes $R(M)$ closed and $M$ one-to-one.
+\end{rembox}
+
+\begin{rembox}[The Reflexive Case]\label{rem:invertible-transpose-reflexive}
+If $X$ and $Y$ are reflexive, then $i$ and $j$ are onto, and by Proposition~\ref{prop:double-transpose} $M = j^{-1} M'' i$ is a composition of three invertible maps when $M''$ is invertible; Steps 1--3 are then not needed. They are needed in general because $M''$ is invertible on all of $X''$, while $X$ fills only the closed subspace $i(X)$ (Lax, \S20.1, proof of Thm~3).
+\end{rembox}
+%% <<< END ADDED
+
+\subsection{The Spectrum of the Transpose}
+
+%% >>> ADDED: lemma (not from lecture; the step from the proposition to the theorem)
+\begin{lembox}[{{The Transpose of $\lambda I - M$}}]\boxlabel{lem:transpose-shift}
+Let $X$ be a normed linear space, $M \in \mathcal{L}(X, X)$ and $\lambda \in \mathbb{F}$. Then $(\lambda I - M)' = \lambda I - M'$, where on the left $I$ is the identity of $X$ and on the right that of $X'$.
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+Both sides are maps from $X'$ to $X'$. Let $\ell \in X'$ and $x \in X$. By the definition of the transpose (Definition~\ref{def:transpose}) and the linearity of $\ell$,
+\[
+\langle x, (\lambda I - M)'\ell \rangle = \langle (\lambda I - M)x, \ell \rangle = \lambda\, \ell(x) - \ell(Mx) = \lambda \langle x, \ell \rangle - \langle x, M'\ell \rangle = \langle x, (\lambda I - M')\ell \rangle .
+\]
+Two functionals on $X$ that agree at every $x$ are equal: $(\lambda I - M)'\ell = (\lambda I - M')\ell$ for every $\ell \in X'$.
+\end{proof}
+%% <<< END ADDED
+
+\begin{thmbox}[{{$\sigma(M) = \sigma(M')$}}]\boxlabel{thm:spectrum-transpose}
+Let $X$ be a Banach space over $\mathbb{C}$ and $M : X \to X$ a bounded linear map, with transpose $M' : X' \to X'$. Then
+\[
+\sigma(M) = \sigma(M') .
+\]
+\srcline{Lecture 25}
+\laxref{\S20.1, Thm~3}
+\end{thmbox}
+
+\begin{proof}
+%% FILL-IN: the theorem from the proposition (not written out in the notes).
+$X'$ is a Banach space over $\mathbb{C}$ (Corollary~\ref{cor:dual-banach}), so $\sigma(M')$ is defined (Definitions~\ref{def:resolvent-set} and~\ref{def:spectrum}). Let $\lambda \in \mathbb{C}$. By Lemma~\ref{lem:transpose-shift}, $(\lambda I - M)' = \lambda I - M'$. By Proposition~\ref{prop:invertible-transpose} with $Y = X$, applied to $\lambda I - M \in \mathcal{L}(X, X)$, $\lambda I - M$ is invertible if and only if $(\lambda I - M)' = \lambda I - M'$ is invertible. So $\lambda \in \rho(M)$ if and only if $\lambda \in \rho(M')$: $\rho(M) = \rho(M')$, and taking complements in $\mathbb{C}$, $\sigma(M) = \sigma(M')$.
+\end{proof}
+
+%% >>> ADDED: corollary and example (not from lecture)
+The theorem says nothing about the parts of the spectrum (Definitions~\ref{def:point-spectrum}--\ref{def:residual-spectrum}), and they can differ. One relation holds in general.
+
+\begin{corbox}[{{Residual Spectrum of $M$ Consists of Eigenvalues of $M'$}}]\boxlabel{cor:residual-transpose}
+Let $X$ be a Banach space over $\mathbb{C}$ and $M \in \mathcal{L}(X, X)$. Then $\sigma_r(M) \subset \sigma_p(M')$.
+\srcline{not from lecture · filled in}
+\end{corbox}
+
+\begin{proof}
+Let $\lambda \in \sigma_r(M)$, so $\overline{R(\lambda I - M)} \neq X$ (Definition~\ref{def:residual-spectrum}). By Corollary~\ref{cor:closure-range}(1), $\overline{R(\lambda I - M)} = {}^\perp N((\lambda I - M)')$. If $N((\lambda I - M)')$ were $\{0\}$, this would be ${}^\perp\{0\} = X$. So $N((\lambda I - M)') \neq \{0\}$, and since $(\lambda I - M)' = \lambda I - M'$ (Lemma~\ref{lem:transpose-shift}), there is $\ell \neq 0$ in $X'$ with $M'\ell = \lambda \ell$: $\lambda \in \sigma_p(M')$.
+\end{proof}
+
+\begin{exbox}[{{The Spectrum of the Right Shift on $\ell^2$}}]\boxlabel{ex:right-shift-spectrum}
+Let $L$ be the left shift of Example~\ref{ex:left-shift-spectrum} and $S$ the right shift (Example~\ref{ex:right-shift}), both with entries indexed from $0$:
+\[
+L(a_0, a_1, a_2, \ldots) = (a_1, a_2, a_3, \ldots) , \qquad S(a_0, a_1, a_2, \ldots) = (0, a_0, a_1, \ldots) .
+\]
+Let $J : \ell^2 \to (\ell^2)'$, $(Jb)(a) = \sum_{k=0}^\infty a_k b_k$. Then:
+\begin{enumerate}[label=(\arabic*)]
+    \item $J$ is linear, isometric and onto;
+    \item $L' J = J S$ and $S' J = J L$: under $J$, the transpose of each shift is the other shift;
+    \item $\sigma(S) = \sigma(L) = \{ \lambda : |\lambda| \le 1 \}$;
+    \item $\sigma_p(S) = \varnothing$;
+    \item $\sigma_r(S) = \{ \lambda : |\lambda| < 1 \}$ and $\sigma_c(S) = \{ \lambda : |\lambda| = 1 \}$.
+\end{enumerate}
+So $S$ and the transpose $L'$ have the same spectrum as $L$, but the open disk, which is point spectrum of $L$, is residual spectrum of $S$.
+\srcline{not from lecture · filled in}
+\laxref{\S20.2, (12), Thm~4, Exercise~2}
+\end{exbox}
+
+\begin{proof}
+(1) Let $\bar b = (\overline{b_0}, \overline{b_1}, \ldots)$. Then $Jb = \ell_{\bar b}$ in the notation of Example~\ref{ex:L2-dual}, $\ell_c(a) = \sum_k a_k \overline{c_k}$: every element of $(\ell^2)'$ is $\ell_c$ for a unique $c \in \ell^2$, with $\|\ell_c\| = \|c\|_2$. Since $b \mapsto \bar b$ is a bijection of $\ell^2$ with $\|\bar b\|_2 = \|b\|_2$, $J$ is onto and $\|Jb\| = \|b\|_2$. $J$ is linear, since $\sum_k a_k (\beta b_k + \gamma c_k) = \beta \sum_k a_k b_k + \gamma \sum_k a_k c_k$ (the series converge absolutely, by Cauchy--Schwarz).
+
+(2) For $a, b \in \ell^2$, shifting the index of summation,
+\[
+\sum_{k=0}^\infty (La)_k\, b_k = \sum_{k=0}^\infty a_{k+1} b_k = \sum_{m=1}^\infty a_m b_{m-1} = \sum_{m=0}^\infty a_m (Sb)_m ,
+\]
+since $(Sb)_0 = 0$ and $(Sb)_m = b_{m-1}$ for $m \ge 1$. In terms of $J$: $(L'Jb)(a) = (Jb)(La) = (JSb)(a)$, so $L'J = JS$; and $(S'Jb)(a) = (Jb)(Sa) = \sum_m (Sa)_m b_m = \sum_k a_k (Lb)_k = (JLb)(a)$, by the same identity with the roles of $a$ and $b$ exchanged, so $S'J = JL$.
+
+(3) By (2), $L' = J S J^{-1}$, so for $\lambda \in \mathbb{C}$, $\lambda I - L' = J (\lambda I - S) J^{-1}$, since $\lambda I = J (\lambda I) J^{-1}$; here $J^{-1}$ exists and is linear by (1). As $J$ is a bijection, $\lambda I - L'$ is one-to-one and onto exactly when $\lambda I - S$ is. So $\sigma(S) = \sigma(L') = \sigma(L)$, by Theorem~\ref{thm:spectrum-transpose}, and $\sigma(L)$ is the closed unit disk (Example~\ref{ex:left-shift-spectrum}(4)).
+
+(4) Let $(\lambda I - S)a = 0$, i.e.\ $\lambda a_0 = 0$ and $\lambda a_k = a_{k-1}$ for $k \ge 1$. If $\lambda = 0$, then $a_{k-1} = 0$ for all $k \ge 1$, so $a = 0$. If $\lambda \neq 0$, then $a_0 = 0$, and $a_k = a_{k-1}/\lambda = 0$ by induction on $k$. So $\lambda I - S$ is one-to-one for every $\lambda$, and $S$ has no eigenvalues.
+
+(5) Let $\lambda \in \sigma(S)$; by (4), $\lambda I - S$ is one-to-one, so $\lambda$ is in $\sigma_c(S)$ or $\sigma_r(S)$ according as $R(\lambda I - S)$ is dense or not (Proposition~\ref{prop:spectrum-parts}). By Corollary~\ref{cor:closure-range}(1) and Lemma~\ref{lem:transpose-shift}, $R(\lambda I - S)$ is dense if and only if $N(\lambda I - S') = \{0\}$: if $N(\lambda I - S') = \{0\}$, the closure is ${}^\perp\{0\} = \ell^2$; if it contains some $\ell \neq 0$, the closure lies in $\{ a : \ell(a) = 0 \} \neq \ell^2$. By (2), $\lambda I - S' = J (\lambda I - L) J^{-1}$, so $N(\lambda I - S') = J\bigl( N(\lambda I - L) \bigr)$, which is $\{0\}$ exactly when $\lambda$ is not an eigenvalue of $L$. By Example~\ref{ex:left-shift-spectrum}(2) the eigenvalues of $L$ are the $\lambda$ with $|\lambda| < 1$. So for $|\lambda| < 1$ the range is not dense, $\lambda \in \sigma_r(S)$; for $|\lambda| = 1$ it is dense, $\lambda \in \sigma_c(S)$.
+\end{proof}
+
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=1.0]
+    \begin{scope}
+        \fill[blue!18] (0,0) circle (1.2);
+        \draw[very thick, green!45!black] (0,0) circle (1.2);
+        \draw[->, gray] (-1.6,0) -- (1.7,0); \draw[->, gray] (0,-1.5) -- (0,1.6);
+        \node[font=\scriptsize] at (0,1.95) {$L$};
+        \node[font=\scriptsize, blue!60!black] at (0.5,0.45) {$\sigma_p$};
+        \node[font=\scriptsize, green!45!black] at (1.45,1.05) {$\sigma_c$};
+    \end{scope}
+    \begin{scope}[shift={(4.6,0)}]
+        \fill[red!15] (0,0) circle (1.2);
+        \draw[very thick, green!45!black] (0,0) circle (1.2);
+        \draw[->, gray] (-1.6,0) -- (1.7,0); \draw[->, gray] (0,-1.5) -- (0,1.6);
+        \node[font=\scriptsize] at (0,1.95) {$S$};
+        \node[font=\scriptsize, red!65!black] at (0.5,0.45) {$\sigma_r$};
+        \node[font=\scriptsize, green!45!black] at (1.45,1.05) {$\sigma_c$};
+    \end{scope}
+    \draw[<->, thick] (1.9,0.6) to[bend left=25] node[above, font=\scriptsize] {transposes} (2.7,0.6);
+\end{tikzpicture}
+\end{center}
+The spectra of the two shifts on $\ell^2$: the same closed unit disk (Theorem~\ref{thm:spectrum-transpose}), divided differently. The open disk is point spectrum of $L$ (blue) and residual spectrum of $S$ (red), as Corollary~\ref{cor:residual-transpose} predicts; the circle is continuous spectrum of both (green). (Not from lecture; figure added.)
 %% <<< END ADDED
 
 % ============================================================================
@@ -14652,6 +15233,46 @@ To show that a set $S$ is precompact, cover it by finitely many balls of radius 
 \end{itemize}
 \end{exbox}
 
+% --------------------------------------------------------------------------
+\subsection{Technique 40: Functionals as Functions on a Compact Set}
+
+\begin{rembox}[Strategy]\label{rem:tech40}
+To extract a convergent subsequence from a bounded sequence of functionals $\ell_n$, $\|\ell_n\| \le 1$, look at them only on a compact set $K$ where their values matter. There they are uniformly bounded by $\max_K \|y\|$ and equicontinuous, with $\delta = \varepsilon$, since $|\ell_n(y_1) - \ell_n(y_2)| \le \|y_1 - y_2\|$; the Arzel\`a--Ascoli theorem gives a subsequence converging uniformly on $K$. The typical $K$ is the closure of $A(\overline{B(0,1)})$ for a compact $A$, where uniform convergence on $K$ is convergence of $A'\ell_n$ in norm.
+\end{rembox}
+
+\begin{exbox}[Applications (Lecture 25)]\boxlabel{ex:tech40}
+\begin{itemize}
+\item $A$ compact $\Rightarrow$ $A'$ compact (Theorem~\ref{thm:schauder}, Step~1).
+\end{itemize}
+\end{exbox}
+
+% --------------------------------------------------------------------------
+\subsection{Technique 41: Up to the Second Transpose and Back}
+
+\begin{rembox}[Strategy]\label{rem:tech41}
+To prove that $M$ has a property known to pass from operators to their transposes, apply that result twice to get it for $M'' : X'' \to Y''$, and come back with $M''(i(x)) = j(Mx)$ (Proposition~\ref{prop:double-transpose}) and the fact that $i$ and $j$ are isometries. Properties that survive restriction to the closed subspace $i(X)$ transfer directly: compactness, being one-to-one, a lower bound $\|x\| \le C \|Mx\|$. Being onto does not survive, since $i(X)$ may be a proper subspace of $X''$; for it, add a Hahn--Banach argument.
+\end{rembox}
+
+\begin{exbox}[Applications (Lecture 25)]\boxlabel{ex:tech41}
+\begin{itemize}
+\item $A'$ compact $\Rightarrow$ $A$ compact (Theorem~\ref{thm:schauder}, Step~2).
+\item $M'$ invertible $\Rightarrow$ $M$ invertible (Proposition~\ref{prop:invertible-transpose}): one-to-one and closed range from $M''$, onto by Hahn--Banach; hence $\sigma(M) = \sigma(M')$ (Theorem~\ref{thm:spectrum-transpose}).
+\end{itemize}
+\end{exbox}
+
+% --------------------------------------------------------------------------
+\subsection{Technique 42: Project onto the Span of a Finite Net}
+
+\begin{rembox}[Strategy]\label{rem:tech42}
+To approximate a precompact set $S$ in a Hilbert space by a finite-dimensional one, cover $S$ by balls $B(y_i, \varepsilon)$, $i = 1, \ldots, N$, and project orthogonally onto $\operatorname{span}\{y_1, \ldots, y_N\}$. Since $\|P\| \le 1$ and $P y_i = y_i$, the projection moves each point of $S$ by less than $2\varepsilon$: $\|Py - y\| \le \|P(y - y_i)\| + \|y - y_i\|$. Applied to $S = A(\overline{B(0,1)})$, it replaces $A$ by the operator $PA$ of finite rank. This is Technique~39 run backwards: there a finite net is transferred from an approximation to the set, here the net produces the approximation.
+\end{rembox}
+
+\begin{exbox}[Applications (Lecture 25)]\boxlabel{ex:tech42}
+\begin{itemize}
+\item Compact operators into a Hilbert space are limits of operators of finite rank (Theorem~\ref{thm:compact-finite-rank}).
+\end{itemize}
+\end{exbox}
+
 
 % ============================================================================
 % CONCORDANCE WITH LAX
@@ -14747,6 +15368,9 @@ Continuous $\Rightarrow$ bounded & $y_n = x_n/(n\|x_n\|)$: $\|y_n\| = 1/n$, $\|T
 \ref{sec:spectral-theory} Elementary spectral theory & \S17.1, (4)--(5), Thms~1--4, Cor~3$'$; \S17.2, (24); \S20.2 & Lax proves these results for the elements of a Banach algebra with unit, with ``invertible'' meaning a two-sided inverse in the algebra: left and right inverses and Thm~1 (products, commuting factors), Thm~2 (perturbation of an invertible element by the geometric series, the lecture's lemma), Thm~3 (the resolvent set is open, the resolvent is analytic, there by its power series), Cor~3$'$ (the resolvent is at least the reciprocal of the distance to the spectrum), Thm~4(i) (the spectrum is closed, bounded and nonempty). The lecture proves analyticity from the first resolvent identity (Lax \S17.2, (24)) and nonemptiness by Liouville's theorem applied to $\ell\bigl( (zI - M)^{-1} \bigr)$; Lax integrates the Laurent series at $\infty$. The shifts as one-sided inverses are Lax's \S20.2. \\
 \ref{sec:spectral-radius} The spectral radius & \S17.1, (12)--(18), Thm~4(ii); \S17.2, Thm~5(iii); \S20.2, Thm~4 & The spectral radius $|\sigma(M)|$ and Gelfand's formula $|\sigma(M)| = \lim \|M^k\|^{1/k}$. The second half of the proof is Lax's: the Cauchy integral (17) for $M^n$ over a circle of radius $|\sigma(M)| + \delta$. The first half differs: Lax regroups the series of the resolvent to see that it converges for $|\zeta| > \|M^k\|^{1/k}$; the lecture uses $\lambda \in \sigma(M) \Rightarrow \lambda^n \in \sigma(M^n)$, a part of the spectral mapping theorem (\S17.2, Thm~5(iii)). Lax integrates functions with values in the Banach algebra; in these notes the integrals are taken functional by functional. The spectrum of the left shift is \S20.2, Thm~4, where it is deduced for both shifts; the division into point and continuous spectrum on the circle is the lecture's. \\
 \ref{sec:compact-operators} Compact operators & Ch.~21, opening (a)--(e); \S21.1, Definition, Thm~1, Exercise~2; \S21.2, Thm~9; \S22.1, Thm~1; \S22.2, Thms~3--3$'$ & Lax defines precompact by ``the closure is compact'' and compact maps by ``the image of the unit ball is precompact''; the lecture defines both by sequences, and the equivalences are proved in the notes. Thm~1 (i)--(v) is Proposition~\ref{prop:compact-props}(2)--(4); that a compact map is bounded is implicit in Lax. Operators of finite rank are Lax's ``degenerate'' maps (Exercise~2). Weak convergence into strong convergence is Thm~9, whose proof is his Exercise~10. The Arzel\`a--Ascoli theorem is quoted without proof in both. The integral operator with continuous kernel is Thm~3$'$ (as a map $C \to C$; Thm~3 is $L^1 \to C$). Not covered: Thm~2 (restrictions and quotients) and the Riesz theory of $I - C$ (Thms~4--8). \\
+\ref{sec:schauder} Schauder's theorem & \S21.1, Thm~2(i); \S21.2, Thm~7; \S22.1, Thm~1 & Schauder's theorem is Thm~7, with the same proof in both directions: Arzel\`a--Ascoli on $K = \overline{CB}$, then $C''$ restricted to $X$. Lax uses that $C''$ extends $C$ without stating it; here it is Proposition~\ref{prop:double-transpose}. The restriction lemma is Thm~2(i), ``utterly obvious'' there. Lax quotes the Arzel\`a--Ascoli theorem for a compact Hausdorff space (\S22.1, Thm~1); the notes state it for a compact metric space. \\
+\ref{sec:finite-rank-approx} Approximation by operators of finite rank & --- & Not in Lax's Chapters 21--22 (searched for ``degenerate''): Lax proves compactness of limits of degenerate maps (\S21.1, Thm~1(v) with Exercise~2) but not the converse for a Hilbert space, nor Enflo's counterexample. \\
+\ref{sec:spectrum-transpose} The spectrum of the transpose & \S20.1, Thm~3; \S20.2, (12), Thm~4, Exercise~2 & $\sigma(M') = \sigma(M)$ is Thm~3. Lax's proof rests on the same observation, $K$ invertible iff $K'$ invertible: the direction $K \Rightarrow K'$ by transposing $KL = LK = I$ (the lecture's HW12), and the converse through $K''$ and Hahn--Banach, as in the lecture, with the closedness of the range taken from the continuity of $L''$. The shifts are transposes of each other by (12); Lax deduces $\sigma(R) = \sigma(L)$ from Thm~3 and leaves the absence of eigenvalues of $R$ as Exercise~2. The division of $\sigma(R)$ into residual and continuous spectrum and the inclusion $\sigma_r(M) \subset \sigma_p(M')$ are not in Lax. \\
 Chapter~\ref{ch:qm} (companion) & --- & Dual spaces return in Lax Ch.~8. \\
 \end{longtable}
 }
@@ -14943,8 +15567,12 @@ Ch.~12, Thm~3 & Theorem~\ref{thm:alaoglu} & Alaoglu's Theorem \\
 \S17.2, Thm~5(iii) (the spectral mapping theorem, of which this is a part for $f(\zeta) = \zeta^n$) & Lemma~\ref{lem:power-spectrum} & Powers and the Spectrum \\
 \S20.1, opening paragraph (for $M \in \mathcal{L}(X, X)$) & Proposition~\ref{prop:resolvent-bounded} & The Inverse of $\lambda I - M$ is Bounded \\
 \S20.1, after Corollary~1 of Thm~3 & Definition~\ref{def:eigenvalue} & Eigenvalue and Eigenvector \\
+\S20.1, proof of Thm~3, (9)--(9$'$) & Lemma~\ref{lem:invertible-transpose-hw} & If $M$ is Invertible, so is $M'$ \\
+\S20.1, the observation in the proof of Thm~3 & Proposition~\ref{prop:invertible-transpose} & $M$ is Invertible if and only if $M'$ is \\
+\S20.1, Thm~3 & Theorem~\ref{thm:spectrum-transpose} & $\sigma(M) = \sigma(M')$ \\
 \S20.2, (11) and the lines after it & Example~\ref{ex:shifts-one-sided} & The Shifts on $\ell^2$ Have Only One-Sided Inverses \\
 \S20.2, Thm~4 and its proof & Example~\ref{ex:left-shift-spectrum} & The Spectrum of the Left Shift on $\ell^2$ \\
+\S20.2, (12), Thm~4, Exercise~2 & Example~\ref{ex:right-shift-spectrum} & The Spectrum of the Right Shift on $\ell^2$ \\
 Ch.~21, opening, criterion (a) (there ``precompact'' is defined by: the closure is compact) & Definition~\ref{def:precompact} & Precompact Set \\
 Ch.~21, opening, criteria (a) and (b) & Proposition~\ref{prop:precompact-criteria} & Criteria for Precompactness \\
 \S21.1, Definition (there: the image of the unit ball is precompact) & Definition~\ref{def:compact-operator} & Compact Operator \\
@@ -14952,10 +15580,13 @@ Ch.~21, opening, criteria (a) and (b) & Proposition~\ref{prop:precompact-criteri
 \S21.1, Thm~1 & Proposition~\ref{prop:compact-props} & Properties of Compact Operators \\
 \S21.1, Exercise~2 (there such a map is called degenerate) & Definition~\ref{def:finite-rank} & Operator of Finite Rank \\
 \S21.1, Exercise~2 & Proposition~\ref{prop:finite-rank-compact} & Operators of Finite Rank are Compact \\
+\S21.1, Thm~2(i) & Lemma~\ref{lem:compact-restriction} & Restriction of a Compact Operator \\
+\S21.2, Thm~7 & Theorem~\ref{thm:schauder} & Schauder's Theorem \\
 \S21.2, Thm~9 (its proof is Exercise~10(i)) & Proposition~\ref{prop:compact-weak-strong} & Compact Operators Turn Weak Convergence into Strong Convergence \\
 \S21.2, Exercise~10(ii) (the question of the converse) & Proposition~\ref{prop:weak-strong-compact} & The Converse in a Reflexive Space \\
 \S22.1, Definition (for a collection of functions on a Hausdorff space, point by point) & Definition~\ref{def:equicontinuous} & Equicontinuous Sequence \\
 \S22.1, Thm~1 (for a compact Hausdorff space; no proof there either) & Theorem~\ref{thm:arzela-ascoli} & Arzel\`a--Ascoli Theorem \\
+\S22.1, Thm~1 (for a compact Hausdorff space) & Theorem~\ref{thm:arzela-ascoli-metric} & Arzel\`a--Ascoli Theorem on a Compact Metric Space \\
 \S22.2, Thms~3 and~3$'$ & Example~\ref{ex:integral-compact} & An Integral Operator with Continuous Kernel is Compact \\
 \S34.3, Thm~8 (Lax's equivalence theorem, for difference approximations of a semigroup) & Theorem~\ref{thm:lax-equivalence} & Lax Equivalence Theorem \\
 cf.\ \S7.2, before (22) & Proposition~\ref{prop:sym-lax-milgram} & Symmetric Lax--Milgram is Riesz \\

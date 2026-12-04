@@ -126,11 +126,11 @@ If $S^1$ is regarded as a Lie group (rotations), the generator of the circle act
 ^lem-83-2
 
 > [!proof]+ Proof
-> For $\omega \in \Omega^m(M)$, $d\omega$ is an $(m+1)$-form, and $\Lambda^{m+1}T_p^{\ast}M = 0$ at every $p$, since any $m + 1$ vectors of the $m$-dimensional space $T_pM$ are linearly dependent (Corollary [[§75 Multilinear Algebra#^cor-75-3|§75.3]]). So $d\omega = 0$. For $S^1$: $\Lambda^2$ of a one-dimensional space is zero.
+> For $\omega \in \Omega^m(M)$, $d\omega$ is an $(m+1)$-form, hence zero by Corollary [[§80 Differential Forms on Manifolds#^cor-80-4|§80.4]]: $\Lambda^{m+1}T_p^{\ast}M = 0$ at every $p$, since any $m + 1$ vectors of the $m$-dimensional space $T_pM$ are linearly dependent (Corollary [[§75 Multilinear Algebra#^cor-75-3|§75.3]]). So $d\omega = 0$. For $S^1$: $\Lambda^2$ of a one-dimensional space is zero.
 
 ^pf-83-2
 
-*Uses:* [[§75 Multilinear Algebra#^cor-75-3|§75.3]]
+*Uses:* [[§75 Multilinear Algebra#^cor-75-3|§75.3]], [[§80 Differential Forms on Manifolds#^cor-80-4|§80.4]]
 
 In particular $d\theta \in Z^1(S^1)$, and $H^1(S^1) = \Omega^1(S^1)/B^1(S^1)$: the question is which one-forms on the circle are exact.
 
@@ -158,11 +158,11 @@ Lecture 33 used $C^\infty(S^1)$ as the space of $2\pi$-periodic functions of $\t
 >
 > The velocity of $p$ at $t$ is $(-\sin t, \cos t) = \partial_\theta|_{p(t)}$, that is, $dp_t(\partial_t) = \partial_\theta|_{p(t)}$; hence $(d\theta)_{p(t)}(\partial_\theta) = (p^{\ast}d\theta)_t(\partial_t) = dt(\partial_t) = 1$. Since $T_q^{\ast}S^1$ is one-dimensional and $(d\theta)_q \neq 0$, $(d\theta)_q$ is a basis of it, and $\alpha_q = \alpha_q(\partial_\theta|_q)\, (d\theta)_q$; the function $f = \alpha(\partial_\theta)$ is smooth, because $\alpha$ and the field $\partial_\theta$ (the restriction to $S^1$ of the smooth field $(-y, x)$, which is tangent to $S^1$) are smooth.
 >
-> (3) $p^{\ast}(dg) = d(g \circ p) = (g \circ p)'\, dt$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](3)) and $p^{\ast}(f\, d\theta) = (f \circ p)\, dt$ by (2). For each $q \in S^1$ there is $t$ with $p(t) = q$ in $(0, 2\pi)$ or $(\pi, 3\pi)$, where $p$ is the inverse of a chart, so $dp_t$ is an isomorphism; hence a one-form $\beta$ on $S^1$ with $p^{\ast}\beta = 0$ is zero. Applied to $\beta = dg - f\, d\theta$, this gives the equivalence.
+> (3) $p^{\ast}(dg) = d(g \circ p) = (g \circ p)'\, dt$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)) and $p^{\ast}(f\, d\theta) = (f \circ p)\, dt$ by (2). For each $q \in S^1$ there is $t$ with $p(t) = q$ in $(0, 2\pi)$ or $(\pi, 3\pi)$, where $p$ is the inverse of a chart, so $dp_t$ is an isomorphism; hence a one-form $\beta$ on $S^1$ with $p^{\ast}\beta = 0$ is zero. Applied to $\beta = dg - f\, d\theta$, this gives the equivalence.
 
 ^pf-83-3
 
-*Uses:* [[§17 Differentiable Structures#^ex-17-4|Ex. §17.4]], [[§24 The Circle#^prop-24-1|§24.1]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]]
+*Uses:* [[§17 Differentiable Structures#^ex-17-4|Ex. §17.4]], [[§24 The Circle#^prop-24-1|§24.1]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]]
 
 > [!theorem] Proposition §83.4: The First Cohomology of the Circle
 > Let $\mathcal{S} : \Omega^1(S^1) \to \mathbb{R}$ be the linear map
@@ -236,9 +236,11 @@ So the line integral identifies $H^1(S^1)$ with $\mathbb{R}$: $\mathcal{S}(\alph
 ^thm-83-5
 
 > [!proof]+ Proof (to be filled)
-> Stated in Lecture 33 without proof. It needs orientations and the integral of an $m$-form over a compact oriented manifold, which come later in the course (Lee, Theorem 17.31).
+> Stated in Lecture 33 without proof. It needs orientations and the integral of an $m$-form over a compact oriented manifold ([[§89 Integration of Forms on Oriented Manifolds|§89]]). Lecture 37 proved that the map $[\omega] \mapsto \int_M \omega$ is well defined and linear (Corollary [[§92 Integration on Top-Degree Cohomology#^cor-92-4|§92.4]]) and onto (Proposition [[§92 Integration on Top-Degree Cohomology#^prop-92-5|§92.5]]); injectivity remains, announced for the next lecture.
 
 ^pf-83-5
+
+*Uses:* [[§92 Integration on Top-Degree Cohomology#^cor-92-4|§92.4]], [[§92 Integration on Top-Degree Cohomology#^prop-92-5|§92.5]]
 
 > [!remark]- Connections
 > - That exact forms integrate to zero is Stokes' theorem on a manifold without boundary; the Calculus III case: [[§73 Stokes' Theorem in Calculus III|§73]].

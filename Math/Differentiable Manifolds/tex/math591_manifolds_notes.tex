@@ -36811,7 +36811,19 @@ $\Omega^k(M)$ is the set of all smooth $k$-forms on $M$. In particular
 \leeref{Ch.~14, \emph{Differential Forms on Manifolds}}
 \end{defbox}
 
-The case $k = 0$ has to be included: by definition $\Lambda^0$ is $\mathbb{R}$, so a $0$-form associates a real number to every point, that is, it is a function; it is smooth exactly when the function is (for $k = 0$ the only component is $f_\varnothing = f$, since $dx^\varnothing = 1$). $\Omega^1(M)$ is the space $C^\infty(M, T^*M)$ of Definition~\ref{def:one-forms-space}. By Corollary~\ref{cor:forms-above-dimension}, $\Omega^k(M) = \{0\}$ for $k > m$.
+The case $k = 0$ has to be included: by definition $\Lambda^0$ is $\mathbb{R}$, so a $0$-form associates a real number to every point, that is, it is a function; it is smooth exactly when the function is (for $k = 0$ the only component is $f_\varnothing = f$, since $dx^\varnothing = 1$). $\Omega^1(M)$ is the space $C^\infty(M, T^*M)$ of Definition~\ref{def:one-forms-space}. At the other end, there are no nonzero forms above the dimension:
+
+\begin{corbox}[No Nonzero Forms of Degree above the Dimension on a Manifold]\thmlabel{cor:forms-above-dimension-manifold}
+Let $M$ be a smooth manifold of dimension $m$ and $k > m$. Then every $k$-form on $M$ is identically zero: $\Omega^k(M) = \{0\}$.
+\srcline{not from lecture · added on request}
+\leeref{Ch.~14, \emph{Differential Forms on Manifolds}}
+\end{corbox}
+
+\begin{proof}
+Let $\omega$ be a $k$-form on $M$ and $p \in M$. Then $\omega_p \in \Lambda^k T_p^*M$ is an alternating $k$-linear form on $T_pM$, a vector space of dimension $m$ (Theorem~\ref{thm:tangent-basis}). Since $k > m$, $\omega_p = 0$ by Corollary~\ref{cor:forms-above-dimension}. As $p$ is arbitrary, $\omega = 0$.
+\end{proof}
+
+The lectures use this without stating it: the sequence of exterior derivatives stops at $\Omega^m(M)$ (Definition~\ref{def:d-properties}), and every top-degree form is closed (Lemma~\ref{lem:top-forms-closed}).
 
 \textit{Not from lecture: the operations on forms.} The example at the end of the lecture adds forms, multiplies them by functions and wedges them; these are pointwise operations, recorded here.
 
@@ -37280,7 +37292,7 @@ is given. These operators have the \textbf{properties of an exterior derivative}
 
 Lecture 32 stated a theorem at this point: there exists a unique sequence of linear operators with the four properties. It is Theorem~\ref{thm:exterior-derivative}, after the construction; the properties are recorded first, because the construction uses them.
 
-\emph{Reading the properties.} The sequence stops at $\Omega^m(M)$ because every form of degree $m + 1$ or more on $M$ is identically zero (Corollary~\ref{cor:forms-above-dimension}); the last $d$ is zero. The operators are all denoted $d$, although they are different operators, with different domains and targets; the notation does not distinguish them. In the product rule, parentheses are written the first time and dropped afterwards: $d\alpha \wedge \beta$ means $(d\alpha) \wedge \beta$. Property~(3) makes the sequence a \emph{cochain complex} (in MATH~592, chain complexes appear, with a boundary operator whose square is zero). Property~(4) involves the operators on two manifolds, $M$ and $N$: on the left, $d$ is $d_N$, on the right $d_M$. So the properties concern the operators on all smooth manifolds at once, and it is in this sense that uniqueness is proved in Theorem~\ref{thm:exterior-derivative}: the operators on all manifolds, open subsets of $\mathbb{R}^m$ included, are determined by (1)--(4). (Lee proves uniqueness on a single manifold from (1)--(3) alone, using bump functions to show that $d$ is local; Theorem~14.24.) In the language of commutative diagrams, (4) says that $F^*$ is a map of cochain complexes:
+\emph{Reading the properties.} The sequence stops at $\Omega^m(M)$ because every form of degree $m + 1$ or more on $M$ is identically zero (Corollary~\ref{cor:forms-above-dimension-manifold}); the last $d$ is zero. The operators are all denoted $d$, although they are different operators, with different domains and targets; the notation does not distinguish them. In the product rule, parentheses are written the first time and dropped afterwards: $d\alpha \wedge \beta$ means $(d\alpha) \wedge \beta$. Property~(3) makes the sequence a \emph{cochain complex} (in MATH~592, chain complexes appear, with a boundary operator whose square is zero). Property~(4) involves the operators on two manifolds, $M$ and $N$: on the left, $d$ is $d_N$, on the right $d_M$. So the properties concern the operators on all smooth manifolds at once, and it is in this sense that uniqueness is proved in Theorem~\ref{thm:exterior-derivative}: the operators on all manifolds, open subsets of $\mathbb{R}^m$ included, are determined by (1)--(4). (Lee proves uniqueness on a single manifold from (1)--(3) alone, using bump functions to show that $d$ is local; Theorem~14.24.) In the language of commutative diagrams, (4) says that $F^*$ is a map of cochain complexes:
 %% >>> ADDED: diagram (not from lecture)
 \begin{center}
 \begin{tikzcd}[column sep=large]
@@ -37969,7 +37981,7 @@ If $\dim M = m$, every $m$-form on $M$ is closed: $Z^m(M) = \Omega^m(M)$, and so
 \end{lembox}
 
 \begin{proof}
-For $\omega \in \Omega^m(M)$, $d\omega$ is an $(m+1)$-form, and $\Lambda^{m+1}T_p^*M = 0$ at every $p$, since any $m + 1$ vectors of the $m$-dimensional space $T_pM$ are linearly dependent (Corollary~\ref{cor:forms-above-dimension}). So $d\omega = 0$. For $S^1$: $\Lambda^2$ of a one-dimensional space is zero.
+For $\omega \in \Omega^m(M)$, $d\omega$ is an $(m+1)$-form, hence zero by Corollary~\ref{cor:forms-above-dimension-manifold}: $\Lambda^{m+1}T_p^*M = 0$ at every $p$, since any $m + 1$ vectors of the $m$-dimensional space $T_pM$ are linearly dependent (Corollary~\ref{cor:forms-above-dimension}). So $d\omega = 0$. For $S^1$: $\Lambda^2$ of a one-dimensional space is zero.
 \end{proof}
 
 In particular $d\theta \in Z^1(S^1)$, and $H^1(S^1) = \Omega^1(S^1)/B^1(S^1)$: the question is which one-forms on the circle are exact.
@@ -38066,7 +38078,7 @@ In particular $b_m(M) = 1$.
 \end{thmbox}
 
 \begin{proof}[Proof (to be filled)]
-Stated in Lecture 33 without proof. It needs orientations and the integral of an $m$-form over a compact oriented manifold, which come later in the course (Lee, Theorem~17.31).
+Stated in Lecture 33 without proof. It needs orientations and the integral of an $m$-form over a compact oriented manifold (\ref{sec:integration-forms}). Lecture~37 proved that the map $[\omega] \mapsto \int_M \omega$ is well defined and linear (Corollary~\ref{cor:integral-on-cohomology}) and onto (Proposition~\ref{prop:top-integral-onto}); injectivity remains, announced for the next lecture.
 \end{proof}
 
 For $S^1$ (compact, connected, and oriented by $d\theta$), this is Proposition~\ref{prop:h1-circle}, done by hand. The torus is more interesting, with both an $H^1$ and an $H^2$.
@@ -39726,6 +39738,480 @@ So at every point $p$ of a manifold there are two choices of orientation of $T_p
 
 Next: the beginnings of degree theory.
 
+% ============================================================================
+% Lecture 37 (Fri Dec 4, 2026): orientation-preserving maps
+% ============================================================================
+
+\section{Orientation-Preserving Maps}\label{sec:op-maps}
+
+\roadmark{Stage: forms}{Positive and negative bases of a tangent space, maps that preserve or reverse orientation at a point (checked by Jacobians in positive charts), and the sign of the integral under a diffeomorphism.}
+
+\textit{(Lecture 37.)} Two definitions related to orientation, used in degree theory (\ref{sec:degree}) and in the homework. Throughout, $M$ and $N$ are oriented manifolds (Definition~\ref{def:oriented-manifold}) of dimension $m \ge 1$.
+
+\begin{rembox}[Notation of Lecture 37]\label{rem:notation-lecture-37}
+\begin{itemize}[nosep]
+\item \emph{Braces.} The board writes two cases at once in braces, $\left\{ \begin{smallmatrix} \text{pos} \\ \text{neg} \end{smallmatrix} \right\}$ with $\left\{ \begin{smallmatrix} > 0 \\ < 0 \end{smallmatrix} \right\}$; these notes spell out both cases. o.p.\ and o.r.\ abbreviate orientation preserving and reversing.
+\item \emph{Coordinate representations.} The board writes $\tilde F$ for $\psi \circ F \circ \varphi^{-1}$; these notes write $\hat F$, and keep $\tilde F$ for the lift $\mathbb{R} \to \mathbb{R}$ of a circle map (\ref{sec:degree}).
+\item \emph{Omitted factors.} $dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$ means that $dx^j$ is omitted.
+\item \emph{Preimage points.} The board writes $F^{-1}(q) = \{p_1, \ldots, p_k\}$ and uses $k$ also for the winding number; these notes write $K$ for the number of preimage points. $(-1)^{p_j}$ is a sign attached to the point $p_j$.
+\item \emph{The circle.} $S^1$ is the set of unit complex numbers, and $t \mapsto e^{it}$ is the map $p(t) = (\cos t, \sin t)$ of Lemma~\ref{lem:circle-functions}.
+\end{itemize}
+\end{rembox}
+
+\begin{defbox}[Positive and Negative Bases]\deflabel{def:positive-basis}
+Let $M$ be oriented and $p \in M$. A basis $(v^1, \ldots, v^m)$ of $T_pM$ is \textbf{positive} if $\nu(v^1, \ldots, v^m) > 0$ for every orientation form $\nu \in \Omega^m(M)$ (Definition~\ref{def:orientation-form}), and \textbf{negative} if $\nu(v^1, \ldots, v^m) < 0$ for every orientation form $\nu$.
+\srcline{Lecture 37}
+\leeref{Ch.~15, \emph{Orientations of Manifolds}}
+\end{defbox}
+
+\begin{lembox}[Positive Bases and Positive Charts]\thmlabel{lem:positive-bases}
+Let $M$ be oriented, $p \in M$, and $\nu$ an orientation form.
+\begin{enumerate}[nosep]
+\item A basis of $T_pM$ is positive if and only if $\nu$ is positive on it, and negative if and only if $\nu$ is negative on it: one orientation form suffices.
+\item Every basis of $T_pM$ is either positive or negative. The positive bases form one of the two classes of Definition~\ref{def:consistently-oriented}, an orientation of $T_pM$ (Definition~\ref{def:orientation-vector-space}), and the negative bases form the other.
+\item A smooth chart $(U, (x^i))$ of $M$ is positive if and only if its coordinate basis $\big(\partial/\partial x^1|_q, \ldots, \partial/\partial x^m|_q\big)$ is positive at every $q \in U$. In particular the restriction of a positive chart to an open subset of its domain is positive.
+\end{enumerate}
+\srcline{Lecture 37 · filled in}
+\leeref{Ch.~15, \emph{Orientations of Manifolds}; Proposition 15.5}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 37 noted that there are only two possibilities, because $\nu_p \neq 0$; the rest is filled in.)} (1) Another orientation form is $f\nu$ with $f > 0$ (Lemma~\ref{lem:orientation-form-exists}(2)), and $f(p)\,\nu(v^1, \ldots, v^m)$ has the sign of $\nu(v^1, \ldots, v^m)$.
+
+(2) $\nu_p \neq 0$, since $\nu$ is positive on the coordinate basis of a positive chart at $p$. By Proposition~\ref{prop:two-classes-bases}(2), the bases on which $\nu_p$ is positive form one class; on the bases of the other class $\nu_p$ has the opposite sign. With (1), these are the positive and the negative bases.
+
+(3) $\nu$ is an orientation form for the orientation $\mathcal{A}$ of $M$ and also for the orientation $\mathcal{A}_\nu$ of the proof of Proposition~\ref{prop:orientation-from-form}, the charts on which $\nu(\partial/\partial x^1, \ldots, \partial/\partial x^m) > 0$; by the uniqueness in that proposition, $\mathcal{A} = \mathcal{A}_\nu$. So a chart is positive exactly when $\nu$ is positive on its coordinate basis at every point, which by (1) means that this basis is positive. The condition is pointwise, so it passes to restrictions.
+\end{proof}
+
+\begin{defbox}[Orientation Preserving and Reversing at a Point]\deflabel{def:op-at-point}
+Let $M$ and $N$ be oriented, with $\dim M = \dim N$, and $F : M \to N$ smooth. $F$ is \textbf{orientation preserving} at $p \in M$ if $dF_p : T_pM \to T_{F(p)}N$ maps positive bases to positive bases, and \textbf{orientation reversing} at $p$ if $dF_p$ maps positive bases to negative bases. $F$ is orientation preserving (reversing) if it is so at every point.
+\srcline{Lecture 37}
+\leeref{Ch.~15, \emph{Orientations of Manifolds}}
+\end{defbox}
+
+In either case $dF_p$ is an isomorphism, since it maps a basis of $T_pM$ to a basis of $T_{F(p)}N$, a vector space of the same dimension. If $dF_p$ is not invertible, $F$ is neither orientation preserving nor reversing at $p$.
+
+\begin{lembox}[Bases under an Orientation-Preserving or Reversing Differential]\thmlabel{lem:op-bases}
+Let $F : M \to N$ be smooth between oriented manifolds of the same dimension and $p \in M$.
+\begin{enumerate}[nosep]
+\item If $F$ is orientation preserving at $p$, a basis $b$ of $T_pM$ is positive if and only if $dF_p\, b$ is positive.
+\item If $F$ is orientation reversing at $p$, a basis $b$ of $T_pM$ is positive if and only if $dF_p\, b$ is negative.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+For an ordered basis $b = (b_1, \ldots, b_m)$, $dF_p\, b$ is $(dF_p b_1, \ldots, dF_p b_m)$. Fix a positive basis $e$ of $T_pM$ and write $b_i = \sum_j a_i^{\,j} e_j$. By linearity $dF_p b_i = \sum_j a_i^{\,j}\, dF_p e_j$, and for an orientation form $\nu_N$ of $N$, Proposition~\ref{prop:top-degree-pullback} gives
+\[
+\nu_N(dF_p\, b) = \det\big(a_i^{\,j}\big)\; \nu_N(dF_p\, e) .
+\]
+By Lemma~\ref{lem:positive-bases}(2) and Definition~\ref{def:consistently-oriented}, $b$ is positive exactly when $\det(a_i^{\,j}) > 0$. (1) $\nu_N(dF_p\, e) > 0$, so $\nu_N(dF_p\, b)$ has the sign of $\det(a_i^{\,j})$. (2) $\nu_N(dF_p\, e) < 0$, so $\nu_N(dF_p\, b)$ has the opposite sign. Conclude with Lemma~\ref{lem:positive-bases}(1).
+\end{proof}
+
+\emph{How to check this in practice}: use positive charts.
+
+%% >>> ADDED: diagram (after the board)
+\begin{center}
+\begin{tikzcd}[column sep=large, row sep=large]
+U \arrow[r, "F"] \arrow[d, "\varphi"'] & V \arrow[d, "\psi"] \\
+\varphi(U) \arrow[r, "\hat F = \psi \circ F \circ \varphi^{-1}"'] & \psi(V)
+\end{tikzcd}
+\end{center}
+\textit{(Diagram after the board.)} Positive charts $\varphi$ of $M$ and $\psi$ of $N$, with $F(U) \subseteq V$. The sign of $\det \hat F'$ at $\varphi(p)$ says whether $F$ is orientation preserving or reversing at $p$ (Lemma~\ref{lem:op-in-charts}).
+%% <<< END ADDED
+
+\begin{lembox}[Orientation Preserving in Positive Charts]\thmlabel{lem:op-in-charts}
+Let $(U, \varphi = (x^i))$ and $(V, \psi = (y^j))$ be positive charts of $M$ and $N$ with $F(U) \subseteq V$, and $\hat F = \psi \circ F \circ \varphi^{-1} : \varphi(U) \to \psi(V)$. Let $p \in U$.
+\begin{enumerate}[nosep]
+\item $F$ is orientation preserving at $p$ if and only if $\det \hat F'(\varphi(p)) > 0$.
+\item $F$ is orientation reversing at $p$ if and only if $\det \hat F'(\varphi(p)) < 0$.
+\end{enumerate}
+So the sign of $\det \hat F'$ on $\varphi(U)$ says where on $U$ the map $F$ is orientation preserving or reversing.
+\srcline{Lecture 37 · filled in}
+\leeref{Exercise 15.13}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 37 stated this, to be checked by looking at the Jacobian; filled in.)} Let $b = \big(\partial/\partial x^1|_p, \ldots, \partial/\partial x^m|_p\big)$ and $e = \big(\partial/\partial y^1|_{F(p)}, \ldots, \partial/\partial y^m|_{F(p)}\big)$; both are positive (Lemma~\ref{lem:positive-bases}(3)). By Theorem~\ref{lem:differential-matrix}, $dF_p(\partial/\partial x^i|_p) = \sum_j \frac{\partial \hat F^j}{\partial x^i}(\varphi(p))\, \partial/\partial y^j|_{F(p)}$, and with an orientation form $\nu_N$ of $N$, Proposition~\ref{prop:top-degree-pullback} gives
+\[
+\nu_N\big( dF_p\, b \big) = \det \hat F'(\varphi(p))\; \nu_N(e) , \qquad \nu_N(e) > 0 .
+\]
+(1) If $\det \hat F'(\varphi(p)) > 0$, then $dF_p\, b$ is positive (Lemma~\ref{lem:positive-bases}(1)). Every positive basis $b'$ is $b'_i = \sum_k a_i^{\,k} b_k$ with $\det(a_i^{\,k}) > 0$ (Lemma~\ref{lem:positive-bases}(2)), so $\nu_N(dF_p\, b') = \det(a_i^{\,k})\, \nu_N(dF_p\, b) > 0$, by Proposition~\ref{prop:top-degree-pullback} again: $F$ is orientation preserving at $p$. Conversely, if $F$ is orientation preserving at $p$, then $dF_p\, b$ is positive, so $\det \hat F'(\varphi(p)) > 0$. (2) is the same with the signs reversed. For open subsets of $\mathbb{R}^m$ with the identity charts, $\hat F = F$, and this is Definition~\ref{def:orientation-preserving}.
+\end{proof}
+
+\begin{lembox}[Orientation Preserving near a Point]\thmlabel{lem:op-open}
+If $F : M \to N$ is orientation preserving (reversing) at $p$, it is orientation preserving (reversing) at every point of a neighbourhood of $p$.
+\srcline{Lecture 37 · filled in}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 37: by continuity; filled in.)} Take positive charts $(U_0, \varphi_0)$ at $p$ and $(V, \psi)$ at $F(p)$, and let $U = U_0 \cap F^{-1}(V)$, open because $F$ is continuous; $\varphi = \varphi_0|_U$ is a positive chart (Lemma~\ref{lem:positive-bases}(3)) with $F(U) \subseteq V$. The function $\det \hat F'$ is continuous on $\varphi(U)$ and positive (negative) at $\varphi(p)$ by Lemma~\ref{lem:op-in-charts}, so it is positive (negative) on an open neighbourhood $W$ of $\varphi(p)$. By the same lemma, $F$ is orientation preserving (reversing) on the neighbourhood $\varphi^{-1}(W)$ of $p$.
+\end{proof}
+
+\begin{corbox}[Integrals under Orientation-Preserving or Reversing Diffeomorphisms]\thmlabel{cor:integral-diffeo-sign}
+Let $F : M \to N$ be a diffeomorphism of oriented $m$-manifolds and $\omega \in \Omega^m_0(N)$.
+\begin{enumerate}[nosep]
+\item If $F$ is orientation preserving, then $\displaystyle\int_M F^*\omega = \int_N \omega$.
+\item If $F$ is orientation reversing, then $\displaystyle\int_M F^*\omega = -\int_N \omega$.
+\end{enumerate}
+\srcline{Lecture 37 · filled in}
+\leeref{Proposition 16.6(d)}
+\end{corbox}
+
+\begin{proof}
+\textit{(Lecture 37: by the definition of the integral with a partition of unity, this reduces to the Euclidean case, Theorem~\ref{thm:op-invariance}; details filled in.)} $F^*\omega$ has support $F^{-1}(\operatorname{supp}\omega)$, compact because $F$ is a homeomorphism; so $F^*\omega \in \Omega^m_0(M)$. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(V_i, \psi_i)$ of $N$, with a subordinate partition of unity $(\sigma_i)$ of $\bigcup_i V_i$. Put $U_i = F^{-1}(V_i)$. The sets $U_i$ cover $\operatorname{supp} F^*\omega$, and the functions $\sigma_i \circ F$ form a partition of unity of $\bigcup_i U_i$ subordinate to $\{U_i\}$, since $\operatorname{supp}(\sigma_i \circ F) = F^{-1}(\operatorname{supp}\sigma_i) \subseteq U_i$. Also $(\sigma_i \circ F)\, F^*\omega = F^*(\sigma_i\,\omega)$ (Proposition~\ref{prop:pullback-k-form-properties}).
+
+(1) Let $\varphi_i = \psi_i \circ F|_{U_i}$, a smooth chart of $M$ with $\varphi_i(U_i) = \psi_i(V_i)$. In these charts $\hat F = \psi_i \circ F \circ \varphi_i^{-1}$ is the identity, so $dF_q$ maps the coordinate basis of $\varphi_i$ at $q$ to that of $\psi_i$ at $F(q)$ (Theorem~\ref{lem:differential-matrix}), which is positive; by Lemma~\ref{lem:op-bases}(1) the coordinate basis of $\varphi_i$ is positive, and $\varphi_i$ is a positive chart (Lemma~\ref{lem:positive-bases}(3)). Since $\varphi_i^{-1} = F^{-1} \circ \psi_i^{-1}$, Lemma~\ref{lem:pullback-forms-functorial} gives
+\[
+\big(\varphi_i^{-1}\big)^* F^*(\sigma_i\,\omega) = \big(\psi_i^{-1}\big)^* \big(F^{-1}\big)^* F^*(\sigma_i\,\omega) = \big(\psi_i^{-1}\big)^* (\sigma_i\,\omega) ,
+\]
+so the sums of Definition~\ref{def:integral-manifold} for $\int_M F^*\omega$ (charts $\varphi_i$, partition $\sigma_i \circ F$) and for $\int_N \omega$ (charts $\psi_i$, partition $\sigma_i$) agree term by term; by Proposition~\ref{prop:integral-well-defined} they compute the two integrals.
+
+(2) Let $r(x^1, x^2, \ldots, x^m) = (-x^1, x^2, \ldots, x^m)$, so $r^{-1} = r$ and $\det r' = -1$, and let $\varphi_i = r \circ \psi_i \circ F|_{U_i}$. Now $\hat F = \psi_i \circ F \circ \varphi_i^{-1} = r$, so $dF_q$ maps the coordinate basis of $\varphi_i$ to $\big(-\partial/\partial y^1, \partial/\partial y^2, \ldots, \partial/\partial y^m\big)$ at $F(q)$, a negative basis; by Lemma~\ref{lem:op-bases}(2) the coordinate basis of $\varphi_i$ is positive, and $\varphi_i$ is positive. As in (1), with $\varphi_i^{-1} = F^{-1} \circ \psi_i^{-1} \circ r$,
+\[
+\int_{\varphi_i(U_i)} \big(\varphi_i^{-1}\big)^* F^*(\sigma_i\,\omega) = \int_{r(\psi_i(V_i))} r^* \big(\psi_i^{-1}\big)^*(\sigma_i\,\omega) = -\int_{\psi_i(V_i)} \big(\psi_i^{-1}\big)^*(\sigma_i\,\omega) ,
+\]
+by Theorem~\ref{thm:op-invariance}(2) for the orientation-reversing diffeomorphism $r : r(\psi_i(V_i)) \to \psi_i(V_i)$. Summing over $i$ gives $\int_M F^*\omega = -\int_N \omega$.
+\end{proof}
+
+\textbf{Transcription note (Lecture 37).} The handwritten notes end the corollary with ``$= \pm\int_N N$''; the right-hand side is $\pm\int_N \omega$.
+
+% ============================================================================
+% Lecture 37 (Fri Dec 4, 2026): the integral on top-degree cohomology
+% ============================================================================
+
+\section{Integration on Top-Degree Cohomology}\label{sec:integration-cohomology}
+
+\roadmark{Stage: forms}{A special case of Stokes' theorem, $\int_M d\eta = 0$ for compactly supported $\eta$, reduces to the fundamental theorem of calculus; so integration is a well-defined linear map on $H^m$ of a compact oriented manifold, and it is onto.}
+
+\textit{(Lecture 37.)} Degree theory begins with a special case of Stokes' theorem. The full theorem (next lecture) is for manifolds with boundary, and has a boundary term on the right-hand side; here there is no boundary, and the right-hand side is zero. The proof reduces to one variable:
+
+\begin{lembox}[A Compactly Supported Derivative Integrates to Zero]\thmlabel{lem:integral-derivative-zero}
+If $f \in C^\infty_0(\mathbb{R})$, then $\displaystyle\int_\mathbb{R} f'(x)\, dx = 0$.
+\srcline{Lecture 37}
+\end{lembox}
+
+\begin{proof}
+Choose $a < b$ with $\operatorname{supp} f \subseteq (a, b)$. Then $f'$ vanishes outside $[a, b]$, and by the fundamental theorem of calculus $\int_\mathbb{R} f' = \int_a^b f' = f(b) - f(a) = 0 - 0$.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, xscale=0.9, yscale=0.9]
+\draw[->, gray!70] (-3.4,0) -- (3.6,0) node[right, font=\scriptsize] {$x$};
+\fill[red!20, domain=-1.5:0, samples=60, smooth] (-1.5,0) -- plot (\x, {-1.2*3*(1-(\x/1.5)^2)^2*2*\x/2.25}) -- (0,0) -- cycle;
+\fill[blue!20, domain=0:1.5, samples=60, smooth] (0,0) -- plot (\x, {-1.2*3*(1-(\x/1.5)^2)^2*2*\x/2.25}) -- (1.5,0) -- cycle;
+\draw[thick, orange!85!black, domain=-1.5:1.5, samples=120, smooth] plot (\x, {1.2*(1-(\x/1.5)^2)^3});
+\draw[thick, gray!40!black, domain=-1.5:1.5, samples=120, smooth] plot (\x, {-1.2*3*(1-(\x/1.5)^2)^2*2*\x/2.25});
+\draw[thick, orange!85!black] (-3.2,0) -- (-1.5,0); \draw[thick, orange!85!black] (1.5,0) -- (3.3,0);
+\node[font=\scriptsize, orange!85!black] at (0.0,1.45) {$f$};
+\node[font=\scriptsize, gray!40!black] at (-1.25,1.05) {$f'$};
+\node[font=\scriptsize, red!60!black] at (-0.75,0.35) {$+$};
+\node[font=\scriptsize, blue!60!black] at (0.75,-0.35) {$-$};
+\draw[gray!70] (-3.0,-0.08) -- (-3.0,0.08) node[above, font=\scriptsize] {$a$};
+\draw[gray!70] (3.0,-0.08) -- (3.0,0.08) node[above, font=\scriptsize] {$b$};
+\node[font=\scriptsize, align=center] at (0,-1.45) {$\int_{\mathbb{R}} f'\, dx = \int_a^b f'\, dx = f(b) - f(a) = 0$};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from lecture; figure added.)} Lemma~\ref{lem:integral-derivative-zero}: for $f \in C^\infty_0(\mathbb{R})$ (orange), choose $a < b$ outside the support; the positive area of $f'$ (red, where $f$ increases) and its negative area (blue, where $f$ decreases) cancel.
+%% <<< END ADDED
+
+The second ingredient is the exterior derivative of an $(m-1)$-form on $\mathbb{R}^m$, written with signs; the same computation returns in Stokes' theorem.
+
+\begin{lembox}[The Exterior Derivative of an $(m-1)$-Form]\thmlabel{lem:d-codim-one}
+Let $U \subseteq \mathbb{R}^m$ be open. Every $\alpha \in \Omega^{m-1}(U)$ can be written uniquely as
+\[
+\alpha = \sum_{j=1}^m (-1)^{j+1} f_j\; dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m , \qquad f_j \in C^\infty(U) ,
+\]
+and then
+\[
+d\alpha = \Big( \sum_{j=1}^m \frac{\partial f_j}{\partial x^j} \Big)\, dx^1 \wedge \cdots \wedge dx^m .
+\]
+If $\alpha$ has compact support, so do the $f_j$.
+\srcline{Lecture 37 · filled in}
+\leeref{Theorem 16.11 (proof)}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 37; the count of the signs is filled in.)} The $m$ forms $dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$ are the forms $dx^A$ with $|A| = m - 1$, a basis of $\Lambda^{m-1}$ at every point (Proposition~\ref{prop:dim-k-forms}); so $\alpha$ has unique smooth coefficients (Definition~\ref{def:smooth-k-form}), and $(-1)^{j+1} f_j$ is the coefficient of the $j$-th one, which vanishes where $\alpha$ does. By Definition~\ref{def:d-euclidean},
+\[
+d\alpha = \sum_{j=1}^m (-1)^{j+1} \sum_{k=1}^m \frac{\partial f_j}{\partial x^k}\; dx^k \wedge dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m .
+\]
+For $k \neq j$, $dx^k$ already occurs among the remaining factors, maybe not next to the new one, and the product is $0$ (Lemma~\ref{lem:dxj-wedge-dxA}). Only $k = j$ survives, the factor that is missing. Moving $dx^j$ to its place past $dx^1, \ldots, dx^{j-1}$ takes $j - 1$ exchanges, so $dx^j \wedge dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m = (-1)^{j-1}\, dx^1 \wedge \cdots \wedge dx^m$ (Lemma~\ref{lem:dxj-wedge-dxA}, with $j - 1$ elements of $A$ smaller than $j$). The sign $(-1)^{j-1}$ cancels the sign $(-1)^{j+1}$ put in.
+\end{proof}
+
+\begin{propbox}[The Integral of an Exact Form Vanishes]\thmlabel{prop:integral-exact-zero}
+Let $M$ be an oriented $m$-manifold and $\eta \in \Omega^{m-1}_0(M)$. Then
+\[
+\int_M d\eta = 0 .
+\]
+\srcline{Lecture 37}
+\leeref{Theorem 16.11 (with $\partial M = \varnothing$); Corollary 16.13 (compact $M$)}
+\end{propbox}
+
+\begin{proof}
+\textit{(Lecture 37; the details marked are filled in.)} \emph{Step 1: reduction to $M \subseteq \mathbb{R}^m$ open.} Let $(U_i, \varphi_i)$, $i \in I$, be a finite cover of $\operatorname{supp}\eta$ by positive charts and $(\chi_i)$ a subordinate partition of unity. Localize $\eta$ itself, not $d\eta$:
+\[
+\eta = \sum_i \chi_i\,\eta \qquad\Longrightarrow\qquad d\eta = \sum_i d(\chi_i\,\eta) ,
+\]
+since $\sum_i \chi_i = 1$ on $\operatorname{supp}\eta$, and $d$ is linear and the sum finite. \textit{(Filled in.)} For fixed choices the sum of Definition~\ref{def:integral-manifold} is linear in the form (Definition~\ref{def:integral-open}), so $\int_M$ is linear by Proposition~\ref{prop:integral-well-defined}. Each $d(\chi_i\eta)$ is supported in the compact set $\operatorname{supp}(\chi_i\eta) \subseteq U_i$, so it may be integrated with the single chart $\varphi_i$ (Definition~\ref{def:integral-manifold} with a one-element cover). Hence
+\[
+\int_M d\eta = \sum_i \int_{\varphi_i(U_i)} \big(\varphi_i^{-1}\big)^* d(\chi_i\,\eta) = \sum_i \int_{W_i} d\alpha_i , \qquad W_i = \varphi_i(U_i), \quad \alpha_i = \big(\varphi_i^{-1}\big)^*(\chi_i\,\eta) ,
+\]
+because $d$ and the pullback commute (Theorem~\ref{thm:exterior-derivative}(4)). This is the point of localizing $\eta$: $d$ is applied to $\chi_i\eta$ as a whole, so no product rule and no second term appear. Now $\alpha_i$ is a smooth, compactly supported $(m-1)$-form on $W_i$; extended by zero outside $W_i$, it is a form in $\Omega^{m-1}_0(\mathbb{R}^m)$ with the same integral of $d\alpha_i$. So it suffices to show:
+\[
+\alpha \in \Omega^{m-1}_0(\mathbb{R}^m) \quad\Longrightarrow\quad \int_{\mathbb{R}^m} d\alpha = 0 .
+\]
+
+\emph{Step 2: in coordinates.} Write $\alpha$ as in Lemma~\ref{lem:d-codim-one}, with $f_j \in C^\infty_0(\mathbb{R}^m)$; then
+\[
+d\alpha = \Big( \sum_{j=1}^m \frac{\partial f_j}{\partial x^j} \Big)\, dx^1 \wedge \cdots \wedge dx^m ,
+\]
+and it suffices to show, for every $j$,
+\[
+\int_{\mathbb{R}^m} \frac{\partial f_j}{\partial x^j}\, dx^1 \wedge \cdots \wedge dx^m = 0 .
+\]
+
+\emph{Step 3: Fubini.} By Definition~\ref{def:integral-open} (the identity chart is positive) the left side is the ordinary integral $\int_{\mathbb{R}^m} \frac{\partial f_j}{\partial x^j}\, dx^1 \cdots dx^m$, with no wedges. Do the $x^j$-integration first (Fubini):
+\[
+\int_{\mathbb{R}^m} \frac{\partial f_j}{\partial x^j}\, dx^1 \cdots dx^m = \int_{\mathbb{R}^{m-1}} \Big( \int_\mathbb{R} \frac{\partial f_j}{\partial x^j}\, dx^j \Big)\, dx^1 \cdots \widehat{dx^j} \cdots dx^m = 0 ,
+\]
+since for fixed values of the other coordinates, $x^j \mapsto f_j(x)$ is in $C^\infty_0(\mathbb{R})$, and the inner integral is $0$ by Lemma~\ref{lem:integral-derivative-zero}. Summing over $j$, $\int_{\mathbb{R}^m} d\alpha = 0$.
+\end{proof}
+
+In Stokes' theorem the integral will be over a region with boundary, not over all of $\mathbb{R}^m$, and the same computation leaves a boundary term.
+
+\begin{corbox}[Integration on Top-Degree Cohomology]\thmlabel{cor:integral-on-cohomology}
+Let $M$ be compact and oriented, of dimension $m$. Then
+\[
+\int_M : H^m(M) \longrightarrow \mathbb{R}, \qquad [\omega] \longmapsto \int_M \omega ,
+\]
+is well defined and linear.
+\srcline{Lecture 37}
+\leeref{Corollary 16.13}
+\end{corbox}
+
+\begin{proof}
+\textit{(Lecture 37.)} Every form on the compact manifold $M$ has compact support, and every $m$-form is closed (Lemma~\ref{lem:top-forms-closed}), so $H^m(M) = \Omega^m(M)/B^m(M)$. If $[\omega] = [\omega']$, the two forms are \emph{cohomologous}: there is $\eta \in \Omega^{m-1}(M)$ with $\omega - \omega' = d\eta$, and by Proposition~\ref{prop:integral-exact-zero}, $\int_M \omega - \int_M \omega' = \int_M d\eta = 0$. So the integral depends only on the class, not on the representative. It is linear because $\int_M$ is linear on forms (proof of Proposition~\ref{prop:integral-exact-zero}).
+\end{proof}
+
+\textit{The theorem on top-degree cohomology.} If $M$ is compact, oriented and connected, this map is an isomorphism, so $b_m(M) = 1$ (Theorem~\ref{thm:top-cohomology}, stated in Lecture~33). That $b_m(M) = b_0(M)$ is no coincidence: it is an instance of Poincaré duality. The proof shows that the map is onto and injective; surjectivity is easy.
+
+\begin{propbox}[The Integral on Top-Degree Cohomology Is Onto]\thmlabel{prop:top-integral-onto}
+Let $M \neq \varnothing$ be compact and oriented, of dimension $m \ge 1$. Then there is $\omega \in \Omega^m(M)$ with $\int_M \omega > 0$, and $\int_M : H^m(M) \to \mathbb{R}$ is onto.
+\srcline{Lecture 37}
+\leeref{Proposition 16.6(c); Theorem 17.31}
+\end{propbox}
+
+\begin{proof}
+\textit{(Lecture 37; details filled in.)} Take a positive chart $(U, \varphi = (x^1, \ldots, x^m))$ and a bump function: $\chi \in C^\infty(M)$ with $\chi \ge 0$, $\operatorname{supp}\chi \subseteq U$, and $\chi$ not identically zero (Corollary~\ref{prop:bump-existence}). Let $\omega = \chi\, dx^1 \wedge \cdots \wedge dx^m$, extended by zero outside $U$; it is smooth because $\operatorname{supp}\chi$ is closed in $M$ and contained in $U$. Computing with the single chart $\varphi$,
+\[
+\int_M \omega = \int_{\varphi(U)} (\chi \circ \varphi^{-1})\; dx^1 \cdots dx^m > 0 ,
+\]
+the integral of a continuous function that is $\ge 0$ and positive somewhere. So the linear map of Corollary~\ref{cor:integral-on-cohomology} is not zero, and a nonzero linear map to the one-dimensional space $\mathbb{R}$ is onto: $\int_M \big[\tfrac{c}{\int_M \omega}\,\omega\big] = c$.
+\end{proof}
+
+Such \emph{bump forms} will be used again: in the sketch of Theorem~\ref{thm:degree-regular-value} below.
+
+\textbf{Transcription note (Lecture 37).} The handwritten notes write the positive chart as ``$\varphi : U \to M$''; the chart goes from $U \subseteq M$ to $\varphi(U) \subseteq \mathbb{R}^m$ (its inverse is the parametrization). They also take $\eta \in \Omega^{m-1}_0(M)$ in the proof of Corollary~\ref{cor:integral-on-cohomology}; on a compact $M$ every form has compact support, so $\Omega^{m-1}_0(M) = \Omega^{m-1}(M)$.
+
+\emph{Injectivity} is the hard part, postponed to the next lecture; the proof is delicate. It is an existence statement: if $\int_M \omega = 0$, there is $\eta \in \Omega^{m-1}(M)$ with $\omega = d\eta$. One has to solve $d\eta = \omega$ for the unknown $\eta$, with the sole assumption that the integral is zero.
+
+% ============================================================================
+% Lecture 37 (Fri Dec 4, 2026): the degree of a map
+% ============================================================================
+
+\section{The Degree of a Map}\label{sec:degree}
+
+\roadmark{Stage: forms}{A smooth map between compact connected oriented manifolds of the same dimension multiplies integrals of top-degree forms by one number, its degree. For circle maps it is the winding number; at a regular value it is a signed count of preimages, hence an integer.}
+
+\textit{(Lecture 37.)} Granted the theorem on top-degree cohomology (Theorem~\ref{thm:top-cohomology}), the degree of a map can be defined.
+
+\begin{defbox}[Degree of a Map]\deflabel{def:degree}
+Let $M$ and $N$ be compact, connected, oriented manifolds of the same dimension $m$ (possibly $M = N$), and $F : M \to N$ any smooth map. The \textbf{degree} $\deg(F)$ is the number such that the diagram below commutes: $\int_M F^*[\omega] = \deg(F) \int_N [\omega]$ for every $[\omega] \in H^m(N)$. In other words, for every $\omega \in \Omega^m(N)$,
+\[
+\int_M F^*\omega = \deg(F) \int_N \omega .
+\]
+\srcline{Lecture 37}
+\leeref{Theorem 17.35(a)}
+\end{defbox}
+
+%% >>> ADDED: diagram (after the board)
+\begin{center}
+\begin{tikzcd}[column sep=huge, row sep=large]
+H^m(N) \arrow[r, "F^*"] \arrow[d, "\int_N"', "\cong"] & H^m(M) \arrow[d, "\int_M", "\cong"'] \\
+\mathbb{R} \arrow[r, "\times \deg(F)"'] & \mathbb{R}
+\end{tikzcd}
+\end{center}
+\textit{(Diagram after the board.)} Definition~\ref{def:degree}: the vertical arrows are isomorphisms (Theorem~\ref{thm:top-cohomology}), so there is exactly one linear map $\mathbb{R} \to \mathbb{R}$ at the bottom making the square commute; it is a $1 \times 1$ matrix, multiplication by a number, and that number is the degree.
+%% <<< END ADDED
+
+\begin{proof}[Well-definedness]
+\textit{(Filled in.)} $F^* : H^m(N) \to H^m(M)$ pulls back classes by pulling back forms, $F^*[\omega] = [F^*\omega]$ (Proposition~\ref{prop:cohomology-maps}). By Theorem~\ref{thm:top-cohomology}, $\int_N : H^m(N) \to \mathbb{R}$ is an isomorphism, so $\int_M \circ F^* \circ \big(\int_N\big)^{-1} : \mathbb{R} \to \mathbb{R}$ is linear, hence multiplication by a number $d$. For $\omega \in \Omega^m(N)$, applying it to $\int_N \omega$ gives $\int_M F^*\omega = d \int_N \omega$. The number is unique: by Proposition~\ref{prop:top-integral-onto} there is $\omega$ with $\int_N \omega = 1$, and then $d = \int_M F^*\omega$.
+\end{proof}
+
+So, in practice: pull back any top-degree form and integrate over $M$, or integrate over $N$ and multiply by $\deg(F)$; it is the same number, for every $\omega$. The definition uses the injectivity of $\int_N$, which is the part of Theorem~\ref{thm:top-cohomology} still to be proved. For $N = S^1$ that part is already known: by Lemma~\ref{lem:integral-circle} below, $\int_{S^1}$ on $H^1(S^1)$ is the isomorphism $\mathcal{S}$ of Proposition~\ref{prop:h1-circle}.
+
+\emph{Maps of the circle} (Lecture 37). Let $M = N = S^1$, with the orientation for which $d\theta$ is an orientation form. The example can be done with much less machinery, but it shows the definition at work. A smooth map $S^1 \to S^1$ can be lifted to $\mathbb{R}$:
+
+\begin{propbox}[Lifts of Circle Maps]\thmlabel{prop:circle-lift}
+For every smooth $F : S^1 \to S^1$ there is a smooth $\tilde F : \mathbb{R} \to \mathbb{R}$ with
+\[
+F(e^{it}) = e^{i\tilde F(t)} \qquad \text{for all } t \in \mathbb{R} ,
+\]
+that is, the diagram below commutes. $\tilde F$ is called a \textbf{lift} of $F$.
+\srcline{Lecture 37 · stated, not proved}
+\leeref{Proposition A.78; Proposition 4.33(a)}
+\end{propbox}
+
+\begin{proof}[Proof (not given in this course)]
+The map $\theta \mapsto e^{i\theta}$, $\mathbb{R} \to S^1$, is a covering map and $\mathbb{R}$ is simply connected, so the continuous map $t \mapsto F(e^{it})$ has a continuous lift through it (Lee, Proposition~A.78). The lift is smooth because the covering map is a local diffeomorphism: near each $t$, $\tilde F$ is a smooth local inverse of $\theta \mapsto e^{i\theta}$ composed with $t \mapsto F(e^{it})$.
+\end{proof}
+
+%% >>> ADDED: diagram (after the board)
+\begin{center}
+\begin{tikzcd}[column sep=huge, row sep=large]
+\mathbb{R} \arrow[r, "\tilde F"] \arrow[d, "t \mapsto e^{it}"'] & \mathbb{R} \arrow[d, "\theta \mapsto e^{i\theta}"] \\
+S^1 \arrow[r, "F"'] & S^1
+\end{tikzcd}
+\end{center}
+\textit{(Diagram after the board.)} The lift $\tilde F$ of $F$: going down and then right gives $F(e^{it})$, going right and then down gives $e^{i\tilde F(t)}$.
+%% <<< END ADDED
+
+\begin{lembox}[Integrating over the Circle]\thmlabel{lem:integral-circle}
+With the orientation of $S^1$ for which $d\theta$ is an orientation form,
+\[
+\int_{S^1} f\, d\theta = \int_0^{2\pi} f(e^{it})\, dt \qquad \text{for every } f \in C^\infty(S^1) .
+\]
+In particular $\int_{S^1} d\theta = 2\pi$, and $\int_{S^1} \alpha = \mathcal{S}(\alpha)$ for every $\alpha \in \Omega^1(S^1)$, with $\mathcal{S}$ as in Proposition~\ref{prop:h1-circle}.
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+The angle charts $\varphi_a$, $\varphi_b$ of Example~\ref{ex:circle-angle} have inverses $p|_{(0, 2\pi)}$ and $p|_{(\pi, 3\pi)}$, so their coordinate vector at $p(t)$ is $dp_t(\partial_t) = \partial_\theta|_{p(t)}$, and $d\theta(\partial_\theta) = 1 > 0$ (Lemma~\ref{lem:circle-functions}(2)): they are positive charts (Lemma~\ref{lem:positive-bases}(3)). Let $\chi_a, \chi_b$ be a partition of unity subordinate to $\{U_a, U_b\}$. Since $p^*(d\theta) = dt$, Definition~\ref{def:integral-manifold} gives
+\[
+\int_{S^1} f\, d\theta = \int_0^{2\pi} (\chi_a f)(p(t))\, dt + \int_\pi^{3\pi} (\chi_b f)(p(t))\, dt .
+\]
+The integrands are $2\pi$-periodic, and the integral of a periodic function over any interval of one period is the same, so the second integral may be taken over $[0, 2\pi]$ as well; the sum is $\int_0^{2\pi} \big((\chi_a + \chi_b) f\big)(p(t))\, dt = \int_0^{2\pi} f(p(t))\, dt$. For $\alpha = f\, d\theta$ this is $\mathcal{S}(\alpha)$, by the definition of $\mathcal{S}$.
+\end{proof}
+
+\begin{propbox}[The Degree of a Circle Map]\thmlabel{prop:degree-circle}
+Let $F : S^1 \to S^1$ be smooth with lift $\tilde F$.
+\begin{enumerate}[nosep]
+\item $\tilde F(t + 2\pi) - \tilde F(t) = 2\pi k$ for an integer $k$ independent of $t$.
+\item $\deg F = k$.
+\end{enumerate}
+\srcline{Lecture 37 · filled in}
+\leeref{Ch.~17, \emph{Degree Theory}}
+\end{propbox}
+
+\begin{proof}
+\textit{(Lecture 37, with a few steps skipped there; filled in.)} (1) $\tilde F(t + 2\pi)$ and $\tilde F(t)$ are angles of the same point $F(e^{it}) = F(e^{i(t + 2\pi)})$, so $\tilde F(t + 2\pi) - \tilde F(t) = 2\pi k(t)$ with $k(t) \in \mathbb{Z}$. The left-hand side is a continuous function of $t$, so $k$ is a continuous integer-valued function on the connected space $\mathbb{R}$, hence constant.
+
+(2) Define $h(t) = \tilde F(t) - tk$. It is $2\pi$-periodic: $h(t + 2\pi) = \tilde F(t) + 2\pi k - tk - 2\pi k = h(t)$; and $\tilde F(t) = h(t) + tk$ for all $t$. Compute the degree from the definition, with $\omega = d\theta$. Writing $\theta = \tilde F(t)$, the pullback is
+\[
+F^*(d\theta) = \big( h'(t) + k \big)\, dt .
+\]
+\textit{(Filled in: precisely, $p^*F^*(d\theta) = (F \circ p)^* d\theta = (p \circ \tilde F)^* d\theta = \tilde F^*(dt) = \tilde F'(t)\, dt$ by Lemma~\ref{lem:pullback-forms-functorial} and $p^*(d\theta) = dt$; so $F^*(d\theta) = g\, d\theta$ with $g(e^{it}) = \tilde F'(t) = h'(t) + k$, by Lemma~\ref{lem:circle-functions}(3).)} By Lemma~\ref{lem:integral-circle},
+\[
+\int_{S^1} F^*(d\theta) = \int_0^{2\pi} h'(t)\, dt + 2\pi k = 2\pi k ,
+\]
+because $\int_0^{2\pi} h' = h(2\pi) - h(0) = 0$ by the periodicity of $h$. Since $\int_{S^1} d\theta = 2\pi$, Definition~\ref{def:degree} gives $2\pi k = \deg F \cdot 2\pi$, so $\deg F = k$.
+\end{proof}
+
+\begin{defbox}[Winding Number]\deflabel{def:winding-number}
+The degree of a smooth map $F : S^1 \to S^1$, the integer $k$ of Proposition~\ref{prop:degree-circle}, is called its \textbf{winding number}.
+\srcline{Lecture 37}
+\end{defbox}
+
+\begin{exbox}[Circle Maps of Every Degree]\exlabel{ex:degree-circle}
+For every $k \in \mathbb{Z}$, the map $F_k : S^1 \to S^1$, $F_k(e^{it}) = e^{ikt}$, has $\deg F_k = k$. So every integer is the winding number of some map of the circle.
+\srcline{Lecture 37}
+\end{exbox}
+
+\begin{proof}[Computation]
+$F_k$ is well defined, since $e^{it}$ determines $e^{ikt}$ for an integer $k$; it is $z \mapsto z^k$ for $k \ge 0$ and $z \mapsto \bar z^{\,|k|}$ for $k < 0$, the restriction of a polynomial map in $(x, y)$, hence smooth. $\tilde F_k(t) = kt$ is a lift, and $\tilde F_k(t + 2\pi) - \tilde F_k(t) = 2\pi k$; Proposition~\ref{prop:degree-circle} gives $\deg F_k = k$.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, xscale=0.33, yscale=0.16]
+\draw[->, gray!70] (0,0) -- (13.4,0) node[right, font=\scriptsize] {$t$};
+\draw[->, gray!70] (0,-1) -- (0,27) node[above, font=\scriptsize] {$\tilde F(t)$};
+\foreach \k/\lab in {6.2832/2\pi, 12.5664/4\pi} { \draw[gray!60] (\k,-0.4) -- (\k,0.4); \node[font=\scriptsize, below] at (\k,-0.4) {$\lab$}; }
+\draw[dashed, gray!60, domain=0:12.5664] plot (\x, {2*\x});
+\draw[thick, blue!70!black, domain=0:12.5664, samples=150, smooth] plot (\x, {2*\x + 1.6*sin(3*\x r) + 1.0*cos(\x r) - 1.0});
+\node[font=\scriptsize, gray!60!black, anchor=west] at (9.6,16.5) {$2t$};
+\node[font=\scriptsize, blue!70!black, anchor=west] at (1.2,22) {$\tilde F(t) = 2t + h(t)$};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from lecture; figure added.)} A lift with $k = 2$, $\tilde F(t) = 2t + h(t)$ with $h$ periodic (blue), oscillating about the line $2t$ (dashed): over each period $\tilde F$ gains $2\pi k = 4\pi$, so $F(e^{it})$ goes around the circle twice while $e^{it}$ goes around once, and $\deg F = 2$.
+%% <<< END ADDED
+
+The degree is remarkable because it can be computed in a second way, by counting. The count uses regular values (Definition~\ref{def:manifold-regular}).
+
+\begin{lembox}[The Preimage of a Regular Value in Equal Dimensions]\thmlabel{lem:regular-value-finite}
+Let $F : M \to N$ be smooth, $M$ compact, $\dim M = \dim N = m$, and $q \in N$ a regular value of $F$.
+\begin{enumerate}[nosep]
+\item $F^{-1}(q)$ is a finite set.
+\item At every $p \in F^{-1}(q)$, $dF_p$ is an isomorphism. If $M$ and $N$ are oriented, $F$ is orientation preserving or orientation reversing at $p$.
+\end{enumerate}
+\srcline{Lecture 37 · question in class · filled in}
+\leeref{Theorem 17.35 (proof)}
+\end{lembox}
+
+\begin{proof}
+\textit{(A question in class, answered in Lecture 37; details filled in.)} (1) By Corollary~\ref{cor:manifold-level-sets}, $F^{-1}(q)$ is a topological manifold of dimension $m - m = 0$ (or empty), so each of its points has a neighbourhood in $F^{-1}(q)$ that is a single point: $F^{-1}(q)$ is discrete. It is closed in $M$, as the preimage of a point under a continuous map, hence compact. The one-point sets form an open cover of $F^{-1}(q)$ with no proper subcover, so by compactness there are finitely many points.
+
+(2) $dF_p : T_pM \to T_qN$ is onto, since $q$ is a regular value, between spaces of the same dimension $m$, hence an isomorphism. In positive charts at $p$ and $q$, $\det \hat F'(\varphi(p)) \neq 0$ (Theorem~\ref{lem:differential-matrix}), so it is positive or negative, and Lemma~\ref{lem:op-in-charts} applies.
+\end{proof}
+
+\begin{thmbox}[The Degree at a Regular Value]\thmlabel{thm:degree-regular-value}
+Let $F : M \to N$ be as in Definition~\ref{def:degree}, and let $q \in N$ be a regular value of $F$, with $F^{-1}(q) = \{p_1, \ldots, p_K\}$ (Lemma~\ref{lem:regular-value-finite}). For $j = 1, \ldots, K$ let
+\[
+(-1)^{p_j} = \begin{cases} \phantom{-}1 & \text{if } F \text{ is orientation preserving at } p_j, \\ -1 & \text{if } F \text{ is orientation reversing at } p_j \end{cases}
+\]
+(Definition~\ref{def:op-at-point}). Then
+\[
+\deg F = \sum_{j=1}^K (-1)^{p_j} .
+\]
+In particular $\deg F \in \mathbb{Z}$; if $F^{-1}(q) = \varnothing$, then $\deg F = 0$.
+\srcline{Lecture 37}
+\leeref{Theorem 17.35(b)}
+\end{thmbox}
+
+\begin{proof}[Proof (sketch)]
+\textit{(Lecture 37 sketched the proof; a detailed proof is announced for the next lecture.)} \emph{A stack of pancakes.} A little point-set topology gives neighbourhoods $U_j$ of the $p_j$ and $V$ of $q$ such that $F$ maps each $U_j$ diffeomorphically onto $V$, $F|_{U_j} : U_j \cong V$ ($F$ is a local diffeomorphism near each $p_j$, by Lemma~\ref{lem:regular-value-finite}(2) and the inverse function theorem in charts, Theorem~\ref{thm:inverse-function}), and, the part that takes care, the preimage of $V$ is the union of the pancakes, $F^{-1}(V) = \bigcup_{j=1}^K U_j$. Compute the degree from $\int_M F^*\omega = \deg F \int_N \omega$ with a well-chosen $\omega$: a bump form supported in $V$, as in Proposition~\ref{prop:top-integral-onto}, normalized so that $\int_N \omega = 1$. Its pullback is a bump form on each $U_j$ and zero elsewhere, so $\int_M F^*\omega$ is the sum of the integrals over the $U_j$, and each of those is $+1$ or $-1$ by Corollary~\ref{cor:integral-diffeo-sign}, applied to the diffeomorphism $F|_{U_j} : U_j \to V$: plus if $F$ is orientation preserving on $U_j$, minus if it is reversing (taking the $U_j$ connected, Lemma~\ref{lem:op-open} gives one sign on each). If $F^{-1}(q) = \varnothing$ (a question in class), $F(M)$ is compact and misses $q$, so $V$ can be taken disjoint from $F(M)$; then $F^*\omega = 0$ and $\deg F = 0$.
+\end{proof}
+
+%% >>> ADDED: figure (after the board's cartoon)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\foreach \y/\lab/\pt in {3.1/U_K/p_K, 2.05/U_j/p_j, 1.0/U_1/p_1} {
+  \draw[blue!70!black, thick] (0,\y) ellipse (1.25 and 0.38);
+  \draw[orange!85!black, thick, domain=-0.75:0.75, samples=40, smooth] plot (\x, {\y + 0.42*(1-(\x/0.75)^2)^3 - 0.12});
+  \fill (0.15,\y-0.13) circle (1.2pt);
+  \node[font=\scriptsize, anchor=west] at (0.2,\y-0.2) {$\pt$};
+  \node[font=\scriptsize, blue!70!black, anchor=west] at (1.3,\y) {$\lab$};
+}
+\node[font=\scriptsize] at (0,2.6) {$\vdots$};
+\node[font=\scriptsize] at (0,1.55) {$\vdots$};
+\draw[->, thick] (0,0.55) -- node[right, font=\scriptsize] {$F$} (0,-0.25);
+\draw[blue!70!black, thick] (0,-0.75) ellipse (1.25 and 0.38);
+\draw[orange!85!black, thick, domain=-0.75:0.75, samples=40, smooth] plot (\x, {-0.75 + 0.42*(1-(\x/0.75)^2)^3 - 0.12});
+\fill (0.15,-0.88) circle (1.2pt); \node[font=\scriptsize, anchor=west] at (0.2,-0.95) {$q$};
+\node[font=\scriptsize, blue!70!black, anchor=west] at (1.3,-0.75) {$V \subseteq N$};
+\node[font=\scriptsize, orange!85!black] at (-1.6,-0.5) {$\omega$};
+\node[font=\scriptsize, align=left, anchor=west] at (3.3,1.2) {$F|_{U_j} : U_j \xrightarrow{\ \cong\ } V$, \quad $F^{-1}(V) = \bigsqcup_{j=1}^K U_j$\\[2pt] $\int_M F^*\omega = \sum_j \int_{U_j} F^*\omega = \sum_j (-1)^{p_j}$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board's cartoon.)} The stack of pancakes in the sketch of Theorem~\ref{thm:degree-regular-value}: a bump form $\omega$ (orange) with integral $1$ near the regular value $q$ pulls back to a bump form on each pancake $U_j$, with integral $+1$ or $-1$.
+%% <<< END ADDED
+
+By Sard's theorem (Theorem~\ref{thm:sard}) regular values exist, so the formula always applies. The degree is defined globally, by integrals over the whole manifold, and the theorem computes it locally. Something global remains: finding the preimage points, that is, solving $F(p) = q$; once the $p_j$ are known, the signs $(-1)^{p_j}$ are signs of Jacobian determinants (Lemma~\ref{lem:op-in-charts}). In particular the degree is an integer, which was not visible from the definition. Consequences include the fundamental theorem of algebra and the Gauss--Bonnet theorem.
+
+\textbf{Transcription note (Lecture 37).} The handwritten statement reads ``$\forall\, i = 1, \ldots, k$ let $(-1)^{p_j} = \ldots$''; the index is $j$ throughout, and the number of points is written $K$ here (see the remark \emph{Notation of Lecture 37}).
+
 \appendix
 \chapter{Concordance with Lee}\label{app:lee}
 
@@ -39843,6 +40329,9 @@ Linear algebra & The toolkit of \ref{sec:vector-spaces}, including the pairing t
 \ref{sec:orientability}\ Orientability & Chapter 15, \emph{Orientations of Manifolds} (consistently oriented atlases, Proposition 15.6); Chapter 16, \emph{Integration of Differential Forms} (Proposition 16.1) \\
 \ref{sec:integration-forms}\ Integration of forms on oriented manifolds & Chapter 16, \emph{Integration of Differential Forms} and \emph{Integration on Manifolds} ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 \\
 \ref{sec:orientation-forms}\ Orientation forms & Chapter 15, \emph{Orientations of Vector Spaces} (Proposition 15.3) and \emph{Orientations of Manifolds} (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) \\
+\ref{sec:op-maps}\ Orientation-preserving maps & Chapter 15, \emph{Orientations of Manifolds} (Exercise 15.13); Chapter 16, Proposition 16.6(d) \\
+\ref{sec:integration-cohomology}\ Integration on top-degree cohomology & Chapter 16, Theorem 16.11 and Corollary 16.13; Proposition 16.6(c); Chapter 17, Theorem 17.31 \\
+\ref{sec:degree}\ The degree of a map & Chapter 17, \emph{Degree Theory} (Theorem 17.35); Appendix A, Proposition A.78 (lifting) \\
 \bottomrule
 \end{longtable}
 
@@ -39919,6 +40408,7 @@ Lemma 4.21 & Lem.~\ref{lem:dirichlet} \\
 Proposition 4.22 & Thm.~\ref{thm:proper-embedding}, Cor.~\ref{cor:compact-embedding} \\
 Proposition 4.28 & Cor.~\ref{cor:submersion-open-map} \\
 Problem 4-5 & Prop.~\ref{prop:cp1-sphere}, Ex.~\ref{ex:hopf-submersion}, Ex.~\ref{ex:hopf-fibration} \\
+Proposition 4.33 & Prop.~\ref{prop:circle-lift} \\
 Proposition 5.2 & Thm.~\ref{thm:embedding-image}, Thm.~\ref{thm:submanifold-iff-embedding} \\
 Proposition 5.5 & Prop.~\ref{prop:proper-iff-closed} \\
 Theorem 5.8 & Def.~\ref{def:submanifold}, Def.~\ref{def:adapted-chart}, Prop.~\ref{prop:submanifold-structure}, Thm.~\ref{thm:submanifold-iff-embedding} \\
@@ -40041,9 +40531,10 @@ Proposition 14.33 & Thm.~\ref{thm:lie-derivative-form-properties} \\
 Theorem 14.35 & Thm.~\ref{thm:cartan} \\
 Corollary 14.36 & Thm.~\ref{thm:lie-derivative-form-properties}, Cor.~\ref{cor:lie-linear-in-X} \\
 Proposition 15.3 & Prop.~\ref{prop:two-classes-bases}, Def.~\ref{def:orientation-vector-space} \\
-Proposition 15.5 & Lem.~\ref{lem:orientation-form-exists}, Prop.~\ref{prop:orientation-from-form}, Cor.~\ref{cor:orientable-iff-form} \\
+Proposition 15.5 & Lem.~\ref{lem:orientation-form-exists}, Prop.~\ref{prop:orientation-from-form}, Cor.~\ref{cor:orientable-iff-form}, Lem.~\ref{lem:positive-bases} \\
 Proposition 15.6 & Def.~\ref{def:orientation}, Lem.~\ref{lem:oriented-atlas-extends}, Lem.~\ref{lem:orientation-form-exists} \\
 Proposition 15.9 & Prop.~\ref{prop:two-orientations} \\
+Exercise 15.13 & Lem.~\ref{lem:op-in-charts} \\
 Exercise 15.14 & Lem.~\ref{lem:op-compose} \\
 Proposition 15.19 & Ex.~\ref{ex:lie-group-orientable} \\
 Proposition 15.21 & Ex.~\ref{ex:level-set-orientable} \\
@@ -40051,6 +40542,9 @@ Proposition 15.23 & Ex.~\ref{ex:level-set-orientable} \\
 Proposition 16.1 & Prop.~\ref{prop:integral-invariance} \\
 Proposition 16.3 & Thm.~\ref{thm:op-invariance} \\
 Proposition 16.5 & Prop.~\ref{prop:integral-well-defined} \\
+Proposition 16.6 & Prop.~\ref{prop:top-integral-onto}, Cor.~\ref{cor:integral-diffeo-sign} \\
+Theorem 16.11 & Lem.~\ref{lem:d-codim-one}, Prop.~\ref{prop:integral-exact-zero} \\
+Corollary 16.13 & Prop.~\ref{prop:integral-exact-zero}, Cor.~\ref{cor:integral-on-cohomology} \\
 Theorem 16.34 & Thm.~\ref{thm:stokes-calc3} \\
 Example 17.1 & Ex.~\ref{ex:angle-form-cohomology} \\
 Proposition 17.2 & Prop.~\ref{prop:cohomology-maps} \\
@@ -40064,7 +40558,8 @@ Theorem 17.13 & Cor.~\ref{cor:contractible-cohomology} \\
 Theorem 17.14 & Cor.~\ref{cor:poincare-lemma-ball} \\
 Theorem 17.21 & Prop.~\ref{prop:h1-circle} \\
 Theorem 17.26 & Thm.~\ref{thm:inv-dim} \\
-Theorem 17.31 & Thm.~\ref{thm:top-cohomology} \\
+Theorem 17.31 & Thm.~\ref{thm:top-cohomology}, Prop.~\ref{prop:top-integral-onto} \\
+Theorem 17.35 & Def.~\ref{def:degree}, Lem.~\ref{lem:regular-value-finite}, Thm.~\ref{thm:degree-regular-value} \\
 Example 19.1 & Ex.~\ref{ex:no-integral-surface} \\
 Proposition 19.3 & Cor.~\ref{cor:integral-submanifold-necessary} \\
 Theorem 20.1 & Prop.~\ref{prop:one-parameter-subgroup}, Prop.~\ref{prop:one-parameter-converse} \\
@@ -40103,6 +40598,7 @@ Proposition A.50 & Prop.~\ref{fact:compact} \\
 Lemma A.52 & Prop.~\ref{fact:compact} \\
 Theorem A.57 & Prop.~\ref{prop:proper-closed} \\
 Proposition A.60 & Lem.~\ref{lem:compact-exhaustion} \\
+Proposition A.78 & Prop.~\ref{prop:circle-lift} \\
 Corollary B.21 & Prop.~\ref{fact:linalg} \\
 Proposition B.24 & Prop.~\ref{fact:linalg} \\
 Theorem C.15 & Lem.~\ref{lem:hadamard}, Lem.~\ref{lem:taylor-hadamard} \\

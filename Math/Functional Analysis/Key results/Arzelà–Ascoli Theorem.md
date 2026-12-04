@@ -15,6 +15,7 @@ tags: [functional-analysis, hub]
 
 ## Used in (Functional Analysis)
 - [[§51 Compact Operators#^ex-51-4|Example §51.4: An Integral Operator with Continuous Kernel is Compact]]
+- [[§52 Schauder's Theorem#^thm-52-1|Theorem §52.1: Arzelà–Ascoli Theorem on a Compact Metric Space]]
 
 ## Connections
 - **What it says.** A sequence of continuous functions on a compact set $\Omega \subset \mathbb{R}^n$ that is uniformly bounded and equicontinuous ([[§51 Compact Operators#^def-51-4|Def. §51.4]]) has a subsequence that converges uniformly. In other words: such a set of functions is precompact in $C(\Omega)$ ([[§51 Compact Operators#^def-51-1|Def. §51.1]]).

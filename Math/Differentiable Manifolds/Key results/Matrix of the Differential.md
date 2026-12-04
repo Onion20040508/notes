@@ -53,10 +53,13 @@ tags: [differentiable-manifolds, hub]
 - [[§72 Lie Derivatives#^ex-72-3|Example §72.3: A Lie Derivative Computed from the Definition]]
 - [[§72 Lie Derivatives#^lem-72-4|Lemma §72.4: The Lie Derivative Exists and Is Smooth]]
 - [[§72 Lie Derivatives#^prop-72-14|Proposition §72.14: The Lie Derivative along a Linear Field]]
-- [[§80 Differential Forms on Manifolds#^prop-80-5|Proposition §80.5: Properties of the Pullback of Forms]]
-- [[§80 Differential Forms on Manifolds#^prop-80-8|Proposition §80.8: The Area Form in a Parametrization]]
+- [[§80 Differential Forms on Manifolds#^prop-80-6|Proposition §80.6: Properties of the Pullback of Forms]]
+- [[§80 Differential Forms on Manifolds#^prop-80-9|Proposition §80.9: The Area Form in a Parametrization]]
 - [[§81 The Exterior Derivative#^lem-81-8|Lemma §81.8: The Differential of the Projection in Standard Coordinates]]
 - [[§81 The Exterior Derivative#^prop-81-10|Proposition §81.10: Every One-Form Is a Pullback of the Tautological One-Form]]
+- [[§91 Orientation-Preserving Maps#^lem-91-3|Lemma §91.3: Orientation Preserving in Positive Charts]]
+- [[§91 Orientation-Preserving Maps#^cor-91-5|Corollary §91.5: Integrals under Orientation-Preserving or Reversing Diffeomorphisms]]
+- [[§93 The Degree of a Map#^lem-93-4|Lemma §93.4: The Preimage of a Regular Value in Equal Dimensions]]
 
 ## Connections
 - **Used for.** Every local computation with differentials: the chain rule and change of coordinates in matrices ([[§30 The Differential in Coordinates#^cor-30-3|§30.3]], [[§30 The Differential in Coordinates#^cor-30-4|§30.4]]), agreement with the Jacobian on ℝⁿ ([[§30 The Differential in Coordinates#^prop-30-5|§30.5]]), regular values inside one chart ([[§30 The Differential in Coordinates#^prop-30-9|§30.9]]), the [[Local Diffeomorphism Criterion]], the [[Submersion Normal Form]] and the transition maps of TM ([[Tangent Bundle Is a Smooth Manifold]]).

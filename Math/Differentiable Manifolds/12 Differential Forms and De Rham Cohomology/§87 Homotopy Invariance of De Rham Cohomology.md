@@ -29,7 +29,7 @@ tags: [differentiable-manifolds, math591]
 > [!proof]+ Proof
 > *(Lecture 35, in three steps; the analysis of the curves and of the integral is filled in.)* *$i_t^{\ast}\omega$ is closed.* By naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), $d(i_t^{\ast}\omega) = i_t^{\ast}(d\omega) = i_t^{\ast}0 = 0$. So $[i_t^{\ast}\omega] \in H^k(M)$ is defined (Definition [[§82 De Rham Cohomology#^def-82-3|§82.3]]). If $k = 0$, then $\iota_\mathbf{X}\omega = 0$ (Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]]), so $\eta = 0$ and the claim is $i_{t_1}^{\ast}\omega = i_{t_0}^{\ast}\omega$; the proof below covers this case too, with $\eta = 0$ throughout. Write $\omega_t = i_t^{\ast}\omega$.
 >
-> *The curves.* For each $p \in M$, $t \mapsto (\omega_t)_p$ is a curve in the vector space $\Lambda^k T_p^{\ast}M$, which does not depend on $t$. It is smooth, and smooth in $p$ as well: let $(U, (x^i))$ be a chart of $M$; then $(U \times (a, b), (x^i, t))$ is a chart of $M \times (a, b)$, and there $\omega = \sum_A f_A(x, t)\, dx^A + \sum_B g_B(x, t)\, dt \wedge dx^B$ with smooth coefficients. Since $t \circ i_s$ is constant, $i_s^{\ast}dt = 0$, and $i_s^{\ast}dx^a = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](3)), so
+> *The curves.* For each $p \in M$, $t \mapsto (\omega_t)_p$ is a curve in the vector space $\Lambda^k T_p^{\ast}M$, which does not depend on $t$. It is smooth, and smooth in $p$ as well: let $(U, (x^i))$ be a chart of $M$; then $(U \times (a, b), (x^i, t))$ is a chart of $M \times (a, b)$, and there $\omega = \sum_A f_A(x, t)\, dx^A + \sum_B g_B(x, t)\, dt \wedge dx^B$ with smooth coefficients. Since $t \circ i_s$ is constant, $i_s^{\ast}dt = 0$, and $i_s^{\ast}dx^a = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)), so
 >
 > $$
 > \omega_s = \sum_A f_A(x, s)\, dx^A \qquad \text{on } U .
@@ -73,7 +73,7 @@ tags: [differentiable-manifolds, math591]
 
 ^pf-87-1
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§82 De Rham Cohomology#^def-82-3|Def. §82.3]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]], [[§85 Lie Derivatives of Forms#^def-85-1|Def. §85.1]], [[§67 Integral Curves#^def-67-1|Def. §67.1]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§85 Lie Derivatives of Forms#^lem-85-1|§85.1]], [[§85 Lie Derivatives of Forms#^def-85-2|Def. §85.2]], [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§82 De Rham Cohomology#^def-82-3|Def. §82.3]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]], [[§85 Lie Derivatives of Forms#^def-85-1|Def. §85.1]], [[§67 Integral Curves#^def-67-1|Def. §67.1]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§85 Lie Derivatives of Forms#^lem-85-1|§85.1]], [[§85 Lie Derivatives of Forms#^def-85-2|Def. §85.2]], [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]]
 
 ![[m591-83-1.svg]]
 

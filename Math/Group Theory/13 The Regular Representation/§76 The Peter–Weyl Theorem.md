@@ -7,7 +7,7 @@ tags: [group-theory, math493]
 ---
 ← [[§75 The Regular Representation and Its Decomposition]] · ↑ [[· 13 The Regular Representation]] · [[§77 Characters Separate Conjugacy Classes]] →
 
-*Source: Worksheet 19 (Mon Nov 30, Wed Dec 2), from a photo of the printed sheet; for WS 19.5–19.6 and the two board examples, the lecture of Wed Dec 2 (board page and transcript). The general solution of WS 19.6 is to be discussed in class on Fri Dec 4.*
+*Source: Worksheet 19 (Mon Nov 30, Wed Dec 2), from the printed sheet (first transcribed from a photo; checked against the PDF on Dec 4); for WS 19.5–19.6 and the two board examples, the lecture of Wed Dec 2 (board page and transcript). The class's solution of the last problem, WS 19.6(2), given on Fri Dec 4, is Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-1|§78.1]] in [[§78 Matrix Entries and Frobenius's Group Determinant|§78]].*
 
 Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once. To make more progress, Worksheet 19 regards $\mathbb{C}G$ as a representation of $G \times G$, not only of $G$.
 
@@ -188,7 +188,7 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 
 *Uses:* [[§76 The Peter–Weyl Theorem#^ex-76-1|Ex. §76.1]], [[§73 The Character Table of S₄#^def-73-2|Def. §73.2]]
 
-In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vector $e_e$ lists the coefficients $a_g$ of $x$. This uses that $G$ acts on itself; for another permutation representation, $\phi_V$ can have a kernel (Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]]).
+In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vector $e_e$ lists the coefficients $a_g$ of $x$. This uses that $G$ acts on itself; for another permutation representation, $\phi_V$ can have a kernel (Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]]). The class's solution (lecture 12/4) reads every entry of this matrix, not only one column: the entry in position $(g_1, g_2)$ is $a_{g_1g_2^{-1}}$ (Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-1|§78.1]]).
 
 > [!theorem] Proposition §76.5: The Peter–Weyl Map Is Injective
 > Let $G$ be a finite group and $x = \sum_g a_ge_g \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$.

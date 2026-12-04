@@ -40,7 +40,7 @@ tags: [measure-theory, hub]
 - [[§33 Sobolev Spaces and Weak Derivatives#^ex-33-3|Example §33.3: sgn x has No Weak Derivative]]
 - [[§33 Sobolev Spaces and Weak Derivatives#^rem-33-3|Remark: Hölder, not Dominated Convergence]]
 - [[§48 The Resolvent and the Spectrum#^ex-48-4|Example §48.4: Multiplication by t on L²[0,1]]]
-- [[§54 Position Eigenstates and Continuous Resolutions#^prop-54-5|Proposition §54.5: The Spectral Projections of Position]]
+- [[§57 Position Eigenstates and Continuous Resolutions#^prop-57-5|Proposition §57.5: The Spectral Projections of Position]]
 
 ## Connections
 - **Proof idea.** Fatou applied to F + f_k gives the [[§23 The Dominated Convergence Theorem#^thm-23-1|dominated]] Fatou lemma (§15.6); the [[§23 The Dominated Convergence Theorem#^thm-23-2|reverse]] one (§15.7) is proved in the notes by applying the decreasing and increasing MCT to the positive and negative parts of g_l = sup_{k≥l} f_k (Fatou applied to F − f_k gives it too). Together they give ∫f ≤ liminf ∫f_k ≤ limsup ∫f_k ≤ ∫f, and [[§10 Monotone Sequences and Cauchy Sequences#^thm-10-6|451 §10.6]] finishes. The alternative proof applies [[Fatou's Lemma]] to 2F − |f_k − f| and gets ∫|f_k − f| → 0 ([[§23 The Dominated Convergence Theorem#^rem-23-4|Rem. §15.4]]). It is the last link of MCT → Fatou → DCT.

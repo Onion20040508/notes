@@ -11,10 +11,10 @@ tags: [subject, functional-analysis]
 ---
 # Functional Analysis
 
-MATH 556, *Applied Functional Analysis* (Fall 2026, Sijue Wu); text Lax, *Functional Analysis* (Chapters 1, 3, 5, 6 and 15). Prerequisites: linear algebra, some complex analysis, advanced calculus; Lebesgue theory is not assumed. Section numbers §1–§55 are the notes' own; every box with a counterpart in Lax ends with it (*Lax: …*), and [[Functional Analysis Lax Concordance]] reads the two side by side. [[Functional Analysis Problem-Solving Techniques]] collects the recurring proof strategies; [[Functional Analysis Course Log]] records the lectures and the homework. LaTeX source (still being extended during the term): `tex/math556_notes.tex`.
+MATH 556, *Applied Functional Analysis* (Fall 2026, Sijue Wu); text Lax, *Functional Analysis* (Chapters 1, 3, 5, 6 and 15). Prerequisites: linear algebra, some complex analysis, advanced calculus; Lebesgue theory is not assumed. Section numbers §1–§58 are the notes' own; every box with a counterpart in Lax ends with it (*Lax: …*), and [[Functional Analysis Lax Concordance]] reads the two side by side. [[Functional Analysis Problem-Solving Techniques]] collects the recurring proof strategies; [[Functional Analysis Course Log]] records the lectures and the homework. LaTeX source (still being extended during the term): `tex/math556_notes.tex`.
 
 ## Roadmap
-The course moves through three stages of structure on a linear space: pure algebra, with no topology at all (Chapters 1–2); a norm, bringing distance, limits and completeness (Chapters 3–4); and an inner product, bringing angles and orthogonality (Chapter 5). Four threads run across the stages, and most theorems of the course are a step along one of them or a point where two of them meet: [[· 6 Bounded Linear Maps|Chapter 6]] begins the study of linear maps between normed spaces, and [[· 7 Inverses, Open Maps, and Baire Category|Chapter 7]] asks when $Mx = y$ can be solved stably (Banach's inverse mapping theorem, the Baire category theorem), and [[· 8 Weak Convergence|Chapter 8]] weakens convergence to recover some of the compactness lost in infinite dimensions (weak and weak-star convergence, Mazur's theorem; the theorems of Helly and Eberlein on convergent subsequences, closest points in reflexive spaces; the three modes of convergence of operators and the transpose of a bounded map), and [[· 9 Spectral Theory|Chapter 9]] begins spectral theory (Dunford's theorem on weakly analytic vector-valued functions; the resolvent and the spectrum of an operator, with its point, continuous and residual parts; the geometric series for operators, by which the resolvent set is open and the resolvent analytic; the spectrum is nonempty, closed and bounded; the spectral radius formula, and the spectrum of the left shift), and [[· 10 Compact Operators|Chapter 10]] introduces the compact operators (precompact sets, operators of finite rank and their limits, integral operators with continuous kernel, weak convergence turned into strong convergence).
+The course moves through three stages of structure on a linear space: pure algebra, with no topology at all (Chapters 1–2); a norm, bringing distance, limits and completeness (Chapters 3–4); and an inner product, bringing angles and orthogonality (Chapter 5). Four threads run across the stages, and most theorems of the course are a step along one of them or a point where two of them meet: [[· 6 Bounded Linear Maps|Chapter 6]] begins the study of linear maps between normed spaces, and [[· 7 Inverses, Open Maps, and Baire Category|Chapter 7]] asks when $Mx = y$ can be solved stably (Banach's inverse mapping theorem, the Baire category theorem), and [[· 8 Weak Convergence|Chapter 8]] weakens convergence to recover some of the compactness lost in infinite dimensions (weak and weak-star convergence, Mazur's theorem; the theorems of Helly and Eberlein on convergent subsequences, closest points in reflexive spaces; the three modes of convergence of operators and the transpose of a bounded map), and [[· 9 Spectral Theory|Chapter 9]] begins spectral theory (Dunford's theorem on weakly analytic vector-valued functions; the resolvent and the spectrum of an operator, with its point, continuous and residual parts; the geometric series for operators, by which the resolvent set is open and the resolvent analytic; the spectrum is nonempty, closed and bounded; the spectral radius formula, and the spectrum of the left shift), and [[· 10 Compact Operators|Chapter 10]] introduces the compact operators (precompact sets, operators of finite rank and their limits, integral operators with continuous kernel, weak convergence turned into strong convergence), proves Schauder's theorem (an operator is compact exactly when its transpose is), approximates compact operators into a Hilbert space by operators of finite rank, and shows that an operator and its transpose have the same spectrum.
 - **Functionals**: linear functionals are constructed by Hahn–Banach in the algebraic stage and, on a Hilbert space, are all identified by the Riesz representation theorem.
 - **Convexity**: convex sets correspond to positive homogeneous subadditive functions through the gauge; a norm is the gauge of its unit ball; in a Hilbert space a closed convex set has closest points.
 - **Completeness**: limits must be produced, not assumed — the completion, the Banach spaces $\ell^p$ and $L^p$, and the convergence of orthonormal expansions.
@@ -56,8 +56,8 @@ graph TD
   C6 --> C7
   C7 --> C8
   C8 --> C9
-  C8 --> C10
   C8 --> C11
+  C9 --> C10
   C2 -.->|on credit| C1
   C3 -.->|on credit| C2
   C4 -.->|on credit| C3
@@ -158,6 +158,9 @@ graph TD
 - [[Properties of Compact Operators]] (§51.5)
 - [[Arzelà–Ascoli Theorem]] (§51.8)
 - [[Compact Operators Turn Weak Convergence into Strong Convergence]] (§51.10)
+- [[Schauder's Theorem]] (§52.5)
+- [[Compact Operators into a Hilbert Space Are Limits of Operators of Finite Rank]] (§53.2)
+- [[An Operator and Its Transpose Have the Same Spectrum]] (§54.4)
 
 ## Summaries
 - [[Functional Analysis Lax Concordance]]: notation, where the course's route differs from Lax's, the chapter map, and every Lax result cited in these notes with its counterpart here.

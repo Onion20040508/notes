@@ -1,0 +1,20 @@
+%% Figure from MATH 556 notes, section 54 (Lecture 25). ADDED (not from lecture).
+\begin{tikzpicture}[>=stealth, scale=1.0]
+    \begin{scope}
+        \fill[blue!18] (0,0) circle (1.2);
+        \draw[very thick, green!45!black] (0,0) circle (1.2);
+        \draw[->, gray] (-1.6,0) -- (1.7,0); \draw[->, gray] (0,-1.5) -- (0,1.6);
+        \node[font=\scriptsize] at (0,1.95) {$L$};
+        \node[font=\scriptsize, blue!60!black] at (0.5,0.45) {$\sigma_p$};
+        \node[font=\scriptsize, green!45!black] at (1.45,1.05) {$\sigma_c$};
+    \end{scope}
+    \begin{scope}[shift={(4.6,0)}]
+        \fill[red!15] (0,0) circle (1.2);
+        \draw[very thick, green!45!black] (0,0) circle (1.2);
+        \draw[->, gray] (-1.6,0) -- (1.7,0); \draw[->, gray] (0,-1.5) -- (0,1.6);
+        \node[font=\scriptsize] at (0,1.95) {$S$};
+        \node[font=\scriptsize, red!65!black] at (0.5,0.45) {$\sigma_r$};
+        \node[font=\scriptsize, green!45!black] at (1.45,1.05) {$\sigma_c$};
+    \end{scope}
+    \draw[<->, thick] (1.9,0.6) to[bend left=25] node[above, font=\scriptsize] {transposes} (2.7,0.6);
+\end{tikzpicture}

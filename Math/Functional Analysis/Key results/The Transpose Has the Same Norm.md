@@ -15,7 +15,8 @@ tags: [functional-analysis, hub]
 - [[§36 Duality in Normed Spaces#^thm-36-2|Theorem §36.2: The Norm as a Maximum over the Dual]]
 
 ## Used in (Functional Analysis)
-- (not cited later in the course)
+- [[§52 Schauder's Theorem#^thm-52-5|Theorem §52.5: Schauder's Theorem]]
+- [[§54 The Spectrum of the Transpose#^lem-54-1|Lemma §54.1: If M is Invertible, so is M']]
 
 ## Connections
 - **How.** $\|M'\| \le \|M\|$ is one line: $|(M'\ell)(x)| = |\ell(Mx)| \le \|\ell\|\,\|M\|\,\|x\|$. The reverse writes $\|Mx\|$ as a maximum over functionals of norm $1$ ([[The Norm as a Maximum over the Dual]], a consequence of Hahn–Banach) and exchanges the two suprema. Technique: [[Functional Analysis Problem-Solving Techniques#^rem-t33|T33]].

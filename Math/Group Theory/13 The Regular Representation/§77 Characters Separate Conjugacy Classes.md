@@ -5,7 +5,7 @@ chapter: 13
 section: 77
 tags: [group-theory, math493]
 ---
-← [[§76 The Peter–Weyl Theorem]] · ↑ [[· 13 The Regular Representation]]
+← [[§76 The Peter–Weyl Theorem]] · ↑ [[· 13 The Regular Representation]] · [[§78 Matrix Entries and Frobenius's Group Determinant]] →
 
 *Source: Problem Set 11, Problem 11.3 (submitted). In the submitted proofs, “part ($k$)” means part ($k$) of Problem 11.3, and (11.3.1) is the numbered equation of the submission.*
 

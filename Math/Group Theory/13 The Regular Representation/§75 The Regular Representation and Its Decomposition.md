@@ -7,7 +7,7 @@ tags: [group-theory, math493]
 ---
 ← [[§74 The Groups Q₈ and A₄]] · ↑ [[· 13 The Regular Representation]] · [[§76 The Peter–Weyl Theorem]] →
 
-*Source: Lecture and Worksheet 19 (Mon Nov 30): the recap, WS 19.1–19.4, and the hexagon example, from the board page, the photo of the printed worksheet and the two transcripts (beginning and end of the lecture).*
+*Source: Lecture and Worksheet 19 (Mon Nov 30): the recap, WS 19.1–19.4, and the hexagon example, from the board page, the printed worksheet (first transcribed from a photo; checked against the PDF on Dec 4) and the two transcripts (beginning and end of the lecture).*
 
 The lecture opened with a summary of what is known about representations of a finite group $G$ over a field of characteristic $0$, and of what is still missing.
 

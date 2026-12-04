@@ -573,3 +573,40 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 > - Precompact sets are bounded (Lemma [[§51 Compact Operators#^lem-51-2|§51.2]]): one net, with $\varepsilon = 1$.
 
 ^ex-t39
+
+## Technique 40: Functionals as Functions on a Compact Set
+
+> [!remark] Remark: Strategy
+> To extract a convergent subsequence from a bounded sequence of functionals $\ell_n$, $\|\ell_n\| \le 1$, look at them only on a compact set $K$ where their values matter. There they are uniformly bounded by $\max_K \|y\|$ and equicontinuous, with $\delta = \varepsilon$, since $|\ell_n(y_1) - \ell_n(y_2)| \le \|y_1 - y_2\|$; the Arzelà–Ascoli theorem gives a subsequence converging uniformly on $K$. The typical $K$ is the closure of $A(\overline{B(0,1)})$ for a compact $A$, where uniform convergence on $K$ is convergence of $A'\ell_n$ in norm.
+
+^rem-t40
+
+> [!example] Example T40: Applications (Lecture 25)
+> - $A$ compact $\Rightarrow$ $A'$ compact (Theorem [[§52 Schauder's Theorem#^thm-52-5|§52.5]], Step 1).
+
+^ex-t40
+
+## Technique 41: Up to the Second Transpose and Back
+
+> [!remark] Remark: Strategy
+> To prove that $M$ has a property known to pass from operators to their transposes, apply that result twice to get it for $M'' : X'' \to Y''$, and come back with $M''(i(x)) = j(Mx)$ (Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]]) and the fact that $i$ and $j$ are isometries. Properties that survive restriction to the closed subspace $i(X)$ transfer directly: compactness, being one-to-one, a lower bound $\|x\| \le C \|Mx\|$. Being onto does not survive, since $i(X)$ may be a proper subspace of $X''$; for it, add a Hahn–Banach argument.
+
+^rem-t41
+
+> [!example] Example T41: Applications (Lecture 25)
+> - $A'$ compact $\Rightarrow$ $A$ compact (Theorem [[§52 Schauder's Theorem#^thm-52-5|§52.5]], Step 2).
+> - $M'$ invertible $\Rightarrow$ $M$ invertible (Proposition [[§54 The Spectrum of the Transpose#^prop-54-2|§54.2]]): one-to-one and closed range from $M''$, onto by Hahn–Banach; hence $\sigma(M) = \sigma(M')$ (Theorem [[§54 The Spectrum of the Transpose#^thm-54-4|§54.4]]).
+
+^ex-t41
+
+## Technique 42: Project onto the Span of a Finite Net
+
+> [!remark] Remark: Strategy
+> To approximate a precompact set $S$ in a Hilbert space by a finite-dimensional one, cover $S$ by balls $B(y_i, \varepsilon)$, $i = 1, \ldots, N$, and project orthogonally onto $\operatorname{span}\{y_1, \ldots, y_N\}$. Since $\|P\| \le 1$ and $P y_i = y_i$, the projection moves each point of $S$ by less than $2\varepsilon$: $\|Py - y\| \le \|P(y - y_i)\| + \|y - y_i\|$. Applied to $S = A(\overline{B(0,1)})$, it replaces $A$ by the operator $PA$ of finite rank. This is Technique 39 run backwards: there a finite net is transferred from an approximation to the set, here the net produces the approximation.
+
+^rem-t42
+
+> [!example] Example T42: Applications (Lecture 25)
+> - Compact operators into a Hilbert space are limits of operators of finite rank (Theorem [[§53 Approximation by Operators of Finite Rank#^thm-53-2|§53.2]]).
+
+^ex-t42

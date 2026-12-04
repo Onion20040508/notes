@@ -28,7 +28,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§62 Sets of Measure Zero#^lem-62-1|Lemma §62.1: Basic Properties of Measure Zero]]: 20 later results
-- [[§62 Sets of Measure Zero#^lem-62-2|Lemma §62.2: Smooth Maps Preserve Measure Zero]]: 19 later results
-- [[§62 Sets of Measure Zero#^lem-62-3|Lemma §62.3: Countable Subcovers]]: 18 later results
-- [[§65 Partitions of Unity#^lem-65-4|Lemma §65.4: Exhaustion by Compact Sets]]: 18 later results
+- [[§65 Partitions of Unity#^lem-65-4|Lemma §65.4: Exhaustion by Compact Sets]]: 31 later results
+- [[Manifolds Are Paracompact|Theorem §65.5: Manifolds Are Paracompact]]: 30 later results
+- [[§65 Partitions of Unity#^lem-65-1|Lemma §65.1: Closures and Unions in a Locally Finite Family]]: 29 later results
+- [[§65 Partitions of Unity#^lem-65-2|Lemma §65.2: Locally Finite Sums of Smooth Functions Are Smooth]]: 29 later results

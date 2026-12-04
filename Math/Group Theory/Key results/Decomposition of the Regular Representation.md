@@ -20,6 +20,7 @@ tags: [group-theory, hub]
 
 ## Used in (Group Theory)
 - [[§75 The Regular Representation and Its Decomposition#^cor-75-4|Corollary §75.4: The Sum of the Squares of the Dimensions]]
+- [[§78 Matrix Entries and Frobenius's Group Determinant#^thm-78-3|Theorem §78.3: Frobenius's Factorization of the Group Determinant]]
 
 ## Connections
 - TODO

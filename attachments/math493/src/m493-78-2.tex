@@ -1,0 +1,25 @@
+% Figure from MATH 493 notes, section 78. Compile with the notes preamble.
+\begin{tikzpicture}[font=\scriptsize, x=0.55cm, y=0.55cm, >=Stealth]
+\begin{scope}
+\fill[black!8] (0,0) rectangle (6,6);
+\draw[black!35, very thin, step=1] (0,0) grid (6,6); \draw[thick] (0,0) rectangle (6,6);
+\node[align=center] at (3,3) {all $36$ entries\\linear in the $a_g$};
+\node[align=center] at (3,7.0) {$\sum_g a_g\,\rho_{\mathbb{C}S_3}(g)$\\(basis $e_g$)};
+\node[align=center] at (3,-1.2) {$\det = \Phi_{\mathbb{C}S_3}$, degree $6$};
+\end{scope}
+\draw[->, thick] (6.6,3) -- node[above, align=center] {change of basis\\$\mathbb{C}S_3 \cong \mathrm{triv} \oplus \mathrm{sign} \oplus U \oplus U$} (12.4,3);
+\begin{scope}[xshift=7.3cm]
+\draw[black!35, very thin, step=1] (0,0) grid (6,6);
+\fill[blue!70!black!20] (0,5) rectangle (1,6); \draw[blue!70!black, thick] (0,5) rectangle (1,6);
+\fill[orange!85!black!28] (1,4) rectangle (2,5); \draw[orange!85!black, thick] (1,4) rectangle (2,5);
+\fill[red!70!black!18] (2,2) rectangle (4,4); \draw[red!70!black, thick] (2,2) rectangle (4,4);
+\fill[red!70!black!18] (4,0) rectangle (6,2); \draw[red!70!black, thick] (4,0) rectangle (6,2);
+\draw[thick] (0,0) rectangle (6,6);
+\node[black!55] at (4.6,4.6) {\normalsize $0$}; \node[black!55] at (1.4,1.4) {\normalsize $0$};
+\node[red!70!black] at (3,3) {$U$}; \node[red!70!black] at (5,1) {$U$};
+\node[blue!70!black, anchor=east] at (-0.2,5.5) {triv};
+\node[orange!85!black, anchor=east] at (-0.2,4.5) {sign};
+\node[align=center] at (3,7.0) {block diagonal, the same\\blocks for every choice of $a_g$};
+\node[align=center] at (3,-1.6) {$\det = \textcolor{blue!70!black}{\Phi_{\mathrm{triv}}} \cdot \textcolor{orange!85!black}{\Phi_{\mathrm{sign}}} \cdot \textcolor{red!70!black}{\Phi_U} \cdot \textcolor{red!70!black}{\Phi_U}$\\degrees $1 + 1 + 2 + 2 = 6$};
+\end{scope}
+\end{tikzpicture}

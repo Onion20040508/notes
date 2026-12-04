@@ -99,11 +99,11 @@ Forms are always integrated in the degree equal to the dimension. In the notatio
 ^thm-89-2
 
 > [!proof]+ Proof
-> *(Lecture 36 stated (1), as the change of variables formula plus $\det F' > 0$, and mentioned (2) without writing it; written out as in Proposition [[§88 Orientability#^prop-88-2|§88.2]].)* Write $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ with $f \in C^\infty_0(U)$. By Corollary [[§80 Differential Forms on Manifolds#^cor-80-6|§80.6]], $F^{\ast}\omega = (f \circ F)\, \det F'\; dy^1 \wedge \cdots \wedge dy^m$, whose coefficient vanishes outside the compact set $F^{-1}(\operatorname{supp} f)$; so $F^{\ast}\omega \in \Omega^m_0(V)$, and by Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-2|§89.2]] $\int_V F^{\ast}\omega = \int_V (f \circ F)\, \det F'\; dy^1 \cdots dy^m$. If $\det F' > 0$, the absolute value in the change of variables formula (Theorem [[§88 Orientability#^thm-88-1|§88.1]]) disappears, and the right-hand side is $\int_U f\; dx^1 \cdots dx^m = \int_U \omega$. If $\det F' < 0$, then $\det F' = -|\det F'|$ and the same theorem gives $-\int_U \omega$.
+> *(Lecture 36 stated (1), as the change of variables formula plus $\det F' > 0$, and mentioned (2) without writing it; written out as in Proposition [[§88 Orientability#^prop-88-2|§88.2]].)* Write $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ with $f \in C^\infty_0(U)$. By Corollary [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], $F^{\ast}\omega = (f \circ F)\, \det F'\; dy^1 \wedge \cdots \wedge dy^m$, whose coefficient vanishes outside the compact set $F^{-1}(\operatorname{supp} f)$; so $F^{\ast}\omega \in \Omega^m_0(V)$, and by Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-2|§89.2]] $\int_V F^{\ast}\omega = \int_V (f \circ F)\, \det F'\; dy^1 \cdots dy^m$. If $\det F' > 0$, the absolute value in the change of variables formula (Theorem [[§88 Orientability#^thm-88-1|§88.1]]) disappears, and the right-hand side is $\int_U f\; dx^1 \cdots dx^m = \int_U \omega$. If $\det F' < 0$, then $\det F' = -|\det F'|$ and the same theorem gives $-\int_U \omega$.
 
 ^pf-89-2
 
-*Uses:* [[§88 Orientability#^prop-88-2|§88.2]], [[§80 Differential Forms on Manifolds#^cor-80-6|§80.6]], [[§89 Integration of Forms on Oriented Manifolds#^def-89-2|Def. §89.2]], [[§88 Orientability#^thm-88-1|§88.1]]
+*Uses:* [[§88 Orientability#^prop-88-2|§88.2]], [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], [[§89 Integration of Forms on Oriented Manifolds#^def-89-2|Def. §89.2]], [[§88 Orientability#^thm-88-1|§88.1]]
 
 On a manifold, $F$ will be replaced by the transition maps between coordinate patches, and that prompts the definition of [[§88 Orientability|§88]].
 

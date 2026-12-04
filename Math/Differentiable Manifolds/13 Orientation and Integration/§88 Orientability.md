@@ -34,7 +34,7 @@ tags: [differentiable-manifolds, math591]
 
 The absolute value is needed: if $f \ge 0$, the left-hand side is $\ge 0$, and the integrand on the right is then $\ge 0$ only if the Jacobian factor is taken positive. The board first wrote the formula without it, and the class supplied it.
 
-Now let the same change of variables act on a top-degree form instead of a function. For $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$, Corollary [[§80 Differential Forms on Manifolds#^cor-80-6|§80.6]], with the identity charts, gives
+Now let the same change of variables act on a top-degree form instead of a function. For $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$, Corollary [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], with the identity charts, gives
 
 $$
 F^{\ast}\omega = (f \circ F)\, \det\Big( \frac{\partial F^i}{\partial y^j} \Big)\; dy^1 \wedge \cdots \wedge dy^m .

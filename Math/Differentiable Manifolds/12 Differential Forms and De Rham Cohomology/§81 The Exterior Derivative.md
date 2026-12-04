@@ -49,7 +49,7 @@ Lecture 32 stated a theorem at this point: there exists a unique sequence of lin
 > - Property (1) is the differential of functions: [[§53 One-Forms#^prop-53-3|§53.3]]; property (4) for functions: [[§53 One-Forms#^cor-53-5|§53.5]].
 > - The theorem that there is exactly one such family: [[§81 The Exterior Derivative#^thm-81-7|§81.7]].
 
-*Reading the properties.* The sequence stops at $\Omega^m(M)$ because every form of degree $m + 1$ or more on $M$ is identically zero (Corollary [[§75 Multilinear Algebra#^cor-75-3|§75.3]]); the last $d$ is zero. The operators are all denoted $d$, although they are different operators, with different domains and targets; the notation does not distinguish them. In the product rule, parentheses are written the first time and dropped afterwards: $d\alpha \wedge \beta$ means $(d\alpha) \wedge \beta$. Property (3) makes the sequence a *cochain complex* (in MATH 592, chain complexes appear, with a boundary operator whose square is zero). Property (4) involves the operators on two manifolds, $M$ and $N$: on the left, $d$ is $d_N$, on the right $d_M$. So the properties concern the operators on all smooth manifolds at once, and it is in this sense that uniqueness is proved in Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]]: the operators on all manifolds, open subsets of $\mathbb{R}^m$ included, are determined by (1)–(4). (Lee proves uniqueness on a single manifold from (1)–(3) alone, using bump functions to show that $d$ is local; Theorem 14.24.) In the language of commutative diagrams, (4) says that $F^{\ast}$ is a map of cochain complexes:
+*Reading the properties.* The sequence stops at $\Omega^m(M)$ because every form of degree $m + 1$ or more on $M$ is identically zero (Corollary [[§80 Differential Forms on Manifolds#^cor-80-4|§80.4]]); the last $d$ is zero. The operators are all denoted $d$, although they are different operators, with different domains and targets; the notation does not distinguish them. In the product rule, parentheses are written the first time and dropped afterwards: $d\alpha \wedge \beta$ means $(d\alpha) \wedge \beta$. Property (3) makes the sequence a *cochain complex* (in MATH 592, chain complexes appear, with a boundary operator whose square is zero). Property (4) involves the operators on two manifolds, $M$ and $N$: on the left, $d$ is $d_N$, on the right $d_M$. So the properties concern the operators on all smooth manifolds at once, and it is in this sense that uniqueness is proved in Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]]: the operators on all manifolds, open subsets of $\mathbb{R}^m$ included, are determined by (1)–(4). (Lee proves uniqueness on a single manifold from (1)–(3) alone, using bump functions to show that $d$ is local; Theorem 14.24.) In the language of commutative diagrams, (4) says that $F^{\ast}$ is a map of cochain complexes:
 
 ![[m591-79-1.svg]]
 
@@ -86,7 +86,7 @@ Now $d(dx^A) = d\big(dx^{a_1} \wedge \cdots \wedge dx^{a_k}\big)$ can be expande
 
 ^def-81-2
 
-The second expression substitutes $df_A = \sum_j \frac{\partial f_A}{\partial x^j}\, dx^j$ (Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]]). The form $d\alpha$ is smooth by Proposition [[§80 Differential Forms on Manifolds#^prop-80-4|§80.4]], and $d$ is linear, since the components $f_A$ depend linearly on $\alpha$ and $f \mapsto df$ is linear. On a function, $k = 0$: the only index set is $A = \varnothing$, with $dx^\varnothing = 1$, so $df$ is the differential of $f$ — there are no $dx$'s, only the number $1$, and that is how the definition reads. Note that $dx^j \wedge dx^A$ is not, in general, one of the basis forms $dx^{A'}$: $j$ may be out of order, or repeated.
+The second expression substitutes $df_A = \sum_j \frac{\partial f_A}{\partial x^j}\, dx^j$ (Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]]). The form $d\alpha$ is smooth by Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]], and $d$ is linear, since the components $f_A$ depend linearly on $\alpha$ and $f \mapsto df$ is linear. On a function, $k = 0$: the only index set is $A = \varnothing$, with $dx^\varnothing = 1$, so $df$ is the differential of $f$ — there are no $dx$'s, only the number $1$, and that is how the definition reads. Note that $dx^j \wedge dx^A$ is not, in general, one of the basis forms $dx^{A'}$: $j$ may be out of order, or repeated.
 
 > [!theorem] Lemma §81.1: Wedging $dx^j$ onto $dx^A$
 > Let $j \in \{1, \ldots, m\}$ and $A = \{a_1 < \cdots < a_k\} \subseteq \{1, \ldots, m\}$. Then
@@ -120,11 +120,11 @@ So the definition can be rewritten as $d\alpha = \sum_A \sum_{j \notin A} \pm \f
 ^lem-81-2
 
 > [!proof]+ Proof
-> *(Filled in; Lecture 32 used it implicitly.)* As in the proof of Lemma [[§81 The Exterior Derivative#^lem-81-1|§81.1]] (and of Proposition [[§80 Differential Forms on Manifolds#^prop-80-4|§80.4]]), exchanging neighbouring factors shows that $dx^{c_1} \wedge \cdots \wedge dx^{c_k}$ is $0$ if two of the $c_i$ are equal, and otherwise equals $\epsilon\, dx^C$, with $C = \{c_1, \ldots, c_k\}$ and a constant sign $\epsilon = \pm 1$. In the first case both sides are $0$ ($d$ is linear, so $d0 = 0$). In the second, by Definition [[§81 The Exterior Derivative#^def-81-2|§81.2]] and linearity, $d(f\, \epsilon\, dx^C) = \epsilon\, df \wedge dx^C = df \wedge \epsilon\, dx^C$.
+> *(Filled in; Lecture 32 used it implicitly.)* As in the proof of Lemma [[§81 The Exterior Derivative#^lem-81-1|§81.1]] (and of Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]]), exchanging neighbouring factors shows that $dx^{c_1} \wedge \cdots \wedge dx^{c_k}$ is $0$ if two of the $c_i$ are equal, and otherwise equals $\epsilon\, dx^C$, with $C = \{c_1, \ldots, c_k\}$ and a constant sign $\epsilon = \pm 1$. In the first case both sides are $0$ ($d$ is linear, so $d0 = 0$). In the second, by Definition [[§81 The Exterior Derivative#^def-81-2|§81.2]] and linearity, $d(f\, \epsilon\, dx^C) = \epsilon\, df \wedge dx^C = df \wedge \epsilon\, dx^C$.
 
 ^pf-81-2
 
-*Uses:* [[§81 The Exterior Derivative#^lem-81-1|§81.1]], [[§80 Differential Forms on Manifolds#^prop-80-4|§80.4]], [[§81 The Exterior Derivative#^def-81-2|Def. §81.2]]
+*Uses:* [[§81 The Exterior Derivative#^lem-81-1|§81.1]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]], [[§81 The Exterior Derivative#^def-81-2|Def. §81.2]]
 
 > [!theorem] Proposition §81.3: Properties of the Euclidean Exterior Derivative
 > On open subsets of Euclidean spaces, the operators $d$ of Definition [[§81 The Exterior Derivative#^def-81-2|§81.2]] are linear and satisfy:
@@ -191,7 +191,7 @@ So the definition can be rewritten as $d\alpha = \sum_A \sum_{j \notin A} \pm \f
 >
 > This is where the sign in the product rule comes from.
 >
-> (4) Naturality. Let $x^1, \ldots, x^m$ be the coordinates on $U \subseteq \mathbb{R}^m$ and $y^1, \ldots, y^n$ those on $V \subseteq \mathbb{R}^n$, and $\beta = \sum_A f_A\, dy^A \in \Omega^k(V)$, now with $A \subseteq \{1, \ldots, n\}$. The task is to show $d\big(F^{\ast}\beta\big) = F^{\ast}(d\beta)$. Both sides are linear in $\beta$, so it is enough to show it for each summand $f_A\, dy^A$. Since the pullback of a wedge product is the wedge product of the pullbacks (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](2)) and the pullback commutes with $d$ on functions (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](3)),
+> (4) Naturality. Let $x^1, \ldots, x^m$ be the coordinates on $U \subseteq \mathbb{R}^m$ and $y^1, \ldots, y^n$ those on $V \subseteq \mathbb{R}^n$, and $\beta = \sum_A f_A\, dy^A \in \Omega^k(V)$, now with $A \subseteq \{1, \ldots, n\}$. The task is to show $d\big(F^{\ast}\beta\big) = F^{\ast}(d\beta)$. Both sides are linear in $\beta$, so it is enough to show it for each summand $f_A\, dy^A$. Since the pullback of a wedge product is the wedge product of the pullbacks (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](2)) and the pullback commutes with $d$ on functions (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)),
 >
 > $$
 > F^{\ast}\big(f_A\, dy^A\big) = F^{\ast}(f_A)\; F^{\ast}(dy^{a_1}) \wedge \cdots \wedge F^{\ast}(dy^{a_k}) = F^{\ast}(f_A)\; d\big(F^{\ast}y^{a_1}\big) \wedge \cdots \wedge d\big(F^{\ast}y^{a_k}\big) ,
@@ -213,7 +213,7 @@ So the definition can be rewritten as $d\alpha = \sum_A \sum_{j \notin A} \pm \f
 
 ^pf-81-3
 
-*Uses:* [[§81 The Exterior Derivative#^def-81-2|Def. §81.2]], [[§81 The Exterior Derivative#^lem-81-2|§81.2]], [[§53 One-Forms#^prop-53-3|§53.3]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]]
+*Uses:* [[§81 The Exterior Derivative#^def-81-2|Def. §81.2]], [[§81 The Exterior Derivative#^lem-81-2|§81.2]], [[§53 One-Forms#^prop-53-3|§53.3]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]]
 
 **Transcription notes (Lecture 32).** In the proof of (3) the board wrote $d^2\alpha = \sum_A \sum_j d(df_A) \wedge dx^A$; once the inner sum over $j$ has been absorbed into $d(df_A)$, only $\sum_A$ remains. In the proof of (2) the board wrote $\sum_{A, B} \text{②} = d\alpha \wedge d\beta$; the terms ② give $d\alpha \wedge \beta$.
 
@@ -280,7 +280,7 @@ The argument is not circular: the $d$ in the middle is the Euclidean one, constr
 > d\alpha\big|_U = \varphi^{\ast}\, d\, \big(\varphi^{-1}\big)^{\ast} \alpha ,
 > $$
 >
-> where $(\varphi^{-1})^{\ast}\alpha$ means $(\varphi^{-1})^{\ast}(\alpha|_U) \in \Omega^k(\varphi(U))$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](5)), $d$ is the Euclidean exterior derivative of Definition [[§81 The Exterior Derivative#^def-81-2|§81.2]] on the open set $\varphi(U) \subseteq \mathbb{R}^m$, and $\varphi^{\ast}$ pulls the resulting $(k+1)$-form back to $U$. By Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]], the forms so defined for different charts agree where their domains overlap, so they define a form $d\alpha$ on all of $M$; it is smooth, since it is smooth on each chart domain.
+> where $(\varphi^{-1})^{\ast}\alpha$ means $(\varphi^{-1})^{\ast}(\alpha|_U) \in \Omega^k(\varphi(U))$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](5)), $d$ is the Euclidean exterior derivative of Definition [[§81 The Exterior Derivative#^def-81-2|§81.2]] on the open set $\varphi(U) \subseteq \mathbb{R}^m$, and $\varphi^{\ast}$ pulls the resulting $(k+1)$-form back to $U$. By Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]], the forms so defined for different charts agree where their domains overlap, so they define a form $d\alpha$ on all of $M$; it is smooth, since it is smooth on each chart domain.
 >
 > *Lee: Theorem 14.24, proof*
 
@@ -308,11 +308,11 @@ The argument is not circular: the $d$ in the middle is the Euclidean one, constr
 ^cor-81-6
 
 > [!proof]+ Proof
-> Let $r^1, \ldots, r^m$ be the standard coordinates of $\mathbb{R}^m$, so $x^i = r^i \circ \varphi$ and $r^i = x^i \circ \varphi^{-1}$. By Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](2),(3), $(\varphi^{-1})^{\ast}(dx^i) = d(x^i \circ \varphi^{-1}) = dr^i$ and $\varphi^{\ast}(dr^i) = dx^i$, so $(\varphi^{-1})^{\ast}\alpha = \sum_A (f_A \circ \varphi^{-1})\, dr^A$. The Euclidean $d$ gives $\sum_A d(f_A \circ \varphi^{-1}) \wedge dr^A$, and pulling back by $\varphi$, with $\varphi^{\ast}\, d(f_A \circ \varphi^{-1}) = d(f_A \circ \varphi^{-1} \circ \varphi) = df_A$, gives $\sum_A df_A \wedge dx^A$. The second form is Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]].
+> Let $r^1, \ldots, r^m$ be the standard coordinates of $\mathbb{R}^m$, so $x^i = r^i \circ \varphi$ and $r^i = x^i \circ \varphi^{-1}$. By Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](2),(3), $(\varphi^{-1})^{\ast}(dx^i) = d(x^i \circ \varphi^{-1}) = dr^i$ and $\varphi^{\ast}(dr^i) = dx^i$, so $(\varphi^{-1})^{\ast}\alpha = \sum_A (f_A \circ \varphi^{-1})\, dr^A$. The Euclidean $d$ gives $\sum_A d(f_A \circ \varphi^{-1}) \wedge dr^A$, and pulling back by $\varphi$, with $\varphi^{\ast}\, d(f_A \circ \varphi^{-1}) = d(f_A \circ \varphi^{-1} \circ \varphi) = df_A$, gives $\sum_A df_A \wedge dx^A$. The second form is Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]].
 
 ^pf-81-6
 
-*Uses:* [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]], [[§33 Covectors in Coordinates#^lem-33-1|§33.1]]
+*Uses:* [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]], [[§33 Covectors in Coordinates#^lem-33-1|§33.1]]
 
 > [!theorem] Theorem §81.7: The Exterior Derivative
 > There is exactly one family of linear operators $d : \Omega^k(M) \to \Omega^{k+1}(M)$, for all smooth manifolds $M$ and all $k \ge 0$, with the four properties of Definition [[§81 The Exterior Derivative#^def-81-1|§81.1]]:

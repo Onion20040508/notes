@@ -1,0 +1,16 @@
+% Figure from MATH 591 notes §92 (Lecture 37; not from lecture): a compactly supported derivative integrates to zero
+\begin{tikzpicture}[>=Stealth, xscale=0.9, yscale=0.9]
+\draw[->, gray!70] (-3.4,0) -- (3.6,0) node[right, font=\scriptsize] {$x$};
+\fill[red!20, domain=-1.5:0, samples=60, smooth] (-1.5,0) -- plot (\x, {-1.2*3*(1-(\x/1.5)^2)^2*2*\x/2.25}) -- (0,0) -- cycle;
+\fill[blue!20, domain=0:1.5, samples=60, smooth] (0,0) -- plot (\x, {-1.2*3*(1-(\x/1.5)^2)^2*2*\x/2.25}) -- (1.5,0) -- cycle;
+\draw[thick, orange!85!black, domain=-1.5:1.5, samples=120, smooth] plot (\x, {1.2*(1-(\x/1.5)^2)^3});
+\draw[thick, gray!40!black, domain=-1.5:1.5, samples=120, smooth] plot (\x, {-1.2*3*(1-(\x/1.5)^2)^2*2*\x/2.25});
+\draw[thick, orange!85!black] (-3.2,0) -- (-1.5,0); \draw[thick, orange!85!black] (1.5,0) -- (3.3,0);
+\node[font=\scriptsize, orange!85!black] at (0.0,1.45) {$f$};
+\node[font=\scriptsize, gray!40!black] at (-1.25,1.05) {$f'$};
+\node[font=\scriptsize, red!60!black] at (-0.75,0.35) {$+$};
+\node[font=\scriptsize, blue!60!black] at (0.75,-0.35) {$-$};
+\draw[gray!70] (-3.0,-0.08) -- (-3.0,0.08) node[above, font=\scriptsize] {$a$};
+\draw[gray!70] (3.0,-0.08) -- (3.0,0.08) node[above, font=\scriptsize] {$b$};
+\node[font=\scriptsize, align=center] at (0,-1.45) {$\int_{\mathbb{R}} f'\, dx = \int_a^b f'\, dx = f(b) - f(a) = 0$};
+\end{tikzpicture}

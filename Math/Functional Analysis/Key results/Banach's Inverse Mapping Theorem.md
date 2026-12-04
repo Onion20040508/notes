@@ -20,6 +20,8 @@ tags: [functional-analysis, hub]
 - [[§42 Uniform Boundedness and Approximation#^thm-42-9|Theorem §42.9: Lax Equivalence Theorem]]
 - [[§48 The Resolvent and the Spectrum#^prop-48-2|Proposition §48.2: The Inverse of lambda I − M is Bounded]]
 - [[§50 The Spectral Radius#^ex-50-2|Example §50.2: The Spectrum of the Left Shift on ell²]]
+- [[§54 The Spectrum of the Transpose#^lem-54-1|Lemma §54.1: If M is Invertible, so is M']]
+- [[§54 The Spectrum of the Transpose#^prop-54-2|Proposition §54.2: M is Invertible if and only if M' is]]
 
 ## Connections
 - **How.** It is the [[Open Mapping Theorem]] read for a bijection: $M$ open means $M^{-1}$ pulls open sets back to open sets, which is continuity ([[§39 Solving Mx = y#^lem-39-3|§39.3]]), and continuous means bounded ([[Bounded Linear Maps Are Continuous]]). The theorem is stated in Lecture 15 and proved in Lecture 16 ([[§41 The Open Mapping Theorem and Its Consequences#^pf-39-2|proof in §41]]).

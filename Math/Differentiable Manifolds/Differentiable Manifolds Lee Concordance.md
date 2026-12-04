@@ -110,6 +110,9 @@ Each row is expanded in a **Comparison with Lee** paragraph at the place indicat
 | [[§88 Orientability\|§88]] Orientability | Chapter 15, *Orientations of Manifolds* (consistently oriented atlases, Proposition 15.6); Chapter 16, *Integration of Differential Forms* (Proposition 16.1) |
 | [[§89 Integration of Forms on Oriented Manifolds\|§89]] Integration of forms on oriented manifolds | Chapter 16, *Integration of Differential Forms* and *Integration on Manifolds* ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 |
 | [[§90 Orientation Forms\|§90]] Orientation forms | Chapter 15, *Orientations of Vector Spaces* (Proposition 15.3) and *Orientations of Manifolds* (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) |
+| [[§91 Orientation-Preserving Maps\|§91]] Orientation-preserving maps | Chapter 15, *Orientations of Manifolds* (Exercise 15.13); Chapter 16, Proposition 16.6(d) |
+| [[§92 Integration on Top-Degree Cohomology\|§92]] Integration on top-degree cohomology | Chapter 16, Theorem 16.11 and Corollary 16.13; Proposition 16.6(c); Chapter 17, Theorem 17.31 |
+| [[§93 The Degree of a Map\|§93]] The degree of a map | Chapter 17, *Degree Theory* (Theorem 17.35); Appendix A, Proposition A.78 (lifting) |
 
 ## A.4 Index from Lee to these notes
 
@@ -179,6 +182,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 4.22 | [[§41 Embeddings#^thm-41-11\|Thm. §41.11]], [[§41 Embeddings#^cor-41-12\|Cor. §41.12]] |
 | Proposition 4.28 | [[§36 Submersions#^cor-36-9\|Cor. §36.9]] |
 | Problem 4-5 | [[§18 Projective Spaces as Smooth Manifolds#^prop-18-4\|Prop. §18.4]], [[§47 The Hopf Fibration#^ex-47-1\|Ex. §47.1]], [[§47 The Hopf Fibration#^ex-47-2\|Ex. §47.2]] |
+| Proposition 4.33 | [[§93 The Degree of a Map#^prop-93-1\|Prop. §93.1]] |
 | Proposition 5.2 | [[§41 Embeddings#^thm-41-1\|Thm. §41.1]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
 | Proposition 5.5 | [[§41 Embeddings#^prop-41-16\|Prop. §41.16]] |
 | Theorem 5.8 | [[§37 Regular Submanifolds#^def-37-2\|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3\|Def. §37.3]], [[§37 Regular Submanifolds#^prop-37-3\|Prop. §37.3]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
@@ -286,11 +290,11 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 14.11 | [[§78 Properties of the Wedge Product#^lem-78-2\|Lem. §78.2]], [[§78 Properties of the Wedge Product#^prop-78-4\|Prop. §78.4]] |
 | Lemma 14.13 | [[§84 Contraction by Vector Fields#^def-84-1\|Def. §84.1]], [[§86 Cartan's Magic Formula#^lem-86-1\|Lem. §86.1]] |
 | Exercise 14.14 | [[§80 Differential Forms on Manifolds#^prop-80-3\|Prop. §80.3]] |
-| Lemma 14.16 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§79 Pullbacks of Linear Forms#^prop-79-4\|Prop. §79.4]], [[§80 Differential Forms on Manifolds#^prop-80-5\|Prop. §80.5]] |
+| Lemma 14.16 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§79 Pullbacks of Linear Forms#^prop-79-4\|Prop. §79.4]], [[§80 Differential Forms on Manifolds#^prop-80-6\|Prop. §80.6]] |
 | Example 14.18 | [[§80 Differential Forms on Manifolds#^ex-80-1\|Ex. §80.1]] |
 | Example 14.19 | [[§80 Differential Forms on Manifolds#^ex-80-2\|Ex. §80.2]] |
-| Proposition 14.20 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§80 Differential Forms on Manifolds#^cor-80-6\|Cor. §80.6]] |
-| Corollary 14.21 | [[§80 Differential Forms on Manifolds#^cor-80-6\|Cor. §80.6]] |
+| Proposition 14.20 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§80 Differential Forms on Manifolds#^cor-80-7\|Cor. §80.7]] |
+| Corollary 14.21 | [[§80 Differential Forms on Manifolds#^cor-80-7\|Cor. §80.7]] |
 | Proposition 14.23 | [[§81 The Exterior Derivative#^prop-81-3\|Prop. §81.3]] |
 | Theorem 14.24 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-7\|Thm. §81.7]], [[§81 The Exterior Derivative#^def-81-3\|Def. §81.3]], [[§81 The Exterior Derivative#^lem-81-5\|Lem. §81.5]], [[§81 The Exterior Derivative#^cor-81-6\|Cor. §81.6]] |
 | Proposition 14.26 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-7\|Thm. §81.7]] |
@@ -301,9 +305,10 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Theorem 14.35 | [[§86 Cartan's Magic Formula#^thm-86-2\|Thm. §86.2]] |
 | Corollary 14.36 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]], [[§86 Cartan's Magic Formula#^cor-86-3\|Cor. §86.3]] |
 | Proposition 15.3 | [[§90 Orientation Forms#^prop-90-6\|Prop. §90.6]], [[§90 Orientation Forms#^def-90-3\|Def. §90.3]] |
-| Proposition 15.5 | [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]], [[§90 Orientation Forms#^prop-90-2\|Prop. §90.2]], [[§90 Orientation Forms#^cor-90-3\|Cor. §90.3]] |
+| Proposition 15.5 | [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]], [[§90 Orientation Forms#^prop-90-2\|Prop. §90.2]], [[§90 Orientation Forms#^cor-90-3\|Cor. §90.3]], [[§91 Orientation-Preserving Maps#^lem-91-1\|Lem. §91.1]] |
 | Proposition 15.6 | [[§88 Orientability#^def-88-3\|Def. §88.3]], [[§89 Integration of Forms on Oriented Manifolds#^lem-89-3\|Lem. §89.3]], [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]] |
 | Proposition 15.9 | [[§90 Orientation Forms#^prop-90-4\|Prop. §90.4]] |
+| Exercise 15.13 | [[§91 Orientation-Preserving Maps#^lem-91-3\|Lem. §91.3]] |
 | Exercise 15.14 | [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1\|Lem. §89.1]] |
 | Proposition 15.19 | [[§90 Orientation Forms#^ex-90-2\|Ex. §90.2]] |
 | Proposition 15.21 | [[§90 Orientation Forms#^ex-90-1\|Ex. §90.1]] |
@@ -311,6 +316,9 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 16.1 | [[§88 Orientability#^prop-88-2\|Prop. §88.2]] |
 | Proposition 16.3 | [[§89 Integration of Forms on Oriented Manifolds#^thm-89-2\|Thm. §89.2]] |
 | Proposition 16.5 | [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4\|Prop. §89.4]] |
+| Proposition 16.6 | [[§92 Integration on Top-Degree Cohomology#^prop-92-5\|Prop. §92.5]], [[§91 Orientation-Preserving Maps#^cor-91-5\|Cor. §91.5]] |
+| Theorem 16.11 | [[§92 Integration on Top-Degree Cohomology#^lem-92-2\|Lem. §92.2]], [[§92 Integration on Top-Degree Cohomology#^prop-92-3\|Prop. §92.3]] |
+| Corollary 16.13 | [[§92 Integration on Top-Degree Cohomology#^prop-92-3\|Prop. §92.3]], [[§92 Integration on Top-Degree Cohomology#^cor-92-4\|Cor. §92.4]] |
 | Theorem 16.34 | [[§73 Stokes' Theorem in Calculus III#^thm-73-2\|Thm. §73.2]] |
 | Example 17.1 | [[§83 The First Cohomology of the Circle#^ex-83-2\|Ex. §83.2]] |
 | Proposition 17.2 | [[§82 De Rham Cohomology#^prop-82-2\|Prop. §82.2]] |
@@ -324,7 +332,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Theorem 17.14 | [[§87 Homotopy Invariance of De Rham Cohomology#^cor-87-9\|Cor. §87.9]] |
 | Theorem 17.21 | [[§83 The First Cohomology of the Circle#^prop-83-4\|Prop. §83.4]] |
 | Theorem 17.26 | [[§2 Topological Manifolds#^thm-2-1\|Thm. §2.1]] |
-| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]] |
+| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§92 Integration on Top-Degree Cohomology#^prop-92-5\|Prop. §92.5]] |
+| Theorem 17.35 | [[§93 The Degree of a Map#^def-93-1\|Def. §93.1]], [[§93 The Degree of a Map#^lem-93-4\|Lem. §93.4]], [[§93 The Degree of a Map#^thm-93-5\|Thm. §93.5]] |
 | Example 19.1 | [[§59 Related Vector Fields#^ex-59-2\|Ex. §59.2]] |
 | Proposition 19.3 | [[§59 Related Vector Fields#^cor-59-9\|Cor. §59.9]] |
 | Theorem 20.1 | [[§71 The Exponential Map#^prop-71-1\|Prop. §71.1]], [[§71 The Exponential Map#^prop-71-3\|Prop. §71.3]] |
@@ -363,6 +372,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Lemma A.52 | [[§1 Point-Set Topology Review#^prop-1-8\|Prop. §1.8]] |
 | Theorem A.57 | [[§41 Embeddings#^prop-41-10\|Prop. §41.10]] |
 | Proposition A.60 | [[§65 Partitions of Unity#^lem-65-4\|Lem. §65.4]] |
+| Proposition A.78 | [[§93 The Degree of a Map#^prop-93-1\|Prop. §93.1]] |
 | Corollary B.21 | [[§21 Linear Algebra Toolkit#^prop-21-1\|Prop. §21.1]] |
 | Proposition B.24 | [[§21 Linear Algebra Toolkit#^prop-21-1\|Prop. §21.1]] |
 | Theorem C.15 | [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-5\|Lem. §29.5]], [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-6\|Lem. §29.6]] |

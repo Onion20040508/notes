@@ -232,7 +232,7 @@ Lecture 33 stated the next lemma as the first step of the proof of Theorem [[§8
 Throughout, $G$ is a Lie group with identity $e$, $L_g$ is left translation by $g$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-2|§60.2]]), $\mathfrak{g} = T_eG$ with the bracket of Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|§60.6]], and for $v \in \mathfrak{g}$, $\mathbf{X}^v$ is the left-invariant extension, $\mathbf{X}^v_g = d(L_g)_e v$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]]). So $\Lambda^k\mathfrak{g}^{\ast} = \Lambda^k T_e^{\ast}G$ is the space of alternating $k$-linear maps on $T_eG$.
 
 > [!definition] Definition §84.2: Left-Invariant Form
-> A $k$-form $\omega$ on $G$ is **left-invariant** if $L_g^{\ast}\omega = \omega$ for all $g \in G$. The set of all smooth left-invariant $k$-forms is denoted $\Omega^k_G$; it is a linear subspace of $\Omega^k(G)$, because each $L_g^{\ast}$ is linear (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](1)).
+> A $k$-form $\omega$ on $G$ is **left-invariant** if $L_g^{\ast}\omega = \omega$ for all $g \in G$. The set of all smooth left-invariant $k$-forms is denoted $\Omega^k_G$; it is a linear subspace of $\Omega^k(G)$, because each $L_g^{\ast}$ is linear (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](1)).
 >
 > *Source: Assignment 9, Problem 4*
 

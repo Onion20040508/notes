@@ -138,7 +138,7 @@ The definition makes sense for every $p$, because $(t, p) \in \mathcal{D}$ for $
 ^lem-85-2
 
 > [!proof]+ Proof
-> *(Stated in Lecture 34, “$t \mapsto \alpha_p(t)$ is a $C^\infty$ curve”; filled in, as for vector fields in Lemma [[§72 Lie Derivatives#^lem-72-4|§72.4]].)* Since $\mathcal{D}$ is open and $\varphi$ is continuous with $\varphi(0, p) = p$, there are $\varepsilon > 0$ and an open $U' \subseteq U$ containing $p$ with $(-\varepsilon, \varepsilon) \times U' \subseteq \mathcal{D}$ and $\varphi\big((-\varepsilon, \varepsilon) \times U'\big) \subseteq U$. Write $\alpha = \sum_B f_B\, dx^B$ on $U$, and $\varphi^i(t, x)$ for the components of $\varphi$ in the chart, smooth on $(-\varepsilon, \varepsilon) \times U'$. For fixed $t$, $\varphi_t$ maps $U'$ into $U$, and Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](4) gives, on $U'$,
+> *(Stated in Lecture 34, “$t \mapsto \alpha_p(t)$ is a $C^\infty$ curve”; filled in, as for vector fields in Lemma [[§72 Lie Derivatives#^lem-72-4|§72.4]].)* Since $\mathcal{D}$ is open and $\varphi$ is continuous with $\varphi(0, p) = p$, there are $\varepsilon > 0$ and an open $U' \subseteq U$ containing $p$ with $(-\varepsilon, \varepsilon) \times U' \subseteq \mathcal{D}$ and $\varphi\big((-\varepsilon, \varepsilon) \times U'\big) \subseteq U$. Write $\alpha = \sum_B f_B\, dx^B$ on $U$, and $\varphi^i(t, x)$ for the components of $\varphi$ in the chart, smooth on $(-\varepsilon, \varepsilon) \times U'$. For fixed $t$, $\varphi_t$ maps $U'$ into $U$, and Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](4) gives, on $U'$,
 >
 > $$
 > \varphi_t^{\ast}\alpha = \sum_A \Big( \sum_B f_B\big(\varphi(t, x)\big)\, \det\Big( \frac{\partial \varphi^{b_i}}{\partial x^{a_j}}(t, x) \Big)_{i, j} \Big)\, dx^A .
@@ -148,7 +148,7 @@ The definition makes sense for every $p$, because $(t, p) \in \mathcal{D}$ for $
 
 ^pf-85-2
 
-*Uses:* [[§72 Lie Derivatives#^lem-72-4|§72.4]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]], [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]]
+*Uses:* [[§72 Lie Derivatives#^lem-72-4|§72.4]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]], [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]]
 
 *Observation* (Lecture 34). If $k = 0$, $\alpha = f \in C^\infty(M)$, then $\mathcal{L}_\mathbf{X} f = \mathbf{X}(f)$. Indeed $\Lambda^0 T_p^{\ast}M = \mathbb{R}$, $\alpha_p(t) = (\varphi_t^{\ast}f)(p) = f(\varphi_t(p))$, and Definition [[§85 Lie Derivatives of Forms#^def-85-2|§85.2]] is Definition [[§72 Lie Derivatives#^def-72-1|§72.1]]; this is Proposition [[§72 Lie Derivatives#^prop-72-1|§72.1]]. This is the green vertical arrow $\mathcal{L}_\mathbf{X}$ of the diagram in [[§86 Cartan's Magic Formula|§86]], in degree $0$.
 
@@ -164,7 +164,7 @@ The definition makes sense for every $p$, because $(t, p) \in \mathcal{D}$ for $
 ^ex-85-1
 
 > [!proof]+ Computation
-> *(Lecture 34; the locality is filled in as in Case 2 of Theorem [[§72 Lie Derivatives#^thm-72-6|§72.6]].)* The flow is translation in the $x^1$-coordinate, $\varphi_t(x^1, \ldots, x^m) = (x^1 + t, x^2, \ldots, x^m)$, for $x$ near a given point and $|t|$ small (Example [[§72 Lie Derivatives#^ex-72-1|§72.1]]). So the Jacobian of $\varphi_t$ in these coordinates is the identity matrix, and $\varphi_t^{\ast}(dx^A) = dx^A$: indeed $\varphi_t^{\ast}(dx^a) = d(x^a \circ \varphi_t) = d(x^a + t\,\delta^a_1) = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](3)), and pullback preserves wedge products. Hence
+> *(Lecture 34; the locality is filled in as in Case 2 of Theorem [[§72 Lie Derivatives#^thm-72-6|§72.6]].)* The flow is translation in the $x^1$-coordinate, $\varphi_t(x^1, \ldots, x^m) = (x^1 + t, x^2, \ldots, x^m)$, for $x$ near a given point and $|t|$ small (Example [[§72 Lie Derivatives#^ex-72-1|§72.1]]). So the Jacobian of $\varphi_t$ in these coordinates is the identity matrix, and $\varphi_t^{\ast}(dx^A) = dx^A$: indeed $\varphi_t^{\ast}(dx^a) = d(x^a \circ \varphi_t) = d(x^a + t\,\delta^a_1) = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)), and pullback preserves wedge products. Hence
 >
 > $$
 > \varphi_t^{\ast}\alpha = (f_A \circ \varphi_t)\, dx^A = (\varphi_t^{\ast} f_A)\, dx^A ,
@@ -174,7 +174,7 @@ The definition makes sense for every $p$, because $(t, p) \in \mathcal{D}$ for $
 
 ^pf-ex-85-1
 
-*Uses:* [[§72 Lie Derivatives#^thm-72-6|§72.6]], [[§72 Lie Derivatives#^ex-72-1|Ex. §72.1]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]]
+*Uses:* [[§72 Lie Derivatives#^thm-72-6|§72.6]], [[§72 Lie Derivatives#^ex-72-1|Ex. §72.1]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]]
 
 Example [[§85 Lie Derivatives of Forms#^ex-85-1|§85.1]] computes $\mathcal{L}_\mathbf{X}$ near the points where $\mathbf{X}$ does not vanish. The next lemma is the step from those points to all of $M$. It is used in the second proof of Theorem [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]](2) and in the proof of Cartan's formula (Theorem [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]]); the proof that the Lie derivative of a vector field is the bracket (Theorem [[§72 Lie Derivatives#^thm-72-6|§72.6]]) has the same three cases.
 
@@ -218,7 +218,7 @@ Lecture 34 gave explanations of (2) and (3), close to proofs, and a proof of (4)
 > [!proof]+ Proof
 > *(Lecture 34 gave explanations of (2) and (3) and a proof of (4). For (2) and (3) the lecture's explanation is given first and then a complete proof; (1) and the details of (4) are filled in. Lee's proof of (2) follows as a second proof, and Lee's proof of (3) is Corollary [[§86 Cartan's Magic Formula#^cor-86-3|§86.3]](2).)*
 >
-> *(1)* Fix $p \in M$. For $|t|$ small, pullback by $\varphi_t$ is linear (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](1)), so
+> *(1)* Fix $p \in M$. For $|t|$ small, pullback by $\varphi_t$ is linear (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](1)), so
 >
 > $$
 > \big(\varphi_t^{\ast}(\alpha + c\,\alpha')\big)_p = (\varphi_t^{\ast}\alpha)_p + c\,(\varphi_t^{\ast}\alpha')_p = \alpha_p(t) + c\,\alpha'_p(t) .
@@ -228,7 +228,7 @@ Lecture 34 gave explanations of (2) and (3), close to proofs, and a proof of (4)
 >
 > *(2), the lecture's explanation.* Very schematically, $\mathcal{L}_\mathbf{X}(\alpha \wedge \beta) = \frac{d}{dt}\big|_{t=0} \varphi_t^{\ast}(\alpha \wedge \beta)$, and pullback fits well with wedge, $\varphi_t^{\ast}(\alpha \wedge \beta) = (\varphi_t^{\ast}\alpha) \wedge (\varphi_t^{\ast}\beta)$. Evaluated on $k + l$ vectors this is a sum over shuffles $\sigma \in \mathrm{Sh}(k, l)$ of $\operatorname{sgn}(\sigma)$ times an ordinary product of a value of $\varphi_t^{\ast}\alpha$ and a value of $\varphi_t^{\ast}\beta$. The ordinary product rule of calculus gives a plus sign, and reconstituting the whole thing gives no additional signs.
 >
-> *(2), proof* *(filled in; it makes the explanation precise)*. Fix $p \in M$. For $|t|$ small, $p \in M_t$, and Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](2), applied to the smooth map $\varphi_t : M_t \to M$ at the point $p$, gives
+> *(2), proof* *(filled in; it makes the explanation precise)*. Fix $p \in M$. For $|t|$ small, $p \in M_t$, and Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](2), applied to the smooth map $\varphi_t : M_t \to M$ at the point $p$, gives
 >
 > $$
 > (\alpha \wedge \beta)_p(t) = \big(\varphi_t^{\ast}(\alpha \wedge \beta)\big)_p = (\varphi_t^{\ast}\alpha)_p \wedge (\varphi_t^{\ast}\beta)_p = \alpha_p(t) \wedge \beta_p(t) .
@@ -300,12 +300,12 @@ Lecture 34 gave explanations of (2) and (3), close to proofs, and a proof of (4)
 
 ^pf-85-4
 
-*Uses:* [[§86 Cartan's Magic Formula#^cor-86-3|§86.3]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]], [[§85 Lie Derivatives of Forms#^lem-85-1|§85.1]], [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]], [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]], [[§85 Lie Derivatives of Forms#^def-85-2|Def. §85.2]], [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§85 Lie Derivatives of Forms#^def-85-1|Def. §85.1]], [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]], [[§69 Maximal Integral Curves and Flows#^prop-69-5|§69.5]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§79 Pullbacks of Linear Forms#^def-79-1|Def. §79.1]]
+*Uses:* [[§86 Cartan's Magic Formula#^cor-86-3|§86.3]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]], [[§85 Lie Derivatives of Forms#^lem-85-1|§85.1]], [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]], [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]], [[§85 Lie Derivatives of Forms#^def-85-2|Def. §85.2]], [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§85 Lie Derivatives of Forms#^def-85-1|Def. §85.1]], [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]], [[§69 Maximal Integral Curves and Flows#^prop-69-5|§69.5]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§79 Pullbacks of Linear Forms#^def-79-1|Def. §79.1]]
 
 > [!proof]+ Second proof of (2)
-> *(Lee's proof: Proposition 12.32, with the same technique for Proposition 14.33, whose details Lee leaves as Exercise 14.34. Written out here.)* Both sides of (2) are smooth $(k + l)$-forms (Lemma [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]] and Proposition [[§80 Differential Forms on Manifolds#^prop-80-4|§80.4]]). By Lemma [[§85 Lie Derivatives of Forms#^lem-85-3|§85.3]] it suffices to compare them at the points where $\mathbf{X}$ does not vanish and at the points outside $\operatorname{supp}\mathbf{X}$.
+> *(Lee's proof: Proposition 12.32, with the same technique for Proposition 14.33, whose details Lee leaves as Exercise 14.34. Written out here.)* Both sides of (2) are smooth $(k + l)$-forms (Lemma [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]] and Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]]). By Lemma [[§85 Lie Derivatives of Forms#^lem-85-3|§85.3]] it suffices to compare them at the points where $\mathbf{X}$ does not vanish and at the points outside $\operatorname{supp}\mathbf{X}$.
 >
-> *Points $q$ with $\mathbf{X}_q \neq 0$.* Take coordinates $(x^1, \ldots, x^m)$ on a neighbourhood $U$ of $q$ with $\mathbf{X} = \partial/\partial x^1$ (Lemma [[§72 Lie Derivatives#^lem-72-5|§72.5]]). As in Example [[§85 Lie Derivatives of Forms#^ex-85-1|§85.1]], for $x$ near $q$ and $|t|$ small the flow is $\varphi_t(x) = x + te_1$ and stays in $U$, so near $q$ the Lie derivative of a form is computed from its restriction to $U$. On $U$ write $\alpha = \sum_A f_A\, dx^A$ and $\beta = \sum_B h_B\, dx^B$. Both sides of (2) are linear in $\alpha$ and in $\beta$ (by (1) and Proposition [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]](1)), so it suffices to take one term of each: $\alpha = f\, dx^A$ and $\beta = h\, dx^B$, with $f, h$ smooth. Then $\alpha \wedge \beta = fh\; dx^A \wedge dx^B$. For a smooth function $g$, the computation of Example [[§85 Lie Derivatives of Forms#^ex-85-1|§85.1]] applies to $g\, dx^A \wedge dx^B$ word for word: $\varphi_t^{\ast}(dx^a) = dx^a$ for every $a$, so $\varphi_t^{\ast}(dx^A \wedge dx^B) = dx^A \wedge dx^B$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](2)), and $\varphi_t^{\ast}(g\, dx^A \wedge dx^B) = (g \circ \varphi_t)\, dx^A \wedge dx^B$, a function of $t$ times a fixed vector at each point; so
+> *Points $q$ with $\mathbf{X}_q \neq 0$.* Take coordinates $(x^1, \ldots, x^m)$ on a neighbourhood $U$ of $q$ with $\mathbf{X} = \partial/\partial x^1$ (Lemma [[§72 Lie Derivatives#^lem-72-5|§72.5]]). As in Example [[§85 Lie Derivatives of Forms#^ex-85-1|§85.1]], for $x$ near $q$ and $|t|$ small the flow is $\varphi_t(x) = x + te_1$ and stays in $U$, so near $q$ the Lie derivative of a form is computed from its restriction to $U$. On $U$ write $\alpha = \sum_A f_A\, dx^A$ and $\beta = \sum_B h_B\, dx^B$. Both sides of (2) are linear in $\alpha$ and in $\beta$ (by (1) and Proposition [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]](1)), so it suffices to take one term of each: $\alpha = f\, dx^A$ and $\beta = h\, dx^B$, with $f, h$ smooth. Then $\alpha \wedge \beta = fh\; dx^A \wedge dx^B$. For a smooth function $g$, the computation of Example [[§85 Lie Derivatives of Forms#^ex-85-1|§85.1]] applies to $g\, dx^A \wedge dx^B$ word for word: $\varphi_t^{\ast}(dx^a) = dx^a$ for every $a$, so $\varphi_t^{\ast}(dx^A \wedge dx^B) = dx^A \wedge dx^B$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](2)), and $\varphi_t^{\ast}(g\, dx^A \wedge dx^B) = (g \circ \varphi_t)\, dx^A \wedge dx^B$, a function of $t$ times a fixed vector at each point; so
 >
 > $$
 > \mathcal{L}_\mathbf{X}\big(g\; dx^A \wedge dx^B\big) = \frac{\partial g}{\partial x^1}\; dx^A \wedge dx^B .
@@ -327,7 +327,7 @@ Lecture 34 gave explanations of (2) and (3), close to proofs, and a proof of (4)
 
 ^pf-85-4-2
 
-*Uses:* [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]], [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]], [[§80 Differential Forms on Manifolds#^prop-80-4|§80.4]], [[§85 Lie Derivatives of Forms#^lem-85-3|§85.3]], [[§72 Lie Derivatives#^lem-72-5|§72.5]], [[§85 Lie Derivatives of Forms#^ex-85-1|Ex. §85.1]], [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]]
+*Uses:* [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]], [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]], [[§85 Lie Derivatives of Forms#^lem-85-3|§85.3]], [[§72 Lie Derivatives#^lem-72-5|§72.5]], [[§85 Lie Derivatives of Forms#^ex-85-1|Ex. §85.1]], [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]]
 
 ![[m591-81-2.svg]]
 
@@ -410,7 +410,7 @@ So the divergence is the rate at which the flow changes volume: by Corollary [[�
 ^cor-85-7
 
 > [!proof]+ Proof
-> *(Lecture 34; the Jacobian is filled in.)* By Proposition [[§85 Lie Derivatives of Forms#^prop-85-6|§85.6]], $\mathcal{L}_\mathbf{X}\,\mathrm{dvol} = 0 \cdot \mathrm{dvol} = 0$, so $\varphi_t^{\ast}\,\mathrm{dvol} = \mathrm{dvol}$ wherever defined, by Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]]. *The Jacobian.* Write $\varphi_t = (\varphi_t^1, \ldots, \varphi_t^m)$ on $M_t$. Proposition [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]](4), with the identity charts, $F = \varphi_t$, $\omega = \mathrm{dvol}$ and $k = m$ (so $A = B = \{1, \ldots, m\}$ is the only index set), gives
+> *(Lecture 34; the Jacobian is filled in.)* By Proposition [[§85 Lie Derivatives of Forms#^prop-85-6|§85.6]], $\mathcal{L}_\mathbf{X}\,\mathrm{dvol} = 0 \cdot \mathrm{dvol} = 0$, so $\varphi_t^{\ast}\,\mathrm{dvol} = \mathrm{dvol}$ wherever defined, by Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]]. *The Jacobian.* Write $\varphi_t = (\varphi_t^1, \ldots, \varphi_t^m)$ on $M_t$. Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](4), with the identity charts, $F = \varphi_t$, $\omega = \mathrm{dvol}$ and $k = m$ (so $A = B = \{1, \ldots, m\}$ is the only index set), gives
 >
 > $$
 > \varphi_t^{\ast}\,\mathrm{dvol} = \det\Big( \frac{\partial \varphi_t^i}{\partial x^j} \Big)_{i, j = 1, \ldots, m}\; \mathrm{dvol} \qquad \text{on } M_t .
@@ -420,7 +420,7 @@ So the divergence is the rate at which the flow changes volume: by Corollary [[�
 
 ^pf-85-7
 
-*Uses:* [[§85 Lie Derivatives of Forms#^prop-85-6|§85.6]], [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]], [[§80 Differential Forms on Manifolds#^prop-80-5|§80.5]]
+*Uses:* [[§85 Lie Derivatives of Forms#^prop-85-6|§85.6]], [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]]
 
 ![[m591-81-a2.gif|600]]
 
