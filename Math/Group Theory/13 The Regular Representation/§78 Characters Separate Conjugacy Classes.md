@@ -2,20 +2,20 @@
 type: section
 subject: "[[Group Theory]]"
 chapter: 13
-section: 77
+section: 78
 tags: [group-theory, math493]
 ---
-← [[§76 The Peter–Weyl Theorem]] · ↑ [[· 13 The Regular Representation]] · [[§78 Matrix Entries and Frobenius's Group Determinant]] →
+← [[§77 Frobenius's Group Determinant]] · ↑ [[· 13 The Regular Representation]] · [[§79 Consequences of the Peter–Weyl Theorem]] →
 
 *Source: Problem Set 11, Problem 11.3 (submitted). In the submitted proofs, “part ($k$)” means part ($k$) of Problem 11.3, and (11.3.1) is the numbered equation of the submission.*
 
-Conjugate elements have the same character value in every representation (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). Problem 11.3 proves the converse over $\mathbb{C}$: if two elements have the same character value in every representation, they are conjugate. The lecture of 11/30 described this as essentially the first of the two missing facts (the remark [[§75 The Regular Representation and Its Decomposition#^rem-75-2|The Two Facts Still Missing]] in [[§75 The Regular Representation and Its Decomposition|§75]]); that fact is deduced from it at the end of this section (Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]]).
+Conjugate elements have the same character value in every representation (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). Problem 11.3 proves the converse over $\mathbb{C}$: if two elements have the same character value in every representation, they are conjugate. The lecture of 11/30 described this as essentially the first of the two missing facts (the remark [[§75 The Regular Representation and Its Decomposition#^rem-75-3|The Two Facts Still Missing]] in [[§75 The Regular Representation and Its Decomposition|§75]]); that fact is deduced from it at the end of this section (Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]).
 
 Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of order $m$, and $\zeta = e^{2\pi i/m}$. As in the problem set, the letter $e$ is used in two ways: for the identity of $G$, and for an exponent of $g_1$; and $\phi$, $\phi_r$ denote functions $G \to \mathbb{C}$, not the maps $\phi_V$ of [[§76 The Peter–Weyl Theorem|§76]].
 
 ## The Representations $V_j$
 
-> [!definition] Definition §77.1: The Representation $\mathbb{C}^G$ of Functions on $G$
+> [!definition] Definition §78.1: The Representation $\mathbb{C}^G$ of Functions on $G$
 > Let $G$ be a finite group. $\mathbb{C}^G$ is the vector space of all functions $\phi: G \to \mathbb{C}$, with pointwise addition and scalar multiplication, and $G$ acts on it by
 >
 > $$
@@ -24,27 +24,27 @@ Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of orde
 >
 > *Source: PS 11.3*
 
-^def-77-1
+^def-78-1
 
-> [!definition] Definition §77.2: The Subspaces $V_j$
+> [!definition] Definition §78.2: The Subspaces $V_j$
 > Let $g_1 \in G$ have order $m$ and $\zeta = e^{2\pi i/m}$. For an integer $j$,
 >
 > $$
 > V_j = \{\phi \in \mathbb{C}^G : \phi(hg_1) = \zeta^j\,\phi(h) \ \text{ for all } h \in G\},
 > $$
 >
-> a subset of $\mathbb{C}^G$ (Definition [[§77 Characters Separate Conjugacy Classes#^def-77-1|§77.1]]). It depends only on $j$ modulo $m$, because $\zeta^m = 1$.
+> a subset of $\mathbb{C}^G$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-1|§78.1]]). It depends only on $j$ modulo $m$, because $\zeta^m = 1$.
 >
 > *Source: PS 11.3*
 
-^def-77-2
+^def-78-2
 
-> [!theorem] Proposition §77.1: $\mathbb{C}^G$ Is a Representation and $V_j$ a Subrepresentation
-> The rule of Definition [[§77 Characters Separate Conjugacy Classes#^def-77-1|§77.1]] makes $\mathbb{C}^G$ a representation of $G$ (Definition [[§61 Representations and Subrepresentations#^def-61-1|§61.1]]), and every $V_j$ (Definition [[§77 Characters Separate Conjugacy Classes#^def-77-2|§77.2]]) is a subrepresentation (Definition [[§61 Representations and Subrepresentations#^def-61-3|§61.3]]).
+> [!theorem] Proposition §78.1: $\mathbb{C}^G$ Is a Representation and $V_j$ a Subrepresentation
+> The rule of Definition [[§78 Characters Separate Conjugacy Classes#^def-78-1|§78.1]] makes $\mathbb{C}^G$ a representation of $G$ (Definition [[§61 Representations and Subrepresentations#^def-61-1|§61.1]]), and every $V_j$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-2|§78.2]]) is a subrepresentation (Definition [[§61 Representations and Subrepresentations#^def-61-3|§61.3]]).
 >
 > *Source: PS 11.3(1)*
 
-^prop-77-1
+^prop-78-1
 
 > [!proof]+ Proof
 > *Idea:* $g$ acts by changing the argument on the left, and the condition defining $V_j$ concerns multiplication on the right; the two do not interfere.
@@ -84,30 +84,37 @@ Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of orde
 >
 > Hence $g \ast \phi \in V_j$, and $V_j$ is a subrepresentation of $\mathbb{C}^G$.
 
-^pf-77-1
+^pf-78-1
 
-> [!theorem] Lemma §77.2: $\mathbb{C}^G$ Is the Regular Representation
-> For $g \in G$ let $\delta_g \in \mathbb{C}^G$ be the function with $\delta_g(g) = 1$ and $\delta_g(h) = 0$ for $h \neq g$. Then $x \ast \delta_g = \delta_{xg}$ for all $x, g \in G$, and the linear map $\mathbb{C}G \to \mathbb{C}^G$ with $e_g \mapsto \delta_g$ is an isomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) from the regular representation (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]) to $\mathbb{C}^G$ (Definition [[§77 Characters Separate Conjugacy Classes#^def-77-1|§77.1]]).
+> [!theorem] Lemma §78.2: $\mathbb{C}^G$ Is the Regular Representation
+> For $g \in G$ let $\delta_g \in \mathbb{C}^G$ be the function with $\delta_g(g) = 1$ and $\delta_g(h) = 0$ for $h \neq g$. Then $x \ast \delta_g = \delta_{xg}$ for all $x, g \in G$, and the linear map $\mathbb{C}G \to \mathbb{C}^G$ with $e_g \mapsto \delta_g$ is an isomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) from the regular representation (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]) to $\mathbb{C}^G$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-1|§78.1]]).
 >
 > *Source: not from class*
 
-^lem-77-2
+^lem-78-2
 
 > [!proof]+ Proof
 > The functions $\delta_g$, $g \in G$, form a basis of $\mathbb{C}^G$: every $\phi$ is $\sum_g \phi(g)\,\delta_g$, and the coefficients are determined by $\phi$. So $e_g \mapsto \delta_g$ is a linear bijection. For $x, g, h \in G$, $(x \ast \delta_g)(h) = \delta_g(x^{-1}h)$, which is $1$ exactly when $x^{-1}h = g$, that is, when $h = xg$; so $x \ast \delta_g = \delta_{xg}$. This matches $x \star e_g = e_{xg}$, so the map commutes with $G$ on the basis vectors, hence on all of $\mathbb{C}G$ by linearity.
 
-^pf-77-2
+^pf-78-2
+
+> [!remark] Remark: $\mathbb{C}G$ versus Functions on $G$
+> For finite $G$, an element $\sum_g a_ge_g$ of $\mathbb{C}G$ carries the same data as the function $G \to \mathbb{C}$, $g \mapsto a_g$, an element of $\mathbb{C}^G$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-1|§78.1]]; as representations, $\mathbb{C}^G \cong \mathbb{C}G$ by Lemma [[§78 Characters Separate Conjugacy Classes#^lem-78-2|§78.2]]). For infinite $G$ the two differ: $\mathbb{C}G$ consists of the *finite* sums $\sum_g a_ge_g$, while $\mathbb{C}^G$ consists of all functions $G \to \mathbb{C}$. An infinite group usually carries more structure, such as a topology or the structure of a Lie group, and one then works with continuous or smooth functions on it. The notation $\mathbb{C}G$ keeps this distinction in view.
+>
+> *Source: lecture 12/4*
+
+^rem-78-1
 
 So the inverse in $(g \ast \phi)(h) = \phi(g^{-1}h)$ is what makes the functions move in the same way as the basis vectors $e_g$ of the regular representation.
 
-> [!theorem] Proposition §77.3: The Dimension of $V_j$
+> [!theorem] Proposition §78.3: The Dimension of $V_j$
 > Let $N = |G|/m$, and let $h_1, \ldots, h_N$ be representatives of the left cosets of $\langle g_1 \rangle$ in $G$. For $r = 1, \ldots, N$ let $\phi_r: G \to \mathbb{C}$ be the function with
 >
 > $$
 > \phi_r(h_sg_1^k) = \delta_{rs}\,\zeta^{jk} \qquad \text{for } s = 1, \ldots, N \text{ and } k \in \mathbb{Z}.
 > $$
 >
-> Then $\phi_1, \ldots, \phi_N$ is a basis of $V_j$ (Definition [[§77 Characters Separate Conjugacy Classes#^def-77-2|§77.2]]). In particular
+> Then $\phi_1, \ldots, \phi_N$ is a basis of $V_j$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-2|§78.2]]). In particular
 >
 > $$
 > \dim V_j = \frac{|G|}{m}.
@@ -115,7 +122,7 @@ So the inverse in $(g \ast \phi)(h) = \phi(g^{-1}h)$ is what makes the functions
 >
 > *Source: PS 11.3(2)*
 
-^prop-77-3
+^prop-78-3
 
 > [!proof]+ Proof
 > *Idea:* a function in $V_j$ is determined by its value at one point of each coset of $\langle g_1 \rangle$, and these values are arbitrary.
@@ -152,14 +159,14 @@ So the inverse in $(g \ast \phi)(h) = \phi(g^{-1}h)$ is what makes the functions
 > \dim V_j = N = \frac{|G|}{m} .
 > $$
 
-^pf-77-3
+^pf-78-3
 
 ## The Character of $V_j$
 
 $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle g_1 \rangle = gh\langle g_1 \rangle$, and $(G/\langle g_1 \rangle)^g$ denotes the set of cosets fixed by $g$.
 
-> [!theorem] Proposition §77.4: The Character of $V_j$ by Fixed Cosets
-> Let $g \in G$. If $g$ fixes the coset $h\langle g_1 \rangle$, that is, $gh\langle g_1 \rangle = h\langle g_1 \rangle$, then there is an integer $e(g, h)$ with $gh = h\,g_1^{e(g, h)}$; it is unique modulo $m$ and depends, modulo $m$, only on the coset $h\langle g_1 \rangle$. The character (Definition [[§67 Characters of Representations#^def-67-1|§67.1]]) of $V_j$ (Definition [[§77 Characters Separate Conjugacy Classes#^def-77-2|§77.2]]) is
+> [!theorem] Proposition §78.4: The Character of $V_j$ by Fixed Cosets
+> Let $g \in G$. If $g$ fixes the coset $h\langle g_1 \rangle$, that is, $gh\langle g_1 \rangle = h\langle g_1 \rangle$, then there is an integer $e(g, h)$ with $gh = h\,g_1^{e(g, h)}$; it is unique modulo $m$ and depends, modulo $m$, only on the coset $h\langle g_1 \rangle$. The character (Definition [[§67 Characters of Representations#^def-67-1|§67.1]]) of $V_j$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-2|§78.2]]) is
 >
 > $$
 > \chi_{V_j}(g) = \sum_{h\langle g_1 \rangle \in (G/\langle g_1 \rangle)^g} \zeta^{-j\,e(g, h)}.
@@ -167,7 +174,7 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 >
 > *Source: PS 11.3(3)*
 
-^prop-77-4
+^prop-78-4
 
 > [!proof]+ Proof
 > *Idea:* in the basis $\phi_1, \ldots, \phi_N$, the element $g$ maps each basis vector to a multiple of one basis vector; a diagonal entry is nonzero only for a coset that $g$ fixes, and there it is $\zeta^{-j\,e(g, h)}$.
@@ -214,10 +221,10 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 > \chi_{V_j}(g) = \operatorname{Tr} \rho_{V_j}(g) = \sum_{h\langle g_1 \rangle \in (G/\langle g_1 \rangle)^g} \zeta^{-j\, e(g, h)} .
 > $$
 
-^pf-77-4
+^pf-78-4
 
-> [!theorem] Proposition §77.5: The Character of $V_j$ by Conjugates
-> For $g \in G$ and an integer $e$ let $n_e(g) = \#\{h \in G : h^{-1}gh = g_1^e\}$. Then the character of $V_j$ (Definition [[§77 Characters Separate Conjugacy Classes#^def-77-2|§77.2]]) is
+> [!theorem] Proposition §78.5: The Character of $V_j$ by Conjugates
+> For $g \in G$ and an integer $e$ let $n_e(g) = \#\{h \in G : h^{-1}gh = g_1^e\}$. Then the character of $V_j$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-2|§78.2]]) is
 >
 > $$
 > \chi_{V_j}(g) = \frac{1}{m}\sum_{e=0}^{m-1} n_e(g)\,\zeta^{-ej}.
@@ -225,7 +232,7 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 >
 > *Source: PS 11.3(4)*
 
-^prop-77-5
+^prop-78-5
 
 > [!proof]+ Proof
 > *Idea:* $g$ fixes the coset of $h$ exactly when $h^{-1}gh$ is a power $g_1^e$ of $g_1$; each fixed coset has $m$ elements $h$, all with the same $e$.
@@ -254,13 +261,13 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 > \chi_{V_j}(g) = \frac{1}{m} \sum_{e=0}^{m-1} n_e(g)\, \zeta^{-ej} .
 > $$
 
-^pf-77-5
+^pf-78-5
 
-> [!example] Example §77.1: The Representations $V_j$ for $S_3$ and $g_1 = (1\,2\,3)$
-> Let $G = S_3$ and $g_1 = (1\,2\,3)$, so $m = 3$, $\zeta = \omega = e^{2\pi i/3}$, and $\langle g_1 \rangle = A_3$ has the two cosets $A_3$ and $sA_3$ with $s = (1\,2)$. Each $V_j$ has dimension $6/3 = 2$ (Proposition [[§77 Characters Separate Conjugacy Classes#^prop-77-3|§77.3]]).
+> [!example] Example §78.1: The Representations $V_j$ for $S_3$ and $g_1 = (1\,2\,3)$
+> Let $G = S_3$ and $g_1 = (1\,2\,3)$, so $m = 3$, $\zeta = \omega = e^{2\pi i/3}$, and $\langle g_1 \rangle = A_3$ has the two cosets $A_3$ and $sA_3$ with $s = (1\,2)$. Each $V_j$ has dimension $6/3 = 2$ (Proposition [[§78 Characters Separate Conjugacy Classes#^prop-78-3|§78.3]]).
 >
 > 1. *The numbers $n_e$.* $n_e(e) = 6$ for $e = 0$ and $0$ for $e = 1, 2$. For $g = g_1$: $h^{-1}g_1h = g_1$ for the three $h \in A_3$ and $h^{-1}g_1h = g_1^2$ for the three transpositions $h$, so $n_0 = 0$, $n_1 = 3$, $n_2 = 3$. A transposition is not conjugate to a power of $g_1$, so all its $n_e$ are $0$.
-> 2. *The characters.* By Proposition [[§77 Characters Separate Conjugacy Classes#^prop-77-5|§77.5]], on the classes of $e$, $(1\,2)$, $(1\,2\,3)$,
+> 2. *The characters.* By Proposition [[§78 Characters Separate Conjugacy Classes#^prop-78-5|§78.5]], on the classes of $e$, $(1\,2)$, $(1\,2\,3)$,
 >
 > $$
 > \chi_{V_j} = \big(2,\ 0,\ \omega^{-j} + \omega^{-2j}\big) = \begin{cases} (2, 0, 2) & j = 0, \\ (2, 0, -1) & j = 1, 2. \end{cases}
@@ -269,22 +276,24 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 > 3. *Which representations.* $(2, 0, 2) = (1, 1, 1) + (1, -1, 1)$, so $V_0$ is isomorphic to the sum of the trivial and the sign representation, and $(2, 0, -1) = \chi_U$, so $V_1$ and $V_2$ are both isomorphic to $U$ (Example [[§67 Characters of Representations#^ex-67-1|§67.1]], Corollary [[§71 The Character Table#^cor-71-11|§71.11]]).
 > 4. *The sum.* $\chi_{V_0} + \chi_{V_1} + \chi_{V_2} = (6, 0, 0)$, the character of the regular representation (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]]): the trivial and the sign representation once, and $U$ twice, as on the hexagon (Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]).
 >
+> *$S_3$ thread:* previous Example [[§77 Frobenius's Group Determinant#^ex-77-2|§77.2]]; next Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-1|§79.1]].
+>
 > *Source: not from class*
 
-^ex-77-1
+^ex-78-1
 
 ![[m493-77-1.svg]]
 
-*(Not from lecture; figure added.)* The basis $\phi_1$, $\phi_2$ of $V_j$ in Example [[§77 Characters Separate Conjugacy Classes#^ex-77-1|§77.1]], with $h_1 = e$ and $h_2 = s$ (Proposition [[§77 Characters Separate Conjugacy Classes#^prop-77-3|§77.3]]). Each $\phi_r$ lives on one coset of $\langle g_1 \rangle$: there its values are $1$, $\zeta^j$, $\zeta^{2j}$, and on the other coset it is $0$. An element $g$ moves $\phi_r$ to a multiple of the basis function that lives on the coset $gh_r\langle g_1 \rangle$.
+*(Not from lecture; figure added.)* The basis $\phi_1$, $\phi_2$ of $V_j$ in Example [[§78 Characters Separate Conjugacy Classes#^ex-78-1|§78.1]], with $h_1 = e$ and $h_2 = s$ (Proposition [[§78 Characters Separate Conjugacy Classes#^prop-78-3|§78.3]]). Each $\phi_r$ lives on one coset of $\langle g_1 \rangle$: there its values are $1$, $\zeta^j$, $\zeta^{2j}$, and on the other coset it is $0$. An element $g$ moves $\phi_r$ to a multiple of the basis function that lives on the coset $gh_r\langle g_1 \rangle$.
 
 ## The Theorem and Two Consequences
 
-> [!theorem] Theorem §77.6: Characters Separate Conjugacy Classes
-> Let $G$ be a finite group, and let $g_1, g_2 \in G$ satisfy $\chi_V(g_1) = \chi_V(g_2)$ for every finite-dimensional complex representation $V$ of $G$. Then $n_e(g_1) = n_e(g_2)$ for every $0 \leq e \leq m - 1$ (with $n_e$ as in Proposition [[§77 Characters Separate Conjugacy Classes#^prop-77-5|§77.5]]), and $g_2$ is conjugate to $g_1$.
+> [!theorem] Theorem §78.6: Characters Separate Conjugacy Classes
+> Let $G$ be a finite group, and let $g_1, g_2 \in G$ satisfy $\chi_V(g_1) = \chi_V(g_2)$ for every finite-dimensional complex representation $V$ of $G$. Then $n_e(g_1) = n_e(g_2)$ for every $0 \leq e \leq m - 1$ (with $n_e$ as in Proposition [[§78 Characters Separate Conjugacy Classes#^prop-78-5|§78.5]]), and $g_2$ is conjugate to $g_1$.
 >
 > *Source: PS 11.3(5)*
 
-^thm-77-6
+^thm-78-6
 
 > [!proof]+ Proof
 > *Idea:* the characters of $V_0, \ldots, V_{m-1}$ at $g$ are $m$ linear combinations of the numbers $n_e(g)$, with an invertible Vandermonde matrix of coefficients; so equal characters give equal $n_e$, and $n_1(g_1) \geq 1$.
@@ -317,50 +326,30 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 >
 > Therefore $g_2$ is conjugate to $g_1$.
 
-^pf-77-6
+^pf-78-6
 
 > [!remark]- Connections
 > - Linear Algebra: the determinant of a Vandermonde matrix is the product of the differences of its nodes, [[§37 Determinants#^ladr-9-67|LADR 9.67]]; it is nonzero exactly when the nodes are distinct.
 
 Only the $m$ representations $V_0, \ldots, V_{m-1}$ are used in the proof, not all representations of $G$.
 
-> [!theorem] Corollary §77.7: Conjugate Exactly When All Characters Agree
+> [!theorem] Corollary §78.7: Conjugate Exactly When All Characters Agree
 > Let $G$ be a finite group and $g_1, g_2 \in G$. Then $g_1$ and $g_2$ are conjugate if and only if $\chi_V(g_1) = \chi_V(g_2)$ for every finite-dimensional complex representation $V$ of $G$; and also if and only if $\chi_S(g_1) = \chi_S(g_2)$ for every finite-dimensional simple complex representation $S$.
 >
 > *Source: not from class*
 
-^cor-77-7
+^cor-78-7
 
 > [!proof]+ Proof
-> If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). The converse for all $V$ is Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]]. Finally, every character is a sum of characters of simple representations (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1), with Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
+> If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). The converse for all $V$ is Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]. Finally, every character is a sum of characters of simple representations (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1), with Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
 
-^pf-77-7
+^pf-78-7
 
-*Uses:* [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]
+*Uses:* [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]
 
 The next lemma replaces the tensor product, which these notes have only in outline.
 
-> [!theorem] Lemma §77.8: The Product of Two Characters Is a Character
-> Let $V$ and $W$ be finite-dimensional representations of a group $G$ over a field $k$. Then the representation $\operatorname{Hom}(V^\vee, W)$ (Definitions [[§69 Dual Representations#^def-69-4|§69.4]] and [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]]) has the character
->
-> $$
-> \chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_V(g)\,\chi_W(g).
-> $$
->
-> *Source: not from class*
-
-^lem-77-8
-
-> [!proof]+ Proof
-> By The Character of $\operatorname{Hom}(V, W)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]), applied to $V^\vee$ and $W$, $\chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_W(g)\,\chi_{V^\vee}(g^{-1})$. By The Character of the Dual Representation (Proposition [[§69 Dual Representations#^prop-69-5|§69.5]]), $\chi_{V^\vee}(g^{-1}) = \chi_V\big((g^{-1})^{-1}\big) = \chi_V(g)$.
-
-^pf-77-8
-
-*Uses:* [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]], [[§69 Dual Representations#^prop-69-5|§69.5]]
-
-For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-4|§73.4]], where $V$ itself could be used in place of $V^\vee$.
-
-> [!theorem] Theorem §77.9: The Number of Simple Representations Equals the Number of Conjugacy Classes
+> [!theorem] Theorem §78.8: The Number of Simple Representations Equals the Number of Conjugacy Classes
 > Let $G$ be a finite group with $c$ conjugacy classes, and let $S_1, \ldots, S_r$ be its finite-dimensional simple complex representations, each isomorphism class listed once. Then
 >
 > 1. the characters $\chi_{S_1}, \ldots, \chi_{S_r}$ form a basis of the space $\operatorname{Cl}(G)$ of complex class functions (Definition [[§71 The Character Table#^def-71-1|§71.1]]);
@@ -368,7 +357,7 @@ For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-4|§73.4
 >
 > *Source: lecture 11/30 (stated as still missing); not from class*
 
-^thm-77-9
+^thm-78-8
 
 > [!proof]+ Proof
 > *Idea:* the span of all characters is closed under products and separates the conjugacy classes, so it contains the function that is $1$ on one class and $0$ on the others.
@@ -377,9 +366,9 @@ For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-4|§73.4
 >
 > *Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.* Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-7|§71.7]]).
 >
-> *Step 2: $A$ contains the constant function $1$ and is closed under products.* The constant $1$ is the character of the trivial representation. The product of two characters is a character (Lemma [[§77 Characters Separate Conjugacy Classes#^lem-77-8|§77.8]]), and a product of two linear combinations of characters is a linear combination of products of characters.
+> *Step 2: $A$ contains the constant function $1$ and is closed under products.* The constant $1$ is the character of the trivial representation. The product of two characters is a character (Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]]), and a product of two linear combinations of characters is a linear combination of products of characters.
 >
-> *Step 3: $A$ contains the indicator function of every conjugacy class.* Let $C$ be a conjugacy class and $g \in C$. For every other class $C'$ choose $g' \in C'$. Then $g$ and $g'$ are not conjugate, so by Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]] there is a representation $V$ with $\chi_V(g) \neq \chi_V(g')$. The function
+> *Step 3: $A$ contains the indicator function of every conjugacy class.* Let $C$ be a conjugacy class and $g \in C$. For every other class $C'$ choose $g' \in C'$. Then $g$ and $g'$ are not conjugate, so by Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]] there is a representation $V$ with $\chi_V(g) \neq \chi_V(g')$. The function
 >
 > $$
 > f_{C'} = \frac{\chi_V - \chi_V(g') \cdot 1}{\chi_V(g) - \chi_V(g')}
@@ -389,8 +378,16 @@ For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-4|§73.4
 >
 > *Conclusion.* The indicator functions of the $c$ classes form a basis of $\operatorname{Cl}(G)$ (Proposition [[§71 The Character Table#^prop-71-1|§71.1]]), so $A = \operatorname{Cl}(G)$. By Step 1, $\chi_{S_1}, \ldots, \chi_{S_r}$ is a basis of $\operatorname{Cl}(G)$, and $r = \dim\operatorname{Cl}(G) = c$.
 
-^pf-77-9
+^pf-78-8
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§71 The Character Table#^prop-71-7|§71.7]], [[§77 Characters Separate Conjugacy Classes#^lem-77-8|§77.8]], [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], [[§71 The Character Table#^prop-71-1|§71.1]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§71 The Character Table#^prop-71-7|§71.7]], [[§73 The Character Table of S₄#^lem-73-5|§73.5]], [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], [[§71 The Character Table#^prop-71-1|§71.1]]
 
-So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor-71-8|§71.8]] is always an equality, and the character table is a square table. Over $\mathbb{R}$ this fails: $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes and three simple real representations (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). The proof above uses $\mathbb{C}$ through Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], where the $m$-th roots of unity are needed.
+So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor-71-8|§71.8]] is always an equality, and the character table is a square table.
+
+> [!example] Example §78.2: Over $\mathbb{R}$ the Character Table Need Not Be Square
+> $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes, but up to isomorphism only three simple real representations: the trivial one, the sign-like one $j \mapsto (-1)^j$, and the rotation representation on $\mathbb{R}^2$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). So Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]] fails over $\mathbb{R}$. Its proof uses $\mathbb{C}$ through Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], where the $m$-th roots of unity are needed.
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]].
+>
+> *Source: not from class*
+
+^ex-78-2

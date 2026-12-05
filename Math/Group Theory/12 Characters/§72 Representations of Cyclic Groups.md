@@ -188,6 +188,8 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 > 2. *Compared with the lecture of 11/18.* The rows $\chi_0$ and $\chi_2$ for $N = 4$ are the trivial representation and the representation $(-1)^k$ of Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]. The rows $\chi_1$ and $\chi_3$ are the further representations over $\mathbb{C}$ announced there. They are not defined over $\mathbb{R}$, since their values are not real.
 > 3. *These are complete character tables.* By Proposition [[§72 Representations of Cyclic Groups#^prop-72-4|§72.4]] the rows belong to $N$ pairwise non-isomorphic simple representations, and by Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]] there are no others. So each table is the character table of $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ in the sense of Definition [[§67 Characters of Representations#^def-67-2|§67.2]].
 >
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§69 Dual Representations#^ex-69-4|§69.4]]; next Example [[§72 Representations of Cyclic Groups#^ex-72-2|§72.2]].
+>
 > *Source: board 11/20*
 
 ^ex-72-1
@@ -320,6 +322,7 @@ This is WS 16.4(2) (Proposition [[§67 Characters of Representations#^prop-67-6|
 > 5. *The diagonal form* (not from class). With $P = \left(\begin{smallmatrix} 1 & 1 \\ -i & i \end{smallmatrix}\right)$, whose columns are the two eigenvectors, $P^{-1}JP = \left(\begin{smallmatrix} i & 0 \\ 0 & -i \end{smallmatrix}\right)$. So $S = P^{-1}$ in Corollary [[§72 Representations of Cyclic Groups#^cor-72-8|§72.8]].
 >
 > So a representation that is simple over $\mathbb{R}$ can split over $\mathbb{C}$.
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]]; next Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]].
 >
 > *Source: lecture 11/20; parts (2), (4) and (5) not from class*
 
@@ -376,13 +379,14 @@ This is WS 16.4(2) (Proposition [[§67 Characters of Representations#^prop-67-6|
 Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]] is a statement about $\mathbb{C}$. The board of 11/18 announced what happens for $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{R}$ (Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]](3)), and the lecture of 11/20 ended with an example in characteristic $p$.
 
 > [!example] Example §72.4: The Rotation Representation of $\mathbb{Z}/4\mathbb{Z}$, Worked Out
-> Let $\mathbb{Z}/4\mathbb{Z}$ act on $\mathbb{R}^2$, and by the same formula on $\mathbb{C}^2$, by $\rho(k) = J^k$ with $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$, the rotation by $90^\circ$ (Example [[§69 Dual Representations#^ex-69-3|§69.3]]).
+> Let $\mathbb{Z}/4\mathbb{Z}$ act on $\mathbb{R}^2$, and by the same formula on $\mathbb{C}^2$, by $\rho(k) = J^k$ with $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$, the rotation by $90^\circ$ (Example [[§69 Dual Representations#^ex-69-4|§69.4]]).
 >
 > 1. $\mathbb{R}^2$ is a simple representation of $\mathbb{Z}/4\mathbb{Z}$.
 > 2. $\operatorname{Hom}_{\mathbb{Z}/4\mathbb{Z}}(\mathbb{R}^2, \mathbb{R}^2) = \left\{ \left(\begin{smallmatrix} a & b \\ -b & a \end{smallmatrix}\right) : a, b \in \mathbb{R} \right\}$. It is $2$-dimensional, with basis $I$, $J$.
 > 3. $\mathbb{C}^2$ is not simple: $L = \operatorname{span}_{\mathbb{C}}\left\{\left(\begin{smallmatrix} 1 \\ -i \end{smallmatrix}\right)\right\}$ is a subrepresentation with $L \neq \{0\}$ and $L \neq \mathbb{C}^2$.
 >
 > The splitting $\mathbb{C}^2 = L \oplus L'$ into two lines is Example [[§72 Representations of Cyclic Groups#^ex-72-2|§72.2]].
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-2|§72.2]]; next Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]].
 >
 > *Source: PS 10.4(1)–(3)*
 
@@ -489,7 +493,7 @@ Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the resul
 > J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \qquad J^2 = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}, \qquad J^4 = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix},
 > $$
 >
-> the rotation of the plane by $90^\circ$. Since $J^4 = I$, the rule $\rho_R(k) = J^k$ is well defined for $k \in \mathbb{Z}/4\mathbb{Z}$ and makes $R = \mathbb{R}^2$ a representation of $G$ (the representation of Example [[§69 Dual Representations#^ex-69-3|§69.3]]). The board lists three representations over $\mathbb{R}$: the trivial one; the one-dimensional representation in which $k$ acts by $(-1)^k$; and $R$.
+> the rotation of the plane by $90^\circ$. Since $J^4 = I$, the rule $\rho_R(k) = J^k$ is well defined for $k \in \mathbb{Z}/4\mathbb{Z}$ and makes $R = \mathbb{R}^2$ a representation of $G$ (the representation of Example [[§69 Dual Representations#^ex-69-4|§69.4]]). The board lists three representations over $\mathbb{R}$: the trivial one; the one-dimensional representation in which $k$ acts by $(-1)^k$; and $R$.
 >
 > |  | $0$ | $1$ | $2$ | $3$ |
 > |---|---|---|---|---|
@@ -509,6 +513,7 @@ Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the resul
 > 5. *The rows are orthogonal* (check, not from class): $\langle \chi_{\mathrm{triv}}, \chi_{(-1)^k} \rangle = \frac14(1 - 1 + 1 - 1) = 0$,  $\langle \chi_{\mathrm{triv}}, \chi_R \rangle = \frac14(2 + 0 - 2 + 0) = 0$,  $\langle \chi_{(-1)^k}, \chi_R \rangle = \frac14(2 - 0 - 2 - 0) = 0$, and $\langle \chi_{\mathrm{triv}}, \chi_{\mathrm{triv}} \rangle = \langle \chi_{(-1)^k}, \chi_{(-1)^k} \rangle = \frac14 \cdot 4 = 1$.
 >
 > The simplicity of $R$ over $\mathbb{R}$, a basis of $\operatorname{Hom}_G(R, R)$, and a subrepresentation of $\mathbb{C}^2$ are Problem 10.4 of Problem Set 10, worked out in Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]].
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]].
 >
 > *Source: lecture 11/18; part (5) not from class*
 

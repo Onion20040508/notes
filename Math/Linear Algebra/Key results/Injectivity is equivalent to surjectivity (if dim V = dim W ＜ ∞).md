@@ -26,7 +26,7 @@ tags: [linear-algebra, hub]
 - [[§36 Submersions#^prop-36-1|Proposition §36.1: Dimension Constraints]]
 
 ## Used in (Group Theory)
-- [[§76 The Peter–Weyl Theorem#^thm-76-6|Theorem §76.6: The Peter–Weyl Theorem for Finite Groups]]
+- [[§76 The Peter–Weyl Theorem#^thm-76-8|Theorem §76.8: The Peter–Weyl Theorem for Finite Groups]]
 
 ## Connections
 - Matrix and operator consequences: [[§10 Invertibility and Isomorphisms#^ladr-3-68|ST = I ⟺ TS = I (on vector spaces of the same dimension)]]. Eigenvalue criterion: [[§14 Invariant Subspaces#^ladr-5-7|Equivalent conditions to be an eigenvalue]].

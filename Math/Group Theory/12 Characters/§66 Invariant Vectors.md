@@ -551,6 +551,8 @@ Worksheet 15's formula therefore generalizes Burnside's Lemma from permutation r
 >
 > as it must be: $U_2^{S_3} = U_2 \cap U_1 = \{0\}$, since $3 \neq 0$ in $k$.
 >
+> *$S_3$ thread:* previous Example [[§65 Simple Representations#^ex-65-1|§65.1]]; next Example [[§67 Characters of Representations#^ex-67-1|§67.1]].
+>
 > *Source: not from class*
 
 ^ex-66-4

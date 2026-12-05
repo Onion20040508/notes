@@ -9,7 +9,7 @@ tags: [group-theory, math493]
 
 *Source: Problem Set 11, Problems 11.1 and 11.2 (submitted). In the submitted proofs, “part ($k$)” means part ($k$) of the same problem, and (11.1.1), (11.2.1), (11.2.2) are the numbered equations of the submission.*
 
-Two more groups are treated with the tools of this chapter. For the quaternion group $Q_8$ the problem set studies one representation: its character is real, it is simple, and yet it cannot be written with real matrices. For the alternating group $A_4$ it finds the conjugacy classes and four simple representations; since there are four conjugacy classes, these are all (Corollary [[§74 The Groups Q₈ and A₄#^cor-74-9|§74.9]]).
+Two more groups are treated with the tools of this chapter. For the quaternion group $Q_8$ the problem set studies one representation: its character is real, it is simple, and yet it cannot be written with real matrices. For the alternating group $A_4$ it finds the conjugacy classes and four simple representations; since there are four conjugacy classes, these are all (Corollary [[§74 The Groups Q₈ and A₄#^cor-74-11|§74.11]]).
 
 ## The Quaternion Group $Q_8$
 
@@ -230,13 +230,72 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 
 *Uses:* [[§74 The Groups Q₈ and A₄#^prop-74-4|§74.4]]
 
+> [!theorem] Lemma §74.6: The Conjugacy Classes of $Q_8$
+> $Q_8$ (Definition [[§74 The Groups Q₈ and A₄#^def-74-1|§74.1]]) has five conjugacy classes:
+>
+> $$
+> \{\mathrm{Id}_2\}, \qquad \{-\mathrm{Id}_2\}, \qquad \{I, -I\}, \qquad \{J, -J\}, \qquad \{K, -K\}.
+> $$
+>
+> *Source: not from class*
+
+^lem-74-6
+
+> [!proof]+ Proof
+> $\pm\mathrm{Id}_2$ are scalar matrices, so they commute with every $g$ and form one-element classes. Conjugation by $\pm g$ is the same as conjugation by $g$, since $(-g)X(-g)^{-1} = gXg^{-1}$. By the relations of Lemma [[§74 The Groups Q₈ and A₄#^lem-74-1|§74.1]], with $J^{-1} = -J$ and $K^{-1} = -K$,
+>
+> $$
+> JIJ^{-1} = -JIJ = KJ = -I, \qquad KIK^{-1} = -KIK = -JK = -I,
+> $$
+>
+> and $I$, $\pm\mathrm{Id}_2$ commute with $I$. So the class of $I$ is $\{I, -I\}$. The relations are unchanged by the cyclic substitution $I \to J \to K \to I$, so the same computation gives the classes $\{J, -J\}$ and $\{K, -K\}$. The five sets cover the eight elements of $Q_8$.
+
+^pf-74-6
+
+*Uses:* [[§74 The Groups Q₈ and A₄#^lem-74-1|§74.1]]
+
+> [!theorem] Proposition §74.7: The Character Table of $Q_8$
+> Up to isomorphism, the simple complex representations of $Q_8$ are four one-dimensional representations $\chi_0, \chi_I, \chi_J, \chi_K$ and the two-dimensional representation $W$ (Definition [[§74 The Groups Q₈ and A₄#^def-74-2|§74.2]]), with the character table
+>
+> $$
+> \begin{array}{c|ccccc}
+> & \mathrm{Id}_2 & -\mathrm{Id}_2 & \pm I & \pm J & \pm K \\ \hline
+> \chi_0 & 1 & 1 & 1 & 1 & 1 \\
+> \chi_I & 1 & 1 & 1 & -1 & -1 \\
+> \chi_J & 1 & 1 & -1 & 1 & -1 \\
+> \chi_K & 1 & 1 & -1 & -1 & 1 \\
+> \chi_W & 2 & -2 & 0 & 0 & 0
+> \end{array}
+> $$
+>
+> Here $\chi_X$ ($X = I, J, K$) is $1$ on $\pm\mathrm{Id}_2$ and $\pm X$, and $-1$ on the other four elements.
+>
+> *Source: not from class*
+
+^prop-74-7
+
+> [!proof]+ Proof
+> *Idea:* the sign of a quaternion does not matter for the one-dimensional representations, so they come from the Klein four-group; with $W$ they are as many as conjugacy classes.
+>
+> *The one-dimensional representations.* Let $\pi: Q_8 \to \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ send $\pm\mathrm{Id}_2$, $\pm I$, $\pm J$, $\pm K$ to $(0, 0)$, $(1, 0)$, $(0, 1)$, $(1, 1)$. It is a homomorphism: the sign of a product does not affect $\pi$, and the products of $I, J, K$ in Lemma [[§74 The Groups Q₈ and A₄#^lem-74-1|§74.1]] are matched, e.g. $IJ = K$ and $(1, 0) + (0, 1) = (1, 1)$, $I^2 = -\mathrm{Id}_2$ and $(1, 0) + (1, 0) = (0, 0)$. For $u, v \in \{0, 1\}$, $(a, b) \mapsto (-1)^{ua + vb}$ is a homomorphism $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z} \to \mathbb{C}^\times$, since the exponent is additive modulo $2$. Composing with $\pi$ gives four homomorphisms $Q_8 \to \mathbb{C}^\times$, that is, four one-dimensional representations (Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]); $(u, v) = (0, 0), (1, 0), (0, 1), (1, 1)$ give $\chi_0$, $\chi_J$, $\chi_I$, $\chi_K$ with the values in the table. A one-dimensional representation is simple, and the four have different characters, so they are pairwise non-isomorphic (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]).
+>
+> *$W$.* $W$ is simple (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-3|§74.3]]), with the character of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-2|§74.2]]. It has dimension $2$, so it is isomorphic to none of the four.
+>
+> *Completeness.* These are five pairwise non-isomorphic simple representations, and $Q_8$ has five conjugacy classes (Lemma [[§74 The Groups Q₈ and A₄#^lem-74-6|§74.6]]). By A Complete List of Simple Representations (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]), every simple complex representation of $Q_8$ is isomorphic to exactly one of them.
+
+^pf-74-7
+
+*Uses:* [[§74 The Groups Q₈ and A₄#^lem-74-1|§74.1]], [[§61 Representations and Subrepresentations#^ex-61-2|Ex. §61.2]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§74 The Groups Q₈ and A₄#^prop-74-3|§74.3]], [[§74 The Groups Q₈ and A₄#^prop-74-2|§74.2]], [[§74 The Groups Q₈ and A₄#^lem-74-6|§74.6]], [[§71 The Character Table#^cor-71-9|§71.9]]
+
+The squares of the dimensions add up to $1 + 1 + 1 + 1 + 4 = 8 = |Q_8|$, as Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]] requires. The dihedral group of order $8$ has the same character table, although it is not isomorphic to $Q_8$ (it has five elements of order $2$, and $Q_8$ has one): a character table does not determine the group.
+
 Compare the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]): that is a real representation which is simple over $\mathbb{R}$ and splits over $\mathbb{C}$. Here the situation is the opposite one: $W$ is simple over $\mathbb{C}$, its character is real, and it does not come from a real representation.
 
 ## The Alternating Group $A_4$
 
 Notation of the submitted solution. It writes $V_4$ for the Klein four-group, which consists of $e$ and the three double transpositions and is called $K$ in the rest of these notes (Definition [[§39 Sources of Normal Subgroups#^def-39-1|§39.1]]); here $V_4$ is not the representation $V_4$ of $S_4$ in [[§73 The Character Table of S₄|§73]]. It writes $Z_G(g)$ for the centralizer, called $C_G(g)$ in these notes (Definition [[§34 Conjugation as an Action and the Class Equation#^def-34-1|§34.1]]), and it composes permutations from right to left, as these notes do.
 
-> [!theorem] Proposition §74.6: The Conjugacy Classes of $A_4$
+> [!theorem] Proposition §74.8: The Conjugacy Classes of $A_4$
 > The alternating group $A_4$ has exactly four conjugacy classes (Definition [[§33 Conjugacy Classes#^def-33-1|§33.1]]):
 >
 > 1. $\{e\}$, of size $1$;
@@ -248,7 +307,7 @@ Notation of the submitted solution. It writes $V_4$ for the Klein four-group, wh
 >
 > *Source: PS 11.2(1)*
 
-^prop-74-6
+^prop-74-8
 
 > [!proof]+ Proof
 > *Idea:* conjugation in $S_4$ relabels the entries of a cycle; the centralizer of $(1\,2\,3)$ in $S_4$ lies in $A_4$, so $s(1\,2\,3)s^{-1}$ is conjugate to $(1\,2\,3)$ inside $A_4$ exactly when $s$ is even.
@@ -327,22 +386,22 @@ Notation of the submitted solution. It writes $V_4$ for the Klein four-group, wh
 >
 > and $1 + 3 + 4 + 4 = 12 = |A_4|$.
 
-^pf-74-6
+^pf-74-8
 
 The problem set points to Problem 5.2 for this part. That problem gives the general criterion (Proposition [[§44 Conjugacy in a Normal Subgroup#^prop-44-1|§44.1]]): for $N \trianglelefteq G$ and $g \in N$, the element $hgh^{-1}$ is conjugate to $g$ in $N$ exactly when $h \in C_G(g)N$. The submitted proof derives the case $N = A_4$, $g = (1\,2\,3)$ directly: there $C_{S_4}(g) \subseteq A_4$, so $C_{S_4}(g)A_4 = A_4$.
 
-> [!theorem] Proposition §74.7: The One-Dimensional Representations of $A_4$
+> [!theorem] Proposition §74.9: The One-Dimensional Representations of $A_4$
 > Let $\omega = e^{2\pi i/3}$. For $c \in \{1, \omega, \omega^2\}$ let $\rho_c: A_4 \to \mathbb{C}^\times$ be the function with
 >
 > $$
 > \rho_c(g) = 1 \ \text{ for } g \in \{e\} \cup D, \qquad \rho_c(g) = c \ \text{ for } g \in C_+, \qquad \rho_c(g) = c^{-1} \ \text{ for } g \in C_-,
 > $$
 >
-> with the classes of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]]. Then $\rho_1$, $\rho_\omega$, $\rho_{\omega^2}$ are homomorphisms, and they are all the homomorphisms $A_4 \to \mathbb{C}^\times$. So, up to isomorphism, $A_4$ has exactly three one-dimensional complex representations; they are simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) and pairwise non-isomorphic.
+> with the classes of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]]. Then $\rho_1$, $\rho_\omega$, $\rho_{\omega^2}$ are homomorphisms, and they are all the homomorphisms $A_4 \to \mathbb{C}^\times$. So, up to isomorphism, $A_4$ has exactly three one-dimensional complex representations; they are simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) and pairwise non-isomorphic.
 >
 > *Source: PS 11.2(2)*
 
-^prop-74-7
+^prop-74-9
 
 > [!proof]+ Proof
 > *Idea:* a homomorphism to $\mathbb{C}^\times$ is constant on conjugacy classes and trivial on commutators, and $(1\,2)(3\,4)$ is a commutator; so only the value $c$ at $(1\,2\,3)$ is free, with $c^3 = 1$. The three candidates exist because they factor through $A_4/V_4$, a cyclic group of order $3$.
@@ -420,15 +479,15 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 > \end{array}
 > $$
 
-^pf-74-7
+^pf-74-9
 
 **Transcription note (PS 11.2(2)).** “Problem 2.4(a)” and “Problem 2.4(b)” in the submitted proof are parts (1) and (2) of Problem 2.4: Characters Are Constant on Conjugacy Classes (Proposition [[§46 Characters#^prop-46-1|§46.1]]) and Characters Kill Commutators (Proposition [[§47 Commutators#^prop-47-1|§47.1]]). That $V_4$ is normal in $A_4$ with $A_4/V_4 \cong \mathbb{Z}/3\mathbb{Z}$ is also part of Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]; the submitted proof shows it directly.
 
 ![[m493-74-5.svg]]
 
-*(Not from lecture; figure added.)* Propositions [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]]–[[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]] in one picture. The twelve elements of $A_4$ fall into the three cosets of $V_4$; the first coset is the union of the classes $\{e\}$ and $D$, the other two are the classes $C_+$ and $C_-$. A one-dimensional representation $\rho_c$ is constant on each coset, with the values $1$, $c$, $c^2$. The last row gives the character of the three-dimensional representation $U$.
+*(Not from lecture; figure added.)* Propositions [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]]–[[§74 The Groups Q₈ and A₄#^prop-74-10|§74.10]] in one picture. The twelve elements of $A_4$ fall into the three cosets of $V_4$; the first coset is the union of the classes $\{e\}$ and $D$, the other two are the classes $C_+$ and $C_-$. A one-dimensional representation $\rho_c$ is constant on each coset, with the values $1$, $c$, $c^2$. The last row gives the character of the three-dimensional representation $U$.
 
-> [!theorem] Proposition §74.8: A Three-Dimensional Simple Representation of $A_4$
+> [!theorem] Proposition §74.10: A Three-Dimensional Simple Representation of $A_4$
 > Let $A_4$ act on $P = \mathbb{C}^4$ by permuting the coordinates, and let
 >
 > $$
@@ -441,11 +500,11 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 > \chi_U = (3, -1, 0, 0) \qquad \text{on the classes } \{e\},\ D,\ C_+,\ C_-
 > $$
 >
-> of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]], and $U$ is simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]).
+> of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]], and $U$ is simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]).
 >
 > *Source: PS 11.2(3)*
 
-^prop-74-8
+^prop-74-10
 
 > [!proof]+ Proof
 > *Idea:* the permutation representation is the trivial line plus $U$, so $\chi_U$ is the number of fixed points minus $1$; then $\dim\operatorname{Hom}_{A_4}(U, U) = \frac{1}{12}(9 + 3) = 1$.
@@ -489,10 +548,10 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 >
 > **Simplicity.** By the simplicity test used in Problem 11.1(2), $U$ is a simple representation of $A_4$ of dimension $3$.
 
-^pf-74-8
+^pf-74-10
 
-> [!theorem] Corollary §74.9: The Character Table of $A_4$
-> Up to isomorphism, the simple complex representations of $A_4$ are exactly $\rho_1$, $\rho_\omega$, $\rho_{\omega^2}$ (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-7|§74.7]]) and $U$ (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]]). The character table (Definition [[§67 Characters of Representations#^def-67-2|§67.2]]) of $A_4$ over $\mathbb{C}$, with $\omega = e^{2\pi i/3}$, is
+> [!theorem] Corollary §74.11: The Character Table of $A_4$
+> Up to isomorphism, the simple complex representations of $A_4$ are exactly $\rho_1$, $\rho_\omega$, $\rho_{\omega^2}$ (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-9|§74.9]]) and $U$ (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-10|§74.10]]). The character table (Definition [[§67 Characters of Representations#^def-67-2|§67.2]]) of $A_4$ over $\mathbb{C}$, with $\omega = e^{2\pi i/3}$, is
 >
 > | class | $\{e\}$ | $D \ni (1\,2)(3\,4)$ | $C_+ \ni (1\,2\,3)$ | $C_- \ni (1\,3\,2)$ |
 > |---|---|---|---|---|
@@ -504,17 +563,17 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 >
 > *Source: not from class*
 
-^cor-74-9
+^cor-74-11
 
 > [!proof]+ Proof
-> *(Not part of the problem set; it completes Problem 11.2.)* The four representations are simple (Propositions [[§74 The Groups Q₈ and A₄#^prop-74-7|§74.7]] and [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]]), and their characters are four different rows, so no two of them are isomorphic (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]). $A_4$ has four conjugacy classes (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]]), so by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-8|§71.8]]) there are at most four pairwise non-isomorphic simple representations over $\mathbb{C}$. Hence every simple representation is isomorphic to one of the four.
+> *(Not part of the problem set; it completes Problem 11.2.)* The four representations are simple (Propositions [[§74 The Groups Q₈ and A₄#^prop-74-9|§74.9]] and [[§74 The Groups Q₈ and A₄#^prop-74-10|§74.10]]), and their characters are four different rows, so no two of them are isomorphic (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]). $A_4$ has four conjugacy classes (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]]), so by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-8|§71.8]]) there are at most four pairwise non-isomorphic simple representations over $\mathbb{C}$. Hence every simple representation is isomorphic to one of the four.
 
-^pf-74-9
+^pf-74-11
 
-*Uses:* [[§74 The Groups Q₈ and A₄#^prop-74-7|§74.7]], [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]], [[§71 The Character Table#^cor-71-8|§71.8]]
+*Uses:* [[§74 The Groups Q₈ and A₄#^prop-74-9|§74.9]], [[§74 The Groups Q₈ and A₄#^prop-74-10|§74.10]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]], [[§71 The Character Table#^cor-71-8|§71.8]]
 
 > [!example] Example §74.1: Restricting the Representations of $S_4$ to $A_4$
-> A representation $V$ of $S_4$ is also a representation of $A_4$: only the elements of $A_4$ are allowed to act. This is the pullback of $V$ along the inclusion $A_4 \to S_4$ (Definition [[§73 The Character Table of S₄#^def-73-1|§73.1]]), and its character is the character of $V$ at the elements of $A_4$ (Lemma [[§73 The Character Table of S₄#^lem-73-11|§73.11]](1)). On the classes $\{e\}$, $D$, $C_+$, $C_-$ of $A_4$ the five simple representations of $S_4$ (Theorem [[§73 The Character Table of S₄#^thm-73-8|§73.8]], over $\mathbb{C}$) have the characters
+> A representation $V$ of $S_4$ is also a representation of $A_4$: only the elements of $A_4$ are allowed to act. This is the pullback of $V$ along the inclusion $A_4 \to S_4$ (Definition [[§73 The Character Table of S₄#^def-73-1|§73.1]]), and its character is the character of $V$ at the elements of $A_4$ (Lemma [[§73 The Character Table of S₄#^lem-73-12|§73.12]](1)). On the classes $\{e\}$, $D$, $C_+$, $C_-$ of $A_4$ the five simple representations of $S_4$ (Theorem [[§73 The Character Table of S₄#^thm-73-9|§73.9]], over $\mathbb{C}$) have the characters
 >
 > | on $A_4$ | $\{e\}$ | $D$ | $C_+$ | $C_-$ | as a representation of $A_4$ |
 > |---|---|---|---|---|---|
@@ -524,9 +583,9 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 > | $V_3 = \operatorname{Hom}(\mathrm{sign}, V_2)$ | $3$ | $-1$ | $0$ | $0$ | isomorphic to $U$ |
 > | the two-dimensional one | $2$ | $2$ | $-1$ | $-1$ | isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$ |
 >
-> 1. The sign is $1$ on $A_4$, so the sign representation becomes trivial, and $V_3$, on which $\sigma$ acts by $\operatorname{sgn}(\sigma)\rho_{V_2}(\sigma)$ (Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]](1)), becomes the same as $V_2$.
-> 2. $V_2$ is the space $U$ of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]], for $k = \mathbb{C}$. It stays simple on $A_4$.
-> 3. The two-dimensional simple representation of $S_4$ (Proposition [[§73 The Character Table of S₄#^prop-73-7|§73.7]]) has the values $2$, $2$, $-1$, $-1$ on $A_4$, because both $C_+$ and $C_-$ consist of $3$-cycles. This is $\rho_\omega + \rho_{\omega^2}$, since $\omega + \omega^2 = -1$. Representations of $A_4$ with the same character are isomorphic (Corollary [[§71 The Character Table#^cor-71-11|§71.11]]), so on $A_4$ it is isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$: a representation that is simple for $S_4$ and not simple for the subgroup $A_4$.
+> 1. The sign is $1$ on $A_4$, so the sign representation becomes trivial, and $V_3$, on which $\sigma$ acts by $\operatorname{sgn}(\sigma)\rho_{V_2}(\sigma)$ (Lemma [[§73 The Character Table of S₄#^lem-73-6|§73.6]](1)), becomes the same as $V_2$.
+> 2. $V_2$ is the space $U$ of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-10|§74.10]], for $k = \mathbb{C}$. It stays simple on $A_4$.
+> 3. The two-dimensional simple representation of $S_4$ (Proposition [[§73 The Character Table of S₄#^prop-73-8|§73.8]]) has the values $2$, $2$, $-1$, $-1$ on $A_4$, because both $C_+$ and $C_-$ consist of $3$-cycles. This is $\rho_\omega + \rho_{\omega^2}$, since $\omega + \omega^2 = -1$. Representations of $A_4$ with the same character are isomorphic (Corollary [[§71 The Character Table#^cor-71-11|§71.11]]), so on $A_4$ it is isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$: a representation that is simple for $S_4$ and not simple for the subgroup $A_4$.
 >
 > *Source: not from class*
 

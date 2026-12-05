@@ -5,17 +5,17 @@ chapter: 13
 section: 79
 tags: [group-theory, math493]
 ---
-← [[§78 Matrix Entries and Frobenius's Group Determinant]] · ↑ [[· 13 The Regular Representation]]
+← [[§78 Characters Separate Conjugacy Classes]] · ↑ [[· 13 The Regular Representation]]
 
 *Source: Worksheet 20, the last worksheet (printed sheet, posted before class). The worksheet is to be done in class from Mon Dec 7; the statements are entered here, and the proofs are to be filled from the class.*
 
-Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once; $\sum_S$ denotes the sum over $S = S_1, \ldots, S_r$. The Peter–Weyl theorem (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-6|§76.6]]) is an isomorphism
+Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once; $\sum_S$ denotes the sum over $S = S_1, \ldots, S_r$. The Peter–Weyl theorem (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]]) is an isomorphism
 
 $$
 \mathbb{C}G \cong \bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i)
 $$
 
-of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2) \star g = h_1gh_2^{-1}$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-1|§76.1]], Definition [[§76 The Peter–Weyl Theorem#^def-76-1|§76.1]]) and on $\operatorname{Hom}(S, S)$ by $(h_1, h_2) \ast \alpha = \rho_S(h_1) \circ \alpha \circ \rho_S(h_2^{-1})$. Worksheet 20 takes invariants and characters of both sides. Invariants under the diagonal copy of $G$ count the simple representations; characters give the orthogonality of the columns of the character table.
+of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2) \star g = h_1gh_2^{-1}$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-1|§76.1]], Definition [[§76 The Peter–Weyl Theorem#^def-76-1|§76.1]]) and on $\operatorname{Hom}(S, S)$ by $(h_1, h_2) \ast \alpha = \rho_S(h_1) \circ \alpha \circ \rho_S(h_2^{-1})$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-3|§76.3]]). Worksheet 20 takes invariants and characters of both sides. Invariants under the diagonal copy of $G$ count the simple representations: the character table is square, which [[§78 Characters Separate Conjugacy Classes|§78]] proved from Problem 11.3 (Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]). Characters give the orthogonality of the columns of the character table, a sum over the simple representations, where row orthogonality (Proposition [[§71 The Character Table#^prop-71-6|§71.6]]) is a sum over the group.
 
 ## Counting Simple Representations
 
@@ -38,7 +38,7 @@ of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2
 > 1. For each simple representation $S$, $\operatorname{Hom}(S, S)^\Delta \cong \operatorname{Hom}_G(S, S)$.
 > 2. $\dim \operatorname{Hom}(S, S)^\Delta = 1$.
 > 3. $\dim (\mathbb{C}G)^\Delta$ is the number of conjugacy classes of $G$.
-> 4. Over $\mathbb{C}$, the number of isomorphism classes of simple representations of $G$ equals the number of conjugacy classes of $G$ (Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]]).
+> 4. Over $\mathbb{C}$, the number of isomorphism classes of simple representations of $G$ equals the number of conjugacy classes of $G$ (Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]).
 >
 > *Source: WS 20.1*
 
@@ -49,7 +49,7 @@ of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2
 
 ^pf-79-1
 
-Two facts already in the notes bear on (1) and (2). The elements $(g, g)$ act on $\operatorname{Hom}(S, S)$ by $\alpha \mapsto \rho_S(g) \circ \alpha \circ \rho_S(g^{-1})$, which is the action of $G$ of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]] (the paragraph after Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]]). For (2), Schur's Lemma over $\mathbb{C}$ gives $\dim\operatorname{Hom}_G(S, S) = 1$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]). Part (4) is Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]], proved in [[§77 Characters Separate Conjugacy Classes|§77]] from Problem 11.3; the worksheet's argument through the Peter–Weyl theorem is a second proof, to be added there.
+Two facts already in the notes bear on (1) and (2). The elements $(g, g)$ act on $\operatorname{Hom}(S, S)$ by $\alpha \mapsto \rho_S(g) \circ \alpha \circ \rho_S(g^{-1})$, which is the action of $G$ of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]] (the paragraph after Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]]). For (2), Schur's Lemma over $\mathbb{C}$ gives $\dim\operatorname{Hom}_G(S, S) = 1$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]). Part (4) is Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]], proved in [[§78 Characters Separate Conjugacy Classes|§78]] from Problem 11.3; the worksheet's argument through the Peter–Weyl theorem is to be added as a second proof of that theorem.
 
 ## Column Orthogonality
 
@@ -69,7 +69,7 @@ Two facts already in the notes bear on (1) and (2). The elements $(g, g)$ act on
 
 ^pf-79-2
 
-The worksheet's hint for (1) is to compute the character of a permutation representation by counting fixed points (Lemma [[§66 Invariant Vectors#^lem-66-14|§66.14]]). Part (2) does not use that $h_1$ and $h_2$ are not conjugate. With the two factors of $G \times G$ exchanged, it is the character formula of Problem 10.3 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]]), whose action is $(g, h) \ast \alpha = \rho_W(h) \circ \alpha \circ \rho_V(g^{-1})$. WS 20.2(4) asks why the equation in (3) is called column orthogonality; to be added from the class.
+The worksheet's hint for (1) is to compute the character of a permutation representation by counting fixed points (Lemma [[§66 Invariant Vectors#^lem-66-14|§66.14]]). Part (2) does not use that $h_1$ and $h_2$ are not conjugate: it is Corollary [[§76 The Peter–Weyl Theorem#^cor-76-2|§76.2]] for $V = S$. WS 20.2(4) asks why the equation in (3) is called column orthogonality; to be added from the class.
 
 > [!theorem] Proposition §79.3: Column Orthogonality for Conjugate Elements
 > Let $G$ be a finite group, $h_1, h_2 \in G$ conjugate elements, $C$ the conjugacy class of $h_1$ (and so of $h_2$), and $C_G(h_1)$ the centralizer of $h_1$ (Definition [[§34 Conjugation as an Action and the Class Equation#^def-34-1|§34.1]]).
@@ -109,6 +109,25 @@ Part (1) is Corollary [[§34 Conjugation as an Action and the Class Equation#^co
 
 *Uses:* [[§67 Characters of Representations#^cor-67-7|§67.7]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-2|§79.2]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]]
 
+> [!proof]+ Second proof (independent of Worksheet 20)
+> *(Not from class.)* Let $g_1, \ldots, g_c$ represent the conjugacy classes $C_1, \ldots, C_c$. By Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]], $r = c$, so $X = \big(\chi_{S_i}(g_j)\big)_{i, j}$ is a square $c \times c$ matrix. Let $D$ be the diagonal matrix with entries $D_{jj} = |C_j|/|G|$. By the orthogonality of the rows over $\mathbb{C}$ (Proposition [[§71 The Character Table#^prop-71-6|§71.6]](2)) and $\chi(g^{-1}) = \overline{\chi(g)}$ (Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]),
+>
+> $$
+> \sum_{j=1}^c \overline{X_{ij}}\,D_{jj}\,X_{kj} = \frac{1}{|G|}\sum_{j=1}^c |C_j|\,\chi_{S_i}(g_j^{-1})\,\chi_{S_k}(g_j) = \langle \chi_{S_i}, \chi_{S_k} \rangle = \begin{cases} 1 & i = k, \\ 0 & i \neq k, \end{cases}
+> $$
+>
+> that is, $\overline{X}\,(DX^T) = I$. For square matrices a one-sided inverse is a two-sided inverse, so also $(DX^T)\,\overline{X} = I$:
+>
+> $$
+> \sum_{i=1}^c D_{jj}\,X_{ij}\,\overline{X_{il}} = \begin{cases} 1 & j = l, \\ 0 & j \neq l, \end{cases} \qquad\text{that is,}\qquad \sum_{i=1}^c \chi_{S_i}(g_j)\,\overline{\chi_{S_i}(g_l)} = \begin{cases} |G|/|C_j| & j = l, \\ 0 & j \neq l. \end{cases}
+> $$
+>
+> Characters are class functions, so for $h_1 \in C_j$ and $h_2 \in C_l$ the left side is the sum in the theorem. Finally $|G|/|C_j| = |C_G(h_1)|$ (Corollary [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]]).
+
+^pf-79-4-2
+
+*Uses:* [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]], [[§71 The Character Table#^prop-71-6|§71.6]], [[§67 Characters of Representations#^cor-67-7|§67.7]], [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]]
+
 > [!example] Example §79.1: Column Orthogonality for $S_3$
 > The character table of $S_3$ (Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]]) has the rows trivial $(1, 1, 1)$, sign $(1, -1, 1)$ and $U$ $(2, 0, -1)$ on the classes of $e$, of the transpositions and of the $3$-cycles. The columns are
 >
@@ -122,6 +141,7 @@ Part (1) is Corollary [[§34 Conjugation as an Action and the Class Equation#^co
 > 2. *A column with itself.* $c_e \cdot c_e = 1 + 1 + 4 = 6 = |C_{S_3}(e)|$; $c_{(1\,2)} \cdot c_{(1\,2)} = 1 + 1 + 0 = 2 = |C_{S_3}((1\,2))|$, the centralizer being $\{e, (1\,2)\}$; $c_{(1\,2\,3)} \cdot c_{(1\,2\,3)} = 1 + 1 + 1 = 3 = |C_{S_3}((1\,2\,3))|$, the centralizer being $\{e, (1\,2\,3), (1\,3\,2)\}$.
 >
 > The class sizes $1$, $3$, $2$ are $6/6$, $6/2$, $6/3$, as Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](1) says. The plain dot product of columns works here; for the rows, the orthogonality relation (Proposition [[§71 The Character Table#^prop-71-6|§71.6]]) needs the class sizes as weights.
+> *$S_3$ thread:* previous Example [[§78 Characters Separate Conjugacy Classes#^ex-78-1|§78.1]].
 >
 > *Source: not from class*
 

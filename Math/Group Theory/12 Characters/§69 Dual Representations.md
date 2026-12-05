@@ -338,6 +338,45 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 
 *Uses:* [[§69 Dual Representations#^prop-69-5|§69.5]], [[§67 Characters of Representations#^prop-67-8|§67.8]], [[§67 Characters of Representations#^cor-67-7|§67.7]]
 
+> [!theorem] Proposition §69.7: Real Representations of a Finite Group Are Self-Dual
+> Let $G$ be a finite group and $V$ a finite-dimensional representation of $G$ over $\mathbb{R}$. Let $\langle\ ,\ \rangle$ be an inner product on $V$ preserved by $G$ (Proposition [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]]). Then
+>
+> $$
+> \beta: V \to V^\vee, \qquad \beta(v) = \langle v, \cdot \rangle,
+> $$
+>
+> is an isomorphism of representations (Definition [[§69 Dual Representations#^def-69-4|§69.4]]). So $V \cong V^\vee$.
+>
+> *Source: not from class*
+
+^prop-69-7
+
+> [!proof]+ Proof
+> $\beta(v)$ is linear in its argument, and $\beta$ is linear in $v$, because the inner product is bilinear. *Injective.* If $\beta(v) = 0$, then $\langle v, v \rangle = 0$, so $v = 0$ (positive definite). Since $\dim V^\vee = \dim V$ (Proposition [[§69 Dual Representations#^prop-69-1|§69.1]]), $\beta$ is bijective ([[§10 Invertibility and Isomorphisms#^ladr-3-65|Axler 3.65]]). *Commutes with $G$.* For $g \in G$ and $w \in V$, by Definition [[§69 Dual Representations#^def-69-4|§69.4]] and the invariance of the inner product,
+>
+> $$
+> \big(g \ast \beta(v)\big)(w) = \beta(v)(g^{-1}w) = \langle v, g^{-1}w \rangle = \langle gv, gg^{-1}w \rangle = \langle gv, w \rangle = \beta(gv)(w).
+> $$
+>
+> So $g \ast \beta(v) = \beta(gv)$.
+
+^pf-69-7
+
+*Uses:* [[§69 Dual Representations#^prop-69-1|§69.1]], [[§10 Invertibility and Isomorphisms#^ladr-3-65|§3.65]], [[§69 Dual Representations#^def-69-4|Def. §69.4]]
+
+> [!example] Example §69.3: The Duals of the Simple Representations of $S_3$
+> Each of the three simple real representations of $S_3$ (Example [[§65 Simple Representations#^ex-65-1|§65.1]]) is isomorphic to its dual.
+>
+> 1. $\mathrm{triv}^\vee$ and $\mathrm{sign}^\vee$ are given by the characters $g \mapsto \chi(g)^{-1} = \chi(g)$ (Example [[§69 Dual Representations#^ex-69-5|§69.5]](1)), so they are the trivial and the sign representation again.
+> 2. $U^\vee \cong U$ by Proposition [[§69 Dual Representations#^prop-69-7|§69.7]], with the standard dot product of $\mathbb{R}^3$ restricted to $U$, which permutations of coordinates preserve. Explicitly, $u \mapsto (w \mapsto u \cdot w)$.
+>
+> Over $\mathbb{C}$ a representation need not be self-dual: for $\mathbb{Z}/3\mathbb{Z}$, the dual of the representation with character $\zeta^j$ has character $\zeta^{-j}$ (Example [[§69 Dual Representations#^ex-69-5|§69.5]](2)).
+> *$S_3$ thread:* previous Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]].
+>
+> *Source: not from class*
+
+^ex-69-3
+
 > [!remark] Remark: Where the Inverse Comes From
 > By Proposition [[§69 Dual Representations#^prop-69-5|§69.5]], the formula of Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]] reads
 >
@@ -354,7 +393,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > [!remark]- Connections
 > - Quantum Field Theory: the product has the same explanation, $\operatorname{Hom}(V, W) \cong V^{\ast} \otimes W$ as representations, and its invariants are the homomorphisms of representations: [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-9|QFT Thm. §CB.8.9]].
 
-> [!example] Example §69.3: The Dual of a Rotation Representation
+> [!example] Example §69.4: The Dual of a Rotation Representation
 > Let $G = \mathbb{Z}/4\mathbb{Z}$ act on $V = \mathbb{R}^2$, the generator $g$ acting by the rotation by $90^\circ$, $M = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, so that $g(x, y) = (-y, x)$ and $g^{-1}(x, y) = (y, -x)$. For the dual basis $e_1^\ast(x, y) = x$, $e_2^\ast(x, y) = y$ of the standard basis:
 >
 > $$
@@ -367,15 +406,17 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > 2. Here $(M^{-1})^T = M$. This holds for every [[§3 Basic Examples of Groups#^def-3-8|orthogonal matrix]] $M$, since $M^TM = I$ means $M^{-1} = M^T$. So when a group acts by orthogonal matrices in some basis, the dual representation has the same matrices in the dual basis.
 > 3. The characters agree, $\chi_{V^\vee} = \chi_V$, with the values $2, 0, -2, 0$ at $e, g, g^2, g^3$, as in Corollary [[§69 Dual Representations#^cor-69-6|§69.6]](1).
 >
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* next Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]].
+>
 > *Source: not from class*
 
-^ex-69-3
+^ex-69-4
 
 ![[m493-69-4.svg]]
 
-*(Not from lecture; figure added.)* Example [[§69 Dual Representations#^ex-69-3|§69.3]]. Left: the level lines of $f = e_1^\ast$ and a vector $v$ with $f(v) = 2$. Right: the level lines of $g \ast f$. Since $(g \ast f)(gv) = f(g^{-1}gv) = f(v)$, the map $g \ast f$ takes at $gv$ the value that $f$ takes at $v$. So the level lines of $g \ast f$ are the level lines of $f$ moved by $g$. The inverse in the definition is what makes the picture of $f$ move with $g$.
+*(Not from lecture; figure added.)* Example [[§69 Dual Representations#^ex-69-4|§69.4]]. Left: the level lines of $f = e_1^\ast$ and a vector $v$ with $f(v) = 2$. Right: the level lines of $g \ast f$. Since $(g \ast f)(gv) = f(g^{-1}gv) = f(v)$, the map $g \ast f$ takes at $gv$ the value that $f$ takes at $v$. So the level lines of $g \ast f$ are the level lines of $f$ moved by $g$. The inverse in the definition is what makes the picture of $f$ move with $g$.
 
-> [!example] Example §69.4: The Dual of a One-Dimensional Representation
+> [!example] Example §69.5: The Dual of a One-Dimensional Representation
 > Let $V = k$ be the one-dimensional representation given by a character $\chi: G \to k^\times$, so $g$ acts as multiplication by $\chi(g)$ (Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]). The $1 \times 1$ matrix of $\rho_V(g)$ is $\chi(g)$, and its inverse transpose is $\chi(g)^{-1}$. So $V^\vee$ is the one-dimensional representation given by the character $g \mapsto \chi(g)^{-1}$.
 >
 > 1. For the [[§61 Representations and Subrepresentations#^ex-61-1|trivial]] and the sign representation, $\chi(g) = \pm 1$ and $\chi(g)^{-1} = \chi(g)$: each of them has the same character as its dual.
@@ -383,7 +424,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > *Source: not from class*
 
-^ex-69-4
+^ex-69-5
 
 ## Annihilators and the Simplicity of the Dual
 
@@ -408,14 +449,14 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 
 ![[m493-69-5.svg]]
 
-*(Not from lecture; figure added.)* The annihilator of the line $U = \mathbb{R}(2, 1)$ in $V = \mathbb{R}^2$. A linear function $\lambda$ on the plane vanishes on $U$ exactly when its level lines are parallel to $U$, and all such functions are multiples of $\lambda(x, y) = x - 2y$. So $U^\perp$ is one-dimensional, as in Proposition [[§69 Dual Representations#^prop-69-8|§69.8]].
+*(Not from lecture; figure added.)* The annihilator of the line $U = \mathbb{R}(2, 1)$ in $V = \mathbb{R}^2$. A linear function $\lambda$ on the plane vanishes on $U$ exactly when its level lines are parallel to $U$, and all such functions are multiples of $\lambda(x, y) = x - 2y$. So $U^\perp$ is one-dimensional, as in Proposition [[§69 Dual Representations#^prop-69-9|§69.9]].
 
-> [!theorem] Proposition §69.7: The Annihilator of a Subrepresentation Is a Subrepresentation
+> [!theorem] Proposition §69.8: The Annihilator of a Subrepresentation Is a Subrepresentation
 > Let $G$ be a group, $V$ a finite-dimensional representation of $G$, and $V^\vee$ the dual representation (Definition [[§69 Dual Representations#^def-69-4|§69.4]]). If $U$ is a subrepresentation of $V$, then $U^\perp$ (Definition [[§69 Dual Representations#^def-69-5|§69.5]]) is a subrepresentation of $V^\vee$.
 >
 > *Source: PS 10.2(1)*
 
-^prop-69-7
+^prop-69-8
 
 > [!proof]+ Proof
 > *Idea:* $g$ acts on a functional by composing with $\rho_V(g^{-1})$, which maps $U$ into $U$.
@@ -436,9 +477,9 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 >
 > Since $u \in U$ was arbitrary, $\rho_{V^\vee}(g^{-1})\lambda \in U^\perp$. As $g$ ranges over $G$, so does $g^{-1}$; hence $\rho_{V^\vee}(h)\lambda \in U^\perp$ for all $h \in G$. Therefore $U^\perp$ is a subrepresentation of $V^\vee$.
 
-^pf-69-7
+^pf-69-8
 
-> [!theorem] Proposition §69.8: The Dimension of the Annihilator
+> [!theorem] Proposition §69.9: The Dimension of the Annihilator
 > Let $V$ be a finite-dimensional vector space and $U \subseteq V$ a subspace, with annihilator $U^\perp$ (Definition [[§69 Dual Representations#^def-69-5|§69.5]]). Then
 >
 > $$
@@ -447,7 +488,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 >
 > *Source: PS 10.2(2)*
 
-^prop-69-8
+^prop-69-9
 
 > [!proof]+ Proof
 > *Idea:* extend a basis of $U$ to a basis of $V$; the dual basis vectors belonging to the added basis vectors form a basis of $U^\perp$.
@@ -474,11 +515,11 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 > \dim U^\perp = n - m = \dim V - \dim U .
 > $$
 
-^pf-69-8
+^pf-69-9
 
 *Uses:* [[§5 Bases#^ladr-2-32|§2.32]], [[§12 Duality#^ladr-3-112|§3.112]], [[§12 Duality#^ladr-3-116|§3.116]]
 
-> [!theorem] Lemma §69.9: $V$ Is Isomorphic to Its Double Dual
+> [!theorem] Lemma §69.10: $V$ Is Isomorphic to Its Double Dual
 > Let $G$ be a group and $V$ a finite-dimensional representation of $G$. Let $V^{\vee\vee} = (V^\vee)^\vee$ be the dual representation (Definition [[§69 Dual Representations#^def-69-4|§69.4]]) of $V^\vee$. Then the evaluation map
 >
 > $$
@@ -489,7 +530,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 >
 > *Source: PS 10.2(3), a step of the submitted proof*
 
-^lem-69-9
+^lem-69-10
 
 > [!proof]+ Proof
 > *(As submitted: the paragraph on the evaluation map.)* **The evaluation map $V \to V^{\vee\vee}$.** Define
@@ -515,21 +556,21 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 >
 > Since $\lambda$ is arbitrary, $\rho_{V^{\vee\vee}}(g) \circ \operatorname{ev} = \operatorname{ev} \circ \rho_V(g)$ for all $g \in G$. Thus $\operatorname{ev}$ is an isomorphism of representations $V \cong V^{\vee\vee}$.
 
-^pf-69-9
+^pf-69-10
 
 *Uses:* [[§12 Duality#^ladr-3-111|§3.111]]
 
-> [!theorem] Proposition §69.10: $V$ Is Simple If and Only If $V^\vee$ Is Simple
+> [!theorem] Proposition §69.11: $V$ Is Simple If and Only If $V^\vee$ Is Simple
 > Let $G$ be a group and $V$ a finite-dimensional representation of $G$. Then $V$ is simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) if and only if the dual representation $V^\vee$ (Definition [[§69 Dual Representations#^def-69-4|§69.4]]) is simple.
 >
 > *Source: PS 10.2(3)*
 
-^prop-69-10
+^prop-69-11
 
 > [!proof]+ Proof
 > *Idea:* a subrepresentation $U$ of $V$ strictly between $\{0\}$ and $V$ gives the subrepresentation $U^\perp$ of $V^\vee$ strictly between $\{0\}$ and $V^\vee$; for the converse apply this to $V^\vee$ and use $V^{\vee\vee} \cong V$.
 >
-> *(As submitted; parts (1) and (2) are Propositions [[§69 Dual Representations#^prop-69-7|§69.7]] and [[§69 Dual Representations#^prop-69-8|§69.8]], and the isomorphism $V \cong V^{\vee\vee}$ is Lemma [[§69 Dual Representations#^lem-69-9|§69.9]]. That a representation isomorphic to a simple one is simple is Lemma [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]](4).)*
+> *(As submitted; parts (1) and (2) are Propositions [[§69 Dual Representations#^prop-69-8|§69.8]] and [[§69 Dual Representations#^prop-69-9|§69.9]], and the isomorphism $V \cong V^{\vee\vee}$ is Lemma [[§69 Dual Representations#^lem-69-10|§69.10]]. That a representation isomorphic to a simple one is simple is Lemma [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]](4).)*
 >
 > **If $V^\vee$ is simple, then $V$ is simple.** We prove the contrapositive. Suppose $U \subseteq V$ is a subrepresentation with $0 < \dim U < \dim V$. By (1), $U^\perp$ is a subrepresentation of $V^\vee$, and by (2) and $\dim V^\vee = \dim V$ ([[§12 Duality#^ladr-3-111|Axler 3.111]]),
 >
@@ -541,9 +582,9 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 >
 > **If $V$ is simple, then $V^\vee$ is simple.** Suppose $V$ is simple. An isomorphism of representations carries subrepresentations to subrepresentations of the same dimension, in both directions, so $V^{\vee\vee} \cong V$ is simple. Applying the first part to the representation $V^\vee$ (whose dual is $V^{\vee\vee}$), $V^\vee$ is simple.
 
-^pf-69-10
+^pf-69-11
 
-*Uses:* [[§69 Dual Representations#^prop-69-7|§69.7]], [[§69 Dual Representations#^prop-69-8|§69.8]], [[§69 Dual Representations#^lem-69-9|§69.9]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]], [[§12 Duality#^ladr-3-111|§3.111]]
+*Uses:* [[§69 Dual Representations#^prop-69-8|§69.8]], [[§69 Dual Representations#^prop-69-9|§69.9]], [[§69 Dual Representations#^lem-69-10|§69.10]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]], [[§12 Duality#^ladr-3-111|§3.111]]
 
 The submitted proof of the first direction assumes a subrepresentation $U$ with $0 < \dim U < \dim V$. The remaining way for $V$ not to be simple is $V = \{0\}$; then $V^\vee = \{0\}$ as well, and neither is simple.
 

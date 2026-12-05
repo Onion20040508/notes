@@ -68,6 +68,7 @@ graph TD
   C9 -.->|on credit| C8
   C10 -.->|on credit| C9
   C12 -.->|on credit| C11
+  C13 -.->|on credit| C12
   X1 -.->|3| C1
   X1 -.->|17| C5
   X1 -.->|7| C6
@@ -151,14 +152,14 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Dimension of Hom_G(V, W)]] (§68.6)
 - [[Schur's Lemma]] (§70.6)
 - [[Orthogonality of Characters]] (§71.6)
-- [[Character Table of S4]] (§73.8)
-- [[Character Table of A4]] (§74.9)
-- [[Decomposition of the Regular Representation]] (§75.3)
-- [[Sum of Squares of the Dimensions]] (§75.4)
-- [[Peter–Weyl Theorem for Finite Groups]] (§76.6)
-- [[Characters Separate Conjugacy Classes]] (§77.6)
-- [[Number of Simple Representations Equals Number of Conjugacy Classes]] (§77.9)
-- [[Frobenius's Factorization of the Group Determinant]] (§78.3)
+- [[Character Table of S4]] (§73.9)
+- [[Character Table of A4]] (§74.11)
+- [[Decomposition of the Regular Representation]] (§75.4)
+- [[Sum of Squares of the Dimensions]] (§75.5)
+- [[Peter–Weyl Theorem for Finite Groups]] (§76.8)
+- [[Frobenius's Factorization of the Group Determinant]] (§77.2)
+- [[Characters Separate Conjugacy Classes]] (§78.6)
+- [[Number of Simple Representations Equals Number of Conjugacy Classes]] (§78.8)
 - [[Column Orthogonality of the Character Table]] (§79.4)
 
 ## Summaries

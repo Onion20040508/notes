@@ -120,6 +120,8 @@ For $r = 2$ this is Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-
 > 2. *$V$ is simple:* a subrepresentation $L$ with $\{0\} \subsetneq L \subsetneq V$ would be a line ($\dim V = 2$) with $gL \subseteq L$ for $g = (1\,2\,3)$, i.e. spanned by a real eigenvector of $\rho_V(g)$. In the orthonormal basis of Example [[§63 Invariant Inner Products and Maschke over ℝ#^ex-63-1|§63.1]], $\rho_V(g)$ is the rotation by $120^\circ$, whose characteristic polynomial $\lambda^2 + \lambda + 1$ has no real root. So there is no such $L$.
 > 3. *Over $\mathbb{F}_3$ the decomposition fails:* there $(1,1,1)$ lies in the sum-zero plane (Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]]).
 >
+> *$S_3$ thread:* previous Example [[§63 Invariant Inner Products and Maschke over ℝ#^ex-63-1|§63.1]]; next Example [[§66 Invariant Vectors#^ex-66-4|§66.4]].
+>
 > *Source: not from class*
 
 ^ex-65-1

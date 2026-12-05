@@ -2,13 +2,13 @@
 subject: math
 type: theorem
 source: "[[Group Theory]]"
-aliases: ["MATH 493 73.8", "character table of the symmetric group S4", "simple representations of S4"]
+aliases: ["MATH 493 73.9", "character table of the symmetric group S4", "simple representations of S4"]
 tags: [group-theory, hub]
 ---
-![[§73 The Character Table of S₄#^thm-73-8]]
+![[§73 The Character Table of S₄#^thm-73-9]]
 
 ## Treated in
-- [[§73 The Character Table of S₄#^thm-73-8|Theorem §73.8: The Character Table of S_4]], in [[§73 The Character Table of S₄]]
+- [[§73 The Character Table of S₄#^thm-73-9|Theorem §73.9: The Character Table of S_4]], in [[§73 The Character Table of S₄]]
 
 ## Its proof uses
 - [[§61 Representations and Subrepresentations#^lem-61-6|Lemma §61.6: Properties of Homomorphisms and Isomorphisms of Representations]]
@@ -17,11 +17,11 @@ tags: [group-theory, hub]
 - [[§73 The Character Table of S₄#^ex-73-1|Example §73.1: Conjugacy Classes of S_4 and Their Sizes]]
 - [[§73 The Character Table of S₄#^ex-73-2|Example §73.2: The Rows of the Trivial and the Sign Representation]]
 - [[§73 The Character Table of S₄#^prop-73-3|Proposition §73.3: V_2 Is Simple]]
-- [[§73 The Character Table of S₄#^prop-73-6|Proposition §73.6: The Representation V_3 = Hom(sign, V_2)]]
-- [[§73 The Character Table of S₄#^prop-73-7|Proposition §73.7: Decomposing Hom(V_2, V_2): the Representation V_4]]
+- [[§73 The Character Table of S₄#^prop-73-7|Proposition §73.7: The Representation V_3 = Hom(sign, V_2)]]
+- [[§73 The Character Table of S₄#^prop-73-8|Proposition §73.8: Decomposing Hom(V_2, V_2): the Representation V_4]]
 
 ## Used in (Group Theory)
-- [[§73 The Character Table of S₄#^cor-73-9|Corollary §73.9: Every Representation of S_4 Is Built from the Five]]
+- [[§73 The Character Table of S₄#^cor-73-10|Corollary §73.10: Every Representation of S_4 Is Built from the Five]]
 
 ## Connections
 - TODO

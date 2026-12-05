@@ -32,7 +32,7 @@ tags: [group-theory, math493]
 
 ^hw-10-2
 
-*Treated in [[§69 Dual Representations|§69]] (Definition [[§69 Dual Representations#^def-69-5|§69.5]], Propositions [[§69 Dual Representations#^prop-69-7|§69.7]] and [[§69 Dual Representations#^prop-69-8|§69.8]], Lemma [[§69 Dual Representations#^lem-69-9|§69.9]], Proposition [[§69 Dual Representations#^prop-69-10|§69.10]]).*
+*Treated in [[§69 Dual Representations|§69]] (Definition [[§69 Dual Representations#^def-69-5|§69.5]], Propositions [[§69 Dual Representations#^prop-69-8|§69.8]] and [[§69 Dual Representations#^prop-69-9|§69.9]], Lemma [[§69 Dual Representations#^lem-69-10|§69.10]], Proposition [[§69 Dual Representations#^prop-69-11|§69.11]]).*
 
 > [!question] Problem 10.3: $\operatorname{Hom}(V, W)$ as a Representation of $G \times H$
 > Let $G$ and $H$ be finite groups. Let $V$ and $W$ be finite dimensional representations of $G$ and $H$ respectively (over the same field). Let $\operatorname{Hom}(V, W)$ be the set of linear maps $V \to W$. In this problem, we will investigate $\operatorname{Hom}(V, W)$ as a representation of $G \times H$. In this problem, we'll shorten $\operatorname{Hom}(V, W)$ to $X$.

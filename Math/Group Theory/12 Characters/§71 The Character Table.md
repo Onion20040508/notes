@@ -368,6 +368,8 @@ Orthogonality limits, for the first time, the number of simple representations o
 > each term being (class size) $\cdot$ (value of $\chi_V$) $\cdot$ (value of the character of the simple representation).
 > So $\operatorname{Hom}(U, U) \cong \mathrm{triv} \oplus \mathrm{sign} \oplus U$, and the dimensions agree: $4 = 1 + 1 + 2$. The multiplicity $a = 1$ of the trivial representation is $\dim\operatorname{Hom}(U, U)^{S_3} = \dim\operatorname{Hom}_{S_3}(U, U)$.
 >
+> *$S_3$ thread:* previous Example [[§70 Schur's Lemma and Multiplicities#^ex-70-3|§70.3]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]].
+>
 > *Source: not from class*
 
 ^ex-71-1

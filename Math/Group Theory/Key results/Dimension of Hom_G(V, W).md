@@ -25,7 +25,8 @@ tags: [group-theory, hub]
 - [[§71 The Character Table#^cor-71-5|Corollary §71.5: The Dimension Formula as a Pairing]]
 - [[§74 The Groups Q₈ and A₄#^prop-74-3|Proposition §74.3: W Is Simple]]
 - [[§75 The Regular Representation and Its Decomposition#^prop-75-2|Proposition §75.2: Every Simple Representation Occurs in ℂG]]
-- [[§75 The Regular Representation and Its Decomposition#^prop-75-3|Proposition §75.3: Decomposition of the Regular Representation]]
+- [[§75 The Regular Representation and Its Decomposition#^cor-75-3|Corollary §75.3: Homomorphisms into the Regular Representation]]
+- [[§75 The Regular Representation and Its Decomposition#^prop-75-4|Proposition §75.4: Decomposition of the Regular Representation]]
 
 ## Connections
 - TODO

@@ -20,6 +20,7 @@ tags: [group-theory, hub]
 - [[§71 The Character Table#^prop-71-7|Proposition §71.7: Characters of Non-Isomorphic Simple Representations Are Linearly Independent]]
 - [[§71 The Character Table#^prop-71-10|Proposition §71.10: Multiplicities from the Character]]
 - [[§72 Representations of Cyclic Groups#^prop-72-7|Proposition §72.7: The Multiplicities a_k from the Character]]
+- [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-4|Theorem §79.4: Column Orthogonality]]
 
 ## Connections
 - TODO

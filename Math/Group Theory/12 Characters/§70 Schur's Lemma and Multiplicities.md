@@ -440,6 +440,8 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 >
 > 4. *Conclusion.* By (1), $\dim\operatorname{Hom}_{S_3}(V, W) = 0$ for two different rows. By (2), $\dim\operatorname{Hom}_{S_3}(V, V) = \frac{6}{6} = 1$ for each of the three rows. These are the diagonal and off-diagonal entries of the table in Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]].
 >
+> *$S_3$ thread:* previous Example [[§69 Dual Representations#^ex-69-3|§69.3]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]].
+>
 > *Source: lecture 11/16*
 
 ^ex-70-1
@@ -532,6 +534,7 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > 3. The same computation applies over every field $k$ containing $\mathbb{Q}$, with $U$ the sum-zero plane in $k^3$: the three characters have the same integer values, since $k^3 = k(1,1,1) \oplus U$ whenever $3 \neq 0$ in $k$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]]).
 >
 > That these three are all the simple representations of $S_3$ follows from Worksheet 18 (Example [[§71 The Character Table#^ex-71-1|§71.1]]).
+> *$S_3$ thread:* previous Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-3|§70.3]].
 >
 > *Source: lecture 11/16; parts (2) and (3) not from class*
 
@@ -549,6 +552,8 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > 1. $\dim\operatorname{Hom}_{S_3}(\mathbb{R}^3, \mathbb{R}^3) = 1 \cdot 1 + 0 \cdot 0 + 1 \cdot 1 = 2$. This is not $1$, in accordance with $\mathbb{R}^3$ not being simple.
 > 2. With $b = (1, 0, 0)$, $(0, 1, 0)$, $(0, 0, 1)$: $\dim\operatorname{Hom}_{S_3}(\mathbb{R}^3, \mathrm{triv}) = 1$, $\dim\operatorname{Hom}_{S_3}(\mathbb{R}^3, \mathrm{sign}) = 0$, $\dim\operatorname{Hom}_{S_3}(\mathbb{R}^3, U) = 1$. The dimension of the space of homomorphisms to a simple representation reads off its multiplicity.
 > 3. These are the entries $1$, $0$, $1$, $2$ in the row of $\mathbb{R}^3$ in the table of Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]], which were computed there from the characters. As a check in the element-by-element table: the row of $\mathbb{R}^3$ is the sum of the rows of triv and $U$, namely $(3, 1, 1, 1, 0, 0)$, and its dot product with itself is $9 + 1 + 1 + 1 = 12 = 6 \cdot 2$.
+>
+> *$S_3$ thread:* previous Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]]; next Example [[§71 The Character Table#^ex-71-1|§71.1]].
 >
 > *Source: not from class*
 

@@ -262,6 +262,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > $$
 >
 > $(1\,2)$ swaps the first two coordinates, so it negates $b_1$ and fixes $b_2$: it is the reflection in the line $\mathbb{R}b_2$. For $(1\,2\,3)$, which sends $(x_1, x_2, x_3)$ to $(x_3, x_1, x_2)$: $gb_1 = \tfrac{1}{\sqrt2}(0, 1, -1) = -\tfrac12 b_1 + \tfrac{\sqrt3}{2} b_2$ and $gb_2 = \tfrac{1}{\sqrt6}(-2, 1, 1) = -\tfrac{\sqrt3}{2} b_1 - \tfrac12 b_2$ (the coefficients are the dot products with $b_1$ and $b_2$), so $(1\,2\,3)$ is the rotation by $120^\circ$.
+> *$S_3$ thread:* previous Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-1|§62.1]]; next Example [[§65 Simple Representations#^ex-65-1|§65.1]].
 >
 > *Source: lecture 11/6; the matrices not from class*
 

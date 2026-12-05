@@ -292,6 +292,8 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 > 3. $\dim \operatorname{Hom}_{S_3}(\mathbb{R}^3, \mathbb{R}^3) = \frac16(3 \cdot 3 + 3 \cdot 1 \cdot 1 + 2 \cdot 0 \cdot 0) = 2$. Two independent homomorphisms are the identity and the averaging operator $\pi$ of Example [[§66 Invariant Vectors#^ex-66-4|§66.4]], whose matrix is $\frac13$ times the all-ones matrix; $\pi$ commutes with every $\rho(g)$ (the proof of Corollary [[§66 Invariant Vectors#^cor-66-12|§66.12]]) and is not a multiple of the identity.
 > 4. The row of $\mathbb{R}^3$ is the sum of the rows of triv and $U$, because $\chi_{\mathbb{R}^3} = \chi_{\mathrm{triv}} + \chi_U$ (Proposition [[§67 Characters of Representations#^prop-67-4|§67.4]]) and the formula is additive in $\chi_V$.
 >
+> *$S_3$ thread:* previous Example [[§67 Characters of Representations#^ex-67-1|§67.1]]; next Example [[§69 Dual Representations#^ex-69-3|§69.3]].
+>
 > *Source: not from class; the table checked by computer*
 
 ^ex-68-2

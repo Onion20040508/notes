@@ -50,6 +50,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 > The zeros below the first entry say that $U$ is mapped into $U$; there are no zeros to its right, because $\operatorname{span}(e_2, e_3)$ is not a subrepresentation ($ge_3 = e_1 \notin \operatorname{span}(e_2, e_3)$).
 >
 > All three are matrices of the same linear map in different bases, so they have the same trace ($0$), determinant ($1$) and characteristic polynomial (the remark *Checking Answers in Different Bases* in [[§61 Representations and Subrepresentations|§61]]). The lecture's slogan: in a first linear algebra course one diagonalizes a single matrix; here one wants to *block diagonalize a representation*, all the matrices $\rho(g)$ at once, and a direct sum decomposition into subrepresentations does exactly that.
+> *$S_3$ thread:* previous Example [[§61 Representations and Subrepresentations#^ex-61-3|§61.3]]; next Example [[§63 Invariant Inner Products and Maschke over ℝ#^ex-63-1|§63.1]].
 >
 > *Source: lecture 11/4*
 

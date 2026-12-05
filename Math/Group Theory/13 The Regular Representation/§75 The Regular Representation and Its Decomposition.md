@@ -30,19 +30,24 @@ The lecture opened with a summary of what is known about representations of a fi
 
 ^rem-75-1
 
-On tensor products, which the course has met only in outline (see the remark [[§69 Dual Representations#^rem-69-3|Tensor Products (Overview)]] in [[§69 Dual Representations|§69]]), the lecture added $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ and explained the factor $\chi_V(g^{-1})$ in the character of $\operatorname{Hom}(V, W)$ by $\operatorname{Hom}(V, W) \cong V^\vee \otimes W$: the dual contributes the inverse, the tensor product the product. This is not proved in these notes.
-
-> [!remark] Remark: The Two Facts Still Missing
-> Over $\mathbb{C}$, two basic facts about the representations of a finite group are not yet proved, and the lecture called them the last two that one should know:
->
-> 1. the number of simple representations, up to isomorphism, *equals* the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§71 The Character Table#^ex-71-1|§71.1]], Theorem [[§73 The Character Table of S₄#^thm-73-8|§73.8]]);
-> 2. the columns of the character table are orthogonal.
->
-> This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]). The main tool is the regular representation.
+> [!remark] Remark: Tensor Products and Characters
+> On tensor products, which the course has met only in outline (see the remark *Tensor Products (Overview)* in [[§69 Dual Representations|§69]]), the lecture added $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ and explained the factor $\chi_V(g^{-1})$ in the character of $\operatorname{Hom}(V, W)$ by $\operatorname{Hom}(V, W) \cong V^\vee \otimes W$: the dual contributes the inverse, the tensor product the product. This is not proved in these notes; the product formula is proved for $\operatorname{Hom}(V^\vee, W)$ in place of $V \otimes W$ (Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]]).
 >
 > *Source: lecture 11/30*
 
 ^rem-75-2
+
+> [!remark] Remark: The Two Facts Still Missing
+> Over $\mathbb{C}$, two basic facts about the representations of a finite group are not yet proved, and the lecture called them the last two that one should know:
+>
+> 1. the number of simple representations, up to isomorphism, *equals* the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§71 The Character Table#^ex-71-1|§71.1]], Theorem [[§73 The Character Table of S₄#^thm-73-9|§73.9]]);
+> 2. the columns of the character table are orthogonal.
+>
+> This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]). The main tool is the regular representation.
+>
+> *Source: lecture 11/30*
+
+^rem-75-3
 
 The regular representation was defined at the end of the lecture of 11/23 (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]); Worksheet 19 defines it again, over $\mathbb{C}$, and writes it $\mathbb{C}G$. On the board the general construction is recalled first (Definition [[§61 Representations and Subrepresentations#^def-61-2|§61.2]]): if $G$ acts on a set $X$ by $h \star x$, then $\mathbb{C}X$ has the basis $\{e_x : x \in X\}$, indexed by the set that is acted on, and $h \star \sum_x a_xe_x = \sum_x a_xe_{h \star x}$; the group moves the basis vectors, and the coefficients go along. For $X = G$ with $h \star g = hg$ this is
 
@@ -105,9 +110,25 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 
 *Uses:* [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]]
 
-Simplicity of $S$ is not used: by the same computation, every finite-dimensional representation $V$ satisfies $\dim\operatorname{Hom}_G(V, \mathbb{C}G) = \dim V$.
+> [!theorem] Corollary §75.3: Homomorphisms into the Regular Representation
+> Let $G$ be a finite group and $V$ a finite-dimensional complex representation of $G$. Then $\dim\operatorname{Hom}_G(V, \mathbb{C}G) = \dim V$.
+>
+> *Source: not from class*
 
-> [!theorem] Proposition §75.3: Decomposition of the Regular Representation
+^cor-75-3
+
+> [!proof]+ Proof
+> The computation in the proof of Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]] does not use that $S$ is simple: by the dimension formula (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]) and Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]],
+>
+> $$
+> \dim\operatorname{Hom}_G(V, \mathbb{C}G) = \frac{1}{|G|}\sum_{g \in G} \chi_V(g^{-1})\,\chi_{\mathbb{C}G}(g) = \frac{1}{|G|}\,\chi_V(e)\,|G| = \dim V.
+> $$
+
+^pf-75-3
+
+*Uses:* [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]]
+
+> [!theorem] Proposition §75.4: Decomposition of the Regular Representation
 > Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Then
 >
 > $$
@@ -118,7 +139,7 @@ Simplicity of $S$ is not used: by the same computation, every finite-dimensional
 >
 > *Source: WS 19.3; worksheet session 11/30*
 
-^prop-75-3
+^prop-75-4
 
 > [!proof]+ Proof
 > *Idea:* decompose $\mathbb{C}G$ into simple representations; the multiplicity of $S_i$ is then the number $\dim\operatorname{Hom}_G(S_i, \mathbb{C}G)$, which is $\dim S_i$.
@@ -137,13 +158,13 @@ Simplicity of $S$ is not used: by the same computation, every finite-dimensional
 >
 > where the second equality is Multiplicities over $\mathbb{C}$ (WS 17.5, Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]]), applied with one copy of $S_i$ in the first argument. By WS 19.2 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]) the left side is $\dim S_i$. Hence $a_i = \dim S_i$, and $a_i \geq 1$ because a simple representation is not $\{0\}$.
 
-^pf-75-3
+^pf-75-4
 
 *Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]], [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]
 
 The lecture of 12/2 named the use of this result: simple representations are defined abstractly, and the regular representation is one concrete place in which all of them are found. If a simple representation of $G$ exists, it occurs inside $\mathbb{C}G$.
 
-> [!theorem] Corollary §75.4: The Sum of the Squares of the Dimensions
+> [!theorem] Corollary §75.5: The Sum of the Squares of the Dimensions
 > Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Then
 >
 > $$
@@ -152,23 +173,25 @@ The lecture of 12/2 named the use of this result: simple representations are def
 >
 > *Source: WS 19.4; worksheet session 11/30*
 
-^cor-75-4
+^cor-75-5
 
 > [!proof]+ Proof
-> *(Written out.)* Compare dimensions in WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]). The left side $\mathbb{C}G$ has the basis $\{e_g : g \in G\}$, so its dimension is $|G|$. Isomorphic representations have the same dimension (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]). The dimension of an external direct sum is the sum of the dimensions of the summands: bases of the summands, placed in their own coordinates, together form a basis. So the right side has dimension $\sum_i \dim S_i \cdot \dim S_i$. Finally $\operatorname{Hom}(S_i, S_i)$ is the space of all linear maps $S_i \to S_i$, of dimension $(\dim S_i)^2$ ([[§68 Homomorphisms Between Representations|§68]]; [[§10 Invertibility and Isomorphisms#^ladr-3-72|Axler 3.72]]).
+> *(Written out.)* Compare dimensions in WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]]). The left side $\mathbb{C}G$ has the basis $\{e_g : g \in G\}$, so its dimension is $|G|$. Isomorphic representations have the same dimension (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]). The dimension of an external direct sum is the sum of the dimensions of the summands: bases of the summands, placed in their own coordinates, together form a basis. So the right side has dimension $\sum_i \dim S_i \cdot \dim S_i$. Finally $\operatorname{Hom}(S_i, S_i)$ is the space of all linear maps $S_i \to S_i$, of dimension $(\dim S_i)^2$ ([[§68 Homomorphisms Between Representations|§68]]; [[§10 Invertibility and Isomorphisms#^ladr-3-72|Axler 3.72]]).
 
-^pf-75-4
+^pf-75-5
 
-*Uses:* [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§10 Invertibility and Isomorphisms#^ladr-3-72|§3.72]]
+*Uses:* [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§10 Invertibility and Isomorphisms#^ladr-3-72|§3.72]]
 
 > [!example] Example §75.1: The Sum of Squares for $\mathbb{Z}/4\mathbb{Z}$, $S_3$ and $S_4$
-> The dimensions of the simple complex representations found so far satisfy WS 19.4 (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-4|§75.4]]):
+> The dimensions of the simple complex representations found so far satisfy WS 19.4 (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]]):
 >
 > 1. $\mathbb{Z}/N\mathbb{Z}$ has $N$ simple representations, all one-dimensional (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]]): $N = 1^2 + \cdots + 1^2$; for $N = 4$, $4 = 1^2 + 1^2 + 1^2 + 1^2$.
 > 2. $S_3$ has the trivial, the sign and the two-dimensional representation $U$ (Example [[§71 The Character Table#^ex-71-1|§71.1]]): $6 = 1^2 + 1^2 + 2^2$.
-> 3. $S_4$ has five, of dimensions $1$, $1$, $3$, $3$, $2$ (Theorem [[§73 The Character Table of S₄#^thm-73-8|§73.8]]): $24 = 1^2 + 1^2 + 3^2 + 3^2 + 2^2$.
+> 3. $S_4$ has five, of dimensions $1$, $1$, $3$, $3$, $2$ (Theorem [[§73 The Character Table of S₄#^thm-73-9|§73.9]]): $24 = 1^2 + 1^2 + 3^2 + 3^2 + 2^2$.
 >
 > The formula also checks a table: had the computation for $S_4$ missed the two-dimensional row, the squares would add up to $20 < 24$. Conversely, it shows at once that a group of order $6$ cannot have a simple representation of dimension $3$, since $3^2 > 6$.
+> *$S_3$ thread:* previous Example [[§71 The Character Table#^ex-71-1|§71.1]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]].
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]; next Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]].
 >
 > *Source: board 11/30 (for $S_3$); not from class*
 
@@ -176,12 +199,12 @@ The lecture of 12/2 named the use of this result: simple representations are def
 
 ![[m493-74-3.svg]]
 
-*(Not from lecture; figure added.)* Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-4|§75.4]] as areas. Each simple representation $S$ contributes a square of side $\dim S$, the dimension of $\operatorname{Hom}(S, S)$; the squares of one group have total area $|G|$. One-dimensional representations are blue, two-dimensional red, three-dimensional orange.
+*(Not from lecture; figure added.)* Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]] as areas. Each simple representation $S$ contributes a square of side $\dim S$, the dimension of $\operatorname{Hom}(S, S)$; the squares of one group have total area $|G|$. One-dimensional representations are blue, two-dimensional red, three-dimensional orange.
 
 > [!example] Example §75.2: The Sum of Squares for $A_4$ and $Q_8$
-> Two more instances of Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-4|§75.4]], for the groups of Problem Set 11 ([[§74 The Groups Q₈ and A₄|§74]]).
+> Two more instances of Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]], for the groups of Problem Set 11 ([[§74 The Groups Q₈ and A₄|§74]]).
 >
-> 1. *$A_4$.* The four simple representations have the dimensions $1$, $1$, $1$, $3$ (Corollary [[§74 The Groups Q₈ and A₄#^cor-74-9|§74.9]]), and $12 = 1^2 + 1^2 + 1^2 + 3^2$.
+> 1. *$A_4$.* The four simple representations have the dimensions $1$, $1$, $1$, $3$ (Corollary [[§74 The Groups Q₈ and A₄#^cor-74-11|§74.11]]), and $12 = 1^2 + 1^2 + 1^2 + 3^2$.
 > 2. *$Q_8$.* The representation $W$ is simple of dimension $2$ (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-3|§74.3]]) and the trivial representation is simple of dimension $1$. The squares of the dimensions of the remaining simple representations add up to $8 - 4 - 1 = 3$, and a square of a positive integer that is at most $3$ is $1$. So there are exactly three more simple representations, all one-dimensional: $Q_8$ has five simple complex representations, of dimensions $1$, $1$, $1$, $1$, $2$, and $W$ is its only simple representation of dimension greater than $1$.
 >
 > *Source: not from class*
@@ -192,7 +215,7 @@ The lecture of 12/2 named the use of this result: simple representations are def
 
 To see the regular representation of $S_3$ geometrically, the lecture uses a set on which $S_3$ acts in the same way as on itself. The following lemma says which sets these are.
 
-> [!theorem] Lemma §75.5: A Free and Transitive Action Gives the Regular Representation
+> [!theorem] Lemma §75.6: A Free and Transitive Action Gives the Regular Representation
 > Let $G$ be a finite group acting on a finite set $X$ (Definition [[§25 Actions#^def-25-1|§25.1]]), and let $x_0 \in X$ be such that the map $G \to X$, $g \mapsto g \star x_0$, is bijective; this holds exactly when the action is transitive (Definition [[§27 Orbits#^def-27-3|§27.3]]) and $\operatorname{Stab}(x_0) = \{e\}$ (Definition [[§26 Stabilizers and Fixed Points#^def-26-1|§26.1]]). Then the linear map
 >
 > $$
@@ -203,7 +226,7 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 >
 > *Source: not from class*
 
-^lem-75-5
+^lem-75-6
 
 > [!proof]+ Proof
 > *When the map is bijective.* It is surjective exactly when every $x \in X$ is of the form $g \star x_0$, that is, when the action is transitive. It is injective exactly when $g \star x_0 = g' \star x_0$ implies $g = g'$; since $g \star x_0 = g' \star x_0$ is equivalent to $g^{-1}g' \in \operatorname{Stab}(x_0)$, this holds exactly when $\operatorname{Stab}(x_0) = \{e\}$.
@@ -218,20 +241,21 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 >
 > using the compatibility axiom of the action. Both sides are linear in the vector, so $\beta(h \star v) = h \star \beta(v)$ for all $v \in \mathbb{C}G$.
 
-^pf-75-5
+^pf-75-6
 
 > [!remark]- Connections
 > - The faithful action of $G$ on itself by left multiplication is the one in Cayley's Theorem ([[§25 Actions#^thm-25-5|Theorem §25.5]]); here it is free and transitive.
 
 > [!example] Example §75.3: The Regular Representation of $S_3$ on a Hexagon
-> $S_3$ is the symmetry group of an equilateral triangle: the rotations by $0^\circ$, $120^\circ$, $240^\circ$ and three reflections. Numbering the vertices $1$, $2$, $3$ turns the action on the vertices into $S_3$ acting on $\{1, 2, 3\}$, the source of the representation $k\{1, 2, 3\}$ (Example [[§61 Representations and Subrepresentations#^ex-61-3|§61.3]]). For the regular representation the lecture uses instead a hexagon whose edges are alternately short and long (“a Superman hexagon”). It has the same six symmetries, rotations by multiples of $120^\circ$ and three reflections, so $S_3$ acts on its six vertices. Now the stabilizer of a vertex is trivial: a symmetry that fixes a vertex $P$ maps the short edge at $P$ to the short edge at $P$, so it also fixes the other end of that edge, and likewise the other end of the long edge at $P$; an isometry of the plane that fixes three points not on a line is the identity. By Lemma [[§75 The Regular Representation and Its Decomposition#^lem-75-5|§75.5]], $\mathbb{C}^{\text{vertices}}$ is the regular representation $\mathbb{C}S_3$. A vector in it is a complex number written at each vertex, and a symmetry moves the numbers along with the vertices. The board shows four subrepresentations.
+> $S_3$ is the symmetry group of an equilateral triangle: the rotations by $0^\circ$, $120^\circ$, $240^\circ$ and three reflections. Numbering the vertices $1$, $2$, $3$ turns the action on the vertices into $S_3$ acting on $\{1, 2, 3\}$, the source of the representation $k\{1, 2, 3\}$ (Example [[§61 Representations and Subrepresentations#^ex-61-3|§61.3]]). For the regular representation the lecture uses instead a hexagon whose edges are alternately short and long (“a Superman hexagon”). It has the same six symmetries, rotations by multiples of $120^\circ$ and three reflections, so $S_3$ acts on its six vertices. Now the stabilizer of a vertex is trivial: a symmetry that fixes a vertex $P$ maps the short edge at $P$ to the short edge at $P$, so it also fixes the other end of that edge, and likewise the other end of the long edge at $P$; an isometry of the plane that fixes three points not on a line is the identity. By Lemma [[§75 The Regular Representation and Its Decomposition#^lem-75-6|§75.6]], $\mathbb{C}^{\text{vertices}}$ is the regular representation $\mathbb{C}S_3$. A vector in it is a complex number written at each vertex, and a symmetry moves the numbers along with the vertices. The board shows four subrepresentations.
 >
 > 1. *All six numbers equal.* Every symmetry fixes such a vector: this is the trivial representation.
 > 2. *$1$ and $-1$ alternately around the hexagon.* A rotation by $120^\circ$ moves each vertex two places on, so it preserves the vector. A reflection exchanges the two ends of a short edge, which carry opposite numbers, so it negates the vector: this is the sign representation.
 > 3. *Equal numbers at the two ends of each short edge*, say $a$, $b$, $c$ on the three short edges, with $a + b + c = 0$. A symmetry maps short edges to short edges, so it permutes $a$, $b$, $c$; and the six symmetries give the six permutations of the three short edges. So this is the two-dimensional simple representation $U$ of $S_3$, the vectors with coordinate sum $0$ in $k\{1, 2, 3\}$ (Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]]).
 > 4. *Equal numbers at the two ends of each long edge*, say $x$, $y$, $z$, with $x + y + z = 0$. This is a different subspace, but, by the same argument with long edges, another copy of $U$.
 >
-> The dimensions are $1 + 1 + 2 + 2 = 6$: the trivial and the sign representation occur once, and $U$ occurs twice, as WS 19.3 predicts for the dimensions $1$, $1$, $2$ (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]). The board adds WS 19.4 for this example: $6 = 1^2 + 1^2 + 2^2$.
+> The dimensions are $1 + 1 + 2 + 2 = 6$: the trivial and the sign representation occur once, and $U$ occurs twice, as WS 19.3 predicts for the dimensions $1$, $1$, $2$ (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]]). The board adds WS 19.4 for this example: $6 = 1^2 + 1^2 + 2^2$.
+> *$S_3$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]]; next Example [[§76 The Peter–Weyl Theorem#^ex-76-1|§76.1]].
 >
 > *Source: lecture 11/30*
 
@@ -243,7 +267,7 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 
 *(Not from class.)* Why the hexagon is not regular: a regular hexagon has twelve symmetries, and its reflections in the lines through opposite vertices fix two vertices each. With short and long edges alternating, a reflection through a vertex would exchange a short and a long edge, so only six symmetries remain: the rotations by $0^\circ$, $120^\circ$, $240^\circ$ and the reflections in the lines through the midpoints of opposite edges. None of them except the identity fixes a vertex, so they act on the six vertices as $S_3$ acts on itself.
 
-> [!theorem] Proposition §75.6: The Four Subrepresentations of the Hexagon Fill $\mathbb{C}S_3$
+> [!theorem] Proposition §75.7: The Four Subrepresentations of the Hexagon Fill $\mathbb{C}S_3$
 > In Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]], let $L$ be the line of constant vectors, $\sigma$ the vector with $1$ and $-1$ alternately, $U_s$ the subrepresentation (3) and $U_\ell$ the subrepresentation (4). Then
 >
 > $$
@@ -252,7 +276,7 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 >
 > *Source: not from class*
 
-^prop-75-6
+^prop-75-7
 
 > [!proof]+ Proof
 > Let $A$ be the space of vectors that are constant on each short edge and $B$ the space of vectors that are constant on each long edge; both have dimension $3$, and $A = L \oplus U_s$, $B = L \oplus U_\ell$, since a vector $(a, b, c)$ is the constant $\frac{a + b + c}{3}$ plus a vector with sum $0$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]], with $3 \neq 0$ in $\mathbb{C}$).
@@ -263,10 +287,10 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 >
 > Hence $L + U_s + U_\ell + \mathbb{C}\sigma$ has dimension $5 + 1 = 6$, which is the dimension of $\mathbb{C}^{\text{vertices}}$, and the sum is direct.
 
-^pf-75-6
+^pf-75-7
 
 *Uses:* [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]], [[§6 Dimension#^ladr-2-43|§2.43]]
 
 ![[m493-74-2.svg]]
 
-*(Not from lecture; figure added.)* Lemma [[§75 The Regular Representation and Its Decomposition#^lem-75-5|§75.5]] for the hexagon of Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]. Let $r$ be the rotation by $120^\circ$ and $s$ the reflection in the vertical axis; on the triangle they are a $3$-cycle and a transposition. Choose the upper left vertex as $x_0$ and write $g$ at the vertex $g \star x_0$. Then the six vertices carry the six elements $e, r, r^2, s, rs, r^2s$, and the symmetry $h$ moves the vertex labelled $g$ to the vertex labelled $hg$: left multiplication by $r$ (left) and by $s$ (right). No vertex is fixed by $h \neq e$, which is Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]] for $S_3$: every $h \neq e$ has trace $0$ on $\mathbb{C}S_3$.
+*(Not from lecture; figure added.)* Lemma [[§75 The Regular Representation and Its Decomposition#^lem-75-6|§75.6]] for the hexagon of Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]. Let $r$ be the rotation by $120^\circ$ and $s$ the reflection in the vertical axis; on the triangle they are a $3$-cycle and a transposition. Choose the upper left vertex as $x_0$ and write $g$ at the vertex $g \star x_0$. Then the six vertices carry the six elements $e, r, r^2, s, rs, r^2s$, and the symmetry $h$ moves the vertex labelled $g$ to the vertex labelled $hg$: left multiplication by $r$ (left) and by $s$ (right). No vertex is fixed by $h \neq e$, which is Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]] for $S_3$: every $h \neq e$ has trace $0$ on $\mathbb{C}S_3$.

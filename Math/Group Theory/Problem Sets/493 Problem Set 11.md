@@ -46,7 +46,7 @@ tags: [group-theory, math493]
 
 ^hw-11-2
 
-*Treated in [[§74 The Groups Q₈ and A₄|§74]] (Propositions [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]], [[§74 The Groups Q₈ and A₄#^prop-74-7|§74.7]] and [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]]; the complete table is Corollary [[§74 The Groups Q₈ and A₄#^cor-74-9|§74.9]]).*
+*Treated in [[§74 The Groups Q₈ and A₄|§74]] (Propositions [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]], [[§74 The Groups Q₈ and A₄#^prop-74-9|§74.9]] and [[§74 The Groups Q₈ and A₄#^prop-74-10|§74.10]]; the complete table is Corollary [[§74 The Groups Q₈ and A₄#^cor-74-11|§74.11]]).*
 
 > [!question] Problem 11.3: Characters Separate Conjugacy Classes
 > Let $G$ be a finite group and let $g_1$ and $g_2$ be two elements of $G$ with the following property: for every finite dimensional complex representation $V$ of $G$, we have $\chi_V(g_1) = \chi_V(g_2)$. We will show that this implies that $g_1$ and $g_2$ are conjugate. In other words, this is the converse to Worksheet Problem 18.1.
@@ -80,4 +80,4 @@ tags: [group-theory, math493]
 
 ^hw-11-3
 
-*Treated in [[§77 Characters Separate Conjugacy Classes|§77]] (Definitions [[§77 Characters Separate Conjugacy Classes#^def-77-1|§77.1]] and [[§77 Characters Separate Conjugacy Classes#^def-77-2|§77.2]], Propositions [[§77 Characters Separate Conjugacy Classes#^prop-77-1|§77.1]], [[§77 Characters Separate Conjugacy Classes#^prop-77-3|§77.3]], [[§77 Characters Separate Conjugacy Classes#^prop-77-4|§77.4]] and [[§77 Characters Separate Conjugacy Classes#^prop-77-5|§77.5]], Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]]).*
+*Treated in [[§78 Characters Separate Conjugacy Classes|§78]] (Definitions [[§78 Characters Separate Conjugacy Classes#^def-78-1|§78.1]] and [[§78 Characters Separate Conjugacy Classes#^def-78-2|§78.2]], Propositions [[§78 Characters Separate Conjugacy Classes#^prop-78-1|§78.1]], [[§78 Characters Separate Conjugacy Classes#^prop-78-3|§78.3]], [[§78 Characters Separate Conjugacy Classes#^prop-78-4|§78.4]] and [[§78 Characters Separate Conjugacy Classes#^prop-78-5|§78.5]], Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]).*

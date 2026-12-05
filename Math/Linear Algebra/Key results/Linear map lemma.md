@@ -23,7 +23,7 @@ tags: [linear-algebra, hub]
 - [[§20 Polynomial Rings, Permutation Matrices, and Representations#^cor-20-3|Corollary §20.3: Permutations of the Basis Give Invertible Linear Maps]]
 - [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-4|Proposition §20.4: Permutation Representation of S_X]]
 - [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-4|Proposition §32.4: The Cube Group Embeds in S_6]]
-- [[§76 The Peter–Weyl Theorem#^lem-76-7|Lemma §76.7: Hom(S, S) under Multiplication on the Left]]
+- [[§76 The Peter–Weyl Theorem#^lem-76-9|Lemma §76.9: Hom(S, S) under Multiplication on the Left]]
 
 ## Used in (Differentiable Manifolds)
 - [[§15 The Topology of G∕H and Real Grassmannians#^prop-15-6|Proposition §15.6: O(n) Acts Transitively on Gr_k(ℝⁿ)]]

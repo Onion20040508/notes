@@ -132,6 +132,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > | det | $1$ | $-1$ | $-1$ | $-1$ | $1$ | $1$ |
 >
 > (The table, apart from $(1\,2)$, is not from class; checked by computer.) Other boards used other bases, such as $(1,-1,0), (0,1,-1)$, and got different matrices.
+> *$S_3$ thread:* next Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-1|§62.1]].
 >
 > *Source: WS 13.4; board 11/2*
 
