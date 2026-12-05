@@ -103,7 +103,7 @@ Part (1) is Corollary [[§34 Conjugation as an Action and the Class Equation#^co
 ^thm-79-4
 
 > [!proof]+ Proof
-> *(Not from class; assembles WS 20.2–20.3.)* By Complex Characters under Inversion (WS 16.5, Corollary [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]]), $\chi_{S_i}(h_2^{-1}) = \overline{\chi_{S_i}(h_2)}$, so the left side is $\sum_S \chi_S(h_1)\chi_S(h_2^{-1})$. If $h_1$ and $h_2$ are not conjugate, this is $0$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-2|§79.2]](3). If they are conjugate, it is $|G|/|C|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](3), and $|G|/|C| = |C_G(h_1)|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](1).
+> *(Assembles WS 20.2–20.3.)* By Complex Characters under Inversion (WS 16.5, Corollary [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]]), $\chi_{S_i}(h_2^{-1}) = \overline{\chi_{S_i}(h_2)}$, so the left side is $\sum_S \chi_S(h_1)\chi_S(h_2^{-1})$. If $h_1$ and $h_2$ are not conjugate, this is $0$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-2|§79.2]](3). If they are conjugate, it is $|G|/|C|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](3), and $|G|/|C| = |C_G(h_1)|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](1).
 
 ^pf-79-4
 

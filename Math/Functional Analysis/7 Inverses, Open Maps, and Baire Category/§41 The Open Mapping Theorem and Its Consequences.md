@@ -225,12 +225,12 @@ In other words, if both norms are complete and one of them is stronger than the 
 > [!example] Example §41.2: $C[0,1]$ is Not Complete in the $L^1$ Norm
 > $(C[0,1], \|\cdot\|_1)$, where $\|f\|_1 = \int_0^1 |f(x)|\, dx$, is not a Banach space.
 >
-> *Source: HW9, Problem 2*
+> *Source: HW9, Problem 2 · filled in*
 
 ^ex-41-2
 
 > [!proof]+ Proof
-> *(HW9, Problem 2. Not from lecture; filled in.)* Let $\|f\|_\infty = \max_{t \in [0,1]} |f(t)|$. We compare the two norms on $X = C[0,1]$ and apply the equivalent norm theorem (Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-3|§41.3]]).
+> Let $\|f\|_\infty = \max_{t \in [0,1]} |f(t)|$. We compare the two norms on $X = C[0,1]$ and apply the equivalent norm theorem (Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-3|§41.3]]).
 >
 > **Step 1: the norms are comparable.** For $f \in C[0,1]$, $|f(x)| \le \|f\|_\infty$ for all $x$, so
 >
@@ -311,12 +311,12 @@ The closed graph theorem and the open mapping principle together decide when a r
 > d\bigl( x, N(M) \bigr) \le a\, \|Mx\| \qquad \text{for all } x \in X .
 > $$
 >
-> *Source: HW9, Problem 3*
+> *Source: HW9, Problem 3 · filled in*
 
 ^prop-41-5
 
 > [!proof]+ Proof
-> *(HW9, Problem 3. Not from lecture; filled in.)* Write $N = N(M)$ and $R = R(M)$ (Definitions [[§39 Solving Mx = y#^def-39-2|§39.2]] and [[§39 Solving Mx = y#^def-39-1|§39.1]]). By the closed graph theorem (Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-4|§41.4]]), $M \in \mathcal{L}(X, Y)$.
+> Write $N = N(M)$ and $R = R(M)$ (Definitions [[§39 Solving Mx = y#^def-39-2|§39.2]] and [[§39 Solving Mx = y#^def-39-1|§39.1]]). By the closed graph theorem (Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-4|§41.4]]), $M \in \mathcal{L}(X, Y)$.
 >
 > **($\Rightarrow$)** Assume $R$ is closed in $Y$. We must produce $a$.
 >

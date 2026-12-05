@@ -249,12 +249,12 @@ The same happens in one variable with only one derivative available, which is th
 > [!theorem] Proposition §30.6: $\frac{d}{dt}$ is Unbounded from $C^1[0,1]$ to $C[0,1]$ in the Maximum Norm
 > Let $\|f\|_\infty = \max_{t \in [0,1]} |f(t)|$ for $f \in C[0,1]$. The linear map $T = \frac{d}{dt}$ is not bounded from $(C^1[0,1], \|\cdot\|_\infty)$ to $(C[0,1], \|\cdot\|_\infty)$.
 >
-> *Source: HW9, Problem 1*
+> *Source: HW9, Problem 1 · filled in*
 
 ^prop-30-6
 
 > [!proof]+ Proof
-> *(HW9, Problem 1. Not from lecture; filled in.)* Let $f_k(t) = t^k$ for $k \in \mathbb{N}$. Then $f_k \in C^1[0,1]$ and $T f_k(t) = k\, t^{k-1}$. On $[0,1]$ both $t^k$ and $k\, t^{k-1}$ are non-negative and non-decreasing, so their maxima are attained at $t = 1$:
+> Let $f_k(t) = t^k$ for $k \in \mathbb{N}$. Then $f_k \in C^1[0,1]$ and $T f_k(t) = k\, t^{k-1}$. On $[0,1]$ both $t^k$ and $k\, t^{k-1}$ are non-negative and non-decreasing, so their maxima are attained at $t = 1$:
 >
 > $$
 > \|f_k\|_\infty = 1, \qquad \|T f_k\|_\infty = k .

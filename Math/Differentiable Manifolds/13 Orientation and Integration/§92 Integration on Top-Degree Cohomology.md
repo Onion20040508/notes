@@ -51,7 +51,7 @@ The second ingredient is the exterior derivative of an $(m-1)$-form on $\mathbb{
 ^lem-92-2
 
 > [!proof]+ Proof
-> *(Lecture 37; the count of the signs is filled in.)* The $m$ forms $dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$ are the forms $dx^A$ with $|A| = m - 1$, a basis of $\Lambda^{m-1}$ at every point (Proposition [[§75 Multilinear Algebra#^prop-75-6|§75.6]]); so $\alpha$ has unique smooth coefficients (Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]), and $(-1)^{j+1} f_j$ is the coefficient of the $j$-th one, which vanishes where $\alpha$ does. By Definition [[§81 The Exterior Derivative#^def-81-2|§81.2]],
+> *(The count of the signs is filled in.)* The $m$ forms $dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$ are the forms $dx^A$ with $|A| = m - 1$, a basis of $\Lambda^{m-1}$ at every point (Proposition [[§75 Multilinear Algebra#^prop-75-6|§75.6]]); so $\alpha$ has unique smooth coefficients (Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]), and $(-1)^{j+1} f_j$ is the coefficient of the $j$-th one, which vanishes where $\alpha$ does. By Definition [[§81 The Exterior Derivative#^def-81-2|§81.2]],
 >
 > $$
 > d\alpha = \sum_{j=1}^m (-1)^{j+1} \sum_{k=1}^m \frac{\partial f_j}{\partial x^k}\; dx^k \wedge dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m .
@@ -81,7 +81,7 @@ The second ingredient is the exterior derivative of an $(m-1)$-form on $\mathbb{
 > - Stokes' theorem of Calculus III, where a boundary term appears: [[§73 Stokes' Theorem in Calculus III|§73]]; the generalized Stokes theorem of MATH 452: [[§40 The Generalized Stokes' Theorem#^thm-40-1|452 §40]].
 
 > [!proof]+ Proof
-> *(Lecture 37; the details marked are filled in.)* *Step 1: reduction to $M \subseteq \mathbb{R}^m$ open.* Let $(U_i, \varphi_i)$, $i \in I$, be a finite cover of $\operatorname{supp}\eta$ by positive charts and $(\chi_i)$ a subordinate partition of unity. Localize $\eta$ itself, not $d\eta$:
+> *(The details marked are filled in.)* *Step 1: reduction to $M \subseteq \mathbb{R}^m$ open.* Let $(U_i, \varphi_i)$, $i \in I$, be a finite cover of $\operatorname{supp}\eta$ by positive charts and $(\chi_i)$ a subordinate partition of unity. Localize $\eta$ itself, not $d\eta$:
 >
 > $$
 > \eta = \sum_i \chi_i\,\eta \qquad\Longrightarrow\qquad d\eta = \sum_i d(\chi_i\,\eta) ,
@@ -141,7 +141,7 @@ In Stokes' theorem the integral will be over a region with boundary, not over al
 ^cor-92-4
 
 > [!proof]+ Proof
-> *(Lecture 37.)* Every form on the compact manifold $M$ has compact support, and every $m$-form is closed (Lemma [[§83 The First Cohomology of the Circle#^lem-83-2|§83.2]]), so $H^m(M) = \Omega^m(M)/B^m(M)$. If $[\omega] = [\omega']$, the two forms are *cohomologous*: there is $\eta \in \Omega^{m-1}(M)$ with $\omega - \omega' = d\eta$, and by Proposition [[§92 Integration on Top-Degree Cohomology#^prop-92-3|§92.3]], $\int_M \omega - \int_M \omega' = \int_M d\eta = 0$. So the integral depends only on the class, not on the representative. It is linear because $\int_M$ is linear on forms (proof of Proposition [[§92 Integration on Top-Degree Cohomology#^prop-92-3|§92.3]]).
+> Every form on the compact manifold $M$ has compact support, and every $m$-form is closed (Lemma [[§83 The First Cohomology of the Circle#^lem-83-2|§83.2]]), so $H^m(M) = \Omega^m(M)/B^m(M)$. If $[\omega] = [\omega']$, the two forms are *cohomologous*: there is $\eta \in \Omega^{m-1}(M)$ with $\omega - \omega' = d\eta$, and by Proposition [[§92 Integration on Top-Degree Cohomology#^prop-92-3|§92.3]], $\int_M \omega - \int_M \omega' = \int_M d\eta = 0$. So the integral depends only on the class, not on the representative. It is linear because $\int_M$ is linear on forms (proof of Proposition [[§92 Integration on Top-Degree Cohomology#^prop-92-3|§92.3]]).
 
 ^pf-92-4
 
@@ -152,14 +152,14 @@ In Stokes' theorem the integral will be over a region with boundary, not over al
 > [!theorem] Proposition §92.5: The Integral on Top-Degree Cohomology Is Onto
 > Let $M \neq \varnothing$ be compact and oriented, of dimension $m \ge 1$. Then there is $\omega \in \Omega^m(M)$ with $\int_M \omega > 0$, and $\int_M : H^m(M) \to \mathbb{R}$ is onto.
 >
-> *Source: Lecture 37*
+> *Source: Lecture 37 · filled in*
 >
 > *Lee: Proposition 16.6(c); Theorem 17.31*
 
 ^prop-92-5
 
 > [!proof]+ Proof
-> *(Lecture 37; details filled in.)* Take a positive chart $(U, \varphi = (x^1, \ldots, x^m))$ and a bump function: $\chi \in C^\infty(M)$ with $\chi \ge 0$, $\operatorname{supp}\chi \subseteq U$, and $\chi$ not identically zero (Corollary [[§56 Vector Fields#^cor-56-7|§56.7]]). Let $\omega = \chi\, dx^1 \wedge \cdots \wedge dx^m$, extended by zero outside $U$; it is smooth because $\operatorname{supp}\chi$ is closed in $M$ and contained in $U$. Computing with the single chart $\varphi$,
+> Take a positive chart $(U, \varphi = (x^1, \ldots, x^m))$ and a bump function: $\chi \in C^\infty(M)$ with $\chi \ge 0$, $\operatorname{supp}\chi \subseteq U$, and $\chi$ not identically zero (Corollary [[§56 Vector Fields#^cor-56-7|§56.7]]). Let $\omega = \chi\, dx^1 \wedge \cdots \wedge dx^m$, extended by zero outside $U$; it is smooth because $\operatorname{supp}\chi$ is closed in $M$ and contained in $U$. Computing with the single chart $\varphi$,
 >
 > $$
 > \int_M \omega = \int_{\varphi(U)} (\chi \circ \varphi^{-1})\; dx^1 \cdots dx^m > 0 ,

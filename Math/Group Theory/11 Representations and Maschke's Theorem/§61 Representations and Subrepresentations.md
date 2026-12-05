@@ -267,7 +267,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 ^lem-61-5
 
 > [!proof]+ Proof
-> *(Not from class; filled in.)* **(1)** A composite of linear maps is linear, and for $g \in G$ and $u \in U$
+> **(1)** A composite of linear maps is linear, and for $g \in G$ and $u \in U$
 >
 > $$
 > \psi(\varphi(gu)) = \psi(g\varphi(u)) = g\,\psi(\varphi(u)).

@@ -94,7 +94,7 @@ Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of orde
 ^lem-77-2
 
 > [!proof]+ Proof
-> *(Not from class.)* The functions $\delta_g$, $g \in G$, form a basis of $\mathbb{C}^G$: every $\phi$ is $\sum_g \phi(g)\,\delta_g$, and the coefficients are determined by $\phi$. So $e_g \mapsto \delta_g$ is a linear bijection. For $x, g, h \in G$, $(x \ast \delta_g)(h) = \delta_g(x^{-1}h)$, which is $1$ exactly when $x^{-1}h = g$, that is, when $h = xg$; so $x \ast \delta_g = \delta_{xg}$. This matches $x \star e_g = e_{xg}$, so the map commutes with $G$ on the basis vectors, hence on all of $\mathbb{C}G$ by linearity.
+> The functions $\delta_g$, $g \in G$, form a basis of $\mathbb{C}^G$: every $\phi$ is $\sum_g \phi(g)\,\delta_g$, and the coefficients are determined by $\phi$. So $e_g \mapsto \delta_g$ is a linear bijection. For $x, g, h \in G$, $(x \ast \delta_g)(h) = \delta_g(x^{-1}h)$, which is $1$ exactly when $x^{-1}h = g$, that is, when $h = xg$; so $x \ast \delta_g = \delta_{xg}$. This matches $x \star e_g = e_{xg}$, so the map commutes with $G$ on the basis vectors, hence on all of $\mathbb{C}G$ by linearity.
 
 ^pf-77-2
 
@@ -332,7 +332,7 @@ Only the $m$ representations $V_0, \ldots, V_{m-1}$ are used in the proof, not a
 ^cor-77-7
 
 > [!proof]+ Proof
-> *(Not from class.)* If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). The converse for all $V$ is Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]]. Finally, every character is a sum of characters of simple representations (Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](1), with Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]]); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
+> If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). The converse for all $V$ is Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]]. Finally, every character is a sum of characters of simple representations (Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](1), with Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]]); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
 
 ^pf-77-7
 
@@ -352,7 +352,7 @@ The next lemma replaces the tensor product, which these notes have only in outli
 ^lem-77-8
 
 > [!proof]+ Proof
-> *(Not from class.)* By The Character of $\operatorname{Hom}(V, W)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]), applied to $V^\vee$ and $W$, $\chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_W(g)\,\chi_{V^\vee}(g^{-1})$. By The Character of the Dual Representation (Proposition [[§69 Dual Representations#^prop-69-5|§69.5]]), $\chi_{V^\vee}(g^{-1}) = \chi_V\big((g^{-1})^{-1}\big) = \chi_V(g)$.
+> By The Character of $\operatorname{Hom}(V, W)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]), applied to $V^\vee$ and $W$, $\chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_W(g)\,\chi_{V^\vee}(g^{-1})$. By The Character of the Dual Representation (Proposition [[§69 Dual Representations#^prop-69-5|§69.5]]), $\chi_{V^\vee}(g^{-1}) = \chi_V\big((g^{-1})^{-1}\big) = \chi_V(g)$.
 
 ^pf-77-8
 
@@ -373,7 +373,7 @@ For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-6|§73.6
 > [!proof]+ Proof
 > *Idea:* the span of all characters is closed under products and separates the conjugacy classes, so it contains the function that is $1$ on one class and $0$ on the others.
 >
-> *(Not from class. The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The lecture's own route is through the Peter–Weyl theorem.)* Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
+> *(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The lecture's own route is through the Peter–Weyl theorem.)* Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
 >
 > *Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.* Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]]), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-6|§71.6]]).
 >

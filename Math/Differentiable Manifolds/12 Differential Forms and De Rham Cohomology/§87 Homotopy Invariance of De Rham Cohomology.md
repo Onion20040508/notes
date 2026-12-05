@@ -27,7 +27,7 @@ tags: [differentiable-manifolds, math591]
 ^lem-87-1
 
 > [!proof]+ Proof
-> *(Lecture 35, in three steps; the analysis of the curves and of the integral is filled in.)* *$i_t^{\ast}\omega$ is closed.* By naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), $d(i_t^{\ast}\omega) = i_t^{\ast}(d\omega) = i_t^{\ast}0 = 0$. So $[i_t^{\ast}\omega] \in H^k(M)$ is defined (Definition [[§82 De Rham Cohomology#^def-82-3|§82.3]]). If $k = 0$, then $\iota_\mathbf{X}\omega = 0$ (Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]]), so $\eta = 0$ and the claim is $i_{t_1}^{\ast}\omega = i_{t_0}^{\ast}\omega$; the proof below covers this case too, with $\eta = 0$ throughout. Write $\omega_t = i_t^{\ast}\omega$.
+> *(In three steps; the analysis of the curves and of the integral is filled in.)* *$i_t^{\ast}\omega$ is closed.* By naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), $d(i_t^{\ast}\omega) = i_t^{\ast}(d\omega) = i_t^{\ast}0 = 0$. So $[i_t^{\ast}\omega] \in H^k(M)$ is defined (Definition [[§82 De Rham Cohomology#^def-82-3|§82.3]]). If $k = 0$, then $\iota_\mathbf{X}\omega = 0$ (Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]]), so $\eta = 0$ and the claim is $i_{t_1}^{\ast}\omega = i_{t_0}^{\ast}\omega$; the proof below covers this case too, with $\eta = 0$ throughout. Write $\omega_t = i_t^{\ast}\omega$.
 >
 > *The curves.* For each $p \in M$, $t \mapsto (\omega_t)_p$ is a curve in the vector space $\Lambda^k T_p^{\ast}M$, which does not depend on $t$. It is smooth, and smooth in $p$ as well: let $(U, (x^i))$ be a chart of $M$; then $(U \times (a, b), (x^i, t))$ is a chart of $M \times (a, b)$, and there $\omega = \sum_A f_A(x, t)\, dx^A + \sum_B g_B(x, t)\, dt \wedge dx^B$ with smooth coefficients. Since $t \circ i_s$ is constant, $i_s^{\ast}dt = 0$, and $i_s^{\ast}dx^a = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)), so
 >
@@ -129,7 +129,7 @@ To prove that $\sim$ is an equivalence relation, homotopies have to be glued smo
 ^lem-87-2
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in.)* Let $h$ be the function of Lemma [[§56 Vector Fields#^lem-56-5|§56.5]], smooth, with $h > 0$ exactly on $(0, \infty)$. Put
+> Let $h$ be the function of Lemma [[§56 Vector Fields#^lem-56-5|§56.5]], smooth, with $h > 0$ exactly on $(0, \infty)$. Put
 >
 > $$
 > \beta(t) = \frac{h(t - 1/3)}{h(t - 1/3) + h(2/3 - t)} .
@@ -149,7 +149,7 @@ To prove that $\sim$ is an equivalence relation, homotopies have to be glued smo
 ^lem-87-3
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in.)* Let $\Phi$ be a homotopy from $F_0$ to $F_1$, with smooth extension $\widetilde\Phi$ on $M \times (-\varepsilon, 1 + \varepsilon)$ (Definition [[§87 Homotopy Invariance of De Rham Cohomology#^def-87-1|§87.1]]), and $\beta$ as in Lemma [[§87 Homotopy Invariance of De Rham Cohomology#^lem-87-2|§87.2]]. Put $\Psi(p, t) = \widetilde\Phi\big(p, \beta(t)\big)$. It is defined on all of $M \times \mathbb{R}$, since $\beta(t) \in [0, 1]$, and smooth, as the composite of $(p, t) \mapsto (p, \beta(t))$ and $\widetilde\Phi$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]). For $t \le 1/3$, $\Psi(p, t) = \widetilde\Phi(p, 0) = F_0(p)$; for $t \ge 2/3$, $\Psi(p, t) = \widetilde\Phi(p, 1) = F_1(p)$. Being defined and smooth on $M \times \mathbb{R}$, its restriction to $M \times [0, 1]$ is smooth in the sense of Definition [[§87 Homotopy Invariance of De Rham Cohomology#^def-87-1|§87.1]].
+> Let $\Phi$ be a homotopy from $F_0$ to $F_1$, with smooth extension $\widetilde\Phi$ on $M \times (-\varepsilon, 1 + \varepsilon)$ (Definition [[§87 Homotopy Invariance of De Rham Cohomology#^def-87-1|§87.1]]), and $\beta$ as in Lemma [[§87 Homotopy Invariance of De Rham Cohomology#^lem-87-2|§87.2]]. Put $\Psi(p, t) = \widetilde\Phi\big(p, \beta(t)\big)$. It is defined on all of $M \times \mathbb{R}$, since $\beta(t) \in [0, 1]$, and smooth, as the composite of $(p, t) \mapsto (p, \beta(t))$ and $\widetilde\Phi$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]). For $t \le 1/3$, $\Psi(p, t) = \widetilde\Phi(p, 0) = F_0(p)$; for $t \ge 2/3$, $\Psi(p, t) = \widetilde\Phi(p, 1) = F_1(p)$. Being defined and smooth on $M \times \mathbb{R}$, its restriction to $M \times [0, 1]$ is smooth in the sense of Definition [[§87 Homotopy Invariance of De Rham Cohomology#^def-87-1|§87.1]].
 
 ^pf-87-3
 
@@ -193,7 +193,7 @@ To prove that $\sim$ is an equivalence relation, homotopies have to be glued smo
 ^thm-87-5
 
 > [!proof]+ Proof
-> *(Lecture 35; the extension to an open interval is filled in.)* Let $\Phi$ be a homotopy from $F_0$ to $F_1$, and $\widetilde\Phi : M \times (-\varepsilon, 1 + \varepsilon) \to N$ a smooth extension (Definition [[§87 Homotopy Invariance of De Rham Cohomology#^def-87-1|§87.1]]). Let $[\eta] \in H^k(N)$, so $d\eta = 0$, and put $\omega = \widetilde\Phi^{\ast}\eta \in \Omega^k\big(M \times (-\varepsilon, 1 + \varepsilon)\big)$. Then $d\omega = \widetilde\Phi^{\ast}(d\eta) = 0$ by naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), so Lemma [[§87 Homotopy Invariance of De Rham Cohomology#^lem-87-1|§87.1]] applies, with $(a, b) = (-\varepsilon, 1 + \varepsilon)$ and the heights $0$ and $1$:
+> *(The extension to an open interval is filled in.)* Let $\Phi$ be a homotopy from $F_0$ to $F_1$, and $\widetilde\Phi : M \times (-\varepsilon, 1 + \varepsilon) \to N$ a smooth extension (Definition [[§87 Homotopy Invariance of De Rham Cohomology#^def-87-1|§87.1]]). Let $[\eta] \in H^k(N)$, so $d\eta = 0$, and put $\omega = \widetilde\Phi^{\ast}\eta \in \Omega^k\big(M \times (-\varepsilon, 1 + \varepsilon)\big)$. Then $d\omega = \widetilde\Phi^{\ast}(d\eta) = 0$ by naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), so Lemma [[§87 Homotopy Invariance of De Rham Cohomology#^lem-87-1|§87.1]] applies, with $(a, b) = (-\varepsilon, 1 + \varepsilon)$ and the heights $0$ and $1$:
 >
 > $$
 > [i_0^{\ast}\omega] = [i_1^{\ast}\omega] \in H^k(M) .
@@ -310,7 +310,7 @@ Homotopy inverses need not be inverse maps: if $G \circ F = \mathrm{id}_M$ and $
 ^thm-87-7
 
 > [!proof]+ Proof
-> *(Lecture 35; written out.)* Since $G \circ F \sim \mathrm{id}_M$ and $F \circ G \sim \mathrm{id}_N$, Theorem [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-5|§87.5]] gives $(G \circ F)^{\ast} = (\mathrm{id}_M)^{\ast}$ and $(F \circ G)^{\ast} = (\mathrm{id}_N)^{\ast}$ on cohomology. By Proposition [[§82 De Rham Cohomology#^prop-82-2|§82.2]], $(G \circ F)^{\ast} = F^{\ast} \circ G^{\ast}$, $(F \circ G)^{\ast} = G^{\ast} \circ F^{\ast}$ and $\mathrm{id}^{\ast} = \mathrm{id}$. Hence
+> *(Written out.)* Since $G \circ F \sim \mathrm{id}_M$ and $F \circ G \sim \mathrm{id}_N$, Theorem [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-5|§87.5]] gives $(G \circ F)^{\ast} = (\mathrm{id}_M)^{\ast}$ and $(F \circ G)^{\ast} = (\mathrm{id}_N)^{\ast}$ on cohomology. By Proposition [[§82 De Rham Cohomology#^prop-82-2|§82.2]], $(G \circ F)^{\ast} = F^{\ast} \circ G^{\ast}$, $(F \circ G)^{\ast} = G^{\ast} \circ F^{\ast}$ and $\mathrm{id}^{\ast} = \mathrm{id}$. Hence
 >
 > $$
 > F^{\ast} \circ G^{\ast} = \mathrm{id}_{H^k(M)}, \qquad G^{\ast} \circ F^{\ast} = \mathrm{id}_{H^k(N)} ,
@@ -352,7 +352,7 @@ Homotopy inverses need not be inverse maps: if $G \circ F = \mathrm{id}_M$ and $
 > - A closed form that is not exact, on a domain that is not contractible: [[§83 The First Cohomology of the Circle#^ex-83-2|Ex. §83.2]].
 
 > [!proof]+ Proof
-> *(Lecture 35; written out.)* A ball is contractible (Example [[§87 Homotopy Invariance of De Rham Cohomology#^ex-87-1|§87.1]]; a ball with any center is the image of $B_R$ under a translation, a diffeomorphism), and so is $\mathbb{R}^m$. Apply Corollary [[§87 Homotopy Invariance of De Rham Cohomology#^cor-87-8|§87.8]].
+> *(Written out.)* A ball is contractible (Example [[§87 Homotopy Invariance of De Rham Cohomology#^ex-87-1|§87.1]]; a ball with any center is the image of $B_R$ under a translation, a diffeomorphism), and so is $\mathbb{R}^m$. Apply Corollary [[§87 Homotopy Invariance of De Rham Cohomology#^cor-87-8|§87.8]].
 
 ^pf-87-9
 
@@ -368,7 +368,7 @@ The lecture announced that the Poincaré lemma will be used in a later proof. Le
 ^ex-87-3
 
 > [!proof]+ Working out the example
-> *(Not from lecture; filled in.)* By Example [[§87 Homotopy Invariance of De Rham Cohomology#^ex-87-2|§87.2]] and Theorem [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-7|§87.7]], $H^k(\mathbb{R}^m \setminus \{0\}) \cong H^k(S^{m-1})$, the isomorphism being the pullback by the inclusion $S^{m-1} \hookrightarrow \mathbb{R}^m \setminus \{0\}$. For $m = 2$ and $k = 1$, $H^1(S^1) \cong \mathbb{R}$ by Proposition [[§83 The First Cohomology of the Circle#^prop-83-4|§83.4]]. This explains Example [[§83 The First Cohomology of the Circle#^ex-83-2|§83.2]]: the angle form is closed and not exact on the punctured plane, and every closed one-form there is a multiple of it plus an exact form, because its class is determined by its integral around the unit circle.
+> By Example [[§87 Homotopy Invariance of De Rham Cohomology#^ex-87-2|§87.2]] and Theorem [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-7|§87.7]], $H^k(\mathbb{R}^m \setminus \{0\}) \cong H^k(S^{m-1})$, the isomorphism being the pullback by the inclusion $S^{m-1} \hookrightarrow \mathbb{R}^m \setminus \{0\}$. For $m = 2$ and $k = 1$, $H^1(S^1) \cong \mathbb{R}$ by Proposition [[§83 The First Cohomology of the Circle#^prop-83-4|§83.4]]. This explains Example [[§83 The First Cohomology of the Circle#^ex-83-2|§83.2]]: the angle form is closed and not exact on the punctured plane, and every closed one-form there is a multiple of it plus an exact form, because its class is determined by its integral around the unit circle.
 
 ^pf-ex-87-3
 

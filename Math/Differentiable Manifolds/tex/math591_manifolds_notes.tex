@@ -10047,7 +10047,7 @@ Let $F : M \to N$ be smooth and $p \in M$, with $m = \dim M$, $n = \dim N$ and c
 \end{propbox}
 
 \begin{proof}
-\textit{(Not from lecture; filled in.)} \emph{(1)} Fix $j$. By Lemma~\ref{lem:df-coords}, applied at the point $F(p)$ of $N$ in the chart $(V, \psi)$, the covectors $dy^k|_{F(p)}$ are the dual basis of the coordinate basis of $T_{F(p)}N$: $dy^j|_{F(p)}\big(\partial/\partial y^k|_{F(p)}\big) = \delta^j_k$. For each $i$, by Definition~\ref{def:pullback-covector}, then the formula of Theorem~\ref{lem:differential-matrix}, then the linearity of the covector $dy^j|_{F(p)}$ and this duality,
+\emph{(1)} Fix $j$. By Lemma~\ref{lem:df-coords}, applied at the point $F(p)$ of $N$ in the chart $(V, \psi)$, the covectors $dy^k|_{F(p)}$ are the dual basis of the coordinate basis of $T_{F(p)}N$: $dy^j|_{F(p)}\big(\partial/\partial y^k|_{F(p)}\big) = \delta^j_k$. For each $i$, by Definition~\ref{def:pullback-covector}, then the formula of Theorem~\ref{lem:differential-matrix}, then the linearity of the covector $dy^j|_{F(p)}$ and this duality,
 \[
 \big(F_p^*\,dy^j|_{F(p)}\big)\Big(\frac{\partial}{\partial x^i}\Big|_p\Big) = dy^j|_{F(p)}\Big(F_{*p}\,\frac{\partial}{\partial x^i}\Big|_p\Big) = dy^j|_{F(p)}\Big(\sum_{k=1}^n \frac{\partial F^k}{\partial x^i}(p)\, \frac{\partial}{\partial y^k}\Big|_{F(p)}\Big) = \sum_{k=1}^n \frac{\partial F^k}{\partial x^i}(p)\, \delta^j_k = \frac{\partial F^j}{\partial x^i}(p) .
 \]
@@ -14663,7 +14663,7 @@ be its \emph{core circle}. If $\sigma : \mathbb{R}/\mathbb{Z} \to E$ is continuo
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from lecture; filled in.)} We describe $\sigma$ by a function $f : \mathbb{R} \to (-1, 1)$, show that $f(s + 1) = -f(s)$ and that $f$ is continuous, and apply the intermediate value theorem. As in the proof of Proposition~\ref{prop:mobius-fibration}, $g_n(s, t) = (s + n, (-1)^n t)$, and $q(s', t') = q(s, t)$ exactly when $(s', t') = g_n(s, t)$ for some $n \in \mathbb{Z}$.
+We describe $\sigma$ by a function $f : \mathbb{R} \to (-1, 1)$, show that $f(s + 1) = -f(s)$ and that $f$ is continuous, and apply the intermediate value theorem. As in the proof of Proposition~\ref{prop:mobius-fibration}, $g_n(s, t) = (s + n, (-1)^n t)$, and $q(s', t') = q(s, t)$ exactly when $(s', t') = g_n(s, t)$ for some $n \in \mathbb{Z}$.
 
 \emph{The function $f$.} Fix $s \in \mathbb{R}$. The fibre is $\pi^{-1}([s]) = \{\, q(s, t) : t \in (-1, 1) \,\}$: each $q(s, t)$ lies in it, since $\pi[s, t] = [s]$; and if $\pi(q(s', t')) = [s]$, then $s' = s + n$ for some $n \in \mathbb{Z}$, and $q(s', t') = q\big(g_{-n}(s', t')\big) = q\big(s, (-1)^n t'\big)$. Moreover $q(s, t) = q(s, t')$ only if $t = t'$: then $(s, t') = g_n(s, t)$, so $n = 0$. Since $\pi(\sigma([s])) = [s]$, there is therefore exactly one $f(s) \in (-1, 1)$ with
 \[
@@ -16450,7 +16450,7 @@ Then $\theta : p \mapsto (p, \theta_p)$ is a rough section of $T^*\mathbb{R} \to
 \end{exbox}
 
 \begin{proof}[Working out the example]
-\textit{(Not from lecture; filled in.)} \emph{A rough section.} For every $p$, $dx|_p$ is a covector at $p$ (Definition~\ref{def:differential-function}), and so is its multiple $|p|\, dx|_p$, since $T_p^*\mathbb{R}$ is a vector space (Definition~\ref{def:cotangent}). So $\pi(\theta(p)) = \pi(p, \theta_p) = p$ for every $p$, that is, $\pi \circ \theta = \mathrm{id}_{\mathbb{R}}$.
+\emph{A rough section.} For every $p$, $dx|_p$ is a covector at $p$ (Definition~\ref{def:differential-function}), and so is its multiple $|p|\, dx|_p$, since $T_p^*\mathbb{R}$ is a vector space (Definition~\ref{def:cotangent}). So $\pi(\theta(p)) = \pi(p, \theta_p) = p$ for every $p$, that is, $\pi \circ \theta = \mathrm{id}_{\mathbb{R}}$.
 
 \emph{Not smooth.} By Proposition~\ref{prop:one-form-coords}(1), $\theta = \theta_1\, dx$ on $\mathbb{R}$ with the coefficient function
 \[
@@ -36360,7 +36360,7 @@ where the hat means that $v^j$ is left out. More precisely:
 \end{lembox}
 
 \begin{proof}
-\textit{(The submitted solution.)} \emph{(1)} A permutation $\sigma$ of $\{1, \ldots, k+1\}$ is a $(k, 1)$-shuffle (Definition~\ref{def:shuffle}) if and only if $\sigma(1) < \cdots < \sigma(k)$; the condition on the second block, which has a single entry, is vacuous. Hence $\sigma$ is determined by $j = \sigma(k+1) \in \{1, \ldots, k+1\}$: the values $\sigma(1), \ldots, \sigma(k)$ are the elements of $\{1, \ldots, k+1\} \setminus \{j\}$ in increasing order. Conversely, each $j$ gives such a shuffle $\sigma_j$, and distinct $j$ give distinct $\sigma_j$.
+\emph{(1)} A permutation $\sigma$ of $\{1, \ldots, k+1\}$ is a $(k, 1)$-shuffle (Definition~\ref{def:shuffle}) if and only if $\sigma(1) < \cdots < \sigma(k)$; the condition on the second block, which has a single entry, is vacuous. Hence $\sigma$ is determined by $j = \sigma(k+1) \in \{1, \ldots, k+1\}$: the values $\sigma(1), \ldots, \sigma(k)$ are the elements of $\{1, \ldots, k+1\} \setminus \{j\}$ in increasing order. Conversely, each $j$ gives such a shuffle $\sigma_j$, and distinct $j$ give distinct $\sigma_j$.
 
 \emph{(2)} In the list $\sigma_j(1), \ldots, \sigma_j(k+1)$ the entries other than $j$ appear in increasing order, and $j$ comes last. So the inversions of $\sigma_j$ are exactly the pairs formed by $j$ and an entry larger than $j$; there are $k + 1 - j$ of them, namely $j + 1, \ldots, k + 1$. Hence $\sgn(\sigma_j) = (-1)^{k+1-j}$.
 
@@ -37607,7 +37607,7 @@ Proposition~\ref{prop:zero-section-vertical}(1) is the case of the points $(p, 0
 \end{lembox}
 
 \begin{proof}
-\textit{(The submitted solution.)} In the standard coordinates on $T^*U$ and the coordinates $(x^i)$ on $U$, the projection is $(\bar x^1, \ldots, \bar x^m, \xi_1, \ldots, \xi_m) \mapsto (\bar x^1, \ldots, \bar x^m)$ (Corollary~\ref{cor:ctb-fibration}(1)), whose Jacobian is the $m \times 2m$ matrix $\begin{pmatrix} I_m & 0 \end{pmatrix}$. Reading off its columns (Theorem~\ref{lem:differential-matrix}) gives the two formulas. The kernel of a matrix $\begin{pmatrix} I_m & 0 \end{pmatrix}$ consists of the vectors whose first $m$ components vanish.
+In the standard coordinates on $T^*U$ and the coordinates $(x^i)$ on $U$, the projection is $(\bar x^1, \ldots, \bar x^m, \xi_1, \ldots, \xi_m) \mapsto (\bar x^1, \ldots, \bar x^m)$ (Corollary~\ref{cor:ctb-fibration}(1)), whose Jacobian is the $m \times 2m$ matrix $\begin{pmatrix} I_m & 0 \end{pmatrix}$. Reading off its columns (Theorem~\ref{lem:differential-matrix}) gives the two formulas. The kernel of a matrix $\begin{pmatrix} I_m & 0 \end{pmatrix}$ consists of the vectors whose first $m$ components vanish.
 \end{proof}
 
 \begin{propbox}[The Tautological One-Form in Coordinates]\thmlabel{prop:tautological-coords}
@@ -37822,7 +37822,7 @@ Moreover $(G \circ F)^* = F^* \circ G^*$ for smooth $G : N \to P$, and $\mathrm{
 \end{propbox}
 
 \begin{proof}
-\textit{(Lecture 33; written out.)} By naturality (Theorem~\ref{thm:exterior-derivative}(4)), $d F^* = F^* d$: if $d\omega = 0$ then $d(F^*\omega) = F^*(d\omega) = 0$, and if $\omega = d\eta$ then $F^*\omega = d(F^*\eta)$. So the linear map $F^*$ sends $Z^k(N)$ into $Z^k(M)$ and $B^k(N)$ into $B^k(M)$, and therefore induces a linear map of the quotients, by pulling back representatives of classes; $[F^*\omega]$ does not depend on the representative $\omega$, because two representatives differ by an exact form, whose pullback is exact. The composition rules follow from Lemma~\ref{lem:pullback-forms-functorial}(1) on representatives. For a diffeomorphism, take $G = F^{-1}$: then $F^* \circ (F^{-1})^* = (F^{-1} \circ F)^* = \mathrm{id}$ and likewise in the other order, so $(F^{-1})^*$ is an inverse of $F^*$ on $H^k$.
+\textit{(Written out.)} By naturality (Theorem~\ref{thm:exterior-derivative}(4)), $d F^* = F^* d$: if $d\omega = 0$ then $d(F^*\omega) = F^*(d\omega) = 0$, and if $\omega = d\eta$ then $F^*\omega = d(F^*\eta)$. So the linear map $F^*$ sends $Z^k(N)$ into $Z^k(M)$ and $B^k(N)$ into $B^k(M)$, and therefore induces a linear map of the quotients, by pulling back representatives of classes; $[F^*\omega]$ does not depend on the representative $\omega$, because two representatives differ by an exact form, whose pullback is exact. The composition rules follow from Lemma~\ref{lem:pullback-forms-functorial}(1) on representatives. For a diffeomorphism, take $G = F^{-1}$: then $F^* \circ (F^{-1})^* = (F^{-1} \circ F)^* = \mathrm{id}$ and likewise in the other order, so $(F^{-1})^*$ is an inverse of $F^*$ on $H^k$.
 \end{proof}
 
 %% >>> ADDED: diagram (after the board, Lecture 33)
@@ -38280,7 +38280,7 @@ that is, $\omega_g = \big(d(L_{g^{-1}})_g\big)^*\omega_e$. So a left-invariant f
 \end{lembox}
 
 \begin{proof}
-\textit{(The submitted solution.)} \emph{(1)} $L_g(h) = gh$, so $d(L_g)_h : T_hG \to T_{gh}G$, and by Definition~\ref{def:pullback-k-form} the left-hand side of the displayed equation is $(L_g^*\omega)_h(v^1, \ldots, v^k)$. So the equation for all $h$ and all vectors is $L_g^*\omega = \omega$.
+\emph{(1)} $L_g(h) = gh$, so $d(L_g)_h : T_hG \to T_{gh}G$, and by Definition~\ref{def:pullback-k-form} the left-hand side of the displayed equation is $(L_g^*\omega)_h(v^1, \ldots, v^k)$. So the equation for all $h$ and all vectors is $L_g^*\omega = \omega$.
 
 \emph{(2)} Since $L_{g^{-1}} \circ L_g = \mathrm{id}_G$ and $L_g \circ L_{g^{-1}} = \mathrm{id}_G$, with $L_g(e) = g$ and $L_{g^{-1}}(g) = e$, the chain rule (Theorem~\ref{prop:pushforward-functorial}) gives
 \[
@@ -38393,7 +38393,7 @@ Adding these terms with their signs gives the formula.
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from the assignment; filled in. The formula of Theorem~\ref{thm:chevalley-eilenberg} is read off for small $k$, together with what $d \circ d = 0$ gives.)} \emph{(1)} For $k = 0$ the sum over $i < j$ in $\{0\}$ is empty. A left-invariant function $f$ satisfies $f \circ L_g = f$, so $f(g) = f(L_g(e)) = f(e)$. \emph{(2)} For $k = 1$ the only pair is $(i, j) = (0, 1)$, with sign $(-1)^{0+1} = -1$: $(D\eta)(v_0, v_1) = -\eta([v_0, v_1])$. For $\theta = \omega^\eta$, $\mathbf{X} = \mathbf{X}^v$ and $\mathbf{Y} = \mathbf{X}^w$, both sides of the second formula are constant functions, by Lemma~\ref{lem:left-invariant-form-constant}: $d\theta$ is left-invariant (Proposition~\ref{prop:d-left-invariant}), and $[\mathbf{X}, \mathbf{Y}]$ is a left-invariant field (Corollary~\ref{cor:lie-subalgebra}). Their values at $e$ are $(D\eta)(v, w)$ and $-\eta([v, w])$. \emph{(3)} $D \circ D = \Phi \circ d \circ \Psi \circ \Phi \circ d \circ \Psi = \Phi \circ d \circ d \circ \Psi = 0$, by $\Psi \circ \Phi = \mathrm{id}$ and $d \circ d = 0$ (Theorem~\ref{thm:exterior-derivative}(3)). \emph{(4)} By the formula for $k = 2$ and then (2),
+\textit{(The formula of Theorem~\ref{thm:chevalley-eilenberg} is read off for small $k$, together with what $d \circ d = 0$ gives.)} \emph{(1)} For $k = 0$ the sum over $i < j$ in $\{0\}$ is empty. A left-invariant function $f$ satisfies $f \circ L_g = f$, so $f(g) = f(L_g(e)) = f(e)$. \emph{(2)} For $k = 1$ the only pair is $(i, j) = (0, 1)$, with sign $(-1)^{0+1} = -1$: $(D\eta)(v_0, v_1) = -\eta([v_0, v_1])$. For $\theta = \omega^\eta$, $\mathbf{X} = \mathbf{X}^v$ and $\mathbf{Y} = \mathbf{X}^w$, both sides of the second formula are constant functions, by Lemma~\ref{lem:left-invariant-form-constant}: $d\theta$ is left-invariant (Proposition~\ref{prop:d-left-invariant}), and $[\mathbf{X}, \mathbf{Y}]$ is a left-invariant field (Corollary~\ref{cor:lie-subalgebra}). Their values at $e$ are $(D\eta)(v, w)$ and $-\eta([v, w])$. \emph{(3)} $D \circ D = \Phi \circ d \circ \Psi \circ \Phi \circ d \circ \Psi = \Phi \circ d \circ d \circ \Psi = 0$, by $\Psi \circ \Phi = \mathrm{id}$ and $d \circ d = 0$ (Theorem~\ref{thm:exterior-derivative}(3)). \emph{(4)} By the formula for $k = 2$ and then (2),
 \begin{align*}
 \big(D(D\eta)\big)(v_0, v_1, v_2) &= -(D\eta)([v_0, v_1], v_2) + (D\eta)([v_0, v_2], v_1) - (D\eta)([v_1, v_2], v_0) \\
 &= \eta\big([[v_0, v_1], v_2]\big) - \eta\big([[v_0, v_2], v_1]\big) + \eta\big([[v_1, v_2], v_0]\big) ,
@@ -38463,7 +38463,7 @@ Let $W$, $W_1$, $W_2$, $Z$ be finite-dimensional real vector spaces, $I \subsete
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from lecture; filled in.)} \emph{A computation for linear maps.} Let $(w_1, \ldots, w_N)$ be a basis of $W$ and $(z_1, \ldots, z_K)$ a basis of $Z$, and let $L : W \to Z$ be linear, with $L(w_i) = \sum_{j=1}^K L^j_i\, z_j$. Let $c(t) = \sum_i c^i(t)\, w_i$ with every $c^i$ differentiable at $t_0$. By linearity of $L$,
+\emph{A computation for linear maps.} Let $(w_1, \ldots, w_N)$ be a basis of $W$ and $(z_1, \ldots, z_K)$ a basis of $Z$, and let $L : W \to Z$ be linear, with $L(w_i) = \sum_{j=1}^K L^j_i\, z_j$. Let $c(t) = \sum_i c^i(t)\, w_i$ with every $c^i$ differentiable at $t_0$. By linearity of $L$,
 \[
 L\big(c(t)\big) = \sum_{i=1}^N c^i(t)\, L(w_i) = \sum_{j=1}^K \Big( \sum_{i=1}^N L^j_i\, c^i(t) \Big)\, z_j .
 \]
@@ -38559,7 +38559,7 @@ Take $\mathbf{X} = \partial/\partial x^1$ in local coordinates $(x^1, \ldots, x^
 \end{exbox}
 
 \begin{proof}[Computation]
-\textit{(Lecture 34; the locality is filled in as in Case~2 of Theorem~\ref{thm:lie-derivative-bracket}.)} The flow is translation in the $x^1$-coordinate, $\varphi_t(x^1, \ldots, x^m) = (x^1 + t, x^2, \ldots, x^m)$, for $x$ near a given point and $|t|$ small (Example~\ref{ex:lie-derivative-d1}). So the Jacobian of $\varphi_t$ in these coordinates is the identity matrix, and $\varphi_t^*(dx^A) = dx^A$: indeed $\varphi_t^*(dx^a) = d(x^a \circ \varphi_t) = d(x^a + t\,\delta^a_1) = dx^a$ (Proposition~\ref{prop:pullback-k-form-properties}(3)), and pullback preserves wedge products. Hence
+\textit{(The locality is filled in as in Case~2 of Theorem~\ref{thm:lie-derivative-bracket}.)} The flow is translation in the $x^1$-coordinate, $\varphi_t(x^1, \ldots, x^m) = (x^1 + t, x^2, \ldots, x^m)$, for $x$ near a given point and $|t|$ small (Example~\ref{ex:lie-derivative-d1}). So the Jacobian of $\varphi_t$ in these coordinates is the identity matrix, and $\varphi_t^*(dx^A) = dx^A$: indeed $\varphi_t^*(dx^a) = d(x^a \circ \varphi_t) = d(x^a + t\,\delta^a_1) = dx^a$ (Proposition~\ref{prop:pullback-k-form-properties}(3)), and pullback preserves wedge products. Hence
 \[
 \varphi_t^*\alpha = (f_A \circ \varphi_t)\, dx^A = (\varphi_t^* f_A)\, dx^A ,
 \]
@@ -38750,7 +38750,7 @@ Let $M \subseteq \mathbb{R}^m$ be open and $\mathbf{X} \in \mathfrak{X}(M)$ with
 \end{corbox}
 
 \begin{proof}
-\textit{(Lecture 34; the Jacobian is filled in.)} By Proposition~\ref{prop:lie-derivative-dvol}, $\mathcal{L}_\mathbf{X}\,\mathrm{dvol} = 0 \cdot \mathrm{dvol} = 0$, so $\varphi_t^*\,\mathrm{dvol} = \mathrm{dvol}$ wherever defined, by Corollary~\ref{cor:lie-zero-invariant}. \emph{The Jacobian.} Write $\varphi_t = (\varphi_t^1, \ldots, \varphi_t^m)$ on $M_t$. Proposition~\ref{prop:pullback-k-form-properties}(4), with the identity charts, $F = \varphi_t$, $\omega = \mathrm{dvol}$ and $k = m$ (so $A = B = \{1, \ldots, m\}$ is the only index set), gives
+\textit{(The Jacobian is filled in.)} By Proposition~\ref{prop:lie-derivative-dvol}, $\mathcal{L}_\mathbf{X}\,\mathrm{dvol} = 0 \cdot \mathrm{dvol} = 0$, so $\varphi_t^*\,\mathrm{dvol} = \mathrm{dvol}$ wherever defined, by Corollary~\ref{cor:lie-zero-invariant}. \emph{The Jacobian.} Write $\varphi_t = (\varphi_t^1, \ldots, \varphi_t^m)$ on $M_t$. Proposition~\ref{prop:pullback-k-form-properties}(4), with the identity charts, $F = \varphi_t$, $\omega = \mathrm{dvol}$ and $k = m$ (so $A = B = \{1, \ldots, m\}$ is the only index set), gives
 \[
 \varphi_t^*\,\mathrm{dvol} = \det\Big( \frac{\partial \varphi_t^i}{\partial x^j} \Big)_{i, j = 1, \ldots, m}\; \mathrm{dvol} \qquad \text{on } M_t .
 \]
@@ -38907,7 +38907,7 @@ where $\mathbf{X} = \partial/\partial t$ is the unit field in the direction of t
 \end{lembox}
 
 \begin{proof}
-\textit{(Lecture 35, in three steps; the analysis of the curves and of the integral is filled in.)} \emph{$i_t^*\omega$ is closed.} By naturality of $d$ (Theorem~\ref{thm:exterior-derivative}(4)), $d(i_t^*\omega) = i_t^*(d\omega) = i_t^*0 = 0$. So $[i_t^*\omega] \in H^k(M)$ is defined (Definition~\ref{def:de-rham}). If $k = 0$, then $\iota_\mathbf{X}\omega = 0$ (Definition~\ref{def:contraction}), so $\eta = 0$ and the claim is $i_{t_1}^*\omega = i_{t_0}^*\omega$; the proof below covers this case too, with $\eta = 0$ throughout. Write $\omega_t = i_t^*\omega$.
+\textit{(In three steps; the analysis of the curves and of the integral is filled in.)} \emph{$i_t^*\omega$ is closed.} By naturality of $d$ (Theorem~\ref{thm:exterior-derivative}(4)), $d(i_t^*\omega) = i_t^*(d\omega) = i_t^*0 = 0$. So $[i_t^*\omega] \in H^k(M)$ is defined (Definition~\ref{def:de-rham}). If $k = 0$, then $\iota_\mathbf{X}\omega = 0$ (Definition~\ref{def:contraction}), so $\eta = 0$ and the claim is $i_{t_1}^*\omega = i_{t_0}^*\omega$; the proof below covers this case too, with $\eta = 0$ throughout. Write $\omega_t = i_t^*\omega$.
 
 \emph{The curves.} For each $p \in M$, $t \mapsto (\omega_t)_p$ is a curve in the vector space $\Lambda^k T_p^*M$, which does not depend on $t$. It is smooth, and smooth in $p$ as well: let $(U, (x^i))$ be a chart of $M$; then $(U \times (a, b), (x^i, t))$ is a chart of $M \times (a, b)$, and there $\omega = \sum_A f_A(x, t)\, dx^A + \sum_B g_B(x, t)\, dt \wedge dx^B$ with smooth coefficients. Since $t \circ i_s$ is constant, $i_s^*dt = 0$, and $i_s^*dx^a = dx^a$ (Proposition~\ref{prop:pullback-k-form-properties}(3)), so
 \[
@@ -39018,7 +39018,7 @@ There is a smooth function $\beta : \mathbb{R} \to [0, 1]$ with $\beta(t) = 0$ f
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from lecture; filled in.)} Let $h$ be the function of Lemma~\ref{lem:smooth-cutoff}, smooth, with $h > 0$ exactly on $(0, \infty)$. Put
+Let $h$ be the function of Lemma~\ref{lem:smooth-cutoff}, smooth, with $h > 0$ exactly on $(0, \infty)$. Put
 \[
 \beta(t) = \frac{h(t - 1/3)}{h(t - 1/3) + h(2/3 - t)} .
 \]
@@ -39031,7 +39031,7 @@ If $F_0 \sim F_1$, then there is a smooth map $\Psi : M \times \mathbb{R} \to N$
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from lecture; filled in.)} Let $\Phi$ be a homotopy from $F_0$ to $F_1$, with smooth extension $\widetilde\Phi$ on $M \times (-\varepsilon, 1 + \varepsilon)$ (Definition~\ref{def:smooth-on-closed-interval}), and $\beta$ as in Lemma~\ref{lem:smooth-step}. Put $\Psi(p, t) = \widetilde\Phi\big(p, \beta(t)\big)$. It is defined on all of $M \times \mathbb{R}$, since $\beta(t) \in [0, 1]$, and smooth, as the composite of $(p, t) \mapsto (p, \beta(t))$ and $\widetilde\Phi$ (Lemma~\ref{lem:composition-smooth}). For $t \le 1/3$, $\Psi(p, t) = \widetilde\Phi(p, 0) = F_0(p)$; for $t \ge 2/3$, $\Psi(p, t) = \widetilde\Phi(p, 1) = F_1(p)$. Being defined and smooth on $M \times \mathbb{R}$, its restriction to $M \times [0, 1]$ is smooth in the sense of Definition~\ref{def:smooth-on-closed-interval}.
+Let $\Phi$ be a homotopy from $F_0$ to $F_1$, with smooth extension $\widetilde\Phi$ on $M \times (-\varepsilon, 1 + \varepsilon)$ (Definition~\ref{def:smooth-on-closed-interval}), and $\beta$ as in Lemma~\ref{lem:smooth-step}. Put $\Psi(p, t) = \widetilde\Phi\big(p, \beta(t)\big)$. It is defined on all of $M \times \mathbb{R}$, since $\beta(t) \in [0, 1]$, and smooth, as the composite of $(p, t) \mapsto (p, \beta(t))$ and $\widetilde\Phi$ (Lemma~\ref{lem:composition-smooth}). For $t \le 1/3$, $\Psi(p, t) = \widetilde\Phi(p, 0) = F_0(p)$; for $t \ge 2/3$, $\Psi(p, t) = \widetilde\Phi(p, 1) = F_1(p)$. Being defined and smooth on $M \times \mathbb{R}$, its restriction to $M \times [0, 1]$ is smooth in the sense of Definition~\ref{def:smooth-on-closed-interval}.
 \end{proof}
 
 \begin{propbox}[Homotopy Is an Equivalence Relation]\thmlabel{prop:homotopy-equivalence-relation}
@@ -39061,7 +39061,7 @@ F_0^* = F_1^* : H^k(N) \longrightarrow H^k(M) .
 \end{thmbox}
 
 \begin{proof}
-\textit{(Lecture 35; the extension to an open interval is filled in.)} Let $\Phi$ be a homotopy from $F_0$ to $F_1$, and $\widetilde\Phi : M \times (-\varepsilon, 1 + \varepsilon) \to N$ a smooth extension (Definition~\ref{def:smooth-on-closed-interval}). Let $[\eta] \in H^k(N)$, so $d\eta = 0$, and put $\omega = \widetilde\Phi^*\eta \in \Omega^k\big(M \times (-\varepsilon, 1 + \varepsilon)\big)$. Then $d\omega = \widetilde\Phi^*(d\eta) = 0$ by naturality of $d$ (Theorem~\ref{thm:exterior-derivative}(4)), so Lemma~\ref{lem:slice-cohomology} applies, with $(a, b) = (-\varepsilon, 1 + \varepsilon)$ and the heights $0$ and $1$:
+\textit{(The extension to an open interval is filled in.)} Let $\Phi$ be a homotopy from $F_0$ to $F_1$, and $\widetilde\Phi : M \times (-\varepsilon, 1 + \varepsilon) \to N$ a smooth extension (Definition~\ref{def:smooth-on-closed-interval}). Let $[\eta] \in H^k(N)$, so $d\eta = 0$, and put $\omega = \widetilde\Phi^*\eta \in \Omega^k\big(M \times (-\varepsilon, 1 + \varepsilon)\big)$. Then $d\omega = \widetilde\Phi^*(d\eta) = 0$ by naturality of $d$ (Theorem~\ref{thm:exterior-derivative}(4)), so Lemma~\ref{lem:slice-cohomology} applies, with $(a, b) = (-\varepsilon, 1 + \varepsilon)$ and the heights $0$ and $1$:
 \[
 [i_0^*\omega] = [i_1^*\omega] \in H^k(M) .
 \]
@@ -39136,7 +39136,7 @@ is a linear isomorphism, with inverse $G^*$. In particular $M$ and $N$ have the 
 \end{thmbox}
 
 \begin{proof}
-\textit{(Lecture 35; written out.)} Since $G \circ F \sim \mathrm{id}_M$ and $F \circ G \sim \mathrm{id}_N$, Theorem~\ref{thm:homotopy-cohomology} gives $(G \circ F)^* = (\mathrm{id}_M)^*$ and $(F \circ G)^* = (\mathrm{id}_N)^*$ on cohomology. By Proposition~\ref{prop:cohomology-maps}, $(G \circ F)^* = F^* \circ G^*$, $(F \circ G)^* = G^* \circ F^*$ and $\mathrm{id}^* = \mathrm{id}$. Hence
+\textit{(Written out.)} Since $G \circ F \sim \mathrm{id}_M$ and $F \circ G \sim \mathrm{id}_N$, Theorem~\ref{thm:homotopy-cohomology} gives $(G \circ F)^* = (\mathrm{id}_M)^*$ and $(F \circ G)^* = (\mathrm{id}_N)^*$ on cohomology. By Proposition~\ref{prop:cohomology-maps}, $(G \circ F)^* = F^* \circ G^*$, $(F \circ G)^* = G^* \circ F^*$ and $\mathrm{id}^* = \mathrm{id}$. Hence
 \[
 F^* \circ G^* = \mathrm{id}_{H^k(M)}, \qquad G^* \circ F^* = \mathrm{id}_{H^k(N)} ,
 \]
@@ -39160,7 +39160,7 @@ Let $B \subseteq \mathbb{R}^m$ be an open ball. Then $H^0(B) \cong \mathbb{R}$ a
 \end{corbox}
 
 \begin{proof}
-\textit{(Lecture 35; written out.)} A ball is contractible (Example~\ref{ex:ball-contractible}; a ball with any center is the image of $B_R$ under a translation, a diffeomorphism), and so is $\mathbb{R}^m$. Apply Corollary~\ref{cor:contractible-cohomology}.
+\textit{(Written out.)} A ball is contractible (Example~\ref{ex:ball-contractible}; a ball with any center is the image of $B_R$ under a translation, a diffeomorphism), and so is $\mathbb{R}^m$. Apply Corollary~\ref{cor:contractible-cohomology}.
 \end{proof}
 
 The lecture announced that the Poincaré lemma will be used in a later proof. Lee states it for star-shaped open sets, which are contractible by the same straight-line homotopy. MATH~452 stated it for star-shaped domains without proof; the proof here, through homotopy invariance, is one of two standard routes (the other integrates along the segments to the center with an explicit homotopy operator).
@@ -39171,7 +39171,7 @@ $H^1(\mathbb{R}^2 \setminus \{0\}) \cong H^1(S^1) \cong \mathbb{R}$, and $H^k(\m
 \end{exbox}
 
 \begin{proof}[Working out the example]
-\textit{(Not from lecture; filled in.)} By Example~\ref{ex:punctured-sphere} and Theorem~\ref{thm:homotopy-type-cohomology}, $H^k(\mathbb{R}^m \setminus \{0\}) \cong H^k(S^{m-1})$, the isomorphism being the pullback by the inclusion $S^{m-1} \hookrightarrow \mathbb{R}^m \setminus \{0\}$. For $m = 2$ and $k = 1$, $H^1(S^1) \cong \mathbb{R}$ by Proposition~\ref{prop:h1-circle}. This explains Example~\ref{ex:angle-form-cohomology}: the angle form is closed and not exact on the punctured plane, and every closed one-form there is a multiple of it plus an exact form, because its class is determined by its integral around the unit circle.
+By Example~\ref{ex:punctured-sphere} and Theorem~\ref{thm:homotopy-type-cohomology}, $H^k(\mathbb{R}^m \setminus \{0\}) \cong H^k(S^{m-1})$, the isomorphism being the pullback by the inclusion $S^{m-1} \hookrightarrow \mathbb{R}^m \setminus \{0\}$. For $m = 2$ and $k = 1$, $H^1(S^1) \cong \mathbb{R}$ by Proposition~\ref{prop:h1-circle}. This explains Example~\ref{ex:angle-form-cohomology}: the angle form is closed and not exact on the punctured plane, and every closed one-form there is a multiple of it plus an exact form, because its class is determined by its integral around the unit circle.
 \end{proof}
 
 \chapter{Orientation and Integration}
@@ -39297,7 +39297,7 @@ Let $M$ be a manifold of dimension $m \ge 1$ and $\mathcal{A}$ its maximal atlas
 \end{exbox}
 
 \begin{proof}[Working out the example]
-\textit{(Not from lecture; filled in.)} Let $(U, \varphi)$ be a chart of $\mathcal{A}$ with $U \neq \emptyset$, and $\rho : \mathbb{R}^m \to \mathbb{R}^m$ the reflection $\rho(r^1, r^2, \ldots, r^m) = (-r^1, r^2, \ldots, r^m)$, a diffeomorphism with $\rho^{-1} = \rho$ and $\det D\rho = -1$. Then $(U, \rho \circ \varphi)$ is a chart, compatible with every chart of $\mathcal{A}$: its transition maps with $(V, \psi) \in \mathcal{A}$ are $\rho \circ (\varphi \circ \psi^{-1})$ and $(\psi \circ \varphi^{-1}) \circ \rho$, composites of smooth maps. So it lies in $\mathcal{A}$, by maximality. Its transition map with $(U, \varphi)$ is $(\rho \circ \varphi) \circ \varphi^{-1} = \rho$ on $\varphi(U)$, with determinant $-1 < 0$.
+Let $(U, \varphi)$ be a chart of $\mathcal{A}$ with $U \neq \emptyset$, and $\rho : \mathbb{R}^m \to \mathbb{R}^m$ the reflection $\rho(r^1, r^2, \ldots, r^m) = (-r^1, r^2, \ldots, r^m)$, a diffeomorphism with $\rho^{-1} = \rho$ and $\det D\rho = -1$. Then $(U, \rho \circ \varphi)$ is a chart, compatible with every chart of $\mathcal{A}$: its transition maps with $(V, \psi) \in \mathcal{A}$ are $\rho \circ (\varphi \circ \psi^{-1})$ and $(\psi \circ \varphi^{-1}) \circ \rho$, composites of smooth maps. So it lies in $\mathcal{A}$, by maximality. Its transition map with $(U, \varphi)$ is $(\rho \circ \varphi) \circ \varphi^{-1} = \rho$ on $\varphi(U)$, with determinant $-1 < 0$.
 \end{proof}
 
 \begin{rembox}[Not Every Manifold Is Orientable]\label{rem:not-all-orientable}
@@ -39398,7 +39398,7 @@ Let $\mathcal{A}_0$ be an oriented atlas of $M$. Let $\mathcal{A}$ be the set of
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from lecture; filled in. It reconciles the two forms of the definition.)} $\mathcal{A}_0 \subseteq \mathcal{A}$, since $\mathcal{A}_0$ is oriented (the inverses are o.p.\ by Lemma~\ref{lem:op-compose}(2)), so $\mathcal{A}$ is an atlas. \emph{$\mathcal{A}$ is oriented.} Let $(U, \varphi), (V, \psi) \in \mathcal{A}$ and $p \in U \cap V$; choose $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$ at $p$. Near $\psi(p)$, $\varphi \circ \psi^{-1} = (\varphi \circ \varphi_\alpha^{-1}) \circ (\varphi_\alpha \circ \psi^{-1})$, a composite of o.p.\ maps, so its Jacobian determinant is positive at $\psi(p)$ (Lemma~\ref{lem:op-compose}(1)). \emph{Maximal and unique.} If $\mathcal{A}'$ is any oriented atlas containing $\mathcal{A}_0$, every chart of $\mathcal{A}'$ has o.p.\ transitions with the charts of $\mathcal{A}_0$, so $\mathcal{A}' \subseteq \mathcal{A}$. Hence $\mathcal{A}$ is contained in no strictly larger oriented atlas, and an orientation containing $\mathcal{A}_0$ is contained in $\mathcal{A}$, and therefore equals it by its own maximality.
+\textit{(It reconciles the two forms of the definition.)} $\mathcal{A}_0 \subseteq \mathcal{A}$, since $\mathcal{A}_0$ is oriented (the inverses are o.p.\ by Lemma~\ref{lem:op-compose}(2)), so $\mathcal{A}$ is an atlas. \emph{$\mathcal{A}$ is oriented.} Let $(U, \varphi), (V, \psi) \in \mathcal{A}$ and $p \in U \cap V$; choose $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$ at $p$. Near $\psi(p)$, $\varphi \circ \psi^{-1} = (\varphi \circ \varphi_\alpha^{-1}) \circ (\varphi_\alpha \circ \psi^{-1})$, a composite of o.p.\ maps, so its Jacobian determinant is positive at $\psi(p)$ (Lemma~\ref{lem:op-compose}(1)). \emph{Maximal and unique.} If $\mathcal{A}'$ is any oriented atlas containing $\mathcal{A}_0$, every chart of $\mathcal{A}'$ has o.p.\ transitions with the charts of $\mathcal{A}_0$, so $\mathcal{A}' \subseteq \mathcal{A}$. Hence $\mathcal{A}$ is contained in no strictly larger oriented atlas, and an orientation containing $\mathcal{A}_0$ is contained in $\mathcal{A}$, and therefore equals it by its own maximality.
 \end{proof}
 
 \begin{defbox}[Oriented Manifold]\deflabel{def:oriented-manifold}
@@ -39455,7 +39455,7 @@ The number $\int_M \omega$ of Definition~\ref{def:integral-manifold} does not de
 \end{propbox}
 
 \begin{proof}
-\textit{(Lecture 36; details filled in where marked.)} Let $(V_j, \psi_j, \sigma_j)_{j \in J}$ be another choice, with $J$ finite. Localize both choices into common domains: consider
+\textit{(Details filled in where marked.)} Let $(V_j, \psi_j, \sigma_j)_{j \in J}$ be another choice, with $J$ finite. Localize both choices into common domains: consider
 \[
 \eta_{ij} = \chi_i\, \sigma_j\, \omega , \qquad \text{supported in } W_{ij} = U_i \cap V_j .
 \]
@@ -39933,7 +39933,7 @@ If $\alpha$ has compact support, so do the $f_j$.
 \end{lembox}
 
 \begin{proof}
-\textit{(Lecture 37; the count of the signs is filled in.)} The $m$ forms $dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$ are the forms $dx^A$ with $|A| = m - 1$, a basis of $\Lambda^{m-1}$ at every point (Proposition~\ref{prop:dim-k-forms}); so $\alpha$ has unique smooth coefficients (Definition~\ref{def:smooth-k-form}), and $(-1)^{j+1} f_j$ is the coefficient of the $j$-th one, which vanishes where $\alpha$ does. By Definition~\ref{def:d-euclidean},
+\textit{(The count of the signs is filled in.)} The $m$ forms $dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$ are the forms $dx^A$ with $|A| = m - 1$, a basis of $\Lambda^{m-1}$ at every point (Proposition~\ref{prop:dim-k-forms}); so $\alpha$ has unique smooth coefficients (Definition~\ref{def:smooth-k-form}), and $(-1)^{j+1} f_j$ is the coefficient of the $j$-th one, which vanishes where $\alpha$ does. By Definition~\ref{def:d-euclidean},
 \[
 d\alpha = \sum_{j=1}^m (-1)^{j+1} \sum_{k=1}^m \frac{\partial f_j}{\partial x^k}\; dx^k \wedge dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m .
 \]
@@ -39950,7 +39950,7 @@ Let $M$ be an oriented $m$-manifold and $\eta \in \Omega^{m-1}_0(M)$. Then
 \end{propbox}
 
 \begin{proof}
-\textit{(Lecture 37; the details marked are filled in.)} \emph{Step 1: reduction to $M \subseteq \mathbb{R}^m$ open.} Let $(U_i, \varphi_i)$, $i \in I$, be a finite cover of $\operatorname{supp}\eta$ by positive charts and $(\chi_i)$ a subordinate partition of unity. Localize $\eta$ itself, not $d\eta$:
+\textit{(The details marked are filled in.)} \emph{Step 1: reduction to $M \subseteq \mathbb{R}^m$ open.} Let $(U_i, \varphi_i)$, $i \in I$, be a finite cover of $\operatorname{supp}\eta$ by positive charts and $(\chi_i)$ a subordinate partition of unity. Localize $\eta$ itself, not $d\eta$:
 \[
 \eta = \sum_i \chi_i\,\eta \qquad\Longrightarrow\qquad d\eta = \sum_i d(\chi_i\,\eta) ,
 \]
@@ -39992,19 +39992,19 @@ is well defined and linear.
 \end{corbox}
 
 \begin{proof}
-\textit{(Lecture 37.)} Every form on the compact manifold $M$ has compact support, and every $m$-form is closed (Lemma~\ref{lem:top-forms-closed}), so $H^m(M) = \Omega^m(M)/B^m(M)$. If $[\omega] = [\omega']$, the two forms are \emph{cohomologous}: there is $\eta \in \Omega^{m-1}(M)$ with $\omega - \omega' = d\eta$, and by Proposition~\ref{prop:integral-exact-zero}, $\int_M \omega - \int_M \omega' = \int_M d\eta = 0$. So the integral depends only on the class, not on the representative. It is linear because $\int_M$ is linear on forms (proof of Proposition~\ref{prop:integral-exact-zero}).
+Every form on the compact manifold $M$ has compact support, and every $m$-form is closed (Lemma~\ref{lem:top-forms-closed}), so $H^m(M) = \Omega^m(M)/B^m(M)$. If $[\omega] = [\omega']$, the two forms are \emph{cohomologous}: there is $\eta \in \Omega^{m-1}(M)$ with $\omega - \omega' = d\eta$, and by Proposition~\ref{prop:integral-exact-zero}, $\int_M \omega - \int_M \omega' = \int_M d\eta = 0$. So the integral depends only on the class, not on the representative. It is linear because $\int_M$ is linear on forms (proof of Proposition~\ref{prop:integral-exact-zero}).
 \end{proof}
 
 \textit{The theorem on top-degree cohomology.} If $M$ is compact, oriented and connected, this map is an isomorphism, so $b_m(M) = 1$ (Theorem~\ref{thm:top-cohomology}, stated in Lecture~33). That $b_m(M) = b_0(M)$ is no coincidence: it is an instance of Poincaré duality. The proof shows that the map is onto and injective; surjectivity is easy.
 
 \begin{propbox}[The Integral on Top-Degree Cohomology Is Onto]\thmlabel{prop:top-integral-onto}
 Let $M \neq \varnothing$ be compact and oriented, of dimension $m \ge 1$. Then there is $\omega \in \Omega^m(M)$ with $\int_M \omega > 0$, and $\int_M : H^m(M) \to \mathbb{R}$ is onto.
-\srcline{Lecture 37}
+\srcline{Lecture 37 · filled in}
 \leeref{Proposition 16.6(c); Theorem 17.31}
 \end{propbox}
 
 \begin{proof}
-\textit{(Lecture 37; details filled in.)} Take a positive chart $(U, \varphi = (x^1, \ldots, x^m))$ and a bump function: $\chi \in C^\infty(M)$ with $\chi \ge 0$, $\operatorname{supp}\chi \subseteq U$, and $\chi$ not identically zero (Corollary~\ref{prop:bump-existence}). Let $\omega = \chi\, dx^1 \wedge \cdots \wedge dx^m$, extended by zero outside $U$; it is smooth because $\operatorname{supp}\chi$ is closed in $M$ and contained in $U$. Computing with the single chart $\varphi$,
+Take a positive chart $(U, \varphi = (x^1, \ldots, x^m))$ and a bump function: $\chi \in C^\infty(M)$ with $\chi \ge 0$, $\operatorname{supp}\chi \subseteq U$, and $\chi$ not identically zero (Corollary~\ref{prop:bump-existence}). Let $\omega = \chi\, dx^1 \wedge \cdots \wedge dx^m$, extended by zero outside $U$; it is smooth because $\operatorname{supp}\chi$ is closed in $M$ and contained in $U$. Computing with the single chart $\varphi$,
 \[
 \int_M \omega = \int_{\varphi(U)} (\chi \circ \varphi^{-1})\; dx^1 \cdots dx^m > 0 ,
 \]

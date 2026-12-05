@@ -77,7 +77,7 @@ The main results of [[§41 The Open Mapping Theorem and Its Consequences|§41]] 
 ^cor-42-3
 
 > [!proof]+ Proof
-> *(The statement with $Y$ a Banach space is HW9, Problem 4.)* $M(X)$ is a linear subspace of $Y$, since $M$ is linear. It contains a ball about $0$: Lemma [[§42 Uniform Boundedness and Approximation#^lem-42-1|§42.1]] gives $\delta > 0$ with $B(0, \delta) \subset M(B(0, 1)) \subset M(X)$. A linear subspace $V \subset Y$ containing $B(0, \delta)$ is all of $Y$: $0 \in V$, and for $y \neq 0$ the vector $z = \frac{\delta\, y}{2\|y\|}$ has $\|z\| = \frac{\delta}{2} < \delta$, so $z \in V$, and then
+> With $Y$ a Banach space, this is the statement of HW9, Problem 4. $M(X)$ is a linear subspace of $Y$, since $M$ is linear. It contains a ball about $0$: Lemma [[§42 Uniform Boundedness and Approximation#^lem-42-1|§42.1]] gives $\delta > 0$ with $B(0, \delta) \subset M(B(0, 1)) \subset M(X)$. A linear subspace $V \subset Y$ containing $B(0, \delta)$ is all of $Y$: $0 \in V$, and for $y \neq 0$ the vector $z = \frac{\delta\, y}{2\|y\|}$ has $\|z\| = \frac{\delta}{2} < \delta$, so $z \in V$, and then
 >
 > $$
 > y = \frac{2\|y\|}{\delta} \cdot \frac{\delta\, y}{2\|y\|} = \frac{2\|y\|}{\delta}\, z \in V ,

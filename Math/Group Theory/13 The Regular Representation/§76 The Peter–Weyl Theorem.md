@@ -247,7 +247,7 @@ The theorem contains WS 19.3. On the subgroup $G \times \{e\}$ the action on $\m
 ^lem-76-7
 
 > [!proof]+ Proof
-> *(Not from class.)* The rule is an action by linear maps: $e \ast \alpha = \alpha$, $h \ast (k \ast \alpha) = \rho_S(h) \circ \rho_S(k) \circ \alpha = (hk) \ast \alpha$, and $\alpha \mapsto \rho_S(h) \circ \alpha$ is linear. Choose a basis $v_1, \ldots, v_d$ of $S$ and put
+> The rule is an action by linear maps: $e \ast \alpha = \alpha$, $h \ast (k \ast \alpha) = \rho_S(h) \circ \rho_S(k) \circ \alpha = (hk) \ast \alpha$, and $\alpha \mapsto \rho_S(h) \circ \alpha$ is linear. Choose a basis $v_1, \ldots, v_d$ of $S$ and put
 >
 > $$
 > \Theta: \operatorname{Hom}(S, S) \to S^{\oplus d}, \qquad \Theta(\alpha) = \big(\alpha(v_1), \ldots, \alpha(v_d)\big).

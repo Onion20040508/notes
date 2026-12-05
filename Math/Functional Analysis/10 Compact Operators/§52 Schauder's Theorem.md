@@ -127,7 +127,7 @@ Left: Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]] as a commuting s
 ^lem-52-4
 
 > [!proof]+ Proof
-> *(Lecture 25: “clear by the definition”; written out.)* $X_0$ is a Banach space: a Cauchy sequence in $X_0$ converges in $X$, and its limit lies in $X_0$ because $X_0$ is closed. So Definition [[§51 Compact Operators#^def-51-2|§51.2]] applies to $A|_{X_0}$. Let $\{x_n\}$ be a bounded sequence in $X_0$. It is a bounded sequence in $X$, so, $A$ being compact, there is a subsequence $\{x_{n_k}\}$ such that $\{A x_{n_k}\} = \{A|_{X_0} x_{n_k}\}$ converges in $Y$. So $A|_{X_0}$ is compact.
+> The lecture calls this clear by the definition; it is written out here. $X_0$ is a Banach space: a Cauchy sequence in $X_0$ converges in $X$, and its limit lies in $X_0$ because $X_0$ is closed. So Definition [[§51 Compact Operators#^def-51-2|§51.2]] applies to $A|_{X_0}$. Let $\{x_n\}$ be a bounded sequence in $X_0$. It is a bounded sequence in $X$, so, $A$ being compact, there is a subsequence $\{x_{n_k}\}$ such that $\{A x_{n_k}\} = \{A|_{X_0} x_{n_k}\}$ converges in $Y$. So $A|_{X_0}$ is compact.
 
 ^pf-52-4
 

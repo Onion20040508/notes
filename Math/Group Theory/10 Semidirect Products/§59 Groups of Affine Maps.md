@@ -121,7 +121,7 @@ The injectivity step shows that an element of $\Gamma$ determines its pair: $\la
 > [!proof]+ Proof
 > *Idea:* Everything follows from the composition rule $(\dagger)$ in the proof of Proposition [[§59 Groups of Affine Maps#^prop-59-1|§59.1]].
 >
-> *(Not from class; filled in.)* **(1)** $\ell$ is well defined by the remark before the proposition. By the composition rule of Proposition [[§59 Groups of Affine Maps#^prop-59-1|§59.1]](1), $\ell(\sigma_{(g_1, \lambda_1)} \circ \sigma_{(g_2, \lambda_2)}) = g_1g_2 = \ell(\sigma_{(g_1, \lambda_1)})\,\ell(\sigma_{(g_2, \lambda_2)})$, so $\ell$ is a homomorphism. It is surjective, since $\ell(\sigma_{(g, 0)}) = g$. Its kernel consists of the $\sigma_{(g, \lambda)}$ with $g = I$, which is $T$. So $T \trianglelefteq \Gamma$, as a kernel, and $\Gamma/T \cong G$ by the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]).
+> **(1)** $\ell$ is well defined by the remark before the proposition. By the composition rule of Proposition [[§59 Groups of Affine Maps#^prop-59-1|§59.1]](1), $\ell(\sigma_{(g_1, \lambda_1)} \circ \sigma_{(g_2, \lambda_2)}) = g_1g_2 = \ell(\sigma_{(g_1, \lambda_1)})\,\ell(\sigma_{(g_2, \lambda_2)})$, so $\ell$ is a homomorphism. It is surjective, since $\ell(\sigma_{(g, 0)}) = g$. Its kernel consists of the $\sigma_{(g, \lambda)}$ with $g = I$, which is $T$. So $T \trianglelefteq \Gamma$, as a kernel, and $\Gamma/T \cong G$ by the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]).
 >
 > **(2)** By the proof of Proposition [[§59 Groups of Affine Maps#^prop-59-1|§59.1]](1), $\sigma_{(g, \lambda)}^{-1} = \sigma_{(g^{-1}, -g^{-1}\lambda)}$. Applying the composition rule twice,
 >
@@ -217,7 +217,7 @@ By (2), the conjugation action of $G_0$ on $T$ (Proposition [[§58 Semidirect Pr
 ^cor-59-3
 
 > [!proof]+ Proof
-> *(Not from class; filled in.)* By Internal and External Semidirect Products Agree (Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]](2)), $N \rtimes_\varphi S$ is the internal semidirect product of its subgroups $\tilde N \cong N$ and $\tilde S \cong S$, with $\tilde N$ normal. By The Quotient by $N$ (Proposition [[§58 Semidirect Products#^prop-58-1|§58.1]]), $(N \rtimes_\varphi S)/\tilde N \cong \tilde S \cong S$. Being solvable is preserved by isomorphisms, since an isomorphism carries a chain with abelian quotients to one. So by Corollary [[§48 Solvable Groups#^cor-48-8|§48.8]], $N \rtimes_\varphi S$ is solvable if and only if $\tilde N \cong N$ and $S$ are solvable.
+> By Internal and External Semidirect Products Agree (Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]](2)), $N \rtimes_\varphi S$ is the internal semidirect product of its subgroups $\tilde N \cong N$ and $\tilde S \cong S$, with $\tilde N$ normal. By The Quotient by $N$ (Proposition [[§58 Semidirect Products#^prop-58-1|§58.1]]), $(N \rtimes_\varphi S)/\tilde N \cong \tilde S \cong S$. Being solvable is preserved by isomorphisms, since an isomorphism carries a chain with abelian quotients to one. So by Corollary [[§48 Solvable Groups#^cor-48-8|§48.8]], $N \rtimes_\varphi S$ is solvable if and only if $\tilde N \cong N$ and $S$ are solvable.
 
 ^pf-59-3
 

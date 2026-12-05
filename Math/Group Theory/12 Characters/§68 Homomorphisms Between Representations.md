@@ -329,7 +329,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 ^cor-68-7
 
 > [!proof]+ Proof
-> *(Not from class.)* By the first form of Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]] for the pair $(W, V)$, $\dim \operatorname{Hom}_G(W, V) = \frac{1}{|G|}\sum_{g} \chi_W(g^{-1})\,\chi_V(g)$. This is the second form of $\dim \operatorname{Hom}_G(V, W)$.
+> By the first form of Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]] for the pair $(W, V)$, $\dim \operatorname{Hom}_G(W, V) = \frac{1}{|G|}\sum_{g} \chi_W(g^{-1})\,\chi_V(g)$. This is the second form of $\dim \operatorname{Hom}_G(V, W)$.
 
 ^pf-68-7
 

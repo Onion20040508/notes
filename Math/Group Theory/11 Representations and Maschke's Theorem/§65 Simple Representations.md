@@ -107,7 +107,7 @@ For $r = 2$ this is Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-
 ^cor-65-3
 
 > [!proof]+ Proof
-> *(Not from class; available since PS 9.3 proves Maschke's theorem.)* *(Not from class.)* The proof of Corollary [[§65 Simple Representations#^cor-65-2|§65.2]] applies word for word after one renaming: “real representation” becomes “representation over $k$”, and Maschke's theorem over $\mathbb{R}$ (Corollary [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-6|§63.6]]) becomes Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]), proved in [[§62 Direct Sums and Maschke's Theorem|§62]] for every field in which $|G| \neq 0$. That citation is the only place where the field enters. Every other step uses only dimensions and direct sums, which work over any field.
+> *(Available since PS 9.3 proves Maschke's theorem.)* *(Not from class.)* The proof of Corollary [[§65 Simple Representations#^cor-65-2|§65.2]] applies word for word after one renaming: “real representation” becomes “representation over $k$”, and Maschke's theorem over $\mathbb{R}$ (Corollary [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-6|§63.6]]) becomes Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]), proved in [[§62 Direct Sums and Maschke's Theorem|§62]] for every field in which $|G| \neq 0$. That citation is the only place where the field enters. Every other step uses only dimensions and direct sums, which work over any field.
 
 ^pf-65-3
 

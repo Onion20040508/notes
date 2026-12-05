@@ -142,7 +142,7 @@ The sign in (3) is the half-twist: going once around the circle, the two trivial
 ^cor-46-2
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in.)* We describe $\sigma$ by a function $f : \mathbb{R} \to (-1, 1)$, show that $f(s + 1) = -f(s)$ and that $f$ is continuous, and apply the intermediate value theorem. As in the proof of Proposition [[§46 Examples of Fibrations#^prop-46-1|§46.1]], $g_n(s, t) = (s + n, (-1)^n t)$, and $q(s', t') = q(s, t)$ exactly when $(s', t') = g_n(s, t)$ for some $n \in \mathbb{Z}$.
+> We describe $\sigma$ by a function $f : \mathbb{R} \to (-1, 1)$, show that $f(s + 1) = -f(s)$ and that $f$ is continuous, and apply the intermediate value theorem. As in the proof of Proposition [[§46 Examples of Fibrations#^prop-46-1|§46.1]], $g_n(s, t) = (s + n, (-1)^n t)$, and $q(s', t') = q(s, t)$ exactly when $(s', t') = g_n(s, t)$ for some $n \in \mathbb{Z}$.
 >
 > *The function $f$.* Fix $s \in \mathbb{R}$. The fibre is $\pi^{-1}([s]) = \{\, q(s, t) : t \in (-1, 1) \,\}$: each $q(s, t)$ lies in it, since $\pi[s, t] = [s]$; and if $\pi(q(s', t')) = [s]$, then $s' = s + n$ for some $n \in \mathbb{Z}$, and $q(s', t') = q\big(g_{-n}(s', t')\big) = q\big(s, (-1)^n t'\big)$. Moreover $q(s, t) = q(s, t')$ only if $t = t'$: then $(s, t') = g_n(s, t)$, so $n = 0$. Since $\pi(\sigma([s])) = [s]$, there is therefore exactly one $f(s) \in (-1, 1)$ with
 >

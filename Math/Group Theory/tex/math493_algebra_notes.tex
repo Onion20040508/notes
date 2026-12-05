@@ -5264,7 +5264,7 @@ Every non-abelian simple group has order at least $60 = |A_5|$.
 \end{thmbox}
 
 \begin{proof}[Proof (given in \ref{sec:small-simple-groups})]
-\textit{(Not from class.)} The proof uses the simple groups of order at most $100$ (Theorem~\ref{thm:simple-order-le-100}), whose proof rests on the Sylow theorems; it is given after Corollary~\ref{cor:simple-le-100-a5}.
+The proof uses the simple groups of order at most $100$ (Theorem~\ref{thm:simple-order-le-100}), whose proof rests on the Sylow theorems; it is given after Corollary~\ref{cor:simple-le-100-a5}.
 \end{proof}
 
 \begin{lembox}[{$3$-Cycles Are Conjugate in $A_n$ for $n \geq 5$}]\label{lem:3-cycles-conjugate-an-n-ge-5}
@@ -6154,7 +6154,7 @@ Let $N \trianglelefteq G$. Then $G$ is solvable if and only if $N$ and $G/N$ are
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from class; filled in.)} If $G$ is solvable, then $N$ is solvable as a subgroup of $G$ (Subgroups of Solvable Groups Are Solvable, Proposition~\ref{prop:subgroups-solvable}), and $G/N$ is solvable as the image of $G$ under the surjective projection $G \to G/N$ (Quotients of Solvable Groups Are Solvable, Proposition~\ref{prop:quotients-solvable}). Conversely, if $N$ and $G/N$ are solvable, then $G$ is solvable by Theorem~\ref{thm:extension-solvable}.
+If $G$ is solvable, then $N$ is solvable as a subgroup of $G$ (Subgroups of Solvable Groups Are Solvable, Proposition~\ref{prop:subgroups-solvable}), and $G/N$ is solvable as the image of $G$ under the surjective projection $G \to G/N$ (Quotients of Solvable Groups Are Solvable, Proposition~\ref{prop:quotients-solvable}). Conversely, if $N$ and $G/N$ are solvable, then $G$ is solvable by Theorem~\ref{thm:extension-solvable}.
 \end{proof}
 
 \begin{exbox}[{$S_4$ from $K$ and $S_3$}]\label{ex:s4-solvable-extension}
@@ -6171,7 +6171,7 @@ Let $p$ be prime and $|G| = p^k$ with $k \geq 0$. Then $G$ is solvable.
 
 \begin{proof}
 \textit{Idea:} The center is a nontrivial abelian normal subgroup, and $G/Z(G)$ is a smaller $p$-group.\par
-\textit{(Not from class; filled in.)} Induction on $k$. If $k = 0$, then $G = \{e\}$ is abelian, hence solvable (Proposition~\ref{prop:abelian-groups-solvable}). Let $k \geq 1$, and assume that every group of order $p^j$ with $j < k$ is solvable. The center $Z(G)$ (Definition~\ref{def:center-z-g}) is a subgroup (Proposition~\ref{prop:center-subgroup}). It is normal, since $gzg^{-1} = zgg^{-1} = z$ for $z \in Z(G)$ and $g \in G$, and it is abelian, since its elements commute with every element of $G$. By Groups of Prime-Power Order Have Nontrivial Center (Theorem~\ref{thm:groups-prime-power-order-have-nontrivial-center}), $Z(G) \neq \{e\}$. By Lagrange's theorem (Theorem~\ref{thm:lagrange}), $|Z(G)|$ divides $p^k$, so $|Z(G)| = p^i$ with $1 \leq i \leq k$, and
+Induction on $k$. If $k = 0$, then $G = \{e\}$ is abelian, hence solvable (Proposition~\ref{prop:abelian-groups-solvable}). Let $k \geq 1$, and assume that every group of order $p^j$ with $j < k$ is solvable. The center $Z(G)$ (Definition~\ref{def:center-z-g}) is a subgroup (Proposition~\ref{prop:center-subgroup}). It is normal, since $gzg^{-1} = zgg^{-1} = z$ for $z \in Z(G)$ and $g \in G$, and it is abelian, since its elements commute with every element of $G$. By Groups of Prime-Power Order Have Nontrivial Center (Theorem~\ref{thm:groups-prime-power-order-have-nontrivial-center}), $Z(G) \neq \{e\}$. By Lagrange's theorem (Theorem~\ref{thm:lagrange}), $|Z(G)|$ divides $p^k$, so $|Z(G)| = p^i$ with $1 \leq i \leq k$, and
 \[ |G/Z(G)| = \frac{|G|}{|Z(G)|} = p^{k-i}, \qquad k - i < k. \]
 So $G/Z(G)$ is solvable by the induction hypothesis, and $Z(G)$ is solvable since it is abelian (Proposition~\ref{prop:abelian-groups-solvable}). By Theorem~\ref{thm:extension-solvable}, $G$ is solvable.
 \end{proof}
@@ -7710,7 +7710,7 @@ Let $G = GL_n(\mathbb{F}_p)$, with $B$ and $P$ as above.
 
 \begin{proof}
 \textit{Idea:} A fixed flag is pinned down one step at a time by the elementary matrices in $P$; then count $P$-orbits mod $p$ and identify the Sylow subgroups with the conjugates of $P$.\par
-\textit{(Not from class.)} \textbf{(1)} $P$ fixes $\mathcal{F}_0$ because $P \subseteq B$ (Proposition~\ref{prop:flags-g-mod-b}). For uniqueness we use induction on $n$, the case $n = 1$ being clear (there is one flag). Let $(V_i)$ be fixed by $P$, and $V_1 = \langle v \rangle$ with $v = (v_1, \ldots, v_n) \neq 0$. Suppose some coordinate $v_j$ with $j \geq 2$ is nonzero, and take the largest such $j$. The matrix $u = I + E_{j-1,j} \in P$, with a single $1$ above the diagonal in position $(j-1, j)$, gives $uv = v + v_j e_{j-1}$, which must equal $\lambda v$ for some $\lambda \in \mathbb{F}_p$, since $uV_1 = V_1$. Comparing $j$-th coordinates, $v_j = \lambda v_j$, so $\lambda = 1$ and then $v_j e_{j-1} = 0$, a contradiction. Hence $v \in \langle e_1 \rangle$ and $V_1 = \langle e_1 \rangle$.
+\textbf{(1)} $P$ fixes $\mathcal{F}_0$ because $P \subseteq B$ (Proposition~\ref{prop:flags-g-mod-b}). For uniqueness we use induction on $n$, the case $n = 1$ being clear (there is one flag). Let $(V_i)$ be fixed by $P$, and $V_1 = \langle v \rangle$ with $v = (v_1, \ldots, v_n) \neq 0$. Suppose some coordinate $v_j$ with $j \geq 2$ is nonzero, and take the largest such $j$. The matrix $u = I + E_{j-1,j} \in P$, with a single $1$ above the diagonal in position $(j-1, j)$, gives $uv = v + v_j e_{j-1}$, which must equal $\lambda v$ for some $\lambda \in \mathbb{F}_p$, since $uV_1 = V_1$. Comparing $j$-th coordinates, $v_j = \lambda v_j$, so $\lambda = 1$ and then $v_j e_{j-1} = 0$, a contradiction. Hence $v \in \langle e_1 \rangle$ and $V_1 = \langle e_1 \rangle$.
 
 Now every $u \in P$ maps $\langle e_1 \rangle$ to itself, so it acts on the quotient space $\mathbb{F}_p^n / \langle e_1 \rangle$, which has basis $\bar e_2, \ldots, \bar e_n$ (the images of $e_2, \ldots, e_n$); in this basis $u$ acts by the lower right $(n-1) \times (n-1)$ block of $u$, and these blocks run over all unitriangular matrices of size $n - 1$. The images $V_2/\langle e_1 \rangle \subset \cdots \subset V_n/\langle e_1 \rangle$ form a complete flag in the quotient, fixed by all these blocks. By induction it is the standard one, $V_i/\langle e_1 \rangle = \langle \bar e_2, \ldots, \bar e_i \rangle$, so $V_i = \langle e_1, \ldots, e_i \rangle$ for all $i$.
 
@@ -8536,7 +8536,7 @@ Let $G$ be a finite group and $N_1 \neq N_2$ normal subgroups such that $G/N_1$ 
 
 \begin{proof}
 \textit{Idea:} in $\bar G = G/(N_1 \cap N_2)$ the images of $N_1$ and $N_2$ are normal, meet trivially and generate.\par
-\textit{(Not from class.)} Let $M = N_1 \cap N_2$, normal in $G$ as an intersection of normal subgroups, and $\pi: G \to \bar G = G/M$ the projection. Since $M \subseteq N_i$, $\bar N_i = \pi(N_i) = N_i/M$, and it is normal in $\bar G$ because $\pi$ is surjective (Preimages and Images of Normal Subgroups, Proposition~\ref{prop:preimages-images-normal-subgroups}(3)).
+Let $M = N_1 \cap N_2$, normal in $G$ as an intersection of normal subgroups, and $\pi: G \to \bar G = G/M$ the projection. Since $M \subseteq N_i$, $\bar N_i = \pi(N_i) = N_i/M$, and it is normal in $\bar G$ because $\pi$ is surjective (Preimages and Images of Normal Subgroups, Proposition~\ref{prop:preimages-images-normal-subgroups}(3)).
 
 \emph{Trivial intersection.} If $xM \in \bar N_1 \cap \bar N_2$, then $xM = n_1M = n_2M$ with $n_i \in N_i$, so $x \in n_1M \subseteq N_1$ and $x \in n_2M \subseteq N_2$; hence $x \in M$ and $xM = M$. So $\bar N_1 \cap \bar N_2 = \{M\}$, which is $M/M$.
 
@@ -8883,7 +8883,7 @@ In the setting of Proposition~\ref{prop:affine-semidirect}, let $T = \{\sigma_{(
 
 \begin{proof}
 \textit{Idea:} Everything follows from the composition rule $(\dagger)$ in the proof of Proposition~\ref{prop:affine-semidirect}.\par
-\textit{(Not from class; filled in.)} \textbf{(1)} $\ell$ is well defined by the remark before the proposition. By the composition rule of Proposition~\ref{prop:affine-semidirect}(1), $\ell(\sigma_{(g_1, \lambda_1)} \circ \sigma_{(g_2, \lambda_2)}) = g_1g_2 = \ell(\sigma_{(g_1, \lambda_1)})\,\ell(\sigma_{(g_2, \lambda_2)})$, so $\ell$ is a homomorphism. It is surjective, since $\ell(\sigma_{(g, 0)}) = g$. Its kernel consists of the $\sigma_{(g, \lambda)}$ with $g = I$, which is $T$. So $T \trianglelefteq \Gamma$, as a kernel, and $\Gamma/T \cong G$ by the First Isomorphism Theorem (Theorem~\ref{thm:first-isomorphism-theorem}).
+\textbf{(1)} $\ell$ is well defined by the remark before the proposition. By the composition rule of Proposition~\ref{prop:affine-semidirect}(1), $\ell(\sigma_{(g_1, \lambda_1)} \circ \sigma_{(g_2, \lambda_2)}) = g_1g_2 = \ell(\sigma_{(g_1, \lambda_1)})\,\ell(\sigma_{(g_2, \lambda_2)})$, so $\ell$ is a homomorphism. It is surjective, since $\ell(\sigma_{(g, 0)}) = g$. Its kernel consists of the $\sigma_{(g, \lambda)}$ with $g = I$, which is $T$. So $T \trianglelefteq \Gamma$, as a kernel, and $\Gamma/T \cong G$ by the First Isomorphism Theorem (Theorem~\ref{thm:first-isomorphism-theorem}).
 
 \textbf{(2)} By the proof of Proposition~\ref{prop:affine-semidirect}(1), $\sigma_{(g, \lambda)}^{-1} = \sigma_{(g^{-1}, -g^{-1}\lambda)}$. Applying the composition rule twice,
 \[ \sigma_{(I, \mu)} \circ \sigma_{(g^{-1}, -g^{-1}\lambda)} = \sigma_{(g^{-1},\ -g^{-1}\lambda + \mu)}, \qquad \sigma_{(g, \lambda)} \circ \sigma_{(g^{-1},\ -g^{-1}\lambda + \mu)} = \sigma_{(gg^{-1},\ g(-g^{-1}\lambda + \mu) + \lambda)} = \sigma_{(I, g\mu)}. \]
@@ -9064,7 +9064,7 @@ Let $\varphi: S \to \operatorname{Aut}(N)$ be a homomorphism. Then $N \rtimes_\v
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from class; filled in.)} By Internal and External Semidirect Products Agree (Theorem~\ref{thm:internal-external-semidirect}(2)), $N \rtimes_\varphi S$ is the internal semidirect product of its subgroups $\tilde N \cong N$ and $\tilde S \cong S$, with $\tilde N$ normal. By The Quotient by $N$ (Proposition~\ref{prop:semidirect-quotient}), $(N \rtimes_\varphi S)/\tilde N \cong \tilde S \cong S$. Being solvable is preserved by isomorphisms, since an isomorphism carries a chain with abelian quotients to one. So by Corollary~\ref{cor:solvable-iff-normal-quotient}, $N \rtimes_\varphi S$ is solvable if and only if $\tilde N \cong N$ and $S$ are solvable.
+By Internal and External Semidirect Products Agree (Theorem~\ref{thm:internal-external-semidirect}(2)), $N \rtimes_\varphi S$ is the internal semidirect product of its subgroups $\tilde N \cong N$ and $\tilde S \cong S$, with $\tilde N$ normal. By The Quotient by $N$ (Proposition~\ref{prop:semidirect-quotient}), $(N \rtimes_\varphi S)/\tilde N \cong \tilde S \cong S$. Being solvable is preserved by isomorphisms, since an isomorphism carries a chain with abelian quotients to one. So by Corollary~\ref{cor:solvable-iff-normal-quotient}, $N \rtimes_\varphi S$ is solvable if and only if $\tilde N \cong N$ and $S$ are solvable.
 \end{proof}
 
 All the groups of affine maps above are solvable, since in each of them $L$ and $G$ are abelian: $\operatorname{Aff}(k) \cong k \rtimes k^\times$, $\mathbb{Z} \rtimes \mathbb{Z}/2\mathbb{Z}$ and $\mathbb{Z}^2 \rtimes \mathbb{Z}/3\mathbb{Z}$.
@@ -9482,7 +9482,7 @@ Let $U$, $V$, $W$ be representations of a group $G$ over the same field.
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class; filled in.)} \textbf{(1)} A composite of linear maps is linear, and for $g \in G$ and $u \in U$
+\textbf{(1)} A composite of linear maps is linear, and for $g \in G$ and $u \in U$
 \[ \psi(\varphi(gu)) = \psi(g\varphi(u)) = g\,\psi(\varphi(u)). \]
 A composite of invertible maps is invertible.
 
@@ -9683,7 +9683,7 @@ So the decomposition of Proposition~\ref{prop:idempotent-kernel-image} is $v = (
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class; filled in.)} \emph{Idempotent:} $(\mathrm{id}_V - \pi)^2 = \mathrm{id}_V - 2\pi + \pi^2 = \mathrm{id}_V - 2\pi + \pi = \mathrm{id}_V - \pi$.
+\emph{Idempotent:} $(\mathrm{id}_V - \pi)^2 = \mathrm{id}_V - 2\pi + \pi^2 = \mathrm{id}_V - 2\pi + \pi = \mathrm{id}_V - \pi$.
 
 \emph{Image.} For $v \in V$, $\pi\big((\mathrm{id}_V - \pi)(v)\big) = \pi(v) - \pi^2(v) = 0$, so $\operatorname{Im}(\mathrm{id}_V - \pi) \subseteq \operatorname{Ker}(\pi)$. Conversely, if $v \in \operatorname{Ker}(\pi)$, then $v = v - \pi(v) = (\mathrm{id}_V - \pi)(v) \in \operatorname{Im}(\mathrm{id}_V - \pi)$.
 
@@ -10399,7 +10399,7 @@ Let $G$ be finite, $k$ a field in which $|G| \neq 0$, and $V$ a finite-dimension
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from class; available since PS 9.3 proves Maschke's theorem.)} \textit{(Not from class.)} The proof of Corollary~\ref{cor:direct-sum-of-simples} applies word for word after one renaming: ``real representation'' becomes ``representation over $k$'', and Maschke's theorem over $\mathbb{R}$ (Corollary~\ref{cor:maschke-real}) becomes Maschke's theorem (Theorem~\ref{thm:maschke}), proved in \ref{sec:maschke} for every field in which $|G| \neq 0$. That citation is the only place where the field enters. Every other step uses only dimensions and direct sums, which work over any field.
+\textit{(Available since PS 9.3 proves Maschke's theorem.)} \textit{(Not from class.)} The proof of Corollary~\ref{cor:direct-sum-of-simples} applies word for word after one renaming: ``real representation'' becomes ``representation over $k$'', and Maschke's theorem over $\mathbb{R}$ (Corollary~\ref{cor:maschke-real}) becomes Maschke's theorem (Theorem~\ref{thm:maschke}), proved in \ref{sec:maschke} for every field in which $|G| \neq 0$. That citation is the only place where the field enters. Every other step uses only dimensions and direct sums, which work over any field.
 \end{proof}
 
 \begin{exbox}[{$S_3$ on $\mathbb{R}^3$ as a Sum of Simples}]\label{ex:s3-r3-simples}
@@ -10556,7 +10556,7 @@ $V^G$ is a subrepresentation of $V$, and every $g \in G$ acts on it as the ident
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class; filled in.)} $0 \in V^G$, since $g0 = 0$ by linearity. If $v, w \in V^G$ and $a, b \in k$, then $g(av + bw) = a\,gv + b\,gw = av + bw$ for every $g$, so $V^G$ is a subspace. If $v \in V^G$, then $gv = v \in V^G$, so $V^G$ is $G$-stable, and $g$ acts on it as the identity.
+$0 \in V^G$, since $g0 = 0$ by linearity. If $v, w \in V^G$ and $a, b \in k$, then $g(av + bw) = a\,gv + b\,gw = av + bw$ for every $g$, so $V^G$ is a subspace. If $v \in V^G$, then $gv = v \in V^G$, so $V^G$ is $G$-stable, and $g$ acts on it as the identity.
 \end{proof}
 
 \begin{defbox}[{The Averaging Operator}]\label{def:averaging-map}
@@ -10636,7 +10636,7 @@ Let $W$ and $W'$ be representations of $G$ over $k$, and let $\operatorname{Hom}
 \end{propbox}
 
 \begin{proof}
-\textit{(Not from class; filled in.)} \textbf{(1)} $g \cdot A$ is linear, as the composition of the linear maps $w \mapsto g^{-1}w$, $A$, and $w' \mapsto gw'$. \emph{Linearity in $A$:} $(g \cdot (aA + bB))(w) = g\big(aA(g^{-1}w) + bB(g^{-1}w)\big) = a\,(g \cdot A)(w) + b\,(g \cdot B)(w)$, since $g$ acts linearly on $W'$. \emph{Action axioms:} $(e \cdot A)(w) = A(w)$, and
+\textbf{(1)} $g \cdot A$ is linear, as the composition of the linear maps $w \mapsto g^{-1}w$, $A$, and $w' \mapsto gw'$. \emph{Linearity in $A$:} $(g \cdot (aA + bB))(w) = g\big(aA(g^{-1}w) + bB(g^{-1}w)\big) = a\,(g \cdot A)(w) + b\,(g \cdot B)(w)$, since $g$ acts linearly on $W'$. \emph{Action axioms:} $(e \cdot A)(w) = A(w)$, and
 \[ \big(g_1 \cdot (g_2 \cdot A)\big)(w) = g_1\, (g_2 \cdot A)(g_1^{-1}w) = g_1g_2\, A(g_2^{-1}g_1^{-1}w) = (g_1g_2)\, A\big((g_1g_2)^{-1}w\big) = \big((g_1g_2) \cdot A\big)(w). \]
 \textbf{(2)} $g \cdot A = A$ for all $g$ means $g\,A(g^{-1}w) = A(w)$ for all $g \in G$ and $w \in W$. Since $w \mapsto g^{-1}w$ is a bijection of $W$, we may write $w = gu$ with $u \in W$ arbitrary, and the condition becomes $g\,A(u) = A(gu)$ for all $g$ and $u$. This is the definition of a homomorphism of representations (Definition~\ref{def:homomorphism-representations}).
 
@@ -10812,7 +10812,7 @@ Let $V$ and $V'$ be finite-dimensional representations of $G$ and $\beta: V \to 
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class; filled in.)} Let $v_1, \ldots, v_n$ be a basis of $V$. Since $\beta$ is linear and bijective, $\beta(v_1), \ldots, \beta(v_n)$ is a basis of $V'$, so $\dim V' = n$. Let $g \in G$ and let $M$ be the matrix of $\rho_V(g)$ in the basis $v_1, \ldots, v_n$: $gv_j = \sum_i M_{ij}v_i$. Then
+Let $v_1, \ldots, v_n$ be a basis of $V$. Since $\beta$ is linear and bijective, $\beta(v_1), \ldots, \beta(v_n)$ is a basis of $V'$, so $\dim V' = n$. Let $g \in G$ and let $M$ be the matrix of $\rho_V(g)$ in the basis $v_1, \ldots, v_n$: $gv_j = \sum_i M_{ij}v_i$. Then
 \[ g\,\beta(v_j) = \beta(gv_j) = \sum_i M_{ij}\,\beta(v_i), \]
 so $M$ is also the matrix of $\rho_{V'}(g)$ in the basis $\beta(v_1), \ldots, \beta(v_n)$. Hence $\chi_{V'}(g) = \operatorname{Tr}(M) = \chi_V(g)$.
 \end{proof}
@@ -11190,7 +11190,7 @@ In the setting of Theorem~\ref{thm:dim-hom-g}, $\dim \operatorname{Hom}_G(V, W) 
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from class.)} By the first form of Theorem~\ref{thm:dim-hom-g} for the pair $(W, V)$, $\dim \operatorname{Hom}_G(W, V) = \frac{1}{|G|}\sum_{g} \chi_W(g^{-1})\,\chi_V(g)$. This is the second form of $\dim \operatorname{Hom}_G(V, W)$.
+By the first form of Theorem~\ref{thm:dim-hom-g} for the pair $(W, V)$, $\dim \operatorname{Hom}_G(W, V) = \frac{1}{|G|}\sum_{g} \chi_W(g^{-1})\,\chi_V(g)$. This is the second form of $\dim \operatorname{Hom}_G(V, W)$.
 \end{proof}
 
 \begin{exbox}[{$\operatorname{Hom}_G$ for $S_3$}]\label{ex:hom-g-s3}
@@ -11404,7 +11404,7 @@ Let $V$ be finite-dimensional with basis $e_1, \ldots, e_n$, and let $e_1^\ast, 
 
 \begin{proof}
 \textit{Idea:} A linear map is determined by its values on the basis vectors $e_i$, and $e_j^\ast(e_i)$ is $1$ or $0$.\par
-\textit{(Not from class; filled in.)} \textbf{(1)} Let $v = \sum_i c_ie_i$ and $v' = \sum_i c_i'e_i$, and let $a, a' \in k$. Then $av + a'v' = \sum_i (ac_i + a'c_i')e_i$, so
+\textbf{(1)} Let $v = \sum_i c_ie_i$ and $v' = \sum_i c_i'e_i$, and let $a, a' \in k$. Then $av + a'v' = \sum_i (ac_i + a'c_i')e_i$, so
 \[ e_j^\ast(av + a'v') = ac_j + a'c_j' = a\,e_j^\ast(v) + a'\,e_j^\ast(v'). \]
 
 \textbf{(2)} Let $h = \sum_j f(e_j)\,e_j^\ast$. It is linear by (1), and $h(e_i) = \sum_j f(e_j)\,e_j^\ast(e_i) = f(e_i)$ for every $i$, because only the summand with $j = i$ is not zero. For $v = \sum_i c_ie_i$, linearity of $f$ and of $h$ gives
@@ -11845,7 +11845,7 @@ defined on the external direct sum (Definition~\ref{def:external-direct-sum-repr
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class; filled in.)} \emph{Linear.} $\sigma\big(c(u_i) + c'(u_i')\big) = \sum_i (cu_i + c'u_i') = c\sum_i u_i + c'\sum_i u_i' = c\,\sigma\big((u_i)\big) + c'\,\sigma\big((u_i')\big)$.
+\emph{Linear.} $\sigma\big(c(u_i) + c'(u_i')\big) = \sum_i (cu_i + c'u_i') = c\sum_i u_i + c'\sum_i u_i' = c\,\sigma\big((u_i)\big) + c'\,\sigma\big((u_i')\big)$.
 
 \emph{Commutes with $G$.} Each $g$ acts on $W$ by a linear map, so $\sigma\big(g(u_1, \ldots, u_r)\big) = gu_1 + \cdots + gu_r = g(u_1 + \cdots + u_r) = g\,\sigma(u_1, \ldots, u_r)$.
 
@@ -11863,7 +11863,7 @@ In particular $\dim V^{\oplus a} = a\dim V$ and $\chi_{V^{\oplus a}} = a\,\chi_V
 \end{propbox}
 
 \begin{proof}
-\textit{(Not from class; the lecture of 11/9 proved the case of an internal direct sum of two subrepresentations (Proposition~\ref{prop:characters-add}); for two summands this is WS 18.2.)} \textit{Idea:} in a basis of $E$ made from bases of the $V_i$, every $g$ acts by a block diagonal matrix.\par
+\textit{(The lecture of 11/9 proved the case of an internal direct sum of two subrepresentations (Proposition~\ref{prop:characters-add}); for two summands this is WS 18.2.)} \textit{Idea:} in a basis of $E$ made from bases of the $V_i$, every $g$ acts by a block diagonal matrix.\par
 \textit{(Not from class; filled in.)} For $v \in V_i$ let $\iota_i(v) \in E$ be the tuple with $v$ in position $i$ and $0$ in all other positions. Then $(v_1, \ldots, v_r) = \iota_1(v_1) + \cdots + \iota_r(v_r)$.
 
 \textbf{(1)} Choose a basis $B_i$ of $V_i$ for every $i$. The tuples $\iota_i(b)$ with $1 \leq i \leq r$ and $b \in B_i$ form a basis of $E$: writing each $v_i$ as a combination of $B_i$ expresses $(v_1, \ldots, v_r) = \sum_i \iota_i(v_i)$ as a combination of them, and the coefficients are unique because the $i$-th coordinate of the combination determines the coefficients of the $\iota_i(b)$, $b \in B_i$. The number of these tuples is $\sum_i \dim V_i$.
@@ -12177,7 +12177,7 @@ Let $G$ be a finite group and $V$ a finite-dimensional representation of $G$ ove
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from class; the two directions are WS 17.4 and the lemma of the board 11/16.)} \textit{(Not from class.)} If $V$ is simple, then $\dim\operatorname{Hom}_G(V, V) = 1$ by Schur's Lemma over $\mathbb{C}$ (Proposition~\ref{prop:schur-complex}). The converse is Lemma~\ref{lem:simplicity-test} for $k = \mathbb{C}$.
+\textit{(The two directions are WS 17.4 and the lemma of the board 11/16.)} \textit{(Not from class.)} If $V$ is simple, then $\dim\operatorname{Hom}_G(V, V) = 1$ by Schur's Lemma over $\mathbb{C}$ (Proposition~\ref{prop:schur-complex}). The converse is Lemma~\ref{lem:simplicity-test} for $k = \mathbb{C}$.
 \end{proof}
 
 %% >>> ADDED: figure (not from lecture)
@@ -12813,7 +12813,7 @@ Let $V$ and $W$ be representations of $\mathbb{Z}/N\mathbb{Z}$ over a field $k$,
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class.)} \textbf{(1)} If $U$ is a subrepresentation, then $\rho_V(1)U \subseteq U$, which is $gU \subseteq U$. Conversely, if $gU \subseteq U$, then $g^jU \subseteq U$ for all $j \geq 0$ by induction, since $g^{j+1}U = g(g^jU) \subseteq gU \subseteq U$; so $U$ is preserved by every $\rho_V(j) = g^j$. For a line: $g(kv) \subseteq kv$ if and only if $gv = \lambda v$ for some $\lambda \in k$.
+\textbf{(1)} If $U$ is a subrepresentation, then $\rho_V(1)U \subseteq U$, which is $gU \subseteq U$. Conversely, if $gU \subseteq U$, then $g^jU \subseteq U$ for all $j \geq 0$ by induction, since $g^{j+1}U = g(g^jU) \subseteq gU \subseteq U$; so $U$ is preserved by every $\rho_V(j) = g^j$. For a line: $g(kv) \subseteq kv$ if and only if $gv = \lambda v$ for some $\lambda \in k$.
 
 \textbf{(2)} $\alpha$ is a homomorphism of representations if and only if $\alpha g^j = h^j\alpha$ for all $j$. The case $j = 1$ is $\alpha g = h\alpha$. Conversely, if $\alpha g = h\alpha$, then by induction $\alpha g^{j+1} = (\alpha g^j)g = h^j\alpha g = h^jh\alpha = h^{j+1}\alpha$.
 
@@ -12985,7 +12985,7 @@ with the pairing of Definition~\ref{def:pairing-class-functions}. In particular 
 \end{propbox}
 
 \begin{proof}
-\textit{(Not from class.)} The pairing is linear in the first entry (Proposition~\ref{prop:pairing-symmetric}(1)), and the characters of the pairwise non-isomorphic simple complex representations $\mathbb{C}_l$ satisfy $\langle \chi_l, \chi_k \rangle = 1$ for $l = k$ and $0$ for $l \neq k$ (WS 18.3, Proposition~\ref{prop:rows-orthogonal}(2)). So
+The pairing is linear in the first entry (Proposition~\ref{prop:pairing-symmetric}(1)), and the characters of the pairwise non-isomorphic simple complex representations $\mathbb{C}_l$ satisfy $\langle \chi_l, \chi_k \rangle = 1$ for $l = k$ and $0$ for $l \neq k$ (WS 18.3, Proposition~\ref{prop:rows-orthogonal}(2)). So
 \[ \langle \chi_V, \chi_k \rangle = \Big\langle \sum_{l=0}^{N-1} a_l\chi_l,\ \chi_k \Big\rangle = \sum_{l=0}^{N-1} a_l\,\langle \chi_l, \chi_k \rangle = a_k. \]
 \emph{The formula.} Every conjugacy class of $\mathbb{Z}/N\mathbb{Z}$ has one element, and the inverse of $j$ is $-j$. So the pairing is $\langle \chi_V, \chi_k \rangle = \frac{1}{N}\sum_j \chi_V(-j)\chi_k(j)$. Replacing $j$ by $-j$, which runs through $\mathbb{Z}/N\mathbb{Z}$ as $j$ does, this is $\frac{1}{N}\sum_j \chi_V(j)\chi_k(-j) = \frac{1}{N}\sum_j \chi_V(j)\,e^{-2\pi ijk/N}$.
 
@@ -13059,7 +13059,7 @@ Let $\zeta$ be an $N$-th root of unity (Definition~\ref{def:root-of-unity}). The
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class.)} If $\zeta = 1$, every term is $1$. In general
+If $\zeta = 1$, every term is $1$. In general
 \[ (\zeta - 1)\sum_{j=0}^{N-1} \zeta^j = \sum_{j=1}^{N} \zeta^j - \sum_{j=0}^{N-1} \zeta^j = \zeta^N - 1 = 0, \]
 so if $\zeta \neq 1$ the sum is $0$.
 \end{proof}
@@ -13228,7 +13228,7 @@ Let $G$ be a finite group and $k$ a field containing $\mathbb{Q}$. If $V$ and $W
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from class.)} By Corollary~\ref{cor:decomposition-multiplicities}, $V$ and $W$ are isomorphic to direct sums of simple representations. Choose simple representations $S_1, \ldots, S_r$, pairwise non-isomorphic, such that every simple summand of $V$ and every simple summand of $W$ is isomorphic to exactly one $S_i$. Replacing each summand by the $S_i$ isomorphic to it, coordinate by coordinate as in the proof of Corollary~\ref{cor:cyclic-direct-sum-lines}, gives $V \cong \bigoplus_i S_i^{\oplus a_i}$ and $W \cong \bigoplus_i S_i^{\oplus b_i}$ with integers $a_i, b_i \geq 0$. By Proposition~\ref{prop:multiplicities-from-character}(2),
+By Corollary~\ref{cor:decomposition-multiplicities}, $V$ and $W$ are isomorphic to direct sums of simple representations. Choose simple representations $S_1, \ldots, S_r$, pairwise non-isomorphic, such that every simple summand of $V$ and every simple summand of $W$ is isomorphic to exactly one $S_i$. Replacing each summand by the $S_i$ isomorphic to it, coordinate by coordinate as in the proof of Corollary~\ref{cor:cyclic-direct-sum-lines}, gives $V \cong \bigoplus_i S_i^{\oplus a_i}$ and $W \cong \bigoplus_i S_i^{\oplus b_i}$ with integers $a_i, b_i \geq 0$. By Proposition~\ref{prop:multiplicities-from-character}(2),
 \[ a_i = \frac{\langle \chi_V, \chi_{S_i} \rangle}{\langle \chi_{S_i}, \chi_{S_i} \rangle} = \frac{\langle \chi_W, \chi_{S_i} \rangle}{\langle \chi_{S_i}, \chi_{S_i} \rangle} = b_i. \]
 So $V$ and $W$ are isomorphic to the same direct sum, and $V \cong W$ (Lemma~\ref{lem:isomorphism-representations-properties}(3)).
 \end{proof}
@@ -13533,7 +13533,7 @@ Let $\varphi: G \to H$ be a homomorphism and $V$ a finite-dimensional representa
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class.)} \textbf{(1)} Both sides are the trace of the linear map $\rho_V(\varphi(g))$. \textbf{(2)} If $\varphi(g) = e$, then $g$ acts by $\rho_V(e) = \mathrm{id}_V$. \textbf{(3)} A subspace $U \subseteq V$ is a subrepresentation of $\varphi^\ast V$ if and only if $\rho_V(\varphi(g))U \subseteq U$ for all $g \in G$. When $\varphi$ is surjective, the elements $\varphi(g)$ are all the elements of $H$, so this says $\rho_V(h)U \subseteq U$ for all $h \in H$.
+\textbf{(1)} Both sides are the trace of the linear map $\rho_V(\varphi(g))$. \textbf{(2)} If $\varphi(g) = e$, then $g$ acts by $\rho_V(e) = \mathrm{id}_V$. \textbf{(3)} A subspace $U \subseteq V$ is a subrepresentation of $\varphi^\ast V$ if and only if $\rho_V(\varphi(g))U \subseteq U$ for all $g \in G$. When $\varphi$ is surjective, the elements $\varphi(g)$ are all the elements of $H$, so this says $\rho_V(h)U \subseteq U$ for all $h \in H$.
 \end{proof}
 
 \begin{propbox}[{The Two-Dimensional Representation Comes from $S_3$}]\label{prop:s4-v4-from-s3}
@@ -14219,7 +14219,7 @@ is an isomorphism of representations (Definition~\ref{def:isomorphism-representa
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class.)} \emph{When the map is bijective.} It is surjective exactly when every $x \in X$ is of the form $g \star x_0$, that is, when the action is transitive. It is injective exactly when $g \star x_0 = g' \star x_0$ implies $g = g'$; since $g \star x_0 = g' \star x_0$ is equivalent to $g^{-1}g' \in \operatorname{Stab}(x_0)$, this holds exactly when $\operatorname{Stab}(x_0) = \{e\}$.
+\emph{When the map is bijective.} It is surjective exactly when every $x \in X$ is of the form $g \star x_0$, that is, when the action is transitive. It is injective exactly when $g \star x_0 = g' \star x_0$ implies $g = g'$; since $g \star x_0 = g' \star x_0$ is equivalent to $g^{-1}g' \in \operatorname{Stab}(x_0)$, this holds exactly when $\operatorname{Stab}(x_0) = \{e\}$.
 
 \emph{$\beta$ is a linear bijection.} $\beta$ maps the basis $\{e_g : g \in G\}$ of $\mathbb{C}G$ bijectively onto the basis $\{e_x : x \in X\}$ of $\mathbb{C}X$, because $g \mapsto g \star x_0$ is bijective.
 
@@ -14270,7 +14270,7 @@ In Example~\ref{ex:s3-hexagon}, let $L$ be the line of constant vectors, $\sigma
 \end{propbox}
 
 \begin{proof}
-\textit{(Not from class.)} Let $A$ be the space of vectors that are constant on each short edge and $B$ the space of vectors that are constant on each long edge; both have dimension $3$, and $A = L \oplus U_s$, $B = L \oplus U_\ell$, since a vector $(a, b, c)$ is the constant $\frac{a + b + c}{3}$ plus a vector with sum $0$ (Proposition~\ref{prop:k123-direct-sum}, with $3 \neq 0$ in $\mathbb{C}$).
+Let $A$ be the space of vectors that are constant on each short edge and $B$ the space of vectors that are constant on each long edge; both have dimension $3$, and $A = L \oplus U_s$, $B = L \oplus U_\ell$, since a vector $(a, b, c)$ is the constant $\frac{a + b + c}{3}$ plus a vector with sum $0$ (Proposition~\ref{prop:k123-direct-sum}, with $3 \neq 0$ in $\mathbb{C}$).
 
 \emph{$A + B$ has dimension $5$.} A vector in $A \cap B$ is constant along every edge, hence along the whole hexagon, so $A \cap B = L$ and $\dim(A + B) = 3 + 3 - 1 = 5$ (Axler 2.43). The subspaces $L$, $U_s$, $U_\ell$ span $A + B$, and their dimensions add up to $1 + 2 + 2 = 5$. A basis of $L$, one of $U_s$ and one of $U_\ell$ together form a spanning list of length $5$ of a $5$-dimensional space, hence a basis; so the sum $L + U_s + U_\ell$ is direct.
 
@@ -14466,7 +14466,7 @@ as representations of $G$ (Definition~\ref{def:repeated-direct-sum}).
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class.)} The rule is an action by linear maps: $e \ast \alpha = \alpha$, $h \ast (k \ast \alpha) = \rho_S(h) \circ \rho_S(k) \circ \alpha = (hk) \ast \alpha$, and $\alpha \mapsto \rho_S(h) \circ \alpha$ is linear. Choose a basis $v_1, \ldots, v_d$ of $S$ and put
+The rule is an action by linear maps: $e \ast \alpha = \alpha$, $h \ast (k \ast \alpha) = \rho_S(h) \circ \rho_S(k) \circ \alpha = (hk) \ast \alpha$, and $\alpha \mapsto \rho_S(h) \circ \alpha$ is linear. Choose a basis $v_1, \ldots, v_d$ of $S$ and put
 \[ \Theta: \operatorname{Hom}(S, S) \to S^{\oplus d}, \qquad \Theta(\alpha) = \big(\alpha(v_1), \ldots, \alpha(v_d)\big). \]
 $\Theta$ is linear. It is bijective, because for every choice of $w_1, \ldots, w_d \in S$ there is exactly one linear map $\alpha$ with $\alpha(v_j) = w_j$ for all $j$ (Axler 3.4). It commutes with $G$:
 \[ \Theta(h \ast \alpha) = \big(\rho_S(h)(\alpha(v_1)), \ldots, \rho_S(h)(\alpha(v_d))\big) = h\,\Theta(\alpha), \]
@@ -14660,7 +14660,7 @@ For $g \in G$ let $\delta_g \in \mathbb{C}^G$ be the function with $\delta_g(g) 
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class.)} The functions $\delta_g$, $g \in G$, form a basis of $\mathbb{C}^G$: every $\phi$ is $\sum_g \phi(g)\,\delta_g$, and the coefficients are determined by $\phi$. So $e_g \mapsto \delta_g$ is a linear bijection. For $x, g, h \in G$, $(x \ast \delta_g)(h) = \delta_g(x^{-1}h)$, which is $1$ exactly when $x^{-1}h = g$, that is, when $h = xg$; so $x \ast \delta_g = \delta_{xg}$. This matches $x \star e_g = e_{xg}$, so the map commutes with $G$ on the basis vectors, hence on all of $\mathbb{C}G$ by linearity.
+The functions $\delta_g$, $g \in G$, form a basis of $\mathbb{C}^G$: every $\phi$ is $\sum_g \phi(g)\,\delta_g$, and the coefficients are determined by $\phi$. So $e_g \mapsto \delta_g$ is a linear bijection. For $x, g, h \in G$, $(x \ast \delta_g)(h) = \delta_g(x^{-1}h)$, which is $1$ exactly when $x^{-1}h = g$, that is, when $h = xg$; so $x \ast \delta_g = \delta_{xg}$. This matches $x \star e_g = e_{xg}$, so the map commutes with $G$ on the basis vectors, hence on all of $\mathbb{C}G$ by linearity.
 \end{proof}
 
 So the inverse in $(g \ast \phi)(h) = \phi(g^{-1}h)$ is what makes the functions move in the same way as the basis vectors $e_g$ of the regular representation.
@@ -14849,7 +14849,7 @@ Let $G$ be a finite group and $g_1, g_2 \in G$. Then $g_1$ and $g_2$ are conjuga
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from class.)} If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition~\ref{prop:character-class-function}(2)). The converse for all $V$ is Theorem~\ref{thm:characters-separate-classes}. Finally, every character is a sum of characters of simple representations (Proposition~\ref{prop:multiplicities-from-character}(1), with Corollary~\ref{cor:decomposition-multiplicities}); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
+If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition~\ref{prop:character-class-function}(2)). The converse for all $V$ is Theorem~\ref{thm:characters-separate-classes}. Finally, every character is a sum of characters of simple representations (Proposition~\ref{prop:multiplicities-from-character}(1), with Corollary~\ref{cor:decomposition-multiplicities}); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
 \end{proof}
 
 The next lemma replaces the tensor product, which these notes have only in outline.
@@ -14861,7 +14861,7 @@ Let $V$ and $W$ be finite-dimensional representations of a group $G$ over a fiel
 \end{lembox}
 
 \begin{proof}
-\textit{(Not from class.)} By The Character of $\operatorname{Hom}(V, W)$ (Proposition~\ref{prop:character-hom}), applied to $V^\vee$ and $W$, $\chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_W(g)\,\chi_{V^\vee}(g^{-1})$. By The Character of the Dual Representation (Proposition~\ref{prop:character-dual}), $\chi_{V^\vee}(g^{-1}) = \chi_V\big((g^{-1})^{-1}\big) = \chi_V(g)$.
+By The Character of $\operatorname{Hom}(V, W)$ (Proposition~\ref{prop:character-hom}), applied to $V^\vee$ and $W$, $\chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_W(g)\,\chi_{V^\vee}(g^{-1})$. By The Character of the Dual Representation (Proposition~\ref{prop:character-dual}), $\chi_{V^\vee}(g^{-1}) = \chi_V\big((g^{-1})^{-1}\big) = \chi_V(g)$.
 \end{proof}
 
 For $G = S_n$ this was Lemma~\ref{lem:product-characters-sn}, where $V$ itself could be used in place of $V^\vee$.
@@ -14877,7 +14877,7 @@ Let $G$ be a finite group with $c$ conjugacy classes, and let $S_1, \ldots, S_r$
 
 \begin{proof}
 \textit{Idea:} the span of all characters is closed under products and separates the conjugacy classes, so it contains the function that is $1$ on one class and $0$ on the others.\par
-\textit{(Not from class. The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The lecture's own route is through the Peter--Weyl theorem.)} Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
+\textit{(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The lecture's own route is through the Peter--Weyl theorem.)} Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
 
 \emph{Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.} Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary~\ref{cor:decomposition-multiplicities}), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition~\ref{prop:multiplicities-from-character}(1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition~\ref{prop:characters-independent}).
 
@@ -15164,7 +15164,7 @@ Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$
 \end{corbox}
 
 \begin{proof}
-\textit{(Not from class.)} Suppose $\Phi_{S_i} = \Phi_{S_j}$. Their degrees agree, so $\dim S_i = \dim S_j = d$ (Lemma~\ref{lem:determinant-polynomial-properties}(2)), and the coefficients of $a_e^{\,d-1}a_g$ agree, so $\chi_{S_i}(g) = \chi_{S_j}(g)$ for $g \neq e$ (Proposition~\ref{prop:character-in-determinant-polynomial}(1)). Also $\chi_{S_i}(e) = d = \chi_{S_j}(e)$. So $S_i$ and $S_j$ have the same character, hence are isomorphic (Corollary~\ref{cor:same-character-isomorphic}), and $i = j$ because each isomorphism class is listed once.
+Suppose $\Phi_{S_i} = \Phi_{S_j}$. Their degrees agree, so $\dim S_i = \dim S_j = d$ (Lemma~\ref{lem:determinant-polynomial-properties}(2)), and the coefficients of $a_e^{\,d-1}a_g$ agree, so $\chi_{S_i}(g) = \chi_{S_j}(g)$ for $g \neq e$ (Proposition~\ref{prop:character-in-determinant-polynomial}(1)). Also $\chi_{S_i}(e) = d = \chi_{S_j}(e)$. So $S_i$ and $S_j$ have the same character, hence are isomorphic (Corollary~\ref{cor:same-character-isomorphic}), and $i = j$ because each isomorphism class is listed once.
 \end{proof}
 
 \begin{exbox}[{The Character Table of $S_3$ inside Its Group Determinant}]\label{ex:characters-from-group-determinant-s3}
@@ -15268,7 +15268,7 @@ Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$
 \end{thmbox}
 
 \begin{proof}
-\textit{(Not from class; assembles WS 20.2--20.3.)} By Complex Characters under Inversion (WS 16.5, Corollary~\ref{cor:character-inverse-complex}), $\chi_{S_i}(h_2^{-1}) = \overline{\chi_{S_i}(h_2)}$, so the left side is $\sum_S \chi_S(h_1)\chi_S(h_2^{-1})$. If $h_1$ and $h_2$ are not conjugate, this is $0$ by Proposition~\ref{prop:column-orthogonality-nonconjugate}(3). If they are conjugate, it is $|G|/|C|$ by Proposition~\ref{prop:column-orthogonality-conjugate}(3), and $|G|/|C| = |C_G(h_1)|$ by Proposition~\ref{prop:column-orthogonality-conjugate}(1).
+\textit{(Assembles WS 20.2--20.3.)} By Complex Characters under Inversion (WS 16.5, Corollary~\ref{cor:character-inverse-complex}), $\chi_{S_i}(h_2^{-1}) = \overline{\chi_{S_i}(h_2)}$, so the left side is $\sum_S \chi_S(h_1)\chi_S(h_2^{-1})$. If $h_1$ and $h_2$ are not conjugate, this is $0$ by Proposition~\ref{prop:column-orthogonality-nonconjugate}(3). If they are conjugate, it is $|G|/|C|$ by Proposition~\ref{prop:column-orthogonality-conjugate}(3), and $|G|/|C| = |C_G(h_1)|$ by Proposition~\ref{prop:column-orthogonality-conjugate}(1).
 \end{proof}
 
 \begin{exbox}[{Column Orthogonality for $S_3$}]\label{ex:column-orthogonality-s3}

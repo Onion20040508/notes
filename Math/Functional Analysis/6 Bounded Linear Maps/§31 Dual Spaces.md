@@ -164,12 +164,12 @@ A first dual norm computed by hand. The space is $C[0,1]$ with the maximum norm 
 > \|\ell\| = \int_0^1 |f_0(t)|\, dt .
 > $$
 >
-> *Source: HW8, Problem 1*
+> *Source: HW8, Problem 1 · filled in*
 
 ^prop-31-5
 
 > [!proof]+ Proof
-> *(HW8, Problem 1. Not from lecture; filled in.)* Write $A = \int_0^1 |f_0(t)|\, dt$. Linearity of $\ell$ is linearity of the integral. We show $\|\ell\| \le A$ and $\|\ell\| \ge A - \varepsilon$ for every $\varepsilon > 0$, where $\|\ell\| = \sup_{x \neq 0} |\ell(x)| / \|x\|$ (Definition [[§31 Dual Spaces#^def-31-1|§31.1]]).
+> Write $A = \int_0^1 |f_0(t)|\, dt$. Linearity of $\ell$ is linearity of the integral. We show $\|\ell\| \le A$ and $\|\ell\| \ge A - \varepsilon$ for every $\varepsilon > 0$, where $\|\ell\| = \sup_{x \neq 0} |\ell(x)| / \|x\|$ (Definition [[§31 Dual Spaces#^def-31-1|§31.1]]).
 >
 > **Step 1: $\|\ell\| \le A$.** For $x \in C[0,1]$, $|x(t)| \le \|x\|$ for all $t$, so
 >

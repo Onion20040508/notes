@@ -58,7 +58,7 @@ Throughout, $N \geq 1$ is an integer, and the elements of $\mathbb{Z}/N\mathbb{Z
 ^lem-72-2
 
 > [!proof]+ Proof
-> *(Not from class.)* **(1)** If $U$ is a subrepresentation, then $\rho_V(1)U \subseteq U$, which is $gU \subseteq U$. Conversely, if $gU \subseteq U$, then $g^jU \subseteq U$ for all $j \geq 0$ by induction, since $g^{j+1}U = g(g^jU) \subseteq gU \subseteq U$; so $U$ is preserved by every $\rho_V(j) = g^j$. For a line: $g(kv) \subseteq kv$ if and only if $gv = \lambda v$ for some $\lambda \in k$.
+> **(1)** If $U$ is a subrepresentation, then $\rho_V(1)U \subseteq U$, which is $gU \subseteq U$. Conversely, if $gU \subseteq U$, then $g^jU \subseteq U$ for all $j \geq 0$ by induction, since $g^{j+1}U = g(g^jU) \subseteq gU \subseteq U$; so $U$ is preserved by every $\rho_V(j) = g^j$. For a line: $g(kv) \subseteq kv$ if and only if $gv = \lambda v$ for some $\lambda \in k$.
 >
 > **(2)** $\alpha$ is a homomorphism of representations if and only if $\alpha g^j = h^j\alpha$ for all $j$. The case $j = 1$ is $\alpha g = h\alpha$. Conversely, if $\alpha g = h\alpha$, then by induction $\alpha g^{j+1} = (\alpha g^j)g = h^j\alpha g = h^jh\alpha = h^{j+1}\alpha$.
 >
@@ -236,7 +236,7 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 ^prop-72-7
 
 > [!proof]+ Proof
-> *(Not from class.)* The pairing is linear in the first entry (Proposition [[§71 The Character Table#^prop-71-3|§71.3]](1)), and the characters of the pairwise non-isomorphic simple complex representations $\mathbb{C}_l$ satisfy $\langle \chi_l, \chi_k \rangle = 1$ for $l = k$ and $0$ for $l \neq k$ (WS 18.3, Proposition [[§71 The Character Table#^prop-71-5|§71.5]](2)). So
+> The pairing is linear in the first entry (Proposition [[§71 The Character Table#^prop-71-3|§71.3]](1)), and the characters of the pairwise non-isomorphic simple complex representations $\mathbb{C}_l$ satisfy $\langle \chi_l, \chi_k \rangle = 1$ for $l = k$ and $0$ for $l \neq k$ (WS 18.3, Proposition [[§71 The Character Table#^prop-71-5|§71.5]](2)). So
 >
 > $$
 > \langle \chi_V, \chi_k \rangle = \Big\langle \sum_{l=0}^{N-1} a_l\chi_l,\ \chi_k \Big\rangle = \sum_{l=0}^{N-1} a_l\,\langle \chi_l, \chi_k \rangle = a_k.
@@ -339,7 +339,7 @@ This is WS 16.4(2) (Proposition [[§68 Homomorphisms Between Representations#^pr
 ^lem-72-9
 
 > [!proof]+ Proof
-> *(Not from class.)* If $\zeta = 1$, every term is $1$. In general
+> If $\zeta = 1$, every term is $1$. In general
 >
 > $$
 > (\zeta - 1)\sum_{j=0}^{N-1} \zeta^j = \sum_{j=1}^{N} \zeta^j - \sum_{j=0}^{N-1} \zeta^j = \zeta^N - 1 = 0,

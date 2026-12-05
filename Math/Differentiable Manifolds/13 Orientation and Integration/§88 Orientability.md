@@ -134,7 +134,7 @@ To integrate forms on a manifold, they will be written in charts and the pieces 
 ^ex-88-1
 
 > [!proof]+ Working out the example
-> *(Not from lecture; filled in.)* Let $(U, \varphi)$ be a chart of $\mathcal{A}$ with $U \neq \emptyset$, and $\rho : \mathbb{R}^m \to \mathbb{R}^m$ the reflection $\rho(r^1, r^2, \ldots, r^m) = (-r^1, r^2, \ldots, r^m)$, a diffeomorphism with $\rho^{-1} = \rho$ and $\det D\rho = -1$. Then $(U, \rho \circ \varphi)$ is a chart, compatible with every chart of $\mathcal{A}$: its transition maps with $(V, \psi) \in \mathcal{A}$ are $\rho \circ (\varphi \circ \psi^{-1})$ and $(\psi \circ \varphi^{-1}) \circ \rho$, composites of smooth maps. So it lies in $\mathcal{A}$, by maximality. Its transition map with $(U, \varphi)$ is $(\rho \circ \varphi) \circ \varphi^{-1} = \rho$ on $\varphi(U)$, with determinant $-1 < 0$.
+> Let $(U, \varphi)$ be a chart of $\mathcal{A}$ with $U \neq \emptyset$, and $\rho : \mathbb{R}^m \to \mathbb{R}^m$ the reflection $\rho(r^1, r^2, \ldots, r^m) = (-r^1, r^2, \ldots, r^m)$, a diffeomorphism with $\rho^{-1} = \rho$ and $\det D\rho = -1$. Then $(U, \rho \circ \varphi)$ is a chart, compatible with every chart of $\mathcal{A}$: its transition maps with $(V, \psi) \in \mathcal{A}$ are $\rho \circ (\varphi \circ \psi^{-1})$ and $(\psi \circ \varphi^{-1}) \circ \rho$, composites of smooth maps. So it lies in $\mathcal{A}$, by maximality. Its transition map with $(U, \varphi)$ is $(\rho \circ \varphi) \circ \varphi^{-1} = \rho$ on $\varphi(U)$, with determinant $-1 < 0$.
 
 ^pf-ex-88-1
 

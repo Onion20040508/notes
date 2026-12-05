@@ -79,7 +79,7 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 ^lem-70-1
 
 > [!proof]+ Proof
-> *(Not from class; filled in.)* *Linear.* $\sigma\big(c(u_i) + c'(u_i')\big) = \sum_i (cu_i + c'u_i') = c\sum_i u_i + c'\sum_i u_i' = c\,\sigma\big((u_i)\big) + c'\,\sigma\big((u_i')\big)$.
+> *Linear.* $\sigma\big(c(u_i) + c'(u_i')\big) = \sum_i (cu_i + c'u_i') = c\sum_i u_i + c'\sum_i u_i' = c\,\sigma\big((u_i)\big) + c'\,\sigma\big((u_i')\big)$.
 >
 > *Commutes with $G$.* Each $g$ acts on $W$ by a linear map, so $\sigma\big(g(u_1, \ldots, u_r)\big) = gu_1 + \cdots + gu_r = g(u_1 + \cdots + u_r) = g\,\sigma(u_1, \ldots, u_r)$.
 >
@@ -102,7 +102,7 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 ^prop-70-2
 
 > [!proof]+ Proof
-> *(Not from class; the lecture of 11/9 proved the case of an internal direct sum of two subrepresentations (Proposition [[§67 Characters of Representations#^prop-67-2|§67.2]]); for two summands this is WS 18.2.)* *Idea:* in a basis of $E$ made from bases of the $V_i$, every $g$ acts by a block diagonal matrix.
+> *(The lecture of 11/9 proved the case of an internal direct sum of two subrepresentations (Proposition [[§67 Characters of Representations#^prop-67-2|§67.2]]); for two summands this is WS 18.2.)* *Idea:* in a basis of $E$ made from bases of the $V_i$, every $g$ acts by a block diagonal matrix.
 >
 > *(Not from class; filled in.)* For $v \in V_i$ let $\iota_i(v) \in E$ be the tuple with $v$ in position $i$ and $0$ in all other positions. Then $(v_1, \ldots, v_r) = \iota_1(v_1) + \cdots + \iota_r(v_r)$.
 >
@@ -487,7 +487,7 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 ^cor-70-12
 
 > [!proof]+ Proof
-> *(Not from class; the two directions are WS 17.4 and the lemma of the board 11/16.)* *(Not from class.)* If $V$ is simple, then $\dim\operatorname{Hom}_G(V, V) = 1$ by Schur's Lemma over $\mathbb{C}$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]]). The converse is Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]] for $k = \mathbb{C}$.
+> *(The two directions are WS 17.4 and the lemma of the board 11/16.)* *(Not from class.)* If $V$ is simple, then $\dim\operatorname{Hom}_G(V, V) = 1$ by Schur's Lemma over $\mathbb{C}$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]]). The converse is Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]] for $k = \mathbb{C}$.
 
 ^pf-70-12
 

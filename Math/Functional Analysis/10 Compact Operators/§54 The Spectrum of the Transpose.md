@@ -25,7 +25,7 @@ For Banach spaces $X, Y$, an operator $M \in \mathcal{L}(X, Y)$ is called **inve
 ^lem-54-1
 
 > [!proof]+ Proof
-> *(HW12. Not from lecture; filled in.)* *The inverse of $M$ is bounded.* $M$ is one-to-one and onto, and $X, Y$ are Banach spaces, so $M^{-1} : Y \to X$ is linear and bounded (Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]]): $M^{-1} \in \mathcal{L}(Y, X)$, with
+> *The inverse of $M$ is bounded.* $M$ is one-to-one and onto, and $X, Y$ are Banach spaces, so $M^{-1} : Y \to X$ is linear and bounded (Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]]): $M^{-1} \in \mathcal{L}(Y, X)$, with
 >
 > $$
 > M M^{-1} = I_Y , \qquad M^{-1} M = I_X ,

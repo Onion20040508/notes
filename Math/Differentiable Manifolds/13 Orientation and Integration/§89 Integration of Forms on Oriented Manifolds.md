@@ -125,7 +125,7 @@ This is an oriented atlas (Definition [[§88 Orientability#^def-88-2|§88.2]]). 
 ^lem-89-3
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in. It reconciles the two forms of the definition.)* $\mathcal{A}_0 \subseteq \mathcal{A}$, since $\mathcal{A}_0$ is oriented (the inverses are o.p. by Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1|§89.1]](2)), so $\mathcal{A}$ is an atlas. *$\mathcal{A}$ is oriented.* Let $(U, \varphi), (V, \psi) \in \mathcal{A}$ and $p \in U \cap V$; choose $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$ at $p$. Near $\psi(p)$, $\varphi \circ \psi^{-1} = (\varphi \circ \varphi_\alpha^{-1}) \circ (\varphi_\alpha \circ \psi^{-1})$, a composite of o.p. maps, so its Jacobian determinant is positive at $\psi(p)$ (Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1|§89.1]](1)). *Maximal and unique.* If $\mathcal{A}'$ is any oriented atlas containing $\mathcal{A}_0$, every chart of $\mathcal{A}'$ has o.p. transitions with the charts of $\mathcal{A}_0$, so $\mathcal{A}' \subseteq \mathcal{A}$. Hence $\mathcal{A}$ is contained in no strictly larger oriented atlas, and an orientation containing $\mathcal{A}_0$ is contained in $\mathcal{A}$, and therefore equals it by its own maximality.
+> *(It reconciles the two forms of the definition.)* $\mathcal{A}_0 \subseteq \mathcal{A}$, since $\mathcal{A}_0$ is oriented (the inverses are o.p. by Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1|§89.1]](2)), so $\mathcal{A}$ is an atlas. *$\mathcal{A}$ is oriented.* Let $(U, \varphi), (V, \psi) \in \mathcal{A}$ and $p \in U \cap V$; choose $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$ at $p$. Near $\psi(p)$, $\varphi \circ \psi^{-1} = (\varphi \circ \varphi_\alpha^{-1}) \circ (\varphi_\alpha \circ \psi^{-1})$, a composite of o.p. maps, so its Jacobian determinant is positive at $\psi(p)$ (Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1|§89.1]](1)). *Maximal and unique.* If $\mathcal{A}'$ is any oriented atlas containing $\mathcal{A}_0$, every chart of $\mathcal{A}'$ has o.p. transitions with the charts of $\mathcal{A}_0$, so $\mathcal{A}' \subseteq \mathcal{A}$. Hence $\mathcal{A}$ is contained in no strictly larger oriented atlas, and an orientation containing $\mathcal{A}_0$ is contained in $\mathcal{A}$, and therefore equals it by its own maximality.
 
 ^pf-89-3
 
@@ -180,7 +180,7 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 ^prop-89-4
 
 > [!proof]+ Proof
-> *(Lecture 36; details filled in where marked.)* Let $(V_j, \psi_j, \sigma_j)_{j \in J}$ be another choice, with $J$ finite. Localize both choices into common domains: consider
+> *(Details filled in where marked.)* Let $(V_j, \psi_j, \sigma_j)_{j \in J}$ be another choice, with $J$ finite. Localize both choices into common domains: consider
 >
 > $$
 > \eta_{ij} = \chi_i\, \sigma_j\, \omega , \qquad \text{supported in } W_{ij} = U_i \cap V_j .

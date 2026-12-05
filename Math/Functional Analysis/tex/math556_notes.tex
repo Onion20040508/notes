@@ -5961,10 +5961,11 @@ The same happens in one variable with only one derivative available, which is th
 
 \begin{propbox}[{{$\frac{d}{dt}$ is Unbounded from $C^1[0,1]$ to $C[0,1]$ in the Maximum Norm}}]\boxlabel{prop:ddt-unbounded}
 Let $\|f\|_\infty = \max_{t \in [0,1]} |f(t)|$ for $f \in C[0,1]$. The linear map $T = \frac{d}{dt}$ is not bounded from $(C^1[0,1], \|\cdot\|_\infty)$ to $(C[0,1], \|\cdot\|_\infty)$.
+\srcline{HW9, Problem 1 · filled in}
 \end{propbox}
 
 \begin{proof}
-\textit{(HW9, Problem 1. Not from lecture; filled in.)} Let $f_k(t) = t^k$ for $k \in \mathbb{N}$. Then $f_k \in C^1[0,1]$ and $T f_k(t) = k\, t^{k-1}$. On $[0,1]$ both $t^k$ and $k\, t^{k-1}$ are non-negative and non-decreasing, so their maxima are attained at $t = 1$:
+Let $f_k(t) = t^k$ for $k \in \mathbb{N}$. Then $f_k \in C^1[0,1]$ and $T f_k(t) = k\, t^{k-1}$. On $[0,1]$ both $t^k$ and $k\, t^{k-1}$ are non-negative and non-decreasing, so their maxima are attained at $t = 1$:
 \[
 \|f_k\|_\infty = 1, \qquad \|T f_k\|_\infty = k .
 \]
@@ -6199,10 +6200,11 @@ Then $\ell$ is a bounded linear functional on $C[0,1]$, and
 \[
 \|\ell\| = \int_0^1 |f_0(t)|\, dt .
 \]
+\srcline{HW8, Problem 1 · filled in}
 \end{propbox}
 
 \begin{proof}
-\textit{(HW8, Problem 1. Not from lecture; filled in.)} Write $A = \int_0^1 |f_0(t)|\, dt$. Linearity of $\ell$ is linearity of the integral. We show $\|\ell\| \le A$ and $\|\ell\| \ge A - \varepsilon$ for every $\varepsilon > 0$, where $\|\ell\| = \sup_{x \neq 0} |\ell(x)| / \|x\|$ (Definition~\ref{def:dual}).
+Write $A = \int_0^1 |f_0(t)|\, dt$. Linearity of $\ell$ is linearity of the integral. We show $\|\ell\| \le A$ and $\|\ell\| \ge A - \varepsilon$ for every $\varepsilon > 0$, where $\|\ell\| = \sup_{x \neq 0} |\ell(x)| / \|x\|$ (Definition~\ref{def:dual}).
 
 \textbf{Step 1: $\|\ell\| \le A$.} For $x \in C[0,1]$, $|x(t)| \le \|x\|$ for all $t$, so
 \[
@@ -9424,10 +9426,11 @@ They are not: $f_n(t) = \sin\bigl( n(t - a) \bigr)$ has $\max |f_n| \le 1$ but $
 %% >>> ADDED: HW9, Problem 2 (statement from the homework sheet; proof by Claude)
 \begin{exbox}[{{$C[0,1]$ is Not Complete in the $L^1$ Norm}}]\boxlabel{ex:C-L1-incomplete}
 $(C[0,1], \|\cdot\|_1)$, where $\|f\|_1 = \int_0^1 |f(x)|\, dx$, is not a Banach space.
+\srcline{HW9, Problem 2 · filled in}
 \end{exbox}
 
 \begin{proof}
-\textit{(HW9, Problem 2. Not from lecture; filled in.)} Let $\|f\|_\infty = \max_{t \in [0,1]} |f(t)|$. We compare the two norms on $X = C[0,1]$ and apply the equivalent norm theorem (Theorem~\ref{thm:equiv-norm}).
+Let $\|f\|_\infty = \max_{t \in [0,1]} |f(t)|$. We compare the two norms on $X = C[0,1]$ and apply the equivalent norm theorem (Theorem~\ref{thm:equiv-norm}).
 
 \textbf{Step 1: the norms are comparable.} For $f \in C[0,1]$, $|f(x)| \le \|f\|_\infty$ for all $x$, so
 \[
@@ -9491,10 +9494,11 @@ be the distance from $x$ to the null space $N(M)$. Then the range $R(M)$ is clos
 \[
 d\bigl( x, N(M) \bigr) \le a\, \|Mx\| \qquad \text{for all } x \in X .
 \]
+\srcline{HW9, Problem 3 · filled in}
 \end{propbox}
 
 \begin{proof}
-\textit{(HW9, Problem 3. Not from lecture; filled in.)} Write $N = N(M)$ and $R = R(M)$ (Definitions~\ref{def:null-space} and~\ref{def:range-null}). By the closed graph theorem (Theorem~\ref{thm:closed-graph}), $M \in \mathcal{L}(X, Y)$.
+Write $N = N(M)$ and $R = R(M)$ (Definitions~\ref{def:null-space} and~\ref{def:range-null}). By the closed graph theorem (Theorem~\ref{thm:closed-graph}), $M \in \mathcal{L}(X, Y)$.
 
 \textbf{($\Rightarrow$)} Assume $R$ is closed in $Y$. We must produce $a$.
 
@@ -9613,7 +9617,7 @@ Let $X$ be a Banach space, $Y$ a normed linear space, and $M \in \mathcal{L}(X, 
 \end{corbox}
 
 \begin{proof}
-\textit{(The statement with $Y$ a Banach space is HW9, Problem 4.)} %% ADDED: the argument of the former remark, written out.
+With $Y$ a Banach space, this is the statement of HW9, Problem 4. %% ADDED: the argument of the former remark, written out.
 $M(X)$ is a linear subspace of $Y$, since $M$ is linear. It contains a ball about $0$: Lemma~\ref{lem:ball-in-image-general} gives $\delta > 0$ with $B(0, \delta) \subset M(B(0, 1)) \subset M(X)$. A linear subspace $V \subset Y$ containing $B(0, \delta)$ is all of $Y$: $0 \in V$, and for $y \neq 0$ the vector $z = \frac{\delta\, y}{2\|y\|}$ has $\|z\| = \frac{\delta}{2} < \delta$, so $z \in V$, and then
 \[
 y = \frac{2\|y\|}{\delta} \cdot \frac{\delta\, y}{2\|y\|} = \frac{2\|y\|}{\delta}\, z \in V ,
@@ -9915,10 +9919,11 @@ Let $X$ be a finite-dimensional normed linear space over $\mathbb{F}$, $\{x_n\}_
 \[
 x_n \rightharpoonup x_0 \qquad \text{if and only if} \qquad \operatorname*{s-lim}_{n \to \infty} x_n = x_0 .
 \]
+\srcline{HW10, Problem 1 · filled in}
 \end{propbox}
 
 \begin{proof}
-\textit{(HW10, Problem 1. Not from lecture; filled in.)} ($\Leftarrow$) is Proposition~\ref{prop:weak-basic}(1), which holds in every normed linear space.
+($\Leftarrow$) is Proposition~\ref{prop:weak-basic}(1), which holds in every normed linear space.
 
 ($\Rightarrow$) If $X = \{0\}$ there is nothing to prove. Otherwise let $e_1, \ldots, e_d$ be a basis of $X$. Every $x \in X$ has a unique expansion
 \[
@@ -10018,10 +10023,11 @@ Let $x_n, x \in C[a,b]$ for $n \in \mathbb{N}$, with the maximum norm, and assum
 \[
 \lim_{n \to \infty} x_n(t) = x(t) \qquad \text{for every } t \in [a,b] .
 \]
+\srcline{HW10, Problem 3 · filled in}
 \end{propbox}
 
 \begin{proof}
-\textit{(HW10, Problem 3. Not from lecture; filled in.)} Fix $t \in [a,b]$ and let $\delta_t : C[a,b] \to \mathbb{F}$, $\delta_t(y) = y(t)$, be the evaluation at $t$. It is linear, since $(c_1 y_1 + c_2 y_2)(t) = c_1 y_1(t) + c_2 y_2(t)$, and bounded, since
+Fix $t \in [a,b]$ and let $\delta_t : C[a,b] \to \mathbb{F}$, $\delta_t(y) = y(t)$, be the evaluation at $t$. It is linear, since $(c_1 y_1 + c_2 y_2)(t) = c_1 y_1(t) + c_2 y_2(t)$, and bounded, since
 \[
 |\delta_t(y)| = |y(t)| \le \max_{s \in [a,b]} |y(s)| = \|y\| \qquad \text{for all } y \in C[a,b] .
 \]
@@ -10086,10 +10092,11 @@ Let $H$ be a Hilbert space, $\{x_n\}_{n=1}^\infty \subset H$ and $x_0 \in H$. Th
 \[
 \|x_n\| \to \|x_0\| \qquad \text{and} \qquad x_n \rightharpoonup x_0 \quad \text{in } H .
 \]
+\srcline{HW10, Problem 5 · filled in}
 \end{propbox}
 
 \begin{proof}
-\textit{(HW10, Problem 5. Not from lecture; filled in.)} ($\Rightarrow$) Assume $\|x_n - x_0\| \to 0$. Then $x_n \rightharpoonup x_0$ by Proposition~\ref{prop:weak-basic}(1), and by the reverse triangle inequality $\bigl| \|x_n\| - \|x_0\| \bigr| \le \|x_n - x_0\| \to 0$.
+($\Rightarrow$) Assume $\|x_n - x_0\| \to 0$. Then $x_n \rightharpoonup x_0$ by Proposition~\ref{prop:weak-basic}(1), and by the reverse triangle inequality $\bigl| \|x_n\| - \|x_0\| \bigr| \le \|x_n - x_0\| \to 0$.
 
 ($\Leftarrow$) Assume $\|x_n\| \to \|x_0\|$ and $x_n \rightharpoonup x_0$. Expanding the square of the norm with the inner product,
 \[
@@ -13815,7 +13822,7 @@ Let $X, Y$ be Banach spaces and $X_0$ a closed linear subspace of $X$. If $A \in
 \end{lembox}
 
 \begin{proof}
-\textit{(Lecture 25: ``clear by the definition''; written out.)} $X_0$ is a Banach space: a Cauchy sequence in $X_0$ converges in $X$, and its limit lies in $X_0$ because $X_0$ is closed. So Definition~\ref{def:compact-operator} applies to $A|_{X_0}$. Let $\{x_n\}$ be a bounded sequence in $X_0$. It is a bounded sequence in $X$, so, $A$ being compact, there is a subsequence $\{x_{n_k}\}$ such that $\{A x_{n_k}\} = \{A|_{X_0} x_{n_k}\}$ converges in $Y$. So $A|_{X_0}$ is compact.
+The lecture calls this clear by the definition; it is written out here. $X_0$ is a Banach space: a Cauchy sequence in $X_0$ converges in $X$, and its limit lies in $X_0$ because $X_0$ is closed. So Definition~\ref{def:compact-operator} applies to $A|_{X_0}$. Let $\{x_n\}$ be a bounded sequence in $X_0$. It is a bounded sequence in $X$, so, $A$ being compact, there is a subsequence $\{x_{n_k}\}$ such that $\{A x_{n_k}\} = \{A|_{X_0} x_{n_k}\}$ converges in $Y$. So $A|_{X_0}$ is compact.
 \end{proof}
 
 \subsection{Schauder's Theorem}
@@ -14074,7 +14081,7 @@ Let $X, Y$ be Banach spaces and $M \in \mathcal{L}(X, Y)$ invertible. Then $M' :
 \end{lembox}
 
 \begin{proof}
-\textit{(HW12. Not from lecture; filled in.)} \emph{The inverse of $M$ is bounded.} $M$ is one-to-one and onto, and $X, Y$ are Banach spaces, so $M^{-1} : Y \to X$ is linear and bounded (Theorem~\ref{thm:banach-inverse}): $M^{-1} \in \mathcal{L}(Y, X)$, with
+\emph{The inverse of $M$ is bounded.} $M$ is one-to-one and onto, and $X, Y$ are Banach spaces, so $M^{-1} : Y \to X$ is linear and bounded (Theorem~\ref{thm:banach-inverse}): $M^{-1} \in \mathcal{L}(Y, X)$, with
 \[
 M M^{-1} = I_Y , \qquad M^{-1} M = I_X ,
 \]

@@ -284,7 +284,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 ^cor-78-5
 
 > [!proof]+ Proof
-> *(Not from class.)* Suppose $\Phi_{S_i} = \Phi_{S_j}$. Their degrees agree, so $\dim S_i = \dim S_j = d$ (Lemma [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]](2)), and the coefficients of $a_e^{\,d-1}a_g$ agree, so $\chi_{S_i}(g) = \chi_{S_j}(g)$ for $g \neq e$ (Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-4|§78.4]](1)). Also $\chi_{S_i}(e) = d = \chi_{S_j}(e)$. So $S_i$ and $S_j$ have the same character, hence are isomorphic (Corollary [[§73 The Character Table of S₄#^cor-73-3|§73.3]]), and $i = j$ because each isomorphism class is listed once.
+> Suppose $\Phi_{S_i} = \Phi_{S_j}$. Their degrees agree, so $\dim S_i = \dim S_j = d$ (Lemma [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]](2)), and the coefficients of $a_e^{\,d-1}a_g$ agree, so $\chi_{S_i}(g) = \chi_{S_j}(g)$ for $g \neq e$ (Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-4|§78.4]](1)). Also $\chi_{S_i}(e) = d = \chi_{S_j}(e)$. So $S_i$ and $S_j$ have the same character, hence are isomorphic (Corollary [[§73 The Character Table of S₄#^cor-73-3|§73.3]]), and $i = j$ because each isomorphism class is listed once.
 
 ^pf-78-5
 

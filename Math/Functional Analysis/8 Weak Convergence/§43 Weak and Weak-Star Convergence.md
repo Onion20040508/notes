@@ -79,12 +79,12 @@ If a sequence could converge weakly to two different limits, the notion would ma
 > x_n \rightharpoonup x_0 \qquad \text{if and only if} \qquad \mathop{\text{s-lim}}_{n \to \infty} x_n = x_0 .
 > $$
 >
-> *Source: HW10, Problem 1*
+> *Source: HW10, Problem 1 · filled in*
 
 ^prop-43-2
 
 > [!proof]+ Proof
-> *(HW10, Problem 1. Not from lecture; filled in.)* ($\Leftarrow$) is Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1), which holds in every normed linear space.
+> ($\Leftarrow$) is Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1), which holds in every normed linear space.
 >
 > ($\Rightarrow$) If $X = \{0\}$ there is nothing to prove. Otherwise let $e_1, \ldots, e_d$ be a basis of $X$. Every $x \in X$ has a unique expansion
 >
@@ -174,12 +174,12 @@ Why $\sin(mx) \rightharpoonup 0$: the product $g(x) \sin(mx)$ for the test funct
 > \lim_{n \to \infty} x_n(t) = x(t) \qquad \text{for every } t \in [a,b] .
 > $$
 >
-> *Source: HW10, Problem 3*
+> *Source: HW10, Problem 3 · filled in*
 
 ^prop-43-4
 
 > [!proof]+ Proof
-> *(HW10, Problem 3. Not from lecture; filled in.)* Fix $t \in [a,b]$ and let $\delta_t : C[a,b] \to \mathbb{F}$, $\delta_t(y) = y(t)$, be the evaluation at $t$. It is linear, since $(c_1 y_1 + c_2 y_2)(t) = c_1 y_1(t) + c_2 y_2(t)$, and bounded, since
+> Fix $t \in [a,b]$ and let $\delta_t : C[a,b] \to \mathbb{F}$, $\delta_t(y) = y(t)$, be the evaluation at $t$. It is linear, since $(c_1 y_1 + c_2 y_2)(t) = c_1 y_1(t) + c_2 y_2(t)$, and bounded, since
 >
 > $$
 > |\delta_t(y)| = |y(t)| \le \max_{s \in [a,b]} |y(s)| = \|y\| \qquad \text{for all } y \in C[a,b] .
@@ -268,12 +268,12 @@ In Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]], $\|e_n\| = 1
 > \|x_n\| \to \|x_0\| \qquad \text{and} \qquad x_n \rightharpoonup x_0 \quad \text{in } H .
 > $$
 >
-> *Source: HW10, Problem 5*
+> *Source: HW10, Problem 5 · filled in*
 
 ^prop-43-7
 
 > [!proof]+ Proof
-> *(HW10, Problem 5. Not from lecture; filled in.)* ($\Rightarrow$) Assume $\|x_n - x_0\| \to 0$. Then $x_n \rightharpoonup x_0$ by Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1), and by the reverse triangle inequality $\bigl| \|x_n\| - \|x_0\| \bigr| \le \|x_n - x_0\| \to 0$.
+> ($\Rightarrow$) Assume $\|x_n - x_0\| \to 0$. Then $x_n \rightharpoonup x_0$ by Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1), and by the reverse triangle inequality $\bigl| \|x_n\| - \|x_0\| \bigr| \le \|x_n - x_0\| \to 0$.
 >
 > ($\Leftarrow$) Assume $\|x_n\| \to \|x_0\|$ and $x_n \rightharpoonup x_0$. Expanding the square of the norm with the inner product,
 >

@@ -179,7 +179,7 @@ The trace does not depend on the basis. The matrices $M$, $M'$ of $T$ in two bas
 ^lem-66-5
 
 > [!proof]+ Proof
-> *(Not from class; filled in.)* $0 \in V^G$, since $g0 = 0$ by linearity. If $v, w \in V^G$ and $a, b \in k$, then $g(av + bw) = a\,gv + b\,gw = av + bw$ for every $g$, so $V^G$ is a subspace. If $v \in V^G$, then $gv = v \in V^G$, so $V^G$ is $G$-stable, and $g$ acts on it as the identity.
+> $0 \in V^G$, since $g0 = 0$ by linearity. If $v, w \in V^G$ and $a, b \in k$, then $g(av + bw) = a\,gv + b\,gw = av + bw$ for every $g$, so $V^G$ is a subspace. If $v \in V^G$, then $gv = v \in V^G$, so $V^G$ is $G$-stable, and $g$ acts on it as the identity.
 
 ^pf-66-5
 
@@ -307,7 +307,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 ^prop-66-9
 
 > [!proof]+ Proof
-> *(Not from class; filled in.)* **(1)** $g \cdot A$ is linear, as the composition of the linear maps $w \mapsto g^{-1}w$, $A$, and $w' \mapsto gw'$. *Linearity in $A$:* $(g \cdot (aA + bB))(w) = g\big(aA(g^{-1}w) + bB(g^{-1}w)\big) = a\,(g \cdot A)(w) + b\,(g \cdot B)(w)$, since $g$ acts linearly on $W'$. *Action axioms:* $(e \cdot A)(w) = A(w)$, and
+> **(1)** $g \cdot A$ is linear, as the composition of the linear maps $w \mapsto g^{-1}w$, $A$, and $w' \mapsto gw'$. *Linearity in $A$:* $(g \cdot (aA + bB))(w) = g\big(aA(g^{-1}w) + bB(g^{-1}w)\big) = a\,(g \cdot A)(w) + b\,(g \cdot B)(w)$, since $g$ acts linearly on $W'$. *Action axioms:* $(e \cdot A)(w) = A(w)$, and
 >
 > $$
 > \big(g_1 \cdot (g_2 \cdot A)\big)(w) = g_1\, (g_2 \cdot A)(g_1^{-1}w) = g_1g_2\, A(g_2^{-1}g_1^{-1}w) = (g_1g_2)\, A\big((g_1g_2)^{-1}w\big) = \big((g_1g_2) \cdot A\big)(w).

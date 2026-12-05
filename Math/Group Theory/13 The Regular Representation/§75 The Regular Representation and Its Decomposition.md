@@ -206,7 +206,7 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 ^lem-75-5
 
 > [!proof]+ Proof
-> *(Not from class.)* *When the map is bijective.* It is surjective exactly when every $x \in X$ is of the form $g \star x_0$, that is, when the action is transitive. It is injective exactly when $g \star x_0 = g' \star x_0$ implies $g = g'$; since $g \star x_0 = g' \star x_0$ is equivalent to $g^{-1}g' \in \operatorname{Stab}(x_0)$, this holds exactly when $\operatorname{Stab}(x_0) = \{e\}$.
+> *When the map is bijective.* It is surjective exactly when every $x \in X$ is of the form $g \star x_0$, that is, when the action is transitive. It is injective exactly when $g \star x_0 = g' \star x_0$ implies $g = g'$; since $g \star x_0 = g' \star x_0$ is equivalent to $g^{-1}g' \in \operatorname{Stab}(x_0)$, this holds exactly when $\operatorname{Stab}(x_0) = \{e\}$.
 >
 > *$\beta$ is a linear bijection.* $\beta$ maps the basis $\{e_g : g \in G\}$ of $\mathbb{C}G$ bijectively onto the basis $\{e_x : x \in X\}$ of $\mathbb{C}X$, because $g \mapsto g \star x_0$ is bijective.
 >
@@ -255,7 +255,7 @@ The lecture leaves an exercise: why would a regular hexagon not do? It is not do
 ^prop-75-6
 
 > [!proof]+ Proof
-> *(Not from class.)* Let $A$ be the space of vectors that are constant on each short edge and $B$ the space of vectors that are constant on each long edge; both have dimension $3$, and $A = L \oplus U_s$, $B = L \oplus U_\ell$, since a vector $(a, b, c)$ is the constant $\frac{a + b + c}{3}$ plus a vector with sum $0$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]], with $3 \neq 0$ in $\mathbb{C}$).
+> Let $A$ be the space of vectors that are constant on each short edge and $B$ the space of vectors that are constant on each long edge; both have dimension $3$, and $A = L \oplus U_s$, $B = L \oplus U_\ell$, since a vector $(a, b, c)$ is the constant $\frac{a + b + c}{3}$ plus a vector with sum $0$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]], with $3 \neq 0$ in $\mathbb{C}$).
 >
 > *$A + B$ has dimension $5$.* A vector in $A \cap B$ is constant along every edge, hence along the whole hexagon, so $A \cap B = L$ and $\dim(A + B) = 3 + 3 - 1 = 5$ ([[§6 Dimension#^ladr-2-43|Axler 2.43]]). The subspaces $L$, $U_s$, $U_\ell$ span $A + B$, and their dimensions add up to $1 + 2 + 2 = 5$. A basis of $L$, one of $U_s$ and one of $U_\ell$ together form a spanning list of length $5$ of a $5$-dimensional space, hence a basis; so the sum $L + U_s + U_\ell$ is direct.
 >

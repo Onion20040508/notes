@@ -139,7 +139,7 @@ A one-form is a section of $T^{\ast}M \to M$, so it is smooth. Without smoothnes
 ^ex-53-1
 
 > [!proof]+ Working out the example
-> *(Not from lecture; filled in.)* *A rough section.* For every $p$, $dx|_p$ is a covector at $p$ (Definition [[§32 The Cotangent Space#^def-32-5|§32.5]]), and so is its multiple $|p|\, dx|_p$, since $T_p^{\ast}\mathbb{R}$ is a vector space (Definition [[§32 The Cotangent Space#^def-32-4|§32.4]]). So $\pi(\theta(p)) = \pi(p, \theta_p) = p$ for every $p$, that is, $\pi \circ \theta = \mathrm{id}_{\mathbb{R}}$.
+> *A rough section.* For every $p$, $dx|_p$ is a covector at $p$ (Definition [[§32 The Cotangent Space#^def-32-5|§32.5]]), and so is its multiple $|p|\, dx|_p$, since $T_p^{\ast}\mathbb{R}$ is a vector space (Definition [[§32 The Cotangent Space#^def-32-4|§32.4]]). So $\pi(\theta(p)) = \pi(p, \theta_p) = p$ for every $p$, that is, $\pi \circ \theta = \mathrm{id}_{\mathbb{R}}$.
 >
 > *Not smooth.* By Proposition [[§53 One-Forms#^prop-53-1|§53.1]](1), $\theta = \theta_1\, dx$ on $\mathbb{R}$ with the coefficient function
 >

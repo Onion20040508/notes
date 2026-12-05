@@ -95,7 +95,7 @@ So a character is determined by one value per conjugacy class, which is much les
 ^lem-67-3
 
 > [!proof]+ Proof
-> *(Not from class; filled in.)* Let $v_1, \ldots, v_n$ be a basis of $V$. Since $\beta$ is linear and bijective, $\beta(v_1), \ldots, \beta(v_n)$ is a basis of $V'$, so $\dim V' = n$. Let $g \in G$ and let $M$ be the matrix of $\rho_V(g)$ in the basis $v_1, \ldots, v_n$: $gv_j = \sum_i M_{ij}v_i$. Then
+> Let $v_1, \ldots, v_n$ be a basis of $V$. Since $\beta$ is linear and bijective, $\beta(v_1), \ldots, \beta(v_n)$ is a basis of $V'$, so $\dim V' = n$. Let $g \in G$ and let $M$ be the matrix of $\rho_V(g)$ in the basis $v_1, \ldots, v_n$: $gv_j = \sum_i M_{ij}v_i$. Then
 >
 > $$
 > g\,\beta(v_j) = \beta(gv_j) = \sum_i M_{ij}\,\beta(v_i),

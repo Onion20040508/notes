@@ -272,7 +272,7 @@ tags: [group-theory, math493]
 ^cor-48-8
 
 > [!proof]+ Proof
-> *(Not from class; filled in.)* If $G$ is solvable, then $N$ is solvable as a subgroup of $G$ (Subgroups of Solvable Groups Are Solvable, Proposition [[§48 Solvable Groups#^prop-48-3|§48.3]]), and $G/N$ is solvable as the image of $G$ under the surjective projection $G \to G/N$ (Quotients of Solvable Groups Are Solvable, Proposition [[§48 Solvable Groups#^prop-48-4|§48.4]]). Conversely, if $N$ and $G/N$ are solvable, then $G$ is solvable by Theorem [[§48 Solvable Groups#^thm-48-7|§48.7]].
+> If $G$ is solvable, then $N$ is solvable as a subgroup of $G$ (Subgroups of Solvable Groups Are Solvable, Proposition [[§48 Solvable Groups#^prop-48-3|§48.3]]), and $G/N$ is solvable as the image of $G$ under the surjective projection $G \to G/N$ (Quotients of Solvable Groups Are Solvable, Proposition [[§48 Solvable Groups#^prop-48-4|§48.4]]). Conversely, if $N$ and $G/N$ are solvable, then $G$ is solvable by Theorem [[§48 Solvable Groups#^thm-48-7|§48.7]].
 
 ^pf-48-8
 
@@ -301,7 +301,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* The center is a nontrivial abelian normal subgroup, and $G/Z(G)$ is a smaller $p$-group.
 >
-> *(Not from class; filled in.)* Induction on $k$. If $k = 0$, then $G = \{e\}$ is abelian, hence solvable (Proposition [[§48 Solvable Groups#^prop-48-1|§48.1]]). Let $k \geq 1$, and assume that every group of order $p^j$ with $j < k$ is solvable. The center $Z(G)$ (Definition [[§35 The Center#^def-35-2|§35.2]]) is a subgroup (Proposition [[§35 The Center#^prop-35-2|§35.2]]). It is normal, since $gzg^{-1} = zgg^{-1} = z$ for $z \in Z(G)$ and $g \in G$, and it is abelian, since its elements commute with every element of $G$. By Groups of Prime-Power Order Have Nontrivial Center (Theorem [[§35 The Center#^thm-35-3|§35.3]]), $Z(G) \neq \{e\}$. By Lagrange's theorem (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]), $|Z(G)|$ divides $p^k$, so $|Z(G)| = p^i$ with $1 \leq i \leq k$, and
+> Induction on $k$. If $k = 0$, then $G = \{e\}$ is abelian, hence solvable (Proposition [[§48 Solvable Groups#^prop-48-1|§48.1]]). Let $k \geq 1$, and assume that every group of order $p^j$ with $j < k$ is solvable. The center $Z(G)$ (Definition [[§35 The Center#^def-35-2|§35.2]]) is a subgroup (Proposition [[§35 The Center#^prop-35-2|§35.2]]). It is normal, since $gzg^{-1} = zgg^{-1} = z$ for $z \in Z(G)$ and $g \in G$, and it is abelian, since its elements commute with every element of $G$. By Groups of Prime-Power Order Have Nontrivial Center (Theorem [[§35 The Center#^thm-35-3|§35.3]]), $Z(G) \neq \{e\}$. By Lagrange's theorem (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]), $|Z(G)|$ divides $p^k$, so $|Z(G)| = p^i$ with $1 \leq i \leq k$, and
 >
 > $$
 > |G/Z(G)| = \frac{|G|}{|Z(G)|} = p^{k-i}, \qquad k - i < k.

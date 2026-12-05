@@ -440,7 +440,7 @@ Each $\lambda_{(p, \xi)}$ is linear in $X$, so $\lambda$ is a rough section of $
 ^lem-81-8
 
 > [!proof]+ Proof
-> *(The submitted solution.)* In the standard coordinates on $T^{\ast}U$ and the coordinates $(x^i)$ on $U$, the projection is $(\bar x^1, \ldots, \bar x^m, \xi_1, \ldots, \xi_m) \mapsto (\bar x^1, \ldots, \bar x^m)$ (Corollary [[§52 The Cotangent Bundle#^cor-52-3|§52.3]](1)), whose Jacobian is the $m \times 2m$ matrix $\begin{pmatrix} I_m & 0 \end{pmatrix}$. Reading off its columns (Theorem [[§30 The Differential in Coordinates#^thm-30-2|§30.2]]) gives the two formulas. The kernel of a matrix $\begin{pmatrix} I_m & 0 \end{pmatrix}$ consists of the vectors whose first $m$ components vanish.
+> In the standard coordinates on $T^{\ast}U$ and the coordinates $(x^i)$ on $U$, the projection is $(\bar x^1, \ldots, \bar x^m, \xi_1, \ldots, \xi_m) \mapsto (\bar x^1, \ldots, \bar x^m)$ (Corollary [[§52 The Cotangent Bundle#^cor-52-3|§52.3]](1)), whose Jacobian is the $m \times 2m$ matrix $\begin{pmatrix} I_m & 0 \end{pmatrix}$. Reading off its columns (Theorem [[§30 The Differential in Coordinates#^thm-30-2|§30.2]]) gives the two formulas. The kernel of a matrix $\begin{pmatrix} I_m & 0 \end{pmatrix}$ consists of the vectors whose first $m$ components vanish.
 
 ^pf-81-8
 

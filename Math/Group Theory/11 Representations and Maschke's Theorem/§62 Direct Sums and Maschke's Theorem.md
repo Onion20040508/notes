@@ -235,7 +235,7 @@ Maschke's theorem is proved by building a projection onto $U$ that commutes with
 ^lem-62-7
 
 > [!proof]+ Proof
-> *(Not from class; filled in.)* *Idempotent:* $(\mathrm{id}_V - \pi)^2 = \mathrm{id}_V - 2\pi + \pi^2 = \mathrm{id}_V - 2\pi + \pi = \mathrm{id}_V - \pi$.
+> *Idempotent:* $(\mathrm{id}_V - \pi)^2 = \mathrm{id}_V - 2\pi + \pi^2 = \mathrm{id}_V - 2\pi + \pi = \mathrm{id}_V - \pi$.
 >
 > *Image.* For $v \in V$, $\pi\big((\mathrm{id}_V - \pi)(v)\big) = \pi(v) - \pi^2(v) = 0$, so $\operatorname{Im}(\mathrm{id}_V - \pi) \subseteq \operatorname{Ker}(\pi)$. Conversely, if $v \in \operatorname{Ker}(\pi)$, then $v = v - \pi(v) = (\mathrm{id}_V - \pi)(v) \in \operatorname{Im}(\mathrm{id}_V - \pi)$.
 >

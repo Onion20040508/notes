@@ -262,7 +262,7 @@ For $\varepsilon = dx^i$ this is $dx^i \wedge dx^i = 0$, as in Lemma [[§74 The 
 > - The mirror image, with the one-form first: [[§78 Properties of the Wedge Product#^lem-78-1|Lem. §78.1]]; the determinant formula both lemmas lead to: [[§78 Properties of the Wedge Product#^lem-78-2|Lem. §78.2]].
 
 > [!proof]+ Proof
-> *(The submitted solution.)* *(1)* A permutation $\sigma$ of $\{1, \ldots, k+1\}$ is a $(k, 1)$-shuffle (Definition [[§76 Shuffles#^def-76-1|§76.1]]) if and only if $\sigma(1) < \cdots < \sigma(k)$; the condition on the second block, which has a single entry, is vacuous. Hence $\sigma$ is determined by $j = \sigma(k+1) \in \{1, \ldots, k+1\}$: the values $\sigma(1), \ldots, \sigma(k)$ are the elements of $\{1, \ldots, k+1\} \setminus \{j\}$ in increasing order. Conversely, each $j$ gives such a shuffle $\sigma_j$, and distinct $j$ give distinct $\sigma_j$.
+> *(1)* A permutation $\sigma$ of $\{1, \ldots, k+1\}$ is a $(k, 1)$-shuffle (Definition [[§76 Shuffles#^def-76-1|§76.1]]) if and only if $\sigma(1) < \cdots < \sigma(k)$; the condition on the second block, which has a single entry, is vacuous. Hence $\sigma$ is determined by $j = \sigma(k+1) \in \{1, \ldots, k+1\}$: the values $\sigma(1), \ldots, \sigma(k)$ are the elements of $\{1, \ldots, k+1\} \setminus \{j\}$ in increasing order. Conversely, each $j$ gives such a shuffle $\sigma_j$, and distinct $j$ give distinct $\sigma_j$.
 >
 > *(2)* In the list $\sigma_j(1), \ldots, \sigma_j(k+1)$ the entries other than $j$ appear in increasing order, and $j$ comes last. So the inversions of $\sigma_j$ are exactly the pairs formed by $j$ and an entry larger than $j$; there are $k + 1 - j$ of them, namely $j + 1, \ldots, k + 1$. Hence $\operatorname{sgn}(\sigma_j) = (-1)^{k+1-j}$.
 >

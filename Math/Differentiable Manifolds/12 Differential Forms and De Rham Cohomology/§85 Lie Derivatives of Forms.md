@@ -55,7 +55,7 @@ Since $(c^i)'(t_0) = \lim_{h \to 0} \big(c^i(t_0 + h) - c^i(t_0)\big)/h$, the ve
 ^lem-85-1
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in.)* *A computation for linear maps.* Let $(w_1, \ldots, w_N)$ be a basis of $W$ and $(z_1, \ldots, z_K)$ a basis of $Z$, and let $L : W \to Z$ be linear, with $L(w_i) = \sum_{j=1}^K L^j_i\, z_j$. Let $c(t) = \sum_i c^i(t)\, w_i$ with every $c^i$ differentiable at $t_0$. By linearity of $L$,
+> *A computation for linear maps.* Let $(w_1, \ldots, w_N)$ be a basis of $W$ and $(z_1, \ldots, z_K)$ a basis of $Z$, and let $L : W \to Z$ be linear, with $L(w_i) = \sum_{j=1}^K L^j_i\, z_j$. Let $c(t) = \sum_i c^i(t)\, w_i$ with every $c^i$ differentiable at $t_0$. By linearity of $L$,
 >
 > $$
 > L\big(c(t)\big) = \sum_{i=1}^N c^i(t)\, L(w_i) = \sum_{j=1}^K \Big( \sum_{i=1}^N L^j_i\, c^i(t) \Big)\, z_j .
@@ -164,7 +164,7 @@ The definition makes sense for every $p$, because $(t, p) \in \mathcal{D}$ for $
 ^ex-85-1
 
 > [!proof]+ Computation
-> *(Lecture 34; the locality is filled in as in Case 2 of Theorem [[§72 Lie Derivatives#^thm-72-6|§72.6]].)* The flow is translation in the $x^1$-coordinate, $\varphi_t(x^1, \ldots, x^m) = (x^1 + t, x^2, \ldots, x^m)$, for $x$ near a given point and $|t|$ small (Example [[§72 Lie Derivatives#^ex-72-1|§72.1]]). So the Jacobian of $\varphi_t$ in these coordinates is the identity matrix, and $\varphi_t^{\ast}(dx^A) = dx^A$: indeed $\varphi_t^{\ast}(dx^a) = d(x^a \circ \varphi_t) = d(x^a + t\,\delta^a_1) = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)), and pullback preserves wedge products. Hence
+> *(The locality is filled in as in Case 2 of Theorem [[§72 Lie Derivatives#^thm-72-6|§72.6]].)* The flow is translation in the $x^1$-coordinate, $\varphi_t(x^1, \ldots, x^m) = (x^1 + t, x^2, \ldots, x^m)$, for $x$ near a given point and $|t|$ small (Example [[§72 Lie Derivatives#^ex-72-1|§72.1]]). So the Jacobian of $\varphi_t$ in these coordinates is the identity matrix, and $\varphi_t^{\ast}(dx^A) = dx^A$: indeed $\varphi_t^{\ast}(dx^a) = d(x^a \circ \varphi_t) = d(x^a + t\,\delta^a_1) = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)), and pullback preserves wedge products. Hence
 >
 > $$
 > \varphi_t^{\ast}\alpha = (f_A \circ \varphi_t)\, dx^A = (\varphi_t^{\ast} f_A)\, dx^A ,
@@ -410,7 +410,7 @@ So the divergence is the rate at which the flow changes volume: by Corollary [[�
 ^cor-85-7
 
 > [!proof]+ Proof
-> *(Lecture 34; the Jacobian is filled in.)* By Proposition [[§85 Lie Derivatives of Forms#^prop-85-6|§85.6]], $\mathcal{L}_\mathbf{X}\,\mathrm{dvol} = 0 \cdot \mathrm{dvol} = 0$, so $\varphi_t^{\ast}\,\mathrm{dvol} = \mathrm{dvol}$ wherever defined, by Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]]. *The Jacobian.* Write $\varphi_t = (\varphi_t^1, \ldots, \varphi_t^m)$ on $M_t$. Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](4), with the identity charts, $F = \varphi_t$, $\omega = \mathrm{dvol}$ and $k = m$ (so $A = B = \{1, \ldots, m\}$ is the only index set), gives
+> *(The Jacobian is filled in.)* By Proposition [[§85 Lie Derivatives of Forms#^prop-85-6|§85.6]], $\mathcal{L}_\mathbf{X}\,\mathrm{dvol} = 0 \cdot \mathrm{dvol} = 0$, so $\varphi_t^{\ast}\,\mathrm{dvol} = \mathrm{dvol}$ wherever defined, by Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]]. *The Jacobian.* Write $\varphi_t = (\varphi_t^1, \ldots, \varphi_t^m)$ on $M_t$. Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](4), with the identity charts, $F = \varphi_t$, $\omega = \mathrm{dvol}$ and $k = m$ (so $A = B = \{1, \ldots, m\}$ is the only index set), gives
 >
 > $$
 > \varphi_t^{\ast}\,\mathrm{dvol} = \det\Big( \frac{\partial \varphi_t^i}{\partial x^j} \Big)_{i, j = 1, \ldots, m}\; \mathrm{dvol} \qquad \text{on } M_t .

@@ -63,7 +63,7 @@ Axler writes $V'$ for the dual space and calls its elements linear functionals; 
 > [!proof]+ Proof
 > *Idea:* A linear map is determined by its values on the basis vectors $e_i$, and $e_j^\ast(e_i)$ is $1$ or $0$.
 >
-> *(Not from class; filled in.)* **(1)** Let $v = \sum_i c_ie_i$ and $v' = \sum_i c_i'e_i$, and let $a, a' \in k$. Then $av + a'v' = \sum_i (ac_i + a'c_i')e_i$, so
+> **(1)** Let $v = \sum_i c_ie_i$ and $v' = \sum_i c_i'e_i$, and let $a, a' \in k$. Then $av + a'v' = \sum_i (ac_i + a'c_i')e_i$, so
 >
 > $$
 > e_j^\ast(av + a'v') = ac_j + a'c_j' = a\,e_j^\ast(v) + a'\,e_j^\ast(v').

@@ -77,7 +77,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* in $\bar G = G/(N_1 \cap N_2)$ the images of $N_1$ and $N_2$ are normal, meet trivially and generate.
 >
-> *(Not from class.)* Let $M = N_1 \cap N_2$, normal in $G$ as an intersection of normal subgroups, and $\pi: G \to \bar G = G/M$ the projection. Since $M \subseteq N_i$, $\bar N_i = \pi(N_i) = N_i/M$, and it is normal in $\bar G$ because $\pi$ is surjective (Preimages and Images of Normal Subgroups, Proposition [[§39 Sources of Normal Subgroups#^prop-39-4|§39.4]](3)).
+> Let $M = N_1 \cap N_2$, normal in $G$ as an intersection of normal subgroups, and $\pi: G \to \bar G = G/M$ the projection. Since $M \subseteq N_i$, $\bar N_i = \pi(N_i) = N_i/M$, and it is normal in $\bar G$ because $\pi$ is surjective (Preimages and Images of Normal Subgroups, Proposition [[§39 Sources of Normal Subgroups#^prop-39-4|§39.4]](3)).
 >
 > *Trivial intersection.* If $xM \in \bar N_1 \cap \bar N_2$, then $xM = n_1M = n_2M$ with $n_i \in N_i$, so $x \in n_1M \subseteq N_1$ and $x \in n_2M \subseteq N_2$; hence $x \in M$ and $xM = M$. So $\bar N_1 \cap \bar N_2 = \{M\}$, which is $M/M$.
 >

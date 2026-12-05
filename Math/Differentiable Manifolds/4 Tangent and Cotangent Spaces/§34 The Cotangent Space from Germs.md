@@ -295,7 +295,7 @@ Directions: points and vectors move *forward* along $F$, from $M$ to $N$; functi
 ^prop-34-6
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in.)* *(1)* Fix $j$. By Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]], applied at the point $F(p)$ of $N$ in the chart $(V, \psi)$, the covectors $dy^k|_{F(p)}$ are the dual basis of the coordinate basis of $T_{F(p)}N$: $dy^j|_{F(p)}\big(\partial/\partial y^k|_{F(p)}\big) = \delta^j_k$. For each $i$, by Definition [[§34 The Cotangent Space from Germs#^def-34-3|§34.3]], then the formula of Theorem [[§30 The Differential in Coordinates#^thm-30-2|§30.2]], then the linearity of the covector $dy^j|_{F(p)}$ and this duality,
+> *(1)* Fix $j$. By Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]], applied at the point $F(p)$ of $N$ in the chart $(V, \psi)$, the covectors $dy^k|_{F(p)}$ are the dual basis of the coordinate basis of $T_{F(p)}N$: $dy^j|_{F(p)}\big(\partial/\partial y^k|_{F(p)}\big) = \delta^j_k$. For each $i$, by Definition [[§34 The Cotangent Space from Germs#^def-34-3|§34.3]], then the formula of Theorem [[§30 The Differential in Coordinates#^thm-30-2|§30.2]], then the linearity of the covector $dy^j|_{F(p)}$ and this duality,
 >
 > $$
 > \big(F_p^{\ast}\,dy^j|_{F(p)}\big)\Big(\frac{\partial}{\partial x^i}\Big|_p\Big) = dy^j|_{F(p)}\Big(F_{\ast p}\,\frac{\partial}{\partial x^i}\Big|_p\Big) = dy^j|_{F(p)}\Big(\sum_{k=1}^n \frac{\partial F^k}{\partial x^i}(p)\, \frac{\partial}{\partial y^k}\Big|_{F(p)}\Big) = \sum_{k=1}^n \frac{\partial F^k}{\partial x^i}(p)\, \delta^j_k = \frac{\partial F^j}{\partial x^i}(p) .

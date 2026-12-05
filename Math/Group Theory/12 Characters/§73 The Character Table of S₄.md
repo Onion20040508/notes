@@ -102,7 +102,7 @@ The lecture reads off multiplicities “as in an orthogonal basis”: to write a
 ^cor-73-3
 
 > [!proof]+ Proof
-> *(Not from class.)* By Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], $V$ and $W$ are isomorphic to direct sums of simple representations. Choose simple representations $S_1, \ldots, S_r$, pairwise non-isomorphic, such that every simple summand of $V$ and every simple summand of $W$ is isomorphic to exactly one $S_i$. Replacing each summand by the $S_i$ isomorphic to it, coordinate by coordinate as in the proof of Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], gives $V \cong \bigoplus_i S_i^{\oplus a_i}$ and $W \cong \bigoplus_i S_i^{\oplus b_i}$ with integers $a_i, b_i \geq 0$. By Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](2),
+> By Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], $V$ and $W$ are isomorphic to direct sums of simple representations. Choose simple representations $S_1, \ldots, S_r$, pairwise non-isomorphic, such that every simple summand of $V$ and every simple summand of $W$ is isomorphic to exactly one $S_i$. Replacing each summand by the $S_i$ isomorphic to it, coordinate by coordinate as in the proof of Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], gives $V \cong \bigoplus_i S_i^{\oplus a_i}$ and $W \cong \bigoplus_i S_i^{\oplus b_i}$ with integers $a_i, b_i \geq 0$. By Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](2),
 >
 > $$
 > a_i = \frac{\langle \chi_V, \chi_{S_i} \rangle}{\langle \chi_{S_i}, \chi_{S_i} \rangle} = \frac{\langle \chi_W, \chi_{S_i} \rangle}{\langle \chi_{S_i}, \chi_{S_i} \rangle} = b_i.
@@ -470,7 +470,7 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 ^lem-73-13
 
 > [!proof]+ Proof
-> *(Not from class.)* **(1)** Both sides are the trace of the linear map $\rho_V(\varphi(g))$. **(2)** If $\varphi(g) = e$, then $g$ acts by $\rho_V(e) = \mathrm{id}_V$. **(3)** A subspace $U \subseteq V$ is a subrepresentation of $\varphi^\ast V$ if and only if $\rho_V(\varphi(g))U \subseteq U$ for all $g \in G$. When $\varphi$ is surjective, the elements $\varphi(g)$ are all the elements of $H$, so this says $\rho_V(h)U \subseteq U$ for all $h \in H$.
+> **(1)** Both sides are the trace of the linear map $\rho_V(\varphi(g))$. **(2)** If $\varphi(g) = e$, then $g$ acts by $\rho_V(e) = \mathrm{id}_V$. **(3)** A subspace $U \subseteq V$ is a subrepresentation of $\varphi^\ast V$ if and only if $\rho_V(\varphi(g))U \subseteq U$ for all $g \in G$. When $\varphi$ is surjective, the elements $\varphi(g)$ are all the elements of $H$, so this says $\rho_V(h)U \subseteq U$ for all $h \in H$.
 
 ^pf-73-13
 
