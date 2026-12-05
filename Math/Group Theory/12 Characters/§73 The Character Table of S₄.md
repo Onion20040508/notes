@@ -50,7 +50,7 @@ Throughout this section $k$ is a field containing $\mathbb{Q}$, all representati
 ^lem-73-1
 
 > [!proof]+ Proof
-> *(Lecture 11/23: “in the symmetric group, $g$ is always conjugate to $g^{-1}$, because it has the same cycle type”; details filled in.)* **(1)** Write $\sigma = c_1c_2 \cdots c_m$ as a product of disjoint cycles (Theorem [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]]). The inverse of an $r$-cycle $(a_1\,a_2\,\ldots\,a_r)$ is $(a_r\,\ldots\,a_2\,a_1)$, an $r$-cycle that moves the same entries. Disjoint cycles commute (Lemma [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]]), so $\sigma^{-1} = c_1^{-1}c_2^{-1} \cdots c_m^{-1}$, a product of disjoint cycles of the same lengths as those of $\sigma$. So $\sigma^{-1}$ and $\sigma$ have the same cycle type, and they are conjugate (Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]).
+> *(In the lecture: “in the symmetric group, $g$ is always conjugate to $g^{-1}$, because it has the same cycle type”; details filled in.)* **(1)** Write $\sigma = c_1c_2 \cdots c_m$ as a product of disjoint cycles (Theorem [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]]). The inverse of an $r$-cycle $(a_1\,a_2\,\ldots\,a_r)$ is $(a_r\,\ldots\,a_2\,a_1)$, an $r$-cycle that moves the same entries. Disjoint cycles commute (Lemma [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]]), so $\sigma^{-1} = c_1^{-1}c_2^{-1} \cdots c_m^{-1}$, a product of disjoint cycles of the same lengths as those of $\sigma$. So $\sigma^{-1}$ and $\sigma$ have the same cycle type, and they are conjugate (Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]).
 >
 > **(2)** Characters are constant on conjugacy classes (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)).
 >
@@ -78,7 +78,7 @@ The lecture reads off multiplicities “as in an orthogonal basis”: to write a
 > [!proof]+ Proof
 > *Idea:* the characters of the $S_i$ are orthogonal, so pairing with $\chi_{S_i}$ picks out the term with $a_i$.
 >
-> *(Lecture 11/23, for $S_4$; written out for a finite group.)* **(1)** Isomorphic representations have the same character (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]), and the character of an external direct sum is the sum of the characters (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-2|§70.2]]).
+> *(For $S_4$; written out for a finite group.)* **(1)** Isomorphic representations have the same character (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]), and the character of an external direct sum is the sum of the characters (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-2|§70.2]]).
 >
 > **(2)** The pairing is linear in the first entry (Proposition [[§71 The Character Table#^prop-71-3|§71.3]](1)). By WS 18.3 (Proposition [[§71 The Character Table#^prop-71-5|§71.5]](1)), $\langle \chi_{S_j}, \chi_{S_i} \rangle = 0$ for $j \neq i$ and $\langle \chi_{S_i}, \chi_{S_i} \rangle = \dim\operatorname{Hom}_G(S_i, S_i)$. So by (1)
 >
@@ -153,7 +153,7 @@ The lecture reads off multiplicities “as in an orthogonal basis”: to write a
 ^prop-73-4
 
 > [!proof]+ Proof
-> *(Lecture 11/23.)* **(1)** Permuting the coordinates of a vector does not change the sum of its coordinates, and it fixes $(1, 1, 1, 1)$. So both subspaces are mapped into themselves by every $\sigma$, and every $\sigma$ acts on $U_1$ as the identity.
+> **(1)** Permuting the coordinates of a vector does not change the sum of its coordinates, and it fixes $(1, 1, 1, 1)$. So both subspaces are mapped into themselves by every $\sigma$, and every $\sigma$ acts on $U_1$ as the identity.
 >
 > **(2)** Let $x \in k^4$ and $s = x_1 + x_2 + x_3 + x_4$. Then $x = \frac{s}{4}(1, 1, 1, 1) + \big(x - \frac{s}{4}(1, 1, 1, 1)\big)$, and the second vector has coordinate sum $s - 4 \cdot \frac{s}{4} = 0$. So $k^4 = U_1 + V_2$. If $c\,(1, 1, 1, 1) \in V_2$, then $4c = 0$, so $c = 0$; hence $U_1 \cap V_2 = \{0\}$. Both steps use $4 \neq 0$ in $k$. The lecture remarks that the two subspaces are not complementary in characteristic $2$: there $(1, 1, 1, 1) \in V_2$.
 >
@@ -179,7 +179,7 @@ The lecture reads off multiplicities “as in an orthogonal basis”: to write a
 ^prop-73-5
 
 > [!proof]+ Proof
-> *(Board 11/23; the two sums for $\chi_0$ and $\chi_1$ are filled in.)* By Lemma [[§73 The Character Table of S₄#^lem-73-1|§73.1]](3),
+> *(The two sums for $\chi_0$ and $\chi_1$ are filled in.)* By Lemma [[§73 The Character Table of S₄#^lem-73-1|§73.1]](3),
 >
 > $$
 > \langle \chi_2, \chi_2 \rangle = \tfrac{1}{24}\big(3^2 + 6 \cdot 1^2 + 8 \cdot 0^2 + 3 \cdot (-1)^2 + 6 \cdot (-1)^2\big) = \tfrac{1}{24}(9 + 6 + 3 + 6) = 1.
@@ -211,7 +211,7 @@ To find more rows, the lecture multiplies characters.
 ^lem-73-6
 
 > [!proof]+ Proof
-> *(Lecture 11/23.)* By The Character of $\operatorname{Hom}(V, W)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]), $\chi_{\operatorname{Hom}(V, W)}(\sigma) = \chi_W(\sigma)\,\chi_V(\sigma^{-1})$, and $\chi_V(\sigma^{-1}) = \chi_V(\sigma)$ by Lemma [[§73 The Character Table of S₄#^lem-73-1|§73.1]](2).
+> By The Character of $\operatorname{Hom}(V, W)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]), $\chi_{\operatorname{Hom}(V, W)}(\sigma) = \chi_W(\sigma)\,\chi_V(\sigma^{-1})$, and $\chi_V(\sigma^{-1}) = \chi_V(\sigma)$ by Lemma [[§73 The Character Table of S₄#^lem-73-1|§73.1]](2).
 
 ^pf-73-6
 
@@ -259,7 +259,7 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 ^prop-73-8
 
 > [!proof]+ Proof
-> *(Lecture 11/23; the three sums in (3) are left as a check in the lecture.)* **(1)** The character of $V_3$ is the product $\chi_1\chi_2$ (Lemma [[§73 The Character Table of S₄#^lem-73-7|§73.7]](2)): multiply the rows $(1, -1, 1, 1, -1)$ and $(3, 1, 0, -1, -1)$ entry by entry.
+> *(The three sums in (3) are left as a check in the lecture.)* **(1)** The character of $V_3$ is the product $\chi_1\chi_2$ (Lemma [[§73 The Character Table of S₄#^lem-73-7|§73.7]](2)): multiply the rows $(1, -1, 1, 1, -1)$ and $(3, 1, 0, -1, -1)$ entry by entry.
 >
 > **(2)** $V_2$ is simple (Proposition [[§73 The Character Table of S₄#^prop-73-5|§73.5]]), so $V_3$ is simple by Lemma [[§73 The Character Table of S₄#^lem-73-7|§73.7]](3). The entries of $\chi_3$ differ from those of $\chi_2$ only by signs, so the squares are the same and $\langle \chi_3, \chi_3 \rangle = \langle \chi_2, \chi_2 \rangle = 1$; this is the lecture's argument for simplicity, through Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]].
 >
@@ -325,7 +325,7 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 > [!proof]+ Proof
 > *Idea:* the pairing gives the multiplicities of the four known simple representations in $W$; they account for $7$ of the $9$ dimensions, and the rest is a new simple representation.
 >
-> *(Lecture 11/23; the bookkeeping with direct sums is filled in.)* **(1)** $\chi_W = \chi_2\chi_2$ by Lemma [[§73 The Character Table of S₄#^lem-73-6|§73.6]], and
+> *(The bookkeeping with direct sums is filled in.)* **(1)** $\chi_W = \chi_2\chi_2$ by Lemma [[§73 The Character Table of S₄#^lem-73-6|§73.6]], and
 >
 > $$
 > \langle \chi_W, \chi_W \rangle = \tfrac{1}{24}\big(81 + 6 \cdot 1^2 + 0 + 3 \cdot 1^2 + 6 \cdot 1^2\big) = \tfrac{96}{24} = 4.
@@ -387,7 +387,7 @@ The value $\langle \chi_W, \chi_W \rangle = 4$ fits Proposition [[§73 The Chara
 > [!proof]+ Proof
 > *Idea:* five orthogonal rows in the five-dimensional space of class functions leave no room for a sixth.
 >
-> *(Lecture 11/23: “five orthogonal vectors in a five-dimensional space”; written out.)* The five representations are simple, with $\langle \chi_i, \chi_i \rangle = \dim\operatorname{Hom}_{S_4}(S, S) = 1$: Example [[§73 The Character Table of S₄#^ex-73-2|§73.2]], Propositions [[§73 The Character Table of S₄#^prop-73-5|§73.5]], [[§73 The Character Table of S₄#^prop-73-8|§73.8]] and [[§73 The Character Table of S₄#^prop-73-9|§73.9]]. Their characters are five different rows, so no two of them are isomorphic (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]). $S_4$ has $c = 5$ conjugacy classes (Example [[§73 The Character Table of S₄#^ex-73-1|§73.1]]), so by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-7|§71.7]]) there are at most five pairwise non-isomorphic simple representations over $k$. Hence a simple representation $S$ is isomorphic to one of the five; and to only one, because being isomorphic is an equivalence relation (Lemma [[§61 Representations and Subrepresentations#^lem-61-5|§61.5]](3)).
+> *(In the lecture: “five orthogonal vectors in a five-dimensional space”; written out.)* The five representations are simple, with $\langle \chi_i, \chi_i \rangle = \dim\operatorname{Hom}_{S_4}(S, S) = 1$: Example [[§73 The Character Table of S₄#^ex-73-2|§73.2]], Propositions [[§73 The Character Table of S₄#^prop-73-5|§73.5]], [[§73 The Character Table of S₄#^prop-73-8|§73.8]] and [[§73 The Character Table of S₄#^prop-73-9|§73.9]]. Their characters are five different rows, so no two of them are isomorphic (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]). $S_4$ has $c = 5$ conjugacy classes (Example [[§73 The Character Table of S₄#^ex-73-1|§73.1]]), so by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-7|§71.7]]) there are at most five pairwise non-isomorphic simple representations over $k$. Hence a simple representation $S$ is isomorphic to one of the five; and to only one, because being isomorphic is an equivalence relation (Lemma [[§61 Representations and Subrepresentations#^lem-61-5|§61.5]](3)).
 
 ^pf-73-10
 
@@ -409,7 +409,7 @@ The lecture points out that the table, and the classification with it, is the sa
 ^cor-73-11
 
 > [!proof]+ Proof
-> *(Lecture 11/23, as a comment on the table; written out.)* By Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], $V$ is isomorphic to a direct sum of simple representations, and by Theorem [[§73 The Character Table of S₄#^thm-73-10|§73.10]] each of them is isomorphic to one of the five; replace it by that one, as in the proof of Proposition [[§73 The Character Table of S₄#^prop-73-9|§73.9]](3). The multiplicities are $a_i = \langle \chi_V, \chi_i \rangle$ by Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](2), since $\langle \chi_i, \chi_i \rangle = 1$. An isomorphism from the direct sum to $V$ carries the bases of the summands, taken one after the other, to a basis of $V$ in which $V$ is an internal direct sum of subrepresentations isomorphic to the summands (Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-1|§70.1]]); in such a basis the matrices are block diagonal (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]).
+> *(Stated as a comment on the table; written out.)* By Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], $V$ is isomorphic to a direct sum of simple representations, and by Theorem [[§73 The Character Table of S₄#^thm-73-10|§73.10]] each of them is isomorphic to one of the five; replace it by that one, as in the proof of Proposition [[§73 The Character Table of S₄#^prop-73-9|§73.9]](3). The multiplicities are $a_i = \langle \chi_V, \chi_i \rangle$ by Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](2), since $\langle \chi_i, \chi_i \rangle = 1$. An isomorphism from the direct sum to $V$ carries the bases of the summands, taken one after the other, to a basis of $V$ in which $V$ is an internal direct sum of subrepresentations isomorphic to the summands (Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-1|§70.1]]); in such a basis the matrices are block diagonal (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]).
 
 ^pf-73-11
 
@@ -431,7 +431,7 @@ The representation $V_4$ was found as a leftover inside $\operatorname{Hom}(V_2,
 ^lem-73-12
 
 > [!proof]+ Proof
-> *(Board 11/23, for $g = (1\,2)(3\,4)$ and $V_4$: “$\rho(g)^2 = \mathrm{id}$, so $\rho(g)$ is diagonalizable with eigenvalues $\pm 1$; the trace is $2$, so the eigenvalues are $(1, 1)$”. Details filled in.)* Let $T = \rho_V(g)$, so $T^2 = \rho_V(g^2) = \mathrm{id}_V$.
+> *(On the board, for $g = (1\,2)(3\,4)$ and $V_4$: “$\rho(g)^2 = \mathrm{id}$, so $\rho(g)$ is diagonalizable with eigenvalues $\pm 1$; the trace is $2$, so the eigenvalues are $(1, 1)$”. Details filled in.)* Let $T = \rho_V(g)$, so $T^2 = \rho_V(g^2) = \mathrm{id}_V$.
 >
 > **(1)** Every $v \in V$ is $v = \frac12(v + Tv) + \frac12(v - Tv)$, and $T(v \pm Tv) = Tv \pm T^2v = \pm(v \pm Tv)$; so the first term lies in $V_+$ and the second in $V_-$. If $v \in V_+ \cap V_-$, then $v = Tv = -v$, so $2v = 0$ and $v = 0$. A basis of $V_+$ followed by a basis of $V_-$ is a basis of $V$ (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]]) consisting of eigenvectors of $T$.
 >

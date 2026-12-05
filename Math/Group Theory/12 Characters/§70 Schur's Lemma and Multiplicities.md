@@ -140,7 +140,7 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 ^cor-70-3
 
 > [!proof]+ Proof
-> *(Lecture 11/16, used in the proof of Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]]; the proof is not from class.)* *Idea:* decompose $V$ into simple subrepresentations and collect the summands that are isomorphic to each other.
+> *(The lecture used it in the proof of Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]]; the proof is not from class.)* *Idea:* decompose $V$ into simple subrepresentations and collect the summands that are isomorphic to each other.
 >
 > *(Not from class; filled in.)* By Corollary [[§65 Simple Representations#^cor-65-3|§65.3]], $V = V_1 \oplus \cdots \oplus V_n$ (internal direct sum, Definition [[§65 Simple Representations#^def-65-3|§65.3]]) with simple subrepresentations $V_1, \ldots, V_n$.
 >
@@ -182,7 +182,7 @@ The next proposition is stated for external direct sums. For an internal direct 
 > [!proof]+ Proof
 > *Idea:* the right side of the dimension formula is linear in $\chi_V$ and in $\chi_W$, and characters add over direct sums.
 >
-> *(Worksheet session 11/16; the lecture's summary was that $\dim\operatorname{Hom}_G$ “acts bilinearly”.)* For functions $\chi, \psi: G \to k$ write, in this proof only,
+> *(The lecture's summary was that $\dim\operatorname{Hom}_G$ “acts bilinearly”.)* For functions $\chi, \psi: G \to k$ write, in this proof only,
 >
 > $$
 > B(\chi, \psi) = \frac{1}{|G|}\sum_{g \in G} \chi(g^{-1})\,\psi(g).
@@ -263,7 +263,7 @@ By (2), it is enough to understand $\operatorname{Hom}_G(S, T)$ for two simple r
 > [!proof]+ Proof
 > *Idea:* the kernel and the image of $\alpha$ are subrepresentations, and a simple representation has only two subrepresentations.
 >
-> *(Worksheet session 11/16; the fact it needs, Kernels and Images Are Subrepresentations, Proposition [[§61 Representations and Subrepresentations#^prop-61-4|§61.4]], was proved again on the board.)*
+> *(The fact it needs, Kernels and Images Are Subrepresentations, Proposition [[§61 Representations and Subrepresentations#^prop-61-4|§61.4]], was proved again on the board.)*
 >
 > **(1)** $\operatorname{Ker}\alpha$ is a subrepresentation of $S$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-4|§61.4]](1)). Since $S$ is simple, $\operatorname{Ker}\alpha = \{0\}$ or $\operatorname{Ker}\alpha = S$. In the first case $\alpha$ is injective: if $\alpha(s) = \alpha(s')$, then $s - s' \in \operatorname{Ker}\alpha = \{0\}$. In the second case $\alpha = 0$.
 >
@@ -290,7 +290,7 @@ By (2), it is enough to understand $\operatorname{Hom}_G(S, T)$ for two simple r
 ^cor-70-6
 
 > [!proof]+ Proof
-> *(Worksheet session 11/16.)* By Schur's Lemma (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-5|§70.5]](3)), every $\alpha \in \operatorname{Hom}_G(S, T)$ is an isomorphism or zero. There is no isomorphism $S \to T$, since $S \not\cong T$. So $\alpha = 0$.
+> By Schur's Lemma (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-5|§70.5]](3)), every $\alpha \in \operatorname{Hom}_G(S, T)$ is an isomorphism or zero. There is no isomorphism $S \to T$, since $S \not\cong T$. So $\alpha = 0$.
 
 ^pf-70-6
 
@@ -308,7 +308,7 @@ By (2), it is enough to understand $\operatorname{Hom}_G(S, T)$ for two simple r
 ^prop-70-7
 
 > [!proof]+ Proof
-> *(Worksheet session 11/16.)* By WS 17.1 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-4|§70.4]](2)) with $V_i = W_i = S_i$, the left side is
+> By WS 17.1 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-4|§70.4]](2)) with $V_i = W_i = S_i$, the left side is
 >
 > $$
 > \sum_{i=1}^r\sum_{j=1}^r a_ib_j\,\dim\operatorname{Hom}_G(S_i, S_j).
@@ -344,7 +344,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 > [!proof]+ Proof
 > *Idea:* if $\lambda$ is an eigenvalue of $\alpha$, then $\alpha - \lambda\,\mathrm{Id}$ is a homomorphism of representations that is not injective, so by Schur's Lemma it is zero.
 >
-> *(Board 11/16.)* The best way to show that a space is one-dimensional is to name a vector that spans it, and here there is an obvious candidate, the identity. $\operatorname{Hom}_G(S, S)$ is a subspace of $\operatorname{Hom}(S, S)$: it is the space of invariant vectors of the representation $\operatorname{Hom}(S, S)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-3|§68.3]](2), Lemma [[§66 Invariant Vectors#^lem-66-5|§66.5]]). It contains $\mathrm{Id}_S$, since $\mathrm{Id}_S(gs) = gs = g\,\mathrm{Id}_S(s)$. So $\mathbb{C}\,\mathrm{Id}_S \subseteq \operatorname{Hom}_G(S, S)$, and it remains to show that every $\alpha \in \operatorname{Hom}_G(S, S)$ is a multiple of $\mathrm{Id}_S$.
+> The best way to show that a space is one-dimensional is to name a vector that spans it, and here there is an obvious candidate, the identity. $\operatorname{Hom}_G(S, S)$ is a subspace of $\operatorname{Hom}(S, S)$: it is the space of invariant vectors of the representation $\operatorname{Hom}(S, S)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-3|§68.3]](2), Lemma [[§66 Invariant Vectors#^lem-66-5|§66.5]]). It contains $\mathrm{Id}_S$, since $\mathrm{Id}_S(gs) = gs = g\,\mathrm{Id}_S(s)$. So $\mathbb{C}\,\mathrm{Id}_S \subseteq \operatorname{Hom}_G(S, S)$, and it remains to show that every $\alpha \in \operatorname{Hom}_G(S, S)$ is a multiple of $\mathrm{Id}_S$.
 >
 > Let $\alpha \in \operatorname{Hom}_G(S, S)$. Since $S$ is simple, $S \neq \{0\}$. A linear map from a nonzero finite-dimensional complex vector space to itself has an eigenvalue ([[§15 The Minimal Polynomial#^ladr-5-19|Axler 5.19]]); this is where the field $\mathbb{C}$ is used. Let $\lambda \in \mathbb{C}$ be an eigenvalue of $\alpha$ and $v \neq 0$ an eigenvector, $\alpha(v) = \lambda v$.
 >
@@ -380,7 +380,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 ^cor-70-9
 
 > [!proof]+ Proof
-> *(Lecture 11/16.)* This is WS 17.3 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-7|§70.7]]), in which every weight $\dim\operatorname{Hom}_G(S_i, S_i)$ equals $1$ by WS 17.4 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]]).
+> This is WS 17.3 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-7|§70.7]]), in which every weight $\dim\operatorname{Hom}_G(S_i, S_i)$ equals $1$ by WS 17.4 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]]).
 
 ^pf-70-9
 
@@ -437,7 +437,7 @@ For simple representations these two phenomena are general:
 ^prop-70-10
 
 > [!proof]+ Proof
-> *(Lecture 11/16, as the explanation of the numbers $0$ and $6$ in Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]].)* *(Lecture 11/16.)* Multiplying the formula of Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]] by $|G|$ gives $\sum_{g} \chi_V(g^{-1})\,\chi_W(g) = |G| \cdot \dim\operatorname{Hom}_G(V, W)$ for all $V$, $W$.
+> *(Given as the explanation of the numbers $0$ and $6$ in Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]].)* *(Lecture 11/16.)* Multiplying the formula of Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]] by $|G|$ gives $\sum_{g} \chi_V(g^{-1})\,\chi_W(g) = |G| \cdot \dim\operatorname{Hom}_G(V, W)$ for all $V$, $W$.
 >
 > **(1)** For $V = S$ and $W = T$ with $S \not\cong T$, $\operatorname{Hom}_G(S, T) = \{0\}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-6|§70.6]]).
 >
@@ -461,7 +461,7 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > [!proof]+ Proof
 > *Idea:* write $V$ as a sum of simple representations with multiplicities $a_i$; then $\dim\operatorname{Hom}_G(V, V)$ is a sum of terms $a_i^2\dim\operatorname{Hom}_G(S_i, S_i) \geq 1$, and a sum of such terms equals $1$ only if there is one term, with $a_1 = 1$.
 >
-> *(Board 11/16.)* Since $k$ contains $\mathbb{Q}$, $|G| \neq 0$ in $k$. By Maschke's theorem, in the form of Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]],
+> Since $k$ contains $\mathbb{Q}$, $|G| \neq 0$ in $k$. By Maschke's theorem, in the form of Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]],
 >
 > $$
 > V \cong E = S_1^{\oplus a_1} \oplus \cdots \oplus S_r^{\oplus a_r}
@@ -554,7 +554,7 @@ For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g
 ^prop-70-13
 
 > [!proof]+ Proof
-> *(Problem Set 10, Problem 10.3(1), as submitted.)* *Well-defined.* For $(g, h) \in G \times H$ and $\alpha \in X$, the map $(g, h) \ast \alpha = \rho_W(h) \circ \alpha \circ \rho_V(g^{-1})$ is a composition of linear maps $V \to V \to W \to W$, so it lies in $X$.
+> *(As submitted.)* *Well-defined.* For $(g, h) \in G \times H$ and $\alpha \in X$, the map $(g, h) \ast \alpha = \rho_W(h) \circ \alpha \circ \rho_V(g^{-1})$ is a composition of linear maps $V \to V \to W \to W$, so it lies in $X$.
 >
 > *Linearity.* Since composition of linear maps is bilinear, for $\alpha, \beta \in X$ and a scalar $c$,
 >
@@ -590,7 +590,7 @@ For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g
 > [!proof]+ Proof
 > *Idea:* in bases, $(g, h)$ acts on matrices by $Y \mapsto RYS$, whose trace is $\operatorname{Tr}(R)\operatorname{Tr}(S)$.
 >
-> *(Problem Set 10, Problem 10.3(2), as submitted.)* Let $m = \dim W$ and $n = \dim V$, and fix bases of $V$ and $W$. For a linear map $\beta$ between these spaces, write $[\beta]$ for its matrix in these bases. Then $\alpha \mapsto [\alpha]$ is a linear isomorphism from $X = \operatorname{Hom}(V, W)$ to the space of $m \times n$ matrices.
+> *(As submitted.)* Let $m = \dim W$ and $n = \dim V$, and fix bases of $V$ and $W$. For a linear map $\beta$ between these spaces, write $[\beta]$ for its matrix in these bases. Then $\alpha \mapsto [\alpha]$ is a linear isomorphism from $X = \operatorname{Hom}(V, W)$ to the space of $m \times n$ matrices.
 >
 > Fix $(g, h) \in G \times H$. By definition, $\chi_X(g, h)$ is the trace of the linear operator
 >
@@ -628,7 +628,7 @@ For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g
 > [!proof]+ Proof
 > *Idea:* the character of $X$ is a product of a function of $g$ and a function of $h$, so the sum over $G \times H$ in the dimension formula factors.
 >
-> *(Problem Set 10, Problem 10.3(3), as submitted.)* We use the dimension formula for spaces of homomorphisms (Worksheet 16, Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]): for a finite group $K$ and finite-dimensional representations $Y, Z$ of $K$ over a field containing $\mathbb{Q}$,
+> *(As submitted.)* We use the dimension formula for spaces of homomorphisms (Worksheet 16, Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]): for a finite group $K$ and finite-dimensional representations $Y, Z$ of $K$ over a field containing $\mathbb{Q}$,
 >
 > $$
 > \dim \operatorname{Hom}_K(Y, Z) = \frac{1}{|K|}\sum_{k \in K} \chi_Y(k^{-1})\,\chi_Z(k) .
@@ -678,7 +678,7 @@ For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g
 > [!proof]+ Proof
 > *Idea:* by Schur's Lemma over $\mathbb{C}$ and the product formula, $\dim\operatorname{Hom}_{G \times H}(X, X) = 1$; a proper nonzero subrepresentation would give a projection that commutes with the action and is not a multiple of the identity.
 >
-> *(Problem Set 10, Problem 10.3(4), as submitted; Schur's Lemma over $\mathbb{C}$ is Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]], the product formula is Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]], and Maschke's theorem is Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]].)* **The dimension of $\operatorname{Hom}_{G \times H}(X, X)$.** By Schur's Lemma over $\mathbb{C}$ (Worksheet 17.4), a simple finite-dimensional representation $S$ of a group $K$ over $\mathbb{C}$ satisfies $\operatorname{Hom}_K(S, S) = \mathbb{C}\,\mathrm{Id}_S$, so $\dim \operatorname{Hom}_K(S, S) = 1$. Applying this to $V$ over $G$ and to $W$ over $H$,
+> *(As submitted; Schur's Lemma over $\mathbb{C}$ is Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]], the product formula is Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]], and Maschke's theorem is Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]].)* **The dimension of $\operatorname{Hom}_{G \times H}(X, X)$.** By Schur's Lemma over $\mathbb{C}$ (Worksheet 17.4), a simple finite-dimensional representation $S$ of a group $K$ over $\mathbb{C}$ satisfies $\operatorname{Hom}_K(S, S) = \mathbb{C}\,\mathrm{Id}_S$, so $\dim \operatorname{Hom}_K(S, S) = 1$. Applying this to $V$ over $G$ and to $W$ over $H$,
 >
 > $$
 > \dim \operatorname{Hom}_G(V, V) = 1, \qquad \dim \operatorname{Hom}_H(W, W) = 1 .

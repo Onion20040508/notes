@@ -70,7 +70,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 > [!proof]+ Proof
 > *Idea:* the trace of a permutation matrix counts fixed points, and left multiplication by $h \neq e$ fixes no element.
 >
-> *(Worksheet session 11/30; written out.)* $\mathbb{C}G$ is the permutation representation of the action of $G$ on the finite set $G$ by left multiplication, so $\chi_{\mathbb{C}G}(h)$ is the number of $g \in G$ with $hg = g$ (Corollary [[§66 Invariant Vectors#^cor-66-11|§66.11]](1)). If $h = e$, every $g$ satisfies $eg = g$, and there are $|G|$ of them. If $hg = g$ for some $g$, then multiplying on the right by $g^{-1}$ gives $h = e$. So for $h \neq e$ there is no such $g$, and $\chi_{\mathbb{C}G}(h) = 0$.
+> *(Written out.)* $\mathbb{C}G$ is the permutation representation of the action of $G$ on the finite set $G$ by left multiplication, so $\chi_{\mathbb{C}G}(h)$ is the number of $g \in G$ with $hg = g$ (Corollary [[§66 Invariant Vectors#^cor-66-11|§66.11]](1)). If $h = e$, every $g$ satisfies $eg = g$, and there are $|G|$ of them. If $hg = g$ for some $g$, then multiplying on the right by $g^{-1}$ gives $h = e$. So for $h \neq e$ there is no such $g$, and $\chi_{\mathbb{C}G}(h) = 0$.
 
 ^pf-75-1
 
@@ -93,7 +93,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 > [!proof]+ Proof
 > *Idea:* in the dimension formula only the term $g = e$ survives.
 >
-> *(Worksheet session 11/30.)* By the dimension formula (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]) and Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]], in which $\chi_{\mathbb{C}G}(g) = 0$ for $g \neq e$,
+> By the dimension formula (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]) and Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]], in which $\chi_{\mathbb{C}G}(g) = 0$ for $g \neq e$,
 >
 > $$
 > \dim\operatorname{Hom}_G(S, \mathbb{C}G) = \frac{1}{|G|}\sum_{g \in G} \chi_S(g^{-1})\,\chi_{\mathbb{C}G}(g) = \frac{1}{|G|}\,\chi_S(e)\,|G| = \chi_S(e) = \dim S,
@@ -123,7 +123,7 @@ Simplicity of $S$ is not used: by the same computation, every finite-dimensional
 > [!proof]+ Proof
 > *Idea:* decompose $\mathbb{C}G$ into simple representations; the multiplicity of $S_i$ is then the number $\dim\operatorname{Hom}_G(S_i, \mathbb{C}G)$, which is $\dim S_i$.
 >
-> *(Worksheet session 11/30; the bookkeeping is filled in.)* *A decomposition.* $|G| \neq 0$ in $\mathbb{C}$, so by Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]] $\mathbb{C}G$ is isomorphic to a direct sum of simple representations. Each summand is isomorphic to exactly one $S_i$, because the list contains each isomorphism class once; replacing every summand by that $S_i$, coordinate by coordinate as in the proof of Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], gives
+> *(The bookkeeping is filled in.)* *A decomposition.* $|G| \neq 0$ in $\mathbb{C}$, so by Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]] $\mathbb{C}G$ is isomorphic to a direct sum of simple representations. Each summand is isomorphic to exactly one $S_i$, because the list contains each isomorphism class once; replacing every summand by that $S_i$, coordinate by coordinate as in the proof of Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], gives
 >
 > $$
 > \mathbb{C}G \cong \bigoplus_{i=1}^r S_i^{\oplus a_i} \qquad \text{for integers } a_i \geq 0.
@@ -155,7 +155,7 @@ The lecture of 12/2 named the use of this result: simple representations are def
 ^cor-75-4
 
 > [!proof]+ Proof
-> *(Worksheet session 11/30; written out.)* Compare dimensions in WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]). The left side $\mathbb{C}G$ has the basis $\{e_g : g \in G\}$, so its dimension is $|G|$. Isomorphic representations have the same dimension (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]). The dimension of an external direct sum is the sum of the dimensions of the summands: bases of the summands, placed in their own coordinates, together form a basis. So the right side has dimension $\sum_i \dim S_i \cdot \dim S_i$. Finally $\operatorname{Hom}(S_i, S_i)$ is the space of all linear maps $S_i \to S_i$, of dimension $(\dim S_i)^2$ ([[§68 Homomorphisms Between Representations|§68]]; [[§10 Invertibility and Isomorphisms#^ladr-3-72|Axler 3.72]]).
+> *(Written out.)* Compare dimensions in WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]). The left side $\mathbb{C}G$ has the basis $\{e_g : g \in G\}$, so its dimension is $|G|$. Isomorphic representations have the same dimension (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]). The dimension of an external direct sum is the sum of the dimensions of the summands: bases of the summands, placed in their own coordinates, together form a basis. So the right side has dimension $\sum_i \dim S_i \cdot \dim S_i$. Finally $\operatorname{Hom}(S_i, S_i)$ is the space of all linear maps $S_i \to S_i$, of dimension $(\dim S_i)^2$ ([[§68 Homomorphisms Between Representations|§68]]; [[§10 Invertibility and Isomorphisms#^ladr-3-72|Axler 3.72]]).
 
 ^pf-75-4
 

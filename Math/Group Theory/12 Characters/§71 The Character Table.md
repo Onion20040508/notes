@@ -63,7 +63,7 @@ A class function is the same thing as a function on the set of conjugacy classes
 ^prop-71-1
 
 > [!proof]+ Proof
-> *(Board 11/18 (stated: the dimension is the number of conjugacy classes); the proof is not from class.)* *(Not from class; filled in.)* The conjugacy classes are the orbits of $G$ acting on itself by conjugation, so every element of $G$ lies in exactly one of them (Orbits Partition $X$, Proposition [[§27 Orbits#^prop-27-1|§27.1]]).
+> *(Stated on the board; the proof is not from class.)* The conjugacy classes are the orbits of $G$ acting on itself by conjugation, so every element of $G$ lies in exactly one of them (Orbits Partition $X$, Proposition [[§27 Orbits#^prop-27-1|§27.1]]).
 >
 > *Each $\delta_i$ is a class function.* $hgh^{-1}$ lies in the same conjugacy class as $g$, so $\delta_i(hgh^{-1}) = \delta_i(g)$.
 >
@@ -128,7 +128,7 @@ So the pairing does not depend on the choice of the representatives $g_i$. Works
 ^prop-71-3
 
 > [!proof]+ Proof
-> *(Board 11/18 (the symmetry, as a claim); part (1) is not from class.)* **(1)** *(Not from class; filled in.)* Each term $\alpha(g^{-1})\beta(g)$ of the sum is a product of one value of the first function and one value of the second.
+> *(The board claimed the symmetry; part (1) is not from class.)* **(1)** Each term $\alpha(g^{-1})\beta(g)$ of the sum is a product of one value of the first function and one value of the second.
 >
 > **(2)** *(Board 11/18.)* Inversion $g \mapsto g^{-1}$ is a bijection of $G$. Substituting $h = g^{-1}$,
 >
@@ -152,7 +152,7 @@ So the pairing does not depend on the choice of the representatives $g_i$. Works
 ^cor-71-4
 
 > [!proof]+ Proof
-> *(Board 11/18.)* By Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], $\dim\operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_{g \in G} \chi_V(g^{-1})\chi_W(g)$. The characters are class functions (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)), so this sum over $G$ is the sum over the conjugacy classes in Definition [[§71 The Character Table#^def-71-2|§71.2]] (Lemma [[§71 The Character Table#^lem-71-2|§71.2]]).
+> By Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], $\dim\operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_{g \in G} \chi_V(g^{-1})\chi_W(g)$. The characters are class functions (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)), so this sum over $G$ is the sum over the conjugacy classes in Definition [[§71 The Character Table#^def-71-2|§71.2]] (Lemma [[§71 The Character Table#^lem-71-2|§71.2]]).
 
 ^pf-71-4
 
@@ -196,7 +196,7 @@ The next result restates Character Sums for Simple Representations (Proposition 
 ^prop-71-5
 
 > [!proof]+ Proof
-> *(Board 11/18.)* By Corollary [[§71 The Character Table#^cor-71-4|§71.4]], $\langle \chi_U, \chi_V \rangle = \dim\operatorname{Hom}_G(U, V)$.
+> By Corollary [[§71 The Character Table#^cor-71-4|§71.4]], $\langle \chi_U, \chi_V \rangle = \dim\operatorname{Hom}_G(U, V)$.
 >
 > **(1)** If $U \not\cong V$, then $\operatorname{Hom}_G(U, V) = \{0\}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-6|§70.6]]). If $U \cong V$, then $\chi_V = \chi_U$ (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]), so $\langle \chi_U, \chi_V \rangle = \langle \chi_U, \chi_U \rangle = \dim\operatorname{Hom}_G(U, U)$.
 >
@@ -230,7 +230,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 > [!proof]+ Proof
 > *Idea:* pair the relation with $\chi_{S_i}$; by orthogonality only the term with $j = i$ remains.
 >
-> *(Board 11/18.)* The characters $\chi_{S_j}$ lie in the space $\operatorname{Cl}(G)$ of class functions, which carries the pairing $\langle \cdot, \cdot \rangle$ (Definition [[§71 The Character Table#^def-71-2|§71.2]]). Fix $i$. Pairing both sides of $\sum_j a_j\chi_{S_j} = 0$ with $\chi_{S_i}$ and using bilinearity (Proposition [[§71 The Character Table#^prop-71-3|§71.3]](1)) and orthogonality (WS 18.3, Proposition [[§71 The Character Table#^prop-71-5|§71.5]](1)),
+> The characters $\chi_{S_j}$ lie in the space $\operatorname{Cl}(G)$ of class functions, which carries the pairing $\langle \cdot, \cdot \rangle$ (Definition [[§71 The Character Table#^def-71-2|§71.2]]). Fix $i$. Pairing both sides of $\sum_j a_j\chi_{S_j} = 0$ with $\chi_{S_i}$ and using bilinearity (Proposition [[§71 The Character Table#^prop-71-3|§71.3]](1)) and orthogonality (WS 18.3, Proposition [[§71 The Character Table#^prop-71-5|§71.5]](1)),
 >
 > $$
 > 0 = \Big\langle \sum_{j=1}^r a_j\chi_{S_j},\ \chi_{S_i} \Big\rangle = \sum_{j=1}^r a_j\,\langle \chi_{S_j}, \chi_{S_i} \rangle = a_i \cdot \dim\operatorname{Hom}_G(S_i, S_i).
@@ -258,7 +258,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 ^cor-71-7
 
 > [!proof]+ Proof
-> *(Board 11/18.)* The characters $\chi_{S_1}, \ldots, \chi_{S_r}$ are $r$ linearly independent vectors (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-6|§71.6]]) in the space $\operatorname{Cl}(G)$, whose dimension is $c$ (Proposition [[§71 The Character Table#^prop-71-1|§71.1]]). A linearly independent list in a vector space of dimension $c$ has at most $c$ elements ([[§4 Span and Linear Independence#^ladr-2-22|Axler 2.22]]).
+> The characters $\chi_{S_1}, \ldots, \chi_{S_r}$ are $r$ linearly independent vectors (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-6|§71.6]]) in the space $\operatorname{Cl}(G)$, whose dimension is $c$ (Proposition [[§71 The Character Table#^prop-71-1|§71.1]]). A linearly independent list in a vector space of dimension $c$ has at most $c$ elements ([[§4 Span and Linear Independence#^ladr-2-22|Axler 2.22]]).
 
 ^pf-71-7
 
@@ -345,7 +345,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 ^ex-71-3
 
 > [!proof]+ Proof
-> *(PS 10.4(1)–(3); part (4) is from the lecture of 11/20 (Example [[§72 Representations of Cyclic Groups#^ex-72-2|§72.2]]).)* *(Problem Set 10, Problem 10.4, as submitted.)*
+> *(Part (4) is from the lecture of 11/20 (Example [[§72 Representations of Cyclic Groups#^ex-72-2|§72.2]]).)* *(Problem Set 10, Problem 10.4, as submitted.)*
 >
 > **(1)** Write $J = \rho(1) = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$, so that $J(a, b) = (-b, a)$.
 >

@@ -192,7 +192,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > [!proof]+ Proof
 > *Idea:* Evaluate $\varphi^\vee(w_j^\ast)$ on the basis vectors $v_i$; the values are its coefficients in the dual basis.
 >
-> *(Board 11/13.)* By the definition of the dual map and of the dual basis of $W$,
+> By the definition of the dual map and of the dual basis of $W$,
 >
 > $$
 > \varphi^\vee(w_j^\ast)(v_i) = w_j^\ast\big(\varphi(v_i)\big) = w_j^\ast\Big(\sum_{l=1}^n A_{li}\,w_l\Big) = A_{ji}.
@@ -270,7 +270,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > [!proof]+ Proof
 > *Idea:* The dual reverses the order of composition, and so does inversion. Two reversals cancel.
 >
-> *(Board 11/13.)* **(1)** Since $\rho_V$ is a homomorphism (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]) and the dual reverses composition (Proposition [[§69 Dual Representations#^prop-69-2|§69.2]](2)),
+> **(1)** Since $\rho_V$ is a homomorphism (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]) and the dual reverses composition (Proposition [[§69 Dual Representations#^prop-69-2|§69.2]](2)),
 >
 > $$
 > \rho_V(gh)^\vee = \big(\rho_V(g) \circ \rho_V(h)\big)^\vee = \rho_V(h)^\vee \circ \rho_V(g)^\vee.
@@ -304,7 +304,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 ^prop-69-5
 
 > [!proof]+ Proof
-> *(Board 11/13.)* Choose a basis of $V$, and let $N$ be the matrix of $\rho_V(g^{-1})$ in it. In the dual basis the matrix of $\rho_{V^\vee}(g)$ is $N^T$ (Proposition [[§69 Dual Representations#^prop-69-4|§69.4]](3)). A matrix and its transpose have the same diagonal entries, so they have the same trace (Definition [[§66 Invariant Vectors#^def-66-1|§66.1]]):
+> Choose a basis of $V$, and let $N$ be the matrix of $\rho_V(g^{-1})$ in it. In the dual basis the matrix of $\rho_{V^\vee}(g)$ is $N^T$ (Proposition [[§69 Dual Representations#^prop-69-4|§69.4]](3)). A matrix and its transpose have the same diagonal entries, so they have the same trace (Definition [[§66 Invariant Vectors#^def-66-1|§66.1]]):
 >
 > $$
 > \chi_{V^\vee}(g) = \operatorname{Tr}(N^T) = \operatorname{Tr}(N) = \operatorname{Tr}\rho_V(g^{-1}) = \chi_V(g^{-1}).
@@ -415,7 +415,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 > [!proof]+ Proof
 > *Idea:* $g$ acts on a functional by composing with $\rho_V(g^{-1})$, which maps $U$ into $U$.
 >
-> *(Problem Set 10, Problem 10.2(1), as submitted.)* Recall that the dual representation is $\rho_{V^\vee}(g) = \rho_V(g^{-1})^\vee$, where for a linear map $T \colon V \to V$ the dual map $T^\vee \colon V^\vee \to V^\vee$ is $T^\vee(\lambda) = \lambda \circ T$. Thus
+> *(As submitted.)* Recall that the dual representation is $\rho_{V^\vee}(g) = \rho_V(g^{-1})^\vee$, where for a linear map $T \colon V \to V$ the dual map $T^\vee \colon V^\vee \to V^\vee$ is $T^\vee(\lambda) = \lambda \circ T$. Thus
 >
 > $$
 > \big(\rho_{V^\vee}(g)\lambda\big)(v) = \lambda\big(\rho_V(g^{-1})v\big) \qquad (g \in G,\ \lambda \in V^\vee,\ v \in V).
@@ -447,7 +447,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 > [!proof]+ Proof
 > *Idea:* extend a basis of $U$ to a basis of $V$; the dual basis vectors belonging to the added basis vectors form a basis of $U^\perp$.
 >
-> *(Problem Set 10, Problem 10.2(2), as submitted.)* Let $m = \dim U$ and $n = \dim V$. Choose a basis $v_1, \dots, v_m$ of $U$ and extend it to a basis $v_1, \dots, v_n$ of $V$ ([[§5 Bases#^ladr-2-32|Axler 2.32]]). Let $\varphi_1, \dots, \varphi_n \in V^\vee$ be the dual basis, $\varphi_j(v_k) = \delta_{jk}$ ([[§12 Duality#^ladr-3-112|Axler 3.112]]); it is a basis of $V^\vee$ ([[§12 Duality#^ladr-3-116|Axler 3.116]]). We claim
+> *(As submitted.)* Let $m = \dim U$ and $n = \dim V$. Choose a basis $v_1, \dots, v_m$ of $U$ and extend it to a basis $v_1, \dots, v_n$ of $V$ ([[§5 Bases#^ladr-2-32|Axler 2.32]]). Let $\varphi_1, \dots, \varphi_n \in V^\vee$ be the dual basis, $\varphi_j(v_k) = \delta_{jk}$ ([[§12 Duality#^ladr-3-112|Axler 3.112]]); it is a basis of $V^\vee$ ([[§12 Duality#^ladr-3-116|Axler 3.116]]). We claim
 >
 > $$
 > U^\perp = \operatorname{span}\{\varphi_{m+1}, \dots, \varphi_n\} .
@@ -485,7 +485,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 ^lem-69-9
 
 > [!proof]+ Proof
-> *(Problem Set 10, Problem 10.2(3), as submitted: the paragraph on the evaluation map.)* **The evaluation map $V \to V^{\vee\vee}$.** Define
+> *(As submitted: the paragraph on the evaluation map.)* **The evaluation map $V \to V^{\vee\vee}$.** Define
 >
 > $$
 > \operatorname{ev} \colon V \to V^{\vee\vee}, \qquad \operatorname{ev}(v)(\lambda) = \lambda(v) .
@@ -520,7 +520,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 > [!proof]+ Proof
 > *Idea:* a subrepresentation $U$ of $V$ strictly between $\{0\}$ and $V$ gives the subrepresentation $U^\perp$ of $V^\vee$ strictly between $\{0\}$ and $V^\vee$; for the converse apply this to $V^\vee$ and use $V^{\vee\vee} \cong V$.
 >
-> *(Problem Set 10, Problem 10.2(3), as submitted; parts (1) and (2) are Propositions [[§69 Dual Representations#^prop-69-7|§69.7]] and [[§69 Dual Representations#^prop-69-8|§69.8]], and the isomorphism $V \cong V^{\vee\vee}$ is Lemma [[§69 Dual Representations#^lem-69-9|§69.9]]. That a representation isomorphic to a simple one is simple is Lemma [[§61 Representations and Subrepresentations#^lem-61-5|§61.5]](4).)*
+> *(As submitted; parts (1) and (2) are Propositions [[§69 Dual Representations#^prop-69-7|§69.7]] and [[§69 Dual Representations#^prop-69-8|§69.8]], and the isomorphism $V \cong V^{\vee\vee}$ is Lemma [[§69 Dual Representations#^lem-69-9|§69.9]]. That a representation isomorphic to a simple one is simple is Lemma [[§61 Representations and Subrepresentations#^lem-61-5|§61.5]](4).)*
 >
 > **If $V^\vee$ is simple, then $V$ is simple.** We prove the contrapositive. Suppose $U \subseteq V$ is a subrepresentation with $0 < \dim U < \dim V$. By (1), $U^\perp$ is a subrepresentation of $V^\vee$, and by (2) and $\dim V^\vee = \dim V$ ([[§12 Duality#^ladr-3-111|Axler 3.111]]),
 >

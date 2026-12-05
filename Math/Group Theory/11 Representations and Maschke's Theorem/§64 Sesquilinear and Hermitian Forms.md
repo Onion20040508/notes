@@ -114,7 +114,7 @@ The rest of the section works out the complex theory along the MATH 420 slides o
 ^prop-64-2
 
 > [!proof]+ Proof
-> *(MATH 420 slides, in the convention of Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-1|§64.1]].)* *Idea:* expand both vectors in the standard basis; the form is determined by its values $\langle e_j, e_i \rangle$.
+> *(In the convention of Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-1|§64.1]].)* *Idea:* expand both vectors in the standard basis; the form is determined by its values $\langle e_j, e_i \rangle$.
 >
 > *(Not from the slides; filled in.)*
 >
@@ -215,7 +215,7 @@ The rest of the section works out the complex theory along the MATH 420 slides o
 ^prop-64-3
 
 > [!proof]+ Proof
-> *(MATH 420 slides, in the convention of Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-1|§64.1]].)* *Idea:* the coefficient of $u_i$ is chosen so that $v - P_L(v)$ has no $u_i$-component; the other $u_j$ do not interfere, being orthogonal to $u_i$.
+> *(In the convention of Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-1|§64.1]].)* *Idea:* the coefficient of $u_i$ is chosen so that $v - P_L(v)$ has no $u_i$-component; the other $u_j$ do not interfere, being orthogonal to $u_i$.
 >
 > *(Not from the slides; filled in.)* The denominators $\langle u_i, u_i \rangle$ are positive real numbers, since $u_i \neq 0$ and the form is positive definite (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-3|§64.3]]).
 >

@@ -49,7 +49,7 @@ Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of orde
 > [!proof]+ Proof
 > *Idea:* $g$ acts by changing the argument on the left, and the condition defining $V_j$ concerns multiplication on the right; the two do not interfere.
 >
-> *(Problem Set 11, Problem 11.3(1), as submitted.)* $\mathbb{C}^G$ is a vector space under the pointwise operations $(\phi + \psi)(h) = \phi(h) + \psi(h)$ and $(c\phi)(h) = c\,\phi(h)$. We check the axioms of a representation for $(g \ast \phi)(h) = \phi(g^{-1}h)$. Let $\phi, \psi \in \mathbb{C}^G$, $c \in \mathbb{C}$, $a, b, g, h \in G$.
+> *(As submitted.)* $\mathbb{C}^G$ is a vector space under the pointwise operations $(\phi + \psi)(h) = \phi(h) + \psi(h)$ and $(c\phi)(h) = c\,\phi(h)$. We check the axioms of a representation for $(g \ast \phi)(h) = \phi(g^{-1}h)$. Let $\phi, \psi \in \mathbb{C}^G$, $c \in \mathbb{C}$, $a, b, g, h \in G$.
 >
 > **Action axioms.** We have $(e \ast \phi)(h) = \phi(e^{-1}h) = \phi(h)$, so $e \ast \phi = \phi$, and
 >
@@ -120,7 +120,7 @@ So the inverse in $(g \ast \phi)(h) = \phi(g^{-1}h)$ is what makes the functions
 > [!proof]+ Proof
 > *Idea:* a function in $V_j$ is determined by its value at one point of each coset of $\langle g_1 \rangle$, and these values are arbitrary.
 >
-> *(Problem Set 11, Problem 11.3(2), as submitted.)* **Cosets.** The subgroup $\langle g_1 \rangle = \{e, g_1, \dots, g_1^{m-1}\}$ has $m$ elements, since $g_1$ has order $m$. By Lagrange's theorem it has $N = |G|/m$ left cosets; choose representatives $h_1, \dots, h_N$. Every element of $G$ lies in exactly one coset, so it can be written as $h_r g_1^k$ with $r$ unique and $k$ unique modulo $m$: indeed $h_r g_1^k = h_r g_1^{k'}$ if and only if $g_1^{k - k'} = e$, if and only if $k \equiv k' \pmod m$.
+> *(As submitted.)* **Cosets.** The subgroup $\langle g_1 \rangle = \{e, g_1, \dots, g_1^{m-1}\}$ has $m$ elements, since $g_1$ has order $m$. By Lagrange's theorem it has $N = |G|/m$ left cosets; choose representatives $h_1, \dots, h_N$. Every element of $G$ lies in exactly one coset, so it can be written as $h_r g_1^k$ with $r$ unique and $k$ unique modulo $m$: indeed $h_r g_1^k = h_r g_1^{k'}$ if and only if $g_1^{k - k'} = e$, if and only if $k \equiv k' \pmod m$.
 >
 > **Elements of $V_j$ on a coset.** Iterating the condition defining $V_j$, every $\phi \in V_j$ satisfies
 >
@@ -172,7 +172,7 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 > [!proof]+ Proof
 > *Idea:* in the basis $\phi_1, \ldots, \phi_N$, the element $g$ maps each basis vector to a multiple of one basis vector; a diagonal entry is nonzero only for a coset that $g$ fixes, and there it is $\zeta^{-j\,e(g, h)}$.
 >
-> *(Problem Set 11, Problem 11.3(3), as submitted.)* We compute the trace of $g \in G$ acting on $V_j$ in the basis $\phi_1, \dots, \phi_N$ of part (2).
+> *(As submitted.)* We compute the trace of $g \in G$ acting on $V_j$ in the basis $\phi_1, \dots, \phi_N$ of part (2).
 >
 > **The support of $g \ast \phi_r$.** By the definition of $\phi_r$, its value at $h_s g_1^k$ is $\delta_{rs}\,\zeta^{jk}$, and $\zeta^{jk} \neq 0$ since $|\zeta^{jk}| = 1$. Hence, for $y \in G$,
 >
@@ -230,7 +230,7 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 > [!proof]+ Proof
 > *Idea:* $g$ fixes the coset of $h$ exactly when $h^{-1}gh$ is a power $g_1^e$ of $g_1$; each fixed coset has $m$ elements $h$, all with the same $e$.
 >
-> *(Problem Set 11, Problem 11.3(4), as submitted.)* **Fixed cosets and conjugates.** For $h \in G$, $g$ fixes $h\langle g_1 \rangle$ if and only if $gh \in h\langle g_1 \rangle$, i.e. $gh = h g_1^{e}$ for some integer $e$. Multiplying on the left by $h^{-1}$, and back by $h$,
+> *(As submitted.)* **Fixed cosets and conjugates.** For $h \in G$, $g$ fixes $h\langle g_1 \rangle$ if and only if $gh \in h\langle g_1 \rangle$, i.e. $gh = h g_1^{e}$ for some integer $e$. Multiplying on the left by $h^{-1}$, and back by $h$,
 >
 > $$
 > gh = h g_1^{e} \iff h^{-1} g h = g_1^{e} .
@@ -289,7 +289,7 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 > [!proof]+ Proof
 > *Idea:* the characters of $V_0, \ldots, V_{m-1}$ at $g$ are $m$ linear combinations of the numbers $n_e(g)$, with an invertible Vandermonde matrix of coefficients; so equal characters give equal $n_e$, and $n_1(g_1) \geq 1$.
 >
-> *(Problem Set 11, Problem 11.3(5), as submitted.)* **A linear system for $n_e(g_1) - n_e(g_2)$.** For $j = 0, 1, \dots, m - 1$, the representation $V_j$ is a finite-dimensional complex representation of $G$, so by hypothesis $\chi_{V_j}(g_1) = \chi_{V_j}(g_2)$. Applying part (4) with $g = g_1$ and with $g = g_2$, and setting $d_e = n_e(g_1) - n_e(g_2)$,
+> *(As submitted.)* **A linear system for $n_e(g_1) - n_e(g_2)$.** For $j = 0, 1, \dots, m - 1$, the representation $V_j$ is a finite-dimensional complex representation of $G$, so by hypothesis $\chi_{V_j}(g_1) = \chi_{V_j}(g_2)$. Applying part (4) with $g = g_1$ and with $g = g_2$, and setting $d_e = n_e(g_1) - n_e(g_2)$,
 >
 > $$
 > \sum_{e=0}^{m-1} \zeta^{-ej}\, d_e = 0 , \qquad j = 0, 1, \dots, m - 1 .

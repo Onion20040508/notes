@@ -30,7 +30,7 @@ tags: [group-theory, math493]
 > [!proof]+ Second proof (conjugating by an element outside $H$)
 > *Idea:* If a conjugate $g_0h_1g_0^{-1}$ of an element of $H$ fell outside $H$, it would lie in the other coset $g_0H$, and cancelling $g_0$ would put $g_0$ in $H$.
 >
-> *(Problem Set 8, Problem 8.2, as submitted.)* Since $[G : H] = 2$, $H$ has exactly two left cosets in $G$. One of them is $eH = H$; let the other be $g_0H$, where $g_0 \notin H$. Then $G = H \sqcup g_0H$, so every $g \in G$ either lies in $H$ or equals $g_0h$ for some $h \in H$.
+> *(As submitted.)* Since $[G : H] = 2$, $H$ has exactly two left cosets in $G$. One of them is $eH = H$; let the other be $g_0H$, where $g_0 \notin H$. Then $G = H \sqcup g_0H$, so every $g \in G$ either lies in $H$ or equals $g_0h$ for some $h \in H$.
 >
 > We show $gHg^{-1} \subseteq H$ for every $g \in G$.
 >

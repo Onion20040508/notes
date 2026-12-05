@@ -107,7 +107,7 @@ The worksheet's plan. Both sides have dimension $|G|$, by WS 19.4 (Corollary [[�
 > [!proof]+ Proof
 > *Idea:* $\rho_V$ is a homomorphism, so $\rho_V(h_1gh_2^{-1})$ is the product $\rho_V(h_1)\,\rho_V(g)\,\rho_V(h_2)^{-1}$.
 >
-> *(Worksheet session 12/2; written out.)* **(1)** $\phi_V$ is linear by Definition [[§76 The Peter–Weyl Theorem#^def-76-2|§76.2]]. It remains to show that
+> *(Written out.)* **(1)** $\phi_V$ is linear by Definition [[§76 The Peter–Weyl Theorem#^def-76-2|§76.2]]. It remains to show that
 >
 > $$
 > \phi_V\big((h_1, h_2) \star x\big) = (h_1, h_2) \ast \phi_V(x) \qquad \text{for all } (h_1, h_2) \in G \times G,\ x \in \mathbb{C}G,
@@ -146,7 +146,7 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 ^lem-76-3
 
 > [!proof]+ Proof
-> *(Board 12/2: “any $V$ is $\cong \bigoplus S_i$, so $\phi_V$ is block diagonal with all blocks $\phi_{S_i}(x)$”; written out.)* Let $x = \sum_g a_ge_g$.
+> *(On the board: “any $V$ is $\cong \bigoplus S_i$, so $\phi_V$ is block diagonal with all blocks $\phi_{S_i}(x)$”; written out.)* Let $x = \sum_g a_ge_g$.
 >
 > **(1)** $T$ is a homomorphism of representations, so $T \circ \rho_V(g) = \rho_W(g) \circ T$, that is, $\rho_W(g) = T \circ \rho_V(g) \circ T^{-1}$ for every $g \in G$. Multiplying by $a_g$ and adding over $g$,
 >
@@ -176,7 +176,7 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 ^lem-76-4
 
 > [!proof]+ Proof
-> *(Board 12/2 for $\mathbb{Z}/4\mathbb{Z}$, Example [[§76 The Peter–Weyl Theorem#^ex-76-1|§76.1]]; the general case follows the worksheet's hint and is written out.)* Let $x = \sum_g a_ge_g$. In the regular representation $g$ sends the basis vector $e_e$ to $e_{ge} = e_g$ (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]). So
+> *(On the board for $\mathbb{Z}/4\mathbb{Z}$, Example [[§76 The Peter–Weyl Theorem#^ex-76-1|§76.1]]; the general case follows the worksheet's hint and is written out.)* Let $x = \sum_g a_ge_g$. In the regular representation $g$ sends the basis vector $e_e$ to $e_{ge} = e_g$ (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]). So
 >
 > $$
 > \phi_{\mathbb{C}G}(x)(e_e) = \sum_{g \in G} a_g\,\rho_{\mathbb{C}G}(g)(e_e) = \sum_{g \in G} a_g\,e_g = x.
@@ -203,7 +203,7 @@ In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vec
 > [!proof]+ Proof
 > *Idea:* break $V$ into simple components (the worksheet's hint for (1)), then apply (1) to $V = \mathbb{C}G$ (its hint for (2)).
 >
-> *(Board 12/2; written out with Lemmas [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]] and [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]].)* **(1)** $\mathrm{PW}(x) = 0$ means $\phi_{S_i}(x) = 0$ for every $i$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-3|§76.3]]). Since $|G| \neq 0$ in $\mathbb{C}$, $V$ is isomorphic to an external direct sum $E = W_1 \oplus \cdots \oplus W_m$ of simple representations (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], written out as a direct sum of $m = a_1 + \cdots + a_r$ simple summands; $m = 0$ and $E = \{0\}$ when $V = \{0\}$). Each $W_k$ is isomorphic to one of $S_1, \ldots, S_r$, because the list contains every isomorphism class of simple representations. So $\phi_{W_k}(x) = 0$ for every $k$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1)), hence $\phi_E(x) = 0$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](2)), hence $\phi_V(x) = 0$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1) again).
+> *(Written out with Lemmas [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]] and [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]].)* **(1)** $\mathrm{PW}(x) = 0$ means $\phi_{S_i}(x) = 0$ for every $i$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-3|§76.3]]). Since $|G| \neq 0$ in $\mathbb{C}$, $V$ is isomorphic to an external direct sum $E = W_1 \oplus \cdots \oplus W_m$ of simple representations (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], written out as a direct sum of $m = a_1 + \cdots + a_r$ simple summands; $m = 0$ and $E = \{0\}$ when $V = \{0\}$). Each $W_k$ is isomorphic to one of $S_1, \ldots, S_r$, because the list contains every isomorphism class of simple representations. So $\phi_{W_k}(x) = 0$ for every $k$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1)), hence $\phi_E(x) = 0$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](2)), hence $\phi_V(x) = 0$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1) again).
 >
 > **(2)** $\mathbb{C}G$ is a finite-dimensional complex representation of $G$, so $\phi_{\mathbb{C}G}(x) = 0$ by (1). Then $x = 0$ by Lemma [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]].
 

@@ -119,7 +119,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* Push the chain forward by $\pi$; images of commutators of $G_j$ lie in $\pi(G_{j-1})$.
 >
-> *(Lecture 10/9.)* Let $\{e\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = G$ be a chain with abelian quotients. Each $\pi(G_j)$ is a subgroup of $Q$, being the image of a subgroup under a homomorphism (Images and Preimages of Subgroups, [[§15 Homomorphisms#^prop-15-4|Proposition §15.4]]). Also $G_{j-1} \subseteq G_j$ gives $\pi(G_{j-1}) \subseteq \pi(G_j)$; $\pi(G_0) = \{\pi(e)\} = \{e\}$; and $\pi(G_N) = \pi(G) = Q$, since $\pi$ is surjective.
+> Let $\{e\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = G$ be a chain with abelian quotients. Each $\pi(G_j)$ is a subgroup of $Q$, being the image of a subgroup under a homomorphism (Images and Preimages of Subgroups, [[§15 Homomorphisms#^prop-15-4|Proposition §15.4]]). Also $G_{j-1} \subseteq G_j$ gives $\pi(G_{j-1}) \subseteq \pi(G_j)$; $\pi(G_0) = \{\pi(e)\} = \{e\}$; and $\pi(G_N) = \pi(G) = Q$, since $\pi$ is surjective.
 >
 > *Normality.* Let $\pi(h) \in \pi(G_{j-1})$ and $\pi(g) \in \pi(G_j)$, with $h \in G_{j-1}$ and $g \in G_j$. Then
 >
@@ -225,7 +225,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* Pull the chain of $G/N$ back to $G$. It starts at $N$, where the chain of $N$ can be attached, and by the Third Isomorphism Theorem pulling back does not change the quotients.
 >
-> *(Problem Set 9, Problem 9.1, as submitted; $\{1\}$ is written $\{e\}$.)* For $j = 0, \ldots, b$ let $K_j = \pi^{-1}(H_j)$. By the proposition on preimages of subgroups of $G/N$ (Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-2|§42.2]]), each $K_j$ is a subgroup of $G$ containing $N$. Since $\pi(g) = gN = N$ if and only if $g \in N$, we have $K_0 = \pi^{-1}(\{e\}) = N$, and $K_b = \pi^{-1}(G/N) = G$. Since $H_{j-1} \subseteq H_j$, also $K_{j-1} \subseteq K_j$.
+> *(As submitted; $\{1\}$ is written $\{e\}$.)* For $j = 0, \ldots, b$ let $K_j = \pi^{-1}(H_j)$. By the proposition on preimages of subgroups of $G/N$ (Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-2|§42.2]]), each $K_j$ is a subgroup of $G$ containing $N$. Since $\pi(g) = gN = N$ if and only if $g \in N$, we have $K_0 = \pi^{-1}(\{e\}) = N$, and $K_b = \pi^{-1}(G/N) = G$. Since $H_{j-1} \subseteq H_j$, also $K_{j-1} \subseteq K_j$.
 >
 > **$K_{j-1} \trianglelefteq K_j$.** Fix $j \in \{1, \ldots, b\}$. Since $N \trianglelefteq G$ and $N \subseteq K_j$, $N \trianglelefteq K_j$. Since $\pi$ is surjective,
 >

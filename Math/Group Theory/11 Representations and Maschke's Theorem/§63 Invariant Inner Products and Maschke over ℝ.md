@@ -65,7 +65,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!proof]+ Proof
 > *Idea:* Positive definiteness gives $U \cap U^\perp = \{0\}$; the orthogonal projection $P_U$ splits every $w$ as $P_U(w) + (w - P_U(w))$.
 >
-> *(Board 11/4.)* $U^\perp$ is a subspace, by bilinearity.
+> $U^\perp$ is a subspace, by bilinearity.
 >
 > *$U \cap U^\perp = \{0\}$.* If $u \in U \cap U^\perp$, then $\langle u, u \rangle = 0$, so $u = 0$ by positive definiteness.
 >
@@ -103,7 +103,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!proof]+ Proof
 > *Idea:* Move $g$ to the other side of the inner product as $g^{-1}$.
 >
-> *(Board 11/4.)* Let $w \in U^\perp$ and $g \in G$; we must show $\langle u, gw \rangle = 0$ for all $u \in U$. Write $u = g(g^{-1}u)$. Since $G$ preserves the inner product,
+> Let $w \in U^\perp$ and $g \in G$; we must show $\langle u, gw \rangle = 0$ for all $u \in U$. Write $u = g(g^{-1}u)$. Since $G$ preserves the inner product,
 >
 > $$
 > \langle u, gw \rangle = \langle g(g^{-1}u), gw \rangle = \langle g^{-1}u, w \rangle = 0,

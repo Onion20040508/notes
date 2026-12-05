@@ -88,7 +88,7 @@ From here on the field is $\mathbb{C}$, until the last subsection. The letter $k
 ^lem-72-3
 
 > [!proof]+ Proof
-> *(Board 11/20: part (1), stated, with the picture for $N = 5$; part (2) is used on the board for the trace of $g^{-1}$; the proofs are not from class.)* *(Not from class.)* **(1)** Each of the numbers is an $N$-th root of unity: $\big(e^{2\pi ik/N}\big)^N = e^{2\pi ik} = 1$. They are pairwise distinct: $e^{i\theta} = \cos\theta + i\sin\theta$ is the point of the unit circle at the angle $\theta$, and the angles $2\pi k/N$ for $0 \leq k \leq N - 1$ are $N$ different angles in $[0, 2\pi)$. There are no others: the $N$-th roots of unity are the zeros of the polynomial $z^N - 1$ of degree $N$, which has at most $N$ zeros ([[§13 Polynomials#^ladr-4-8|Axler 4.8]]). Finally $e^{2\pi ik/N} = \big(e^{2\pi i/N}\big)^k = \omega^k$.
+> *(On the board: part (1), stated, with the picture for $N = 5$; part (2) is used on the board for the trace of $g^{-1}$; the proofs are not from class.)* *(Not from class.)* **(1)** Each of the numbers is an $N$-th root of unity: $\big(e^{2\pi ik/N}\big)^N = e^{2\pi ik} = 1$. They are pairwise distinct: $e^{i\theta} = \cos\theta + i\sin\theta$ is the point of the unit circle at the angle $\theta$, and the angles $2\pi k/N$ for $0 \leq k \leq N - 1$ are $N$ different angles in $[0, 2\pi)$. There are no others: the $N$-th roots of unity are the zeros of the polynomial $z^N - 1$ of degree $N$, which has at most $N$ zeros ([[§13 Polynomials#^ladr-4-8|Axler 4.8]]). Finally $e^{2\pi ik/N} = \big(e^{2\pi i/N}\big)^k = \omega^k$.
 >
 > **(2)** $|\zeta|^N = |\zeta^N| = 1$, and $|\zeta|$ is a nonnegative real number, so $|\zeta| = 1$. Then $\zeta\overline{\zeta} = |\zeta|^2 = 1$, so $\zeta^{-1} = \overline{\zeta}$.
 
@@ -120,7 +120,7 @@ From here on the field is $\mathbb{C}$, until the last subsection. The letter $k
 ^prop-72-4
 
 > [!proof]+ Proof
-> *(Lecture 11/20: for each $N$-th root of unity $\zeta$ there is a one-dimensional representation $\rho(j) = [\zeta^j]$; parts (2)–(4) are spelled out.)* *(Lecture 11/20; details filled in.)* **(1)** The number $\zeta = e^{2\pi ik/N}$ is an $N$-th root of unity (Lemma [[§72 Representations of Cyclic Groups#^lem-72-3|§72.3]](1)). So the $1 \times 1$ matrix $g = [\zeta]$ satisfies $g^N = [\zeta^N] = [1]$, and by Proposition [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]](2) the rule
+> *(In the lecture: for each $N$-th root of unity $\zeta$ there is a one-dimensional representation $\rho(j) = [\zeta^j]$; parts (2)–(4) are spelled out.)* *(Lecture 11/20; details filled in.)* **(1)** The number $\zeta = e^{2\pi ik/N}$ is an $N$-th root of unity (Lemma [[§72 Representations of Cyclic Groups#^lem-72-3|§72.3]](1)). So the $1 \times 1$ matrix $g = [\zeta]$ satisfies $g^N = [\zeta^N] = [1]$, and by Proposition [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]](2) the rule
 >
 > $$
 > \rho(j) = g^j = [\zeta^j] = \big[e^{2\pi ijk/N}\big]
@@ -214,7 +214,7 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 ^cor-72-6
 
 > [!proof]+ Proof
-> *(Lecture 11/20: “so every representation must be a direct sum of these”, for complex finite-dimensional representations.)* *(Lecture 11/20; details filled in.)* $|\mathbb{Z}/N\mathbb{Z}| = N \neq 0$ in $\mathbb{C}$, so by Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]] there are pairwise non-isomorphic simple representations $S_1, \ldots, S_r$ and positive integers $b_1, \ldots, b_r$ with $V \cong S_1^{\oplus b_1} \oplus \cdots \oplus S_r^{\oplus b_r}$. By Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], each $S_i$ is isomorphic to $\mathbb{C}_{k(i)}$ for exactly one $k(i)$, and the numbers $k(1), \ldots, k(r)$ are different because the $S_i$ are pairwise non-isomorphic. Choose isomorphisms $\beta_i: \mathbb{C}_{k(i)} \to S_i$. Applying $\beta_i$ in every coordinate that belongs to $S_i$ gives a map $\bigoplus_i \mathbb{C}_{k(i)}^{\oplus b_i} \to \bigoplus_i S_i^{\oplus b_i}$ that is linear, bijective and commutes with the group, because all operations are coordinatewise; so the two sums are isomorphic. Put $a_{k(i)} = b_i$ and $a_k = 0$ for the other $k$. Then $V \cong \bigoplus_k \mathbb{C}_k^{\oplus a_k}$ (Lemma [[§61 Representations and Subrepresentations#^lem-61-5|§61.5]](3)).
+> *(In the lecture: “so every representation must be a direct sum of these”, for complex finite-dimensional representations.)* *(Lecture 11/20; details filled in.)* $|\mathbb{Z}/N\mathbb{Z}| = N \neq 0$ in $\mathbb{C}$, so by Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]] there are pairwise non-isomorphic simple representations $S_1, \ldots, S_r$ and positive integers $b_1, \ldots, b_r$ with $V \cong S_1^{\oplus b_1} \oplus \cdots \oplus S_r^{\oplus b_r}$. By Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], each $S_i$ is isomorphic to $\mathbb{C}_{k(i)}$ for exactly one $k(i)$, and the numbers $k(1), \ldots, k(r)$ are different because the $S_i$ are pairwise non-isomorphic. Choose isomorphisms $\beta_i: \mathbb{C}_{k(i)} \to S_i$. Applying $\beta_i$ in every coordinate that belongs to $S_i$ gives a map $\bigoplus_i \mathbb{C}_{k(i)}^{\oplus b_i} \to \bigoplus_i S_i^{\oplus b_i}$ that is linear, bijective and commutes with the group, because all operations are coordinatewise; so the two sums are isomorphic. Put $a_{k(i)} = b_i$ and $a_k = 0$ for the other $k$. Then $V \cong \bigoplus_k \mathbb{C}_k^{\oplus a_k}$ (Lemma [[§61 Representations and Subrepresentations#^lem-61-5|§61.5]](3)).
 >
 > Isomorphic representations have the same character (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]), and the character of an external direct sum is the sum of the characters (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-2|§70.2]]); this gives $\chi_V = \sum_k a_k\chi_k$. At $j = 0$ this reads $\dim V = \chi_V(0) = \sum_k a_k\chi_k(0) = \sum_k a_k$.
 
@@ -258,7 +258,7 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 ^cor-72-8
 
 > [!proof]+ Proof
-> *(Lecture 11/20; this is WS 16.4(1), Proposition [[§68 Homomorphisms Between Representations#^prop-68-9|§68.9]](1).)* *Idea:* a decomposition of $\mathbb{C}^n$ into one-dimensional representations is a basis of eigenvectors of $g$.
+> *(This is WS 16.4(1), Proposition [[§68 Homomorphisms Between Representations#^prop-68-9|§68.9]](1).)* *Idea:* a decomposition of $\mathbb{C}^n$ into one-dimensional representations is a basis of eigenvectors of $g$.
 >
 > *(Board 11/20: “so if $g^N = \mathrm{Id}_n$ there is a change of basis matrix $S$” with $SgS^{-1}$ diagonal, $N$-th roots of unity on the diagonal. The passage from the direct sum to $S$ is filled in.)* By Proposition [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]](2), $\rho(j) = g^j$ is a representation of $\mathbb{Z}/N\mathbb{Z}$ on $\mathbb{C}^n$. By Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]] there is an isomorphism of representations
 >
@@ -385,7 +385,7 @@ Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]] is a statemen
 ^prop-72-10
 
 > [!proof]+ Proof
-> *(Board 11/18 (announced: the three rows of Example [[§71 The Character Table#^ex-71-2|§71.2]] are the only simple representations over $\mathbb{R}$); the proof is not from class.)* *Idea:* $g = \rho_V(1)$ satisfies $(g^2)^2 = \mathrm{id}$, so $V$ splits into the parts where $g^2 = 1$ and where $g^2 = -1$; a simple $V$ is one of the two.
+> *(Announced on the board; the proof is not from class.)* *Idea:* $g = \rho_V(1)$ satisfies $(g^2)^2 = \mathrm{id}$, so $V$ splits into the parts where $g^2 = 1$ and where $g^2 = -1$; a simple $V$ is one of the two.
 >
 > *(Not from class.)* Let $V$ be a finite-dimensional simple real representation and $g = \rho_V(1): V \to V$, so $g^4 = \mathrm{id}_V$ and the subrepresentations of $V$ are the subspaces $U$ with $gU \subseteq U$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]], Lemma [[§72 Representations of Cyclic Groups#^lem-72-2|§72.2]](1)).
 >

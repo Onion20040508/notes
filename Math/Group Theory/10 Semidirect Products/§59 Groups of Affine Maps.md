@@ -29,7 +29,7 @@ Semidirect products appear concretely as groups of affine maps $x \mapsto gx + \
 > [!proof]+ Proof
 > *Idea:* Composing two affine maps multiplies the linear parts and adds the first linear part applied to the second translation, which is exactly the multiplication rule of $L \rtimes G$.
 >
-> *(Problem Set 9, Problem 9.5, as submitted.)* We use throughout that $gL = L$ for every $g \in G$.
+> *(As submitted.)* We use throughout that $gL = L$ for every $g \in G$.
 >
 > **(1)** *Closure.* Let $g_1, g_2 \in G$ and $\lambda_1, \lambda_2 \in L$. For $x \in V$, by linearity of $g_1$,
 >

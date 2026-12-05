@@ -91,7 +91,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 ^prop-74-2
 
 > [!proof]+ Proof
-> *(Problem Set 11, Problem 11.1(1), as submitted.)* **The representation.** The group operation of $Q_8$ is matrix multiplication, since $Q_8$ is a subgroup of $\operatorname{SL}_2(\mathbb{C}) \subseteq \operatorname{GL}_2(\mathbb{C})$. The representation $W$ is $\mathbb{C}^2$ with
+> *(As submitted.)* **The representation.** The group operation of $Q_8$ is matrix multiplication, since $Q_8$ is a subgroup of $\operatorname{SL}_2(\mathbb{C}) \subseteq \operatorname{GL}_2(\mathbb{C})$. The representation $W$ is $\mathbb{C}^2$ with
 >
 > $$
 > \rho_W \colon Q_8 \to \operatorname{GL}_2(\mathbb{C}) = \operatorname{GL}(\mathbb{C}^2), \qquad \rho_W(g) = g ,
@@ -132,7 +132,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 > [!proof]+ Proof
 > *Idea:* in the dimension formula only $\pm\mathrm{Id}_2$ contribute, each with $4$; then the simplicity test applies.
 >
-> *(Problem Set 11, Problem 11.1(2), as submitted. The simplicity test is Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]].)* **The dimension of $\operatorname{Hom}_{Q_8}(W, W)$.** We use the dimension formula for spaces of homomorphisms (Worksheet 16, Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]): for a finite group $G$ and finite-dimensional representations $V, W$ of $G$ over a field containing $\mathbb{Q}$,
+> *(As submitted. The simplicity test is Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]].)* **The dimension of $\operatorname{Hom}_{Q_8}(W, W)$.** We use the dimension formula for spaces of homomorphisms (Worksheet 16, Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]): for a finite group $G$ and finite-dimensional representations $V, W$ of $G$ over a field containing $\mathbb{Q}$,
 >
 > $$
 > \dim \operatorname{Hom}_G(V, W) = \frac{1}{|G|} \sum_{g \in G} \chi_V(g^{-1})\, \chi_W(g) .
@@ -174,7 +174,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 > [!proof]+ Proof
 > *Idea:* one may assume that $\rho$ takes values in $O(2)$; there the only elements with square $-\mathrm{Id}_2$ are the rotations by $\pm 90^\circ$, which commute, but $I$ and $J$ do not commute even up to the sign that $\rho$ would have to respect.
 >
-> *(Problem Set 11, Problem 11.1(3), as submitted. The reduction to orthogonal matrices is Corollary [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-7|§63.7]].)* Suppose, for contradiction, that $\rho \colon Q_8 \to \operatorname{GL}_2(\mathbb{R})$ is a representation with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$.
+> *(As submitted. The reduction to orthogonal matrices is Corollary [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-7|§63.7]].)* Suppose, for contradiction, that $\rho \colon Q_8 \to \operatorname{GL}_2(\mathbb{R})$ is a representation with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$.
 >
 > **Reduction to orthogonal matrices.** By the averaged inner product (Worksheet 14), a real representation of a finite group acts by orthogonal matrices in a suitable basis: there is $P \in \operatorname{GL}_2(\mathbb{R})$ with $P\rho(g)P^{-1} \in O(2)$ for all $g \in Q_8$. Then $\rho'(g) = P\rho(g)P^{-1}$ is a representation $Q_8 \to \operatorname{GL}_2(\mathbb{R})$ with $\rho'(-\mathrm{Id}_2) = P(-\mathrm{Id}_2)P^{-1} = -\mathrm{Id}_2$. Replacing $\rho$ by $\rho'$, we may assume $\rho(g) \in O(2)$ for all $g \in Q_8$.
 >
@@ -253,7 +253,7 @@ Notation of the submitted solution. It writes $V_4$ for the Klein four-group, wh
 > [!proof]+ Proof
 > *Idea:* conjugation in $S_4$ relabels the entries of a cycle; the centralizer of $(1\,2\,3)$ in $S_4$ lies in $A_4$, so $s(1\,2\,3)s^{-1}$ is conjugate to $(1\,2\,3)$ inside $A_4$ exactly when $s$ is even.
 >
-> *(Problem Set 11, Problem 11.2(1), as submitted.)* Conjugacy classes of $A_4$ are taken with respect to conjugation by elements of $A_4$: the class of $g \in A_4$ is $\{hgh^{-1} : h \in A_4\}$.
+> *(As submitted.)* Conjugacy classes of $A_4$ are taken with respect to conjugation by elements of $A_4$: the class of $g \in A_4$ is $\{hgh^{-1} : h \in A_4\}$.
 >
 > **The elements of $\boldsymbol{A_4}$.** The $12$ even permutations of $\{1, 2, 3, 4\}$ are
 >
@@ -347,7 +347,7 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 > [!proof]+ Proof
 > *Idea:* a homomorphism to $\mathbb{C}^\times$ is constant on conjugacy classes and trivial on commutators, and $(1\,2)(3\,4)$ is a commutator; so only the value $c$ at $(1\,2\,3)$ is free, with $c^3 = 1$. The three candidates exist because they factor through $A_4/V_4$, a cyclic group of order $3$.
 >
-> *(Problem Set 11, Problem 11.2(2), as submitted.)*
+> *(As submitted.)*
 >
 > **$1$-dimensional representations.** A $1$-dimensional representation of $A_4$ over $\mathbb{C}$ is $V = \mathbb{C}$ with a homomorphism $\rho \colon A_4 \to \operatorname{GL}_1(\mathbb{C}) = \mathbb{C}^\times$, $g$ acting by multiplication by $\rho(g)$. It is automatically simple, since $V \neq 0$ and the only subspaces of $V$ are $0$ and $V$. Two such representations $\rho, \rho'$ are isomorphic if and only if $\rho = \rho'$: an isomorphism is multiplication by some $c \in \mathbb{C}^\times$, and $c\,\rho(g)\,c^{-1} = \rho(g)$ since $\mathbb{C}^\times$ is commutative. Hence the $1$-dimensional simple representations of $A_4$, up to isomorphism, are exactly the homomorphisms $\rho \colon A_4 \to \mathbb{C}^\times$. For such $\rho$ the trace of the $1 \times 1$ matrix $\rho(g)$ is $\rho(g)$ itself, so $\chi_V = \rho$ is a homomorphism into the abelian group $\mathbb{C}^\times$, i.e. a character in the sense of Problem 2.4.
 >
@@ -450,7 +450,7 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 > [!proof]+ Proof
 > *Idea:* the permutation representation is the trivial line plus $U$, so $\chi_U$ is the number of fixed points minus $1$; then $\dim\operatorname{Hom}_{A_4}(U, U) = \frac{1}{12}(9 + 3) = 1$.
 >
-> *(Problem Set 11, Problem 11.2(3), as submitted.)* **The permutation representation.** Let $e_1, e_2, e_3, e_4$ be the standard basis of $P = \mathbb{C}^4$, and let $g \in A_4$ act by the linear map $\rho_P(g)$ determined by
+> *(As submitted.)* **The permutation representation.** Let $e_1, e_2, e_3, e_4$ be the standard basis of $P = \mathbb{C}^4$, and let $g \in A_4$ act by the linear map $\rho_P(g)$ determined by
 >
 > $$
 > \rho_P(g)\, e_i = e_{g(i)} , \qquad i = 1, 2, 3, 4 .

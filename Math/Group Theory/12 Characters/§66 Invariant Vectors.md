@@ -35,7 +35,7 @@ A representation always contains the vectors that no element of $G$ moves. For a
 > [!proof]+ Proof
 > *Idea:* Both traces are the sum of the products $A_{ik}B_{ki}$ over all pairs $(i, k)$.
 >
-> *(Problem Set 8, Problem 8.5(1), as submitted.)* The product $AB$ is an $m \times m$ matrix with $(AB)_{ii} = \sum_{k=1}^n A_{ik}B_{ki}$, and $BA$ is an $n \times n$ matrix with $(BA)_{kk} = \sum_{i=1}^m B_{ki}A_{ik}$. Exchanging the two finite sums and using $A_{ik}B_{ki} = B_{ki}A_{ik}$,
+> *(As submitted.)* The product $AB$ is an $m \times m$ matrix with $(AB)_{ii} = \sum_{k=1}^n A_{ik}B_{ki}$, and $BA$ is an $n \times n$ matrix with $(BA)_{kk} = \sum_{i=1}^m B_{ki}A_{ik}$. Exchanging the two finite sums and using $A_{ik}B_{ki} = B_{ki}A_{ik}$,
 >
 > $$
 > \operatorname{Tr}(AB) = \sum_{i=1}^m (AB)_{ii} = \sum_{i=1}^m \sum_{k=1}^n A_{ik}B_{ki} = \sum_{k=1}^n \sum_{i=1}^m B_{ki}A_{ik} = \sum_{k=1}^n (BA)_{kk} = \operatorname{Tr}(BA).
@@ -67,7 +67,7 @@ A representation always contains the vectors that no element of $G$ moves. For a
 ^cor-66-2
 
 > [!proof]+ Proof
-> *(Problem Set 8, Problem 8.5(2), as submitted.)* Applying (1) (Proposition [[§66 Invariant Vectors#^prop-66-1|§66.1]]) with the $n \times n$ matrices $A = S^{-1}$ and $B = SM$,
+> *(As submitted.)* Applying (1) (Proposition [[§66 Invariant Vectors#^prop-66-1|§66.1]]) with the $n \times n$ matrices $A = S^{-1}$ and $B = SM$,
 >
 > $$
 > \operatorname{Tr}(M) = \operatorname{Tr}(S^{-1}SM) = \operatorname{Tr}\big(S^{-1}(SM)\big) = \operatorname{Tr}\big((SM)S^{-1}\big) = \operatorname{Tr}(SMS^{-1}).
@@ -94,7 +94,7 @@ A representation always contains the vectors that no element of $G$ moves. For a
 > [!proof]+ Proof
 > *Idea:* $M$ is conjugate to the diagonal matrix of its eigenvalues, and conjugation does not change the trace.
 >
-> *(Problem Set 8, Problem 8.5(3), as submitted.)* Since $M$ is diagonalizable, there is an invertible $n \times n$ matrix $P$ with
+> *(As submitted.)* Since $M$ is diagonalizable, there is an invertible $n \times n$ matrix $P$ with
 >
 > $$
 > M = PDP^{-1}, \qquad D = \operatorname{diag}(\lambda_1, \lambda_2, \dots, \lambda_n),
@@ -141,7 +141,7 @@ The trace does not depend on the basis. The matrices $M$, $M'$ of $T$ in two bas
 > [!proof]+ Proof
 > *Idea:* In a basis adapted to $V = \operatorname{Ker}\pi \oplus \operatorname{Im}\pi$, the matrix of $\pi$ is diagonal with entries $1, \ldots, 1, 0, \ldots, 0$.
 >
-> *(Worksheet session 11/9; uses WS 15.1.)* Every $y \in \operatorname{Im}(\pi)$ is $y = \pi(u)$, so $\pi(y) = \pi^2(u) = \pi(u) = y$: $\pi$ is the identity on its image (Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|§62.5]]). Choose a basis $y_1, \ldots, y_r$ of $\operatorname{Im}(\pi)$ and $x_1, \ldots, x_s$ of $\operatorname{Ker}(\pi)$. By WS 15.1 (An Idempotent Splits the Space, Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]) and Bases of a Direct Sum (WS 14.1, Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]]), together they form a basis of $V$. Since $\pi(y_i) = y_i$ and $\pi(x_j) = 0$, in this basis the matrix of $\pi$ is $\operatorname{diag}(1, \ldots, 1, 0, \ldots, 0)$ with $r$ ones, so
+> *(Uses WS 15.1.)* Every $y \in \operatorname{Im}(\pi)$ is $y = \pi(u)$, so $\pi(y) = \pi^2(u) = \pi(u) = y$: $\pi$ is the identity on its image (Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|§62.5]]). Choose a basis $y_1, \ldots, y_r$ of $\operatorname{Im}(\pi)$ and $x_1, \ldots, x_s$ of $\operatorname{Ker}(\pi)$. By WS 15.1 (An Idempotent Splits the Space, Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]) and Bases of a Direct Sum (WS 14.1, Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]]), together they form a basis of $V$. Since $\pi(y_i) = y_i$ and $\pi(x_j) = 0$, in this basis the matrix of $\pi$ is $\operatorname{diag}(1, \ldots, 1, 0, \ldots, 0)$ with $r$ ones, so
 >
 > $$
 > \operatorname{Tr}(\pi) = \underbrace{1_k + \cdots + 1_k}_{r} = r \cdot 1_k, \qquad r = \dim \operatorname{Im}(\pi).
@@ -209,7 +209,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > [!proof]+ Proof
 > *Idea:* Applying $h$ to the average re-indexes the sum; on an invariant vector every term of the sum is $v$.
 >
-> *(Board 11/9.)* *$\operatorname{Im}(\pi) \subseteq V^G$.* Let $v = \pi(u) = \frac{1}{|G|}\sum_g g(u)$, and let $h \in G$. By linearity and the action axiom,
+> *$\operatorname{Im}(\pi) \subseteq V^G$.* Let $v = \pi(u) = \frac{1}{|G|}\sum_g g(u)$, and let $h \in G$. By linearity and the action axiom,
 >
 > $$
 > h(v) = \frac{1}{|G|} \sum_{g \in G} (hg)(u) = \frac{1}{|G|} \sum_{k \in G} k(u) = \pi(u) = v,
@@ -237,7 +237,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 ^prop-66-7
 
 > [!proof]+ Proof
-> *(Board 11/9.)* Let $v \in V$. Then $\pi(v) \in \operatorname{Im}(\pi) = V^G$ by WS 15.3 (Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]](2)), and the second half of that proof shows $\pi(w) = w$ for every $w \in V^G$ (part (1)). So $\pi(\pi(v)) = \pi(v)$.
+> Let $v \in V$. Then $\pi(v) \in \operatorname{Im}(\pi) = V^G$ by WS 15.3 (Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]](2)), and the second half of that proof shows $\pi(w) = w$ for every $w \in V^G$ (part (1)). So $\pi(\pi(v)) = \pi(v)$.
 
 ^pf-66-7
 
@@ -272,7 +272,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 ^cor-66-8
 
 > [!proof]+ Proof
-> *(Board 11/9.)* $\pi$ is idempotent (WS 15.4, Proposition [[§66 Invariant Vectors#^prop-66-7|§66.7]]), so $V = \operatorname{Ker}(\pi) \oplus \operatorname{Im}(\pi)$ (WS 15.1, Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]), and $\operatorname{Im}(\pi) = V^G$ (WS 15.3, Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]](2)).
+> $\pi$ is idempotent (WS 15.4, Proposition [[§66 Invariant Vectors#^prop-66-7|§66.7]]), so $V = \operatorname{Ker}(\pi) \oplus \operatorname{Im}(\pi)$ (WS 15.1, Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]), and $\operatorname{Im}(\pi) = V^G$ (WS 15.3, Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]](2)).
 >
 > *$\pi$ is a homomorphism of representations.* *(Not from class; filled in.)* Let $g \in G$ and $v \in V$. Right multiplication $h \mapsto hg$ is a bijection $G \to G$, so
 >
@@ -343,7 +343,7 @@ So Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-9|§62.9]] is Proposit
 > [!proof]+ Proof
 > *Idea:* $\dim V^G$ is the trace of the averaging operator, and the trace is linear.
 >
-> *(Board 11/9.)* Since $\mathbb{Q} \subseteq k$, $|G| \cdot 1_k$ is the nonzero rational number $|G|$, so $\pi$ is defined. Since $\pi$ is idempotent with image $V^G$ (WS 15.3–15.4, Propositions [[§66 Invariant Vectors#^prop-66-6|§66.6]] and [[§66 Invariant Vectors#^prop-66-7|§66.7]]), WS 15.2 (Proposition [[§66 Invariant Vectors#^prop-66-4|§66.4]], with $\mathbb{Q} \subseteq k$) gives $\dim V^G = \dim \operatorname{Im}(\pi) = \operatorname{Tr}(\pi)$. The trace is linear (adding matrices adds traces, scaling scales them), so
+> Since $\mathbb{Q} \subseteq k$, $|G| \cdot 1_k$ is the nonzero rational number $|G|$, so $\pi$ is defined. Since $\pi$ is idempotent with image $V^G$ (WS 15.3–15.4, Propositions [[§66 Invariant Vectors#^prop-66-6|§66.6]] and [[§66 Invariant Vectors#^prop-66-7|§66.7]]), WS 15.2 (Proposition [[§66 Invariant Vectors#^prop-66-4|§66.4]], with $\mathbb{Q} \subseteq k$) gives $\dim V^G = \dim \operatorname{Im}(\pi) = \operatorname{Tr}(\pi)$. The trace is linear (adding matrices adds traces, scaling scales them), so
 >
 > $$
 > \operatorname{Tr}(\pi) = \operatorname{Tr}\Big( \frac{1}{|G|} \sum_{g \in G} \rho_V(g) \Big) = \frac{1}{|G|} \sum_{g \in G} \operatorname{Tr} \rho_V(g).

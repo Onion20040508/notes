@@ -51,7 +51,7 @@ Many things in representation theory can be computed from characters, starting w
 ^prop-67-1
 
 > [!proof]+ Proof
-> *(Lecture 11/9; part (2) is also WS 18.1; part (1) not from class.)* **(1)** *(Not from class; filled in.)* $e$ acts as the identity (action axiom), whose matrix in any basis is the identity matrix, of trace $(\dim V) \cdot 1_k$.
+> *(Part (2) is also WS 18.1; part (1) not from class.)* **(1)** *(Not from class; filled in.)* $e$ acts as the identity (action axiom), whose matrix in any basis is the identity matrix, of trace $(\dim V) \cdot 1_k$.
 >
 > **(2)** *(Board 11/9.)* Since $\rho_V$ is a homomorphism (Representations Are Homomorphisms to $GL(V)$, Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]),
 >

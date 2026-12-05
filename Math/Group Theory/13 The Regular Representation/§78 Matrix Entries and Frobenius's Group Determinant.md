@@ -47,7 +47,7 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 > [!proof]+ Proof
 > *Idea:* the column of $\rho_{\mathbb{C}G}(h)$ for $g_2$ is the basis vector $e_{hg_2}$; so each position of the matrix is occupied by exactly one $h$.
 >
-> *(Lecture 12/4, the class's solution of the last problem of WS 19; (3) and the details written out.)* **(1)** The column of the matrix of a linear map indexed by $g_2$ lists the coordinates of the image of the basis vector $e_{g_2}$. In the regular representation $\rho_{\mathbb{C}G}(h)(e_{g_2}) = e_{hg_2}$ (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]). So the column $g_2$ of $\rho_{\mathbb{C}G}(h)$ has a single entry $1$, in row $g_1 = hg_2$, and $0$ elsewhere. Finally $g_1 = hg_2$ holds exactly when $g_1g_2^{-1} = h$ (multiply on the right by $g_2^{-1}$, respectively by $g_2$).
+> *(The class's solution of the last problem of WS 19; (3) and the details written out.)* **(1)** The column of the matrix of a linear map indexed by $g_2$ lists the coordinates of the image of the basis vector $e_{g_2}$. In the regular representation $\rho_{\mathbb{C}G}(h)(e_{g_2}) = e_{hg_2}$ (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]). So the column $g_2$ of $\rho_{\mathbb{C}G}(h)$ has a single entry $1$, in row $g_1 = hg_2$, and $0$ elsewhere. Finally $g_1 = hg_2$ holds exactly when $g_1g_2^{-1} = h$ (multiply on the right by $g_2^{-1}$, respectively by $g_2$).
 >
 > **(2)** The entries of a linear combination of matrices are the same linear combination of the entries:
 >
@@ -129,7 +129,7 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 > [!proof]+ Proof
 > *Idea:* compare values at every point of $\mathbb{C}^G$, where the polynomials become determinants of the maps $\phi_V(x)$, and use Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]].
 >
-> *(Board 12/4: “each $S_i$ block contributes a factor of $\det\sum_g a_g\rho_{S_i}(g)$”, which “has degree $\dim S_i$ as a polynomial”; written out.)* Two standard facts are used. First, a polynomial in finitely many variables over $\mathbb{C}$ that vanishes at every point is the zero polynomial, because $\mathbb{C}$ is infinite; so two polynomials are equal as soon as they have the same value at every point $c \in \mathbb{C}^G$. Second, the determinant is a polynomial in the entries, so evaluating the entries at $c$ and then taking the determinant gives $\Phi_V(c) = \det\big[\phi_V(x_c)\big]_B$, where $x_c = \sum_g c_ge_g$. Fix $c$ and write $x = x_c$.
+> *(On the board: “each $S_i$ block contributes a factor of $\det\sum_g a_g\rho_{S_i}(g)$”, which “has degree $\dim S_i$ as a polynomial”; written out.)* Two standard facts are used. First, a polynomial in finitely many variables over $\mathbb{C}$ that vanishes at every point is the zero polynomial, because $\mathbb{C}$ is infinite; so two polynomials are equal as soon as they have the same value at every point $c \in \mathbb{C}^G$. Second, the determinant is a polynomial in the entries, so evaluating the entries at $c$ and then taking the determinant gives $\Phi_V(c) = \det\big[\phi_V(x_c)\big]_B$, where $x_c = \sum_g c_ge_g$. Fix $c$ and write $x = x_c$.
 >
 > **(1)** If $B'$ is another basis of $V$ and $P$ is the change-of-basis matrix, then $[A]_{B'} = P^{-1}[A]_BP$ for every linear map $A: V \to V$. So $\det[\phi_V(x)]_{B'} = \det(P^{-1})\det[\phi_V(x)]_B\det(P) = \det[\phi_V(x)]_B$: the two polynomials have the same value at every $c$, so they are equal. Now let $T: V \to W$ be an isomorphism of representations and give $W$ the basis $T(B)$. By Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1), $\phi_W(x)\circ T = T \circ \phi_V(x)$. If $\phi_V(x)(b) = \sum_{b' \in B} M_{b'b}\,b'$, then
 >
@@ -172,7 +172,7 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 > [!proof]+ Proof
 > *Idea:* in a basis adapted to $\mathbb{C}G \cong \bigoplus_i S_i^{\oplus\dim S_i}$, the matrix $\sum_g a_g\rho_{\mathbb{C}G}(g)$ is block diagonal, with $\dim S_i$ blocks $\sum_g a_g\rho_{S_i}(g)$ for each $i$.
 >
-> *(Lecture 12/4; written out with Lemma [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]].)* By WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]), $\mathbb{C}G$ is isomorphic to the external direct sum $E = \bigoplus_{i=1}^r S_i^{\oplus\dim S_i}$, which has $\dim S_i$ summands equal to $S_i$ for each $i$. So
+> *(Written out with Lemma [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]].)* By WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]), $\mathbb{C}G$ is isomorphic to the external direct sum $E = \bigoplus_{i=1}^r S_i^{\oplus\dim S_i}$, which has $\dim S_i$ summands equal to $S_i$ for each $i$. So
 >
 > $$
 > \Phi_{\mathbb{C}G} = \Phi_E = \prod_{i=1}^r \underbrace{\Phi_{S_i}\cdots\Phi_{S_i}}_{\dim S_i} = \prod_{i=1}^r \Phi_{S_i}^{\,\dim S_i},
@@ -247,7 +247,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 > [!proof]+ Proof
 > *Idea:* as for Proposition [[§68 Homomorphisms Between Representations#^prop-68-1|§68.1]]: in the permutation formula, only the product of the diagonal entries reaches degree $d - 1$ in $a_e$, and the sum of the diagonal entries is a trace.
 >
-> *((2) lecture 12/4, which used that the coefficient of $\lambda^{d-1}$ in a characteristic polynomial is $\pm$ the trace; (1) not from class.)* **(1)** Fix a basis of $V$. Since $\rho_V(e) = \mathrm{Id}$, the matrix in Definition [[§78 Matrix Entries and Frobenius's Group Determinant#^def-78-1|§78.1]] is $a_e\mathrm{Id} + M$ with $M = \sum_{g \neq e}a_g[\rho_V(g)]$, whose entries do not involve $a_e$. Its diagonal entries are $a_e + M_{ii}$, its off-diagonal entries $M_{ij}$ ($i \neq j$). In the permutation formula
+> *((2) uses, as in the lecture, that the coefficient of $\lambda^{d-1}$ in a characteristic polynomial is $\pm$ the trace.)* **(1)** Fix a basis of $V$. Since $\rho_V(e) = \mathrm{Id}$, the matrix in Definition [[§78 Matrix Entries and Frobenius's Group Determinant#^def-78-1|§78.1]] is $a_e\mathrm{Id} + M$ with $M = \sum_{g \neq e}a_g[\rho_V(g)]$, whose entries do not involve $a_e$. Its diagonal entries are $a_e + M_{ii}$, its off-diagonal entries $M_{ij}$ ($i \neq j$). In the permutation formula
 >
 > $$
 > \Phi_V = \sum_{\sigma \in S_d}\operatorname{sgn}(\sigma)\prod_{i=1}^d (a_e\mathrm{Id} + M)_{i\sigma(i)},

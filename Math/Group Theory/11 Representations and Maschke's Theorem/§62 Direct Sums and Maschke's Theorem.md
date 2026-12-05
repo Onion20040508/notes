@@ -93,7 +93,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 > [!proof]+ Proof
 > *Idea:* Column $k$ of a matrix records the image of the $k$-th basis vector, and subrepresentations are mapped into themselves.
 >
-> *(Lecture 11/4.)* Column $i \leq m$ records $gu_i$, which lies in $U$ because $U$ is a subrepresentation (Definition [[§61 Representations and Subrepresentations#^def-61-3|§61.3]]); so it is a combination of the $u$'s alone, with the coefficients of column $i$ of $\rho_U(g)$, and zeros in the $v$-rows. Likewise $gv_j \in V$ gives column $j$ of $\rho_V(g)$ with zeros in the $u$-rows.
+> Column $i \leq m$ records $gu_i$, which lies in $U$ because $U$ is a subrepresentation (Definition [[§61 Representations and Subrepresentations#^def-61-3|§61.3]]); so it is a combination of the $u$'s alone, with the coefficients of column $i$ of $\rho_U(g)$, and zeros in the $v$-rows. Likewise $gv_j \in V$ gives column $j$ of $\rho_V(g)$ with zeros in the $u$-rows.
 
 ^pf-62-2
 
@@ -115,7 +115,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 > [!proof]+ Proof
 > *Idea:* Only the $U$-columns are controlled.
 >
-> *(Lecture 11/4.)* As in Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]], $gu_i \in U$ gives the first $m$ columns: $\rho_U(g)$ on top, zeros below. Nothing is known about $gv_j$, which may have components along both the $u$'s and the $v$'s; in Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-1|§62.1]](3), $ge_3 = u - e_2 - e_3$ has a $u$-component.
+> As in Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]], $gu_i \in U$ gives the first $m$ columns: $\rho_U(g)$ on top, zeros below. Nothing is known about $gv_j$, which may have components along both the $u$'s and the $v$'s; in Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-1|§62.1]](3), $ge_3 = u - e_2 - e_3$ has a $u$-component.
 
 ^pf-62-3
 
@@ -178,7 +178,7 @@ Maschke's theorem is proved by building a projection onto $U$ that commutes with
 ^lem-62-5
 
 > [!proof]+ Proof
-> *(Problem Set 9, Problem 9.2, first step, as submitted.)* Let $w \in \operatorname{Im}(\pi)$, say $w = \pi(v)$ for some $v \in V$. Then
+> *(First step, as submitted.)* Let $w \in \operatorname{Im}(\pi)$, say $w = \pi(v)$ for some $v \in V$. Then
 >
 > $$
 > \pi(w) = \pi^2(v) = \pi(v) = w.
@@ -200,7 +200,7 @@ Maschke's theorem is proved by building a projection onto $U$ that commutes with
 > [!proof]+ Proof
 > *Idea:* $v - \pi(v)$ is killed by $\pi$, and a vector in both pieces satisfies $v = \pi(v) = 0$.
 >
-> *(Problem Set 9, Problem 9.2, as submitted; its first step is Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|§62.5]].)* Since $\pi$ is linear, $\operatorname{Ker}(\pi)$ and $\operatorname{Im}(\pi)$ are subspaces of $V$. Throughout, $v$ denotes an arbitrary element of $V$, $u$ an element of $\operatorname{Ker}(\pi)$, and $w$ an element of $\operatorname{Im}(\pi)$.
+> *(As submitted; its first step is Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|§62.5]].)* Since $\pi$ is linear, $\operatorname{Ker}(\pi)$ and $\operatorname{Im}(\pi)$ are subspaces of $V$. Throughout, $v$ denotes an arbitrary element of $V$, $u$ an element of $\operatorname{Ker}(\pi)$, and $w$ an element of $\operatorname{Im}(\pi)$.
 >
 > **$V = \operatorname{Ker}(\pi) + \operatorname{Im}(\pi)$.** Let $v \in V$, and set $u = v - \pi(v)$ and $w = \pi(v)$. Then $w \in \operatorname{Im}(\pi)$, and
 >
@@ -262,7 +262,7 @@ Maschke's theorem is proved by building a projection onto $U$ that commutes with
 > [!proof]+ Proof
 > *Idea:* Extend a basis of $U$ to a basis of $W$; keep the vectors of $U$ and send the others to $0$.
 >
-> *(Problem Set 9, Problem 9.3(1), as submitted.)* Let $e_1, \ldots, e_m$ be a basis of $U$. Since every linearly independent list in $W$ extends to a basis of $W$ (Axler 2.32), we may extend it to a basis $e_1, \ldots, e_n$ of $W$. Since a linear map is determined by its values on a basis (Axler 3.4), there is a unique linear map $P: W \to W$ with
+> *(As submitted.)* Let $e_1, \ldots, e_m$ be a basis of $U$. Since every linearly independent list in $W$ extends to a basis of $W$ (Axler 2.32), we may extend it to a basis $e_1, \ldots, e_n$ of $W$. Since a linear map is determined by its values on a basis (Axler 3.4), there is a unique linear map $P: W \to W$ with
 >
 > $$
 > P(e_i) = e_i \quad (1 \leq i \leq m), \qquad P(e_i) = 0 \quad (m < i \leq n).
@@ -305,7 +305,7 @@ Such a $P$ depends on the choice of the extra basis vectors $e_{m+1}, \ldots, e_
 > [!proof]+ Proof
 > *Idea:* Moving $g$ inside the sum re-indexes it by $h \mapsto hg$.
 >
-> *(Problem Set 9, Problem 9.3(2) and (3), as submitted. The computation uses neither that $P$ is idempotent nor that $W' = W$.)* *$\pi$ is linear.* For each $h \in G$, the map $w \mapsto h^{-1}P(hw)$ is the composition of the linear maps $w \mapsto hw$, $P$, and $v \mapsto h^{-1}v$, hence linear. Since $|G| \neq 0$ in $k$, the scalar $\frac{1}{|G|}$ exists, and $\pi$ is a scalar multiple of a finite sum of linear maps, hence linear.
+> *(As submitted. The computation uses neither that $P$ is idempotent nor that $W' = W$.)* *$\pi$ is linear.* For each $h \in G$, the map $w \mapsto h^{-1}P(hw)$ is the composition of the linear maps $w \mapsto hw$, $P$, and $v \mapsto h^{-1}v$, hence linear. Since $|G| \neq 0$ in $k$, the scalar $\frac{1}{|G|}$ exists, and $\pi$ is a scalar multiple of a finite sum of linear maps, hence linear.
 >
 > *$\pi$ is a homomorphism of representations.* Let $g \in G$ and $w \in W$. Since $g$ acts linearly on $W'$, it commutes with finite sums and with the scalar $\frac{1}{|G|}$, so, writing the summation index as $h'$,
 >
@@ -337,7 +337,7 @@ Such a $P$ depends on the choice of the extra basis vectors $e_{m+1}, \ldots, e_
 > [!proof]+ Proof
 > *Idea:* Start from any idempotent $P$ with image $U$ and average it over $G$. The average $\pi$ is still an idempotent with image $U$, and it commutes with $G$, so its kernel is a complementary subrepresentation.
 >
-> *(Problem Set 9, Problem 9.3, as submitted.)* **Step 1: an idempotent with image $U$.** By Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]] (PS 9.3(1)) there is an idempotent linear map $P: W \to W$ with image $U$. It is not required to be a homomorphism of representations. Define
+> *(As submitted.)* **Step 1: an idempotent with image $U$.** By Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]] (PS 9.3(1)) there is an idempotent linear map $P: W \to W$ with image $U$. It is not required to be a homomorphism of representations. Define
 >
 > $$
 > \pi(w) = \frac{1}{|G|}\sum_{h \in G} h^{-1}P(hw).
@@ -387,7 +387,7 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 > [!proof]+ Proof
 > *Idea:* A complement is a line $\mathbb{R}(a, 1)$, and $\rho(1)$ slides $(a, 1)$ to $(a + 1, 1)$, off that line.
 >
-> *(Problem Set 9, Problem 9.4(1), as submitted.)* *$\mathbb{R}e_1$ is a subrepresentation.* $\mathbb{R}e_1$ is a subspace of $\mathbb{R}^2$, and for $x \in \mathbb{Z}$ and $a \in \mathbb{R}$,
+> *(As submitted.)* *$\mathbb{R}e_1$ is a subrepresentation.* $\mathbb{R}e_1$ is a subspace of $\mathbb{R}^2$, and for $x \in \mathbb{Z}$ and $a \in \mathbb{R}$,
 >
 > $$
 > \rho(x)\begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}\begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} a \\ 0 \end{pmatrix} \in \mathbb{R}e_1.
@@ -411,7 +411,7 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 ^ex-62-4
 
 > [!proof]+ Proof
-> *(PS 9.4(2); recalled at the end of the lecture of 11/20 ([[§72 Representations of Cyclic Groups|§72]]).)* *(Problem Set 9, Problem 9.4(2), as submitted.)* *$\mathbb{F}e_1$ is a subrepresentation.* $\mathbb{F}e_1$ is a subspace of $\mathbb{F}^2$, and for $x \in \mathbb{Z}/p\mathbb{Z}$ and $a \in \mathbb{F}$,
+> *(Recalled at the end of the lecture of 11/20 ([[§72 Representations of Cyclic Groups|§72]]).)* *(Problem Set 9, Problem 9.4(2), as submitted.)* *$\mathbb{F}e_1$ is a subrepresentation.* $\mathbb{F}e_1$ is a subspace of $\mathbb{F}^2$, and for $x \in \mathbb{Z}/p\mathbb{Z}$ and $a \in \mathbb{F}$,
 >
 > $$
 > \rho(x)\begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}\begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} a \\ 0 \end{pmatrix} \in \mathbb{F}e_1.
@@ -428,7 +428,7 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 ^pf-ex-62-4
 
 > [!proof]+ Second proof of both examples (block diagonal form)
-> *(Not from class.)* Let $k$ be $\mathbb{R}$ or $\mathbb{F}$, and suppose $k^2 = ke_1 \oplus V$ with $V$ a subrepresentation, say $V = kv$. By Bases of a Direct Sum (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]]), $(e_1, v)$ is a basis of $k^2$, and by Direct Sums Give Block Diagonal Matrices (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]) the matrix of $\rho(1)$ in this basis is diagonal: $\rho(1)e_1 = e_1$ and $\rho(1)v = cv$ for some $c \in k$. The trace does not depend on the basis (the remark *Checking Answers in Different Bases* in [[§61 Representations and Subrepresentations|§61]]), and in the standard basis $\operatorname{Tr}\rho(1) = 1 + 1$. So $1 + c = 1 + 1$, and $c = 1$. Then $\rho(1)$ fixes both basis vectors, so $\rho(1) = I$. But $\rho(1) = \left(\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\right) \neq I$, since $1 \neq 0$ in $k$. In other words, a complement would make the shear $\rho(1)$ diagonalizable, and a diagonalizable matrix whose eigenvalues are all $1$ is $I$.
+> *(Recalled at the end of the lecture of 11/20 ([[§72 Representations of Cyclic Groups|§72]]).)* Let $k$ be $\mathbb{R}$ or $\mathbb{F}$, and suppose $k^2 = ke_1 \oplus V$ with $V$ a subrepresentation, say $V = kv$. By Bases of a Direct Sum (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]]), $(e_1, v)$ is a basis of $k^2$, and by Direct Sums Give Block Diagonal Matrices (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]) the matrix of $\rho(1)$ in this basis is diagonal: $\rho(1)e_1 = e_1$ and $\rho(1)v = cv$ for some $c \in k$. The trace does not depend on the basis (the remark *Checking Answers in Different Bases* in [[§61 Representations and Subrepresentations|§61]]), and in the standard basis $\operatorname{Tr}\rho(1) = 1 + 1$. So $1 + c = 1 + 1$, and $c = 1$. Then $\rho(1)$ fixes both basis vectors, so $\rho(1) = I$. But $\rho(1) = \left(\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\right) \neq I$, since $1 \neq 0$ in $k$. In other words, a complement would make the shear $\rho(1)$ diagonalizable, and a diagonalizable matrix whose eigenvalues are all $1$ is $I$.
 
 ^pf-ex-62-4-2
 

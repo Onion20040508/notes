@@ -168,7 +168,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > [!proof]+ Proof
 > *Idea:* Put bases of $U_1$ and $U_2$ side by side; the direct sum holds exactly when the resulting $3 \times 3$ matrix is invertible, and its determinant is $3$.
 >
-> *(Board 11/2.)* $k^3 = U_1 \oplus U_2$ means $U_1 \cap U_2 = \{0\}$ and $U_1 + U_2 = k^3$ ([[§3 Subspaces#^ladr-1-46|LADR 1.46]]), i.e. every vector can be written uniquely as $c_1(1,1,1) + c_2(1,-1,0) + c_3(0,1,-1)$. (Here $(1,-1,0), (0,1,-1)$ is another basis of $U_2$.) That is the same as the matrix with these three columns being invertible, which holds iff its determinant is nonzero ([[§37 Determinants#^ladr-9-50|LADR 9.50]]):
+> $k^3 = U_1 \oplus U_2$ means $U_1 \cap U_2 = \{0\}$ and $U_1 + U_2 = k^3$ ([[§3 Subspaces#^ladr-1-46|LADR 1.46]]), i.e. every vector can be written uniquely as $c_1(1,1,1) + c_2(1,-1,0) + c_3(0,1,-1)$. (Here $(1,-1,0), (0,1,-1)$ is another basis of $U_2$.) That is the same as the matrix with these three columns being invertible, which holds iff its determinant is nonzero ([[§37 Determinants#^ladr-9-50|LADR 9.50]]):
 >
 > $$
 > \det \begin{pmatrix} 1 & 1 & 0 \\ 1 & -1 & 1 \\ 1 & 0 & -1 \end{pmatrix} = 1 + 1 + 1 = 3.
@@ -230,7 +230,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > [!proof]+ Proof
 > *Idea:* $\varphi$ commutes with the action, so the action carries the kernel and the image into themselves.
 >
-> *(Board 11/16, where the proposition was proved for use in WS 17.2.)* That $\varphi$ is a homomorphism of $G$-representations means $g\varphi(u) = \varphi(gu)$ for all $g \in G$ and $u \in U$. A subrepresentation is a subspace that is closed under the action of $G$, and both properties are checked for each of the two sets.
+> *(Proved for use in WS 17.2.)* That $\varphi$ is a homomorphism of $G$-representations means $g\varphi(u) = \varphi(gu)$ for all $g \in G$ and $u \in U$. A subrepresentation is a subspace that is closed under the action of $G$, and both properties are checked for each of the two sets.
 >
 > **(1)** *(Also the argument of Problem Set 9, Problem 9.3(3), as submitted, with $\varphi$ in place of $\pi$.)* Since $\varphi$ is linear, $\operatorname{Ker}\varphi$ is a subspace of $U$. Let $u \in \operatorname{Ker}\varphi$ and $g \in G$. Then, since $g$ acts linearly,
 >

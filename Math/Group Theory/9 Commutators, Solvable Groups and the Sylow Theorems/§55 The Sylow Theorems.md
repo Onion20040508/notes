@@ -72,7 +72,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* Some $G$-orbit in $\Gamma/\Pi$ has size prime to $p$; its [[§26 Stabilizers and Fixed Points#^def-26-1|stabilizer]] is Sylow in $G$.
 >
-> *(Class 10/14.)* Write $|\Gamma| = p^k m$ and $|G| = p^l n$ with $p \nmid m$ and $p \nmid n$, so $|\Pi| = p^k$; we must find a subgroup of $G$ of order $p^l$. Let $X = \Gamma/\Pi$, so $|X| = [\Gamma : \Pi] = m \not\equiv 0 \pmod p$ (Lagrange, [[§29 The Index and Lagrange's Theorem#^thm-29-2|Theorem §29.2]]). Let $G$ act on $X$ by left multiplication, the restriction to $G$ of the action of $\Gamma$ on its cosets.
+> Write $|\Gamma| = p^k m$ and $|G| = p^l n$ with $p \nmid m$ and $p \nmid n$, so $|\Pi| = p^k$; we must find a subgroup of $G$ of order $p^l$. Let $X = \Gamma/\Pi$, so $|X| = [\Gamma : \Pi] = m \not\equiv 0 \pmod p$ (Lagrange, [[§29 The Index and Lagrange's Theorem#^thm-29-2|Theorem §29.2]]). Let $G$ act on $X$ by left multiplication, the restriction to $G$ of the action of $\Gamma$ on its cosets.
 >
 > *An orbit of size prime to $p$.* $X$ breaks up into $G$-orbits (Orbits Partition $X$, [[§27 Orbits#^prop-27-1|Proposition §27.1]]), and $|X|$ is the sum of their sizes. Since $p \nmid |X|$, at least one orbit $G \cdot (\gamma\Pi)$, with $\gamma \in \Gamma$, has size $\not\equiv 0 \pmod p$.
 >
@@ -106,7 +106,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* Embed $G$ in $GL_n(\mathbb{F}_p)$, which has a Sylow $p$-subgroup, and apply WS 10.3.
 >
-> *(Class 10/14.)* Let $G$ be finite with $|G| = n$. By Every Finite Group Is a Matrix Group ([[§25 Actions#^cor-25-6|Corollary §25.6]]), $G$ is isomorphic to a subgroup $G'$ of $\Gamma = GL_n(\mathbb{F}_p)$, and $\Gamma$ has a Sylow $p$-subgroup $\Pi$, the unitriangular matrices (WS 10.2, [[§54 p-Groups and Sylow Subgroups#^prop-54-5|Proposition §54.5]]). By WS 10.3(1) ([[§55 The Sylow Theorems#^prop-55-3|Proposition §55.3]]), $G'$ has a Sylow $p$-subgroup; its preimage under the isomorphism $G \to G'$ is a Sylow $p$-subgroup of $G$. (The order of $GL_n(\mathbb{F}_p)$ that WS 10.2 uses is [[§54 p-Groups and Sylow Subgroups#^prop-54-4|Proposition §54.4]], PS 6.4.)
+> Let $G$ be finite with $|G| = n$. By Every Finite Group Is a Matrix Group ([[§25 Actions#^cor-25-6|Corollary §25.6]]), $G$ is isomorphic to a subgroup $G'$ of $\Gamma = GL_n(\mathbb{F}_p)$, and $\Gamma$ has a Sylow $p$-subgroup $\Pi$, the unitriangular matrices (WS 10.2, [[§54 p-Groups and Sylow Subgroups#^prop-54-5|Proposition §54.5]]). By WS 10.3(1) ([[§55 The Sylow Theorems#^prop-55-3|Proposition §55.3]]), $G'$ has a Sylow $p$-subgroup; its preimage under the isomorphism $G \to G'$ is a Sylow $p$-subgroup of $G$. (The order of $GL_n(\mathbb{F}_p)$ that WS 10.2 uses is [[§54 p-Groups and Sylow Subgroups#^prop-54-4|Proposition §54.4]], PS 6.4.)
 
 ^pf-55-4
 
@@ -155,7 +155,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* WS 10.3(2) with $\Gamma = G$, $\Pi = P_1$ puts $P_2$ inside some $gP_1g^{-1}$, $g \in G$.
 >
-> *(Lecture 10/16.)* Let $|G| = p^k m$ with $p \nmid m$, so $|P_1| = |P_2| = p^k$. Apply WS 10.3(2) (Proposition [[§55 The Sylow Theorems#^prop-55-3|§55.3]]) with $\Gamma = G$, $\Pi = P_1$, and the subgroup $P_2$ in the role of $G$: there is $g \in G$ such that $P_2 \cap gP_1g^{-1}$ is a Sylow $p$-subgroup of $P_2$. Since $|P_2| = p^k$, a Sylow $p$-subgroup of $P_2$ has $p^k$ elements, so it is $P_2$ itself:
+> Let $|G| = p^k m$ with $p \nmid m$, so $|P_1| = |P_2| = p^k$. Apply WS 10.3(2) (Proposition [[§55 The Sylow Theorems#^prop-55-3|§55.3]]) with $\Gamma = G$, $\Pi = P_1$, and the subgroup $P_2$ in the role of $G$: there is $g \in G$ such that $P_2 \cap gP_1g^{-1}$ is a Sylow $p$-subgroup of $P_2$. Since $|P_2| = p^k$, a Sylow $p$-subgroup of $P_2$ has $p^k$ elements, so it is $P_2$ itself:
 >
 > $$ P_2 \cap gP_1g^{-1} = P_2, \qquad\text{that is,}\qquad P_2 \subseteq gP_1g^{-1}. $$
 >
@@ -211,7 +211,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* Let $P$ act on the Sylow $p$-subgroups by conjugation; $P$ is its only fixed point.
 >
-> *(Lecture 10/16.)* Let $|G| = p^k m$ with $p \nmid m$, and let $X$ be the set of Sylow $p$-subgroups of $G$. $X$ is nonempty by the First Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]]); fix $P \in X$.
+> Let $|G| = p^k m$ with $p \nmid m$, and let $X$ be the set of Sylow $p$-subgroups of $G$. $X$ is nonempty by the First Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]]); fix $P \in X$.
 >
 > *The action.* $G$ acts on $X$ by conjugation, $g \star Q = gQg^{-1}$: $gQg^{-1}$ is a subgroup with $|gQg^{-1}| = |Q|$ (Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]]), so it lies in $X$, and the action axioms are checked as for the conjugation action on elements (Proposition [[§34 Conjugation as an Action and the Class Equation#^prop-34-1|§34.1]]). By the Second Sylow Theorem there is only one orbit. Restrict the action to $P$.
 >
@@ -305,7 +305,7 @@ tags: [group-theory, math493]
 ^prop-55-11
 
 > [!proof]+ Proof
-> *(Lecture 10/16, stated after the case $|G| = 15$ (proof filled in); second proof PS 8.3(1).)* *Idea:* Sylow counting forces $n_p = n_q = 1$; the two normal cyclic Sylow subgroups split $G$.
+> *(Stated after the case $|G| = 15$ (proof filled in); second proof PS 8.3(1).)* *Idea:* Sylow counting forces $n_p = n_q = 1$; the two normal cyclic Sylow subgroups split $G$.
 >
 > *(Filled in, following the case $|G| = 15$.)* The divisors of $pq$ are $1, p, q, pq$.
 >
@@ -324,7 +324,7 @@ tags: [group-theory, math493]
 > [!proof]+ Second proof (the product formula)
 > *Idea:* Both Sylow subgroups are normal with trivial intersection, so their elements commute; the product formula gives $PQ = G$, and $(y, x) \mapsto yx$ is an isomorphism $Q \times P \to G$.
 >
-> *(Problem Set 8, Problem 8.3(1), as submitted. There $P$ is a $p$-Sylow subgroup and $Q$ a $q$-Sylow subgroup of $G$, and the claim is that $P$ and $Q$ are normal and $G \cong Q \times P$.)*
+> *(As submitted. There $P$ is a $p$-Sylow subgroup and $Q$ a $q$-Sylow subgroup of $G$, and the claim is that $P$ and $Q$ are normal and $G \cong Q \times P$.)*
 >
 > **Conjugates of Sylows.** A conjugate of an $r$-Sylow subgroup is an $r$-Sylow subgroup. Hence if $n_r = 1$, then $gRg^{-1} = R$ for the unique $r$-Sylow $R$ and every $g \in G$, so $R$ is normal.
 >
@@ -400,7 +400,7 @@ The **standard flag** $\mathcal{F}_0$ has $V_i = \langle e_1, \ldots, e_i \rangl
 ^prop-55-12
 
 > [!proof]+ Proof
-> *(Office hours 11/4 (the orders); the flag picture not from class.)* *Idea:* A flag is the same as a basis up to upper triangular change; the columns of $g$ are such a basis.
+> *(The orders are from the office hours; the flag picture is not from class.)* *Idea:* A flag is the same as a basis up to upper triangular change; the columns of $g$ are such a basis.
 >
 > *(Not from class.)* *Transitive:* given a flag $(V_i)$, choose $v_i \in V_i \setminus V_{i-1}$ for $i = 1, \ldots, n$. By induction on $i$, $v_1, \ldots, v_i$ is a basis of $V_i$: it is independent because $v_i \notin V_{i-1} = \langle v_1, \ldots, v_{i-1} \rangle$, and $\dim V_i = i$. The matrix $g$ with columns $v_1, \ldots, v_n$ is invertible and $g\langle e_1, \ldots, e_i \rangle = \langle v_1, \ldots, v_i \rangle = V_i$, so $g\mathcal{F}_0 = (V_i)$.
 >

@@ -25,7 +25,7 @@ In [[§55 The Sylow Theorems|§55]], a group of order $pq$ with $q \not\equiv 1 
 > [!proof]+ Proof
 > *Idea:* $n_q$ divides $p$ and is $\equiv 1 \pmod q$, so $n_q = 1$; the product formula gives $QP = G$, and $(y, x) \mapsto yx$ turns the semidirect multiplication into the multiplication of $G$.
 >
-> *(Problem Set 8, Problem 8.3(2), as submitted, under the assumption $q \equiv 1 \pmod p$ of Problem 8.3(2). The assumption enters only in the sentence that both divisors of $q$ are congruent to $1$ modulo $p$; without it, $n_p \in \{1, q\}$ still holds because $n_p$ divides $q$, and the rest of the argument is unchanged. “As in (1)” refers to Problem 8.3(1), the second proof of Proposition [[§55 The Sylow Theorems#^prop-55-11|§55.11]].)*
+> *(As submitted, under the assumption $q \equiv 1 \pmod p$ of Problem 8.3(2). The assumption enters only in the sentence that both divisors of $q$ are congruent to $1$ modulo $p$; without it, $n_p \in \{1, q\}$ still holds because $n_p$ divides $q$, and the rest of the argument is unchanged. “As in (1)” refers to Problem 8.3(1), the second proof of Proposition [[§55 The Sylow Theorems#^prop-55-11|§55.11]].)*
 >
 > **Sylow counts.** As in (1), $n_q \mid p$ and $n_q \equiv 1 \pmod q$ force $n_q = 1$, so $Q$ is normal in $G$. On the other hand, $n_p \mid q$ and $n_p \equiv 1 \pmod p$, and now both divisors $1$ and $q$ of $q$ are congruent to $1$ modulo $p$, so $n_p \in \{1, q\}$ and $P$ need not be normal.
 >
@@ -88,7 +88,7 @@ $$
 > [!proof]+ Proof
 > *Idea:* A homomorphism out of $\mathbb{Z}/q\mathbb{Z}$ is determined by the image $a$ of $1$, and it is injective only if $a \neq 0$.
 >
-> *(Problem Set 8, Problem 8.3(3), as submitted; there $Q = \mathbb{Z}/q\mathbb{Z}$.)* For $a \in (\mathbb{Z}/q\mathbb{Z})^\times$, define $\alpha_a \colon \mathbb{Z}/q\mathbb{Z} \to \mathbb{Z}/q\mathbb{Z}$ by $\alpha_a(x) = ax$. It is a homomorphism, since $a(x + y) = ax + ay$, and it is bijective with inverse $\alpha_{a^{-1}}$; so $\alpha_a \in \operatorname{Aut}(Q)$.
+> *(As submitted; there $Q = \mathbb{Z}/q\mathbb{Z}$.)* For $a \in (\mathbb{Z}/q\mathbb{Z})^\times$, define $\alpha_a \colon \mathbb{Z}/q\mathbb{Z} \to \mathbb{Z}/q\mathbb{Z}$ by $\alpha_a(x) = ax$. It is a homomorphism, since $a(x + y) = ax + ay$, and it is bijective with inverse $\alpha_{a^{-1}}$; so $\alpha_a \in \operatorname{Aut}(Q)$.
 >
 > Conversely, let $\rho \in \operatorname{Aut}(Q)$ and set $a = \rho(1)$. Every element of $\mathbb{Z}/q\mathbb{Z}$ is represented by some $k \in \{0, 1, \dots, q-1\}$; writing it as $1 + \cdots + 1$ ($k$ times) and using that $\rho$ is a homomorphism,
 >
@@ -123,7 +123,7 @@ $$
 > [!proof]+ Proof
 > *Idea:* A homomorphism out of $\mathbb{Z}/p\mathbb{Z}$ is determined by the image $\alpha_a$ of $1$, and the only condition on it is that its $p$-th power is the identity, $\alpha_{a^p} = \alpha_1$.
 >
-> *(Problem Set 8, Problem 8.3(3), as submitted.)* Let $\psi \colon \mathbb{Z}/p\mathbb{Z} \to \operatorname{Aut}(Q)$ be a homomorphism, and write $\psi(1) = \alpha_a$ with $a \in (\mathbb{Z}/q\mathbb{Z})^\times$. Every element of $\mathbb{Z}/p\mathbb{Z}$ is $k \cdot 1$ for some $k \in \{0, 1, \dots, p-1\}$, and for such $k$,
+> *(As submitted.)* Let $\psi \colon \mathbb{Z}/p\mathbb{Z} \to \operatorname{Aut}(Q)$ be a homomorphism, and write $\psi(1) = \alpha_a$ with $a \in (\mathbb{Z}/q\mathbb{Z})^\times$. Every element of $\mathbb{Z}/p\mathbb{Z}$ is $k \cdot 1$ for some $k \in \{0, 1, \dots, p-1\}$, and for such $k$,
 >
 > $$
 > \psi(k \cdot 1) = \psi(1) \circ \cdots \circ \psi(1) \ (k \text{ times}) = \alpha_a^{\,k} = \alpha_{a^k},

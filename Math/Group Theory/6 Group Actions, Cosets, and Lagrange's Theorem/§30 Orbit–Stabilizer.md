@@ -218,7 +218,7 @@ For subgroups $A, B \leq G$ the product set $AB = \{ab : a \in A,\ b \in B\}$ is
 > [!proof]+ Proof
 > *Idea:* The pairs $(a, b)$ with $ab = c$ are the pairs $(a_1g, g^{-1}b_1)$, $g \in A \cap B$; counting all of $A \times B$ by products gives (2).
 >
-> *(Problem Set 8, Problem 8.1, as submitted.)* (1) Let $c \in AB$, say $c = a_1b_1$ with $a_1 \in A$ and $b_1 \in B$. The ways of writing $c$ as $ab$ are the elements of
+> *(As submitted.)* (1) Let $c \in AB$, say $c = a_1b_1$ with $a_1 \in A$ and $b_1 \in B$. The ways of writing $c$ as $ab$ are the elements of
 >
 > $$
 > R_c = \{(a, b) \in A \times B : ab = c\}.

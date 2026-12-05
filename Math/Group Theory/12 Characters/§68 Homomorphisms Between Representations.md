@@ -154,7 +154,7 @@ If $V$ and $W$ are finite-dimensional, then in bases of $V$ and $W$ a linear map
 > [!proof]+ Proof
 > *Idea:* The action axioms hold because $\rho_V$ and $\rho_W$ are homomorphisms; and $g \ast \alpha = \alpha$ rearranges to $\rho_W(g) \circ \alpha = \alpha \circ \rho_V(g)$.
 >
-> *(Worksheet session 11/11.)* **(1)** Since $\rho_V(e) = \mathrm{id}_V$ and $\rho_W(e) = \mathrm{id}_W$, $e \ast \alpha = \mathrm{id}_W \circ \alpha \circ \mathrm{id}_V = \alpha$. Since $\rho_V$ and $\rho_W$ are homomorphisms (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]) and $(gh)^{-1} = h^{-1}g^{-1}$,
+> **(1)** Since $\rho_V(e) = \mathrm{id}_V$ and $\rho_W(e) = \mathrm{id}_W$, $e \ast \alpha = \mathrm{id}_W \circ \alpha \circ \mathrm{id}_V = \alpha$. Since $\rho_V$ and $\rho_W$ are homomorphisms (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]) and $(gh)^{-1} = h^{-1}g^{-1}$,
 >
 > $$
 > (gh) \ast \alpha = \rho_W(g)\,\rho_W(h) \circ \alpha \circ \rho_V(h^{-1})\,\rho_V(g^{-1}) = g \ast (h \ast \alpha).
@@ -197,7 +197,7 @@ Written as $(g \cdot A)(w) = g\,A(g^{-1}w)$, this is Proposition [[§66 Invarian
 > [!proof]+ Proof
 > *Idea:* With the entries of $X$ as coordinates, the matrix of $L$ has the entry $R_{i'i}S_{jj'}$ in row $(i', j')$ and column $(i, j)$; its diagonal entries $R_{ii}S_{jj}$ add up to a product of two sums.
 >
-> *(Board 11/11, following the worksheet's hint to name the matrices.)* $L$ is linear, because the matrix product is linear in the middle factor. The entries of $RXS$ are
+> *(Following the worksheet's hint to name the matrices.)* $L$ is linear, because the matrix product is linear in the middle factor. The entries of $RXS$ are
 >
 > $$
 > (RXS)_{i'j'} = \sum_{i=1}^m \sum_{j=1}^n R_{i'i}\,X_{ij}\,S_{jj'}.
@@ -285,7 +285,7 @@ Written as $(g \cdot A)(w) = g\,A(g^{-1}w)$, this is Proposition [[§66 Invarian
 ^prop-68-5
 
 > [!proof]+ Proof
-> *(WS 16.2, with $V$ and $W$ exchanged (see the transcription note above); board 11/11.)* *(Board 11/11.)* Choose a basis of $V$ and a basis of $W$, and let $n = \dim V$, $m = \dim W$. Then a linear map $\alpha: V \to W$ is an $m \times n$ matrix $X$, and composition of maps is the product of matrices (the remark *Matrices of Compositions*). So $g \ast \alpha = \rho_W(g) \circ \alpha \circ \rho_V(g^{-1})$ is the matrix $RXS$, with $R$ the matrix of $\rho_W(g)$ and $S$ the matrix of $\rho_V(g^{-1})$. By Lemma [[§68 Homomorphisms Between Representations#^lem-68-4|§68.4]], the trace of $\alpha \mapsto g \ast \alpha$ is $\operatorname{Tr}(R)\operatorname{Tr}(S) = \chi_W(g)\,\chi_V(g^{-1})$ (Definition [[§67 Characters of Representations#^def-67-1|§67.1]]).
+> *(With $V$ and $W$ exchanged; see the transcription note above.)* *(Board 11/11.)* Choose a basis of $V$ and a basis of $W$, and let $n = \dim V$, $m = \dim W$. Then a linear map $\alpha: V \to W$ is an $m \times n$ matrix $X$, and composition of maps is the product of matrices (the remark *Matrices of Compositions*). So $g \ast \alpha = \rho_W(g) \circ \alpha \circ \rho_V(g^{-1})$ is the matrix $RXS$, with $R$ the matrix of $\rho_W(g)$ and $S$ the matrix of $\rho_V(g^{-1})$. By Lemma [[§68 Homomorphisms Between Representations#^lem-68-4|§68.4]], the trace of $\alpha \mapsto g \ast \alpha$ is $\operatorname{Tr}(R)\operatorname{Tr}(S) = \chi_W(g)\,\chi_V(g^{-1})$ (Definition [[§67 Characters of Representations#^def-67-1|§67.1]]).
 
 ^pf-68-5
 
@@ -309,7 +309,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 > [!proof]+ Proof
 > *Idea:* $\operatorname{Hom}_G(V, W)$ is the space of invariant vectors of $\operatorname{Hom}(V, W)$, whose dimension is the average of the character of $\operatorname{Hom}(V, W)$.
 >
-> *(Lecture 11/11; the last step written out.)* $\operatorname{Hom}(V, W)$ is a representation of $G$ of finite dimension $\dim V \cdot \dim W$, and $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$ (WS 16.1, Proposition [[§68 Homomorphisms Between Representations#^prop-68-3|§68.3]]). By Dimension of the Invariants (WS 15.6, Theorem [[§66 Invariant Vectors#^thm-66-10|§66.10]]) and WS 16.2 (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]),
+> *(The last step written out.)* $\operatorname{Hom}(V, W)$ is a representation of $G$ of finite dimension $\dim V \cdot \dim W$, and $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$ (WS 16.1, Proposition [[§68 Homomorphisms Between Representations#^prop-68-3|§68.3]]). By Dimension of the Invariants (WS 15.6, Theorem [[§66 Invariant Vectors#^thm-66-10|§66.10]]) and WS 16.2 (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]),
 >
 > $$
 > \dim \operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_{g \in G} \chi_{\operatorname{Hom}(V, W)}(g) = \frac{1}{|G|}\sum_{g \in G} \chi_W(g)\,\chi_V(g^{-1}),
@@ -441,7 +441,7 @@ The formula of Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§
 ^cor-68-10
 
 > [!proof]+ Proof
-> *(Lecture 11/20: the trace identity for a matrix of finite order, applied to $\rho_V(g)$; the details are filled in.)* Choose a basis of $V$ and let $A$ be the matrix of $\rho_V(g)$ in it. Let $m = |G|$. Then $g^m = e$ (Corollary [[§29 The Index and Lagrange's Theorem#^cor-29-3|§29.3]]), so $A^m$ is the matrix of $\rho_V(g)^m = \rho_V(g^m) = \rho_V(e)$, the identity matrix. The matrix of $\rho_V(g^{-1}) = \rho_V(g)^{-1}$ is $A^{-1}$. By Proposition [[§68 Homomorphisms Between Representations#^prop-68-9|§68.9]](2),
+> *(In the lecture: the trace identity for a matrix of finite order, applied to $\rho_V(g)$; the details are filled in.)* Choose a basis of $V$ and let $A$ be the matrix of $\rho_V(g)$ in it. Let $m = |G|$. Then $g^m = e$ (Corollary [[§29 The Index and Lagrange's Theorem#^cor-29-3|§29.3]]), so $A^m$ is the matrix of $\rho_V(g)^m = \rho_V(g^m) = \rho_V(e)$, the identity matrix. The matrix of $\rho_V(g^{-1}) = \rho_V(g)^{-1}$ is $A^{-1}$. By Proposition [[§68 Homomorphisms Between Representations#^prop-68-9|§68.9]](2),
 >
 > $$
 > \chi_V(g^{-1}) = \operatorname{Tr}(A^{-1}) = \overline{\operatorname{Tr}(A)} = \overline{\chi_V(g)}.
@@ -470,7 +470,7 @@ The formula of Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§
 ^prop-68-11
 
 > [!proof]+ Proof
-> *(PS 10.1, which takes up WS 16.4–16.5 for the linear map $\rho_V(g)$.)* *Idea:* the minimal polynomial of $\rho_V(g)$ divides $z^N - 1$, which has $N$ distinct roots, all of norm $1$; and for a number of norm $1$ the inverse is the complex conjugate.
+> *(This takes up WS 16.4–16.5 for the linear map $\rho_V(g)$.)* *Idea:* the minimal polynomial of $\rho_V(g)$ divides $z^N - 1$, which has $N$ distinct roots, all of norm $1$; and for a number of norm $1$ the inverse is the complex conjugate.
 >
 > *(Problem Set 10, Problem 10.1, as submitted.)*
 >
@@ -540,7 +540,7 @@ For the matrix $A$ of $\rho_V(g)$, parts (2) and (3) are a second proof of Matri
 ^cor-68-12
 
 > [!proof]+ Proof
-> *(WS 16: the simplification announced before WS 16.3; the formulas are printed in the recap at the top of Worksheet 17, over $\mathbb{C}$ in the second form.)* *(Filled in.)* Both fields contain $\mathbb{Q}$, so Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]] applies. In the second form of the theorem, $\frac{1}{|G|}\sum_g \chi_V(g)\,\chi_W(g^{-1})$, substitute $\chi_W(g^{-1}) = \chi_W(g)$ over $\mathbb{R}$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-8|§68.8]]) and $\chi_W(g^{-1}) = \overline{\chi_W(g)}$ over $\mathbb{C}$ (Corollary [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]]). The second form over $\mathbb{C}$ comes in the same way from the first form of the theorem, $\frac{1}{|G|}\sum_g \chi_V(g^{-1})\,\chi_W(g)$, with $\chi_V(g^{-1}) = \overline{\chi_V(g)}$.
+> *(The simplification announced before WS 16.3; the formulas are printed in the recap at the top of Worksheet 17, over $\mathbb{C}$ in the second form.)* *(Filled in.)* Both fields contain $\mathbb{Q}$, so Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]] applies. In the second form of the theorem, $\frac{1}{|G|}\sum_g \chi_V(g)\,\chi_W(g^{-1})$, substitute $\chi_W(g^{-1}) = \chi_W(g)$ over $\mathbb{R}$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-8|§68.8]]) and $\chi_W(g^{-1}) = \overline{\chi_W(g)}$ over $\mathbb{C}$ (Corollary [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]]). The second form over $\mathbb{C}$ comes in the same way from the first form of the theorem, $\frac{1}{|G|}\sum_g \chi_V(g^{-1})\,\chi_W(g)$, with $\chi_V(g^{-1}) = \overline{\chi_V(g)}$.
 
 ^pf-68-12
 
