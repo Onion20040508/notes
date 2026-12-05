@@ -5,8 +5,9 @@ configuration:
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: goatcounter
-    websiteId: onion-notes
+    provider: umami
+    websiteId: bd77cfb5-391b-45a4-b522-cc8783a47678
+    host: https://cloud.umami.is
   locale: en-US
   baseUrl: onion20040508.github.io/notes
   ignorePatterns:
