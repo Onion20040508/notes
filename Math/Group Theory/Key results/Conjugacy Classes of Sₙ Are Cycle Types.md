@@ -16,6 +16,7 @@ tags: [group-theory, hub]
 - [[§33 Conjugacy Classes#^def-33-2|Definition §33.2: Cycle Type]]
 
 ## Used in (Group Theory)
+- [[§67 Characters of Representations#^cor-67-2|Corollary §67.2: Characters of Elements Conjugate to Their Inverses]]
 - [[§73 The Character Table of S₄#^lem-73-1|Lemma §73.1: Every Permutation Is Conjugate to Its Inverse]]
 
 ## Connections

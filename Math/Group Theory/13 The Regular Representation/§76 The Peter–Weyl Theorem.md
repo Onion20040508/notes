@@ -7,7 +7,7 @@ tags: [group-theory, math493]
 ---
 ← [[§75 The Regular Representation and Its Decomposition]] · ↑ [[· 13 The Regular Representation]] · [[§77 Characters Separate Conjugacy Classes]] →
 
-*Source: Worksheet 19 (Mon Nov 30, Wed Dec 2), from the printed sheet (first transcribed from a photo; checked against the PDF on Dec 4); for WS 19.5–19.6 and the two board examples, the lecture of Wed Dec 2 (board page and transcript). The class's solution of the last problem, WS 19.6(2), given on Fri Dec 4, is Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-1|§78.1]] in [[§78 Matrix Entries and Frobenius's Group Determinant|§78]].*
+*Source: Worksheet 19 (Mon Nov 30, Wed Dec 2), from the printed sheet; for WS 19.5–19.6 and the two board examples, the lecture of Wed Dec 2 (board page and transcript). The class's solution of the last problem, WS 19.6(2), given on Fri Dec 4, is Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-1|§78.1]] in [[§78 Matrix Entries and Frobenius's Group Determinant|§78]].*
 
 Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once. To make more progress, Worksheet 19 regards $\mathbb{C}G$ as a representation of $G \times G$, not only of $G$.
 
@@ -67,7 +67,7 @@ $$
 (h_1, h_2) \ast \alpha = \rho_V(h_1) \circ \alpha \circ \rho_V(h_2)^{-1}.
 $$
 
-**Transcription note (WS 19.5).** The worksheet “recalls” this action from Problem 10.3. There (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]], with $W = V$ and $H = G$) the first factor acts on the source and the second on the target, $(g, h) \ast \alpha = \rho_V(h) \circ \alpha \circ \rho_V(g^{-1})$. So the worksheet's $(h_1, h_2)$ is $(h_2, h_1)$ there. Exchanging the two factors is an isomorphism $G \times G \to G \times G$, so $\operatorname{Hom}(V, V)$ with the worksheet's rule is again a representation of $G \times G$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-13|§70.13]]).
+**Transcription note (WS 19.5).** The worksheet “recalls” this action from Problem 10.3. There (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]], with $W = V$ and $H = G$) the first factor acts on the source and the second on the target, $(g, h) \ast \alpha = \rho_V(h) \circ \alpha \circ \rho_V(g^{-1})$. So the worksheet's $(h_1, h_2)$ is $(h_2, h_1)$ there. Exchanging the two factors is an isomorphism $G \times G \to G \times G$, so $\operatorname{Hom}(V, V)$ with the worksheet's rule is again a representation of $G \times G$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-14|§70.14]]).
 
 > [!definition] Definition §76.3: The Peter–Weyl Map
 > Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. The **Peter–Weyl map** is
@@ -156,11 +156,11 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 >
 > since composition is linear in each factor. If $\phi_V(x) = 0$, the right side is $0$. Conversely $\phi_V(x) = T^{-1} \circ \phi_W(x) \circ T$, so $\phi_W(x) = 0$ gives $\phi_V(x) = 0$.
 >
-> **(2)** Every $g$ acts on $E$ on each coordinate: $\rho_E(g)(v_1, \ldots, v_m) = \big(\rho_{V_1}(g)(v_1), \ldots, \rho_{V_m}(g)(v_m)\big)$. Multiplying by $a_g$ and adding over $g$, coordinate by coordinate, gives the formula for $\phi_E(x)$. For the matrix, let $\iota_k(v) \in E$ be the tuple with $v \in V_k$ in position $k$ and $0$ elsewhere, and let $B_k$ be a basis of $V_k$; the tuples $\iota_k(b)$, $b \in B_k$, $1 \leq k \leq m$, form a basis of $E$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-2|§70.2]](1) and its proof). By the formula, $\phi_E(x)\big(\iota_k(b)\big) = \iota_k\big(\phi_{V_k}(x)(b)\big)$, a combination of the $\iota_k(b')$, $b' \in B_k$, with the coefficients of the matrix of $\phi_{V_k}(x)$ in the basis $B_k$. So the matrix of $\phi_E(x)$ is block diagonal with these blocks. Finally, if every $\phi_{V_k}(x)$ is $0$, the formula gives $\phi_E(x) = 0$; and if $\phi_E(x) = 0$, then $\iota_k\big(\phi_{V_k}(x)(v)\big) = \phi_E(x)\big(\iota_k(v)\big) = 0$ for all $v \in V_k$, so $\phi_{V_k}(x) = 0$.
+> **(2)** Every $g$ acts on $E$ on each coordinate: $\rho_E(g)(v_1, \ldots, v_m) = \big(\rho_{V_1}(g)(v_1), \ldots, \rho_{V_m}(g)(v_m)\big)$. Multiplying by $a_g$ and adding over $g$, coordinate by coordinate, gives the formula for $\phi_E(x)$. For the matrix, let $\iota_k(v) \in E$ be the tuple with $v \in V_k$ in position $k$ and $0$ elsewhere, and let $B_k$ be a basis of $V_k$; the tuples $\iota_k(b)$, $b \in B_k$, $1 \leq k \leq m$, form a basis of $E$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-3|§70.3]](1) and its proof). By the formula, $\phi_E(x)\big(\iota_k(b)\big) = \iota_k\big(\phi_{V_k}(x)(b)\big)$, a combination of the $\iota_k(b')$, $b' \in B_k$, with the coefficients of the matrix of $\phi_{V_k}(x)$ in the basis $B_k$. So the matrix of $\phi_E(x)$ is block diagonal with these blocks. Finally, if every $\phi_{V_k}(x)$ is $0$, the formula gives $\phi_E(x) = 0$; and if $\phi_E(x) = 0$, then $\iota_k\big(\phi_{V_k}(x)(v)\big) = \phi_E(x)\big(\iota_k(v)\big) = 0$ for all $v \in V_k$, so $\phi_{V_k}(x) = 0$.
 
 ^pf-76-3
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^prop-70-2|§70.2]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^prop-70-3|§70.3]]
 
 > [!theorem] Lemma §76.4: $x$ Is Recovered from Its Action on $\mathbb{C}G$
 > Let $G$ be a finite group with identity $e$. For every $x \in \mathbb{C}G$,
@@ -203,13 +203,13 @@ In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vec
 > [!proof]+ Proof
 > *Idea:* break $V$ into simple components (the worksheet's hint for (1)), then apply (1) to $V = \mathbb{C}G$ (its hint for (2)).
 >
-> *(Written out with Lemmas [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]] and [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]].)* **(1)** $\mathrm{PW}(x) = 0$ means $\phi_{S_i}(x) = 0$ for every $i$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-3|§76.3]]). Since $|G| \neq 0$ in $\mathbb{C}$, $V$ is isomorphic to an external direct sum $E = W_1 \oplus \cdots \oplus W_m$ of simple representations (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], written out as a direct sum of $m = a_1 + \cdots + a_r$ simple summands; $m = 0$ and $E = \{0\}$ when $V = \{0\}$). Each $W_k$ is isomorphic to one of $S_1, \ldots, S_r$, because the list contains every isomorphism class of simple representations. So $\phi_{W_k}(x) = 0$ for every $k$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1)), hence $\phi_E(x) = 0$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](2)), hence $\phi_V(x) = 0$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1) again).
+> *(Written out with Lemmas [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]] and [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]].)* **(1)** $\mathrm{PW}(x) = 0$ means $\phi_{S_i}(x) = 0$ for every $i$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-3|§76.3]]). Since $|G| \neq 0$ in $\mathbb{C}$, $V$ is isomorphic to an external direct sum $E = W_1 \oplus \cdots \oplus W_m$ of simple representations (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], written out as a direct sum of $m = a_1 + \cdots + a_r$ simple summands; $m = 0$ and $E = \{0\}$ when $V = \{0\}$). Each $W_k$ is isomorphic to one of $S_1, \ldots, S_r$, because the list contains every isomorphism class of simple representations. So $\phi_{W_k}(x) = 0$ for every $k$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1)), hence $\phi_E(x) = 0$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](2)), hence $\phi_V(x) = 0$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]](1) again).
 >
 > **(2)** $\mathbb{C}G$ is a finite-dimensional complex representation of $G$, so $\phi_{\mathbb{C}G}(x) = 0$ by (1). Then $x = 0$ by Lemma [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]].
 
 ^pf-76-5
 
-*Uses:* [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]], [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]], [[§76 The Peter–Weyl Theorem#^def-76-3|Def. §76.3]], [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]]
+*Uses:* [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]], [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]], [[§76 The Peter–Weyl Theorem#^def-76-3|Def. §76.3]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]
 
 ## The Theorem
 
@@ -223,11 +223,11 @@ In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vec
 > [!proof]+ Proof
 > *Idea:* an injective linear map between spaces of the same finite dimension is bijective.
 >
-> *(Assembled from WS 19.4–19.6, following the worksheet's plan.)* $\mathrm{PW}$ is a homomorphism of representations of $G \times G$ (WS 19.5, Proposition [[§76 The Peter–Weyl Theorem#^prop-76-2|§76.2]](2)). Its kernel is $\{0\}$ (WS 19.6, Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]](2)), so it is injective. Its domain $\mathbb{C}G$ has dimension $|G|$. Its target has dimension $\sum_i \dim\operatorname{Hom}(S_i, S_i)$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-2|§70.2]](1)), which is $|G|$ by WS 19.4 (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-4|§75.4]]). An injective linear map between spaces of the same finite dimension is bijective ([[§10 Invertibility and Isomorphisms#^ladr-3-65|Axler 3.65]]). So $\mathrm{PW}$ is an invertible homomorphism of representations of $G \times G$, that is, an isomorphism (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]).
+> *(Assembled from WS 19.4–19.6, following the worksheet's plan.)* $\mathrm{PW}$ is a homomorphism of representations of $G \times G$ (WS 19.5, Proposition [[§76 The Peter–Weyl Theorem#^prop-76-2|§76.2]](2)). Its kernel is $\{0\}$ (WS 19.6, Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]](2)), so it is injective. Its domain $\mathbb{C}G$ has dimension $|G|$. Its target has dimension $\sum_i \dim\operatorname{Hom}(S_i, S_i)$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-3|§70.3]](1)), which is $|G|$ by WS 19.4 (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-4|§75.4]]). An injective linear map between spaces of the same finite dimension is bijective ([[§10 Invertibility and Isomorphisms#^ladr-3-65|Axler 3.65]]). So $\mathrm{PW}$ is an invertible homomorphism of representations of $G \times G$, that is, an isomorphism (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]).
 
 ^pf-76-6
 
-*Uses:* [[§76 The Peter–Weyl Theorem#^prop-76-2|§76.2]], [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]], [[§70 Schur's Lemma and Multiplicities#^prop-70-2|§70.2]], [[§75 The Regular Representation and Its Decomposition#^cor-75-4|§75.4]], [[§61 Representations and Subrepresentations#^def-61-5|Def. §61.5]]
+*Uses:* [[§76 The Peter–Weyl Theorem#^prop-76-2|§76.2]], [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]], [[§70 Schur's Lemma and Multiplicities#^prop-70-3|§70.3]], [[§75 The Regular Representation and Its Decomposition#^cor-75-4|§75.4]], [[§10 Invertibility and Isomorphisms#^ladr-3-65|§3.65]], [[§61 Representations and Subrepresentations#^def-61-5|Def. §61.5]]
 
 By the theorem, every family of linear maps $\alpha_i: S_i \to S_i$, one for each $i$, is $\big(\phi_{S_1}(x), \ldots, \phi_{S_r}(x)\big)$ for exactly one $x \in \mathbb{C}G$.
 
@@ -262,6 +262,8 @@ The theorem contains WS 19.3. On the subgroup $G \times \{e\}$ the action on $\m
 > since $G$ acts on $S^{\oplus d}$ on each coordinate. In matrices, $\Theta$ lists the $d$ columns of $\alpha$, and multiplying on the left by $\rho_S(h)$ multiplies each column.
 
 ^pf-76-7
+
+*Uses:* [[§7 Vector Space of Linear Maps#^ladr-3-4|§3.4]]
 
 So, as representations of $G = G \times \{e\}$, the Peter–Weyl theorem reads $\mathbb{C}G \cong \bigoplus_i \operatorname{Hom}(S_i, S_i) \cong \bigoplus_i S_i^{\oplus \dim S_i}$, which is WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]); the theorem records in addition what multiplication on the right does. It is not a second proof of WS 19.3: the proof of the theorem uses WS 19.4, which was deduced from WS 19.3.
 

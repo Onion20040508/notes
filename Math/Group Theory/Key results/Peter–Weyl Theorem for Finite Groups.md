@@ -12,7 +12,7 @@ tags: [group-theory, hub]
 
 ## Its proof uses
 - [[§61 Representations and Subrepresentations#^def-61-5|Definition §61.5: Isomorphism of Representations]]
-- [[§70 Schur's Lemma and Multiplicities#^prop-70-2|Proposition §70.2: The Character of an External Direct Sum]]
+- [[§70 Schur's Lemma and Multiplicities#^prop-70-3|Proposition §70.3: The Character of an External Direct Sum]]
 - [[§75 The Regular Representation and Its Decomposition#^cor-75-4|Corollary §75.4: The Sum of the Squares of the Dimensions]]
 - [[§76 The Peter–Weyl Theorem#^prop-76-2|Proposition §76.2: ϕ_V and the Peter–Weyl Map Commute with G × G]]
 - [[§76 The Peter–Weyl Theorem#^prop-76-5|Proposition §76.5: The Peter–Weyl Map Is Injective]]

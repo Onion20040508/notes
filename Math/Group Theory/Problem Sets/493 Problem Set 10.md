@@ -21,7 +21,7 @@ tags: [group-theory, math493]
 
 ^hw-10-1
 
-*Treated in [[§68 Homomorphisms Between Representations|§68]] (Proposition [[§68 Homomorphisms Between Representations#^prop-68-11|§68.11]]; for matrices, WS 16.4–16.5: Proposition [[§68 Homomorphisms Between Representations#^prop-68-9|§68.9]] and Corollary [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]]).*
+*Treated in [[§68 Homomorphisms Between Representations|§68]] (Proposition [[§67 Characters of Representations#^prop-67-9|§67.9]]; for matrices, WS 16.4–16.5: Proposition [[§67 Characters of Representations#^prop-67-6|§67.6]] and Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]).*
 
 > [!question] Problem 10.2: Annihilators and the Dual Representation
 > Let $G$ be a group, let $V$ be a finite dimensional representation of $G$ and let $V^\vee$ be the dual representation. If $U$ is a vector subspace of $V$, then we define $U^\perp = \{\lambda \in V^\vee : \lambda(u) = 0\ \forall u \in U\}$.
@@ -55,7 +55,7 @@ tags: [group-theory, math493]
 
 ^hw-10-3
 
-*Treated in [[§70 Schur's Lemma and Multiplicities|§70]] (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]], Propositions [[§70 Schur's Lemma and Multiplicities#^prop-70-13|§70.13]], [[§70 Schur's Lemma and Multiplicities#^prop-70-14|§70.14]], [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]] and [[§70 Schur's Lemma and Multiplicities#^prop-70-16|§70.16]]).*
+*Treated in [[§70 Schur's Lemma and Multiplicities|§70]] (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]], Propositions [[§70 Schur's Lemma and Multiplicities#^prop-70-14|§70.14]], [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]], [[§70 Schur's Lemma and Multiplicities#^prop-70-16|§70.16]] and [[§70 Schur's Lemma and Multiplicities#^prop-70-17|§70.17]]).*
 
 > [!question] Problem 10.4: The Rotation Representation of $\mathbb{Z}/4\mathbb{Z}$
 > Let $\mathbb{Z}/4\mathbb{Z}$ act on $\mathbb{R}^2$ by $\rho(k) = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)^k$.
@@ -71,4 +71,4 @@ tags: [group-theory, math493]
 
 ^hw-10-4
 
-*Treated in [[§71 The Character Table|§71]] (Example [[§71 The Character Table#^ex-71-3|§71.3]]; the lecture's table is Example [[§71 The Character Table#^ex-71-2|§71.2]]). The additional challenge is not worked out.*
+*Treated in [[§71 The Character Table|§71]] (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]; the lecture's table is Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]). The additional challenge is not worked out.*

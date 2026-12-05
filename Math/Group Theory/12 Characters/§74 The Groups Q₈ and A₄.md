@@ -32,7 +32,7 @@ Two more groups are treated with the tools of this chapter. For the quaternion g
 
 ^def-74-1
 
-In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is not the identity matrix, which is written $\mathrm{Id}_2$; $J$ is the negative of the rotation matrix called $J$ in Example [[§71 The Character Table#^ex-71-2|§71.2]]; and $K$ is not the Klein four-group.
+In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is not the identity matrix, which is written $\mathrm{Id}_2$; $J$ is the negative of the rotation matrix called $J$ in Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]; and $K$ is not the Klein four-group.
 
 > [!theorem] Lemma §74.1: $Q_8$ Is a Subgroup of $SL_2(\mathbb{C})$
 > The matrices of Definition [[§74 The Groups Q₈ and A₄#^def-74-1|§74.1]] satisfy
@@ -132,7 +132,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 > [!proof]+ Proof
 > *Idea:* in the dimension formula only $\pm\mathrm{Id}_2$ contribute, each with $4$; then the simplicity test applies.
 >
-> *(As submitted. The simplicity test is Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]].)* **The dimension of $\operatorname{Hom}_{Q_8}(W, W)$.** We use the dimension formula for spaces of homomorphisms (Worksheet 16, Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]): for a finite group $G$ and finite-dimensional representations $V, W$ of $G$ over a field containing $\mathbb{Q}$,
+> *(As submitted. The simplicity test is Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]].)* **The dimension of $\operatorname{Hom}_{Q_8}(W, W)$.** We use the dimension formula for spaces of homomorphisms (Worksheet 16, Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]): for a finite group $G$ and finite-dimensional representations $V, W$ of $G$ over a field containing $\mathbb{Q}$,
 >
 > $$
 > \dim \operatorname{Hom}_G(V, W) = \frac{1}{|G|} \sum_{g \in G} \chi_V(g^{-1})\, \chi_W(g) .
@@ -162,7 +162,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 
 ^pf-74-3
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^lem-70-11|§70.11]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]
 
 > [!theorem] Proposition §74.4: No Real Two-Dimensional Representation of $Q_8$ with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$
 > There is no representation $\rho: Q_8 \to GL_2(\mathbb{R})$ with $\rho(-\mathrm{Id}_2) = -\mathrm{Id}_2$.
@@ -230,7 +230,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 
 *Uses:* [[§74 The Groups Q₈ and A₄#^prop-74-4|§74.4]]
 
-Compare the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ (Example [[§71 The Character Table#^ex-71-3|§71.3]]): that is a real representation which is simple over $\mathbb{R}$ and splits over $\mathbb{C}$. Here the situation is the opposite one: $W$ is simple over $\mathbb{C}$, its character is real, and it does not come from a real representation.
+Compare the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]): that is a real representation which is simple over $\mathbb{R}$ and splits over $\mathbb{C}$. Here the situation is the opposite one: $W$ is simple over $\mathbb{C}$, its character is real, and it does not come from a real representation.
 
 ## The Alternating Group $A_4$
 
@@ -507,14 +507,14 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 ^cor-74-9
 
 > [!proof]+ Proof
-> *(Not part of the problem set; it completes Problem 11.2.)* The four representations are simple (Propositions [[§74 The Groups Q₈ and A₄#^prop-74-7|§74.7]] and [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]]), and their characters are four different rows, so no two of them are isomorphic (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]). $A_4$ has four conjugacy classes (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]]), so by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-7|§71.7]]) there are at most four pairwise non-isomorphic simple representations over $\mathbb{C}$. Hence every simple representation is isomorphic to one of the four.
+> *(Not part of the problem set; it completes Problem 11.2.)* The four representations are simple (Propositions [[§74 The Groups Q₈ and A₄#^prop-74-7|§74.7]] and [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]]), and their characters are four different rows, so no two of them are isomorphic (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]). $A_4$ has four conjugacy classes (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]]), so by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-8|§71.8]]) there are at most four pairwise non-isomorphic simple representations over $\mathbb{C}$. Hence every simple representation is isomorphic to one of the four.
 
 ^pf-74-9
 
-*Uses:* [[§74 The Groups Q₈ and A₄#^prop-74-7|§74.7]], [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]], [[§67 Characters of Representations#^lem-67-3|§67.3]], [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]], [[§71 The Character Table#^cor-71-7|§71.7]]
+*Uses:* [[§74 The Groups Q₈ and A₄#^prop-74-7|§74.7]], [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§74 The Groups Q₈ and A₄#^prop-74-6|§74.6]], [[§71 The Character Table#^cor-71-8|§71.8]]
 
 > [!example] Example §74.1: Restricting the Representations of $S_4$ to $A_4$
-> A representation $V$ of $S_4$ is also a representation of $A_4$: only the elements of $A_4$ are allowed to act. This is the pullback of $V$ along the inclusion $A_4 \to S_4$ (Definition [[§73 The Character Table of S₄#^def-73-1|§73.1]]), and its character is the character of $V$ at the elements of $A_4$ (Lemma [[§73 The Character Table of S₄#^lem-73-13|§73.13]](1)). On the classes $\{e\}$, $D$, $C_+$, $C_-$ of $A_4$ the five simple representations of $S_4$ (Theorem [[§73 The Character Table of S₄#^thm-73-10|§73.10]], over $\mathbb{C}$) have the characters
+> A representation $V$ of $S_4$ is also a representation of $A_4$: only the elements of $A_4$ are allowed to act. This is the pullback of $V$ along the inclusion $A_4 \to S_4$ (Definition [[§73 The Character Table of S₄#^def-73-1|§73.1]]), and its character is the character of $V$ at the elements of $A_4$ (Lemma [[§73 The Character Table of S₄#^lem-73-11|§73.11]](1)). On the classes $\{e\}$, $D$, $C_+$, $C_-$ of $A_4$ the five simple representations of $S_4$ (Theorem [[§73 The Character Table of S₄#^thm-73-8|§73.8]], over $\mathbb{C}$) have the characters
 >
 > | on $A_4$ | $\{e\}$ | $D$ | $C_+$ | $C_-$ | as a representation of $A_4$ |
 > |---|---|---|---|---|---|
@@ -524,9 +524,9 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 > | $V_3 = \operatorname{Hom}(\mathrm{sign}, V_2)$ | $3$ | $-1$ | $0$ | $0$ | isomorphic to $U$ |
 > | the two-dimensional one | $2$ | $2$ | $-1$ | $-1$ | isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$ |
 >
-> 1. The sign is $1$ on $A_4$, so the sign representation becomes trivial, and $V_3$, on which $\sigma$ acts by $\operatorname{sgn}(\sigma)\rho_{V_2}(\sigma)$ (Lemma [[§73 The Character Table of S₄#^lem-73-7|§73.7]](1)), becomes the same as $V_2$.
+> 1. The sign is $1$ on $A_4$, so the sign representation becomes trivial, and $V_3$, on which $\sigma$ acts by $\operatorname{sgn}(\sigma)\rho_{V_2}(\sigma)$ (Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]](1)), becomes the same as $V_2$.
 > 2. $V_2$ is the space $U$ of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-8|§74.8]], for $k = \mathbb{C}$. It stays simple on $A_4$.
-> 3. The two-dimensional simple representation of $S_4$ (Proposition [[§73 The Character Table of S₄#^prop-73-9|§73.9]]) has the values $2$, $2$, $-1$, $-1$ on $A_4$, because both $C_+$ and $C_-$ consist of $3$-cycles. This is $\rho_\omega + \rho_{\omega^2}$, since $\omega + \omega^2 = -1$. Representations of $A_4$ with the same character are isomorphic (Corollary [[§73 The Character Table of S₄#^cor-73-3|§73.3]]), so on $A_4$ it is isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$: a representation that is simple for $S_4$ and not simple for the subgroup $A_4$.
+> 3. The two-dimensional simple representation of $S_4$ (Proposition [[§73 The Character Table of S₄#^prop-73-7|§73.7]]) has the values $2$, $2$, $-1$, $-1$ on $A_4$, because both $C_+$ and $C_-$ consist of $3$-cycles. This is $\rho_\omega + \rho_{\omega^2}$, since $\omega + \omega^2 = -1$. Representations of $A_4$ with the same character are isomorphic (Corollary [[§71 The Character Table#^cor-71-11|§71.11]]), so on $A_4$ it is isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$: a representation that is simple for $S_4$ and not simple for the subgroup $A_4$.
 >
 > *Source: not from class*
 

@@ -11,7 +11,7 @@ tags: [group-theory, hub]
 - [[§75 The Regular Representation and Its Decomposition#^cor-75-4|Corollary §75.4: The Sum of the Squares of the Dimensions]], in [[§75 The Regular Representation and Its Decomposition]]
 
 ## Its proof uses
-- [[§67 Characters of Representations#^lem-67-3|Lemma §67.3: Isomorphic Representations Have the Same Character]]
+- [[§67 Characters of Representations#^lem-67-5|Lemma §67.5: Isomorphic Representations Have the Same Character]]
 - [[§75 The Regular Representation and Its Decomposition#^prop-75-3|Proposition §75.3: Decomposition of the Regular Representation]]
 
 ## Its proof uses (other subjects)

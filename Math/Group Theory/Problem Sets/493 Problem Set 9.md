@@ -47,7 +47,7 @@ tags: [group-theory, math493]
 
 ^hw-9-3
 
-*Treated in [[§62 Direct Sums and Maschke's Theorem|§62]] (Lemmas [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]] and [[§62 Direct Sums and Maschke's Theorem#^lem-62-9|§62.9]], the proof of Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) and [[§61 Representations and Subrepresentations|§61]] (Proposition [[§61 Representations and Subrepresentations#^prop-61-4|§61.4]]).*
+*Treated in [[§62 Direct Sums and Maschke's Theorem|§62]] (Lemmas [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]] and [[§62 Direct Sums and Maschke's Theorem#^lem-62-9|§62.9]], the proof of Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) and [[§61 Representations and Subrepresentations|§61]] (Proposition [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]]).*
 
 > [!question] Problem 9.4: When Maschke's Theorem Fails
 > In this problem, we will see that Maschke's theorem becomes false when the hypotheses that $|G|$ is finite, or that $|G| \neq 0$ in $k$, are wrong.

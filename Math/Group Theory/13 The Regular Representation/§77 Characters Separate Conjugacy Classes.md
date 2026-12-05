@@ -11,7 +11,7 @@ tags: [group-theory, math493]
 
 Conjugate elements have the same character value in every representation (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). Problem 11.3 proves the converse over $\mathbb{C}$: if two elements have the same character value in every representation, they are conjugate. The lecture of 11/30 described this as essentially the first of the two missing facts (the remark [[§75 The Regular Representation and Its Decomposition#^rem-75-2|The Two Facts Still Missing]] in [[§75 The Regular Representation and Its Decomposition|§75]]); that fact is deduced from it at the end of this section (Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]]).
 
-Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of order $m$, and $\zeta = e^{2\pi i/m}$. As in the problem set, the letter $e$ is used in two ways: for the identity of $G$, and for an exponent of $g_1$.
+Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of order $m$, and $\zeta = e^{2\pi i/m}$. As in the problem set, the letter $e$ is used in two ways: for the identity of $G$, and for an exponent of $g_1$; and $\phi$, $\phi_r$ denote functions $G \to \mathbb{C}$, not the maps $\phi_V$ of [[§76 The Peter–Weyl Theorem|§76]].
 
 ## The Representations $V_j$
 
@@ -266,7 +266,7 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 > \chi_{V_j} = \big(2,\ 0,\ \omega^{-j} + \omega^{-2j}\big) = \begin{cases} (2, 0, 2) & j = 0, \\ (2, 0, -1) & j = 1, 2. \end{cases}
 > $$
 >
-> 3. *Which representations.* $(2, 0, 2) = (1, 1, 1) + (1, -1, 1)$, so $V_0$ is isomorphic to the sum of the trivial and the sign representation, and $(2, 0, -1) = \chi_U$, so $V_1$ and $V_2$ are both isomorphic to $U$ (Example [[§67 Characters of Representations#^ex-67-1|§67.1]], Corollary [[§73 The Character Table of S₄#^cor-73-3|§73.3]]).
+> 3. *Which representations.* $(2, 0, 2) = (1, 1, 1) + (1, -1, 1)$, so $V_0$ is isomorphic to the sum of the trivial and the sign representation, and $(2, 0, -1) = \chi_U$, so $V_1$ and $V_2$ are both isomorphic to $U$ (Example [[§67 Characters of Representations#^ex-67-1|§67.1]], Corollary [[§71 The Character Table#^cor-71-11|§71.11]]).
 > 4. *The sum.* $\chi_{V_0} + \chi_{V_1} + \chi_{V_2} = (6, 0, 0)$, the character of the regular representation (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]]): the trivial and the sign representation once, and $U$ twice, as on the hexagon (Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]).
 >
 > *Source: not from class*
@@ -332,11 +332,11 @@ Only the $m$ representations $V_0, \ldots, V_{m-1}$ are used in the proof, not a
 ^cor-77-7
 
 > [!proof]+ Proof
-> If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). The converse for all $V$ is Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]]. Finally, every character is a sum of characters of simple representations (Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](1), with Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]]); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
+> If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). The converse for all $V$ is Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]]. Finally, every character is a sum of characters of simple representations (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1), with Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
 
 ^pf-77-7
 
-*Uses:* [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], [[§73 The Character Table of S₄#^prop-73-2|§73.2]], [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]]
+*Uses:* [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]
 
 The next lemma replaces the tensor product, which these notes have only in outline.
 
@@ -358,7 +358,7 @@ The next lemma replaces the tensor product, which these notes have only in outli
 
 *Uses:* [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]], [[§69 Dual Representations#^prop-69-5|§69.5]]
 
-For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-6|§73.6]], where $V$ itself could be used in place of $V^\vee$.
+For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-4|§73.4]], where $V$ itself could be used in place of $V^\vee$.
 
 > [!theorem] Theorem §77.9: The Number of Simple Representations Equals the Number of Conjugacy Classes
 > Let $G$ be a finite group with $c$ conjugacy classes, and let $S_1, \ldots, S_r$ be its finite-dimensional simple complex representations, each isomorphism class listed once. Then
@@ -375,7 +375,7 @@ For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-6|§73.6
 >
 > *(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The lecture's own route is through the Peter–Weyl theorem.)* Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
 >
-> *Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.* Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]]), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]](1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-6|§71.6]]).
+> *Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.* Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-7|§71.7]]).
 >
 > *Step 2: $A$ contains the constant function $1$ and is closed under products.* The constant $1$ is the character of the trivial representation. The product of two characters is a character (Lemma [[§77 Characters Separate Conjugacy Classes#^lem-77-8|§77.8]]), and a product of two linear combinations of characters is a linear combination of products of characters.
 >
@@ -391,6 +391,6 @@ For $G = S_n$ this was Lemma [[§73 The Character Table of S₄#^lem-73-6|§73.6
 
 ^pf-77-9
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], [[§73 The Character Table of S₄#^prop-73-2|§73.2]], [[§71 The Character Table#^prop-71-6|§71.6]], [[§77 Characters Separate Conjugacy Classes#^lem-77-8|§77.8]], [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], [[§71 The Character Table#^prop-71-1|§71.1]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§71 The Character Table#^prop-71-7|§71.7]], [[§77 Characters Separate Conjugacy Classes#^lem-77-8|§77.8]], [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], [[§71 The Character Table#^prop-71-1|§71.1]]
 
-So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor-71-7|§71.7]] is always an equality, and the character table is a square table. Over $\mathbb{R}$ this fails: $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes and three simple real representations (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). The proof above uses $\mathbb{C}$ through Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], where the $m$-th roots of unity are needed.
+So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor-71-8|§71.8]] is always an equality, and the character table is a square table. Over $\mathbb{R}$ this fails: $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes and three simple real representations (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). The proof above uses $\mathbb{C}$ through Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]], where the $m$-th roots of unity are needed.

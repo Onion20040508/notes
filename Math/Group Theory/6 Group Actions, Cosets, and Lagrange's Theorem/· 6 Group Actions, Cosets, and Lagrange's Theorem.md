@@ -37,7 +37,7 @@ The central chapter of the first half of the course. A group [[§25 Actions#^def
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§24 Equivalence Relations and Partitions#^prop-24-1|Proposition §24.1: Equivalence Classes Partition a Set]]: 154 later results
-- [[Cosets Partition a Group|Proposition §28.3: Cosets Are the Equivalence Classes]]: 152 later results
-- [[§29 The Index and Lagrange's Theorem#^prop-29-1|Proposition §29.1: All Cosets Have the Same Size]]: 116 later results
-- [[Lagrange's Theorem|Theorem §29.2: Lagrange]]: 115 later results
+- [[§24 Equivalence Relations and Partitions#^prop-24-1|Proposition §24.1: Equivalence Classes Partition a Set]]: 142 later results
+- [[Cosets Partition a Group|Proposition §28.3: Cosets Are the Equivalence Classes]]: 140 later results
+- [[§25 Actions#^prop-25-2|Proposition §25.2: Each Group Element Acts Bijectively]]: 116 later results
+- [[Actions Are Homomorphisms to S_X|Theorem §25.3: Actions Are Homomorphisms to S_X]]: 115 later results

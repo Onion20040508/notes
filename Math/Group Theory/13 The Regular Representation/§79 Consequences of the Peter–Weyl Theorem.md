@@ -49,7 +49,7 @@ of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2
 
 ^pf-79-1
 
-Two facts already in the notes bear on (1) and (2). The elements $(g, g)$ act on $\operatorname{Hom}(S, S)$ by $\alpha \mapsto \rho_S(g) \circ \alpha \circ \rho_S(g^{-1})$, which is the action of $G$ of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]] (the paragraph after Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]]). For (2), Schur's Lemma over $\mathbb{C}$ gives $\dim\operatorname{Hom}_G(S, S) = 1$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]]). Part (4) is Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]], proved in [[§77 Characters Separate Conjugacy Classes|§77]] from Problem 11.3; the worksheet's argument through the Peter–Weyl theorem is a second proof, to be added there.
+Two facts already in the notes bear on (1) and (2). The elements $(g, g)$ act on $\operatorname{Hom}(S, S)$ by $\alpha \mapsto \rho_S(g) \circ \alpha \circ \rho_S(g^{-1})$, which is the action of $G$ of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]] (the paragraph after Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]]). For (2), Schur's Lemma over $\mathbb{C}$ gives $\dim\operatorname{Hom}_G(S, S) = 1$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]). Part (4) is Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]], proved in [[§77 Characters Separate Conjugacy Classes|§77]] from Problem 11.3; the worksheet's argument through the Peter–Weyl theorem is a second proof, to be added there.
 
 ## Column Orthogonality
 
@@ -69,7 +69,7 @@ Two facts already in the notes bear on (1) and (2). The elements $(g, g)$ act on
 
 ^pf-79-2
 
-The worksheet's hint for (1) is to compute the character of a permutation representation by counting fixed points (Corollary [[§66 Invariant Vectors#^cor-66-11|§66.11]](1)). Part (2) does not use that $h_1$ and $h_2$ are not conjugate. With the two factors of $G \times G$ exchanged, it is the character formula of Problem 10.3 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-14|§70.14]]), whose action is $(g, h) \ast \alpha = \rho_W(h) \circ \alpha \circ \rho_V(g^{-1})$. WS 20.2(4) asks why the equation in (3) is called column orthogonality; to be added from the class.
+The worksheet's hint for (1) is to compute the character of a permutation representation by counting fixed points (Lemma [[§66 Invariant Vectors#^lem-66-14|§66.14]]). Part (2) does not use that $h_1$ and $h_2$ are not conjugate. With the two factors of $G \times G$ exchanged, it is the character formula of Problem 10.3 (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]]), whose action is $(g, h) \ast \alpha = \rho_W(h) \circ \alpha \circ \rho_V(g^{-1})$. WS 20.2(4) asks why the equation in (3) is called column orthogonality; to be added from the class.
 
 > [!theorem] Proposition §79.3: Column Orthogonality for Conjugate Elements
 > Let $G$ be a finite group, $h_1, h_2 \in G$ conjugate elements, $C$ the conjugacy class of $h_1$ (and so of $h_2$), and $C_G(h_1)$ the centralizer of $h_1$ (Definition [[§34 Conjugation as an Action and the Class Equation#^def-34-1|§34.1]]).
@@ -103,11 +103,11 @@ Part (1) is Corollary [[§34 Conjugation as an Action and the Class Equation#^co
 ^thm-79-4
 
 > [!proof]+ Proof
-> *(Assembles WS 20.2–20.3.)* By Complex Characters under Inversion (WS 16.5, Corollary [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]]), $\chi_{S_i}(h_2^{-1}) = \overline{\chi_{S_i}(h_2)}$, so the left side is $\sum_S \chi_S(h_1)\chi_S(h_2^{-1})$. If $h_1$ and $h_2$ are not conjugate, this is $0$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-2|§79.2]](3). If they are conjugate, it is $|G|/|C|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](3), and $|G|/|C| = |C_G(h_1)|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](1).
+> *(Assembles WS 20.2–20.3.)* By Complex Characters under Inversion (WS 16.5, Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]), $\chi_{S_i}(h_2^{-1}) = \overline{\chi_{S_i}(h_2)}$, so the left side is $\sum_S \chi_S(h_1)\chi_S(h_2^{-1})$. If $h_1$ and $h_2$ are not conjugate, this is $0$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-2|§79.2]](3). If they are conjugate, it is $|G|/|C|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](3), and $|G|/|C| = |C_G(h_1)|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](1).
 
 ^pf-79-4
 
-*Uses:* [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-2|§79.2]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]]
+*Uses:* [[§67 Characters of Representations#^cor-67-7|§67.7]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-2|§79.2]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]]
 
 > [!example] Example §79.1: Column Orthogonality for $S_3$
 > The character table of $S_3$ (Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]]) has the rows trivial $(1, 1, 1)$, sign $(1, -1, 1)$ and $U$ $(2, 0, -1)$ on the classes of $e$, of the transpositions and of the $3$-cycles. The columns are
@@ -121,7 +121,7 @@ Part (1) is Corollary [[§34 Conjugation as an Action and the Class Equation#^co
 > 1. *Different columns.* $c_e \cdot c_{(1\,2)} = 1 - 1 + 0 = 0$, $c_e \cdot c_{(1\,2\,3)} = 1 + 1 - 2 = 0$, $c_{(1\,2)} \cdot c_{(1\,2\,3)} = 1 - 1 + 0 = 0$.
 > 2. *A column with itself.* $c_e \cdot c_e = 1 + 1 + 4 = 6 = |C_{S_3}(e)|$; $c_{(1\,2)} \cdot c_{(1\,2)} = 1 + 1 + 0 = 2 = |C_{S_3}((1\,2))|$, the centralizer being $\{e, (1\,2)\}$; $c_{(1\,2\,3)} \cdot c_{(1\,2\,3)} = 1 + 1 + 1 = 3 = |C_{S_3}((1\,2\,3))|$, the centralizer being $\{e, (1\,2\,3), (1\,3\,2)\}$.
 >
-> The class sizes $1$, $3$, $2$ are $6/6$, $6/2$, $6/3$, as Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](1) says. The plain dot product of columns works here; for the rows, the orthogonality relation (Proposition [[§71 The Character Table#^prop-71-5|§71.5]]) needs the class sizes as weights.
+> The class sizes $1$, $3$, $2$ are $6/6$, $6/2$, $6/3$, as Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](1) says. The plain dot product of columns works here; for the rows, the orthogonality relation (Proposition [[§71 The Character Table#^prop-71-6|§71.6]]) needs the class sizes as weights.
 >
 > *Source: not from class*
 

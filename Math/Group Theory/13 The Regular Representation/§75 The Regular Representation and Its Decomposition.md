@@ -7,24 +7,24 @@ tags: [group-theory, math493]
 ---
 ← [[§74 The Groups Q₈ and A₄]] · ↑ [[· 13 The Regular Representation]] · [[§76 The Peter–Weyl Theorem]] →
 
-*Source: Lecture and Worksheet 19 (Mon Nov 30): the recap, WS 19.1–19.4, and the hexagon example, from the board page, the printed worksheet (first transcribed from a photo; checked against the PDF on Dec 4) and the two transcripts (beginning and end of the lecture).*
+*Source: Lecture and Worksheet 19 (Mon Nov 30): the recap, WS 19.1–19.4, and the hexagon example, from the board page, the printed worksheet and the two transcripts (beginning and end of the lecture).*
 
 The lecture opened with a summary of what is known about representations of a finite group $G$ over a field of characteristic $0$, and of what is still missing.
 
 > [!remark] Remark: What Is Known So Far
 > Let $G$ be a finite group and $k$ a field containing $\mathbb{Q}$; representations are finite-dimensional.
 >
-> 1. Every representation is a direct sum of simple representations (Corollary [[§65 Simple Representations#^cor-65-3|§65.3]]), and with multiplicities, $W \cong \bigoplus_i S_i^{\oplus a_i}$: $a_1$ copies of $S_1$, then $a_2$ copies of $S_2$, and so on (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]]).
-> 2. The character $\chi_V(g) = \operatorname{Tr}\rho_V(g)$ is constant on conjugacy classes (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]]) and adds over direct sums (Proposition [[§67 Characters of Representations#^prop-67-2|§67.2]]). Further, $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]) and $\chi_{V^\vee}(g) = \chi_V(g^{-1})$ (Proposition [[§69 Dual Representations#^prop-69-5|§69.5]]).
-> 3. $\dim\operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_g \chi_V(g^{-1})\,\chi_W(g)$ (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). For non-isomorphic simple representations $S_i$, $S_j$, $\operatorname{Hom}_G(S_i, S_j) = 0$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-6|§70.6]]); the lecture calls this row orthogonality (Proposition [[§71 The Character Table#^prop-71-5|§71.5]]).
-> 4. Over $\mathbb{C}$, there are at most as many simple representations, up to isomorphism, as conjugacy classes (Corollary [[§71 The Character Table#^cor-71-7|§71.7]]), and $\dim\operatorname{Hom}_G(S, S) = 1$ for a simple $S$ (Schur's Lemma over $\mathbb{C}$, Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]]).
+> 1. Every representation is a direct sum of simple representations (Corollary [[§65 Simple Representations#^cor-65-3|§65.3]]), and with multiplicities, $W \cong \bigoplus_i S_i^{\oplus a_i}$: $a_1$ copies of $S_1$, then $a_2$ copies of $S_2$, and so on (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]).
+> 2. The character $\chi_V(g) = \operatorname{Tr}\rho_V(g)$ is constant on conjugacy classes (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]]) and adds over direct sums (Proposition [[§67 Characters of Representations#^prop-67-4|§67.4]]). Further, $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]) and $\chi_{V^\vee}(g) = \chi_V(g^{-1})$ (Proposition [[§69 Dual Representations#^prop-69-5|§69.5]]).
+> 3. $\dim\operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_g \chi_V(g^{-1})\,\chi_W(g)$ (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). For non-isomorphic simple representations $S_i$, $S_j$, $\operatorname{Hom}_G(S_i, S_j) = 0$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-7|§70.7]]); the lecture calls this row orthogonality (Proposition [[§71 The Character Table#^prop-71-6|§71.6]]).
+> 4. Over $\mathbb{C}$, there are at most as many simple representations, up to isomorphism, as conjugacy classes (Corollary [[§71 The Character Table#^cor-71-8|§71.8]]), and $\dim\operatorname{Hom}_G(S, S) = 1$ for a simple $S$ (Schur's Lemma over $\mathbb{C}$, Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]).
 > 5. Over $\mathbb{C}$, if $S_1, S_2, \ldots$ are pairwise non-isomorphic simple representations and $W \cong \bigoplus_i S_i^{\oplus a_i}$, then
 >
 > $$
 > a_i = \dim\operatorname{Hom}_G(S_i, W) = \frac{1}{|G|}\sum_{g \in G} \chi_{S_i}(g^{-1})\,\chi_W(g)
 > $$
 >
-> (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-9|§70.9]] and Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]; for any field containing $\mathbb{Q}$, Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]]).
+> (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]] and Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]; for any field containing $\mathbb{Q}$, Proposition [[§71 The Character Table#^prop-71-10|§71.10]]).
 >
 > *Source: lecture 11/30*
 
@@ -35,7 +35,7 @@ On tensor products, which the course has met only in outline (see the remark [[�
 > [!remark] Remark: The Two Facts Still Missing
 > Over $\mathbb{C}$, two basic facts about the representations of a finite group are not yet proved, and the lecture called them the last two that one should know:
 >
-> 1. the number of simple representations, up to isomorphism, *equals* the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§71 The Character Table#^ex-71-1|§71.1]], Theorem [[§73 The Character Table of S₄#^thm-73-10|§73.10]]);
+> 1. the number of simple representations, up to isomorphism, *equals* the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§71 The Character Table#^ex-71-1|§71.1]], Theorem [[§73 The Character Table of S₄#^thm-73-8|§73.8]]);
 > 2. the columns of the character table are orthogonal.
 >
 > This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-6|§77.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]). The main tool is the regular representation.
@@ -50,9 +50,9 @@ $$
 h \star \sum_{g \in G} a_g e_g = \sum_{g \in G} a_g e_{hg}.
 $$
 
-The lecture warned that this is confusing at first, because $G$ plays two roles: the group that acts and the set that is acted on.
+This is confusing at first, because $G$ plays two roles: the group that acts and the set that is acted on.
 
-Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots, S_r$ is the list of finite-dimensional simple representations of $G$ (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) with each isomorphism class listed once, as on Worksheet 19. The list is finite: $r$ is at most the number of conjugacy classes (Corollary [[§71 The Character Table#^cor-71-7|§71.7]]).
+Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots, S_r$ is the list of finite-dimensional simple representations of $G$ (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) with each isomorphism class listed once, as on Worksheet 19. The list is finite: $r$ is at most the number of conjugacy classes (Corollary [[§71 The Character Table#^cor-71-8|§71.8]]).
 
 ## The Character and the Decomposition
 
@@ -70,14 +70,14 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 > [!proof]+ Proof
 > *Idea:* the trace of a permutation matrix counts fixed points, and left multiplication by $h \neq e$ fixes no element.
 >
-> *(Written out.)* $\mathbb{C}G$ is the permutation representation of the action of $G$ on the finite set $G$ by left multiplication, so $\chi_{\mathbb{C}G}(h)$ is the number of $g \in G$ with $hg = g$ (Corollary [[§66 Invariant Vectors#^cor-66-11|§66.11]](1)). If $h = e$, every $g$ satisfies $eg = g$, and there are $|G|$ of them. If $hg = g$ for some $g$, then multiplying on the right by $g^{-1}$ gives $h = e$. So for $h \neq e$ there is no such $g$, and $\chi_{\mathbb{C}G}(h) = 0$.
+> *(Written out.)* $\mathbb{C}G$ is the permutation representation of the action of $G$ on the finite set $G$ by left multiplication, so $\chi_{\mathbb{C}G}(h)$ is the number of $g \in G$ with $hg = g$ (Lemma [[§66 Invariant Vectors#^lem-66-14|§66.14]]). If $h = e$, every $g$ satisfies $eg = g$, and there are $|G|$ of them. If $hg = g$ for some $g$, then multiplying on the right by $g^{-1}$ gives $h = e$. So for $h \neq e$ there is no such $g$, and $\chi_{\mathbb{C}G}(h) = 0$.
 
 ^pf-75-1
 
-*Uses:* [[§66 Invariant Vectors#^cor-66-11|§66.11]]
+*Uses:* [[§66 Invariant Vectors#^lem-66-14|§66.14]], [[§66 Invariant Vectors#^cor-66-15|§66.15]]
 
 > [!remark]- Connections
-> - Burnside's Lemma for the action of $G$ on itself by left multiplication: one orbit, and $\frac{1}{|G|}\sum_g |\operatorname{Fix}(g)| = \frac{1}{|G|}\,|G| = 1$ ([[§66 Invariant Vectors#^cor-66-11|Corollary §66.11]]).
+> - Burnside's Lemma for the action of $G$ on itself by left multiplication: one orbit, and $\frac{1}{|G|}\sum_g |\operatorname{Fix}(g)| = \frac{1}{|G|}\,|G| = 1$ ([[§66 Invariant Vectors#^cor-66-15|Corollary §66.15]]).
 
 > [!theorem] Proposition §75.2: Every Simple Representation Occurs in $\mathbb{C}G$
 > Let $G$ be a finite group and $S$ a finite-dimensional simple complex representation of $G$. Then
@@ -123,23 +123,23 @@ Simplicity of $S$ is not used: by the same computation, every finite-dimensional
 > [!proof]+ Proof
 > *Idea:* decompose $\mathbb{C}G$ into simple representations; the multiplicity of $S_i$ is then the number $\dim\operatorname{Hom}_G(S_i, \mathbb{C}G)$, which is $\dim S_i$.
 >
-> *(The bookkeeping is filled in.)* *A decomposition.* $|G| \neq 0$ in $\mathbb{C}$, so by Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]] $\mathbb{C}G$ is isomorphic to a direct sum of simple representations. Each summand is isomorphic to exactly one $S_i$, because the list contains each isomorphism class once; replacing every summand by that $S_i$, coordinate by coordinate as in the proof of Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], gives
+> *(The bookkeeping is filled in.)* *A decomposition.* $|G| \neq 0$ in $\mathbb{C}$, so by Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]] $\mathbb{C}G$ is isomorphic to a direct sum of simple representations. Each summand is isomorphic to exactly one $S_i$, because the list contains each isomorphism class once; replacing every summand by that $S_i$, coordinate by coordinate as in the proof of Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], gives
 >
 > $$
 > \mathbb{C}G \cong \bigoplus_{i=1}^r S_i^{\oplus a_i} \qquad \text{for integers } a_i \geq 0.
 > $$
 >
-> *The multiplicities.* Isomorphic representations have the same character (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]), and the dimension of $\operatorname{Hom}_G$ depends only on the characters (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). So
+> *The multiplicities.* Isomorphic representations have the same character (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]), and the dimension of $\operatorname{Hom}_G$ depends only on the characters (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). So
 >
 > $$
 > \dim\operatorname{Hom}_G(S_i, \mathbb{C}G) = \dim\operatorname{Hom}_G\Big(S_i, \bigoplus_{j=1}^r S_j^{\oplus a_j}\Big) = a_i,
 > $$
 >
-> where the second equality is Multiplicities over $\mathbb{C}$ (WS 17.5, Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-9|§70.9]]), applied with one copy of $S_i$ in the first argument. By WS 19.2 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]) the left side is $\dim S_i$. Hence $a_i = \dim S_i$, and $a_i \geq 1$ because a simple representation is not $\{0\}$.
+> where the second equality is Multiplicities over $\mathbb{C}$ (WS 17.5, Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]]), applied with one copy of $S_i$ in the first argument. By WS 19.2 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]) the left side is $\dim S_i$. Hence $a_i = \dim S_i$, and $a_i \geq 1$ because a simple representation is not $\{0\}$.
 
 ^pf-75-3
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-3|§70.3]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§67 Characters of Representations#^lem-67-3|§67.3]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^cor-70-9|§70.9]], [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]], [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]
 
 The lecture of 12/2 named the use of this result: simple representations are defined abstractly, and the regular representation is one concrete place in which all of them are found. If a simple representation of $G$ exists, it occurs inside $\mathbb{C}G$.
 
@@ -155,18 +155,18 @@ The lecture of 12/2 named the use of this result: simple representations are def
 ^cor-75-4
 
 > [!proof]+ Proof
-> *(Written out.)* Compare dimensions in WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]). The left side $\mathbb{C}G$ has the basis $\{e_g : g \in G\}$, so its dimension is $|G|$. Isomorphic representations have the same dimension (Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]]). The dimension of an external direct sum is the sum of the dimensions of the summands: bases of the summands, placed in their own coordinates, together form a basis. So the right side has dimension $\sum_i \dim S_i \cdot \dim S_i$. Finally $\operatorname{Hom}(S_i, S_i)$ is the space of all linear maps $S_i \to S_i$, of dimension $(\dim S_i)^2$ ([[§68 Homomorphisms Between Representations|§68]]; [[§10 Invertibility and Isomorphisms#^ladr-3-72|Axler 3.72]]).
+> *(Written out.)* Compare dimensions in WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]]). The left side $\mathbb{C}G$ has the basis $\{e_g : g \in G\}$, so its dimension is $|G|$. Isomorphic representations have the same dimension (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]). The dimension of an external direct sum is the sum of the dimensions of the summands: bases of the summands, placed in their own coordinates, together form a basis. So the right side has dimension $\sum_i \dim S_i \cdot \dim S_i$. Finally $\operatorname{Hom}(S_i, S_i)$ is the space of all linear maps $S_i \to S_i$, of dimension $(\dim S_i)^2$ ([[§68 Homomorphisms Between Representations|§68]]; [[§10 Invertibility and Isomorphisms#^ladr-3-72|Axler 3.72]]).
 
 ^pf-75-4
 
-*Uses:* [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]], [[§67 Characters of Representations#^lem-67-3|§67.3]]
+*Uses:* [[§75 The Regular Representation and Its Decomposition#^prop-75-3|§75.3]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§10 Invertibility and Isomorphisms#^ladr-3-72|§3.72]]
 
 > [!example] Example §75.1: The Sum of Squares for $\mathbb{Z}/4\mathbb{Z}$, $S_3$ and $S_4$
 > The dimensions of the simple complex representations found so far satisfy WS 19.4 (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-4|§75.4]]):
 >
 > 1. $\mathbb{Z}/N\mathbb{Z}$ has $N$ simple representations, all one-dimensional (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]]): $N = 1^2 + \cdots + 1^2$; for $N = 4$, $4 = 1^2 + 1^2 + 1^2 + 1^2$.
 > 2. $S_3$ has the trivial, the sign and the two-dimensional representation $U$ (Example [[§71 The Character Table#^ex-71-1|§71.1]]): $6 = 1^2 + 1^2 + 2^2$.
-> 3. $S_4$ has five, of dimensions $1$, $1$, $3$, $3$, $2$ (Theorem [[§73 The Character Table of S₄#^thm-73-10|§73.10]]): $24 = 1^2 + 1^2 + 3^2 + 3^2 + 2^2$.
+> 3. $S_4$ has five, of dimensions $1$, $1$, $3$, $3$, $2$ (Theorem [[§73 The Character Table of S₄#^thm-73-8|§73.8]]): $24 = 1^2 + 1^2 + 3^2 + 3^2 + 2^2$.
 >
 > The formula also checks a table: had the computation for $S_4$ missed the two-dimensional row, the squares would add up to $20 < 24$. Conversely, it shows at once that a group of order $6$ cannot have a simple representation of dimension $3$, since $3^2 > 6$.
 >
@@ -241,7 +241,7 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 
 *(Board 11/30.)* The four subrepresentations of $\mathbb{C}S_3$ in Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]], as numbers written at the vertices of the hexagon. The top edge of each hexagon is short.
 
-The lecture leaves an exercise: why would a regular hexagon not do? It is not done here.
+*(Not from class.)* Why the hexagon is not regular: a regular hexagon has twelve symmetries, and its reflections in the lines through opposite vertices fix two vertices each. With short and long edges alternating, a reflection through a vertex would exchange a short and a long edge, so only six symmetries remain: the rotations by $0^\circ$, $120^\circ$, $240^\circ$ and the reflections in the lines through the midpoints of opposite edges. None of them except the identity fixes a vertex, so they act on the six vertices as $S_3$ acts on itself.
 
 > [!theorem] Proposition §75.6: The Four Subrepresentations of the Hexagon Fill $\mathbb{C}S_3$
 > In Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]], let $L$ be the line of constant vectors, $\sigma$ the vector with $1$ and $-1$ alternately, $U_s$ the subrepresentation (3) and $U_\ell$ the subrepresentation (4). Then
@@ -265,7 +265,7 @@ The lecture leaves an exercise: why would a regular hexagon not do? It is not do
 
 ^pf-75-6
 
-*Uses:* [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]]
+*Uses:* [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]], [[§6 Dimension#^ladr-2-43|§2.43]]
 
 ![[m493-74-2.svg]]
 

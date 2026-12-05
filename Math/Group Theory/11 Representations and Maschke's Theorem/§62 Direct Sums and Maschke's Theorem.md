@@ -357,13 +357,13 @@ Such a $P$ depends on the choice of the extra basis vectors $e_{m+1}, \ldots, e_
 >
 > *$\pi$ is idempotent.* For $w \in W$, $\pi(w) \in \operatorname{Im}(\pi) = U$, so $\pi^2(w) = \pi(\pi(w)) = \pi(w)$ since $\pi$ fixes every element of $U$. Hence $\pi^2 = \pi$.
 >
-> **Step 3: the complement** (PS 9.3(3)). By Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-9|§62.9]] with $W' = W$, $\pi(gw) = g\pi(w)$ for all $g \in G$ and $w \in W$: $\pi$ is a homomorphism of representations. So $\operatorname{Ker}(\pi)$ is a subrepresentation of $W$ (Kernels and Images Are Subrepresentations, Proposition [[§61 Representations and Subrepresentations#^prop-61-4|§61.4]](1), whose proof is the submitted argument).
+> **Step 3: the complement** (PS 9.3(3)). By Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-9|§62.9]] with $W' = W$, $\pi(gw) = g\pi(w)$ for all $g \in G$ and $w \in W$: $\pi$ is a homomorphism of representations. So $\operatorname{Ker}(\pi)$ is a subrepresentation of $W$ (Kernels and Images Are Subrepresentations, Proposition [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]](1), whose proof is the submitted argument).
 >
 > Finally, by Step 2 and Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]] (PS 9.2), $W = \operatorname{Ker}(\pi) \oplus \operatorname{Im}(\pi) = \operatorname{Ker}(\pi) \oplus U$, so $V = \operatorname{Ker}(\pi)$ is a subrepresentation of $W$ with $W = U \oplus V$.
 
 ^pf-62-10
 
-*Uses:* [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]], [[§62 Direct Sums and Maschke's Theorem#^lem-62-9|§62.9]], [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|§62.5]], [[§61 Representations and Subrepresentations#^prop-61-4|§61.4]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]], [[§25 Actions#^def-25-1|Def. §25.1]]
+*Uses:* [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]], [[§62 Direct Sums and Maschke's Theorem#^lem-62-9|§62.9]], [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|§62.5]], [[§25 Actions#^def-25-1|Def. §25.1]], [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]
 
 For $k = \mathbb{R}$ there is a second, geometric proof, by averaging an inner product instead of an idempotent: Corollary [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-6|§63.6]], in [[§63 Invariant Inner Products and Maschke over ℝ|§63]].
 
@@ -411,7 +411,7 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 ^ex-62-4
 
 > [!proof]+ Proof
-> *(Recalled at the end of the lecture of 11/20 ([[§72 Representations of Cyclic Groups|§72]]).)* *(Problem Set 9, Problem 9.4(2), as submitted.)* *$\mathbb{F}e_1$ is a subrepresentation.* $\mathbb{F}e_1$ is a subspace of $\mathbb{F}^2$, and for $x \in \mathbb{Z}/p\mathbb{Z}$ and $a \in \mathbb{F}$,
+> *(As submitted; recalled at the end of the lecture of 11/20 ([[§72 Representations of Cyclic Groups|§72]]).)* *$\mathbb{F}e_1$ is a subrepresentation.* $\mathbb{F}e_1$ is a subspace of $\mathbb{F}^2$, and for $x \in \mathbb{Z}/p\mathbb{Z}$ and $a \in \mathbb{F}$,
 >
 > $$
 > \rho(x)\begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}\begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} a \\ 0 \end{pmatrix} \in \mathbb{F}e_1.

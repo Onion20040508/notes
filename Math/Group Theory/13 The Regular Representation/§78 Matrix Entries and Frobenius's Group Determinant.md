@@ -28,9 +28,9 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 ## The Matrix Entries of the Regular Representation
 
 > [!theorem] Proposition §78.1: The Matrix Entries of $\phi_{\mathbb{C}G}(x)$
-> Let $G$ be a finite group. Index the rows and columns of matrices of linear maps $\mathbb{C}G \to \mathbb{C}G$ by $G$, using the basis $\{e_g : g \in G\}$ (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]). Let $h \in G$ and $x = \sum_{h \in G} a_he_h \in \mathbb{C}G$.
+> Let $G$ be a finite group. Index the rows and columns of matrices of linear maps $\mathbb{C}G \to \mathbb{C}G$ by $G$, using the basis $\{e_g : g \in G\}$ (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]). Let $x = \sum_{h \in G} a_he_h \in \mathbb{C}G$.
 >
-> 1. The entry of $\rho_{\mathbb{C}G}(h)$ in row $g_1$ and column $g_2$ is
+> 1. For $h \in G$, the entry of $\rho_{\mathbb{C}G}(h)$ in row $g_1$ and column $g_2$ is
 >
 > $$
 > \big[\rho_{\mathbb{C}G}(h)\big]_{g_1, g_2} = \begin{cases} 1 & \text{if } g_1g_2^{-1} = h, \\ 0 & \text{otherwise.} \end{cases}
@@ -139,7 +139,7 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 >
 > so $\phi_W(x)$ has the same matrix in the basis $T(B)$ as $\phi_V(x)$ in the basis $B$. The values of $\Phi_W$ and $\Phi_V$ agree at every $c$, and $\Phi_W = \Phi_V$.
 >
-> **(2)** Let $n = \dim V$ and $M = \sum_g a_g[\rho_V(g)]_B$. Each entry $M_{ij} = \sum_g [\rho_V(g)]_{ij}\,a_g$ is $0$ or homogeneous of degree $1$. By the permutation formula for the determinant (proof of Proposition [[§68 Homomorphisms Between Representations#^prop-68-1|§68.1]]),
+> **(2)** Let $n = \dim V$ and $M = \sum_g a_g[\rho_V(g)]_B$. Each entry $M_{ij} = \sum_g [\rho_V(g)]_{ij}\,a_g$ is $0$ or homogeneous of degree $1$. By the permutation formula for the determinant (proof of Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]]),
 >
 > $$
 > \Phi_V = \sum_{\sigma \in S_n}\operatorname{sgn}(\sigma)\prod_{i=1}^n M_{i\sigma(i)},
@@ -151,7 +151,7 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 
 ^pf-78-2
 
-*Uses:* [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]], [[§68 Homomorphisms Between Representations#^prop-68-1|§68.1]]
+*Uses:* [[§76 The Peter–Weyl Theorem#^lem-76-3|§76.3]], [[§66 Invariant Vectors#^prop-66-6|§66.6]]
 
 > [!remark]- Connections
 > - Linear Algebra: the permutation formula for the determinant, [[§37 Determinants#^ladr-9-46|LADR 9.46]]; the determinant is multiplicative, [[§37 Determinants#^ladr-9-49|LADR 9.49]], and a similarity invariant, [[§37 Determinants#^ladr-9-52|LADR 9.52]].
@@ -245,7 +245,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 ^prop-78-4
 
 > [!proof]+ Proof
-> *Idea:* as for Proposition [[§68 Homomorphisms Between Representations#^prop-68-1|§68.1]]: in the permutation formula, only the product of the diagonal entries reaches degree $d - 1$ in $a_e$, and the sum of the diagonal entries is a trace.
+> *Idea:* as for Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]]: in the permutation formula, only the product of the diagonal entries reaches degree $d - 1$ in $a_e$, and the sum of the diagonal entries is a trace.
 >
 > *((2) uses, as in the lecture, that the coefficient of $\lambda^{d-1}$ in a characteristic polynomial is $\pm$ the trace.)* **(1)** Fix a basis of $V$. Since $\rho_V(e) = \mathrm{Id}$, the matrix in Definition [[§78 Matrix Entries and Frobenius's Group Determinant#^def-78-1|§78.1]] is $a_e\mathrm{Id} + M$ with $M = \sum_{g \neq e}a_g[\rho_V(g)]$, whose entries do not involve $a_e$. Its diagonal entries are $a_e + M_{ii}$, its off-diagonal entries $M_{ij}$ ($i \neq j$). In the permutation formula
 >
@@ -253,7 +253,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 > \Phi_V = \sum_{\sigma \in S_d}\operatorname{sgn}(\sigma)\prod_{i=1}^d (a_e\mathrm{Id} + M)_{i\sigma(i)},
 > $$
 >
-> a permutation $\sigma \neq e$ moves at least two indices (proof of Proposition [[§68 Homomorphisms Between Representations#^prop-68-1|§68.1]]), so its product contains at most $d - 2$ diagonal entries, the only entries that involve $a_e$, each of degree $1$ in $a_e$; its term has degree at most $d - 2$ in $a_e$. The term of $\sigma = e$ is
+> a permutation $\sigma \neq e$ moves at least two indices (proof of Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]]), so its product contains at most $d - 2$ diagonal entries, the only entries that involve $a_e$, each of degree $1$ in $a_e$; its term has degree at most $d - 2$ in $a_e$. The term of $\sigma = e$ is
 >
 > $$
 > \prod_{i=1}^d (a_e + M_{ii}) = a_e^{\,d} + a_e^{\,d-1}\sum_{i=1}^d M_{ii} + (\text{terms of degree} \leq d - 2 \text{ in } a_e).
@@ -271,7 +271,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 
 ^pf-78-4
 
-*Uses:* [[§68 Homomorphisms Between Representations#^prop-68-1|§68.1]], [[§78 Matrix Entries and Frobenius's Group Determinant#^def-78-1|Def. §78.1]], [[§66 Invariant Vectors#^def-66-2|Def. §66.2]], [[§67 Characters of Representations#^def-67-1|Def. §67.1]], [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]]
+*Uses:* [[§66 Invariant Vectors#^prop-66-6|§66.6]], [[§78 Matrix Entries and Frobenius's Group Determinant#^def-78-1|Def. §78.1]], [[§66 Invariant Vectors#^def-66-2|Def. §66.2]], [[§67 Characters of Representations#^def-67-1|Def. §67.1]], [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]]
 
 > [!remark]- Connections
 > - Linear Algebra: the characteristic polynomial is $z^n - (\operatorname{tr}T)z^{n-1} + \cdots + (-1)^n\det T$, [[§37 Determinants#^ladr-9-65|LADR 9.65]].
@@ -284,11 +284,11 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 ^cor-78-5
 
 > [!proof]+ Proof
-> Suppose $\Phi_{S_i} = \Phi_{S_j}$. Their degrees agree, so $\dim S_i = \dim S_j = d$ (Lemma [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]](2)), and the coefficients of $a_e^{\,d-1}a_g$ agree, so $\chi_{S_i}(g) = \chi_{S_j}(g)$ for $g \neq e$ (Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-4|§78.4]](1)). Also $\chi_{S_i}(e) = d = \chi_{S_j}(e)$. So $S_i$ and $S_j$ have the same character, hence are isomorphic (Corollary [[§73 The Character Table of S₄#^cor-73-3|§73.3]]), and $i = j$ because each isomorphism class is listed once.
+> Suppose $\Phi_{S_i} = \Phi_{S_j}$. Their degrees agree, so $\dim S_i = \dim S_j = d$ (Lemma [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]](2)), and the coefficients of $a_e^{\,d-1}a_g$ agree, so $\chi_{S_i}(g) = \chi_{S_j}(g)$ for $g \neq e$ (Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-4|§78.4]](1)). Also $\chi_{S_i}(e) = d = \chi_{S_j}(e)$. So $S_i$ and $S_j$ have the same character, hence are isomorphic (Corollary [[§71 The Character Table#^cor-71-11|§71.11]]), and $i = j$ because each isomorphism class is listed once.
 
 ^pf-78-5
 
-*Uses:* [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]], [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-4|§78.4]], [[§73 The Character Table of S₄#^cor-73-3|§73.3]]
+*Uses:* [[§78 Matrix Entries and Frobenius's Group Determinant#^lem-78-2|§78.2]], [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-4|§78.4]], [[§71 The Character Table#^cor-71-11|§71.11]]
 
 > [!example] Example §78.3: The Character Table of $S_3$ inside Its Group Determinant
 > Read the factors of Example [[§78 Matrix Entries and Frobenius's Group Determinant#^ex-78-2|§78.2]] with Proposition [[§78 Matrix Entries and Frobenius's Group Determinant#^prop-78-4|§78.4]](1), where $a = a_e$.
@@ -311,7 +311,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 ^rem-78-5
 
 > [!remark] Remark: Looking Ahead: Worksheet 20
-> Worksheet 20, the last worksheet ([[§79 Consequences of the Peter–Weyl Theorem|§79]]), derives consequences of the Peter–Weyl theorem (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-6|§76.6]]): the character table is square, that is, the number of simple representations up to isomorphism equals the number of conjugacy classes (proved in these notes from Problem 11.3 as Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]]), and *column orthogonality* (Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-4|§79.4]]), a sum over the simple representations, where row orthogonality (Proposition [[§71 The Character Table#^prop-71-5|§71.5]]) is a sum over the group. After that, the course plans to return to tensor products and to discuss matrix multiplication algorithms, which use tensors throughout and often representation theory. Induced representations will not be covered.
+> Worksheet 20, the last worksheet ([[§79 Consequences of the Peter–Weyl Theorem|§79]]), derives consequences of the Peter–Weyl theorem (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-6|§76.6]]): the character table is square, that is, the number of simple representations up to isomorphism equals the number of conjugacy classes (proved in these notes from Problem 11.3 as Theorem [[§77 Characters Separate Conjugacy Classes#^thm-77-9|§77.9]]), and *column orthogonality* (Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-4|§79.4]]), a sum over the simple representations, where row orthogonality (Proposition [[§71 The Character Table#^prop-71-6|§71.6]]) is a sum over the group.
 >
 > *Source: lecture 12/4*
 

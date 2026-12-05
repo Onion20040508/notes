@@ -261,6 +261,26 @@ The rest of the section works out the complex theory along the MATH 420 slides o
 
 *Uses:* [[§64 Sesquilinear and Hermitian Forms#^prop-64-3|§64.3]]
 
+> [!theorem] Proposition §64.5: Finite Groups Act by Unitary Matrices
+> Let $G$ be a finite group and $V$ a finite-dimensional complex representation of $G$, and let $(\ ,\ )$ be any positive definite Hermitian form on $V$ (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-3|§64.3]]). Then
+>
+> $$
+> \langle v, w \rangle = \sum_{h \in G} (hv, hw)
+> $$
+>
+> is a positive definite Hermitian form with $\langle gv, gw \rangle = \langle v, w \rangle$ for all $g \in G$, and in a basis that is orthonormal for it every $\rho_V(g)$ is a unitary matrix, $M^\dagger M = I$ (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-4|§64.4]]).
+>
+> *Source: not from class*
+
+^prop-64-5
+
+> [!proof]+ Proof
+> *(The averaging of Propositions [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]] and [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]] with complex scalars.)* Such a form exists: in a basis of $V$, take the standard Hermitian form of the coordinates (Example [[§64 Sesquilinear and Hermitian Forms#^ex-64-3|§64.3]]). *Sesquilinear and Hermitian.* Each $h$ acts linearly, so each term $(hv, hw)$ is sesquilinear in $(v, w)$ in the same way as $(\ ,\ )$, and satisfies $(hw, hv) = \overline{(hv, hw)}$; sums of such terms keep both properties. *Positive definite.* For $v \neq 0$, every term $(hv, hv)$ is a real number $\geq 0$, and the term $h = e$ is $(v, v) > 0$; so $\langle v, v \rangle > 0$. *Invariant.* For $g \in G$, $\langle gv, gw \rangle = \sum_h (hgv, hgw) = \sum_{h'} (h'v, h'w) = \langle v, w \rangle$, since $h \mapsto hg$ is a bijection of $G$. *Unitary.* Let $b_1, \ldots, b_n$ be an orthonormal basis for $\langle\ ,\ \rangle$ (Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]]), let $M$ be the matrix of $\rho_V(g)$, so $gb_j = \sum_k M_{kj}b_k$. By invariance, $\langle gb_i, gb_j \rangle = \langle b_i, b_j \rangle$, which is $1$ for $i = j$ and $0$ otherwise. Expanding by sesquilinearity and orthonormality, $\langle gb_i, gb_j \rangle = \sum_k \overline{M_{ki}}M_{kj} = (M^\dagger M)_{ij}$ if the form is conjugate-linear in the first variable, and the complex conjugate of this number if it is conjugate-linear in the second (the remark *Which Variable Is Conjugate-Linear*). In either case $(M^\dagger M)_{ij}$ is $1$ for $i = j$ and $0$ otherwise, so $M^\dagger M = I$.
+
+^pf-64-5
+
+*Uses:* [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]], [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]], [[§64 Sesquilinear and Hermitian Forms#^ex-64-3|Ex. §64.3]], [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]]
+
 ![[m493-61-4.svg]]
 
 *(Not from lecture; figure added.)* One step of the Gram–Schmidt algorithm in the proof of Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]]: $u_2$ is $v_2$ minus its projection onto the span of $u_1$, so it is orthogonal to $u_1$, and $u_1, u_2$ span the same subspace as $v_1, v_2$. The picture is drawn in a real plane; over $\mathbb{C}$ the coefficient $\langle v_2, u_1 \rangle / \langle u_1, u_1 \rangle$ is a complex number, and $\operatorname{span}(u_1)$ is a complex line.

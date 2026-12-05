@@ -17,7 +17,7 @@ tags: [linear-algebra, hub]
 - [[§18 Commuting Operators#^ladr-5-78|5.78 Common eigenvector for commuting operators]]
 
 ## Used in (Group Theory)
-- [[§70 Schur's Lemma and Multiplicities#^prop-70-8|Proposition §70.8: Schur's Lemma over ℂ]]
+- [[§70 Schur's Lemma and Multiplicities#^prop-70-9|Proposition §70.9: Schur's Lemma over ℂ]]
 
 ## Connections
 - Consequences: upper-triangular form over $\C$ ([[If F = C, then every operator on V has an upper-triangular matrix]]), Schur's theorem ([[§21 Orthonormal Bases#^ladr-6-38|6.38]]), the complex spectral theorem ([[Complex spectral theorem]]).

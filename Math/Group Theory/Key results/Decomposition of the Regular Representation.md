@@ -11,10 +11,10 @@ tags: [group-theory, hub]
 - [[§75 The Regular Representation and Its Decomposition#^prop-75-3|Proposition §75.3: Decomposition of the Regular Representation]], in [[§75 The Regular Representation and Its Decomposition]]
 
 ## Its proof uses
-- [[§67 Characters of Representations#^lem-67-3|Lemma §67.3: Isomorphic Representations Have the Same Character]]
+- [[§67 Characters of Representations#^lem-67-5|Lemma §67.5: Isomorphic Representations Have the Same Character]]
 - [[§68 Homomorphisms Between Representations#^thm-68-6|Theorem §68.6: Dimension of Hom_G(V, W)]]
-- [[§70 Schur's Lemma and Multiplicities#^cor-70-3|Corollary §70.3: Decomposition into Simple Representations with Multiplicities]]
-- [[§70 Schur's Lemma and Multiplicities#^cor-70-9|Corollary §70.9: Multiplicities over ℂ]]
+- [[§70 Schur's Lemma and Multiplicities#^cor-70-4|Corollary §70.4: Decomposition into Simple Representations with Multiplicities]]
+- [[§70 Schur's Lemma and Multiplicities#^cor-70-10|Corollary §70.10: Multiplicities over ℂ]]
 - [[§72 Representations of Cyclic Groups#^cor-72-6|Corollary §72.6: Every Complex Representation of ℤ/Nℤ Is a Direct Sum of One-Dimensional Representations]]
 - [[§75 The Regular Representation and Its Decomposition#^prop-75-2|Proposition §75.2: Every Simple Representation Occurs in ℂG]]
 

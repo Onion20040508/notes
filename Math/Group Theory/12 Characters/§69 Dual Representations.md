@@ -314,7 +314,12 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 
 *Uses:* [[§69 Dual Representations#^prop-69-4|§69.4]], [[§66 Invariant Vectors#^def-66-1|Def. §66.1]]
 
-The same formula follows from Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]] for $W = k$ with the trivial action, where $\chi_W(g) = 1$ and $\operatorname{Hom}(V, k) = V^\vee$ as representations (Definition [[§69 Dual Representations#^def-69-4|§69.4]]).
+> [!proof]+ Second proof
+> *(Not from class.)* Take $W = k$ with the trivial action in Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]. Then $\chi_W(g) = 1$ for all $g$, and $\operatorname{Hom}(V, k) = V^\vee$ as representations (Definition [[§69 Dual Representations#^def-69-4|§69.4]]), so $\chi_{V^\vee}(g) = \chi_V(g^{-1}) \cdot 1 = \chi_V(g^{-1})$.
+
+^pf-69-5-2
+
+*Uses:* [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]], [[§69 Dual Representations#^def-69-4|Def. §69.4]]
 
 > [!theorem] Corollary §69.6: Dual Characters over $\mathbb{R}$ and $\mathbb{C}$
 > Let $G$ be a finite group and $V$ a finite-dimensional representation of $G$ over $k$.
@@ -327,11 +332,11 @@ The same formula follows from Proposition [[§68 Homomorphisms Between Represent
 ^cor-69-6
 
 > [!proof]+ Proof
-> By Proposition [[§69 Dual Representations#^prop-69-5|§69.5]], $\chi_{V^\vee}(g) = \chi_V(g^{-1})$. Over $\mathbb{R}$ this is $\chi_V(g)$ (WS 16.3, Proposition [[§68 Homomorphisms Between Representations#^prop-68-8|§68.8]]), and over $\mathbb{C}$ it is $\overline{\chi_V(g)}$ (WS 16.5, Corollary [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]]). The lecture of 11/13 recalled these two statements without proof; their proofs in these notes are filled in.
+> By Proposition [[§69 Dual Representations#^prop-69-5|§69.5]], $\chi_{V^\vee}(g) = \chi_V(g^{-1})$. Over $\mathbb{R}$ this is $\chi_V(g)$ (WS 16.3, Proposition [[§67 Characters of Representations#^prop-67-8|§67.8]]), and over $\mathbb{C}$ it is $\overline{\chi_V(g)}$ (WS 16.5, Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]). The lecture of 11/13 recalled these two statements without proof; their proofs in these notes are filled in.
 
 ^pf-69-6
 
-*Uses:* [[§69 Dual Representations#^prop-69-5|§69.5]], [[§68 Homomorphisms Between Representations#^prop-68-8|§68.8]], [[§68 Homomorphisms Between Representations#^cor-68-10|§68.10]]
+*Uses:* [[§69 Dual Representations#^prop-69-5|§69.5]], [[§67 Characters of Representations#^prop-67-8|§67.8]], [[§67 Characters of Representations#^cor-67-7|§67.7]]
 
 > [!remark] Remark: Where the Inverse Comes From
 > By Proposition [[§69 Dual Representations#^prop-69-5|§69.5]], the formula of Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]] reads
@@ -471,6 +476,8 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 
 ^pf-69-8
 
+*Uses:* [[§5 Bases#^ladr-2-32|§2.32]], [[§12 Duality#^ladr-3-112|§3.112]], [[§12 Duality#^ladr-3-116|§3.116]]
+
 > [!theorem] Lemma §69.9: $V$ Is Isomorphic to Its Double Dual
 > Let $G$ be a group and $V$ a finite-dimensional representation of $G$. Let $V^{\vee\vee} = (V^\vee)^\vee$ be the dual representation (Definition [[§69 Dual Representations#^def-69-4|§69.4]]) of $V^\vee$. Then the evaluation map
 >
@@ -510,6 +517,8 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 
 ^pf-69-9
 
+*Uses:* [[§12 Duality#^ladr-3-111|§3.111]]
+
 > [!theorem] Proposition §69.10: $V$ Is Simple If and Only If $V^\vee$ Is Simple
 > Let $G$ be a group and $V$ a finite-dimensional representation of $G$. Then $V$ is simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) if and only if the dual representation $V^\vee$ (Definition [[§69 Dual Representations#^def-69-4|§69.4]]) is simple.
 >
@@ -520,7 +529,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 > [!proof]+ Proof
 > *Idea:* a subrepresentation $U$ of $V$ strictly between $\{0\}$ and $V$ gives the subrepresentation $U^\perp$ of $V^\vee$ strictly between $\{0\}$ and $V^\vee$; for the converse apply this to $V^\vee$ and use $V^{\vee\vee} \cong V$.
 >
-> *(As submitted; parts (1) and (2) are Propositions [[§69 Dual Representations#^prop-69-7|§69.7]] and [[§69 Dual Representations#^prop-69-8|§69.8]], and the isomorphism $V \cong V^{\vee\vee}$ is Lemma [[§69 Dual Representations#^lem-69-9|§69.9]]. That a representation isomorphic to a simple one is simple is Lemma [[§61 Representations and Subrepresentations#^lem-61-5|§61.5]](4).)*
+> *(As submitted; parts (1) and (2) are Propositions [[§69 Dual Representations#^prop-69-7|§69.7]] and [[§69 Dual Representations#^prop-69-8|§69.8]], and the isomorphism $V \cong V^{\vee\vee}$ is Lemma [[§69 Dual Representations#^lem-69-9|§69.9]]. That a representation isomorphic to a simple one is simple is Lemma [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]](4).)*
 >
 > **If $V^\vee$ is simple, then $V$ is simple.** We prove the contrapositive. Suppose $U \subseteq V$ is a subrepresentation with $0 < \dim U < \dim V$. By (1), $U^\perp$ is a subrepresentation of $V^\vee$, and by (2) and $\dim V^\vee = \dim V$ ([[§12 Duality#^ladr-3-111|Axler 3.111]]),
 >
@@ -534,7 +543,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 
 ^pf-69-10
 
-*Uses:* [[§69 Dual Representations#^prop-69-7|§69.7]], [[§69 Dual Representations#^prop-69-8|§69.8]], [[§69 Dual Representations#^lem-69-9|§69.9]], [[§61 Representations and Subrepresentations#^lem-61-5|§61.5]]
+*Uses:* [[§69 Dual Representations#^prop-69-7|§69.7]], [[§69 Dual Representations#^prop-69-8|§69.8]], [[§69 Dual Representations#^lem-69-9|§69.9]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]], [[§12 Duality#^ladr-3-111|§3.111]]
 
 The submitted proof of the first direction assumes a subrepresentation $U$ with $0 < \dim U < \dim V$. The remaining way for $V$ not to be simple is $V = \{0\}$; then $V^\vee = \{0\}$ as well, and neither is simple.
 

@@ -67,6 +67,7 @@ graph TD
   C9 -.->|on credit| C5
   C9 -.->|on credit| C8
   C10 -.->|on credit| C9
+  C12 -.->|on credit| C11
   X1 -.->|3| C1
   X1 -.->|17| C5
   X1 -.->|7| C6
@@ -146,11 +147,11 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Internal and External Semidirect Products Agree]] (§58.6)
 - [[Classification of Groups of Order pq]] (§60.4)
 - [[Maschke's Theorem]] (§62.10)
-- [[Dimension of the Invariants]] (§66.10)
+- [[Dimension of the Invariants]] (§66.13)
 - [[Dimension of Hom_G(V, W)]] (§68.6)
-- [[Schur's Lemma]] (§70.5)
-- [[Orthogonality of Characters]] (§71.5)
-- [[Character Table of S4]] (§73.10)
+- [[Schur's Lemma]] (§70.6)
+- [[Orthogonality of Characters]] (§71.6)
+- [[Character Table of S4]] (§73.8)
 - [[Character Table of A4]] (§74.9)
 - [[Decomposition of the Regular Representation]] (§75.3)
 - [[Sum of Squares of the Dimensions]] (§75.4)

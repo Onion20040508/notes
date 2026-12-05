@@ -184,6 +184,8 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 
 ^pf-61-3
 
+*Uses:* [[§3 Subspaces#^ladr-1-46|§1.46]], [[§37 Determinants#^ladr-9-50|§9.50]]
+
 ![[m493-59-3.svg]]
 
 *(Not from lecture; figure added.)* The case $3 = 0$: the $27$ vectors of $\mathbb{F}_3^3$, coordinates $0, 1, 2$. The nine vectors with $x + y + z = 0$ form $U_2$ (blue), and the three multiples of $(1,1,1)$, which make up $U_1$ (red rings), all lie among them. So $U_1 \subseteq U_2$, $U_1 + U_2 = U_2 \neq \mathbb{F}_3^3$, and the decomposition fails.
@@ -217,7 +219,47 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 
 **Transcription note (WS 13).** The worksheet prints the condition as “$\rho_V(\varphi(g)(u)) = \varphi(\rho_U(g)(v))$”, which mixes up the arguments; the definition above is the standard one, and the one the worksheet's problems use.
 
-> [!theorem] Proposition §61.4: Kernels and Images Are Subrepresentations
+> [!remark] Remark: Two Meanings of “Homomorphism”
+> The word occurs twice in representation theory, for maps of different kinds.
+>
+> 1. *A representation is a homomorphism out of $G$.* A representation of $G$ on $U$ is a group homomorphism $\rho_U: G \to GL(U)$, $\rho_U(gh) = \rho_U(g)\,\rho_U(h)$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]). This condition makes $U$ a representation in the first place: $G$ acts by linear maps, compatibly with the group multiplication.
+> 2. *A homomorphism of representations is a map between two representations.* Once $U$ and $V$ are representations, one asks which maps $\varphi: U \to V$ respect that structure. A homomorphism preserves the structure its objects carry: a group homomorphism preserves products, a homomorphism of vector spaces is a linear map, and a representation is a vector space with a $G$-action, so a homomorphism of representations is linear and preserves the action. Preserving the action means that acting and then mapping gives the same result as mapping and then acting, $\varphi(gu) = g\varphi(u)$, as an identity of maps $\varphi \circ \rho_U(g) = \rho_V(g) \circ \varphi$ (Definition [[§61 Representations and Subrepresentations#^def-61-4|§61.4]]).
+>
+> In (1) the map goes out of $G$; in (2) it goes between two spaces on which $G$ acts, and $G$ appears only in the condition the map has to satisfy. Homomorphisms of representations are also called *$G$-equivariant maps* or *intertwiners*. The condition is the useful one because kernels and images of such maps are again subrepresentations (Proposition [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]]), which is what makes Schur's Lemma work (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-6|§70.6]]), and because they form a subspace (Lemma [[§61 Representations and Subrepresentations#^lem-61-4|§61.4]]), whose dimension the characters compute ([[§68 Homomorphisms Between Representations|§68]]). Rewritten as $\rho_V(g) \circ \varphi \circ \rho_U(g)^{-1} = \varphi$, the condition says that $\varphi$ is fixed when $G$ acts on all linear maps $U \to V$ by conjugation; this is the representation $\operatorname{Hom}(U, V)$ of [[§68 Homomorphisms Between Representations|§68]], whose invariant vectors are the homomorphisms of representations (Proposition [[§68 Homomorphisms Between Representations#^prop-68-2|§68.2]](2)).
+>
+> *Source: not from class*
+
+^rem-61-4
+
+> [!example] Example §61.4: An Equivariant and a Non-Equivariant Linear Map
+> Let $G = \mathbb{Z}/2\mathbb{Z} = \{e, s\}$ act on $U = \mathbb{R}^2$ by swapping the coordinates, $s(x, y) = (y, x)$, and trivially on $V = \mathbb{R}$, $s\,t = t$.
+>
+> 1. $\varphi(x, y) = x + y$ is a homomorphism of representations: $\varphi\big(s(x, y)\big) = y + x = s\,\varphi(x, y)$, and $e$ acts as the identity on both sides.
+> 2. $\psi(x, y) = x$ is linear but not a homomorphism of representations: $\psi\big(s(x, y)\big) = y$, while $s\,\psi(x, y) = x$, and these differ for $(x, y) = (1, 0)$.
+>
+> The kernel of $\varphi$ is the line $\{(x, -x)\}$, which $s$ maps to itself, as Proposition [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]] predicts; the kernel of $\psi$ is the line $\{(0, y)\}$, which $s$ maps to the line $\{(x, 0)\}$.
+>
+> *Source: not from class*
+
+^ex-61-4
+
+> [!theorem] Lemma §61.4: Homomorphisms of Representations Form a Subspace
+> Let $U$ and $V$ be representations of $G$ over $k$. The homomorphisms of representations $U \to V$ form a linear subspace of the vector space of all linear maps $U \to V$; it is written $\operatorname{Hom}_G(U, V)$ from [[§68 Homomorphisms Between Representations|§68]] on (Definition [[§68 Homomorphisms Between Representations#^def-68-2|§68.2]]).
+>
+> *Source: not from class*
+
+^lem-61-4
+
+> [!proof]+ Proof
+> The zero map is a homomorphism: $0(gu) = 0 = g\,0$. If $\varphi$, $\varphi'$ are homomorphisms and $a, a' \in k$, then for $g \in G$ and $u \in U$, since $g$ acts linearly on $V$,
+>
+> $$
+> (a\varphi + a'\varphi')(gu) = a\,\varphi(gu) + a'\,\varphi'(gu) = a\,g\varphi(u) + a'\,g\varphi'(u) = g\big(a\varphi(u) + a'\varphi'(u)\big) = g\,(a\varphi + a'\varphi')(u).
+> $$
+
+^pf-61-4
+
+> [!theorem] Proposition §61.5: Kernels and Images Are Subrepresentations
 > Let $\varphi: U \to V$ be a homomorphism of $G$-representations. Then
 >
 > 1. $\operatorname{Ker}\varphi$ is a subrepresentation of $U$;
@@ -225,7 +267,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 >
 > *Source: WS 13.6; board 11/16*
 
-^prop-61-4
+^prop-61-5
 
 > [!proof]+ Proof
 > *Idea:* $\varphi$ commutes with the action, so the action carries the kernel and the image into themselves.
@@ -248,13 +290,13 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 >
 > Hence $\operatorname{Im}\varphi$ is $G$-stable, i.e. a subrepresentation of $V$.
 
-^pf-61-4
+^pf-61-5
 
 > [!remark]- Connections
 > - Quantum Field Theory: for representations of Lie groups and Lie algebras a homomorphism of representations is called an intertwiner, [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^def-cb-7-2|QFT Def. §CB.7.2]], and the same statement is [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-3|QFT Thm. §CB.7.3]].
-> - Used for Schur's Lemma, [[§70 Schur's Lemma and Multiplicities#^prop-70-5|Proposition §70.5]].
+> - Used for Schur's Lemma, [[§70 Schur's Lemma and Multiplicities#^prop-70-6|Proposition §70.6]].
 
-> [!theorem] Lemma §61.5: Properties of Homomorphisms and Isomorphisms of Representations
+> [!theorem] Lemma §61.6: Properties of Homomorphisms and Isomorphisms of Representations
 > Let $U$, $V$, $W$ be representations of a group $G$ over the same field.
 >
 > 1. If $\varphi: U \to V$ and $\psi: V \to W$ are homomorphisms of $G$-representations, then so is $\psi \circ \varphi: U \to W$. If $\varphi$ and $\psi$ are isomorphisms, then so is $\psi \circ \varphi$.
@@ -264,7 +306,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 >
 > *Source: not from class; used in [[§70 Schur's Lemma and Multiplicities|§70]]*
 
-^lem-61-5
+^lem-61-6
 
 > [!proof]+ Proof
 > **(1)** A composite of linear maps is linear, and for $g \in G$ and $u \in U$
@@ -281,4 +323,4 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 >
 > **(4)** Let $\varphi: U \to V$ be an isomorphism. Since $U \neq \{0\}$ and $\varphi$ is injective, $V \neq \{0\}$. Let $V' \subseteq V$ be a subrepresentation. Its preimage $\varphi^{-1}(V') = \{u \in U : \varphi(u) \in V'\}$ is a subspace of $U$, because $\varphi$ is linear, and it is $G$-stable: if $\varphi(u) \in V'$, then $\varphi(gu) = g\varphi(u) \in V'$. So $\varphi^{-1}(V')$ is a subrepresentation of $U$, hence equal to $\{0\}$ or to $U$. Since $\varphi$ is surjective, $V' = \varphi\big(\varphi^{-1}(V')\big)$, which is $\varphi(\{0\}) = \{0\}$ or $\varphi(U) = V$. So $V$ has exactly the two subrepresentations $\{0\}$ and $V$.
 
-^pf-61-5
+^pf-61-6
