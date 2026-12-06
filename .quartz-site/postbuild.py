@@ -2,9 +2,11 @@
 """Finish the site Quartz built: add the page-style switcher, slim the search index, calm the graph.
 
 Run by the GitHub Actions workflow after the build:  python3 postbuild.py <site dir> <looks.js>
-- copies looks.js to <site>/static/looks.js,
+- copies looks.js to <site>/static/looks.js, and goatcounter.js (found next to looks.js) to
+  <site>/static/goatcounter.js,
 - adds to each page's <head>: an inline script that applies the saved look before the page is drawn,
-  the extra Google Fonts the looks use, and looks.js itself.
+  the extra Google Fonts the looks use, looks.js itself, and goatcounter.js (GoatCounter page views,
+  counted next to Umami, which Quartz's analytics setting provides).
   The tags carry data-persist, so Quartz keeps them when it swaps pages without a reload.
 - slims the search index (static/contentIndex.json): Quartz's search downloads it on every page load
   and indexes every word in the browser, which made each load lag (27 MB, 3.3 million words for this
@@ -20,6 +22,7 @@ import json, os, re, shutil, sys
 site, js = (os.path.abspath(p) for p in sys.argv[1:3])
 os.makedirs(os.path.join(site, 'static'), exist_ok=True)
 shutil.copy2(js, os.path.join(site, 'static', 'looks.js'))
+shutil.copy2(os.path.join(os.path.dirname(js), 'goatcounter.js'), os.path.join(site, 'static', 'goatcounter.js'))
 
 FONTS = ('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500'
          '&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400'
@@ -38,11 +41,12 @@ for root, _, files in os.walk(site):
             continue
         # absolute path, so it also works on 404.html, which GitHub serves at any address
         base = re.search(r'data-basepath="([^"]*)"', s)
-        src = (base.group(1) if base else '') + '/static/looks.js'
+        static = (base.group(1) if base else '') + '/static/'
         tags = ('<script data-persist>try{var l=localStorage.getItem("site-look");'
                 'if(l)document.documentElement.setAttribute("data-look",l)}catch(e){}</script>'
                 f'<link data-persist rel="stylesheet" href="{FONTS}">'
-                f'<script data-persist defer src="{src}"></script>')
+                f'<script data-persist defer src="{static}looks.js"></script>'
+                f'<script data-persist defer src="{static}goatcounter.js"></script>')
         open(p, 'w', encoding='utf-8').write(s[:m.end()] + tags + s[m.end():])
         pages += 1
 print(f"added the page-style switcher to {pages} pages")
