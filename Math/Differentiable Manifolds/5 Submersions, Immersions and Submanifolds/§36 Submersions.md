@@ -78,7 +78,7 @@ The submersion half is the lecture's definition. Immersions were listed as the t
 
 *Uses:* [[§30 The Differential in Coordinates#^prop-30-5|§30.5]], [[§36 Submersions#^def-36-1|Def. §36.1]], [[§7 The Regular Value Theorem#^def-7-1|Def. §7.1]]
 
-**Transcription note.** Page 28 of the handwritten notes writes the projection as $\mathbb{R}^m \times \mathbb{R}^l \to \mathbb{R}^k$; for a projection onto a factor the factor must be the target, $\mathbb{R}^k \times \mathbb{R}^l \to \mathbb{R}^k$. Projections of *product manifolds* $M_1 \times M_2 \to M_1$ are submersions for the same reason, but that needs the tangent space of a product — the direct sum of the tangent spaces of the factors — which was postponed to the next lecture.
+**Transcription note.** Page 28 of the handwritten notes writes the projection as $\mathbb{R}^m \times \mathbb{R}^l \to \mathbb{R}^k$; for a projection onto a factor the factor must be the target, $\mathbb{R}^k \times \mathbb{R}^l \to \mathbb{R}^k$. Projections of *product manifolds* $M_1 \times M_2 \to M_1$ are submersions for the same reason, but that needs the tangent space of a product — the direct sum of the tangent spaces of the factors — which was postponed to the next lecture (Theorem [[§31 Tangent Vectors as Velocities of Curves#^thm-31-7|§31.7]]).
 
 Lecture 11 supplied it (Theorem [[§31 Tangent Vectors as Velocities of Curves#^thm-31-7|§31.7]]):
 
@@ -140,7 +140,7 @@ In the language of this section (Definition [[§36 Submersions#^def-36-1|§36.1]
 > [!remark]- Connections
 > - The two earlier definitions of regular value: [[§7 The Regular Value Theorem#^def-7-4|Def. §7.4]] (Euclidean, Lecture 3) and [[§30 The Differential in Coordinates#^def-30-4|Def. §30.4]] (manifolds, via rank).
 
-Item (2) is a trivial way to be regular, but an important one: it matters in Sard's theorem, about the set of regular values, which is still to come. **Transcription note.** The lecture's list had three items: (1) regular and critical points, (2) regular and critical values, (3) the values outside the image; the lecture's items (2), (3) are Definition [[§30 The Differential in Coordinates#^def-30-4|§30.4]] with Definition [[§36 Submersions#^def-36-4|§36.4]](1), and Definition [[§36 Submersions#^def-36-4|§36.4]](2). Page 29 of the handwritten notes has “if $q \in \operatorname{Im} F$, then $q$ is regular”; the audio has “if $q$ is not in the image of $F$”, as in the lecture's item (3). The same page writes the preimage in the lecture's item (2) as $F^{-1}(p)$ for $F^{-1}(q)$.
+Item (2) is a trivial way to be regular, but an important one: it matters in Sard's theorem, about the set of regular values (Theorem [[§63 Sard's Theorem#^thm-63-3|§63.3]]). **Transcription note.** The lecture's list had three items: (1) regular and critical points, (2) regular and critical values, (3) the values outside the image; the lecture's items (2), (3) are Definition [[§30 The Differential in Coordinates#^def-30-4|§30.4]] with Definition [[§36 Submersions#^def-36-4|§36.4]](1), and Definition [[§36 Submersions#^def-36-4|§36.4]](2). Page 29 of the handwritten notes has “if $q \in \operatorname{Im} F$, then $q$ is regular”; the audio has “if $q$ is not in the image of $F$”, as in the lecture's item (3). The same page writes the preimage in the lecture's item (2) as $F^{-1}(p)$ for $F^{-1}(q)$.
 
 > [!theorem] Proposition §36.2: Critical Points of Real-Valued Functions
 > Let $f : M \to \mathbb{R}$ be smooth. Then $df_p$ is either onto or zero, so

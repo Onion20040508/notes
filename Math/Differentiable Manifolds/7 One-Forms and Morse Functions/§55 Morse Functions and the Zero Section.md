@@ -148,7 +148,7 @@ The dimension of $N^{\ast}S$ is $m$ whatever the codimension $k$ of $S$ is (Prop
 ^ex-55-2
 
 > [!remark] Remark: The Conormal Bundle Is Lagrangian
-> In the language of symplectic geometry, not developed in these notes, $N^{\ast}S$ is a Lagrangian submanifold of $T^{\ast}M$ — the cotangent side where, as the remark [[§37 Regular Submanifolds#^rem-37-1|No Normal Vectors Without a Metric]] notes, Hamiltonian mechanics takes place.
+> In the language of symplectic geometry, of which these notes have only the beginnings (Theorem [[§81 The Exterior Derivative#^thm-81-12|§81.12]], [[§87 Symplectic and Hamiltonian Vector Fields|§87]]), $N^{\ast}S$ is a Lagrangian submanifold of $T^{\ast}M$ — the cotangent side where, as the remark [[§37 Regular Submanifolds#^rem-37-1|No Normal Vectors Without a Metric]] notes, Hamiltonian mechanics takes place.
 >
 > *Source: not from the assignment*
 

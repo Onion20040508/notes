@@ -83,7 +83,7 @@ tags: [differentiable-manifolds, math591]
 
 *(Not from lecture; animation added, vault only.)* Lemma [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1|§88.1]] on the cylinder $S^1 \times (-1, 1)$. The closed one-form $\omega = d\theta + d(s \sin\theta)$, with $s$ the height, pulls back to the circle at height $s$ as $i_s^{\ast}\omega = (1 + s\cos\theta)\, d\theta$. As the slice moves, the coefficient (right) changes, but the area under it, the integral over the circle, stays $2\pi$: the forms differ by the exact form $d(s\sin\theta)$, and the class in $H^1(S^1) \cong \mathbb{R}$ is the same on every slice.
 
-The form $\eta$ is called a *homotopy operator* applied to $\omega$: the contraction of $\omega$ with the direction of the interval, integrated along the interval. The same integral was announced at the end of [[§86 Cartan's Magic Formula|§86]] for Corollary [[§86 Cartan's Magic Formula#^cor-86-4|§86.4]].
+The form $\eta$ is called a *homotopy operator* applied to $\omega$: the contraction of $\omega$ with the direction of the interval, integrated along the interval. The same integral was announced in [[§86 Cartan's Magic Formula|§86]] for Corollary [[§86 Cartan's Magic Formula#^cor-86-4|§86.4]], which is now a special case of the theorem below.
 
 > [!definition] Definition §88.1: Smooth Map on $M \times {[0, 1]}$
 > Let $M$ and $N$ be manifolds. A map $\Phi : M \times [0, 1] \to N$ is **smooth** if it extends to a smooth map $\widetilde\Phi : M \times (-\varepsilon, 1 + \varepsilon) \to N$ for some $\varepsilon > 0$.
@@ -358,7 +358,7 @@ Homotopy inverses need not be inverse maps: if $G \circ F = \mathrm{id}_M$ and $
 
 *Uses:* [[§88 Homotopy Invariance of De Rham Cohomology#^ex-88-1|Ex. §88.1]], [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-8|§88.8]]
 
-The lecture announced that the Poincaré lemma will be used in a later proof. Lee states it for star-shaped open sets, which are contractible by the same straight-line homotopy. MATH 452 stated it for star-shaped domains without proof; the proof here, through homotopy invariance, is one of two standard routes (the other integrates along the segments to the center with an explicit homotopy operator).
+The lecture announced that the Poincaré lemma will be used in a later proof. So far it is used in Lemma [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-10|§88.10]]; [[§94 Injectivity of the Integral on Top-Degree Cohomology|§94]] needs a version with compact supports, which does not follow from it. Lee states it for star-shaped open sets, which are contractible by the same straight-line homotopy. MATH 452 stated it for star-shaped domains without proof; the proof here, through homotopy invariance, is one of two standard routes (the other integrates along the segments to the center with an explicit homotopy operator).
 
 > [!example] Example §88.3: The Punctured Plane and the Circle
 > $H^1(\mathbb{R}^2 \setminus \{0\}) \cong H^1(S^1) \cong \mathbb{R}$, and $H^k(\mathbb{R}^m \setminus \{0\}) \cong H^k(S^{m-1})$ for all $k$ and $m \ge 1$.
@@ -411,7 +411,6 @@ The lecture announced that the Poincaré lemma will be used in a later proof. Le
 > *Lee: Theorem 19.12 (Frobenius, for distributions of any rank)*
 
 ^prop-88-11
-
 
 > [!remark]- Connections
 > - The necessary condition for integral submanifolds, from Assignment 8, and an example where it fails: [[§59 Related Vector Fields#^cor-59-9|Cor. §59.9]], [[§59 Related Vector Fields#^ex-59-2|Ex. §59.2]]; the same example as a kernel: [[§84 Contraction by Vector Fields#^ex-84-3|Ex. §84.3]].

@@ -9,7 +9,7 @@ tags: [differentiable-manifolds, math591]
 
 *Stage: forms — A special case of Stokes' theorem, $\int_M d\eta = 0$ for compactly supported $\eta$, reduces to the fundamental theorem of calculus; so integration is a well-defined linear map on $H^m$ of a compact oriented manifold, and it is onto.*
 
-*(Lecture 37.)* Degree theory begins with a special case of Stokes' theorem. The full theorem (next lecture) is for manifolds with boundary, and has a boundary term on the right-hand side; here there is no boundary, and the right-hand side is zero. The proof reduces to one variable:
+*(Lecture 37.)* Degree theory begins with a special case of Stokes' theorem. The full theorem, which Lecture 37 announced for a later lecture, is for manifolds with boundary, and has a boundary term on the right-hand side; here there is no boundary, and the right-hand side is zero. The proof reduces to one variable:
 
 > [!theorem] Lemma §93.1: A Compactly Supported Derivative Integrates to Zero
 > If $f \in C^\infty_0(\mathbb{R})$, then $\displaystyle\int_\mathbb{R} f'(x)\, dx = 0$.

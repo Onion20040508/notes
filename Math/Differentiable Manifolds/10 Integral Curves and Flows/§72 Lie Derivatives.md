@@ -64,7 +64,7 @@ and the right-hand side now makes sense on a manifold.
 ^rem-72-1
 
 > [!remark] Remark: Lie Derivatives of Other Objects
-> In the definition, $f$ can be replaced by any object that can be pulled back by $\varphi_t$ (a tensor field; tensors are not yet defined in these notes). In this course these are differential forms, which pull back naturally (for one-forms, Definition [[§53 One-Forms#^def-53-8|§53.8]]), and vector fields. A vector field cannot be pulled back by a general map, but each $\varphi_t$ is a diffeomorphism onto its image, so $d\varphi_t$ is invertible and its inverse carries the field back; this is Definition [[§72 Lie Derivatives#^def-72-2|§72.2]] below.
+> In the definition, $f$ can be replaced by any object that can be pulled back by $\varphi_t$ (a tensor field; of the tensors, these notes define only the differential forms). In this course these are differential forms, which pull back naturally (for one-forms, Definition [[§53 One-Forms#^def-53-8|§53.8]]; in general, Definition [[§80 Differential Forms on Manifolds#^def-80-9|§80.9]], with the Lie derivative of forms in [[§85 Lie Derivatives of Forms|§85]]), and vector fields. A vector field cannot be pulled back by a general map, but each $\varphi_t$ is a diffeomorphism onto its image, so $d\varphi_t$ is invertible and its inverse carries the field back; this is Definition [[§72 Lie Derivatives#^def-72-2|§72.2]] below.
 
 ^rem-72-2
 

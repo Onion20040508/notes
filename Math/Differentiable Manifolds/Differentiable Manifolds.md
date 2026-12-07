@@ -76,7 +76,9 @@ graph TD
   C5 -.->|on credit| C3
   C6 -.->|on credit| C1
   C7 -.->|on credit| C6
+  C8 -.->|on credit| C4
   C10 -.->|on credit| C8
+  C12 -.->|on credit| C7
   C13 -.->|on credit| C12
   X4 -.->|9| C2
   X4 -.->|7| C5

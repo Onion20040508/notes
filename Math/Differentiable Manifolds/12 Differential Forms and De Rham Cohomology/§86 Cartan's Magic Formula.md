@@ -149,6 +149,8 @@ The first application concerns the maps induced on de Rham cohomology (Propositi
 >
 > induced by the time-$t$ map $\varphi_t : M \to M$ (Proposition [[§82 De Rham Cohomology#^prop-82-2|§82.2]]) is the identity.
 >
+> *Source: Lecture 34 · filled in*
+>
 > *Lee: Ch. 17, Homotopy Invariance*
 
 ^cor-86-4
@@ -157,10 +159,18 @@ The first application concerns the maps induced on de Rham cohomology (Propositi
 > - Diffeomorphisms induce isomorphisms on cohomology: [[§82 De Rham Cohomology#^prop-82-2|Prop. §82.2]]; the corollary says more for the time-$t$ map of a complete field, which is homotopic to the identity through the $\varphi_s$.
 > - A complete field: [[§70 Complete Vector Fields|§70]].
 
-> [!proof]+ Proof (to be filled)
-> *(Not proved in Lecture 34.)* The proof was announced for the next lecture: it uses Cartan's formula, and the form $\eta$ below is given by an integral involving $\iota_\mathbf{X}$.
+> [!proof]+ Proof
+> *(Lecture 34 stated this and announced the proof, by Cartan's formula and an integral involving $\iota_\mathbf{X}$, for the next lecture. Lecture 35 proved the general statement, Theorem [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-5|§88.5]], in that way; the deduction from it is filled in.)* Since $\mathbf{X}$ is complete, its flow $\varphi : \mathbb{R} \times M \to M$ is smooth (Theorem [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]]). Let
+>
+> $$
+> \Phi : M \times \mathbb{R} \to M , \qquad \Phi(p, s) = \varphi_{st}(p) ,
+> $$
+>
+> the composite of the smooth map $(p, s) \mapsto (st, p)$ with $\varphi$. Then $\Phi(p, 0) = \varphi_0(p) = p$ and $\Phi(p, 1) = \varphi_t(p)$, so the restriction of $\Phi$ to $M \times [0, 1]$ is a homotopy from $\mathrm{id}_M$ to $\varphi_t$ (Definition [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-2|§88.2]]). By Theorem [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-5|§88.5]], $\varphi_t^{\ast} = (\mathrm{id}_M)^{\ast}$ on $H^k(M)$, and $(\mathrm{id}_M)^{\ast}$ is the identity.
 
 ^pf-86-4
+
+*Uses:* [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-5|§88.5]], [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]], [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-2|Def. §88.2]]
 
 *What this is saying.* Not just that $\varphi_t^{\ast}$ is invertible on cohomology (which holds for any diffeomorphism), but that it is the identity. If $\alpha \in \Omega^k(M)$ with $d\alpha = 0$, so that $[\alpha] \in H^k(M)$, then there exists $\eta \in \Omega^{k-1}(M)$ such that
 

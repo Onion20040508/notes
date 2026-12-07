@@ -75,7 +75,7 @@ are two fields of vectors along $S$, tangent to $S$: $\vec r_s$ is the velocity 
 > [!remark]- Connections
 > - Calculus III: the orientation a parametrization supplies, [[§135 Oriented Surfaces and Flux#^def-135-2|Calc Def. §135.2]].
 
-*(Lecture 28; Stewart, Section 16.7, calls $\mathbf{n} = \vec r_s \times \vec r_t / |\vec r_s \times \vec r_t|$ the orientation that a parametrization “supplies”.)* Exchanging $s$ and $t$ turns a positive parametrization into a negative one, since $\vec r_t \times \vec r_s = -\vec r_s \times \vec r_t$. The inverse of a positive parametrization will be a positively oriented chart, once orientations of manifolds are defined.
+*(Lecture 28; Stewart, Section 16.7, calls $\mathbf{n} = \vec r_s \times \vec r_t / |\vec r_s \times \vec r_t|$ the orientation that a parametrization “supplies”.)* Exchanging $s$ and $t$ turns a positive parametrization into a negative one, since $\vec r_t \times \vec r_s = -\vec r_s \times \vec r_t$. The inverse of a positive parametrization is a positively oriented chart, once orientations of manifolds are defined (Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-4|§90.4]]).
 
 ![[m591-73-2.svg]]
 
@@ -97,7 +97,7 @@ are two fields of vectors along $S$, tangent to $S$: $\vec r_s$ is the velocity 
 > [!remark]- Connections
 > - Calculus III: [[§135 Oriented Surfaces and Flux#^def-135-5|Calc Def. §135.5]] and the formula through a parametrization, [[§135 Oriented Surfaces and Flux#^thm-135-1|Calc Thm. §135.1]]; MATH 452: [[§32 Flux Integrals and the Divergence Theorem in ℝ³#^def-32-1|452 Def. §32.1]].
 
-*(Recalled from Calculus III: Stewart, Section 16.7; MATH 452, Definition 32.1.)* The factor $|\vec r_s \times \vec r_t|\, ds\, dt$ is the area of the parallelogram spanned by $\vec r_s\, ds$ and $\vec r_t\, dt$, the image of a small rectangle of $D$ to first order. That the integral does not depend on the positive parametrization is the change of variables formula (MATH 452, §§24 and 32); for integrals of forms it will be proved in this course.
+*(Recalled from Calculus III: Stewart, Section 16.7; MATH 452, Definition 32.1.)* The factor $|\vec r_s \times \vec r_t|\, ds\, dt$ is the area of the parallelogram spanned by $\vec r_s\, ds$ and $\vec r_t\, dt$, the image of a small rectangle of $D$ to first order. That the integral does not depend on the positive parametrization is the change of variables formula (MATH 452, §§24 and 32); for integrals of forms it is proved in this course (Theorem [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2|§90.2]], Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]]).
 
 > [!definition] Definition §73.6: Induced Orientation of the Boundary Curve
 > Let $S$ be a compact oriented surface with boundary in $\mathbb{R}^3$, oriented by $\mathbf{n}$, whose boundary $\partial S$ is a piecewise smooth closed curve (or a finite union of such curves). The **induced orientation** of $\partial S$ is the direction of travel along $\partial S$ in which a walker with $\mathbf{n}$ pointing from his feet to his head has the surface on his left. With this orientation, $\partial S$ is **positively oriented**.
@@ -107,7 +107,7 @@ are two fields of vectors along $S$, tangent to $S$: $\vec r_s$ is the velocity 
 > [!remark]- Connections
 > - Calculus III: [[§136 Stokes' Theorem#^def-136-1|Calc Def. §136.1]] (the same walker); MATH 452: [[§34 Stokes' Theorem in ℝ³#^rem-34-1|452 Remark: Orientation Convention]].
 
-*(Lecture 28: the right-hand rule, or “Ampère's little guy”; Stewart, Section 16.8; MATH 452, Theorem 34.1.)* Surfaces with boundary are taken here in the sense of Calculus III; manifolds with boundary come later in the chapter. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
+*(Lecture 28: the right-hand rule, or “Ampère's little guy”; Stewart, Section 16.8; MATH 452, Theorem 34.1.)* Surfaces with boundary are taken here in the sense of Calculus III; manifolds with boundary come later, with the general Stokes theorem. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
 
 > [!theorem] Lemma §73.1: The Induced Orientation Puts the Outward Direction First
 > In the setting of Definition [[§73 Stokes' Theorem in Calculus III#^def-73-6|§73.6]], let $q \in \partial S$ be a point where $\partial S$ is smooth, let $T$ be the unit tangent vector of $\partial S$ at $q$ in the direction of travel, and let $\nu$ be the unit vector tangent to $S$ at $q$, perpendicular to $T$ and pointing out of $S$. Then $\partial S$ is positively oriented at $q$ if and only if

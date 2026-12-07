@@ -26,6 +26,7 @@ tags: [differentiable-manifolds, hub]
 - [[§72 Lie Derivatives#^thm-72-9|Theorem §72.9: Commuting Fields: Invariance and Commuting Flows]]
 - [[§72 Lie Derivatives#^lem-72-11|Lemma §72.11: The Mixed Derivative of Two Flows]]
 - [[§85 Lie Derivatives of Forms#^thm-85-4|Theorem §85.4: Properties of the Lie Derivative of Forms]]
+- [[§86 Cartan's Magic Formula#^cor-86-4|Corollary §86.4: A Flow Acts Trivially on Cohomology]]
 
 ## Connections
 - TODO

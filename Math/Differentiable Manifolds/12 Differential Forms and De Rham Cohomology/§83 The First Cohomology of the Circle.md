@@ -100,7 +100,7 @@ The standard example, perhaps seen in Calculus III, is the one of Example [[§53
 
 ^pf-83-1
 
-*Conclusion.* $[d\theta] \neq 0$ in $H^1(\mathbb{R}^2 \setminus \{0\})$: the first nontrivial cohomology class of positive degree seen in the course. In fact $H^1(\mathbb{R}^2 \setminus \{0\})$ is one-dimensional, with basis $[d\theta]$; there is a reason why the de Rham cohomology of the punctured plane is the same as that of the circle, which will be seen later (homotopy invariance). For now, the circle.
+*Conclusion.* $[d\theta] \neq 0$ in $H^1(\mathbb{R}^2 \setminus \{0\})$: the first nontrivial cohomology class of positive degree seen in the course. In fact $H^1(\mathbb{R}^2 \setminus \{0\})$ is one-dimensional, with basis $[d\theta]$; there is a reason why the de Rham cohomology of the punctured plane is the same as that of the circle, which is seen later (homotopy invariance: Example [[§88 Homotopy Invariance of De Rham Cohomology#^ex-88-3|§88.3]]). For now, the circle.
 
 ![[m591-80-2.svg]]
 
@@ -218,7 +218,7 @@ Lecture 33 used $C^\infty(S^1)$ as the space of $2\pi$-periodic functions of $\t
 
 *(Not from lecture; animation added, vault only.)* The antiderivative $G(t) = \int_0^t F$ while $p(t) = (\cos t, \sin t)$ goes twice around $S^1$. For $F = \cos t$, $G = \sin t$ returns to its value after each turn, so it is a function on $S^1$, and $\cos\theta\, d\theta$ is exact. For $F = 1 + \cos t$, $G$ gains $\int_0^{2\pi} F = 2\pi$ per turn, so it is not a function on $S^1$, and $(1 + \cos\theta)\, d\theta$ is not exact.
 
-So the line integral identifies $H^1(S^1)$ with $\mathbb{R}$: $\mathcal{S}(\alpha)$ is the Calculus III line integral $\int_{S^1}\alpha$ of Example [[§83 The First Cohomology of the Circle#^ex-83-2|§83.2]](3). The computation is an instance of a general theorem, stated now and proved once orientations are defined and top-degree forms can be integrated over compact oriented manifolds.
+So the line integral identifies $H^1(S^1)$ with $\mathbb{R}$: $\mathcal{S}(\alpha)$ is the Calculus III line integral $\int_{S^1}\alpha$ of Example [[§83 The First Cohomology of the Circle#^ex-83-2|§83.2]](3). The computation is an instance of a general theorem, stated now and proved once orientations are defined and top-degree forms can be integrated over compact oriented manifolds (the proof is completed in [[§94 Injectivity of the Integral on Top-Degree Cohomology|§94]]).
 
 > [!theorem] Theorem §83.5: Top-Degree Cohomology
 > Let $M$ be a compact, oriented, connected smooth manifold of dimension $m$. Then integration induces an isomorphism

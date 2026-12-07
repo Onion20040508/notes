@@ -261,7 +261,7 @@ The promise of [[§12 The Classical Groups Are Topological Manifolds|§12, The C
 The unitary group $\mathrm{U}(n)$ is treated the same way, with $F(g) = gg^*$ mapping into the Hermitian matrices, in [[§23 The Orthogonal and Unitary Groups as Smooth Manifolds#The Unitary Group as a Smooth Manifold|The Unitary Group as a Smooth Manifold]]. The analogue for $\mathrm{SL}(n,\mathbb{R})$ was Corollary [[§12 The Classical Groups Are Topological Manifolds#^cor-12-4|§12.4]], which Proposition [[§20 Manifolds in Euclidean Space#^prop-20-2|§20.2]] now upgrades from a topological to a smooth manifold.
 
 > [!remark] Remark: Where This Leaves Us
-> Every level set met so far is now a smooth manifold: $\mathrm{SL}(n,\mathbb{R})$, $\mathrm{O}(n)$, $\mathrm{SO}(n)$, the spheres, and any surface cut out by a regular value. What remains owed is the global half of the internal picture: a manifold defined abstractly, not sitting inside any $\mathbb{R}^N$, has no external description until one knows it can be embedded in a Euclidean space at all. That is Whitney's embedding theorem, later in the course.
+> Every level set met so far is now a smooth manifold: $\mathrm{SL}(n,\mathbb{R})$, $\mathrm{O}(n)$, $\mathrm{SO}(n)$, the spheres, and any surface cut out by a regular value. What remains owed is the global half of the internal picture: a manifold defined abstractly, not sitting inside any $\mathbb{R}^N$, has no external description until one knows it can be embedded in a Euclidean space at all. That is Whitney's embedding theorem (Theorem [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]], in [[§66 The Whitney Embedding Theorem|§66]]).
 
 ^rem-23-3
 

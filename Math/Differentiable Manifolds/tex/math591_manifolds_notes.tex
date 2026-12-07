@@ -467,7 +467,7 @@ $X$ is \textbf{second countable} if there exists a basis $\{U_\alpha\}_{\alpha \
 \end{defbox}
 
 \begin{rembox}[Why Second Countability?]\label{rem:why-second-countability}
-Second countability is the first of the three conditions defining a manifold. Its job is to keep the space from being ``too big.'' Concretely, it is what makes \emph{partitions of unity} possible later in the course (via paracompactness), and it forces a manifold to have only countably many connected components (Proposition~\ref{prop:count-components}). Compare 590 \S18, where second countability was the hypothesis of the Urysohn metrization theorem.
+Second countability is the first of the three conditions defining a manifold. Its job is to keep the space from being ``too big.'' Concretely, it is what makes \emph{partitions of unity} possible (\ref{sec:partitions-of-unity}; via paracompactness), and it forces a manifold to have only countably many connected components (Proposition~\ref{prop:count-components}). Compare 590 \S18, where second countability was the hypothesis of the Urysohn metrization theorem.
 \end{rembox}
 
 \begin{exbox}[$\mathbb{R}^n$ with the Usual Topology is Second Countable]\exlabel{ex:rn-2c}
@@ -2550,7 +2550,7 @@ which vanishes iff $u = y$ and $v = -x$. So $\ker F'(x_0) = \{(x, y, y, -x)\}$, 
 \textbf{The workflow.} Every problem of this type runs the same five steps: (i) compute the Jacobian; (ii) find the locus where its rank drops; (iii) check that this locus \emph{misses the level set}; (iv) read off the dimension; (v) compute the kernel. Step (iii) is the one most often skipped, and it is the point of the definition: the rank may drop anywhere at all, so long as it does not drop \emph{on} $F^{-1}(c)$. Here it drops at exactly one point of $\mathbb{R}^4$, which happens to lie on a different level set.
 \end{rembox}
 
-\textbf{On the word ``submanifold.''} The problem asks to show $M$ is a \emph{submanifold} of $\mathbb{R}^4$, a notion not yet defined in the course; Assignment~2's own background defers it (``after the theory of submanifolds is developed''). What has been proved is that $M$ is a topological manifold (smooth once Proposition~\ref{prop:level-set-smooth} is available), and that its topology is the subspace topology from $\mathbb{R}^4$.
+\textbf{On the word ``submanifold.''} The problem asks to show $M$ is a \emph{submanifold} of $\mathbb{R}^4$, a notion that was not yet defined in the course at the time; Assignment~2's own background defers it (``after the theory of submanifolds is developed''). What is proved here is that $M$ is a topological manifold, smooth by Proposition~\ref{prop:level-set-smooth}, and that its topology is the subspace topology from $\mathbb{R}^4$. With the later definition (Definition~\ref{def:submanifold}), $M$ is a regular submanifold of $\mathbb{R}^4$, by the regular value theorem for manifolds (Theorem~\ref{thm:rvt-manifolds}).
 
 \subsection{Holomorphic Level Sets}\label{sub:holomorphic-level-sets}
 
@@ -2985,7 +2985,7 @@ PSet 1, Problem 2 asks for the non-closedness of $\Gamma$ directly. The sequence
 \textit{Reference: Lee Ch.\ 7 (``Lie Groups''). For the calculus: MATH 452 notes (Implicit Function Theorem).}
 
 \begin{rembox}[Why This Section]\label{rem:why-this-section-3}
-Topological groups are the precursor of \emph{Lie groups}, one of the main topics later in the course; and the classical matrix groups introduced here recur throughout the course. Besides being examples of manifolds in their own right (\ref{sub:classical-manifolds}), they are the groups whose \emph{actions} produce the quotient manifolds of \ref{sec:actions}--\ref{sec:GH-topology}: spheres, projective spaces, Grassmannians.
+Topological groups are the precursor of \emph{Lie groups}, one of the main topics later in the course (\ref{sec:lie-groups}); and the classical matrix groups introduced here recur throughout the course. Besides being examples of manifolds in their own right (\ref{sub:classical-manifolds}), they are the groups whose \emph{actions} produce the quotient manifolds of \ref{sec:actions}--\ref{sec:GH-topology}: spheres, projective spaces, Grassmannians.
 \end{rembox}
 
 \subsection{Topological Groups}
@@ -6492,7 +6492,7 @@ which says that the $j$-th column is a unit vector. Hence $|g_{ij}| \le 1$ for a
 The unitary group $\Ugp(n)$ is treated the same way, with $F(g) = gg^*$ mapping into the Hermitian matrices, in \S\ref{sub:un-smooth}. The analogue for $\SL(n,\mathbb{R})$ was Corollary~\ref{prop:SL-loc-euc}, which Proposition~\ref{prop:level-set-smooth} now upgrades from a topological to a smooth manifold.
 
 \begin{rembox}[Where This Leaves Us]\label{rem:where-this-leaves-us}
-Every level set met so far is now a smooth manifold: $\SL(n,\mathbb{R})$, $\Ogp(n)$, $\SO(n)$, the spheres, and any surface cut out by a regular value. What remains owed is the global half of the internal picture: a manifold defined abstractly, not sitting inside any $\mathbb{R}^N$, has no external description until one knows it can be embedded in a Euclidean space at all. That is Whitney's embedding theorem, later in the course.
+Every level set met so far is now a smooth manifold: $\SL(n,\mathbb{R})$, $\Ogp(n)$, $\SO(n)$, the spheres, and any surface cut out by a regular value. What remains owed is the global half of the internal picture: a manifold defined abstractly, not sitting inside any $\mathbb{R}^N$, has no external description until one knows it can be embedded in a Euclidean space at all. That is Whitney's embedding theorem (Theorem~\ref{thm:whitney}, in \ref{sec:whitney}).
 \end{rembox}
 
 % ============================================================================
@@ -7113,7 +7113,7 @@ This holds for every $X \in \mathfrak{g}$, so $L_g = R_g \circ \mathrm{Ad}_g$.
 \end{proof}
 
 \begin{rembox}[Left and Right Translates]\label{rem:left-right-translates}
-The notes computed $T^{\geo}_g\Ogp(n) = g\cdot\Skew(n)$ by writing $A = gB$ (Proposition~\ref{prop:On-kernel}); Assignment~2 computed $T^{\geo}_g\Ugp(n) = \mathfrak{u}(n)\cdot g$ by writing $h = Xg$. Neither choice is privileged, and by the proposition the two agree, $g \cdot \mathfrak{g} = \mathrm{Ad}_g(\mathfrak{g}) \cdot g = \mathfrak{g} \cdot g$. This is the first structural fact about Lie groups to appear in the course: the geometric tangent space at the identity, carried to every other point by left or right multiplication, determines all the geometric tangent spaces. The spaces $\mathfrak{sl}(n)$, $\mathfrak{so}(n)$, $\mathfrak{u}(n)$ in the table will reappear as \emph{Lie algebras}.
+The notes computed $T^{\geo}_g\Ogp(n) = g\cdot\Skew(n)$ by writing $A = gB$ (Proposition~\ref{prop:On-kernel}); Assignment~2 computed $T^{\geo}_g\Ugp(n) = \mathfrak{u}(n)\cdot g$ by writing $h = Xg$. Neither choice is privileged, and by the proposition the two agree, $g \cdot \mathfrak{g} = \mathrm{Ad}_g(\mathfrak{g}) \cdot g = \mathfrak{g} \cdot g$. This is the first structural fact about Lie groups to appear in the course: the geometric tangent space at the identity, carried to every other point by left or right multiplication, determines all the geometric tangent spaces. The spaces $\mathfrak{sl}(n)$, $\mathfrak{so}(n)$, $\mathfrak{u}(n)$ in the table reappear as \emph{Lie algebras} (\ref{sec:lie-groups}).
 \end{rembox}
 
 \begin{center}
@@ -7733,7 +7733,7 @@ The moral is that a germ carries strictly more information than its Taylor serie
 \roadmark{Stage: abstract}{The abstract tangent space $T_pM$ as the derivations at $p$, and the differential $F_{*p}$ that pushes them forward. The two notions of tangent space agree wherever both exist (Theorem~\ref{thm:ambient-abstract}).}
 
 \begin{rembox}[Two Faces of a Tangent Vector]\label{rem:two-faces-tangent-vector}
-Lecture 9 opened with a framing that the rest of the course keeps returning to. A tangent vector has two faces. It is a \emph{velocity}, the $\gamma'(0)$ of a curve --- an element of the geometric tangent space $T^{\geo}_pM$, which is how \S\ref{sub:derivations-motivation} met it; and it is a \emph{derivation}, an operator that eats germs and returns numbers --- an element of the abstract tangent space $T_pM$, the formal definition below. Formally they are different objects, and the relation between them has to be proved (Theorem~\ref{thm:ambient-abstract}). The same split will reappear for vector fields: as velocities attached to every point they \emph{generate dynamics}, and as operators they lead to the \emph{Lie derivative}.
+Lecture 9 opened with a framing that the rest of the course keeps returning to. A tangent vector has two faces. It is a \emph{velocity}, the $\gamma'(0)$ of a curve --- an element of the geometric tangent space $T^{\geo}_pM$, which is how \S\ref{sub:derivations-motivation} met it; and it is a \emph{derivation}, an operator that eats germs and returns numbers --- an element of the abstract tangent space $T_pM$, the formal definition below. Formally they are different objects, and the relation between them has to be proved (Theorem~\ref{thm:ambient-abstract}). The same split reappears for vector fields: as velocities attached to every point they \emph{generate dynamics} (\ref{sec:integral-curves}), and as operators they lead to the bracket and the \emph{Lie derivative} (\ref{sub:lie-bracket}, \ref{sec:lie-derivative}).
 \end{rembox}
 
 \begin{defbox}[Derivation at a Point]\deflabel{def:derivation}
@@ -7865,7 +7865,7 @@ v_D(af + bg) = D\big(a[f] + b[g]\big) = a\,v_D(f) + b\,v_D(g), \qquad v_D(fg) = 
 \]
 so $v_D$ is a derivation in Lee's sense. And for $D, E \in T_pM$, by the pointwise operations of Definition~\ref{def:abstract-tangent}, $v_{aD + bE}(f) = (aD + bE)[f] = a\,D[f] + b\,E[f] = a\,v_D(f) + b\,v_E(f)$ for every $f$, so $v_{aD + bE} = a\,v_D + b\,v_E$.
 
-Both remaining steps use a \emph{bump function}: for an open $U \ni p$, a smooth $\psi : M \to [0,1]$ supported in $U$ with $\psi \equiv 1$ near $p$ (Lee, Proposition 2.25; these notes do not construct one).
+Both remaining steps use a \emph{bump function}: for an open $U \ni p$, a smooth $\psi : M \to [0,1]$ supported in $U$ with $\psi \equiv 1$ near $p$ (Lee, Proposition 2.25; in these notes Corollary~\ref{prop:bump-existence}, proved later, in \ref{sec:vf-operators}).
 
 \emph{Injective.} Every germ $[f]$, with $f$ defined on $U$, has the global representative $\psi f$, extended by zero. (It is smooth: on $U$ it is the product of smooth functions, on the open set $M \setminus \operatorname{supp}\psi$ it is $0$, and these two open sets cover $M$. It equals $f$ on the open set near $p$ where $\psi \equiv 1$, so $[\psi f] = [f]$.) So if $v_D = 0$ then $D[f] = D[\psi f] = v_D(\psi f) = 0$ for every germ, i.e.\ $D = 0$; a linear map with zero kernel is injective.
 
@@ -7879,7 +7879,7 @@ D\big([f][g]\big) = v(\tilde f\tilde g) = \tilde f(p)\, v(\tilde g) + \tilde g(p
 using $\tilde f(p) = f(p)$ and $\tilde g(p) = g(p)$. Finally $v_D = v$: a global $f$ is itself a global representative of its germ, so $v_D(f) = D[f] = v(f)$.
 \end{proof}
 
-Both steps borrowed from Lee are now in these notes: bump functions are Corollary~\ref{prop:bump-existence} (existence stated, proof deferred in lecture), the global representative of a germ is Corollary~\ref{cor:germ-extension}, and locality of derivations is Lemma~\ref{lem:derivation-local} (Lecture~16).
+Both steps borrowed from Lee are now in these notes: bump functions are Corollary~\ref{prop:bump-existence} (stated in lecture; its proof is filled in there), the global representative of a germ is Corollary~\ref{cor:germ-extension}, and locality of derivations is Lemma~\ref{lem:derivation-local} (Lecture~16).
 
 \textbf{Comparison with Lee.} This is where the course's algebraic route and Lee's part company. Lee works with global functions and pays for locality with bump functions: Proposition~3.8 shows a derivation of $C^\infty(M)$ only sees a function near $p$, and Proposition~3.9 identifies $T_pU$ with $T_pM$. Germs build locality into the definition, so the course needs no bump functions at all --- Lemma~\ref{lem:germs-local} is pure algebra. The proposition above is the bridge. Since the two spaces are isomorphic, every result about $T_pM$ in these notes transfers to Lee's, and conversely.
 
@@ -10017,7 +10017,7 @@ because the differential of a constant function $c$ is $0$: by Definition~\ref{d
 \end{proof}
 
 \begin{rembox}[The Most Natural Description]\label{rem:cotangent-natural}
-\textit{Lecture~15, coming back to this theorem; and the review session of Oct 16, recalling this homework problem.} From the point of view of functions, the cotangent space is the more natural of the two. The tangent space needed derivations; the cotangent space needs only functions --- germs vanishing at $p$, modulo those vanishing to second order. $I_p$, the germs vanishing at $p$, is an ideal, and $T_p^*M \cong I_p/I_p^2$ naturally, with nothing about curves and nothing about ambient spaces --- a general and short description, with a one-page definition. This is one reason why the cotangent bundle will turn out to carry structure that the tangent bundle does not: the cotangent bundle carries a symplectic structure with no choices made.
+\textit{Lecture~15, coming back to this theorem; and the review session of Oct 16, recalling this homework problem.} From the point of view of functions, the cotangent space is the more natural of the two. The tangent space needed derivations; the cotangent space needs only functions --- germs vanishing at $p$, modulo those vanishing to second order. $I_p$, the germs vanishing at $p$, is an ideal, and $T_p^*M \cong I_p/I_p^2$ naturally, with nothing about curves and nothing about ambient spaces --- a general and short description, with a one-page definition. This is one reason why the cotangent bundle will turn out to carry structure that the tangent bundle does not: the cotangent bundle carries a symplectic structure with no choices made (Theorem~\ref{thm:cotangent-symplectic}).
 \end{rembox}
 
 \begin{center}
@@ -10483,7 +10483,7 @@ $\pi$ is linear, hence smooth; we show that $\pi_{*a}$ is onto $T_{\pi(a)}\mathb
 a $k \times (k+l)$ matrix of rank $k$, since its first $k$ columns are the standard basis of $\mathbb{R}^k$. So $\pi'(a) : \mathbb{R}^{k+l} \to \mathbb{R}^k$ is onto, and $\pi_{*a}$, which corresponds to it under linear isomorphisms, is onto as well. As $a$ was arbitrary, $\pi$ is a submersion.
 \end{proof}
 
-\textbf{Transcription note.} Page 28 of the handwritten notes writes the projection as $\mathbb{R}^m \times \mathbb{R}^l \to \mathbb{R}^k$; for a projection onto a factor the factor must be the target, $\mathbb{R}^k \times \mathbb{R}^l \to \mathbb{R}^k$. Projections of \emph{product manifolds} $M_1 \times M_2 \to M_1$ are submersions for the same reason, but that needs the tangent space of a product --- the direct sum of the tangent spaces of the factors --- which was postponed to the next lecture.
+\textbf{Transcription note.} Page 28 of the handwritten notes writes the projection as $\mathbb{R}^m \times \mathbb{R}^l \to \mathbb{R}^k$; for a projection onto a factor the factor must be the target, $\mathbb{R}^k \times \mathbb{R}^l \to \mathbb{R}^k$. Projections of \emph{product manifolds} $M_1 \times M_2 \to M_1$ are submersions for the same reason, but that needs the tangent space of a product --- the direct sum of the tangent spaces of the factors --- which was postponed to the next lecture (Theorem~\ref{thm:tangent-product}).
 
 Lecture~11 supplied it (Theorem~\ref{thm:tangent-product}):
 
@@ -10533,7 +10533,7 @@ Let $F : M \to N$ be smooth, with $\dim M = m$ and $\dim N = n$.
 Regular points and regular values are the notions of Definitions~\ref{def:manifold-regular-point} and~\ref{def:manifold-regular}, now with critical points and the empty-preimage convention made explicit; for maps between open subsets of Euclidean spaces they are those of Definitions~\ref{def:regular-point} and~\ref{def:regular-value}.
 \end{defbox}
 
-Item (2) is a trivial way to be regular, but an important one: it matters in Sard's theorem, about the set of regular values, which is still to come. \textbf{Transcription note.} The lecture's list had three items: (1) regular and critical points, (2) regular and critical values, (3) the values outside the image; the lecture's items (2), (3) are Definition~\ref{def:manifold-regular} with Definition~\ref{def:regular-critical-value}(1), and Definition~\ref{def:regular-critical-value}(2). Page 29 of the handwritten notes has ``if $q \in \operatorname{Im} F$, then $q$ is regular''; the audio has ``if $q$ is not in the image of $F$'', as in the lecture's item (3). The same page writes the preimage in the lecture's item (2) as $F^{-1}(p)$ for $F^{-1}(q)$.
+Item (2) is a trivial way to be regular, but an important one: it matters in Sard's theorem, about the set of regular values (Theorem~\ref{thm:sard}). \textbf{Transcription note.} The lecture's list had three items: (1) regular and critical points, (2) regular and critical values, (3) the values outside the image; the lecture's items (2), (3) are Definition~\ref{def:manifold-regular} with Definition~\ref{def:regular-critical-value}(1), and Definition~\ref{def:regular-critical-value}(2). Page 29 of the handwritten notes has ``if $q \in \operatorname{Im} F$, then $q$ is regular''; the audio has ``if $q$ is not in the image of $F$'', as in the lecture's item (3). The same page writes the preimage in the lecture's item (2) as $F^{-1}(p)$ for $F^{-1}(q)$.
 
 \begin{propbox}[Critical Points of Real-Valued Functions]\thmlabel{prop:critical-functions}
 Let $f : M \to \mathbb{R}$ be smooth. Then $df_p$ is either onto or zero, so
@@ -14585,7 +14585,7 @@ The Möbius band fibres over its core circle, with an interval as fibre: whereve
 \leeref{Example 10.3}
 \end{exbox}
 
-\textit{Status.} In lecture this was a picture, not a proof: the claim that $\pi$ is a fibration with fibre $(-1, 1)$ is proved, with explicit local trivializations, in Proposition~\ref{prop:mobius-fibration} below; the claim that $E$ is not globally the product $S^1 \times (-1, 1)$ is stated, not proved, here. Over any arc of the circle shorter than the whole, the twist can be undone, which is the local product structure; the obstruction is global, and it is visible in the picture: the band has a single boundary curve, while the product $S^1 \times (-1, 1)$ closed up would have two. Lee's Möbius bundle takes the fibre $\mathbb{R}$ in place of $(-1, 1)$.
+\textit{Status.} In lecture this was a picture, not a proof: the claim that $\pi$ is a fibration with fibre $(-1, 1)$ is proved, with explicit local trivializations, in Proposition~\ref{prop:mobius-fibration} below; the claim that $E$ is not globally the product $S^1 \times (-1, 1)$, as a fibration, was not proved in lecture. It follows from Corollary~\ref{cor:mobius-sections-core} below: a trivialization over the whole circle would carry the core circle to the graph of a continuous function $c$ on $S^1$, and the graph of a function that is everywhere larger than $c$ would be a section that does not meet the core circle. Over any arc of the circle shorter than the whole, the twist can be undone, which is the local product structure; the obstruction is global, and it is visible in the picture: the band has a single boundary curve, while the product $S^1 \times (-1, 1)$ closed up would have two. Lee's Möbius bundle takes the fibre $\mathbb{R}$ in place of $(-1, 1)$.
 
 \begin{center}
 \begin{tikzpicture}[scale=0.9]
@@ -16176,7 +16176,7 @@ so the charts $\tilde\varphi$ are adapted to $\zeta(M)$ (Definition~\ref{def:ada
 \end{proof}
 
 \begin{rembox}[Vector Bundles]\label{rem:vector-bundles}
-$TM$ is in fact a \emph{vector bundle}: a fibration whose fibres are vector spaces, with trivializations that are linear isomorphisms on each fibre. The general definition is postponed, but these are its two features: the fibres are abstract vector spaces, and there are trivializations which restrict to linear isomorphisms fibrewise. Vector bundles are objects of interest in their own right; K-theory is built from them.
+$TM$ is in fact a \emph{vector bundle}: a fibration whose fibres are vector spaces, with trivializations that are linear isomorphisms on each fibre. The general definition was postponed in the lecture and is not given in these notes (Lee, Chapter~10), but these are its two features: the fibres are abstract vector spaces, and there are trivializations which restrict to linear isomorphisms fibrewise. Vector bundles are objects of interest in their own right; K-theory is built from them.
 \end{rembox}
 
 \begin{rembox}[Trivializations and Frames]\label{rem:same-principle-elsewhere}
@@ -16399,7 +16399,7 @@ The main examples of Proposition~\ref{prop:sections-embeddings}: the zero sectio
 
 \roadmark{Stage: fields}{Smooth sections of $T^*M$, a covector at every point; functions give one-forms through $d$, but not every one-form is a $df$; one-forms pull back along smooth maps, and $d$ commutes with pulling back.}
 
-\textit{Lecture 15. The sections of the cotangent bundle, and the operator $d$ that produces them from functions --- the first of a chain of operators that will appear with de Rham cohomology.}
+\textit{Lecture 15. The sections of the cotangent bundle, and the operator $d$ that produces them from functions --- the first of a chain of operators that appears with de Rham cohomology (\ref{sec:exterior-derivative}, \ref{sec:de-rham}).}
 
 A one-form is a section of the cotangent bundle (Definition~\ref{def:section}): it picks a covector in every fibre $T_p^*M$. Every vector bundle has sections, the zero section at least --- unlike a general fibration: the Hopf fibration has none (Example~\ref{ex:hopf-fibration-no-section}).
 
@@ -16765,7 +16765,7 @@ This is the standard example of the remark above (Lee, Example~11.36), written o
     x\,dy - y\,dx = r\cos\vartheta\,(\sin\vartheta\, dr + r\cos\vartheta\, d\vartheta) - r\sin\vartheta\,(\cos\vartheta\, dr - r\sin\vartheta\, d\vartheta) = r^2\, d\vartheta ,
     \]
     so $\omega = r^2\, d\vartheta / r^2 = d\vartheta$ on $U$: on the slit plane $\omega$ \emph{is} exact, with $f = \vartheta$. The obstruction is global: going once around the hole, $\vartheta$ increases by $2\pi$ (step 6), so it cannot be continued continuously across the slit, where it jumps from near $\pi$ (just above) to near $-\pi$ (just below). Any $f$ with $df = \omega$ on all of $M$ would be such a continuation (two functions with the same differential on a connected open set differ by a constant: Proposition~\ref{prop:zero-differential}, applied to their difference).
-    \item \emph{Why the hole matters.} On $\mathbb{R}^2$ itself, or on any star-shaped open set (a disk, the slit plane $U$), a closed form is exact (Poincaré lemma; Lee, Theorem~11.49, not proved in these notes). $M$ is not star-shaped, and step 6 shows the lemma cannot extend to it: whether closed forms are exact depends on the topology of the domain, which is what de Rham cohomology measures.
+    \item \emph{Why the hole matters.} On $\mathbb{R}^2$ itself, or on any star-shaped open set (a disk, the slit plane $U$), a closed form is exact (Poincaré lemma; Lee, Theorem~11.49; in these notes Corollary~\ref{cor:poincare-lemma-ball} for balls and Corollary~\ref{cor:contractible-cohomology} for contractible open sets, proved much later). $M$ is not star-shaped, and step 6 shows the lemma cannot extend to it: whether closed forms are exact depends on the topology of the domain, which is what de Rham cohomology measures.
 \end{enumerate}
 \srcline{not from lecture · added on request}
 \end{exbox}
@@ -17314,7 +17314,7 @@ For $S = \{p\}$, of codimension $m$, $N_p\{p\} = T_p^*M$, and $N^*\{p\} = \pi^{-
 \end{exbox}
 
 \begin{rembox}[The Conormal Bundle Is Lagrangian]\label{rem:conormal-bundle-lagrangian}
-In the language of symplectic geometry, not developed in these notes, $N^*S$ is a Lagrangian submanifold of $T^*M$ --- the cotangent side where, as the remark \emph{No Normal Vectors Without a Metric} notes, Hamiltonian mechanics takes place.
+In the language of symplectic geometry, of which these notes have only the beginnings (Theorem~\ref{thm:cotangent-symplectic}, \ref{sec:symplectic-fields}), $N^*S$ is a Lagrangian submanifold of $T^*M$ --- the cotangent side where, as the remark \emph{No Normal Vectors Without a Metric} notes, Hamiltonian mechanics takes place.
 \srcline{not from the assignment}
 \end{rembox}
 
@@ -17960,7 +17960,7 @@ Every function gives a one-form, $f \mapsto df$ (Proposition~\ref{prop:d-operato
 \subsection{Vector Fields as Derivations}\label{sub:vf-derivations}
 
 \begin{rembox}[Two Faces of a Vector Field]\label{rem:two-faces-vector-field}
-Like tangent vectors, vector fields have a double life. Tangent vectors were defined as derivations and then shown to be velocities of curves (\ref{sec:velocities}). Vector fields likewise have two faces: \emph{operators on functions}, studied first because it continues the definition by derivations; and \emph{dynamics on $M$} --- integral curves, the trajectories that follow the field, to come later.
+Like tangent vectors, vector fields have a double life. Tangent vectors were defined as derivations and then shown to be velocities of curves (\ref{sec:velocities}). Vector fields likewise have two faces: \emph{operators on functions}, studied first because it continues the definition by derivations; and \emph{dynamics on $M$} --- integral curves, the trajectories that follow the field, which come later (\ref{sec:integral-curves}).
 \end{rembox}
 
 \begin{defbox}[Operator on $C^\infty(M)$]\deflabel{def:operator}
@@ -19428,7 +19428,7 @@ The classical groups through the course: defined in Section~\ref{sec:topgroups},
 
 \roadmark{Stage: fields}{Vector fields cannot be pushed forward along an arbitrary smooth map, but two fields can be related by one; related fields have related brackets, and a diffeomorphism carries fields and brackets across.}
 
-\textit{Lecture 17. Back to vector fields, still from the operator point of view; vector fields as generators of dynamics come later. Recap: every vector field defines a derivation of $C^\infty(M)$, and conversely (Lemma~\ref{lem:vf-derivation}, Proposition~\ref{prop:derivations-are-fields}); so the commutator of two fields is again a field (Lemma~\ref{lem:bracket-field}). Officially, a vector field is a smooth section of the tangent bundle (Definition~\ref{def:vector-field}).}
+\textit{Lecture 17. Back to vector fields, still from the operator point of view; vector fields as generators of dynamics come later (\ref{sec:integral-curves}). Recap: every vector field defines a derivation of $C^\infty(M)$, and conversely (Lemma~\ref{lem:vf-derivation}, Proposition~\ref{prop:derivations-are-fields}); so the commutator of two fields is again a field (Lemma~\ref{lem:bracket-field}). Officially, a vector field is a smooth section of the tangent bundle (Definition~\ref{def:vector-field}).}
 
 \begin{rembox}[Vector Fields Do Not Push Forward]\label{rem:fields-not-functorial}
 Given a smooth map $F : M \to N$, in general vector fields can be neither pushed forward nor pulled back: vector fields have no functorial properties, as opposed to differential forms, which can always be pulled back. Single tangent vectors \emph{can} be pushed forward, by $dF_p$; the trouble is assembling the results into a field on $N$.
@@ -33982,7 +33982,7 @@ Proposition~\ref{prop:lie-derivative-function} gives no new operator, but it con
 \end{rembox}
 
 \begin{rembox}[Lie Derivatives of Other Objects]\label{rem:lie-derivative-other-objects}
-In the definition, $f$ can be replaced by any object that can be pulled back by $\varphi_t$ (a tensor field; tensors are not yet defined in these notes). In this course these are differential forms, which pull back naturally (for one-forms, Definition~\ref{def:pullback-one-form}), and vector fields. A vector field cannot be pulled back by a general map, but each $\varphi_t$ is a diffeomorphism onto its image, so $d\varphi_t$ is invertible and its inverse carries the field back; this is Definition~\ref{def:lie-derivative-field} below.
+In the definition, $f$ can be replaced by any object that can be pulled back by $\varphi_t$ (a tensor field; of the tensors, these notes define only the differential forms). In this course these are differential forms, which pull back naturally (for one-forms, Definition~\ref{def:pullback-one-form}; in general, Definition~\ref{def:pullback-k-form}, with the Lie derivative of forms in \ref{sec:lie-derivative-forms}), and vector fields. A vector field cannot be pulled back by a general map, but each $\varphi_t$ is a diffeomorphism onto its image, so $d\varphi_t$ is invertible and its inverse carries the field back; this is Definition~\ref{def:lie-derivative-field} below.
 \end{rembox}
 
 \begin{rembox}[Where $\varphi_t$ Is Defined]\label{rem:lie-derivative-domain}
@@ -34693,7 +34693,7 @@ The $i$-th entry of the row $V(p)A$ is $\sum_j V^j(p)\, a_{ji}$.
 
 \chapter{Multilinear Algebra and the Wedge Product}
 
-\textit{Lecture 28. This chapter and the two that follow, planned to run until Thanksgiving, are differential forms and Stokes' theorem. They will need manifolds with boundary, orientations, integrals of forms, and the general Stokes theorem. This chapter opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}. The rest of the chapter is the algebra of forms on one vector space: shuffles (\ref{sec:shuffles}), the wedge product and its properties (\ref{sec:wedge-product}, \ref{sec:wedge-properties}), and pullbacks by linear maps (\ref{sec:linear-pullback}).}
+\textit{Lecture 28. This chapter and the two that follow are differential forms and their integration; Lecture~28 planned them, with Stokes' theorem, to run until Thanksgiving. They need orientations and integrals of forms (\ref{sec:orientability}, \ref{sec:integration-forms}) and, for the general Stokes theorem, manifolds with boundary. This chapter opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}. The rest of the chapter is the algebra of forms on one vector space: shuffles (\ref{sec:shuffles}), the wedge product and its properties (\ref{sec:wedge-product}, \ref{sec:wedge-properties}), and pullbacks by linear maps (\ref{sec:linear-pullback}).}
 
 % ============================================================================
 % SECTION: STOKES' THEOREM IN CALCULUS III
@@ -34752,7 +34752,7 @@ Let $S$ be oriented by $\mathbf{n}$ (Definition~\ref{def:surface-orientation}). 
 \]
 \end{defbox}
 
-\textit{(Lecture~28; Stewart, Section~16.7, calls $\mathbf{n} = \vec r_s \times \vec r_t / |\vec r_s \times \vec r_t|$ the orientation that a parametrization ``supplies''.)} Exchanging $s$ and $t$ turns a positive parametrization into a negative one, since $\vec r_t \times \vec r_s = -\vec r_s \times \vec r_t$. The inverse of a positive parametrization will be a positively oriented chart, once orientations of manifolds are defined.
+\textit{(Lecture~28; Stewart, Section~16.7, calls $\mathbf{n} = \vec r_s \times \vec r_t / |\vec r_s \times \vec r_t|$ the orientation that a parametrization ``supplies''.)} Exchanging $s$ and $t$ turns a positive parametrization into a negative one, since $\vec r_t \times \vec r_s = -\vec r_s \times \vec r_t$. The inverse of a positive parametrization is a positively oriented chart, once orientations of manifolds are defined (Definition~\ref{def:oriented-manifold}).
 
 %% >>> ADDED: figure (not from lecture)
 \begin{center}
@@ -34814,13 +34814,13 @@ where $dS = |\vec r_s \times \vec r_t|\, ds\, dt$ is the element of surface area
 \leeref{Ch.~16, \emph{Surface Integrals}}
 \end{defbox}
 
-\textit{(Recalled from Calculus~III: Stewart, Section~16.7; MATH 452, Definition~32.1.)} The factor $|\vec r_s \times \vec r_t|\, ds\, dt$ is the area of the parallelogram spanned by $\vec r_s\, ds$ and $\vec r_t\, dt$, the image of a small rectangle of $D$ to first order. That the integral does not depend on the positive parametrization is the change of variables formula (MATH 452, \S\S24 and~32); for integrals of forms it will be proved in this course.
+\textit{(Recalled from Calculus~III: Stewart, Section~16.7; MATH 452, Definition~32.1.)} The factor $|\vec r_s \times \vec r_t|\, ds\, dt$ is the area of the parallelogram spanned by $\vec r_s\, ds$ and $\vec r_t\, dt$, the image of a small rectangle of $D$ to first order. That the integral does not depend on the positive parametrization is the change of variables formula (MATH 452, \S\S24 and~32); for integrals of forms it is proved in this course (Theorem~\ref{thm:op-invariance}, Proposition~\ref{prop:integral-well-defined}).
 
 \begin{defbox}[Induced Orientation of the Boundary Curve]\deflabel{def:induced-boundary-orientation}
 Let $S$ be a compact oriented surface with boundary in $\mathbb{R}^3$, oriented by $\mathbf{n}$, whose boundary $\partial S$ is a piecewise smooth closed curve (or a finite union of such curves). The \textbf{induced orientation} of $\partial S$ is the direction of travel along $\partial S$ in which a walker with $\mathbf{n}$ pointing from his feet to his head has the surface on his left. With this orientation, $\partial S$ is \textbf{positively oriented}.
 \end{defbox}
 
-\textit{(Lecture~28: the right-hand rule, or ``Amp\`ere's little guy''; Stewart, Section~16.8; MATH 452, Theorem~34.1.)} Surfaces with boundary are taken here in the sense of Calculus~III; manifolds with boundary come later in the chapter. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
+\textit{(Lecture~28: the right-hand rule, or ``Amp\`ere's little guy''; Stewart, Section~16.8; MATH 452, Theorem~34.1.)} Surfaces with boundary are taken here in the sense of Calculus~III; manifolds with boundary come later, with the general Stokes theorem. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
 
 \begin{lembox}[The Induced Orientation Puts the Outward Direction First]\thmlabel{lem:outward-first}
 In the setting of Definition~\ref{def:induced-boundary-orientation}, let $q \in \partial S$ be a point where $\partial S$ is smooth, let $T$ be the unit tangent vector of $\partial S$ at $q$ in the direction of travel, and let $\nu$ be the unit vector tangent to $S$ at $q$, perpendicular to $T$ and pointing out of $S$. Then $\partial S$ is positively oriented at $q$ if and only if
@@ -37880,7 +37880,7 @@ Moreover $(G \circ F)^* = F^* \circ G^*$ for smooth $G : N \to P$, and $\mathrm{
 \textit{(Figure after the board.)} The co-chain complexes of $N$ and $M$, one above the other, with the differentials horizontal and the pullbacks vertical (the diagram after Definition~\ref{def:d-properties}, around degree $k$). Naturality says that every square commutes, and Proposition~\ref{prop:cohomology-maps} is the consequence for the quotients $Z^k/B^k$.
 %% <<< END ADDED
 
-The induced map is written with the same star as the pullback of forms, and the context says which is meant. (Before Lecture~33 these notes wrote it $F^\#$.) Note the order: $(G \circ F)^* = F^* \circ G^*$, pullbacks compose in reverse. A diffeomorphism therefore preserves Betti numbers; in fact the Betti numbers are homotopy invariants, which will be proved once Cartan's magic formula is available (announced for Lecture~34).
+The induced map is written with the same star as the pullback of forms, and the context says which is meant. (Before Lecture~33 these notes wrote it $F^\#$.) Note the order: $(G \circ F)^* = F^* \circ G^*$, pullbacks compose in reverse. A diffeomorphism therefore preserves Betti numbers; in fact the Betti numbers are homotopy invariants (Theorem~\ref{thm:homotopy-type-cohomology}, proved with Cartan's magic formula).
 
 \begin{propbox}[Cohomology in Degree Zero]\thmlabel{prop:h0}
 $H^0(M) = \{ f \in C^\infty(M) : df = 0 \}$ is the space of locally constant smooth functions on $M$, and $b_0(M)$ is the number of connected components of $M$.
@@ -37986,7 +37986,7 @@ A \emph{branch of $\theta$} on an open set $W \subseteq \mathbb{R}^2 \setminus \
 \textit{(Filled in.)} If $\vartheta_1$ and $\vartheta_2$ are branches on a connected open set $W$, then $\cos$ and $\sin$ agree at $\vartheta_1$ and $\vartheta_2$, so $\vartheta_1 - \vartheta_2$ is continuous with values in $2\pi\mathbb{Z}$, hence constant on $W$. For the second statement, let $\vartheta$ be a branch on an open set $W$ and $q \in W$. The point $q$ lies in one of the four open half-planes $H$ of the justification above, on which there is a smooth branch $\vartheta_H$ with $d\vartheta_H = \omega$. On a connected open neighbourhood of $q$ in $W \cap H$, $\vartheta - \vartheta_H$ is constant, by the first statement; so $\vartheta$ is smooth near $q$, and $d\vartheta = d\vartheta_H = \omega$ there.
 \end{proof}
 
-\textit{Conclusion.} $[d\theta] \neq 0$ in $H^1(\mathbb{R}^2 \setminus \{0\})$: the first nontrivial cohomology class of positive degree seen in the course. In fact $H^1(\mathbb{R}^2 \setminus \{0\})$ is one-dimensional, with basis $[d\theta]$; there is a reason why the de Rham cohomology of the punctured plane is the same as that of the circle, which will be seen later (homotopy invariance). For now, the circle.
+\textit{Conclusion.} $[d\theta] \neq 0$ in $H^1(\mathbb{R}^2 \setminus \{0\})$: the first nontrivial cohomology class of positive degree seen in the course. In fact $H^1(\mathbb{R}^2 \setminus \{0\})$ is one-dimensional, with basis $[d\theta]$; there is a reason why the de Rham cohomology of the punctured plane is the same as that of the circle, which is seen later (homotopy invariance: Example~\ref{ex:punctured-plane-cohomology}). For now, the circle.
 
 %% >>> ADDED: figure (not from lecture; the board drew the circle with the field)
 \begin{center}
@@ -38110,7 +38110,7 @@ that is, $\ker \mathcal{S} = B^1(S^1)$.
 \textit{(Not from lecture; figure added.)} The calculus~I problem on the circle, Proposition~\ref{prop:h1-circle}. Left, $\alpha = (1 + \cos\theta)\, d\theta$: the antiderivative $G(t) = t + \sin t$ (drawn at a smaller scale) is not $2\pi$-periodic, so it is not a function on $S^1$, and $\alpha$ is not exact; $[\alpha] = [d\theta]$. Right, $\alpha = \cos\theta\, d\theta = d(\sin\theta)$ is exact.
 %% <<< END ADDED
 
-So the line integral identifies $H^1(S^1)$ with $\mathbb{R}$: $\mathcal{S}(\alpha)$ is the Calculus~III line integral $\int_{S^1}\alpha$ of Example~\ref{ex:angle-form-cohomology}(3). The computation is an instance of a general theorem, stated now and proved once orientations are defined and top-degree forms can be integrated over compact oriented manifolds.
+So the line integral identifies $H^1(S^1)$ with $\mathbb{R}$: $\mathcal{S}(\alpha)$ is the Calculus~III line integral $\int_{S^1}\alpha$ of Example~\ref{ex:angle-form-cohomology}(3). The computation is an instance of a general theorem, stated now and proved once orientations are defined and top-degree forms can be integrated over compact oriented manifolds (the proof is completed in \ref{sec:top-cohomology-injective}).
 
 \begin{thmbox}[Top-Degree Cohomology]\thmlabel{thm:top-cohomology}
 Let $M$ be a compact, oriented, connected smooth manifold of dimension $m$. Then integration induces an isomorphism
@@ -38168,7 +38168,7 @@ and $\alpha(\partial_i, \partial_{c_1}, \ldots, \partial_{c_{k-1}})$ is $0$ if $
 \cdots \arrow[r, shift left=1.2, "d"] & \Omega^{k-1}(M) \arrow[r, shift left=1.2, "d"] \arrow[l, shift left=1.2, "\iota_\mathbf{X}"] & \Omega^k(M) \arrow[r, shift left=1.2, "d"] \arrow[l, shift left=1.2, "\iota_\mathbf{X}"] & \Omega^{k+1}(M) \arrow[r, shift left=1.2, "d"] \arrow[l, shift left=1.2, "\iota_\mathbf{X}"] & \cdots \arrow[l, shift left=1.2, "\iota_\mathbf{X}"]
 \end{tikzcd}
 \end{center}
-\textit{(Not from lecture; diagram added.)} On one manifold $M$, $d$ raises the degree by one and $\iota_\mathbf{X}$ lowers it by one. The board drew the arrows $\iota_\mathbf{X}$ diagonally into the diagram of the induced maps (after Proposition~\ref{prop:cohomology-maps}), to be used for Cartan's magic formula, announced for the next lecture; since the contraction acts on a single manifold, they are drawn here on the de Rham complex of $M$ alone.
+\textit{(Not from lecture; diagram added.)} On one manifold $M$, $d$ raises the degree by one and $\iota_\mathbf{X}$ lowers it by one. The board drew the arrows $\iota_\mathbf{X}$ diagonally into the diagram of the induced maps (after Proposition~\ref{prop:cohomology-maps}), to be used for Cartan's magic formula (Theorem~\ref{thm:cartan}), announced for the next lecture; since the contraction acts on a single manifold, they are drawn here on the de Rham complex of $M$ alone.
 %% <<< END ADDED
 
 \emph{Contracting all the way.} If $\mathbf{X}_1, \ldots, \mathbf{X}_k$ are $k$ vector fields, the contraction can be repeated: contract $\alpha$ once by $\mathbf{X}_1$, then the result by $\mathbf{X}_2$, and so on, all the way down to a $0$-form, a function.
@@ -39001,11 +39001,16 @@ Suppose $\mathbf{X}$ is complete, with flow $\varphi$. Fix $t \in \mathbb{R}$ an
 \varphi_t^* : H^k(M) \longrightarrow H^k(M)
 \]
 induced by the time-$t$ map $\varphi_t : M \to M$ (Proposition~\ref{prop:cohomology-maps}) is the identity.
+\srcline{Lecture 34 · filled in}
 \leeref{Ch.~17, \emph{Homotopy Invariance}}
 \end{corbox}
 
-\begin{proof}[Proof (to be filled)]
-\textit{(Not proved in Lecture 34.)} The proof was announced for the next lecture: it uses Cartan's formula, and the form $\eta$ below is given by an integral involving $\iota_\mathbf{X}$.
+\begin{proof}
+\textit{(Lecture 34 stated this and announced the proof, by Cartan's formula and an integral involving $\iota_\mathbf{X}$, for the next lecture. Lecture 35 proved the general statement, Theorem~\ref{thm:homotopy-cohomology}, in that way; the deduction from it is filled in.)} Since $\mathbf{X}$ is complete, its flow $\varphi : \mathbb{R} \times M \to M$ is smooth (Theorem~\ref{thm:maximal-flow}). Let
+\[
+\Phi : M \times \mathbb{R} \to M , \qquad \Phi(p, s) = \varphi_{st}(p) ,
+\]
+the composite of the smooth map $(p, s) \mapsto (st, p)$ with $\varphi$. Then $\Phi(p, 0) = \varphi_0(p) = p$ and $\Phi(p, 1) = \varphi_t(p)$, so the restriction of $\Phi$ to $M \times [0, 1]$ is a homotopy from $\mathrm{id}_M$ to $\varphi_t$ (Definition~\ref{def:homotopy}). By Theorem~\ref{thm:homotopy-cohomology}, $\varphi_t^* = (\mathrm{id}_M)^*$ on $H^k(M)$, and $(\mathrm{id}_M)^*$ is the identity.
 \end{proof}
 
 \emph{What this is saying.} Not just that $\varphi_t^*$ is invertible on cohomology (which holds for any diffeomorphism), but that it is the identity. If $\alpha \in \Omega^k(M)$ with $d\alpha = 0$, so that $[\alpha] \in H^k(M)$, then there exists $\eta \in \Omega^{k-1}(M)$ such that
@@ -39686,7 +39691,7 @@ the last equality by the fundamental theorem of calculus, applied to each compon
 \textit{(Figure after the board.)} Lemma~\ref{lem:slice-cohomology}. The product $M \times (a, b)$ drawn as a cylinder, with $M$ the cross-section, drawn as on the board as a surface with a hole (the lemma has content when $H^k(M) \neq 0$); the inclusions $i_t$ put $M$ at the heights $t_0$ and $t_1$. Moving from one slice to the next is the flow of $\mathbf{X} = \partial/\partial t$, so the change of $i_t^*\omega$ is a Lie derivative, and for a closed $\omega$ it is exact by Cartan's formula. The forms $i_{t_0}^*\omega$ and $i_{t_1}^*\omega$ on $M$ differ, but their classes agree.
 %% <<< END ADDED
 
-The form $\eta$ is called a \emph{homotopy operator} applied to $\omega$: the contraction of $\omega$ with the direction of the interval, integrated along the interval. The same integral was announced at the end of \ref{sec:cartan} for Corollary~\ref{cor:flow-identity-cohomology}.
+The form $\eta$ is called a \emph{homotopy operator} applied to $\omega$: the contraction of $\omega$ with the direction of the interval, integrated along the interval. The same integral was announced in \ref{sec:cartan} for Corollary~\ref{cor:flow-identity-cohomology}, which is now a special case of the theorem below.
 
 \begin{defbox}[Smooth Map on $M \times {[0, 1]}$]\deflabel{def:smooth-on-closed-interval}
 Let $M$ and $N$ be manifolds. A map $\Phi : M \times [0, 1] \to N$ is \textbf{smooth} if it extends to a smooth map $\widetilde\Phi : M \times (-\varepsilon, 1 + \varepsilon) \to N$ for some $\varepsilon > 0$.
@@ -39882,7 +39887,7 @@ Let $B \subseteq \mathbb{R}^m$ be an open ball. Then $H^0(B) \cong \mathbb{R}$ a
 \textit{(Written out.)} A ball is contractible (Example~\ref{ex:ball-contractible}; a ball with any center is the image of $B_R$ under a translation, a diffeomorphism), and so is $\mathbb{R}^m$. Apply Corollary~\ref{cor:contractible-cohomology}.
 \end{proof}
 
-The lecture announced that the Poincaré lemma will be used in a later proof. Lee states it for star-shaped open sets, which are contractible by the same straight-line homotopy. MATH~452 stated it for star-shaped domains without proof; the proof here, through homotopy invariance, is one of two standard routes (the other integrates along the segments to the center with an explicit homotopy operator).
+The lecture announced that the Poincaré lemma will be used in a later proof. So far it is used in Lemma~\ref{lem:closed-locally-exact}; \ref{sec:top-cohomology-injective} needs a version with compact supports, which does not follow from it. Lee states it for star-shaped open sets, which are contractible by the same straight-line homotopy. MATH~452 stated it for star-shaped domains without proof; the proof here, through homotopy invariance, is one of two standard routes (the other integrates along the segments to the center with an explicit homotopy operator).
 
 \begin{exbox}[The Punctured Plane and the Circle]\exlabel{ex:punctured-plane-cohomology}
 $H^1(\mathbb{R}^2 \setminus \{0\}) \cong H^1(S^1) \cong \mathbb{R}$, and $H^k(\mathbb{R}^m \setminus \{0\}) \cong H^k(S^{m-1})$ for all $k$ and $m \ge 1$.
@@ -40093,7 +40098,7 @@ Let $(U, \varphi)$ be a chart of $\mathcal{A}$ with $U \neq \emptyset$, and $\rh
 \end{proof}
 
 \begin{rembox}[Not Every Manifold Is Orientable]\label{rem:not-all-orientable}
-Not every manifold has an orientation; which ones do is the subject of the next lecture.
+Not every manifold has an orientation; which ones do is the subject of the next lecture (\ref{sec:orientation-forms}: exactly those with a nowhere-vanishing top-degree form, Corollary~\ref{cor:orientable-iff-form}).
 \srcline{Lecture 35}
 \end{rembox}
 
@@ -40718,7 +40723,7 @@ by Theorem~\ref{thm:op-invariance}(2) for the orientation-reversing diffeomorphi
 
 \roadmark{Stage: forms}{A special case of Stokes' theorem, $\int_M d\eta = 0$ for compactly supported $\eta$, reduces to the fundamental theorem of calculus; so integration is a well-defined linear map on $H^m$ of a compact oriented manifold, and it is onto.}
 
-\textit{(Lecture 37.)} Degree theory begins with a special case of Stokes' theorem. The full theorem (next lecture) is for manifolds with boundary, and has a boundary term on the right-hand side; here there is no boundary, and the right-hand side is zero. The proof reduces to one variable:
+\textit{(Lecture 37.)} Degree theory begins with a special case of Stokes' theorem. The full theorem, which Lecture~37 announced for a later lecture, is for manifolds with boundary, and has a boundary term on the right-hand side; here there is no boundary, and the right-hand side is zero. The proof reduces to one variable:
 
 \begin{lembox}[A Compactly Supported Derivative Integrates to Zero]\thmlabel{lem:integral-derivative-zero}
 If $f \in C^\infty_0(\mathbb{R})$, then $\displaystyle\int_\mathbb{R} f'(x)\, dx = 0$.

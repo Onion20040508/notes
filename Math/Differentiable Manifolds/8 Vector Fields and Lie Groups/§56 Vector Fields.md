@@ -181,7 +181,7 @@ By (4), $\mathfrak{X}(M)$ is moreover a module over the ring $C^\infty(M)$ — t
 ## Vector Fields as Derivations
 
 > [!remark] Remark: Two Faces of a Vector Field
-> Like tangent vectors, vector fields have a double life. Tangent vectors were defined as derivations and then shown to be velocities of curves ([[§31 Tangent Vectors as Velocities of Curves|§31]]). Vector fields likewise have two faces: *operators on functions*, studied first because it continues the definition by derivations; and *dynamics on $M$* — integral curves, the trajectories that follow the field, to come later.
+> Like tangent vectors, vector fields have a double life. Tangent vectors were defined as derivations and then shown to be velocities of curves ([[§31 Tangent Vectors as Velocities of Curves|§31]]). Vector fields likewise have two faces: *operators on functions*, studied first because it continues the definition by derivations; and *dynamics on $M$* — integral curves, the trajectories that follow the field, which come later ([[§67 Integral Curves|§67]]).
 
 ^rem-56-2
 

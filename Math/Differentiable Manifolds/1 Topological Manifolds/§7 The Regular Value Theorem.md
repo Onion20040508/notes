@@ -533,7 +533,7 @@ The scalar case $N = 2$, $m = 1$, where every step of the proof is visible at on
 
 ^rem-7-7
 
-**On the word “submanifold.”** The problem asks to show $M$ is a *submanifold* of $\mathbb{R}^4$, a notion not yet defined in the course; Assignment 2's own background defers it (“after the theory of submanifolds is developed”). What has been proved is that $M$ is a topological manifold (smooth once Proposition [[§20 Manifolds in Euclidean Space#^prop-20-2|§20.2]] is available), and that its topology is the subspace topology from $\mathbb{R}^4$.
+**On the word “submanifold.”** The problem asks to show $M$ is a *submanifold* of $\mathbb{R}^4$, a notion that was not yet defined in the course at the time; Assignment 2's own background defers it (“after the theory of submanifolds is developed”). What is proved here is that $M$ is a topological manifold, smooth by Proposition [[§20 Manifolds in Euclidean Space#^prop-20-2|§20.2]], and that its topology is the subspace topology from $\mathbb{R}^4$. With the later definition (Definition [[§37 Regular Submanifolds#^def-37-2|§37.2]]), $M$ is a regular submanifold of $\mathbb{R}^4$, by the regular value theorem for manifolds (Theorem [[§38 The Regular Value Theorem for Manifolds#^thm-38-2|§38.2]]).
 
 ## Holomorphic Level Sets
 

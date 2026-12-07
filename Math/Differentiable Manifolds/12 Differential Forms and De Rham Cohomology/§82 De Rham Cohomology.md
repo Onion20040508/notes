@@ -118,7 +118,7 @@ The board writes $\beta_k$ (see the remark *Notation of Lecture 32* in [[§81 Th
 
 *(Figure after the board.)* The co-chain complexes of $N$ and $M$, one above the other, with the differentials horizontal and the pullbacks vertical (the diagram after Definition [[§81 The Exterior Derivative#^def-81-1|§81.1]], around degree $k$). Naturality says that every square commutes, and Proposition [[§82 De Rham Cohomology#^prop-82-2|§82.2]] is the consequence for the quotients $Z^k/B^k$.
 
-The induced map is written with the same star as the pullback of forms, and the context says which is meant. (Before Lecture 33 these notes wrote it $F^\#$.) Note the order: $(G \circ F)^{\ast} = F^{\ast} \circ G^{\ast}$, pullbacks compose in reverse. A diffeomorphism therefore preserves Betti numbers; in fact the Betti numbers are homotopy invariants, which will be proved once Cartan's magic formula is available (announced for Lecture 34).
+The induced map is written with the same star as the pullback of forms, and the context says which is meant. (Before Lecture 33 these notes wrote it $F^\#$.) Note the order: $(G \circ F)^{\ast} = F^{\ast} \circ G^{\ast}$, pullbacks compose in reverse. A diffeomorphism therefore preserves Betti numbers; in fact the Betti numbers are homotopy invariants (Theorem [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-7|§88.7]], proved with Cartan's magic formula).
 
 > [!theorem] Proposition §82.3: Cohomology in Degree Zero
 > $H^0(M) = \{ f \in C^\infty(M) : df = 0 \}$ is the space of locally constant smooth functions on $M$, and $b_0(M)$ is the number of connected components of $M$.

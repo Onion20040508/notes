@@ -165,7 +165,7 @@ tags: [differentiable-manifolds, math591]
 > - Home in 590: [[§22 Countability Axioms#^def-22-3|590 Def. §22.3]].
 
 > [!remark] Remark: Why Second Countability?
-> Second countability is the first of the three conditions defining a manifold. Its job is to keep the space from being “too big.” Concretely, it is what makes *partitions of unity* possible later in the course (via paracompactness), and it forces a manifold to have only countably many connected components ([[§2 Topological Manifolds#^prop-2-6|Proposition §2.6]]). Compare [[§22 Countability Axioms#^thm-22-1|590 §22]], where second countability was the hypothesis of the Urysohn metrization theorem.
+> Second countability is the first of the three conditions defining a manifold. Its job is to keep the space from being “too big.” Concretely, it is what makes *partitions of unity* possible ([[§65 Partitions of Unity|§65]]; via paracompactness), and it forces a manifold to have only countably many connected components ([[§2 Topological Manifolds#^prop-2-6|Proposition §2.6]]). Compare [[§22 Countability Axioms#^thm-22-1|590 §22]], where second countability was the hypothesis of the Urysohn metrization theorem.
 
 ^rem-1-6
 

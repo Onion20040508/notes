@@ -10,7 +10,7 @@ tags: [differentiable-manifolds, math591]
 *Stage: abstract — The abstract tangent space $T_pM$ as the derivations at $p$, and the differential $F_{\ast p}$ that pushes them forward. The two notions of tangent space agree wherever both exist (Theorem [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-9|§29.9]]).*
 
 > [!remark] Remark: Two Faces of a Tangent Vector
-> Lecture 9 opened with a framing that the rest of the course keeps returning to. A tangent vector has two faces. It is a *velocity*, the $\gamma'(0)$ of a curve — an element of the geometric tangent space $T^{\mathrm{geo}}_pM$, which is how [[§25 The Geometric Tangent Space#From Tangent Vectors to Derivations|§25, From Tangent Vectors to Derivations]] met it; and it is a *derivation*, an operator that eats germs and returns numbers — an element of the abstract tangent space $T_pM$, the formal definition below. Formally they are different objects, and the relation between them has to be proved (Theorem [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-9|§29.9]]). The same split will reappear for vector fields: as velocities attached to every point they *generate dynamics*, and as operators they lead to the *Lie derivative*.
+> Lecture 9 opened with a framing that the rest of the course keeps returning to. A tangent vector has two faces. It is a *velocity*, the $\gamma'(0)$ of a curve — an element of the geometric tangent space $T^{\mathrm{geo}}_pM$, which is how [[§25 The Geometric Tangent Space#From Tangent Vectors to Derivations|§25, From Tangent Vectors to Derivations]] met it; and it is a *derivation*, an operator that eats germs and returns numbers — an element of the abstract tangent space $T_pM$, the formal definition below. Formally they are different objects, and the relation between them has to be proved (Theorem [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-9|§29.9]]). The same split reappears for vector fields: as velocities attached to every point they *generate dynamics* ([[§67 Integral Curves|§67]]), and as operators they lead to the bracket and the *Lie derivative* ([[§58 Lie Bracket and Lie Algebra|§58]], [[§72 Lie Derivatives|§72]]).
 
 ^rem-28-1
 
@@ -189,7 +189,7 @@ Both parts were set as an exercise in Lecture 9; (2) is a direct consequence of 
 >
 > so $v_D$ is a derivation in Lee's sense. And for $D, E \in T_pM$, by the pointwise operations of Definition [[§28 Derivations and the Abstract Tangent Space#^def-28-2|§28.2]], $v_{aD + bE}(f) = (aD + bE)[f] = a\,D[f] + b\,E[f] = a\,v_D(f) + b\,v_E(f)$ for every $f$, so $v_{aD + bE} = a\,v_D + b\,v_E$.
 >
-> Both remaining steps use a *bump function*: for an open $U \ni p$, a smooth $\psi : M \to [0,1]$ supported in $U$ with $\psi \equiv 1$ near $p$ (Lee, Proposition 2.25; these notes do not construct one).
+> Both remaining steps use a *bump function*: for an open $U \ni p$, a smooth $\psi : M \to [0,1]$ supported in $U$ with $\psi \equiv 1$ near $p$ (Lee, Proposition 2.25; in these notes Corollary [[§56 Vector Fields#^cor-56-7|§56.7]], proved later, in [[§56 Vector Fields|§56]]).
 >
 > *Injective.* Every germ $[f]$, with $f$ defined on $U$, has the global representative $\psi f$, extended by zero. (It is smooth: on $U$ it is the product of smooth functions, on the open set $M \setminus \operatorname{supp}\psi$ it is $0$, and these two open sets cover $M$. It equals $f$ on the open set near $p$ where $\psi \equiv 1$, so $[\psi f] = [f]$.) So if $v_D = 0$ then $D[f] = D[\psi f] = v_D(\psi f) = 0$ for every germ, i.e. $D = 0$; a linear map with zero kernel is injective.
 >
@@ -207,9 +207,9 @@ Both parts were set as an exercise in Lecture 9; (2) is a direct consequence of 
 
 ^pf-28-3
 
-*Uses:* [[§28 Derivations and the Abstract Tangent Space#^def-28-1|Def. §28.1]], [[§28 Derivations and the Abstract Tangent Space#^def-28-2|Def. §28.2]], [[§27 Germs#^prop-27-2|§27.2]]
+*Uses:* [[§28 Derivations and the Abstract Tangent Space#^def-28-1|Def. §28.1]], [[§28 Derivations and the Abstract Tangent Space#^def-28-2|Def. §28.2]], [[§27 Germs#^prop-27-2|§27.2]], [[§56 Vector Fields#^cor-56-7|§56.7]]
 
-Both steps borrowed from Lee are now in these notes: bump functions are Corollary [[§56 Vector Fields#^cor-56-7|§56.7]] (existence stated, proof deferred in lecture), the global representative of a germ is Corollary [[§56 Vector Fields#^cor-56-8|§56.8]], and locality of derivations is Lemma [[§56 Vector Fields#^lem-56-9|§56.9]] (Lecture 16).
+Both steps borrowed from Lee are now in these notes: bump functions are Corollary [[§56 Vector Fields#^cor-56-7|§56.7]] (stated in lecture; its proof is filled in there), the global representative of a germ is Corollary [[§56 Vector Fields#^cor-56-8|§56.8]], and locality of derivations is Lemma [[§56 Vector Fields#^lem-56-9|§56.9]] (Lecture 16).
 
 **Comparison with Lee.** This is where the course's algebraic route and Lee's part company. Lee works with global functions and pays for locality with bump functions: Proposition 3.8 shows a derivation of $C^\infty(M)$ only sees a function near $p$, and Proposition 3.9 identifies $T_pU$ with $T_pM$. Germs build locality into the definition, so the course needs no bump functions at all — Lemma [[§28 Derivations and the Abstract Tangent Space#^lem-28-8|§28.8]] is pure algebra. The proposition above is the bridge. Since the two spaces are isomorphic, every result about $T_pM$ in these notes transfers to Lee's, and conversely.
 

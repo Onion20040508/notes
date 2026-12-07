@@ -12,7 +12,7 @@ tags: [differentiable-manifolds, math591]
 *Reference: Lee Ch. 7 (“Lie Groups”). For the calculus: MATH 452 notes ([[§15 The Implicit Function Theorem|Implicit Function Theorem]]).*
 
 > [!remark] Remark: Why This Section
-> Topological groups are the precursor of *Lie groups*, one of the main topics later in the course; and the classical matrix groups introduced here recur throughout the course. Besides being examples of manifolds in their own right ([[§12 The Classical Groups Are Topological Manifolds|§12, The Classical Groups Are Topological Manifolds]]), they are the groups whose *actions* produce the quotient manifolds of [[§13 Group Actions and Orbit Spaces|§13]]–[[§15 The Topology of G∕H and Real Grassmannians|§15]]: spheres, projective spaces, Grassmannians.
+> Topological groups are the precursor of *Lie groups*, one of the main topics later in the course ([[§60 Lie Groups and Left-Invariant Vector Fields|§60]]); and the classical matrix groups introduced here recur throughout the course. Besides being examples of manifolds in their own right ([[§12 The Classical Groups Are Topological Manifolds|§12, The Classical Groups Are Topological Manifolds]]), they are the groups whose *actions* produce the quotient manifolds of [[§13 Group Actions and Orbit Spaces|§13]]–[[§15 The Topology of G∕H and Real Grassmannians|§15]]: spheres, projective spaces, Grassmannians.
 
 ^rem-11-1
 

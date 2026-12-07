@@ -139,7 +139,7 @@ To integrate forms on a manifold, they will be written in charts and the pieces 
 ^pf-ex-89-1
 
 > [!remark] Remark: Not Every Manifold Is Orientable
-> Not every manifold has an orientation; which ones do is the subject of the next lecture.
+> Not every manifold has an orientation; which ones do is the subject of the next lecture ([[§91 Orientation Forms|§91]]: exactly those with a nowhere-vanishing top-degree form, Corollary [[§91 Orientation Forms#^cor-91-3|§91.3]]).
 >
 > *Source: Lecture 35*
 

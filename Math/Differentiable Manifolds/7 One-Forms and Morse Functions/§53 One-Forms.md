@@ -9,7 +9,7 @@ tags: [differentiable-manifolds, math591]
 
 *Stage: fields — Smooth sections of $T^{\ast}M$, a covector at every point; functions give one-forms through $d$, but not every one-form is a $df$; one-forms pull back along smooth maps, and $d$ commutes with pulling back.*
 
-*Lecture 15. The sections of the cotangent bundle, and the operator $d$ that produces them from functions — the first of a chain of operators that will appear with de Rham cohomology.*
+*Lecture 15. The sections of the cotangent bundle, and the operator $d$ that produces them from functions — the first of a chain of operators that appears with de Rham cohomology ([[§81 The Exterior Derivative|§81]], [[§82 De Rham Cohomology|§82]]).*
 
 A one-form is a section of the cotangent bundle ([[§45 Fibrations#^def-45-3|Definition §45.3]]): it picks a covector in every fibre $T_p^{\ast}M$. Every vector bundle has sections, the zero section at least — unlike a general fibration: the Hopf fibration has none (Example [[§47 The Hopf Fibration#^ex-47-3|§47.3]]).
 
@@ -363,7 +363,7 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 >
 > so $\omega = r^2\, d\vartheta / r^2 = d\vartheta$ on $U$: on the slit plane $\omega$ *is* exact, with $f = \vartheta$. The obstruction is global: going once around the hole, $\vartheta$ increases by $2\pi$ (step 6), so it cannot be continued continuously across the slit, where it jumps from near $\pi$ (just above) to near $-\pi$ (just below). Any $f$ with $df = \omega$ on all of $M$ would be such a continuation (two functions with the same differential on a connected open set differ by a constant: Proposition [[§30 The Differential in Coordinates#^prop-30-11|§30.11]], applied to their difference).
 >
-> 8. *Why the hole matters.* On $\mathbb{R}^2$ itself, or on any star-shaped open set (a disk, the slit plane $U$), a closed form is exact (Poincaré lemma; Lee, Theorem 11.49, not proved in these notes). $M$ is not star-shaped, and step 6 shows the lemma cannot extend to it: whether closed forms are exact depends on the topology of the domain, which is what de Rham cohomology measures.
+> 8. *Why the hole matters.* On $\mathbb{R}^2$ itself, or on any star-shaped open set (a disk, the slit plane $U$), a closed form is exact (Poincaré lemma; Lee, Theorem 11.49; in these notes Corollary [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9|§88.9]] for balls and Corollary [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-8|§88.8]] for contractible open sets, proved much later). $M$ is not star-shaped, and step 6 shows the lemma cannot extend to it: whether closed forms are exact depends on the topology of the domain, which is what de Rham cohomology measures.
 >
 > *Source: not from lecture · added on request*
 

@@ -52,7 +52,7 @@ The first slot is a convention. There is a point-by-point version: for a vector 
 
 ![[m591-80-4.svg]]
 
-*(Not from lecture; diagram added.)* On one manifold $M$, $d$ raises the degree by one and $\iota_\mathbf{X}$ lowers it by one. The board drew the arrows $\iota_\mathbf{X}$ diagonally into the diagram of the induced maps (after Proposition [[§82 De Rham Cohomology#^prop-82-2|§82.2]]), to be used for Cartan's magic formula, announced for the next lecture; since the contraction acts on a single manifold, they are drawn here on the de Rham complex of $M$ alone.
+*(Not from lecture; diagram added.)* On one manifold $M$, $d$ raises the degree by one and $\iota_\mathbf{X}$ lowers it by one. The board drew the arrows $\iota_\mathbf{X}$ diagonally into the diagram of the induced maps (after Proposition [[§82 De Rham Cohomology#^prop-82-2|§82.2]]), to be used for Cartan's magic formula (Theorem [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]]), announced for the next lecture; since the contraction acts on a single manifold, they are drawn here on the de Rham complex of $M$ alone.
 
 *Contracting all the way.* If $\mathbf{X}_1, \ldots, \mathbf{X}_k$ are $k$ vector fields, the contraction can be repeated: contract $\alpha$ once by $\mathbf{X}_1$, then the result by $\mathbf{X}_2$, and so on, all the way down to a $0$-form, a function.
 
