@@ -58,7 +58,7 @@ tags: [differentiable-manifolds, hub]
 - [[§59 Related Vector Fields#^ex-59-1|Example §59.1: Fields Related by a Projection]]
 - [[§59 Related Vector Fields#^lem-59-5|Lemma §59.5: Tangency in an Adapted Chart]]
 - [[§80 Differential Forms on Manifolds#^cor-80-4|Corollary §80.4: No Nonzero Forms of Degree above the Dimension on a Manifold]]
-- [[§90 Orientation Forms#^prop-90-2|Proposition §90.2: A Nowhere-Vanishing Form Determines an Orientation]]
+- [[§91 Orientation Forms#^prop-91-2|Proposition §91.2: A Nowhere-Vanishing Form Determines an Orientation]]
 
 ## Connections
 - **Used for.** dim T_pM = n, which finishes [[Ambient and Abstract Tangent Spaces Agree]] ([[§29 Coordinate Derivations and the Basis Theorem#^thm-29-10|§29.10]]). The coordinate bases give the [[Matrix of the Differential]], the dual bases dxⁱ|_p of T*_pM ([[§33 Covectors in Coordinates#^lem-33-1|§33.1]]), the charts of TM ([[Tangent Bundle Is a Smooth Manifold]]) and the straight-line curves of [[Every Tangent Vector Is a Velocity]].

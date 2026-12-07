@@ -20,7 +20,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§53 One-Forms#^prop-53-1|Proposition §53.1: One-Forms in Coordinates]]: 83 later results
-- [[§53 One-Forms#^prop-53-2|Proposition §53.2: Sums and Function Multiples of One-Forms]]: 83 later results
-- [[§53 One-Forms#^prop-53-3|Proposition §53.3: The Differential of a Function Is a One-Form]]: 74 later results
-- [[§53 One-Forms#^prop-53-6|Proposition §53.6: Pullbacks in Coordinates]]: 54 later results
+- [[§53 One-Forms#^prop-53-1|Proposition §53.1: One-Forms in Coordinates]]: 102 later results
+- [[§53 One-Forms#^prop-53-2|Proposition §53.2: Sums and Function Multiples of One-Forms]]: 102 later results
+- [[§53 One-Forms#^prop-53-3|Proposition §53.3: The Differential of a Function Is a One-Form]]: 93 later results
+- [[§53 One-Forms#^prop-53-6|Proposition §53.6: Pullbacks in Coordinates]]: 73 later results

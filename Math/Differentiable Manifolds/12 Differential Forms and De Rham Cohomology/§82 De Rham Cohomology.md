@@ -90,7 +90,7 @@ $H^k(M)$ measures the failure of equality between exact and closed forms. *(Lect
 
 ^def-82-4
 
-The board writes $\beta_k$ (see the remark *Notation of Lecture 32* in [[§81 The Exterior Derivative|§81]]). The spaces $H^k(M)$, and so the Betti numbers, turn out to be topological invariants of $M$, and in fact homotopy invariants: Theorem [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-7|§87.7]] (Lecture 35; Lee, Theorem 17.11 and Corollary 17.12). In general they can be hard to compute; for the unitary group, for instance, the cohomology is an interesting problem, with a beautiful answer. The first step towards invariance is naturality.
+The board writes $\beta_k$ (see the remark *Notation of Lecture 32* in [[§81 The Exterior Derivative|§81]]). The spaces $H^k(M)$, and so the Betti numbers, turn out to be topological invariants of $M$, and in fact homotopy invariants: Theorem [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-7|§88.7]] (Lecture 35; Lee, Theorem 17.11 and Corollary 17.12). In general they can be hard to compute; for the unitary group, for instance, the cohomology is an interesting problem, with a beautiful answer. The first step towards invariance is naturality.
 
 > [!theorem] Proposition §82.2: Smooth Maps Act on Cohomology
 > Let $F : M \to N$ be smooth. Then $F^{\ast}$ maps closed forms to closed forms and exact forms to exact forms, $F^{\ast} : Z^k(N) \to Z^k(M)$ and $F^{\ast} : B^k(N) \to B^k(M)$, so it induces linear maps, also denoted $F^{\ast}$,

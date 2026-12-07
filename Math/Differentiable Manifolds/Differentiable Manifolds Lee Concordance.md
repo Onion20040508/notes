@@ -103,18 +103,19 @@ Each row is expanded in a **Comparison with Lee** paragraph at the place indicat
 | [[§81 The Exterior Derivative\|§81]] The exterior derivative | Chapter 14, *The Exterior Derivative* (Proposition 14.23, Theorem 14.24, Proposition 14.26, Example 14.27); Chapter 12, Proposition 12.25 (pullbacks compose) |
 | [[§82 De Rham Cohomology\|§82]] De Rham cohomology | Chapter 17, *The de Rham Cohomology Groups* (Proposition 17.2, Corollary 17.4, Propositions 17.5 and 17.6) |
 | [[§83 The First Cohomology of the Circle\|§83]] The first cohomology of the circle | Chapter 11, Example 11.36; Chapter 17, Example 17.1, Theorem 17.21 ($n = 1$), Theorem 17.31 (stated) |
-| [[§84 Contraction by Vector Fields\|§84]] Contraction by vector fields | Chapter 14, *Interior Multiplication* (Lemma 14.13), Proposition 14.29; Proposition 14.32 (the formula for $k$-forms, assigned as reading, stated) |
+| [[§84 Contraction by Vector Fields\|§84]] Contraction by vector fields | Chapter 14, *Interior Multiplication* (Lemma 14.13), Proposition 14.29; Proposition 14.32 (the formula for $k$-forms, assigned as reading, stated); Chapter 19, Proposition 19.8 (Assignment 10, Problem 4(a)) |
 | [[§85 Lie Derivatives of Forms\|§85]] Lie derivatives of forms | Chapter 12, *Lie Derivatives of Tensor Fields* ((12.8), Lemma 12.30, Propositions 12.32 and 12.36, Theorem 12.37); Chapter 14, Proposition 14.33 |
-| [[§86 Cartan's Magic Formula\|§86]] Cartan's magic formula | Chapter 14, *Lie Derivatives of Differential Forms* (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, *Homotopy Invariance* |
-| [[§87 Homotopy Invariance of De Rham Cohomology\|§87]] Homotopy invariance of de Rham cohomology | Chapter 17, *Homotopy Invariance* (Lemma 17.9, Proposition 17.10, Theorem 17.11) and *Computations Using Homotopy Invariance* (Theorems 17.13 and 17.14); Appendix A, *Homotopy and the Fundamental Group*; Theorems 6.26 and 6.29 |
-| [[§88 Orientability\|§88]] Orientability | Chapter 15, *Orientations of Manifolds* (consistently oriented atlases, Proposition 15.6); Chapter 16, *Integration of Differential Forms* (Proposition 16.1) |
-| [[§89 Integration of Forms on Oriented Manifolds\|§89]] Integration of forms on oriented manifolds | Chapter 16, *Integration of Differential Forms* and *Integration on Manifolds* ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 |
-| [[§90 Orientation Forms\|§90]] Orientation forms | Chapter 15, *Orientations of Vector Spaces* (Proposition 15.3) and *Orientations of Manifolds* (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) |
-| [[§91 Orientation-Preserving Maps\|§91]] Orientation-preserving maps | Chapter 15, *Orientations of Manifolds* (Exercise 15.13); Chapter 16, Proposition 16.6(d) |
-| [[§92 Integration on Top-Degree Cohomology\|§92]] Integration on top-degree cohomology | Chapter 16, Theorem 16.11 and Corollary 16.13; Proposition 16.6(c); Chapter 17, Theorem 17.31 |
-| [[§93 Injectivity of the Integral on Top-Degree Cohomology\|§93]] Injectivity of the integral on top-degree cohomology | Chapter 17, Lemma 17.27 (the case $p = n$, proved differently), Theorems 17.30 and 17.31 |
-| [[§94 The Degree of a Map\|§94]] The degree of a map | Chapter 17, *Degree Theory* (Theorem 17.35); Appendix A, Proposition A.78 (lifting) |
-| [[§95 Properties and Applications of the Degree\|§95]] Properties and applications of the degree | Chapter 17, *Degree Theory* (Proposition 17.36(a) and (c)); Chapter 16, Example 16.9 (the area of the sphere); the Gauss–Bonnet theorem and the fundamental theorem of algebra are not in Lee's text |
+| [[§86 Cartan's Magic Formula\|§86]] Cartan's magic formula | Chapter 14, *Lie Derivatives of Differential Forms* (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, *Homotopy Invariance*; Assignment 10, Problems 1 and 2: Chapter 12, Corollary 12.33 |
+| [[§87 Symplectic and Hamiltonian Vector Fields\|§87]] Symplectic and Hamiltonian vector fields | Chapter 22, *Hamiltonian Vector Fields* and *Poisson Brackets* (Propositions 22.16, 22.17, 22.19), with the opposite sign of the Hamiltonian field; Chapter 14, Proposition 14.32 |
+| [[§88 Homotopy Invariance of De Rham Cohomology\|§88]] Homotopy invariance of de Rham cohomology | Chapter 17, *Homotopy Invariance* (Lemma 17.9, Proposition 17.10, Theorem 17.11) and *Computations Using Homotopy Invariance* (Theorems 17.13 and 17.14); Appendix A, *Homotopy and the Fundamental Group*; Theorems 6.26 and 6.29; Assignment 10, Problem 4(b): Corollary 17.15, Chapter 19 (Theorems 19.12 and 19.21, stated) |
+| [[§89 Orientability\|§89]] Orientability | Chapter 15, *Orientations of Manifolds* (consistently oriented atlases, Proposition 15.6); Chapter 16, *Integration of Differential Forms* (Proposition 16.1) |
+| [[§90 Integration of Forms on Oriented Manifolds\|§90]] Integration of forms on oriented manifolds | Chapter 16, *Integration of Differential Forms* and *Integration on Manifolds* ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 |
+| [[§91 Orientation Forms\|§91]] Orientation forms | Chapter 15, *Orientations of Vector Spaces* (Proposition 15.3) and *Orientations of Manifolds* (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) |
+| [[§92 Orientation-Preserving Maps\|§92]] Orientation-preserving maps | Chapter 15, *Orientations of Manifolds* (Exercise 15.13); Chapter 16, Proposition 16.6(d) |
+| [[§93 Integration on Top-Degree Cohomology\|§93]] Integration on top-degree cohomology | Chapter 16, Theorem 16.11 and Corollary 16.13; Proposition 16.6(c); Chapter 17, Theorem 17.31 |
+| [[§94 Injectivity of the Integral on Top-Degree Cohomology\|§94]] Injectivity of the integral on top-degree cohomology | Chapter 17, Lemma 17.27 (the case $p = n$, proved differently), Theorems 17.30 and 17.31 |
+| [[§95 The Degree of a Map\|§95]] The degree of a map | Chapter 17, *Degree Theory* (Theorem 17.35); Appendix A, Proposition A.78 (lifting) |
+| [[§96 Properties and Applications of the Degree\|§96]] Properties and applications of the degree | Chapter 17, *Degree Theory* (Proposition 17.36(a) and (c)); Chapter 16, Example 16.9 (the area of the sphere); the Gauss–Bonnet theorem and the fundamental theorem of algebra are not in Lee's text |
 
 ## A.4 Index from Lee to these notes
 
@@ -184,7 +185,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 4.22 | [[§41 Embeddings#^thm-41-11\|Thm. §41.11]], [[§41 Embeddings#^cor-41-12\|Cor. §41.12]] |
 | Proposition 4.28 | [[§36 Submersions#^cor-36-9\|Cor. §36.9]] |
 | Problem 4-5 | [[§18 Projective Spaces as Smooth Manifolds#^prop-18-4\|Prop. §18.4]], [[§47 The Hopf Fibration#^ex-47-1\|Ex. §47.1]], [[§47 The Hopf Fibration#^ex-47-2\|Ex. §47.2]] |
-| Proposition 4.33 | [[§94 The Degree of a Map#^prop-94-1\|Prop. §94.1]] |
+| Proposition 4.33 | [[§95 The Degree of a Map#^prop-95-1\|Prop. §95.1]] |
 | Proposition 5.2 | [[§41 Embeddings#^thm-41-1\|Thm. §41.1]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
 | Proposition 5.5 | [[§41 Embeddings#^prop-41-16\|Prop. §41.16]] |
 | Theorem 5.8 | [[§37 Regular Submanifolds#^def-37-2\|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3\|Def. §37.3]], [[§37 Regular Submanifolds#^prop-37-3\|Prop. §37.3]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
@@ -278,10 +279,12 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 11.25 | [[§34 The Cotangent Space from Germs#^prop-34-7\|Prop. §34.7]], [[§53 One-Forms#^cor-53-5\|Cor. §53.5]] |
 | Example 11.36 | [[§83 The First Cohomology of the Circle#^ex-83-2\|Ex. §83.2]] |
 | Problem 11-4 | [[§28 Derivations and the Abstract Tangent Space#^def-28-3\|Def. §28.3]], [[§28 Derivations and the Abstract Tangent Space#^def-28-4\|Def. §28.4]], [[§34 The Cotangent Space from Germs#^prop-34-1\|Prop. §34.1]], [[§34 The Cotangent Space from Germs#^prop-34-2\|Prop. §34.2]], [[§34 The Cotangent Space from Germs#^thm-34-4\|Thm. §34.4]] |
+| Corollary 11.50 | [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-10\|Lem. §88.10]] |
 | Exercise 12.17 | [[§75 Multilinear Algebra#^lem-75-1\|Lem. §75.1]] |
 | Proposition 12.25 | [[§81 The Exterior Derivative#^lem-81-4\|Lem. §81.4]] |
 | Lemma 12.30 | [[§85 Lie Derivatives of Forms#^lem-85-2\|Lem. §85.2]] |
 | Proposition 12.32 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]] |
+| Corollary 12.33 | [[§86 Cartan's Magic Formula#^lem-86-12\|Lem. §86.12]] |
 | Proposition 12.36 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]], [[§85 Lie Derivatives of Forms#^cor-85-5\|Cor. §85.5]] |
 | Theorem 12.37 | [[§85 Lie Derivatives of Forms#^cor-85-5\|Cor. §85.5]] |
 | Lemma 14.1 | [[§75 Multilinear Algebra#^lem-75-2\|Lem. §75.2]] |
@@ -302,48 +305,51 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 14.26 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-7\|Thm. §81.7]] |
 | Example 14.27 | [[§81 The Exterior Derivative#^ex-81-1\|Ex. §81.1]] |
 | Proposition 14.29 | [[§84 Contraction by Vector Fields#^thm-84-5\|Thm. §84.5]] |
-| Proposition 14.32 | [[§84 Contraction by Vector Fields#^thm-84-6\|Thm. §84.6]] |
+| Proposition 14.32 | [[§84 Contraction by Vector Fields#^thm-84-6\|Thm. §84.6]], [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-9\|Lem. §87.9]] |
 | Proposition 14.33 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]] |
 | Theorem 14.35 | [[§86 Cartan's Magic Formula#^thm-86-2\|Thm. §86.2]] |
 | Corollary 14.36 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]], [[§86 Cartan's Magic Formula#^cor-86-3\|Cor. §86.3]] |
-| Proposition 15.3 | [[§90 Orientation Forms#^prop-90-6\|Prop. §90.6]], [[§90 Orientation Forms#^def-90-3\|Def. §90.3]] |
-| Proposition 15.5 | [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]], [[§90 Orientation Forms#^prop-90-2\|Prop. §90.2]], [[§90 Orientation Forms#^cor-90-3\|Cor. §90.3]], [[§91 Orientation-Preserving Maps#^lem-91-1\|Lem. §91.1]] |
-| Proposition 15.6 | [[§88 Orientability#^def-88-3\|Def. §88.3]], [[§89 Integration of Forms on Oriented Manifolds#^lem-89-3\|Lem. §89.3]], [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]] |
-| Proposition 15.9 | [[§90 Orientation Forms#^prop-90-4\|Prop. §90.4]] |
-| Proposition 15.11 | [[§89 Integration of Forms on Oriented Manifolds#^lem-89-5\|Lem. §89.5]] |
-| Exercise 15.13 | [[§91 Orientation-Preserving Maps#^lem-91-3\|Lem. §91.3]] |
-| Exercise 15.14 | [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1\|Lem. §89.1]] |
-| Proposition 15.19 | [[§90 Orientation Forms#^ex-90-2\|Ex. §90.2]] |
-| Proposition 15.21 | [[§90 Orientation Forms#^ex-90-1\|Ex. §90.1]] |
-| Proposition 15.23 | [[§90 Orientation Forms#^ex-90-1\|Ex. §90.1]] |
-| Proposition 16.1 | [[§88 Orientability#^prop-88-2\|Prop. §88.2]] |
-| Proposition 16.3 | [[§89 Integration of Forms on Oriented Manifolds#^thm-89-2\|Thm. §89.2]] |
-| Proposition 16.5 | [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4\|Prop. §89.4]] |
-| Proposition 16.6 | [[§92 Integration on Top-Degree Cohomology#^prop-92-5\|Prop. §92.5]], [[§91 Orientation-Preserving Maps#^cor-91-5\|Cor. §91.5]] |
-| Proposition 16.8 | [[§95 Properties and Applications of the Degree#^lem-95-6\|Lem. §95.6]] |
-| Example 16.9 | [[§95 Properties and Applications of the Degree#^lem-95-6\|Lem. §95.6]] |
-| Theorem 16.11 | [[§92 Integration on Top-Degree Cohomology#^lem-92-2\|Lem. §92.2]], [[§92 Integration on Top-Degree Cohomology#^prop-92-3\|Prop. §92.3]] |
-| Corollary 16.13 | [[§92 Integration on Top-Degree Cohomology#^prop-92-3\|Prop. §92.3]], [[§92 Integration on Top-Degree Cohomology#^cor-92-4\|Cor. §92.4]] |
+| Proposition 15.3 | [[§91 Orientation Forms#^prop-91-6\|Prop. §91.6]], [[§91 Orientation Forms#^def-91-3\|Def. §91.3]] |
+| Proposition 15.5 | [[§91 Orientation Forms#^lem-91-1\|Lem. §91.1]], [[§91 Orientation Forms#^prop-91-2\|Prop. §91.2]], [[§91 Orientation Forms#^cor-91-3\|Cor. §91.3]], [[§92 Orientation-Preserving Maps#^lem-92-1\|Lem. §92.1]] |
+| Proposition 15.6 | [[§89 Orientability#^def-89-3\|Def. §89.3]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-3\|Lem. §90.3]], [[§91 Orientation Forms#^lem-91-1\|Lem. §91.1]] |
+| Proposition 15.9 | [[§91 Orientation Forms#^prop-91-4\|Prop. §91.4]] |
+| Proposition 15.11 | [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5\|Lem. §90.5]] |
+| Exercise 15.13 | [[§92 Orientation-Preserving Maps#^lem-92-3\|Lem. §92.3]] |
+| Exercise 15.14 | [[§90 Integration of Forms on Oriented Manifolds#^lem-90-1\|Lem. §90.1]] |
+| Proposition 15.19 | [[§91 Orientation Forms#^ex-91-2\|Ex. §91.2]] |
+| Proposition 15.21 | [[§91 Orientation Forms#^ex-91-1\|Ex. §91.1]] |
+| Proposition 15.23 | [[§91 Orientation Forms#^ex-91-1\|Ex. §91.1]] |
+| Proposition 16.1 | [[§89 Orientability#^prop-89-2\|Prop. §89.2]] |
+| Proposition 16.3 | [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2\|Thm. §90.2]] |
+| Proposition 16.5 | [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4\|Prop. §90.4]] |
+| Proposition 16.6 | [[§93 Integration on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]], [[§92 Orientation-Preserving Maps#^cor-92-5\|Cor. §92.5]] |
+| Proposition 16.8 | [[§96 Properties and Applications of the Degree#^lem-96-6\|Lem. §96.6]] |
+| Example 16.9 | [[§96 Properties and Applications of the Degree#^lem-96-6\|Lem. §96.6]] |
+| Theorem 16.11 | [[§93 Integration on Top-Degree Cohomology#^lem-93-2\|Lem. §93.2]], [[§93 Integration on Top-Degree Cohomology#^prop-93-3\|Prop. §93.3]] |
+| Corollary 16.13 | [[§93 Integration on Top-Degree Cohomology#^prop-93-3\|Prop. §93.3]], [[§93 Integration on Top-Degree Cohomology#^cor-93-4\|Cor. §93.4]] |
 | Theorem 16.34 | [[§73 Stokes' Theorem in Calculus III#^thm-73-2\|Thm. §73.2]] |
 | Example 17.1 | [[§83 The First Cohomology of the Circle#^ex-83-2\|Ex. §83.2]] |
 | Proposition 17.2 | [[§82 De Rham Cohomology#^prop-82-2\|Prop. §82.2]] |
 | Corollary 17.4 | [[§82 De Rham Cohomology#^prop-82-2\|Prop. §82.2]] |
 | Proposition 17.5 | [[§82 De Rham Cohomology#^prop-82-3\|Prop. §82.3]] |
 | Proposition 17.6 | [[§82 De Rham Cohomology#^prop-82-3\|Prop. §82.3]] |
-| Lemma 17.9 | [[§87 Homotopy Invariance of De Rham Cohomology#^lem-87-1\|Lem. §87.1]] |
-| Proposition 17.10 | [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-5\|Thm. §87.5]], [[§87 Homotopy Invariance of De Rham Cohomology#^lem-87-1\|Lem. §87.1]] |
-| Theorem 17.11 | [[§87 Homotopy Invariance of De Rham Cohomology#^thm-87-7\|Thm. §87.7]] |
-| Theorem 17.13 | [[§87 Homotopy Invariance of De Rham Cohomology#^cor-87-8\|Cor. §87.8]] |
-| Theorem 17.14 | [[§87 Homotopy Invariance of De Rham Cohomology#^cor-87-9\|Cor. §87.9]] |
+| Lemma 17.9 | [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1\|Lem. §88.1]] |
+| Proposition 17.10 | [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-5\|Thm. §88.5]], [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1\|Lem. §88.1]] |
+| Theorem 17.11 | [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-7\|Thm. §88.7]] |
+| Theorem 17.13 | [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-8\|Cor. §88.8]] |
+| Theorem 17.14 | [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9\|Cor. §88.9]] |
+| Corollary 17.15 | [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-10\|Lem. §88.10]] |
 | Theorem 17.21 | [[§83 The First Cohomology of the Circle#^prop-83-4\|Prop. §83.4]] |
 | Theorem 17.26 | [[§2 Topological Manifolds#^thm-2-1\|Thm. §2.1]] |
-| Lemma 17.27 | [[§93 Injectivity of the Integral on Top-Degree Cohomology#^lem-93-2\|Lem. §93.2]], [[§93 Injectivity of the Integral on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]] |
-| Theorem 17.30 | [[§93 Injectivity of the Integral on Top-Degree Cohomology#^lem-93-6\|Lem. §93.6]], [[§93 Injectivity of the Integral on Top-Degree Cohomology#^thm-93-8\|Thm. §93.8]] |
-| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§92 Integration on Top-Degree Cohomology#^prop-92-5\|Prop. §92.5]], [[§93 Injectivity of the Integral on Top-Degree Cohomology#^cor-93-9\|Cor. §93.9]] |
-| Theorem 17.35 | [[§94 The Degree of a Map#^def-94-1\|Def. §94.1]], [[§94 The Degree of a Map#^lem-94-4\|Lem. §94.4]], [[§94 The Degree of a Map#^thm-94-6\|Thm. §94.6]], [[§94 The Degree of a Map#^lem-94-5\|Lem. §94.5]] |
-| Proposition 17.36 | [[§95 Properties and Applications of the Degree#^prop-95-2\|Prop. §95.2]], [[§95 Properties and Applications of the Degree#^prop-95-1\|Prop. §95.1]] |
+| Lemma 17.27 | [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-2\|Lem. §94.2]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^prop-94-5\|Prop. §94.5]] |
+| Theorem 17.30 | [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6\|Lem. §94.6]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8\|Thm. §94.8]] |
+| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^cor-94-9\|Cor. §94.9]] |
+| Theorem 17.35 | [[§95 The Degree of a Map#^def-95-1\|Def. §95.1]], [[§95 The Degree of a Map#^lem-95-4\|Lem. §95.4]], [[§95 The Degree of a Map#^thm-95-6\|Thm. §95.6]], [[§95 The Degree of a Map#^lem-95-5\|Lem. §95.5]] |
+| Proposition 17.36 | [[§96 Properties and Applications of the Degree#^prop-96-2\|Prop. §96.2]], [[§96 Properties and Applications of the Degree#^prop-96-1\|Prop. §96.1]] |
 | Example 19.1 | [[§59 Related Vector Fields#^ex-59-2\|Ex. §59.2]] |
 | Proposition 19.3 | [[§59 Related Vector Fields#^cor-59-9\|Cor. §59.9]] |
+| Proposition 19.8 | [[§84 Contraction by Vector Fields#^prop-84-14\|Prop. §84.14]] |
+| Theorem 19.12 | [[§88 Homotopy Invariance of De Rham Cohomology#^prop-88-11\|Prop. §88.11]] |
 | Theorem 20.1 | [[§71 The Exponential Map#^prop-71-1\|Prop. §71.1]], [[§71 The Exponential Map#^prop-71-3\|Prop. §71.3]] |
 | Proposition 20.2 | [[§71 The Exponential Map#^thm-71-12\|Thm. §71.12]], [[§71 The Exponential Map#^lem-71-5\|Lem. §71.5]] |
 | Example 20.4 | [[§71 The Exponential Map#^thm-71-12\|Thm. §71.12]] |
@@ -363,6 +369,9 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Example 21.21 | [[§15 The Topology of G∕H and Real Grassmannians#^prop-15-6\|Prop. §15.6]], [[§15 The Topology of G∕H and Real Grassmannians#^prop-15-7\|Prop. §15.7]], [[§15 The Topology of G∕H and Real Grassmannians#^cor-15-8\|Cor. §15.8]] |
 | Proposition 21.34 | [[§16 The Classical Groups#^thm-16-2\|Thm. §16.2]] |
 | Proposition 21.35 | [[§16 The Classical Groups#^prop-16-1\|Prop. §16.1]], [[§16 The Classical Groups#^thm-16-2\|Thm. §16.2]] |
+| Proposition 22.16 | [[§87 Symplectic and Hamiltonian Vector Fields#^cor-87-4\|Cor. §87.4]] |
+| Proposition 22.17 | [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-1\|Prop. §87.1]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-5\|Prop. §87.5]], [[§87 Symplectic and Hamiltonian Vector Fields#^cor-87-6\|Cor. §87.6]] |
+| Proposition 22.19 | [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-8\|Lem. §87.8]], [[§87 Symplectic and Hamiltonian Vector Fields#^thm-87-10\|Thm. §87.10]] |
 | Example A.4 | [[§1 Point-Set Topology Review#^ex-1-2\|Ex. §1.2]] |
 | Example A.5 | [[§1 Point-Set Topology Review#^ex-1-4\|Ex. §1.4]], [[§1 Point-Set Topology Review#^prop-1-6\|Prop. §1.6]] |
 | Proposition A.16 | [[§62 Sets of Measure Zero#^lem-62-3\|Lem. §62.3]] |
@@ -380,9 +389,10 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Lemma A.52 | [[§1 Point-Set Topology Review#^prop-1-8\|Prop. §1.8]] |
 | Theorem A.57 | [[§41 Embeddings#^prop-41-10\|Prop. §41.10]] |
 | Proposition A.60 | [[§65 Partitions of Unity#^lem-65-4\|Lem. §65.4]] |
-| Proposition A.78 | [[§94 The Degree of a Map#^prop-94-1\|Prop. §94.1]] |
+| Proposition A.78 | [[§95 The Degree of a Map#^prop-95-1\|Prop. §95.1]] |
 | Corollary B.21 | [[§21 Linear Algebra Toolkit#^prop-21-1\|Prop. §21.1]] |
 | Proposition B.24 | [[§21 Linear Algebra Toolkit#^prop-21-1\|Prop. §21.1]] |
+| Theorem C.14 | [[§86 Cartan's Magic Formula#^lem-86-7\|Lem. §86.7]] |
 | Theorem C.15 | [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-5\|Lem. §29.5]], [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-6\|Lem. §29.6]] |
 | Proposition C.18 | [[§62 Sets of Measure Zero#^lem-62-1\|Lem. §62.1]] |
 | Corollary C.25 | [[§62 Sets of Measure Zero#^lem-62-1\|Lem. §62.1]] |

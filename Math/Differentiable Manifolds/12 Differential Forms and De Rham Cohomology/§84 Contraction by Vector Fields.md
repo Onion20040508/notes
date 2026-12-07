@@ -461,3 +461,87 @@ For the Lie algebra of a Lie group, $D \circ D = 0$ by Corollary [[§84 Contract
 > *Source: not from the assignment*
 
 ^ex-84-2
+
+## Assignment 10, Problem 4(a): The Kernel of a One-Form
+
+*From Assignment 10, Problem 4(a) (submitted). A one-form that vanishes nowhere has a hyperplane of tangent vectors as its kernel at each point. The global formula for $d\alpha$ decides when brackets of fields in the kernel stay in the kernel. Part (b) of the problem, on the hypersurfaces tangent to the kernel, needs the Poincaré lemma and is in [[§88 Homotopy Invariance of De Rham Cohomology|§88]].*
+
+> [!definition] Definition §84.4: Kernel of a One-Form
+> Let $\alpha \in \Omega^1(M)$. Its **kernel** at $x \in M$ is $\mathcal{K}_x = \{ v \in T_xM : \alpha_x(v) = 0 \}$, and $\mathcal{K} = \bigcup_{x \in M} \{x\} \times \mathcal{K}_x \subseteq TM$. A vector field $\mathbf{X}$ on $M$ **takes values in $\mathcal{K}$** if $\mathbf{X}_x \in \mathcal{K}_x$ for every $x \in M$; equivalently, if the function $\alpha(\mathbf{X})$ is identically zero.
+>
+> *Source: Assignment 10, Problem 4*
+
+^def-84-4
+
+If $\alpha$ vanishes nowhere, as in the assignment, each $\mathcal{K}_x$ is a hyperplane in $T_xM$, the kernel of the nonzero linear functional $\alpha_x$.
+
+> [!definition] Definition §84.5: Integrable Kernel
+> The kernel $\mathcal{K}$ of a one-form is **integrable** (in the sense of Frobenius) if for every two vector fields $\mathbf{X}$, $\mathbf{Y}$ on $M$ with values in $\mathcal{K}$, their bracket $[\mathbf{X}, \mathbf{Y}]$ also takes values in $\mathcal{K}$.
+>
+> *Source: Assignment 10, Problem 4(a)*
+>
+> *Lee: Ch. 19, Involutivity (involutive distribution)*
+
+^def-84-5
+
+> [!theorem] Lemma §84.13: The Exterior Derivative on Fields in the Kernel
+> Let $\alpha \in \Omega^1(M)$ and let $\mathbf{X}, \mathbf{Y}$ be vector fields with values in its kernel $\mathcal{K}$. Then
+>
+> $$
+> d\alpha(\mathbf{X}, \mathbf{Y}) = -\alpha\big([\mathbf{X}, \mathbf{Y}]\big) .
+> $$
+>
+> *Source: Assignment 10, Problem 4(a) · submitted solution*
+
+^lem-84-13
+
+> [!proof]+ Proof
+> By the global formula (Theorem [[§84 Contraction by Vector Fields#^thm-84-5|§84.5]]), $d\alpha(\mathbf{X}, \mathbf{Y}) = \mathbf{X}\big(\alpha(\mathbf{Y})\big) - \mathbf{Y}\big(\alpha(\mathbf{X})\big) - \alpha([\mathbf{X}, \mathbf{Y}])$. The functions $\alpha(\mathbf{X})$ and $\alpha(\mathbf{Y})$ are identically zero (Definition [[§84 Contraction by Vector Fields#^def-84-4|§84.4]]), and a vector field applied to the zero function gives zero, by linearity. So the first two terms vanish.
+
+^pf-84-13
+
+*Uses:* [[§84 Contraction by Vector Fields#^thm-84-5|§84.5]], [[§84 Contraction by Vector Fields#^def-84-4|Def. §84.4]]
+
+> [!theorem] Proposition §84.14: Integrability and the Exterior Derivative
+> The kernel $\mathcal{K}$ of $\alpha \in \Omega^1(M)$ is integrable if and only if $d\alpha(\mathbf{X}, \mathbf{Y}) = 0$ for any two vector fields $\mathbf{X}, \mathbf{Y}$ with values in $\mathcal{K}$.
+>
+> *Source: Assignment 10, Problem 4(a) · submitted solution*
+>
+> *Lee: Proposition 19.8 (for distributions of any rank)*
+
+^prop-84-14
+
+> [!proof]+ Proof
+> Let $\mathbf{X}, \mathbf{Y}$ have values in $\mathcal{K}$. By Definition [[§84 Contraction by Vector Fields#^def-84-4|§84.4]], applied to the field $[\mathbf{X}, \mathbf{Y}]$, and by Lemma [[§84 Contraction by Vector Fields#^lem-84-13|§84.13]],
+>
+> $$
+> [\mathbf{X}, \mathbf{Y}] \text{ takes values in } \mathcal{K} \iff \alpha([\mathbf{X}, \mathbf{Y}]) = 0 \iff d\alpha(\mathbf{X}, \mathbf{Y}) = 0 .
+> $$
+>
+> So the bracket of every such pair takes values in $\mathcal{K}$ if and only if $d\alpha$ vanishes on every such pair.
+
+^pf-84-14
+
+*Uses:* [[§84 Contraction by Vector Fields#^def-84-4|Def. §84.4]], [[§84 Contraction by Vector Fields#^lem-84-13|§84.13]]
+
+The proof does not use that $\alpha$ vanishes nowhere. The assignment adds, as an optional exercise that was not handed in, that for a nowhere-vanishing $\alpha$ the condition is equivalent to $\alpha \wedge d\alpha = 0$, a pointwise statement. Integrability is the condition of the Frobenius theorem, mentioned after Corollary [[§59 Related Vector Fields#^cor-59-9|§59.9]]; for a closed $\alpha$ it holds trivially, and the hypersurfaces tangent to $\mathcal{K}$ are found in [[§88 Homotopy Invariance of De Rham Cohomology|§88]].
+
+> [!example] Example §84.3: A Kernel That Is Not Integrable
+> On $\mathbb{R}^3$ let $\alpha = dz + \frac{y}{2}\, dx - \frac{x}{2}\, dy$. Its kernel is spanned at every point by the fields $\mathbf{X} = \partial/\partial x - \frac{y}{2}\, \partial/\partial z$ and $\mathbf{Y} = \partial/\partial y + \frac{x}{2}\, \partial/\partial z$ of Example [[§59 Related Vector Fields#^ex-59-2|§59.2]], and
+>
+> $$
+> d\alpha = -\,dx \wedge dy , \qquad d\alpha(\mathbf{X}, \mathbf{Y}) = -1 = -\alpha\big([\mathbf{X}, \mathbf{Y}]\big) .
+> $$
+>
+> So the kernel is not integrable, in agreement with Example [[§59 Related Vector Fields#^ex-59-2|§59.2]]: no surface is tangent to it. Here $\alpha \wedge d\alpha = -\,dx \wedge dy \wedge dz \neq 0$.
+>
+> *Source: not from the assignment*
+
+^ex-84-3
+
+> [!proof]+ Proof
+> $\alpha(\mathbf{X}) = -\frac{y}{2} + \frac{y}{2} = 0$ and $\alpha(\mathbf{Y}) = \frac{x}{2} - \frac{x}{2} = 0$, and $\mathbf{X}_p$, $\mathbf{Y}_p$ are linearly independent, so they span the plane $\mathcal{K}_p$. By Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]], $d\alpha = \frac12\, dy \wedge dx - \frac12\, dx \wedge dy = -\,dx \wedge dy$, so $d\alpha(\mathbf{X}, \mathbf{Y}) = -\big(dx(\mathbf{X})\, dy(\mathbf{Y}) - dx(\mathbf{Y})\, dy(\mathbf{X})\big) = -1$ (Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]). By Example [[§59 Related Vector Fields#^ex-59-2|§59.2]](1), $[\mathbf{X}, \mathbf{Y}] = \partial/\partial z$, and $\alpha(\partial/\partial z) = 1$, as Lemma [[§84 Contraction by Vector Fields#^lem-84-13|§84.13]] predicts. Finally $\alpha \wedge d\alpha = -\,dz \wedge dx \wedge dy = -\,dx \wedge dy \wedge dz$, the other two terms of $\alpha$ containing $dx$ or $dy$ twice.
+
+^pf-ex-84-3
+
+*Uses:* [[§81 The Exterior Derivative#^cor-81-6|§81.6]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§59 Related Vector Fields#^ex-59-2|Ex. §59.2]], [[§84 Contraction by Vector Fields#^lem-84-13|§84.13]]

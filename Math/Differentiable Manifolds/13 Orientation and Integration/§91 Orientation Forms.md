@@ -2,16 +2,16 @@
 type: section
 subject: "[[Differentiable Manifolds]]"
 chapter: 13
-section: 90
+section: 91
 tags: [differentiable-manifolds, math591]
 ---
-← [[§89 Integration of Forms on Oriented Manifolds]] · ↑ [[· 13 Orientation and Integration]] · [[§91 Orientation-Preserving Maps]] →
+← [[§90 Integration of Forms on Oriented Manifolds]] · ↑ [[· 13 Orientation and Integration]] · [[§92 Orientation-Preserving Maps]] →
 
 *Stage: forms — An oriented manifold has a top-degree form that is positive on every positive coordinate frame, and conversely a nowhere-vanishing top-degree form determines a unique orientation: orientable means having such a form. Examples: regular level sets and Lie groups. Pointwise, an orientation is one of the two classes of ordered bases.*
 
 *(Lecture 36.)* Back to orientability. The definition by atlases is unwieldy: it asks for the existence of a complicated atlas. There is an equivalent definition using *orientation forms*. Throughout, $(M, \mathcal{A})$ is an oriented manifold of dimension $m \ge 1$, with positive charts $\varphi_\alpha = (x_\alpha^1, \ldots, x_\alpha^m)$, $\alpha \in \mathcal{A}$. For a chart, $\nu\big(\frac{\partial}{\partial x_\alpha^1}, \ldots, \frac{\partial}{\partial x_\alpha^m}\big)$ is the function on $U_\alpha$ obtained by evaluating $\nu$ on the moving frame of the chart, a multiple contraction (Proposition [[§84 Contraction by Vector Fields#^prop-84-2|§84.2]]).
 
-> [!theorem] Lemma §90.1: Orientation Forms Exist
+> [!theorem] Lemma §91.1: Orientation Forms Exist
 > Let $(M, \mathcal{A})$ be an oriented manifold.
 >
 > 1. There exists $\nu \in \Omega^m(M)$ such that for every $\alpha \in \mathcal{A}$,
@@ -26,7 +26,7 @@ tags: [differentiable-manifolds, math591]
 >
 > *Lee: Proposition 15.5; Proposition 15.6*
 
-^lem-90-1
+^lem-91-1
 
 > [!proof]+ Proof
 > *(Lecture 36; the check of $(\ast\ast)$ was left as an exercise and answered in class; details filled in.)*
@@ -61,18 +61,18 @@ tags: [differentiable-manifolds, math591]
 >
 > a quotient of positive smooth functions; so $f$ is smooth and positive.
 
-^pf-90-1
+^pf-91-1
 
 *Uses:* [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§32 The Cotangent Space#^prop-32-2|§32.2]], [[§75 Multilinear Algebra#^prop-75-6|§75.6]]
 
-> [!definition] Definition §90.1: Orientation Form
-> Any $\nu \in \Omega^m(M)$ with property $(\ast\ast)$ of Lemma [[§90 Orientation Forms#^lem-90-1|§90.1]] is called an **orientation form** for $(M, \mathcal{A})$.
+> [!definition] Definition §91.1: Orientation Form
+> Any $\nu \in \Omega^m(M)$ with property $(\ast\ast)$ of Lemma [[§91 Orientation Forms#^lem-91-1|§91.1]] is called an **orientation form** for $(M, \mathcal{A})$.
 >
 > *Source: Lecture 36*
 >
 > *Lee: Ch. 15, Orientations of Manifolds (orientation form)*
 
-^def-90-1
+^def-91-1
 
 
 > [!remark]- Connections
@@ -81,14 +81,14 @@ tags: [differentiable-manifolds, math591]
 
 An orientation form vanishes nowhere, since at each point it is nonzero on a basis. Conversely, and this is why the formulation is so nice:
 
-> [!theorem] Proposition §90.2: A Nowhere-Vanishing Form Determines an Orientation
+> [!theorem] Proposition §91.2: A Nowhere-Vanishing Form Determines an Orientation
 > Let $\nu \in \Omega^m(M)$ with $\nu_p \neq 0 \in \Lambda^m T_p^{\ast}M$ for every $p \in M$. Then $M$ is orientable, and there is a unique orientation of $M$ for which $\nu$ is an orientation form.
 >
 > *Source: Lecture 36 · filled in*
 >
 > *Lee: Proposition 15.5*
 
-^prop-90-2
+^prop-91-2
 
 > [!proof]+ Proof
 > *(Lecture 36: the positive charts have to be singled out; details filled in.)* Call a smooth chart $\varphi = (x^1, \ldots, x^m)$ *positive* if and only if $\nu\big(\frac{\partial}{\partial x^1}, \ldots, \frac{\partial}{\partial x^m}\big) > 0$ on its domain, and let $\mathcal{A}_\nu$ be the set of positive charts.
@@ -105,52 +105,52 @@ An orientation form vanishes nowhere, since at each point it is nonzero on a bas
 >
 > *Maximal.* If a chart $\varphi$ has o.p. transition maps with all charts of $\mathcal{A}_\nu$, the same identity, with a positive chart $\varphi_\alpha$ at each point, shows that $\varphi$ is positive. So $\mathcal{A}_\nu$ is an orientation, and $\nu$ is an orientation form for it by definition. *Unique.* If $\nu$ is an orientation form for an orientation $\mathcal{A}'$, every chart of $\mathcal{A}'$ is positive, so $\mathcal{A}' \subseteq \mathcal{A}_\nu$, and $\mathcal{A}' = \mathcal{A}_\nu$ by the maximality of $\mathcal{A}'$.
 
-^pf-90-2
+^pf-91-2
 
 *Uses:* [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], [[§79 Pullbacks of Linear Forms#^prop-79-3|§79.3]]
 
-> [!theorem] Corollary §90.3: Orientability and Nowhere-Vanishing Forms
+> [!theorem] Corollary §91.3: Orientability and Nowhere-Vanishing Forms
 > $M$ is orientable if and only if there exists a nowhere-vanishing smooth top-degree form $\nu \in \Omega^m(M)$.
 >
 > *Source: Lecture 36*
 >
 > *Lee: Proposition 15.5*
 
-^cor-90-3
+^cor-91-3
 
 > [!proof]+ Proof
-> If $M$ is orientable, an orientation form (Lemma [[§90 Orientation Forms#^lem-90-1|§90.1]]) vanishes nowhere; the converse is Proposition [[§90 Orientation Forms#^prop-90-2|§90.2]].
+> If $M$ is orientable, an orientation form (Lemma [[§91 Orientation Forms#^lem-91-1|§91.1]]) vanishes nowhere; the converse is Proposition [[§91 Orientation Forms#^prop-91-2|§91.2]].
 
-^pf-90-3
+^pf-91-3
 
-*Uses:* [[§90 Orientation Forms#^lem-90-1|§90.1]], [[§90 Orientation Forms#^prop-90-2|§90.2]]
+*Uses:* [[§91 Orientation Forms#^lem-91-1|§91.1]], [[§91 Orientation Forms#^prop-91-2|§91.2]]
 
 So the complicated existence of an atlas reduces to the existence of a single form, and this gives a better sense of how to show that something is orientable.
 
-> [!theorem] Proposition §90.4: A Connected Orientable Manifold Has Two Orientations
+> [!theorem] Proposition §91.4: A Connected Orientable Manifold Has Two Orientations
 > Let $M$ be orientable, of dimension $m \ge 1$.
 >
-> 1. If $M$ is connected and $\nu$ is an orientation form for an orientation $\mathcal{A}$, then $M$ has exactly two orientations: $\mathcal{A} = \mathcal{A}_\nu$ and $\mathcal{A}_{-\nu}$, in the notation of the proof of Proposition [[§90 Orientation Forms#^prop-90-2|§90.2]].
+> 1. If $M$ is connected and $\nu$ is an orientation form for an orientation $\mathcal{A}$, then $M$ has exactly two orientations: $\mathcal{A} = \mathcal{A}_\nu$ and $\mathcal{A}_{-\nu}$, in the notation of the proof of Proposition [[§91 Orientation Forms#^prop-91-2|§91.2]].
 > 2. If $M$ has $n$ connected components, it has exactly $2^n$ orientations.
 >
 > *Source: Lecture 36 · proof filled in*
 >
 > *Lee: Proposition 15.9*
 
-^prop-90-4
+^prop-91-4
 
 > [!proof]+ Proof
-> *(Announced in Lecture 36 for later; filled in from the orientation forms.)* *(1)* $-\nu$ vanishes nowhere, so $\mathcal{A}_{-\nu}$ is an orientation, and $\mathcal{A}_\nu = \mathcal{A}$ by the uniqueness in Proposition [[§90 Orientation Forms#^prop-90-2|§90.2]]. They are different: a chart cannot be positive for both $\nu$ and $-\nu$. Let $\mathcal{A}'$ be any orientation, with an orientation form $\nu'$. As in Lemma [[§90 Orientation Forms#^lem-90-1|§90.1]](2), $\nu' = f\nu$ with $f$ smooth and nowhere zero ($f = \nu'(\partial_{x^1}, \ldots)/\nu(\partial_{x^1}, \ldots)$ in any chart). Since $M$ is connected and $f$ is continuous, $f > 0$ everywhere or $f < 0$ everywhere. If $f > 0$, every chart positive for $\nu'$ is positive for $\nu$, so $\mathcal{A}' \subseteq \mathcal{A}_\nu$, and $\mathcal{A}' = \mathcal{A}_\nu$ by maximality; if $f < 0$, likewise $\mathcal{A}' = \mathcal{A}_{-\nu}$.
+> *(Announced in Lecture 36 for later; filled in from the orientation forms.)* *(1)* $-\nu$ vanishes nowhere, so $\mathcal{A}_{-\nu}$ is an orientation, and $\mathcal{A}_\nu = \mathcal{A}$ by the uniqueness in Proposition [[§91 Orientation Forms#^prop-91-2|§91.2]]. They are different: a chart cannot be positive for both $\nu$ and $-\nu$. Let $\mathcal{A}'$ be any orientation, with an orientation form $\nu'$. As in Lemma [[§91 Orientation Forms#^lem-91-1|§91.1]](2), $\nu' = f\nu$ with $f$ smooth and nowhere zero ($f = \nu'(\partial_{x^1}, \ldots)/\nu(\partial_{x^1}, \ldots)$ in any chart). Since $M$ is connected and $f$ is continuous, $f > 0$ everywhere or $f < 0$ everywhere. If $f > 0$, every chart positive for $\nu'$ is positive for $\nu$, so $\mathcal{A}' \subseteq \mathcal{A}_\nu$, and $\mathcal{A}' = \mathcal{A}_\nu$ by maximality; if $f < 0$, likewise $\mathcal{A}' = \mathcal{A}_{-\nu}$.
 >
-> *(2)* Let $M_1, \ldots, M_n$ be the components; they are open (Corollary [[§2 Topological Manifolds#^cor-2-9|§2.9]]), and each is orientable: restrict a nowhere-vanishing top-degree form of $M$ (Corollary [[§90 Orientation Forms#^cor-90-3|§90.3]]). By Proposition [[§90 Orientation Forms#^prop-90-2|§90.2]], the orientations of $M$ correspond to the nowhere-vanishing forms $\nu' \in \Omega^m(M)$ up to multiplication by positive functions, and as in (1), $\nu' = f\nu$ for a fixed orientation form $\nu$ and a smooth nowhere-zero $f$, which has a constant sign on each $M_i$. Two such forms give the same orientation exactly when their $f$'s have the same sign on every component, and every choice of signs occurs (take $f = \pm 1$ on each $M_i$, a smooth function because the $M_i$ are open). So there are $2^n$ orientations.
+> *(2)* Let $M_1, \ldots, M_n$ be the components; they are open (Corollary [[§2 Topological Manifolds#^cor-2-9|§2.9]]), and each is orientable: restrict a nowhere-vanishing top-degree form of $M$ (Corollary [[§91 Orientation Forms#^cor-91-3|§91.3]]). By Proposition [[§91 Orientation Forms#^prop-91-2|§91.2]], the orientations of $M$ correspond to the nowhere-vanishing forms $\nu' \in \Omega^m(M)$ up to multiplication by positive functions, and as in (1), $\nu' = f\nu$ for a fixed orientation form $\nu$ and a smooth nowhere-zero $f$, which has a constant sign on each $M_i$. Two such forms give the same orientation exactly when their $f$'s have the same sign on every component, and every choice of signs occurs (take $f = \pm 1$ on each $M_i$, a smooth function because the $M_i$ are open). So there are $2^n$ orientations.
 
-^pf-90-4
+^pf-91-4
 
-*Uses:* [[§90 Orientation Forms#^prop-90-2|§90.2]], [[§90 Orientation Forms#^lem-90-1|§90.1]], [[§2 Topological Manifolds#^cor-2-9|§2.9]], [[§90 Orientation Forms#^cor-90-3|§90.3]]
+*Uses:* [[§91 Orientation Forms#^prop-91-2|§91.2]], [[§91 Orientation Forms#^lem-91-1|§91.1]], [[§2 Topological Manifolds#^cor-2-9|§2.9]], [[§91 Orientation Forms#^cor-91-3|§91.3]]
 
 *Examples of orientable manifolds.* The first one: the regular level sets of the beginning of the semester (Theorem [[§7 The Regular Value Theorem#^thm-7-6|§7.6]]). The domain of $F$ could also be just an open set.
 
-> [!example] Example §90.1: Regular Level Sets Are Orientable
+> [!example] Example §91.1: Regular Level Sets Are Orientable
 > Let $F = (F^1, \ldots, F^k) : \mathbb{R}^{m+k} \to \mathbb{R}^k$ be smooth and $c \in \mathbb{R}^k$ a regular value, so that $M = F^{-1}(c)$ is an $m$-dimensional manifold, with $T_pM = \ker F'(p) \subseteq \mathbb{R}^{m+k}$ (Theorem [[§25 The Geometric Tangent Space#^thm-25-3|§25.3]]). For $p \in M$ and $v^1, \ldots, v^m \in T_pM$, thought of as vectors in the ambient space, define
 >
 > $$
@@ -163,7 +163,7 @@ So the complicated existence of an atlas reduces to the existence of a single fo
 >
 > *Lee: Proposition 15.23 ($k = 1$); Proposition 15.21 (a hypersurface with a transverse field)*
 
-^ex-90-1
+^ex-91-1
 
 > [!proof]+ Justification
 > *(Lecture 36: the gradients are linearly independent because $c$ is a regular value, so $\nu$ vanishes nowhere; details filled in.)* $\nu_p$ is multilinear and alternating in $(v^1, \ldots, v^m)$, because the determinant is linear in each column and changes sign when two columns are exchanged. *Nowhere vanishing.* The gradients $\nabla F^i(p)$ are the rows of $F'(p)$, which has rank $k$, so they are linearly independent; and $T_pM = \ker F'(p)$ consists of the vectors orthogonal to all of them. Let $v^1, \ldots, v^m$ be a basis of $T_pM$. If $\sum_i a_i \nabla F^i(p) + \sum_j b_j v^j = 0$, the first sum is orthogonal to $T_pM$ and equals minus the second, which lies in $T_pM$; so both vanish, and all $a_i$ and $b_j$ are zero. The $m + k$ columns are linearly independent and $\nu_p \neq 0$. *Smooth.* On $\mathbb{R}^{m+k}$ the same formula, with $v^j \in \mathbb{R}^{m+k}$, defines an $m$-form $\tilde\nu$. It is a repeated contraction of the volume form (Definition [[§85 Lie Derivatives of Forms#^def-85-4|§85.4]]) by the smooth vector fields $\nabla F^1, \ldots, \nabla F^k$:
@@ -174,61 +174,61 @@ So the complicated existence of an atlas reduces to the existence of a single fo
 >
 > since each contraction inserts its field in the first free slot (Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]]), and the volume form on $m + k$ vectors is the determinant of the matrix with these columns (Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]). So $\tilde\nu$ is smooth (Lemma [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]]), and $\nu = \iota^{\ast}\tilde\nu$ for the inclusion $\iota : M \hookrightarrow \mathbb{R}^{m+k}$ is smooth (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](5)).
 
-^pf-ex-90-1
+^pf-ex-91-1
 
 *Uses:* [[§85 Lie Derivatives of Forms#^def-85-4|Def. §85.4]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]]
 
 ![[m591-84-3.svg]]
 
-*(Figure after the board; $k = 1$, $m = 2$.)* Example [[§90 Orientation Forms#^ex-90-1|§90.1]]: the gradient is normal to the level set, and $\nu_p(v^1, v^2) = \det\big(\nabla F(p), v^1, v^2\big)$ is the signed volume of the parallelepiped spanned by the normal and the two tangent vectors; it is nonzero exactly when $v^1, v^2$ is a basis of $T_pM$.
+*(Figure after the board; $k = 1$, $m = 2$.)* Example [[§91 Orientation Forms#^ex-91-1|§91.1]]: the gradient is normal to the level set, and $\nu_p(v^1, v^2) = \det\big(\nabla F(p), v^1, v^2\big)$ is the signed volume of the parallelepiped spanned by the normal and the two tangent vectors; it is nonzero exactly when $v^1, v^2$ is a basis of $T_pM$.
 
 For $k = 1$ this is the construction of the area form of Assignment 9 (Definition [[§80 Differential Forms on Manifolds#^def-80-10|§80.10]]), where instead of the gradient of a single function there was a unit normal: for a surface $M = F^{-1}(c) \subseteq \mathbb{R}^3$ with $\mathbf{n} = \nabla F/|\nabla F|$, moving the first column to the last place is an even permutation of three columns, so $\nu_p(v, w) = \det(\nabla F(p), v, w) = |\nabla F(p)|\, \det(v, w, \mathbf{n}_p)$, and $\nu = |\nabla F|\, \alpha$. For instance, the spheres $S^m = F^{-1}(1)$, $F(x) = |x|^2$, are orientable.
 
 > [!remark] Remark: The Klein Bottle
-> The Klein bottle is not orientable; this has not been proved in the course. It can be embedded in $\mathbb{R}^4$. By Example [[§90 Orientation Forms#^ex-90-1|§90.1]], an embedded Klein bottle therefore cannot be written as $F^{-1}(c)$ for a regular value $c$ of a smooth $F : \mathbb{R}^4 \to \mathbb{R}^2$. Results of this kind are a first use of orientability.
+> The Klein bottle is not orientable; this has not been proved in the course. It can be embedded in $\mathbb{R}^4$. By Example [[§91 Orientation Forms#^ex-91-1|§91.1]], an embedded Klein bottle therefore cannot be written as $F^{-1}(c)$ for a regular value $c$ of a smooth $F : \mathbb{R}^4 \to \mathbb{R}^2$. Results of this kind are a first use of orientability.
 >
 > *Source: Lecture 36 · stated, not proved*
 
-^rem-90-1
+^rem-91-1
 
 
 ![[m591-84-a1.gif|600]]
 
-*(Not from lecture; animation added, vault only.)* A frame $(v^1, v^2)$, with $v^1$ along the core circle (blue) and $v^2$ across the band (red), carried once around. On the cylinder it returns to the frame it started as (grey: the starting $v^2$). On the Möbius band $v^2$ returns reversed, so the frame has passed to the other class of ordered bases ([[§90 Orientation Forms#^def-90-2|Def. §90.2]]): no choice of positive bases can be made consistently around the band. The Möbius band, like the Klein bottle, which contains one, is not orientable; the notes state this without proof.
+*(Not from lecture; animation added, vault only.)* A frame $(v^1, v^2)$, with $v^1$ along the core circle (blue) and $v^2$ across the band (red), carried once around. On the cylinder it returns to the frame it started as (grey: the starting $v^2$). On the Möbius band $v^2$ returns reversed, so the frame has passed to the other class of ordered bases ([[§91 Orientation Forms#^def-91-2|Def. §91.2]]): no choice of positive bases can be made consistently around the band. The Möbius band, like the Klein bottle, which contains one, is not orientable; the notes state this without proof.
 
-> [!example] Example §90.2: Lie Groups Are Orientable
+> [!example] Example §91.2: Lie Groups Are Orientable
 > Let $G$ be a Lie group of dimension $m$ with Lie algebra $\mathfrak{g} = T_eG$. Take a nonzero $\nu_e \in \Lambda^m\mathfrak{g}^{\ast}$ and extend $\nu_e$ to a left-invariant form $\nu$ (Proposition [[§84 Contraction by Vector Fields#^prop-84-9|§84.9]], from the homework). It never vanishes, so $G$ is orientable.
 >
 > *Source: Lecture 36*
 >
 > *Lee: Proposition 15.19*
 
-^ex-90-2
+^ex-91-2
 
 
 > [!remark]- Connections
 > - Left-invariant forms and the isomorphism with $\Lambda^k\mathfrak{g}^{\ast}$, Assignment 9: [[§84 Contraction by Vector Fields#^prop-84-9|Prop. §84.9]], [[§84 Contraction by Vector Fields#^lem-84-7|Lem. §84.7]].
 
 > [!proof]+ Justification
-> *(Filled in.)* By Proposition [[§84 Contraction by Vector Fields#^prop-84-9|§84.9]], $\nu = \omega^{\nu_e}$ is smooth, with $\nu_g = \big(d(L_{g^{-1}})_g\big)^{\ast}\nu_e$. Since $d(L_{g^{-1}})_g$ is an isomorphism (Lemma [[§84 Contraction by Vector Fields#^lem-84-7|§84.7]](2)), it carries a basis of $T_gG$ to a basis of $\mathfrak{g}$, on which $\nu_e \neq 0$ is nonzero; so $\nu_g \neq 0$. Apply Corollary [[§90 Orientation Forms#^cor-90-3|§90.3]].
+> *(Filled in.)* By Proposition [[§84 Contraction by Vector Fields#^prop-84-9|§84.9]], $\nu = \omega^{\nu_e}$ is smooth, with $\nu_g = \big(d(L_{g^{-1}})_g\big)^{\ast}\nu_e$. Since $d(L_{g^{-1}})_g$ is an isomorphism (Lemma [[§84 Contraction by Vector Fields#^lem-84-7|§84.7]](2)), it carries a basis of $T_gG$ to a basis of $\mathfrak{g}$, on which $\nu_e \neq 0$ is nonzero; so $\nu_g \neq 0$. Apply Corollary [[§91 Orientation Forms#^cor-91-3|§91.3]].
 
-^pf-ex-90-2
+^pf-ex-91-2
 
-*Uses:* [[§84 Contraction by Vector Fields#^prop-84-9|§84.9]], [[§84 Contraction by Vector Fields#^lem-84-7|§84.7]], [[§90 Orientation Forms#^cor-90-3|§90.3]]
+*Uses:* [[§84 Contraction by Vector Fields#^prop-84-9|§84.9]], [[§84 Contraction by Vector Fields#^lem-84-7|§84.7]], [[§91 Orientation Forms#^cor-91-3|§91.3]]
 
 **Transcription note (Lecture 36).** The handwritten notes write $\nu_e \in \Lambda^m \mathfrak{g}$; a top-degree form at $e$ is an element of $\Lambda^m\mathfrak{g}^{\ast} = \Lambda^m T_e^{\ast}G$.
 
-> [!theorem] Proposition §90.5: Tangent and Cotangent Bundles Are Orientable
+> [!theorem] Proposition §91.5: Tangent and Cotangent Bundles Are Orientable
 > For any manifold $M$, orientable or not, the manifolds $TM$ and $T^{\ast}M$ are orientable.
 >
 > *Source: Lecture 36 · stated, not proved*
 
-^prop-90-5
+^prop-91-5
 
 > [!proof]+ Proof (to be filled after the homework)
 > Lecture 36 announced this as a homework problem coming soon; the proof is written here after that homework is handed in.
 
-^pf-90-5
+^pf-91-5
 
 *More thoughts on orientability.* Orientability is a little subtle. For a surface, one can think of an orientation as a sense of rotation, chosen consistently from point to point: the kind of thing one does with Stokes' theorem, going around a curve one way. To make this precise, think in terms of bases of tangent spaces. Let $V$ be an abstract $m$-dimensional vector space, $m \ge 1$, and let
 
@@ -238,16 +238,16 @@ $$
 
 An element of $\mathcal{B}$ is an $m$-tuple of linearly independent vectors; the order matters. $\mathcal{B}$ is open in $V^m$.
 
-> [!definition] Definition §90.2: Consistently Oriented Bases
+> [!definition] Definition §91.2: Consistently Oriented Bases
 > Two ordered bases $(b_1, \ldots, b_m)$ and $(f_1, \ldots, f_m)$ of $V$ are **equivalent**, or *consistently oriented*, written $(b_1, \ldots, b_m) \sim (f_1, \ldots, f_m)$, if the change of basis matrix has positive determinant: writing $b_i = \sum_j a_i^{\,j} f_j$ with $a_i^{\,j} \in \mathbb{R}$, $\det\big(a_i^{\,j}\big) > 0$.
 >
 > *Source: Lecture 36*
 >
 > *Lee: Ch. 15, Orientations of Vector Spaces*
 
-^def-90-2
+^def-91-2
 
-> [!theorem] Proposition §90.6: Two Classes of Bases
+> [!theorem] Proposition §91.6: Two Classes of Bases
 > Let $V$ be a real vector space of dimension $m \ge 1$ and $\mathcal{B}$ the set of its ordered bases.
 >
 > 1. $\sim$ is an equivalence relation on $\mathcal{B}$ with exactly two equivalence classes.
@@ -258,41 +258,41 @@ An element of $\mathcal{B}$ is an $m$-tuple of linearly independent vectors; the
 >
 > *Lee: Proposition 15.3*
 
-^prop-90-6
+^prop-91-6
 
 > [!proof]+ Proof
 > *(Lecture 36 stated these; the proofs are filled in.)* Write $[a]_{b, f}$ for the matrix $(a_i^{\,j})$ with $b_i = \sum_j a_i^{\,j} f_j$; it is invertible, since both are bases. *(1)* $[a]_{b, b} = I$, $[a]_{f, b} = [a]_{b, f}^{-1}$ and $[a]_{b, g} = [a]_{b, f}\,[a]_{f, g}$, so the determinants are multiplicative, and $\sim$ is reflexive, symmetric and transitive. Fix a basis $f$. Every basis $b$ has $\det [a]_{b, f} > 0$ or $< 0$, and $b \sim b'$ exactly when the two signs agree; both signs occur (exchange $f_1$ and $f_2$, or negate $f_1$ if $m = 1$), so there are exactly two classes. *(2)* $\nu(b_1, \ldots, b_m) = \det\big(a_i^{\,j}\big)\, \nu(f_1, \ldots, f_m)$ by Proposition [[§79 Pullbacks of Linear Forms#^prop-79-3|§79.3]], and $\nu(f_1, \ldots, f_m) \neq 0$ because $\nu \neq 0$; so the sign of $\nu$ on a basis is constant on each class and opposite on the two. *(3)* The function $b \mapsto \det [a]_{b, f}$ is continuous on $\mathcal{B}$ (a polynomial in the coordinates of the $b_i$ in the basis $f$) and nowhere zero. The two classes are the preimages of $(0, \infty)$ and $(-\infty, 0)$, so both are open, and each is the complement of the other, hence closed.
 
-^pf-90-6
+^pf-91-6
 
 *Uses:* [[§79 Pullbacks of Linear Forms#^prop-79-3|§79.3]]
 
-> [!theorem] Theorem §90.7: The Two Classes Are the Connected Components
-> $\mathcal{B}$ has exactly two connected components, the two classes of Proposition [[§90 Orientation Forms#^prop-90-6|§90.6]]. Nothing distinguishes one from the other.
+> [!theorem] Theorem §91.7: The Two Classes Are the Connected Components
+> $\mathcal{B}$ has exactly two connected components, the two classes of Proposition [[§91 Orientation Forms#^prop-91-6|§91.6]]. Nothing distinguishes one from the other.
 >
 > *Source: Lecture 36 · stated, not proved*
 
-^thm-90-7
+^thm-91-7
 
 
 > [!remark]- Connections
 > - The two components of $\mathrm{GL}(n, \mathbb{R})$: [[§16 The Classical Groups#^thm-16-2|Thm. §16.2]].
 
 > [!proof]+ Proof
-> *(Lecture 36 stated this as a claim; the reduction to the general linear group is filled in.)* By Proposition [[§90 Orientation Forms#^prop-90-6|§90.6]](3) there are at least two components, each contained in a class. It remains to see that each class is connected. Fix a basis $f$. The map $b \mapsto [a]_{b, f}$ is the restriction to $\mathcal{B}$ of a linear isomorphism $V^m \to \operatorname{Mat}(m, \mathbb{R})$ (the coordinates of the $b_i$ in the basis $f$), and it maps $\mathcal{B}$ onto the invertible matrices, since $(b_1, \ldots, b_m)$ is a basis exactly when its coordinate matrix is invertible. So it is a homeomorphism $\mathcal{B} \to \mathrm{GL}(m, \mathbb{R})$, and it carries the two classes onto $\det^{-1}(0, \infty)$ and $\det^{-1}(-\infty, 0)$. These are connected by Theorem [[§16 The Classical Groups#^thm-16-2|§16.2]], whose proof is not in these notes.
+> *(Lecture 36 stated this as a claim; the reduction to the general linear group is filled in.)* By Proposition [[§91 Orientation Forms#^prop-91-6|§91.6]](3) there are at least two components, each contained in a class. It remains to see that each class is connected. Fix a basis $f$. The map $b \mapsto [a]_{b, f}$ is the restriction to $\mathcal{B}$ of a linear isomorphism $V^m \to \operatorname{Mat}(m, \mathbb{R})$ (the coordinates of the $b_i$ in the basis $f$), and it maps $\mathcal{B}$ onto the invertible matrices, since $(b_1, \ldots, b_m)$ is a basis exactly when its coordinate matrix is invertible. So it is a homeomorphism $\mathcal{B} \to \mathrm{GL}(m, \mathbb{R})$, and it carries the two classes onto $\det^{-1}(0, \infty)$ and $\det^{-1}(-\infty, 0)$. These are connected by Theorem [[§16 The Classical Groups#^thm-16-2|§16.2]], whose proof is not in these notes.
 
-^pf-90-7
+^pf-91-7
 
-*Uses:* [[§90 Orientation Forms#^prop-90-6|§90.6]], [[§16 The Classical Groups#^thm-16-2|§16.2]]
+*Uses:* [[§91 Orientation Forms#^prop-91-6|§91.6]], [[§16 The Classical Groups#^thm-16-2|§16.2]]
 
-> [!definition] Definition §90.3: Orientation of a Vector Space
-> An **orientation** of $V$ is a choice of one of the two equivalence classes of ordered bases (Definition [[§90 Orientation Forms#^def-90-2|§90.2]], Proposition [[§90 Orientation Forms#^prop-90-6|§90.6]]).
+> [!definition] Definition §91.3: Orientation of a Vector Space
+> An **orientation** of $V$ is a choice of one of the two equivalence classes of ordered bases (Definition [[§91 Orientation Forms#^def-91-2|§91.2]], Proposition [[§91 Orientation Forms#^prop-91-6|§91.6]]).
 >
 > *Source: Lecture 36*
 >
 > *Lee: Ch. 15, Orientations of Vector Spaces; Proposition 15.3*
 
-^def-90-3
+^def-91-3
 
 So at every point $p$ of a manifold there are two choices of orientation of $T_pM$, and an orientation form tells you, at every point, which bases are positive: a nowhere-vanishing $m$-form picks one of the two classes of $T_pM$ at each $p$, continuously in $p$.
 

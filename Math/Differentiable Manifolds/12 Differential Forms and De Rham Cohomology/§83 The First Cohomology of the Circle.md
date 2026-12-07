@@ -236,11 +236,11 @@ So the line integral identifies $H^1(S^1)$ with $\mathbb{R}$: $\mathcal{S}(\alph
 ^thm-83-5
 
 > [!proof]+ Proof
-> *(The proof came in Lectures 37 and 38.)* It needs orientations and the integral of an $m$-form over a compact oriented manifold ([[§89 Integration of Forms on Oriented Manifolds|§89]]). The map $[\omega] \mapsto \int_M \omega$ is well defined and linear (Corollary [[§92 Integration on Top-Degree Cohomology#^cor-92-4|§92.4]]), onto (Proposition [[§92 Integration on Top-Degree Cohomology#^prop-92-5|§92.5]]), and injective (Corollary [[§93 Injectivity of the Integral on Top-Degree Cohomology#^cor-93-9|§93.9]]).
+> *(The proof came in Lectures 37 and 38.)* It needs orientations and the integral of an $m$-form over a compact oriented manifold ([[§90 Integration of Forms on Oriented Manifolds|§90]]). The map $[\omega] \mapsto \int_M \omega$ is well defined and linear (Corollary [[§93 Integration on Top-Degree Cohomology#^cor-93-4|§93.4]]), onto (Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]]), and injective (Corollary [[§94 Injectivity of the Integral on Top-Degree Cohomology#^cor-94-9|§94.9]]).
 
 ^pf-83-5
 
-*Uses:* [[§92 Integration on Top-Degree Cohomology#^cor-92-4|§92.4]], [[§92 Integration on Top-Degree Cohomology#^prop-92-5|§92.5]], [[§93 Injectivity of the Integral on Top-Degree Cohomology#^cor-93-9|§93.9]]
+*Uses:* [[§93 Integration on Top-Degree Cohomology#^cor-93-4|§93.4]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^cor-94-9|§94.9]]
 
 > [!remark]- Connections
 > - That exact forms integrate to zero is Stokes' theorem on a manifold without boundary; the Calculus III case: [[§73 Stokes' Theorem in Calculus III|§73]].

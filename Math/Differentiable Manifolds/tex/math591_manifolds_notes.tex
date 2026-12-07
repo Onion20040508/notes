@@ -4,8 +4,10 @@
 \usepackage{amsmath, amssymb, amsthm}
 \usepackage{mathtools}
 \usepackage{enumitem}
-\usepackage{hyperref}
 \usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue!45!black, urlcolor=blue!45!black, citecolor=blue!45!black}
+\usepackage{bookmark}
 \usepackage{tikz-cd}
 \usetikzlibrary{calc,arrows.meta}
 \usepackage{tcolorbox}
@@ -6723,6 +6725,8 @@ Give $\mathbb{RP}^1$ the smooth structure of its standard atlas $\{(U_0, \varphi
 
 \emph{Every point is covered.} Every point of $\mathbb{RP}^1$ lies in $U_0$ or in $U_1$, with $F(U_0) = S^1 \setminus \{N\}$ and $F(U_1) = S^1 \setminus \{S\}$ (the latter because $\varphi_1 : U_1 \to \mathbb{R}$ and $\sigma_S^{-1} : \mathbb{R} \to S^1 \setminus \{S\}$ are bijections); so the charts $(U_0, \varphi_0)$, $(S^1 \setminus \{N\}, \sigma_N)$ and $(U_1, \varphi_1)$, $(S^1 \setminus \{S\}, \sigma_S)$ show that the continuous map $F$ is smooth (Definition~\ref{def:smooth-map}). Every point of $S^1$ lies in $S^1 \setminus \{N\}$ or in $S^1 \setminus \{S\}$, with $F^{-1}(S^1 \setminus \{N\}) = U_0$ and $F^{-1}(S^1 \setminus \{S\}) = U_1$ since $F$ is a bijection; so the same charts, taken in the other order, show that the continuous map $F^{-1}$ is smooth. Hence $F$ is a smooth bijection with smooth inverse, a diffeomorphism (Definition~\ref{def:diffeomorphism}).
 \end{proof}
+
+\part{Tangent Spaces, Maps and Bundles}
 
 \chapter{Tangent and Cotangent Spaces}
 
@@ -16346,6 +16350,8 @@ The main examples of Proposition~\ref{prop:sections-embeddings}: the zero sectio
 % ============================================================================
 % CHAPTER: ONE-FORMS AND MORSE FUNCTIONS
 % ============================================================================
+\part{Vector Fields and Flows}
+
 \chapter{One-Forms and Morse Functions}
 
 % ============================================================================
@@ -19837,7 +19843,7 @@ Let $S \subseteq M$ be a regular submanifold of dimension $k$, with inclusion $\
 \textit{(Assignment~8, Problem~5: the argument of the submitted solution, for $k$ fields.)} Since $\iota_{*p}$ is injective (Proposition~\ref{prop:submanifold-tangent}), $\iota_{*p}(T_pS)$ has dimension $k$. The $k$ vectors $(\mathbf{X}_i)_p$ lie in it, because the fields are tangent to $S$ (Definition~\ref{def:field-tangent}), and are linearly independent; so they form a basis of it. By Proposition~\ref{prop:bracket-tangent}, each $[\mathbf{X}_i, \mathbf{X}_j]$ is tangent to $S$, so $[\mathbf{X}_i, \mathbf{X}_j]_p \in \iota_{*p}(T_pS)$, the span of that basis.
 \end{proof}
 
-Read in the other direction: if at some point the fields are independent and one of their brackets leaves their span, then no $k$-dimensional regular submanifold through that point is tangent to all of them. For $k = 1$ the condition is empty, since $[\mathbf{X}, \mathbf{X}] = 0$, in agreement with the existence of integral curves (Theorem~\ref{thm:ode-local-manifold}). For commuting fields it holds trivially; their flows commute (Theorem~\ref{thm:commuting-flows}, later). That the condition, imposed at every point, is also sufficient for integral submanifolds to exist is the Frobenius theorem (Lee, Chapter~19), which is not part of these notes.
+Read in the other direction: if at some point the fields are independent and one of their brackets leaves their span, then no $k$-dimensional regular submanifold through that point is tangent to all of them. For $k = 1$ the condition is empty, since $[\mathbf{X}, \mathbf{X}] = 0$, in agreement with the existence of integral curves (Theorem~\ref{thm:ode-local-manifold}). For commuting fields it holds trivially; their flows commute (Theorem~\ref{thm:commuting-flows}, later). That the condition, imposed at every point, is also sufficient for integral submanifolds to exist is the Frobenius theorem (Lee, Chapter~19), which is not part of these notes. A special case, the kernel of a one-form, is Assignment~10, Problem~4 (\ref{sub:hw10-p4a}, \ref{sub:hw10-p4b}).
 
 \begin{exbox}[Two Fields in $\mathbb{R}^3$ with No Integral Surface]\exlabel{ex:no-integral-surface}
 On $\mathbb{R}^3$, with coordinates $(x, y, z)$, let
@@ -34646,6 +34652,8 @@ The $i$-th entry of the row $V(p)A$ is $\sum_j V^j(p)\, a_{ji}$.
 % ============================================================================
 % CHAPTER: DIFFERENTIAL FORMS (Lecture 28, Mon Nov 9, 2026)
 % ============================================================================
+\part{Differential Forms and Integration}
+
 \chapter{Multilinear Algebra and the Wedge Product}
 
 \textit{Lecture 28. This chapter and the two that follow, planned to run until Thanksgiving, are differential forms and Stokes' theorem. They will need manifolds with boundary, orientations, integrals of forms, and the general Stokes theorem. This chapter opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}. The rest of the chapter is the algebra of forms on one vector space: shuffles (\ref{sec:shuffles}), the wedge product and its properties (\ref{sec:wedge-product}, \ref{sec:wedge-properties}), and pullbacks by linear maps (\ref{sec:linear-pullback}).}
@@ -36692,7 +36700,7 @@ For $k = 0$ or $l = 0$ this is the linearity of $F^*$, since the wedge product w
 
 \chapter{Differential Forms and De Rham Cohomology}
 
-\textit{Lectures 31--35. The linear algebra of the previous chapter is now put on the tangent spaces of a manifold: differential forms and their pullbacks (\ref{sec:forms-manifolds}), the exterior derivative (\ref{sec:exterior-derivative}), and the de Rham cohomology it defines (\ref{sec:de-rham}, \ref{sec:h1-circle}). Contraction by a vector field (\ref{sec:contraction}) and the Lie derivative of forms (\ref{sec:lie-derivative-forms}) combine in Cartan's formula (\ref{sec:cartan}), which gives the homotopy invariance of de Rham cohomology (\ref{sec:homotopy-invariance}).}
+\textit{Lectures 31--35. The linear algebra of the previous chapter is now put on the tangent spaces of a manifold: differential forms and their pullbacks (\ref{sec:forms-manifolds}), the exterior derivative (\ref{sec:exterior-derivative}), and the de Rham cohomology it defines (\ref{sec:de-rham}, \ref{sec:h1-circle}). Contraction by a vector field (\ref{sec:contraction}) and the Lie derivative of forms (\ref{sec:lie-derivative-forms}) combine in Cartan's formula (\ref{sec:cartan}), which is applied to symplectic and Hamiltonian vector fields (\ref{sec:symplectic-fields}, from Assignment~10) and gives the homotopy invariance of de Rham cohomology (\ref{sec:homotopy-invariance}).}
 
 \section{Differential Forms on Manifolds}\label{sec:forms-manifolds}
 
@@ -38419,6 +38427,64 @@ For the Lie algebra of a Lie group, $D \circ D = 0$ by Corollary~\ref{cor:cheval
 \srcline{not from the assignment}
 \end{exbox}
 
+\subsection{Assignment 10, Problem 4(a): The Kernel of a One-Form}\label{sub:hw10-p4a}
+
+\textit{From Assignment~10, Problem~4(a) (submitted). A one-form that vanishes nowhere has a hyperplane of tangent vectors as its kernel at each point. The global formula for $d\alpha$ decides when brackets of fields in the kernel stay in the kernel. Part (b) of the problem, on the hypersurfaces tangent to the kernel, needs the Poincaré lemma and is in \ref{sub:hw10-p4b}.}
+
+\begin{defbox}[Kernel of a One-Form]\deflabel{def:one-form-kernel}
+Let $\alpha \in \Omega^1(M)$. Its \textbf{kernel} at $x \in M$ is $\mathcal{K}_x = \{ v \in T_xM : \alpha_x(v) = 0 \}$, and $\mathcal{K} = \bigcup_{x \in M} \{x\} \times \mathcal{K}_x \subseteq TM$. A vector field $\mathbf{X}$ on $M$ \textbf{takes values in $\mathcal{K}$} if $\mathbf{X}_x \in \mathcal{K}_x$ for every $x \in M$; equivalently, if the function $\alpha(\mathbf{X})$ is identically zero.
+\srcline{Assignment~10, Problem~4}
+\end{defbox}
+
+If $\alpha$ vanishes nowhere, as in the assignment, each $\mathcal{K}_x$ is a hyperplane in $T_xM$, the kernel of the nonzero linear functional $\alpha_x$.
+
+\begin{defbox}[Integrable Kernel]\deflabel{def:kernel-integrable}
+The kernel $\mathcal{K}$ of a one-form is \textbf{integrable} (in the sense of Frobenius) if for every two vector fields $\mathbf{X}$, $\mathbf{Y}$ on $M$ with values in $\mathcal{K}$, their bracket $[\mathbf{X}, \mathbf{Y}]$ also takes values in $\mathcal{K}$.
+\srcline{Assignment~10, Problem~4(a)}
+\leeref{Ch.~19, \emph{Involutivity} (involutive distribution)}
+\end{defbox}
+
+\begin{lembox}[The Exterior Derivative on Fields in the Kernel]\thmlabel{lem:dalpha-on-kernel}
+Let $\alpha \in \Omega^1(M)$ and let $\mathbf{X}, \mathbf{Y}$ be vector fields with values in its kernel $\mathcal{K}$. Then
+\[
+d\alpha(\mathbf{X}, \mathbf{Y}) = -\alpha\big([\mathbf{X}, \mathbf{Y}]\big) .
+\]
+\srcline{Assignment~10, Problem~4(a) · submitted solution}
+\end{lembox}
+
+\begin{proof}
+By the global formula (Theorem~\ref{thm:d-one-form-global}), $d\alpha(\mathbf{X}, \mathbf{Y}) = \mathbf{X}\big(\alpha(\mathbf{Y})\big) - \mathbf{Y}\big(\alpha(\mathbf{X})\big) - \alpha([\mathbf{X}, \mathbf{Y}])$. The functions $\alpha(\mathbf{X})$ and $\alpha(\mathbf{Y})$ are identically zero (Definition~\ref{def:one-form-kernel}), and a vector field applied to the zero function gives zero, by linearity. So the first two terms vanish.
+\end{proof}
+
+\begin{propbox}[Integrability and the Exterior Derivative]\thmlabel{prop:kernel-integrable-d}
+The kernel $\mathcal{K}$ of $\alpha \in \Omega^1(M)$ is integrable if and only if $d\alpha(\mathbf{X}, \mathbf{Y}) = 0$ for any two vector fields $\mathbf{X}, \mathbf{Y}$ with values in $\mathcal{K}$.
+\srcline{Assignment~10, Problem~4(a) · submitted solution}
+\leeref{Proposition 19.8 (for distributions of any rank)}
+\end{propbox}
+
+\begin{proof}
+Let $\mathbf{X}, \mathbf{Y}$ have values in $\mathcal{K}$. By Definition~\ref{def:one-form-kernel}, applied to the field $[\mathbf{X}, \mathbf{Y}]$, and by Lemma~\ref{lem:dalpha-on-kernel},
+\[
+[\mathbf{X}, \mathbf{Y}] \text{ takes values in } \mathcal{K} \iff \alpha([\mathbf{X}, \mathbf{Y}]) = 0 \iff d\alpha(\mathbf{X}, \mathbf{Y}) = 0 .
+\]
+So the bracket of every such pair takes values in $\mathcal{K}$ if and only if $d\alpha$ vanishes on every such pair.
+\end{proof}
+
+The proof does not use that $\alpha$ vanishes nowhere. The assignment adds, as an optional exercise that was not handed in, that for a nowhere-vanishing $\alpha$ the condition is equivalent to $\alpha \wedge d\alpha = 0$, a pointwise statement. Integrability is the condition of the Frobenius theorem, mentioned after Corollary~\ref{cor:integral-submanifold-necessary}; for a closed $\alpha$ it holds trivially, and the hypersurfaces tangent to $\mathcal{K}$ are found in \ref{sub:hw10-p4b}.
+
+\begin{exbox}[A Kernel That Is Not Integrable]\exlabel{ex:kernel-not-integrable}
+On $\mathbb{R}^3$ let $\alpha = dz + \frac{y}{2}\, dx - \frac{x}{2}\, dy$. Its kernel is spanned at every point by the fields $\mathbf{X} = \partial/\partial x - \frac{y}{2}\, \partial/\partial z$ and $\mathbf{Y} = \partial/\partial y + \frac{x}{2}\, \partial/\partial z$ of Example~\ref{ex:no-integral-surface}, and
+\[
+d\alpha = -\,dx \wedge dy , \qquad d\alpha(\mathbf{X}, \mathbf{Y}) = -1 = -\alpha\big([\mathbf{X}, \mathbf{Y}]\big) .
+\]
+So the kernel is not integrable, in agreement with Example~\ref{ex:no-integral-surface}: no surface is tangent to it. Here $\alpha \wedge d\alpha = -\,dx \wedge dy \wedge dz \neq 0$.
+\srcline{not from the assignment}
+\end{exbox}
+
+\begin{proof}
+$\alpha(\mathbf{X}) = -\frac{y}{2} + \frac{y}{2} = 0$ and $\alpha(\mathbf{Y}) = \frac{x}{2} - \frac{x}{2} = 0$, and $\mathbf{X}_p$, $\mathbf{Y}_p$ are linearly independent, so they span the plane $\mathcal{K}_p$. By Corollary~\ref{cor:d-coordinates}, $d\alpha = \frac12\, dy \wedge dx - \frac12\, dx \wedge dy = -\,dx \wedge dy$, so $d\alpha(\mathbf{X}, \mathbf{Y}) = -\big(dx(\mathbf{X})\, dy(\mathbf{Y}) - dx(\mathbf{Y})\, dy(\mathbf{X})\big) = -1$ (Lemma~\ref{lem:wedge-one-forms-det}). By Example~\ref{ex:no-integral-surface}(1), $[\mathbf{X}, \mathbf{Y}] = \partial/\partial z$, and $\alpha(\partial/\partial z) = 1$, as Lemma~\ref{lem:dalpha-on-kernel} predicts. Finally $\alpha \wedge d\alpha = -\,dz \wedge dx \wedge dy = -\,dx \wedge dy \wedge dz$, the other two terms of $\alpha$ containing $dx$ or $dy$ twice.
+\end{proof}
+
 \section{Lie Derivatives of Forms}\label{sec:lie-derivative-forms}
 
 \roadmark{Stage: forms}{Differentiating a form along the flow of a vector field: the definition, the model computation in straightening coordinates, and four properties; a form with zero Lie derivative is invariant under the flow.}
@@ -38738,8 +38804,16 @@ Let $M \subseteq \mathbb{R}^m$ be open and $\mathbf{X} \in \mathfrak{X}(M)$. The
 \srcline{Lecture 34 · Assignment~10}
 \end{propbox}
 
-\begin{proof}[Proof (to be filled after the homework)]
-Lecture~34 stated this as a problem on Homework~10, so the proof is written here after the homework is handed in.
+\begin{proof}
+\textit{(Not the submitted solution of Assignment~10, which uses Cartan's formula and is Proposition~\ref{prop:divergence-adapted}; this proof uses only the properties of this section.)} Write $\mathbf{X} = \sum_i f^i\, \partial/\partial x^i$. By the product rule (Theorem~\ref{thm:lie-derivative-form-properties}(2)), applied $m - 1$ times,
+\[
+\mathcal{L}_\mathbf{X}\big(dx^1 \wedge \cdots \wedge dx^m\big) = \sum_{i=1}^m dx^1 \wedge \cdots \wedge \mathcal{L}_\mathbf{X}(dx^i) \wedge \cdots \wedge dx^m .
+\]
+The Lie derivative commutes with $d$ (Theorem~\ref{thm:lie-derivative-form-properties}(3)) and is $\mathbf{X}$ on functions (Proposition~\ref{prop:lie-derivative-function}), so
+\[
+\mathcal{L}_\mathbf{X}(dx^i) = d\big(\mathcal{L}_\mathbf{X} x^i\big) = d\big(\mathbf{X} x^i\big) = df^i = \sum_{j=1}^m \frac{\partial f^i}{\partial x^j}\, dx^j .
+\]
+In the $i$-th term of the sum only $j = i$ survives, since for $j \neq i$ the factor $dx^j$ appears twice. So the $i$-th term is $\frac{\partial f^i}{\partial x^i}\, \mathrm{dvol}$, and the sum is $(\operatorname{div}\mathbf{X})\, \mathrm{dvol}$.
 \end{proof}
 
 So the divergence is the rate at which the flow changes volume: by Corollary~\ref{cor:lie-zero-invariant}, $\frac{d}{dt}(\varphi_t^*\mathrm{dvol})_p = \big(\varphi_t^*((\operatorname{div}\mathbf{X})\,\mathrm{dvol})\big)_p$.
@@ -38761,6 +38835,8 @@ Since $\mathrm{dvol}_p \ne 0$ at every $p$, $\varphi_t^*\,\mathrm{dvol} = \mathr
 In classical mechanics, the flow of a Hamiltonian vector field preserves the symplectic form, for the same reason: the Lie derivative of the symplectic form along the field is zero, and Corollary~\ref{cor:lie-zero-invariant} applies. The symplectic form of a cotangent bundle is Theorem~\ref{thm:cotangent-symplectic} (Assignment~9). These are preliminary results; Cartan's formula comes next.
 \srcline{Lecture 34}
 \end{rembox}
+
+Hamiltonian fields are defined, and the statement of the remark is proved, in \ref{sub:hw10-p3} (Proposition~\ref{prop:hamiltonian-iff-exact}(2), with Corollary~\ref{cor:lie-zero-invariant}).
 
 \section{Cartan's Magic Formula}\label{sec:cartan}
 
@@ -38785,11 +38861,26 @@ For $\mathbf{X} \in \mathfrak{X}(M)$, $\alpha \in \Omega^k(M)$ and $\beta \in \O
 \[
 \iota_\mathbf{X}(\alpha \wedge \beta) = (\iota_\mathbf{X}\alpha) \wedge \beta + (-1)^{|\alpha|}\, \alpha \wedge (\iota_\mathbf{X}\beta) .
 \]
+\srcline{Lecture 34 · filled in}
 \leeref{Lemma 14.13(b)}
 \end{lembox}
 
-\begin{proof}[Proof (to be filled after the homework)]
-\textit{(Stated in Lecture 34.)} The proof is a computation with shuffles, pointwise, from Definition~\ref{def:wedge-product}. The contraction is on the current homework, so the proof is written here after it is handed in.
+\begin{proof}
+\textit{(The lecture stated this; the proof, a count of shuffles, is filled in.)} The identity is pointwise. Fix $p$, write $v = \mathbf{X}_p$, and let $\alpha \in \Lambda^k T_p^*M$, $\beta \in \Lambda^l T_p^*M$. If $k = 0$, $\alpha$ is a number $c$, $\alpha \wedge \beta = c\,\beta$ and $\iota_v\alpha = 0$, so both sides are $c\, \iota_v\beta$; the case $l = 0$ is the same with the roles exchanged. Let $k, l \ge 1$, let $v^2, \ldots, v^{k+l} \in T_pM$, and put $v^1 = v$. By Definition~\ref{def:wedge-product},
+\[
+\big(\iota_v(\alpha \wedge \beta)\big)(v^2, \ldots, v^{k+l}) = \sum_{\sigma \in \mathrm{Sh}(k, l)} \sgn(\sigma)\, \alpha\big(v^{\sigma(1)}, \ldots, v^{\sigma(k)}\big)\, \beta\big(v^{\sigma(k+1)}, \ldots, v^{\sigma(k+l)}\big) .
+\]
+In a shuffle both blocks $\sigma(1) < \cdots < \sigma(k)$ and $\sigma(k+1) < \cdots < \sigma(k+l)$ increase, so the index $1$ is the first entry of one of them: $\sigma(1) = 1$ or $\sigma(k+1) = 1$.
+
+\emph{Shuffles with $\sigma(1) = 1$.} The first factor is $\alpha(v, v^{\sigma(2)}, \ldots, v^{\sigma(k)}) = (\iota_v\alpha)(v^{\sigma(2)}, \ldots, v^{\sigma(k)})$. Deleting the entry $1$ leaves the list $\sigma(2), \ldots, \sigma(k);\ \sigma(k+1), \ldots, \sigma(k+l)$ of the indices $2, \ldots, k+l$, increasing in each block: a $(k-1, l)$-shuffle of these indices, and every such shuffle arises exactly once. The entry $1$, standing first, is in no inversion (Definition~\ref{def:sgn}), so the sign does not change. So these terms add up to $\big((\iota_v\alpha) \wedge \beta\big)(v^2, \ldots, v^{k+l})$.
+
+\emph{Shuffles with $\sigma(k+1) = 1$.} The second factor is
+\[
+\beta(v, v^{\sigma(k+2)}, \ldots, v^{\sigma(k+l)}) = (\iota_v\beta)(v^{\sigma(k+2)}, \ldots, v^{\sigma(k+l)}) .
+\]
+Deleting the entry $1$ leaves $\sigma(1), \ldots, \sigma(k);\ \sigma(k+2), \ldots, \sigma(k+l)$, a $(k, l-1)$-shuffle of the indices $2, \ldots, k+l$, and every such shuffle arises exactly once. The entry $1$ stands after the $k$ entries $\sigma(1), \ldots, \sigma(k)$, all larger than it, and before larger entries only: it is in exactly $k$ inversions, and the other inversions are those of the shorter list. So the sign changes by $(-1)^k$, and these terms add up to $(-1)^k \big(\alpha \wedge (\iota_v\beta)\big)(v^2, \ldots, v^{k+l})$.
+
+(Shuffles of the indices $2, \ldots, k+l$ correspond to shuffles of $1, \ldots, k+l-1$ by subtracting $1$, which preserves the order and the inversions; this is the relabeling $w^i = v^{i+1}$ of the vectors.)
 \end{proof}
 
 For $k = 0$, $\alpha = f$, the formula reads $\iota_\mathbf{X}(f\beta) = f\, \iota_\mathbf{X}\beta$, consistent with $\iota_\mathbf{X} f = 0$ (Definition~\ref{def:contraction}) and with Lemma~\ref{lem:contraction-smooth}.
@@ -38885,6 +38976,597 @@ induced by the time-$t$ map $\varphi_t : M \to M$ (Proposition~\ref{prop:cohomol
 \varphi_t^*\alpha - \alpha = d\eta \qquad \Longleftrightarrow \qquad [\varphi_t^*\alpha] = [\alpha] .
 \]
 At the level of forms, $\varphi_t^*\alpha - \alpha$ is exact, so its class is zero. Any $(k-1)$-form $\eta$ with this property will do, and the proof has to produce one. This is the beginning of the homotopy invariance property of de Rham cohomology: the time-$t$ map depends smoothly on $t$, and as $t$ changes back to $0$ it is deformed continuously, through the maps $\varphi_s$, to $\varphi_0 = \mathrm{id}_M$, which induces the identity on cohomology (in fact on forms). Because $\varphi_t$ can be connected smoothly to the identity, it also induces the identity in cohomology.
+
+\subsection{Assignment 10, Problem 1: Volume Forms and the Divergence}\label{sub:hw10-p1}
+
+\textit{From Assignment~10, Problem~1 (submitted). A nowhere-vanishing top-degree form can be brought to the form $dx^1 \wedge \cdots \wedge dx^m$ by a choice of coordinates; with respect to such a form every vector field has a divergence, defined by the Lie derivative, and in those coordinates it is given by the usual formula. Steps of the submitted solution that are general statements are stated as lemmas.}
+
+\begin{defbox}[Volume Form]\deflabel{def:volume-form}
+A \textbf{volume form} on a manifold $M$ of dimension $m$ is a top-degree form $\nu \in \Omega^m(M)$ that does not vanish at any point.
+\srcline{Assignment~10, Problem~1}
+\end{defbox}
+
+The form $\mathrm{dvol}$ of an open subset of $\mathbb{R}^m$ (Definition~\ref{def:volume-form-rm}) is a volume form. Two facts used in both parts of the problem come first.
+
+\begin{lembox}[Top-Degree Forms Are Multiples of a Volume Form]\thmlabel{lem:top-form-multiple}
+Let $M$ be a manifold of dimension $m$ and $\nu \in \Omega^m(M)$ with $\nu_p \neq 0$ for every $p$. For every $\omega \in \Omega^m(M)$ there is exactly one function $f : M \to \mathbb{R}$ with $\omega = f\, \nu$, and $f$ is smooth.
+\srcline{Assignment~10, Problem~1(b) · filled in}
+\end{lembox}
+
+\begin{proof}
+\textit{(The existence and uniqueness at each point are from the submitted solution; the smoothness is filled in.)} For each $p$, the space $\Lambda^m T_p^*M$ has dimension $\binom{m}{m} = 1$ (Proposition~\ref{prop:dim-k-forms}), and $\nu_p \neq 0$ is a basis of it. So $\omega_p = f(p)\, \nu_p$ for exactly one number $f(p)$. In a chart $(U, (x^i))$, $\omega = a\, dx^1 \wedge \cdots \wedge dx^m$ and $\nu = b\, dx^1 \wedge \cdots \wedge dx^m$ with $a, b \in C^\infty(U)$ (Definition~\ref{def:smooth-k-form}) and $b$ nowhere zero, so $f = a/b$ on $U$, which is smooth.
+\end{proof}
+
+\begin{corbox}[The Lie Derivative of a Closed Form]\thmlabel{cor:lie-closed-form}
+Let $\mathbf{X} \in \mathfrak{X}(M)$ and $\alpha \in \Omega^k(M)$ with $d\alpha = 0$. Then
+\[
+\mathcal{L}_\mathbf{X}\alpha = d\big(\iota_\mathbf{X}\alpha\big) .
+\]
+In particular this holds for every top-degree form $\alpha$.
+\srcline{Assignment~10, Problem~1(b) · Assignment~10, Problem~3(a)}
+\end{corbox}
+
+\begin{proof}
+\textit{(A step of both submitted solutions.)} By Cartan's formula (Theorem~\ref{thm:cartan}), $\mathcal{L}_\mathbf{X}\alpha = d(\iota_\mathbf{X}\alpha) + \iota_\mathbf{X}(d\alpha)$, and $\iota_\mathbf{X}(0) = 0$. A top-degree form is closed, because $d\alpha$ is a form of degree $m + 1$ on an $m$-manifold, hence zero (Corollary~\ref{cor:forms-above-dimension-manifold}).
+\end{proof}
+
+\emph{Part (a): coordinates adapted to a volume form.} The assignment's hint is to start with any coordinates $(y^1, \ldots, y^m)$, write $\nu = f\, dy^1 \wedge \cdots \wedge dy^m$, and take for $x^1$ a partial antiderivative of $f$ with respect to $y^1$.
+
+\begin{lembox}[Partial Antiderivatives Are Smooth]\thmlabel{lem:partial-antiderivative}
+Let $B = I_1 \times \cdots \times I_m \subseteq \mathbb{R}^m$ be a product of open intervals, $F \in C^\infty(B)$ and $a \in I_1$. Then
+\[
+G(t) = \int_{a}^{t^1} F(s, t^2, \ldots, t^m)\, ds \qquad (t = (t^1, \ldots, t^m) \in B)
+\]
+is a smooth function on $B$, and $\partial G/\partial t^1 = F$.
+\srcline{Assignment~10, Problem~1(a) · submitted solution}
+\leeref{Theorem C.14 (differentiation under an integral sign)}
+\end{lembox}
+
+\begin{proof}
+The integral is an ordinary integral in the single variable $s$, with $t^2, \ldots, t^m$ fixed; since $B$ is a box, the segment from $(a, t^2, \ldots, t^m)$ to $t$ lies in $B$, so the integrand is defined along it. For fixed $t^2, \ldots, t^m$ the integrand is continuous in $s$, so $\partial G/\partial t^1 = F$ by the fundamental theorem of calculus. For the smoothness, substitute $s = a + u\,(t^1 - a)$, $u \in [0, 1]$:
+\[
+G(t) = (t^1 - a) \int_0^1 F\big(a + u\,(t^1 - a), t^2, \ldots, t^m\big)\, du .
+\]
+The integrand is a smooth function of $(t, u) \in B \times [0, 1]$, so by differentiation under the integral sign (Lee, Theorem~C.14), applied repeatedly, the integral is a smooth function of $t$.
+\end{proof}
+
+\begin{propbox}[Coordinates Adapted to a Volume Form]\thmlabel{prop:volume-form-coordinates}
+Let $\nu$ be a volume form on $M$ and $p \in M$. Then there is a chart $(V, (x^1, \ldots, x^m))$ of $M$ with $p \in V$ such that
+\[
+\nu = dx^1 \wedge \cdots \wedge dx^m \qquad \text{on } V .
+\]
+\srcline{Assignment~10, Problem~1(a) · submitted solution}
+\end{propbox}
+
+\begin{proof}
+\emph{$\nu$ in a chart.} Let $(U, y = (y^1, \ldots, y^m))$ be a chart with $p \in U$. By Lemma~\ref{lem:top-form-multiple}, applied on $U$ to the volume form $dy^1 \wedge \cdots \wedge dy^m$,
+\[
+\nu = f\; dy^1 \wedge \cdots \wedge dy^m \quad \text{on } U , \qquad f = \nu\Big(\frac{\partial}{\partial y^1}, \ldots, \frac{\partial}{\partial y^m}\Big) ,
+\]
+with $f$ smooth, and nowhere zero because $\nu$ is a volume form. Let $a = y(p)$. Shrinking $U$, we may assume that $y(U)$ is an open box $B = (a^1 - \delta, a^1 + \delta) \times \cdots \times (a^m - \delta, a^m + \delta)$. Write $F = f \circ y^{-1} : B \to \mathbb{R}$.
+
+\emph{The new functions.} Let $X^1 \in C^\infty(B)$ be the partial antiderivative of $F$ of Lemma~\ref{lem:partial-antiderivative}, starting at $a^1$: $X^1(t) = \int_{a^1}^{t^1} F(s, t^2, \ldots, t^m)\, ds$, with $\partial X^1/\partial t^1 = F$. Set
+\[
+x^1 = X^1 \circ y , \qquad x^i = y^i \quad (i = 2, \ldots, m) .
+\]
+The coordinate partial derivative of a function $g$ on $U$ is the ordinary partial derivative of its coordinate representation $g \circ y^{-1}$, and $x^1 \circ y^{-1} = X^1$, so for $q \in U$
+\[
+\frac{\partial x^1}{\partial y^1}(q) = \frac{\partial X^1}{\partial t^1}\big(y(q)\big) = F\big(y(q)\big) = f(q) .
+\]
+\emph{$(x^1, \ldots, x^m)$ is a chart near $p$.} Let $\Phi : B \to \mathbb{R}^m$, $\Phi(t) = \big(X^1(t), t^2, \ldots, t^m\big)$, so that $(x^1, \ldots, x^m) = \Phi \circ y$ on $U$. Its Jacobian matrix is
+\[
+\Phi'(t) = \begin{pmatrix} F(t) & \ast & \cdots & \ast \\ 0 & 1 & & 0 \\ \vdots & & \ddots & \\ 0 & 0 & & 1 \end{pmatrix} ,
+\]
+where the entries $\ast = \partial X^1/\partial t^j$, $j \ge 2$, are not needed. It is upper triangular, so $\det \Phi'(a) = F(a) = f(p) \neq 0$. By the inverse function theorem (Theorem~\ref{thm:inverse-function}) there is an open set $B_0 \subseteq B$ containing $a$ such that $\Phi(B_0)$ is open and $\Phi|_{B_0} : B_0 \to \Phi(B_0)$ is a diffeomorphism. Let $V = y^{-1}(B_0)$ and $x = \Phi \circ y|_V$. Then $x$ is a homeomorphism of $V$ onto the open set $\Phi(B_0)$, and the transition maps $x \circ y^{-1} = \Phi|_{B_0}$ and $y \circ x^{-1} = (\Phi|_{B_0})^{-1}$ are smooth. Hence $(V, x)$ is a smooth chart of $M$ with $p \in V$.
+
+\emph{$\nu$ in the new chart.} On $V$, by the coordinate formula for the differential of a function (Lemma~\ref{lem:df-coords}),
+\[
+dx^1 = \sum_{j=1}^m \frac{\partial x^1}{\partial y^j}\, dy^j , \qquad dx^i = dy^i \quad (i = 2, \ldots, m) .
+\]
+Hence, by the multilinearity of the wedge product,
+\[
+dx^1 \wedge dx^2 \wedge \cdots \wedge dx^m = \sum_{j=1}^m \frac{\partial x^1}{\partial y^j}\; dy^j \wedge dy^2 \wedge \cdots \wedge dy^m .
+\]
+For $j \ge 2$ the term contains $dy^j$ twice and vanishes. Only $j = 1$ remains, and since $\partial x^1/\partial y^1 = f$,
+\[
+dx^1 \wedge \cdots \wedge dx^m = f\, dy^1 \wedge \cdots \wedge dy^m = \nu \qquad \text{on } V . \qedhere
+\]
+\end{proof}
+
+%% >>> ADDED: figure (not from the assignment)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+\begin{scope}
+\draw[gray!60] (0,0) rectangle (3,2.4);
+\foreach \y in {0.6,1.2,1.8} { \draw[gray!45] (0,\y) -- (3,\y); }
+\foreach \x in {0.75,1.5,2.25} { \draw[gray!45] (\x,0) -- (\x,2.4); }
+\fill[orange!30] (0.75,0.6) rectangle (1.5,1.2);
+\fill[orange!30] (2.25,1.2) rectangle (3,1.8);
+\node[font=\scriptsize] at (1.5,-0.35) {coordinates $y$: \ $\nu = f\, dy^1 \wedge dy^2$};
+\node[font=\scriptsize, orange!60!black] at (1.5,2.7) {equal $y$-cells, unequal $\nu$-volume};
+\end{scope}
+\draw[->, thick] (3.5,1.2) -- node[above, font=\scriptsize] {$x^1 = \int f\, dy^1$} (5.3,1.2);
+\begin{scope}[xshift=5.8cm]
+\draw[gray!60] (0,0) rectangle (3,2.4);
+\foreach \y in {0.6,1.2,1.8} { \draw[gray!45] (0,\y) -- (3,\y); }
+\foreach \x in {0.45,1.1,2.05} { \draw[gray!45] (\x,0) -- (\x,2.4); }
+\fill[orange!30] (0.45,0.6) rectangle (1.1,1.2);
+\fill[orange!30] (2.05,1.2) rectangle (3,1.8);
+\node[font=\scriptsize] at (1.5,-0.35) {coordinates $x$: \ $\nu = dx^1 \wedge dx^2$};
+\node[font=\scriptsize, orange!60!black] at (1.5,2.7) {the $y$-cells, drawn by their $\nu$-volume};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\textit{(Not from the assignment; figure added.)} Proposition~\ref{prop:volume-form-coordinates} for $m = 2$. Only the first coordinate changes: the vertical grid lines $y^1 = \text{const}$ are respaced so that the $x$-width of a cell is its $\nu$-volume per unit height. The two orange cells have the same size in the coordinates $y$ and different $\nu$-volumes; in the coordinates $x$ their areas are their $\nu$-volumes.
+%% <<< END ADDED
+
+\emph{Part (b): the divergence.}
+
+\begin{defbox}[Divergence with Respect to a Volume Form]\deflabel{def:divergence-volume-form}
+Let $\nu$ be a volume form on $M$ and $\mathbf{X} \in \mathfrak{X}(M)$. The \textbf{divergence} of $\mathbf{X}$ with respect to $\nu$ is the function $\operatorname{div}(\mathbf{X}) : M \to \mathbb{R}$ such that
+\[
+\mathcal{L}_\mathbf{X}\,\nu = \operatorname{div}(\mathbf{X})\; \nu .
+\]
+By Lemma~\ref{lem:top-form-multiple}, applied to the $m$-form $\omega = \mathcal{L}_\mathbf{X}\nu$, there is exactly one such function, and it is smooth.
+\srcline{Assignment~10, Problem~1(b)}
+\end{defbox}
+
+For $\nu = \mathrm{dvol}$ on an open subset of $\mathbb{R}^m$ this is the divergence of Definition~\ref{def:divergence}, by Proposition~\ref{prop:lie-derivative-dvol}; Proposition~\ref{prop:divergence-adapted} below proves the same on every manifold, in adapted coordinates.
+
+\begin{lembox}[Contracting a Field into a Coordinate Volume Form]\thmlabel{lem:contraction-coordinate-volume}
+Let $(V, (x^1, \ldots, x^m))$ be a chart and $h_1, \ldots, h_m \in C^\infty(V)$.
+\begin{enumerate}[nosep]
+\item For $i = 1, \ldots, m$,
+\[
+\iota_{\partial/\partial x^i}\big(dx^1 \wedge \cdots \wedge dx^m\big) = (-1)^{i-1}\, dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^m .
+\]
+\item For $\mathbf{X} = \sum_i h_i\, \partial/\partial x^i$,
+\[
+\iota_\mathbf{X}\big(dx^1 \wedge \cdots \wedge dx^m\big) = \sum_{i=1}^m (-1)^{i-1} h_i\; dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^m ,
+\]
+\item and the exterior derivative of this $(m-1)$-form is
+\[
+d\Big( \sum_{i=1}^m (-1)^{i-1} h_i\; dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^m \Big) = \Big( \sum_{i=1}^m \frac{\partial h_i}{\partial x^i} \Big)\, dx^1 \wedge \cdots \wedge dx^m .
+\]
+\end{enumerate}
+\srcline{Assignment~10, Problem~1(b) · submitted solution}
+\end{lembox}
+
+\begin{proof}
+(1) Let $q \in V$, $v_2, \ldots, v_m \in T_qM$ and $\partial_i = \partial/\partial x^i|_q$. By the determinant formula for wedge products of one-forms (Lemma~\ref{lem:wedge-one-forms-det}),
+\[
+\big(dx^1 \wedge \cdots \wedge dx^m\big)\big(\partial_i, v_2, \ldots, v_m\big) = \det\begin{pmatrix} dx^1(\partial_i) & dx^1(v_2) & \cdots & dx^1(v_m) \\ \vdots & \vdots & & \vdots \\ dx^m(\partial_i) & dx^m(v_2) & \cdots & dx^m(v_m) \end{pmatrix} .
+\]
+The first column has entries $dx^k(\partial_i) = \delta^k_i$. Expanding along it, only the entry $1$ in row $i$ contributes, with cofactor sign $(-1)^{i+1}$, and the remaining minor is, again by Lemma~\ref{lem:wedge-one-forms-det}, $\big(dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^m\big)(v_2, \ldots, v_m)$.
+
+(2) The contraction is $C^\infty$-linear in the field (Lemma~\ref{lem:contraction-smooth}), so this follows from (1).
+
+(3) By the coordinate formula for $d$ (Corollary~\ref{cor:d-coordinates}) and $dh_i = \sum_j \frac{\partial h_i}{\partial x^j}\, dx^j$, the left-hand side is
+\[
+\sum_{i=1}^m (-1)^{i-1} \sum_{j=1}^m \frac{\partial h_i}{\partial x^j}\; dx^j \wedge dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^m .
+\]
+For $j \neq i$, $dx^j$ appears twice and the term vanishes. For $j = i$, moving $dx^i$ past the $i - 1$ factors $dx^1, \ldots, dx^{i-1}$ into its place costs a sign $(-1)^{i-1}$, and $(-1)^{i-1}(-1)^{i-1} = 1$.
+\end{proof}
+
+Part (3) is the formula that Lecture~37 uses for Stokes' theorem (Lemma~\ref{lem:d-codim-one}).
+
+\begin{propbox}[The Divergence in Adapted Coordinates]\thmlabel{prop:divergence-adapted}
+Let $\nu$ be a volume form on $M$ and $(V, (x^1, \ldots, x^m))$ a chart with $\nu = dx^1 \wedge \cdots \wedge dx^m$ on $V$ (Proposition~\ref{prop:volume-form-coordinates}). If $\mathbf{X} = \sum_{i=1}^m f^i\, \partial/\partial x^i$ on $V$, then
+\[
+\operatorname{div}(\mathbf{X}) = \sum_{i=1}^m \frac{\partial f^i}{\partial x^i} \qquad \text{on } V ,
+\]
+the usual formula.
+\srcline{Assignment~10, Problem~1(b) · submitted solution}
+\end{propbox}
+
+\begin{proof}
+By Corollary~\ref{cor:lie-closed-form}, $\mathcal{L}_\mathbf{X}\nu = d(\iota_\mathbf{X}\nu)$. Both sides of the defining identity are evaluated pointwise, so it suffices to compute on $V$. By Lemma~\ref{lem:contraction-coordinate-volume}(2) and (3), with $h_i = f^i$,
+\[
+\mathcal{L}_\mathbf{X}\nu = d\Big( \sum_{i=1}^m (-1)^{i-1} f^i\, dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^m \Big) = \Big( \sum_{i=1}^m \frac{\partial f^i}{\partial x^i} \Big)\, \nu \qquad \text{on } V .
+\]
+By the uniqueness of the factor in front of $\nu$ (Lemma~\ref{lem:top-form-multiple}), $\operatorname{div}(\mathbf{X}) = \sum_i \partial f^i/\partial x^i$ on $V$.
+\end{proof}
+
+The assignment notes that this also proves the smoothness of $\operatorname{div}(\mathbf{X})$, since adapted charts exist around every point; Lemma~\ref{lem:top-form-multiple} gives it directly.
+
+\begin{corbox}[The Divergence in Arbitrary Coordinates]\thmlabel{cor:divergence-general-coordinates}
+Let $\nu$ be a volume form on $M$, and $(U, (y^1, \ldots, y^m))$ any chart, with $\nu = \rho\; dy^1 \wedge \cdots \wedge dy^m$ on $U$. If $\mathbf{X} = \sum_i g^i\, \partial/\partial y^i$ on $U$, then
+\[
+\operatorname{div}(\mathbf{X}) = \frac{1}{\rho} \sum_{i=1}^m \frac{\partial (\rho\, g^i)}{\partial y^i} \qquad \text{on } U .
+\]
+\srcline{not from the assignment}
+\end{corbox}
+
+\begin{proof}
+$\iota_\mathbf{X}\nu = \rho\; \iota_\mathbf{X}(dy^1 \wedge \cdots \wedge dy^m)$, so by Lemma~\ref{lem:contraction-coordinate-volume}(2) and (3), with $h_i = \rho\, g^i$, and Corollary~\ref{cor:lie-closed-form},
+\[
+\mathcal{L}_\mathbf{X}\nu = d(\iota_\mathbf{X}\nu) = \Big( \sum_{i=1}^m \frac{\partial (\rho\, g^i)}{\partial y^i} \Big)\, dy^1 \wedge \cdots \wedge dy^m = \frac{1}{\rho} \Big( \sum_{i=1}^m \frac{\partial (\rho\, g^i)}{\partial y^i} \Big)\, \nu . \qedhere
+\]
+\end{proof}
+
+For example, for $\nu = dx \wedge dy = r\, dr \wedge d\vartheta$ in polar coordinates, $\rho = r$, and a field $g^r\, \partial/\partial r + g^\vartheta\, \partial/\partial \vartheta$ has divergence $\frac{1}{r}\frac{\partial (r g^r)}{\partial r} + \frac{\partial g^\vartheta}{\partial \vartheta}$.
+
+\subsection{Assignment 10, Problem 2: The Lie Derivative and the Contraction}\label{sub:hw10-p2}
+
+\textit{From Assignment~10, Problem~2 (submitted; Exercise~20.8 in Tu). The Lie derivative along $\mathbf{X}$ and the contraction by $\mathbf{Y}$ do not commute; their commutator is the contraction by the bracket. The submitted solution uses the formula for the Lie derivative of a form evaluated on vector fields, quoted from Tu; it is stated and proved first.}
+
+\begin{lembox}[The Lie Derivative of a Form Evaluated on Vector Fields]\thmlabel{lem:lie-derivative-on-fields}
+Let $\mathbf{X} \in \mathfrak{X}(M)$, $\eta \in \Omega^\ell(M)$ with $\ell \ge 1$, and $\mathbf{W}_1, \ldots, \mathbf{W}_\ell \in \mathfrak{X}(M)$. Then
+\[
+(\mathcal{L}_\mathbf{X}\eta)(\mathbf{W}_1, \ldots, \mathbf{W}_\ell) = \mathbf{X}\big(\eta(\mathbf{W}_1, \ldots, \mathbf{W}_\ell)\big) - \sum_{i=1}^{\ell} \eta\big(\mathbf{W}_1, \ldots, [\mathbf{X}, \mathbf{W}_i], \ldots, \mathbf{W}_\ell\big) .
+\]
+\srcline{not from the assignment · filled in}
+\leeref{Corollary 12.33}
+\end{lembox}
+
+\begin{proof}
+\textit{(The submitted solution quotes this from Tu, Theorem~20.12.)} Fix $p \in M$, and let $\varphi$ be the flow of $\mathbf{X}$. For $|t|$ small put
+\[
+\eta_p(t) = (\varphi_t^*\eta)_p \in \Lambda^\ell T_p^*M , \qquad w_i(t) = d(\varphi_{-t})_{\varphi_t(p)}\big( (\mathbf{W}_i)_{\varphi_t(p)} \big) \in T_pM .
+\]
+These are smooth curves in fixed vector spaces, with $\eta_p(0) = \eta_p$, $w_i(0) = (\mathbf{W}_i)_p$, and derivatives at $t = 0$
+\[
+\eta_p'(0) = (\mathcal{L}_\mathbf{X}\eta)_p , \qquad w_i'(0) = (\mathcal{L}_\mathbf{X}\mathbf{W}_i)_p = [\mathbf{X}, \mathbf{W}_i]_p
+\]
+(Definition~\ref{def:lie-derivative-form}; Definition~\ref{def:lie-derivative-field}, Lemma~\ref{lem:lie-derivative-smooth} and Theorem~\ref{thm:lie-derivative-bracket}).
+
+\emph{One function, written in two ways.} Let $g = \eta(\mathbf{W}_1, \ldots, \mathbf{W}_\ell) \in C^\infty(M)$. Since $\varphi_t \circ \varphi_{-t}$ is the identity near $\varphi_t(p)$, $d(\varphi_t)_p\, w_i(t) = (\mathbf{W}_i)_{\varphi_t(p)}$. So by the definition of the pullback,
+\[
+\eta_p(t)\big(w_1(t), \ldots, w_\ell(t)\big) = \eta_{\varphi_t(p)}\big( d(\varphi_t)_p w_1(t), \ldots, d(\varphi_t)_p w_\ell(t) \big) = g\big(\varphi_t(p)\big) .
+\]
+\emph{Differentiate at $t = 0$.} The right-hand side has derivative $\mathbf{X}_p g$, because $t \mapsto \varphi_t(p)$ is the integral curve of $\mathbf{X}$ through $p$. The left-hand side is the full contraction $\iota_{w_\ell(t)} \cdots \iota_{w_1(t)}\, \eta_p(t)$. Each contraction $(\beta, v) \mapsto \iota_v\beta$ is a bilinear map $\Lambda^j T_p^*M \times T_pM \to \Lambda^{j-1} T_p^*M$, so the product rule for bilinear maps (Lemma~\ref{lem:curve-derivative-rules}(3)), applied $\ell$ times, gives
+\[
+\frac{d}{dt}\Big|_{t=0} \eta_p(t)\big(w_1(t), \ldots, w_\ell(t)\big) = \eta_p'(0)\big(w_1(0), \ldots, w_\ell(0)\big) + \sum_{i=1}^\ell \eta_p\big(w_1(0), \ldots, w_i'(0), \ldots, w_\ell(0)\big) .
+\]
+Inserting the derivatives,
+\[
+\mathbf{X}_p g = (\mathcal{L}_\mathbf{X}\eta)_p\big((\mathbf{W}_1)_p, \ldots, (\mathbf{W}_\ell)_p\big) + \sum_{i=1}^\ell \eta_p\big((\mathbf{W}_1)_p, \ldots, [\mathbf{X}, \mathbf{W}_i]_p, \ldots, (\mathbf{W}_\ell)_p\big) ,
+\]
+which is the statement at $p$.
+\end{proof}
+
+\begin{propbox}[The Commutator of the Lie Derivative and the Contraction]\thmlabel{prop:lie-contraction-commutator}
+For $\mathbf{X}, \mathbf{Y} \in \mathfrak{X}(M)$,
+\[
+\mathcal{L}_\mathbf{X} \circ \iota_\mathbf{Y} - \iota_\mathbf{Y} \circ \mathcal{L}_\mathbf{X} = \iota_{[\mathbf{X}, \mathbf{Y}]}
+\]
+as operators on forms.
+\srcline{Assignment~10, Problem~2 · submitted solution}
+\end{propbox}
+
+\begin{proof}
+\emph{Degree $0$.} For a function $g$, $\iota_\mathbf{Y} g = 0$ and $\iota_{[\mathbf{X}, \mathbf{Y}]} g = 0$ by definition, and $\mathcal{L}_\mathbf{X} g = \mathbf{X}g$ is again a function, so $\iota_\mathbf{Y}\mathcal{L}_\mathbf{X} g = 0$. Both sides vanish on $\Omega^0(M)$. Let $\omega \in \Omega^k(M)$ with $k \ge 1$.
+
+\emph{Strategy.} Both sides are $(k-1)$-forms, and a form is determined by its values on vector fields (Proposition~\ref{prop:form-determined-by-fields}). So it suffices to show, for all $\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1} \in \mathfrak{X}(M)$,
+\[
+\big(\mathcal{L}_\mathbf{X}\iota_\mathbf{Y}\omega\big)(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}) - \big(\iota_\mathbf{Y}\mathcal{L}_\mathbf{X}\omega\big)(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}) = \big(\iota_{[\mathbf{X}, \mathbf{Y}]}\,\omega\big)(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}) .
+\]
+Each term on the left is computed with Lemma~\ref{lem:lie-derivative-on-fields}. (For $k = 1$ there are no fields $\mathbf{Z}_i$; the forms are functions, and the lemma is replaced by $\mathcal{L}_\mathbf{X} g = \mathbf{X}g$ where it would be applied to a function.)
+
+\emph{The term $\iota_\mathbf{Y}\mathcal{L}_\mathbf{X}\omega$.} By the definition of $\iota_\mathbf{Y}$, $(\iota_\mathbf{Y}\mathcal{L}_\mathbf{X}\omega)(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}) = (\mathcal{L}_\mathbf{X}\omega)(\mathbf{Y}, \mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1})$. By the lemma with $\eta = \omega$ and the fields $(\mathbf{Y}, \mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1})$, writing the bracket in the first slot separately,
+\begin{align*}
+(\iota_\mathbf{Y}\mathcal{L}_\mathbf{X}\omega)(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}) ={}& \mathbf{X}\big(\omega(\mathbf{Y}, \mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1})\big) - \omega\big([\mathbf{X}, \mathbf{Y}], \mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}\big) \\
+&- \sum_{i=1}^{k-1} \omega\big(\mathbf{Y}, \mathbf{Z}_1, \ldots, [\mathbf{X}, \mathbf{Z}_i], \ldots, \mathbf{Z}_{k-1}\big) .
+\end{align*}
+\emph{The term $\mathcal{L}_\mathbf{X}\iota_\mathbf{Y}\omega$.} By the lemma with $\eta = \iota_\mathbf{Y}\omega$, a $(k-1)$-form, and the fields $(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1})$, and then $(\iota_\mathbf{Y}\omega)(\ldots) = \omega(\mathbf{Y}, \ldots)$,
+\[
+(\mathcal{L}_\mathbf{X}\iota_\mathbf{Y}\omega)(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}) = \mathbf{X}\big(\omega(\mathbf{Y}, \mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1})\big) - \sum_{i=1}^{k-1} \omega\big(\mathbf{Y}, \mathbf{Z}_1, \ldots, [\mathbf{X}, \mathbf{Z}_i], \ldots, \mathbf{Z}_{k-1}\big) .
+\]
+\emph{The difference.} Subtracting, the terms $\mathbf{X}\big(\omega(\mathbf{Y}, \mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1})\big)$ cancel, and so do the sums over $i$. Only the middle term of the first display remains, with its sign reversed:
+\[
+\big(\mathcal{L}_\mathbf{X}\iota_\mathbf{Y}\omega - \iota_\mathbf{Y}\mathcal{L}_\mathbf{X}\omega\big)(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}) = \omega\big([\mathbf{X}, \mathbf{Y}], \mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}\big) = \big(\iota_{[\mathbf{X}, \mathbf{Y}]}\,\omega\big)(\mathbf{Z}_1, \ldots, \mathbf{Z}_{k-1}) . \qedhere
+\]
+\end{proof}
+
+\begin{corbox}[The Lie Derivative Commutes with the Contraction by the Same Field]\thmlabel{cor:lie-contraction-same-field}
+For $\mathbf{X} \in \mathfrak{X}(M)$, $\mathcal{L}_\mathbf{X} \circ \iota_\mathbf{X} = \iota_\mathbf{X} \circ \mathcal{L}_\mathbf{X}$.
+\srcline{not from the assignment}
+\end{corbox}
+
+\begin{proof}
+Proposition~\ref{prop:lie-contraction-commutator} with $\mathbf{Y} = \mathbf{X}$, since $[\mathbf{X}, \mathbf{X}] = 0$ and $\iota_0 = 0$.
+\end{proof}
+
+% ============================================================================
+% Assignment 10, Problem 3 (submitted): symplectic and Hamiltonian vector fields
+% ============================================================================
+\section{Symplectic and Hamiltonian Vector Fields}\label{sec:symplectic-fields}\label{sub:hw10-p3}
+
+\roadmark{Stage: forms}{On a symplectic manifold, a field is symplectic when its flow preserves the symplectic form, and Hamiltonian when its contraction into the form is exact. Cartan's formula and the commutator of the Lie derivative with the contraction give the relation between the two, the bracket of symplectic fields, and the Jacobi identity for the Poisson bracket.}
+
+\textit{From Assignment~10, Problem~3 (submitted). Basic facts of symplectic geometry, as an exercise in the formulas for exterior and Lie derivatives of \ref{sec:cartan}: Cartan's formula for closed forms (Corollary~\ref{cor:lie-closed-form}) and the commutator of Proposition~\ref{prop:lie-contraction-commutator}. Throughout, $(M, \omega)$ is a symplectic manifold: $\omega$ is a closed two-form on $M$ that is non-degenerate at each point (Definition~\ref{def:symplectic-form}); for example $M = T^*N$ with $\omega = d\lambda$ (Theorem~\ref{thm:cotangent-symplectic}). The dimension of $M$ is written $n$.}
+
+\emph{Part (a).}
+
+\begin{defbox}[Symplectic Vector Field]\deflabel{def:symplectic-field}
+A vector field $\mathbf{X} \in \mathfrak{X}(M)$ is \textbf{symplectic} if $\mathcal{L}_\mathbf{X}\omega = 0$.
+\srcline{Assignment~10, Problem~3(a)}
+\end{defbox}
+
+By Corollary~\ref{cor:lie-zero-invariant}, this means that the flow of $\mathbf{X}$ preserves $\omega$: $\varphi_t^*\omega = \omega$ wherever defined.
+
+\begin{propbox}[Symplectic Fields and Closed One-Forms]\thmlabel{prop:symplectic-iff-closed}
+$\mathbf{X}$ is symplectic if and only if the one-form $\iota_\mathbf{X}\omega$ is closed.
+\srcline{Assignment~10, Problem~3(a) · submitted solution}
+\leeref{Proposition 22.17 (proof)}
+\end{propbox}
+
+\begin{proof}
+Since $d\omega = 0$, $\mathcal{L}_\mathbf{X}\omega = d(\iota_\mathbf{X}\omega)$ (Corollary~\ref{cor:lie-closed-form}). Hence $\mathcal{L}_\mathbf{X}\omega = 0$ if and only if $d(\iota_\mathbf{X}\omega) = 0$.
+\end{proof}
+
+\emph{Part (b).}
+
+\begin{lembox}[A Non-Degenerate Form Identifies Vectors with Covectors]\thmlabel{lem:nondegenerate-iso}
+Let $B$ be a non-degenerate bilinear form on a finite-dimensional real vector space $W$ (Definition~\ref{def:nondegenerate-form}). Then
+\[
+\Phi : W \to W^* , \qquad \Phi(v) = B(v, \cdot\,) ,
+\]
+is a linear isomorphism.
+\srcline{Assignment~10, Problem~3(b) · submitted solution}
+\end{lembox}
+
+\begin{proof}
+$\Phi$ is linear. Non-degeneracy says exactly that $\ker\Phi = 0$, so $\Phi$ is injective; since $\dim W = \dim W^*$, it is an isomorphism.
+\end{proof}
+
+\begin{propbox}[The Hamiltonian Field of a Function Exists and Is Unique]\thmlabel{prop:hamiltonian-field-exists}
+For every $f \in C^\infty(M)$ there is exactly one vector field $\Xi_f$ on $M$ with
+\[
+\iota_{\Xi_f}\,\omega = -df ,
+\]
+and it is smooth. In a chart $(U, (x^1, \ldots, x^n))$, with $\omega_{ij} = \omega(\partial_i, \partial_j)$, $\Omega = (\omega_{ij})$ and $\Xi_f = \sum_i \xi^i\, \partial_i$, the components are
+\[
+\xi = \Omega^{-1}\, \nabla f , \qquad \text{that is,} \qquad \sum_{i=1}^n \omega_{ji}\, \xi^i = \frac{\partial f}{\partial x^j} \quad (j = 1, \ldots, n) .
+\]
+\srcline{Assignment~10, Problem~3(b) · submitted solution}
+\end{propbox}
+
+\begin{proof}
+\emph{Existence and uniqueness at each point.} Let $\Phi_p : T_pM \to T_p^*M$, $\Phi_p(v) = \omega_p(v, \cdot\,)$, a linear isomorphism by Lemma~\ref{lem:nondegenerate-iso}. A vector field $\Xi$ satisfies $\iota_\Xi\omega = -df$ if and only if $\Phi_p(\Xi_p) = -df_p$ for every $p \in M$. So there is exactly one rough vector field with this property, $(\Xi_f)_p = \Phi_p^{-1}(-df_p)$.
+
+\emph{Smoothness.} Let $(U, (x^i))$ be a chart and $\partial_i = \partial/\partial x^i$. In the chart, $\omega = \sum_{i<j} \omega_{ij}\, dx^i \wedge dx^j$ with $\omega_{ij} \in C^\infty(U)$; extending by $\omega_{ji} = -\omega_{ij}$ and $\omega_{ii} = 0$, and using $(dx^i \wedge dx^j)(\partial_k, \partial_l) = \delta^i_k \delta^j_l - \delta^i_l \delta^j_k$, we get $\omega_{ij} = \omega(\partial_i, \partial_j)$ for all $i, j$. A one-form on $U$ is determined by its values on $\partial_1, \ldots, \partial_n$, and
+\[
+(\iota_{\Xi_f}\omega)(\partial_j) = \omega(\Xi_f, \partial_j) = \sum_{i=1}^n \omega_{ij}\, \xi^i = -\sum_{i=1}^n \omega_{ji}\, \xi^i , \qquad -df(\partial_j) = -\frac{\partial f}{\partial x^j} .
+\]
+So the condition $\iota_{\Xi_f}\omega = -df$ on $U$ reads $\Omega(q)\, \xi(q) = \nabla f(q)$ for $q \in U$, with $\xi = (\xi^1, \ldots, \xi^n)^T$ and $\nabla f = (\partial_1 f, \ldots, \partial_n f)^T$. The matrix $\Omega(q)$ is the matrix of the non-degenerate form $\omega_q$ in the basis $(\partial_i|_q)$, so it is invertible (Lemma~\ref{lem:nondegenerate-matrix}), and $\xi(q) = \Omega(q)^{-1}\nabla f(q)$. By Cramer's rule, each entry of $\Omega^{-1}$ is a cofactor of $\Omega$ divided by $\det\Omega$; cofactors and $\det\Omega$ are polynomials in the smooth functions $\omega_{ij}$, and $\det\Omega$ vanishes nowhere on $U$. So the $\xi^i$ are smooth, and $\Xi_f$ is a smooth vector field.
+\end{proof}
+
+\begin{defbox}[Hamiltonian Vector Field]\deflabel{def:hamiltonian-field}
+The field $\Xi_f$ of Proposition~\ref{prop:hamiltonian-field-exists}, with $\iota_{\Xi_f}\omega = -df$, is the \textbf{Hamiltonian vector field} of $f$. A vector field is \textbf{Hamiltonian} if it is $\Xi_f$ for some $f \in C^\infty(M)$.
+\srcline{Assignment~10, Problem~3(b)}
+\leeref{Ch.~22, \emph{Hamiltonian Vector Fields} (with the opposite sign: Lee's $X_f$ is $-\Xi_f$)}
+\end{defbox}
+
+The negative sign is chosen, the assignment says, so that the formulas agree with the physicists':
+
+\begin{exbox}[Hamilton's Equations]\exlabel{ex:hamilton-equations}
+On $\mathbb{R}^{2k}$ with coordinates $(q_1, \ldots, q_k, p_1, \ldots, p_k)$, position and momentum, and $\omega = \sum_j dp_j \wedge dq_j$,
+\[
+\Xi_f = \sum_{j=1}^k \Big( \frac{\partial f}{\partial p_j}\, \frac{\partial}{\partial q_j} - \frac{\partial f}{\partial q_j}\, \frac{\partial}{\partial p_j} \Big) .
+\]
+Its integral curves are the solutions of Hamilton's equations $\dot q_j = \partial f/\partial p_j$, $\dot p_j = -\partial f/\partial q_j$.
+\srcline{Assignment~10, Problem~3(b) · filled in}
+\end{exbox}
+
+\begin{proof}
+\textit{(Stated in a footnote of the assignment; the check is filled in.)} $\omega$ is closed, and its matrix in the coordinate basis is invertible, so it is a symplectic form; it is the form of Theorem~\ref{thm:cotangent-symplectic} on $T^*\mathbb{R}^k$, with $q = \bar x$ and $p = \xi$. For the field $\Xi$ on the right, by Lemma~\ref{lem:wedge-one-forms-det},
+\[
+\iota_\Xi(dp_j \wedge dq_j) = dp_j(\Xi)\, dq_j - dq_j(\Xi)\, dp_j = -\frac{\partial f}{\partial q_j}\, dq_j - \frac{\partial f}{\partial p_j}\, dp_j .
+\]
+Summing over $j$ gives $\iota_\Xi\omega = -df$, so $\Xi = \Xi_f$ by the uniqueness in Proposition~\ref{prop:hamiltonian-field-exists}.
+\end{proof}
+
+\begin{corbox}[Conservation of Energy]\thmlabel{cor:conservation-energy}
+$\Xi_f(f) = 0$ for every $f \in C^\infty(M)$: $f$ is constant along the integral curves of its Hamiltonian field.
+\srcline{Assignment~10, Problem~3(b) · submitted solution}
+\leeref{Proposition 22.16}
+\end{corbox}
+
+\begin{proof}
+By the definition of the differential, $\Xi_f(f) = df(\Xi_f)$. Using $df = -\iota_{\Xi_f}\omega$ and the definition of the contraction,
+\[
+\Xi_f(f) = df(\Xi_f) = -(\iota_{\Xi_f}\omega)(\Xi_f) = -\omega(\Xi_f, \Xi_f) = 0 ,
+\]
+since $\omega$ is alternating. Along an integral curve $\gamma$ of $\Xi_f$, $(f \circ \gamma)'(t) = (\Xi_f f)(\gamma(t)) = 0$.
+\end{proof}
+
+%% >>> ADDED: figure (not from the assignment)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+\draw[->, gray!70] (-2.3,0) -- (2.5,0) node[right, font=\scriptsize] {$q$};
+\draw[->, gray!70] (0,-2.1) -- (0,2.3) node[above, font=\scriptsize] {$p$};
+\foreach \r in {0.6,1.2,1.8} { \draw[blue!70!black] (0,0) circle (\r); }
+\foreach \r in {0.6,1.2,1.8} {
+  \foreach \a in {30,120,210,300} {
+    \draw[->, thick, orange!85!black] (\a:\r) -- ++(\a-90:0.33*\r+0.12);
+  }
+}
+\node[font=\scriptsize, blue!70!black, anchor=west] at (1.35,1.55) {$f = \text{const}$};
+\node[font=\scriptsize, orange!85!black, anchor=west] at (2.0,-0.8) {$\Xi_f = p\, \partial_q - q\, \partial_p$};
+\node[font=\scriptsize] at (0,-2.5) {$f = \tfrac12(p^2 + q^2)$, \ $\omega = dp \wedge dq$};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from the assignment; figure added.)} Corollary~\ref{cor:conservation-energy} for the harmonic oscillator $f = \frac12(p^2 + q^2)$ on $\mathbb{R}^2$. The Hamiltonian field (orange) is tangent to the level sets of $f$ (blue), here circles, so $f$ is constant along its integral curves.
+%% <<< END ADDED
+
+\emph{Part (c): must every Hamiltonian field be symplectic, and conversely?}
+
+\begin{propbox}[Hamiltonian Fields Are the Symplectic Fields with Exact Contraction]\thmlabel{prop:hamiltonian-iff-exact}
+Let $\mathbf{X} \in \mathfrak{X}(M)$.
+\begin{enumerate}[nosep]
+\item $\mathbf{X}$ is Hamiltonian if and only if the one-form $\iota_\mathbf{X}\omega$ is exact; then $\mathbf{X} = \Xi_f$ for every $f$ with $\iota_\mathbf{X}\omega = d(-f)$.
+\item Every Hamiltonian field is symplectic.
+\end{enumerate}
+\srcline{Assignment~10, Problem~3(c) · submitted solution}
+\leeref{Proposition 22.17}
+\end{propbox}
+
+\begin{proof}
+(1) If $\mathbf{X} = \Xi_f$, then $\iota_\mathbf{X}\omega = -df = d(-f)$ is exact. Conversely, if $\iota_\mathbf{X}\omega = dg$, then $\iota_\mathbf{X}\omega = -d(-g)$, so $\mathbf{X} = \Xi_{-g}$ by the uniqueness in Proposition~\ref{prop:hamiltonian-field-exists}. (2) An exact form is closed, since $d \circ d = 0$ (Theorem~\ref{thm:exterior-derivative}(3)): $d(\iota_{\Xi_f}\omega) = -d(df) = 0$. So $\Xi_f$ is symplectic by Proposition~\ref{prop:symplectic-iff-closed}.
+\end{proof}
+
+So the question whether a symplectic field is Hamiltonian is the question whether a closed one-form is exact:
+
+\begin{corbox}[Symplectic Fields on Manifolds with Vanishing First Cohomology]\thmlabel{cor:symplectic-h1}
+If $H^1(M) = 0$, every symplectic vector field on $M$ is Hamiltonian.
+\srcline{not from the assignment}
+\leeref{Proposition 22.17}
+\end{corbox}
+
+\begin{proof}
+For a symplectic $\mathbf{X}$, $\iota_\mathbf{X}\omega$ is closed (Proposition~\ref{prop:symplectic-iff-closed}), hence exact when $H^1(M) = 0$ (Definition~\ref{def:de-rham}), and $\mathbf{X}$ is Hamiltonian by Proposition~\ref{prop:hamiltonian-iff-exact}(1).
+\end{proof}
+
+The converse of Proposition~\ref{prop:hamiltonian-iff-exact}(2) fails in general. By (1) it suffices to find a symplectic manifold and a field $\mathbf{X}$ for which $\iota_\mathbf{X}\omega$ is closed but not exact.
+
+\begin{exbox}[A Symplectic Field That Is Not Hamiltonian]\exlabel{ex:symplectic-not-hamiltonian}
+On the cylinder $M = T^*S^1$ with $\omega = d\lambda$, let $(\theta, \xi)$ be the coordinates in which a covector at the point of angle $\theta$ is $\xi\, d\theta$. Then $\omega = d\xi \wedge d\theta$, and the vector field
+\[
+\mathbf{X} = \frac{\partial}{\partial \xi}
+\]
+is defined on all of $T^*S^1$, with $\iota_\mathbf{X}\omega = d\theta$. It is symplectic and not Hamiltonian.
+\srcline{Assignment~10, Problem~3(c) · submitted solution}
+\end{exbox}
+
+\begin{proof}
+\emph{The manifold.} $\omega = d\lambda$ is a symplectic form on $T^*S^1$ (Theorem~\ref{thm:cotangent-symplectic}). Cover $S^1 \subseteq \mathbb{R}^2$ by two angle charts, $\theta : S^1 \setminus \{(-1, 0)\} \to (-\pi, \pi)$ and $\tilde\theta : S^1 \setminus \{(1, 0)\} \to (0, 2\pi)$, each inverse to $t \mapsto (\cos t, \sin t)$. On each component of the overlap, $\tilde\theta = \theta + c$ with $c \in \{0, 2\pi\}$ constant. Let $(\theta, \xi)$ and $(\tilde\theta, \tilde\xi)$ be the corresponding standard coordinates on $T^*S^1$, so that a covector is written $\xi\, d\theta = \tilde\xi\, d\tilde\theta$. Since $d\tilde\theta = d\theta$ on the overlap, $\tilde\xi = \xi$, and the transition map is $(\theta, \xi) \mapsto (\theta + c, \xi)$. Its Jacobian matrix is the identity, so on the overlap
+\[
+d\tilde\theta = d\theta , \qquad \frac{\partial}{\partial \tilde\xi} = \frac{\partial}{\partial \xi} .
+\]
+Hence there are a smooth one-form, denoted $d\theta$, and a smooth vector field $\mathbf{X} = \partial/\partial\xi$, both defined on all of $T^*S^1$ and given in each of the two charts by these formulas. By Proposition~\ref{prop:tautological-coords}, $\lambda = \xi\, d\theta$ in each chart, so $\omega = d\lambda = d\xi \wedge d\theta$.
+
+\emph{$\mathbf{X}$ is symplectic.} By Lemma~\ref{lem:wedge-one-forms-det} with $k = 2$,
+\[
+\iota_\mathbf{X}\omega = (d\xi \wedge d\theta)\Big(\frac{\partial}{\partial \xi}, \cdot\,\Big) = d\xi\Big(\frac{\partial}{\partial \xi}\Big)\, d\theta - d\theta\Big(\frac{\partial}{\partial \xi}\Big)\, d\xi = d\theta .
+\]
+In each chart $d(d\theta) = 0$, so $\iota_\mathbf{X}\omega = d\theta$ is closed, and $\mathbf{X}$ is symplectic by Proposition~\ref{prop:symplectic-iff-closed}.
+
+\emph{$\mathbf{X}$ is not Hamiltonian.} Suppose $d\theta = dg$ for some $g \in C^\infty(T^*S^1)$. Let $\gamma : [0, 2\pi] \to T^*S^1$ send $t$ to the zero covector at $(\cos t, \sin t)$. Near each $t$, in one of the two charts, $\theta(\gamma(s)) = s + c$ for a constant $c$ and $\xi(\gamma(s)) = 0$, so $\gamma'(t) = \partial/\partial\theta|_{\gamma(t)}$. Then
+\[
+(g \circ \gamma)'(t) = dg\big(\gamma'(t)\big) = d\theta\Big(\frac{\partial}{\partial \theta}\Big|_{\gamma(t)}\Big) = 1 , \qquad t \in [0, 2\pi] ,
+\]
+and by the fundamental theorem of calculus $g(\gamma(2\pi)) - g(\gamma(0)) = 2\pi$. But $\gamma(2\pi) = \gamma(0)$, a contradiction. So $d\theta$ is not exact, and $\mathbf{X}$ is not Hamiltonian by Proposition~\ref{prop:hamiltonian-iff-exact}(1).
+\end{proof}
+
+%% >>> ADDED: figure (not from the assignment)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+\draw[thick] (-1.2,-1.3) -- (-1.2,1.5); \draw[thick] (1.2,-1.3) -- (1.2,1.5);
+\draw[thick] (0,1.5) ellipse (1.2 and 0.3);
+\draw[thick] (-1.2,-1.3) arc[start angle=180, end angle=360, x radius=1.2, y radius=0.3];
+\draw[dashed, gray] (-1.2,-1.3) arc[start angle=180, end angle=0, x radius=1.2, y radius=0.3];
+\draw[blue!70!black, thick] (-1.2,0) arc[start angle=180, end angle=360, x radius=1.2, y radius=0.3];
+\draw[blue!70!black, thick, dashed] (-1.2,0) arc[start angle=180, end angle=0, x radius=1.2, y radius=0.3];
+\node[font=\scriptsize, blue!70!black, anchor=west] at (1.3,0) {zero section $\gamma$, \ $\int_\gamma d\theta = 2\pi$};
+\foreach \x/\y in {-0.8/-0.22, 0/-0.3, 0.8/-0.22} {
+  \draw[->, thick, orange!85!black] (\x,\y-0.75) -- (\x,\y-0.3);
+  \draw[->, thick, orange!85!black] (\x,\y+0.25) -- (\x,\y+0.7);
+}
+\node[font=\scriptsize, orange!85!black, anchor=west] at (1.3,0.9) {$\mathbf{X} = \partial/\partial\xi$};
+\node[font=\scriptsize, anchor=west] at (1.3,-1.0) {$\iota_\mathbf{X}\omega = d\theta$: closed, not exact};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from the assignment; figure added.)} Example~\ref{ex:symplectic-not-hamiltonian}: the cylinder $T^*S^1$ with the field $\partial/\partial\xi$ (orange), whose flow translates along the fibres. The contraction $\iota_\mathbf{X}\omega = d\theta$ integrates to $2\pi$ around the zero section (blue), so it is not the differential of a function.
+%% <<< END ADDED
+
+\emph{Part (d).}
+
+\begin{propbox}[The Bracket of Symplectic Fields Is Hamiltonian]\thmlabel{prop:bracket-symplectic-fields}
+If $\mathbf{X}, \mathbf{Y}$ are symplectic vector fields, then
+\[
+[\mathbf{X}, \mathbf{Y}] = \Xi_{\omega(\mathbf{X}, \mathbf{Y})} .
+\]
+\srcline{Assignment~10, Problem~3(d) · submitted solution}
+\end{propbox}
+
+\begin{proof}
+By Proposition~\ref{prop:lie-contraction-commutator} with the roles of $\mathbf{X}$ and $\mathbf{Y}$ exchanged, applied to $\omega$,
+\[
+\iota_{[\mathbf{Y}, \mathbf{X}]}\,\omega = \mathcal{L}_\mathbf{Y}\big(\iota_\mathbf{X}\omega\big) - \iota_\mathbf{X}\big(\mathcal{L}_\mathbf{Y}\omega\big) .
+\]
+Since $\mathbf{Y}$ is symplectic, the second term vanishes. Since $\mathbf{X}$ is symplectic, $\iota_\mathbf{X}\omega$ is closed (Proposition~\ref{prop:symplectic-iff-closed}), so by Corollary~\ref{cor:lie-closed-form} and the definition of the contraction,
+\[
+\mathcal{L}_\mathbf{Y}\big(\iota_\mathbf{X}\omega\big) = d\big(\iota_\mathbf{Y}\iota_\mathbf{X}\omega\big) = d\big(\omega(\mathbf{X}, \mathbf{Y})\big) .
+\]
+Since $[\mathbf{Y}, \mathbf{X}] = -[\mathbf{X}, \mathbf{Y}]$ and the contraction is linear in the field, $\iota_{[\mathbf{X}, \mathbf{Y}]}\,\omega = -d\big(\omega(\mathbf{X}, \mathbf{Y})\big)$. This is the defining property of the Hamiltonian field of the function $\omega(\mathbf{X}, \mathbf{Y})$, so the uniqueness in Proposition~\ref{prop:hamiltonian-field-exists} gives the claim.
+\end{proof}
+
+\emph{Part (e).}
+
+\begin{defbox}[Poisson Bracket]\deflabel{def:poisson-bracket}
+The \textbf{Poisson bracket} of $f, g \in C^\infty(M)$ is the function
+\[
+\{f, g\} = \omega(\Xi_f, \Xi_g) \in C^\infty(M) .
+\]
+\srcline{Assignment~10, Problem~3(e)}
+\leeref{Ch.~22, \emph{Poisson Brackets} (22.15), with Lee's sign convention for $X_f$}
+\end{defbox}
+
+\begin{lembox}[First Properties of the Poisson Bracket]\thmlabel{lem:poisson-first}
+For $f, g \in C^\infty(M)$:
+\begin{enumerate}[nosep]
+\item $\{f, g\} = \Xi_f(g) = -\Xi_g(f)$;
+\item $\{f, g\} = -\{g, f\}$;
+\item $[\Xi_f, \Xi_g] = \Xi_{\{f, g\}}$.
+\end{enumerate}
+\srcline{Assignment~10, Problem~3(e) · filled in}
+\leeref{Proposition 22.19(b), (d)}
+\end{lembox}
+
+\begin{proof}
+\textit{((1) is stated in the assignment; (2) and (3) are steps of the submitted solution.)} (1) $\Xi_f(g) = dg(\Xi_f) = -(\iota_{\Xi_g}\omega)(\Xi_f) = -\omega(\Xi_g, \Xi_f) = \omega(\Xi_f, \Xi_g)$, and exchanging $f$ and $g$, $\Xi_g(f) = \omega(\Xi_g, \Xi_f) = -\{f, g\}$. (2) $\omega$ is alternating. (3) $\Xi_f$ and $\Xi_g$ are symplectic (Proposition~\ref{prop:hamiltonian-iff-exact}(2)), so by Proposition~\ref{prop:bracket-symplectic-fields}, $[\Xi_f, \Xi_g] = \Xi_{\omega(\Xi_f, \Xi_g)} = \Xi_{\{f, g\}}$.
+\end{proof}
+
+\begin{lembox}[The Global Formula for $d$ on Two-Forms]\thmlabel{lem:global-d-two-forms}
+For $\omega \in \Omega^2(M)$ and $\mathbf{X}, \mathbf{Y}, \mathbf{Z} \in \mathfrak{X}(M)$,
+\begin{align*}
+d\omega(\mathbf{X}, \mathbf{Y}, \mathbf{Z}) ={}& \mathbf{X}\,\omega(\mathbf{Y}, \mathbf{Z}) + \mathbf{Y}\,\omega(\mathbf{Z}, \mathbf{X}) + \mathbf{Z}\,\omega(\mathbf{X}, \mathbf{Y}) \\
+&- \omega([\mathbf{X}, \mathbf{Y}], \mathbf{Z}) - \omega([\mathbf{Y}, \mathbf{Z}], \mathbf{X}) - \omega([\mathbf{Z}, \mathbf{X}], \mathbf{Y}) .
+\end{align*}
+\srcline{Assignment~10, Problem~3(e) · submitted solution}
+\leeref{Proposition 14.32 ($k = 2$)}
+\end{lembox}
+
+\begin{proof}
+Theorem~\ref{thm:global-d-k} with $k = 2$ and $(\mathbf{X}_0, \mathbf{X}_1, \mathbf{X}_2) = (\mathbf{X}, \mathbf{Y}, \mathbf{Z})$ reads
+\begin{align*}
+d\omega(\mathbf{X}, \mathbf{Y}, \mathbf{Z}) ={}& \mathbf{X}\,\omega(\mathbf{Y}, \mathbf{Z}) - \mathbf{Y}\,\omega(\mathbf{X}, \mathbf{Z}) + \mathbf{Z}\,\omega(\mathbf{X}, \mathbf{Y}) \\
+&- \omega([\mathbf{X}, \mathbf{Y}], \mathbf{Z}) + \omega([\mathbf{X}, \mathbf{Z}], \mathbf{Y}) - \omega([\mathbf{Y}, \mathbf{Z}], \mathbf{X}) .
+\end{align*}
+Since $\omega(\mathbf{X}, \mathbf{Z}) = -\omega(\mathbf{Z}, \mathbf{X})$ and $[\mathbf{X}, \mathbf{Z}] = -[\mathbf{Z}, \mathbf{X}]$, this is the cyclic form of the statement. (The submitted solution quotes the formula from Tu, Theorem~20.14.)
+\end{proof}
+
+\begin{thmbox}[The Jacobi Identity for the Poisson Bracket]\thmlabel{thm:poisson-jacobi}
+For $f, g, h \in C^\infty(M)$,
+\[
+\{f, \{g, h\}\} + \{g, \{h, f\}\} + \{h, \{f, g\}\} = 0 .
+\]
+\srcline{Assignment~10, Problem~3(e) · submitted solution}
+\leeref{Proposition 22.19(c)}
+\end{thmbox}
+
+\begin{proof}
+\emph{The Jacobi sum.} By Lemma~\ref{lem:poisson-first}(1), $\{f, \varphi\} = \Xi_f(\varphi)$ for every $\varphi \in C^\infty(M)$. Taking $\varphi = \{g, h\} = \omega(\Xi_g, \Xi_h)$, and permuting $f, g, h$ cyclically,
+\[
+\{f, \{g, h\}\} = \Xi_f\big(\omega(\Xi_g, \Xi_h)\big) , \quad \{g, \{h, f\}\} = \Xi_g\big(\omega(\Xi_h, \Xi_f)\big) , \quad \{h, \{f, g\}\} = \Xi_h\big(\omega(\Xi_f, \Xi_g)\big) .
+\]
+Let $J$ be the sum of the three; we show $J = 0$.
+
+\emph{Applying $d\omega = 0$.} Take $(\mathbf{X}, \mathbf{Y}, \mathbf{Z}) = (\Xi_f, \Xi_g, \Xi_h)$ in Lemma~\ref{lem:global-d-two-forms}. The first three terms on the right are the three terms of $J$, and the left side vanishes since $d\omega = 0$. Hence
+\[
+J = \omega([\Xi_f, \Xi_g], \Xi_h) + \omega([\Xi_g, \Xi_h], \Xi_f) + \omega([\Xi_h, \Xi_f], \Xi_g) .
+\]
+\emph{The bracket terms.} By Lemma~\ref{lem:poisson-first}(3) and (2),
+\[
+\omega([\Xi_f, \Xi_g], \Xi_h) = \omega\big(\Xi_{\{f, g\}}, \Xi_h\big) = \{\{f, g\}, h\} = -\{h, \{f, g\}\} ,
+\]
+and cyclically $\omega([\Xi_g, \Xi_h], \Xi_f) = -\{f, \{g, h\}\}$, $\omega([\Xi_h, \Xi_f], \Xi_g) = -\{g, \{h, f\}\}$. So the right-hand side is $-J$.
+
+\emph{Conclusion.} $J = -J$, so $J = 0$.
+\end{proof}
+
+So $C^\infty(M)$ with the Poisson bracket is a Lie algebra (the bracket is bilinear because $f \mapsto \Xi_f$ is linear, by the uniqueness in Proposition~\ref{prop:hamiltonian-field-exists}), and by Lemma~\ref{lem:poisson-first}(3) the map $f \mapsto \Xi_f$ carries the Poisson bracket to the bracket of vector fields.
 
 % ============================================================================
 % Lecture 35 (Mon Nov 30, 2026): homotopy invariance; orientability
@@ -39173,6 +39855,79 @@ $H^1(\mathbb{R}^2 \setminus \{0\}) \cong H^1(S^1) \cong \mathbb{R}$, and $H^k(\m
 \begin{proof}[Working out the example]
 By Example~\ref{ex:punctured-sphere} and Theorem~\ref{thm:homotopy-type-cohomology}, $H^k(\mathbb{R}^m \setminus \{0\}) \cong H^k(S^{m-1})$, the isomorphism being the pullback by the inclusion $S^{m-1} \hookrightarrow \mathbb{R}^m \setminus \{0\}$. For $m = 2$ and $k = 1$, $H^1(S^1) \cong \mathbb{R}$ by Proposition~\ref{prop:h1-circle}. This explains Example~\ref{ex:angle-form-cohomology}: the angle form is closed and not exact on the punctured plane, and every closed one-form there is a multiple of it plus an exact form, because its class is determined by its integral around the unit circle.
 \end{proof}
+
+\subsection{Assignment 10, Problem 4(b): Leaves of the Kernel of a Closed One-Form}\label{sub:hw10-p4b}
+
+\textit{From Assignment~10, Problem~4(b) (submitted). Let $\alpha$ be a closed one-form on $M$ that vanishes nowhere, with kernel $\mathcal{K}$ (Definition~\ref{def:one-form-kernel}); $\mathcal{K}$ is integrable, since $d\alpha = 0$ (Proposition~\ref{prop:kernel-integrable-d}). Through every point there is a hypersurface tangent to $\mathcal{K}$, and it is unique near the point. The Poincaré lemma supplies a local primitive of $\alpha$, and the hypersurfaces are its level sets.}
+
+\begin{lembox}[A Closed One-Form Is Locally Exact]\thmlabel{lem:closed-locally-exact}
+Let $\alpha \in \Omega^1(M)$ be closed and $p \in M$. Then there are an open neighbourhood $U$ of $p$ and $f \in C^\infty(U)$ with $\alpha|_U = df$.
+\srcline{Assignment~10, Problem~4(b) · submitted solution}
+\leeref{Corollary 11.50; Corollary 17.15}
+\end{lembox}
+
+\begin{proof}
+Choose a chart $(V, \psi)$ at $p$ and an open ball $B \subseteq \psi(V)$ centered at $\psi(p)$. Let $U = \psi^{-1}(B)$ and $\varphi = \psi|_U$, a diffeomorphism $U \to B$. Let $\beta = (\varphi^{-1})^*(\alpha|_U) \in \Omega^1(B)$. By the naturality of $d$ (Theorem~\ref{thm:exterior-derivative}(4)), $d\beta = (\varphi^{-1})^*(d\alpha|_U) = 0$. By the Poincaré lemma (Corollary~\ref{cor:poincare-lemma-ball}) there is $g \in C^\infty(B)$ with $\beta = dg$. Let $f = g \circ \varphi$. Since $\varphi^* \circ (\varphi^{-1})^* = (\varphi^{-1} \circ \varphi)^* = \mathrm{id}$ (Lemma~\ref{lem:pullback-forms-functorial}), using naturality again,
+\[
+\alpha|_U = \varphi^*\beta = \varphi^*(dg) = d(\varphi^* g) = d(g \circ \varphi) = df . \qedhere
+\]
+\end{proof}
+
+\begin{propbox}[Hypersurfaces Tangent to the Kernel of a Closed One-Form]\thmlabel{prop:kernel-leaves}
+Let $\alpha$ be a closed one-form on $M$ that vanishes nowhere, with kernel $\mathcal{K}$, and let $p \in M$.
+\begin{enumerate}[nosep]
+\item There is a regular hypersurface $L_p \subseteq M$ (a regular submanifold of an open subset of $M$, of codimension $1$) with $p \in L_p$ and $T_xL_p = \mathcal{K}_x$ for every $x \in L_p$. If $\alpha = df$ on a neighbourhood $U$ of $p$, one can take $L_p = \{ x \in U : f(x) = f(p) \}$.
+\item Any two such hypersurfaces agree in a neighbourhood of $p$.
+\end{enumerate}
+Here $T_xL_p$ is identified with its image in $T_xM$ under the differential of the inclusion.
+\srcline{Assignment~10, Problem~4(b) · submitted solution}
+\leeref{Theorem 19.12 (Frobenius, for distributions of any rank)}
+\end{propbox}
+
+\begin{proof}
+\textit{(One change from the submitted text, which passes to a chart in which $f$ is a coordinate: the level set of $f$ itself is used here, which needs no such chart.)} By Lemma~\ref{lem:closed-locally-exact} there are an open neighbourhood $U$ of $p$ and $f \in C^\infty(U)$ with $\alpha = df$ on $U$. Let $c = f(p)$.
+
+\emph{(1) Existence.} Since $\alpha$ vanishes nowhere, $df_x = \alpha_x \neq 0$ for every $x \in U$, so $f : U \to \mathbb{R}$ is a submersion and $c$ is a regular value. By the regular value theorem (Theorem~\ref{thm:rvt-manifolds}), $L_p = f^{-1}(c)$ is a regular submanifold of $U$ of codimension $1$, with $p \in L_p$, and for $x \in L_p$
+\[
+T_xL_p = \ker f_{*x} = \{ v \in T_xM : df_x(v) = 0 \} = \{ v \in T_xM : \alpha_x(v) = 0 \} = \mathcal{K}_x .
+\]
+\emph{(2) Uniqueness: $f$ is constant on $L'$ near $p$.} Let $L' \subseteq M$ be a regular hypersurface with $p \in L'$ and $T_xL' = \mathcal{K}_x$ for all $x \in L'$, and $\iota : L' \hookrightarrow M$ the inclusion. $L' \cap U$ is an open subset of the $(m-1)$-manifold $L'$ containing $p$, so it contains a coordinate ball $A$ of $L'$ centered at $p$: $A$ is open in $L'$, connected, and $p \in A \subseteq U$. For $x \in A$ and $v \in T_xA = T_xL'$, by the chain rule,
+\[
+d(f \circ \iota|_A)_x(v) = df_x(v) = \alpha_x(v) = 0 ,
+\]
+since $v \in \mathcal{K}_x$. So $f|_A$ has vanishing differential on the connected manifold $A$, and $f \equiv f(p) = c$ on $A$ (Proposition~\ref{prop:zero-differential}). Hence $A \subseteq L_p$.
+
+\emph{$A$ is open in $L_p$.} Let $j : A \to L_p$ be the inclusion. The inclusion $A \hookrightarrow U$ is smooth with image in the regular submanifold $L_p$, so $j$ is smooth (Lemma~\ref{lem:maps-into-submanifold}(2)). Composed with the inclusion $L_p \hookrightarrow U$, $j$ gives the inclusion of $A$, whose differential is injective (Proposition~\ref{prop:submanifold-tangent}); hence $dj_x$ is injective for every $x \in A$. Since $\dim A = \dim L_p = m - 1$, each $dj_x$ is an isomorphism, so $j$ is a local diffeomorphism (Theorem~\ref{thm:local-diffeo-criterion}), in particular an open map. Thus $A$ is open in $L_p$.
+
+\emph{$L'$ and $L_p$ agree near $p$.} Both $L'$ and $L_p$ carry the subspace topology of $M$, and $A$ is open in each, so there are open sets $O_1, O_2 \subseteq M$ with $A = L' \cap O_1 = L_p \cap O_2$. Let $N = O_1 \cap O_2$, an open neighbourhood of $p$. Since $A \subseteq O_1$ and $A \subseteq O_2$,
+\[
+L' \cap N = (L' \cap O_1) \cap O_2 = A \cap O_2 = A , \qquad L_p \cap N = (L_p \cap O_2) \cap O_1 = A \cap O_1 = A .
+\]
+\emph{Two arbitrary hypersurfaces.} If $L'$ and $L''$ both have the property, there are open neighbourhoods $N'$, $N''$ of $p$ with $L' \cap N' = L_p \cap N'$ and $L'' \cap N'' = L_p \cap N''$, and then $L'$ and $L''$ agree on $N' \cap N''$.
+\end{proof}
+
+%% >>> ADDED: figure (not from the assignment)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+\foreach \s/\c in {-0.9/gray!60, -0.3/gray!60, 0.3/blue!70!black, 0.9/gray!60, 1.5/gray!60} {
+  \draw[\c, thick, domain=-2.2:2.2, samples=40, smooth] plot (\x, {\s + 0.15*\x*\x});
+}
+\draw[orange!85!black, very thick] (-1.75,0.6965) -- (-0.45,0.2675);
+\fill (-1.1,0.4815) circle (1.4pt) node[below left, font=\scriptsize] {$p$};
+\node[font=\scriptsize, orange!85!black, anchor=south west] at (-1.3,0.62) {$\mathcal{K}_p$};
+\node[font=\scriptsize, blue!70!black, anchor=west] at (2.3,1.05) {$L_p = \{f = f(p)\}$};
+\node[font=\scriptsize, gray!50!black, anchor=west] at (2.3,-0.2) {other level sets of $f$};
+\node[font=\scriptsize] at (0,-1.4) {$\alpha = df$ near $p$, \ $\mathcal{K}_p = \ker\alpha_p = T_pL_p$};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from the assignment; figure added.)} Proposition~\ref{prop:kernel-leaves}: near $p$ the closed form $\alpha$ is $df$, the hypersurface $L_p$ (blue) is the level set of $f$ through $p$, and its tangent space at each point is the kernel of $\alpha$ (orange, at $p$). The other level sets (grey) are the hypersurfaces through nearby points.
+%% <<< END ADDED
+
+\begin{rembox}[Foliations]\label{rem:foliations}
+The kernel $\mathcal{K} \subseteq TM$ is a subbundle, and the integrability condition extends to subbundles of $TM$ of any rank; it is known as the Frobenius condition. When it holds, for every $p \in M$ there is a unique maximal, connected, immersed submanifold $L_p$ containing $p$ with $T_q(L_p) = \mathcal{K}_q$ at each of its points $q$. The $L_p$ partition $M$. This structure is called a \emph{foliation} of $M$, and the $L_p$ are its \emph{leaves}.
+\srcline{Assignment~10, Problem~4 · stated, not proved}
+\leeref{Theorem 19.12; Theorem 19.21 (global Frobenius theorem)}
+\end{rembox}
 
 \chapter{Orientation and Integration}
 
@@ -40164,7 +40919,7 @@ g = \sum_{i=2}^m \frac{\partial h_i}{\partial x^i} \qquad \text{with } h_2, \ldo
 \[
 Q(s, y) = \int_{-R-1}^{s} \big( f(\sigma, y) - g(y)\, e(\sigma) \big)\, d\sigma .
 \]
-Then $\partial Q/\partial s = f(s, y) - g(y)\, e(s)$. $Q$ is smooth: substituting $\sigma = -R - 1 + u\,(s + R + 1)$ writes it as $(s + R + 1)$ times an integral over $u \in [0, 1]$ of a smooth function of $(u, s, y)$ (Lee, Theorem~C.14). $Q$ has compact support: it vanishes for $s < -R$, because the integrand vanishes there; for $s > R$, because then $Q(s, y) = g(y) - g(y) \cdot 1 = 0$; and for $y \notin [-R, R]^{m-1}$, because then $f(\sigma, y) = 0$ for all $\sigma$ and $g(y) = 0$. So $\operatorname{supp} Q \subseteq [-R, R]^m$.
+Then $\partial Q/\partial s = f(s, y) - g(y)\, e(s)$. $Q$ is smooth, as a partial antiderivative of a smooth function (Lemma~\ref{lem:partial-antiderivative}). $Q$ has compact support: it vanishes for $s < -R$, because the integrand vanishes there; for $s > R$, because then $Q(s, y) = g(y) - g(y) \cdot 1 = 0$; and for $y \notin [-R, R]^{m-1}$, because then $f(\sigma, y) = 0$ for all $\sigma$ and $g(y) = 0$. So $\operatorname{supp} Q \subseteq [-R, R]^m$.
 
 \emph{Conclusion.} Since $e(s)$ does not depend on $y$, $g(y)\, e(s) = \sum_{i=2}^m \partial_i \big( h_i(y)\, e(s) \big)$. So
 \[
@@ -40647,16 +41402,7 @@ the unit normal at $p$, translated to the origin.
 
 $G$ is smooth: $\mathbf{n}$ is smooth as a map into $\mathbb{R}^3$, with values in the regular submanifold $S^2$. The translation to the origin uses that $\mathbb{R}^3$ has translations: all the tangent spaces $T_p\mathbb{R}^3$ are the one space $\mathbb{R}^3$.
 
-The curvature is defined by comparing two top-degree forms on $S$, which is possible by the following general fact.
-
-\begin{lembox}[Top-Degree Forms Are Multiples of a Nowhere-Vanishing Form]\thmlabel{lem:top-form-multiple}
-Let $M$ be a manifold of dimension $m$ and $\nu \in \Omega^m(M)$ with $\nu_p \neq 0$ for every $p$. For every $\omega \in \Omega^m(M)$ there is exactly one function $f : M \to \mathbb{R}$ with $\omega = f\, \nu$, and $f$ is smooth.
-\srcline{not from lecture · filled in}
-\end{lembox}
-
-\begin{proof}
-For each $p$, the space $\Lambda^m T_p^*M$ has dimension $\binom{m}{m} = 1$ (Proposition~\ref{prop:dim-k-forms}), and $\nu_p \neq 0$ is a basis of it. So $\omega_p = f(p)\, \nu_p$ for exactly one number $f(p)$. In a chart $(U, (x^i))$, $\omega = a\, dx^1 \wedge \cdots \wedge dx^m$ and $\nu = b\, dx^1 \wedge \cdots \wedge dx^m$ with $a, b \in C^\infty(U)$ (Definition~\ref{def:smooth-k-form}) and $b$ nowhere zero, so $f = a/b$ on $U$, which is smooth.
-\end{proof}
+The curvature is defined by comparing two top-degree forms on $S$, which is possible by Lemma~\ref{lem:top-form-multiple}: a top-degree form is a unique smooth multiple of a nowhere-vanishing one.
 
 \begin{defbox}[Gaussian Curvature]\deflabel{def:gaussian-curvature}
 The \textbf{Gaussian curvature} of a surface $S$ is the function $\kappa : S \to \mathbb{R}$ such that
@@ -40992,6 +41738,8 @@ On the equator $|z| = 1$, the maps $z \mapsto z^k$ and $z \mapsto \bar z^{\,k}$ 
 The next lecture is on Stokes' theorem, which needs manifolds with boundary.
 
 \appendix
+\bookmarksetup{startatroot}
+\addtocontents{toc}{\protect\addvspace{2.25em}}
 \chapter{Concordance with Lee}\label{app:lee}
 
 These notes follow the course, and Lee's \emph{Introduction to Smooth Manifolds} (2nd ed.) is the course text. The two cover the same mathematics by different routes. The course is more algebraic --- germs, derivations of germs, the ideal $I_p$ --- and it builds tangent spaces from the geometric picture towards the abstract one, where Lee starts abstract. This appendix is for reading the two side by side. It records where the notation differs, where the routes diverge, which parts of Lee each section corresponds to, and, for every result of Lee's cited in these notes, where its counterpart is. Throughout the notes, the line \textsc{Lee}: at the foot of a box gives the same information locally.
@@ -41101,10 +41849,11 @@ Linear algebra & The toolkit of \ref{sec:vector-spaces}, including the pairing t
 \ref{sec:exterior-derivative}\ The exterior derivative & Chapter 14, \emph{The Exterior Derivative} (Proposition 14.23, Theorem 14.24, Proposition 14.26, Example 14.27); Chapter 12, Proposition 12.25 (pullbacks compose) \\
 \ref{sec:de-rham}\ De Rham cohomology & Chapter 17, \emph{The de Rham Cohomology Groups} (Proposition 17.2, Corollary 17.4, Propositions 17.5 and 17.6) \\
 \ref{sec:h1-circle}\ The first cohomology of the circle & Chapter 11, Example 11.36; Chapter 17, Example 17.1, Theorem 17.21 ($n = 1$), Theorem 17.31 (stated) \\
-\ref{sec:contraction}\ Contraction by vector fields & Chapter 14, \emph{Interior Multiplication} (Lemma 14.13), Proposition 14.29; Proposition 14.32 (the formula for $k$-forms, assigned as reading, stated) \\
+\ref{sec:contraction}\ Contraction by vector fields & Chapter 14, \emph{Interior Multiplication} (Lemma 14.13), Proposition 14.29; Proposition 14.32 (the formula for $k$-forms, assigned as reading, stated); Chapter 19, Proposition 19.8 (Assignment~10, Problem~4(a)) \\
 \ref{sec:lie-derivative-forms}\ Lie derivatives of forms & Chapter 12, \emph{Lie Derivatives of Tensor Fields} ((12.8), Lemma 12.30, Propositions 12.32 and 12.36, Theorem 12.37); Chapter 14, Proposition 14.33 \\
-\ref{sec:cartan}\ Cartan's magic formula & Chapter 14, \emph{Lie Derivatives of Differential Forms} (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, \emph{Homotopy Invariance} \\
-\ref{sec:homotopy-invariance}\ Homotopy invariance of de Rham cohomology & Chapter 17, \emph{Homotopy Invariance} (Lemma 17.9, Proposition 17.10, Theorem 17.11) and \emph{Computations Using Homotopy Invariance} (Theorems 17.13 and 17.14); Appendix A, \emph{Homotopy and the Fundamental Group}; Theorems 6.26 and 6.29 \\
+\ref{sec:cartan}\ Cartan's magic formula & Chapter 14, \emph{Lie Derivatives of Differential Forms} (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, \emph{Homotopy Invariance}; Assignment~10, Problems~1 and~2: Chapter 12, Corollary 12.33 \\
+\ref{sec:symplectic-fields}\ Symplectic and Hamiltonian vector fields & Chapter 22, \emph{Hamiltonian Vector Fields} and \emph{Poisson Brackets} (Propositions 22.16, 22.17, 22.19), with the opposite sign of the Hamiltonian field; Chapter 14, Proposition 14.32 \\
+\ref{sec:homotopy-invariance}\ Homotopy invariance of de Rham cohomology & Chapter 17, \emph{Homotopy Invariance} (Lemma 17.9, Proposition 17.10, Theorem 17.11) and \emph{Computations Using Homotopy Invariance} (Theorems 17.13 and 17.14); Appendix A, \emph{Homotopy and the Fundamental Group}; Theorems 6.26 and 6.29; Assignment~10, Problem~4(b): Corollary 17.15, Chapter 19 (Theorems 19.12 and 19.21, stated) \\
 \ref{sec:orientability}\ Orientability & Chapter 15, \emph{Orientations of Manifolds} (consistently oriented atlases, Proposition 15.6); Chapter 16, \emph{Integration of Differential Forms} (Proposition 16.1) \\
 \ref{sec:integration-forms}\ Integration of forms on oriented manifolds & Chapter 16, \emph{Integration of Differential Forms} and \emph{Integration on Manifolds} ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 \\
 \ref{sec:orientation-forms}\ Orientation forms & Chapter 15, \emph{Orientations of Vector Spaces} (Proposition 15.3) and \emph{Orientations of Manifolds} (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) \\
@@ -41283,10 +42032,12 @@ Proposition 11.20 & Cor.~\ref{cor:df-properties} \\
 Proposition 11.25 & Prop.~\ref{prop:pullback-d}, Cor.~\ref{cor:pullback-d-forms} \\
 Example 11.36 & Ex.~\ref{ex:angle-form-cohomology} \\
 Problem 11-4 & Def.~\ref{def:Ip}, Def.~\ref{def:Ip-square}, Prop.~\ref{prop:second-order}, Prop.~\ref{prop:ideal-basis}, Thm.~\ref{thm:cotangent-ideal} \\
+Corollary 11.50 & Lem.~\ref{lem:closed-locally-exact} \\
 Exercise 12.17 & Lem.~\ref{lem:k-form-permutation} \\
 Proposition 12.25 & Lem.~\ref{lem:pullback-forms-functorial} \\
 Lemma 12.30 & Lem.~\ref{lem:lie-derivative-form-smooth} \\
 Proposition 12.32 & Thm.~\ref{thm:lie-derivative-form-properties} \\
+Corollary 12.33 & Lem.~\ref{lem:lie-derivative-on-fields} \\
 Proposition 12.36 & Thm.~\ref{thm:lie-derivative-form-properties}, Cor.~\ref{cor:lie-zero-invariant} \\
 Theorem 12.37 & Cor.~\ref{cor:lie-zero-invariant} \\
 Lemma 14.1 & Lem.~\ref{lem:alternating-dependent} \\
@@ -41307,7 +42058,7 @@ Theorem 14.24 & Def.~\ref{def:d-properties}, Thm.~\ref{thm:exterior-derivative},
 Proposition 14.26 & Def.~\ref{def:d-properties}, Thm.~\ref{thm:exterior-derivative} \\
 Example 14.27 & Ex.~\ref{ex:d-r3} \\
 Proposition 14.29 & Thm.~\ref{thm:d-one-form-global} \\
-Proposition 14.32 & Thm.~\ref{thm:global-d-k} \\
+Proposition 14.32 & Thm.~\ref{thm:global-d-k}, Lem.~\ref{lem:global-d-two-forms} \\
 Proposition 14.33 & Thm.~\ref{thm:lie-derivative-form-properties} \\
 Theorem 14.35 & Thm.~\ref{thm:cartan} \\
 Corollary 14.36 & Thm.~\ref{thm:lie-derivative-form-properties}, Cor.~\ref{cor:lie-linear-in-X} \\
@@ -41340,6 +42091,7 @@ Proposition 17.10 & Thm.~\ref{thm:homotopy-cohomology}, Lem.~\ref{lem:slice-coho
 Theorem 17.11 & Thm.~\ref{thm:homotopy-type-cohomology} \\
 Theorem 17.13 & Cor.~\ref{cor:contractible-cohomology} \\
 Theorem 17.14 & Cor.~\ref{cor:poincare-lemma-ball} \\
+Corollary 17.15 & Lem.~\ref{lem:closed-locally-exact} \\
 Theorem 17.21 & Prop.~\ref{prop:h1-circle} \\
 Theorem 17.26 & Thm.~\ref{thm:inv-dim} \\
 Lemma 17.27 & Lem.~\ref{lem:line-good}, Prop.~\ref{prop:balls-good} \\
@@ -41349,6 +42101,8 @@ Theorem 17.35 & Def.~\ref{def:degree}, Lem.~\ref{lem:regular-value-finite}, Thm.
 Proposition 17.36 & Prop.~\ref{prop:degree-composite}, Prop.~\ref{prop:degree-homotopy} \\
 Example 19.1 & Ex.~\ref{ex:no-integral-surface} \\
 Proposition 19.3 & Cor.~\ref{cor:integral-submanifold-necessary} \\
+Proposition 19.8 & Prop.~\ref{prop:kernel-integrable-d} \\
+Theorem 19.12 & Prop.~\ref{prop:kernel-leaves} \\
 Theorem 20.1 & Prop.~\ref{prop:one-parameter-subgroup}, Prop.~\ref{prop:one-parameter-converse} \\
 Proposition 20.2 & Thm.~\ref{thm:exp-matrix}, Lem.~\ref{lem:matrix-exp-series} \\
 Example 20.4 & Thm.~\ref{thm:exp-matrix} \\
@@ -41368,6 +42122,9 @@ Theorem 21.20 & Def.~\ref{def:homogeneous-topology}, Prop.~\ref{prop:homog-basep
 Example 21.21 & Prop.~\ref{prop:On-transitive}, Prop.~\ref{prop:grassmann-isotropy}, Cor.~\ref{cor:grassmannian} \\
 Proposition 21.34 & Thm.~\ref{thm:GL-two-components} \\
 Proposition 21.35 & Prop.~\ref{prop:GL-disconnected}, Thm.~\ref{thm:GL-two-components} \\
+Proposition 22.16 & Cor.~\ref{cor:conservation-energy} \\
+Proposition 22.17 & Prop.~\ref{prop:symplectic-iff-closed}, Prop.~\ref{prop:hamiltonian-iff-exact}, Cor.~\ref{cor:symplectic-h1} \\
+Proposition 22.19 & Lem.~\ref{lem:poisson-first}, Thm.~\ref{thm:poisson-jacobi} \\
 Example A.4 & Ex.~\ref{ex:r-discrete} \\
 Example A.5 & Ex.~\ref{ex:metric-t2}, Prop.~\ref{fact:metric} \\
 Proposition A.16 & Lem.~\ref{lem:countable-subcover} \\
@@ -41388,6 +42145,7 @@ Proposition A.60 & Lem.~\ref{lem:compact-exhaustion} \\
 Proposition A.78 & Prop.~\ref{prop:circle-lift} \\
 Corollary B.21 & Prop.~\ref{fact:linalg} \\
 Proposition B.24 & Prop.~\ref{fact:linalg} \\
+Theorem C.14 & Lem.~\ref{lem:partial-antiderivative} \\
 Theorem C.15 & Lem.~\ref{lem:hadamard}, Lem.~\ref{lem:taylor-hadamard} \\
 Proposition C.18 & Lem.~\ref{lem:measure-zero-basic} \\
 Corollary C.25 & Lem.~\ref{lem:measure-zero-basic} \\

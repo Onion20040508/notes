@@ -10,7 +10,7 @@ tags: [chapter, differentiable-manifolds]
 *Lecture 28. This chapter and the two after it ([[· 12 Differential Forms and De Rham Cohomology|Chapter 12]], [[· 13 Orientation and Integration|Chapter 13]]), planned to run until Thanksgiving, are differential forms and Stokes' theorem; they follow Lee, Chapters 14–16. They will need manifolds with boundary, orientations, integrals of forms, and the general Stokes theorem $\int_{\partial S} \alpha = \int_S d\alpha$. This chapter opens with the theorem to be generalized, recalled from Calculus III in this course's notation ([[§73 Stokes' Theorem in Calculus III|§73]]); [[§74 The Integrand Is a Two-Form|§74]] reads its surface integrand as a two-form, and the multilinear algebra of $k$-forms follows: [[§75 Multilinear Algebra|§75]] defines the linear $k$-forms on a vector space and finds a basis of $\Lambda^k V^{\ast}$, and [[§76 Shuffles|§76]]–[[§78 Properties of the Wedge Product|§78]] (Lectures 29–30) build the wedge product: the shuffles, the permutations over which it sums ([[§76 Shuffles|§76]]); its definition, why it is alternating, and the first cases ([[§77 The Wedge Product|§77]]); and its properties, bilinear, associative and graded anticommutative, with a product of one-forms a determinant ([[§78 Properties of the Wedge Product|§78]]). [[§79 Pullbacks of Linear Forms|§79]] (Lecture 31) pulls linear forms back by a linear map, by minors of its matrix and in top degree by its determinant. The whole chapter is algebra on one vector space; [[· 12 Differential Forms and De Rham Cohomology|Chapter 12]] puts it on the tangent spaces of a manifold.*
 
 **Builds on:** [[· 2 Topological Groups and Homogeneous Spaces|2 Topological Groups and Homogeneous Spaces]] (9), [[· 3 Smooth Structures|3 Smooth Structures]] (8), [[· 5 Submersions, Immersions and Submanifolds|5 Submersions, Immersions and Submanifolds]] (1)
-**Used by:** [[· 12 Differential Forms and De Rham Cohomology|12 Differential Forms and De Rham Cohomology]] (28), [[· 13 Orientation and Integration|13 Orientation and Integration]] (9)
+**Used by:** [[· 12 Differential Forms and De Rham Cohomology|12 Differential Forms and De Rham Cohomology]] (33), [[· 13 Orientation and Integration|13 Orientation and Integration]] (8)
 **Builds on (other subjects):** —
 
 ## Sections
@@ -24,7 +24,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§74 The Integrand Is a Two-Form#^lem-74-1|Lemma §74.1: Properties of dx^i wedge dx^j]]: 97 later results
-- [[§75 Multilinear Algebra#^lem-75-1|Lemma §75.1: Permuting the Entries of a k-Form]]: 96 later results
-- [[§75 Multilinear Algebra#^lem-75-2|Lemma §75.2: Alternating Forms Vanish on Dependent Vectors]]: 93 later results
-- [[§75 Multilinear Algebra#^cor-75-3|Corollary §75.3: No Nonzero k-Forms of Degree above the Dimension]]: 92 later results
+- [[§74 The Integrand Is a Two-Form#^lem-74-1|Lemma §74.1: Properties of dx^i wedge dx^j]]: 117 later results
+- [[§75 Multilinear Algebra#^lem-75-1|Lemma §75.1: Permuting the Entries of a k-Form]]: 116 later results
+- [[§75 Multilinear Algebra#^lem-75-2|Lemma §75.2: Alternating Forms Vanish on Dependent Vectors]]: 113 later results
+- [[§75 Multilinear Algebra#^cor-75-3|Corollary §75.3: No Nonzero k-Forms of Degree above the Dimension]]: 112 later results

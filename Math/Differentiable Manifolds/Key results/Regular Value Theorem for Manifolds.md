@@ -33,6 +33,7 @@ tags: [differentiable-manifolds, hub]
 - [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-1|Proposition §48.1: The Normal Bundle Is a Submanifold]]
 - [[§63 Sard's Theorem#^thm-63-3|Theorem §63.3: Sard's Theorem]]
 - [[§71 The Exponential Map#^ex-71-5|Example §71.5: Three One-Parameter Subgroups of SL(2,ℝ)]]
+- [[§88 Homotopy Invariance of De Rham Cohomology#^prop-88-11|Proposition §88.11: Hypersurfaces Tangent to the Kernel of a Closed One-Form]]
 
 ## Connections
 - **Used for.** Every fibre of a submersion is a submanifold ([[§38 The Regular Value Theorem for Manifolds#^cor-38-3|§38.3]]), in particular every fibre of a fibration ([[§45 Fibrations#^prop-45-2|§45.2]]). It contains the Euclidean versions, with the same smooth structure and tangent spaces ([[§38 The Regular Value Theorem for Manifolds#^prop-38-4|§38.4]], [[§38 The Regular Value Theorem for Manifolds#^rem-38-1|The Regular Value Theorems — Old and New]]).

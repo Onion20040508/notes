@@ -39,8 +39,8 @@ tags: [differentiable-manifolds, hub]
 - [[§38 The Regular Value Theorem for Manifolds#^thm-38-2|Theorem §38.2: The Regular Value Theorem for Manifolds]]
 - [[§38 The Regular Value Theorem for Manifolds#^prop-38-4|Proposition §38.4: The Old and New Versions Agree]]
 - [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^ex-48-1|Example §48.1: Focal Points of the Parabola]]
-- [[§95 Properties and Applications of the Degree#^lem-95-4|Lemma §95.4: The Gaussian Curvature Is a Determinant]]
-- [[§95 Properties and Applications of the Degree#^lem-95-5|Lemma §95.5: The Gauss Map of a Graph at a Critical Point]]
+- [[§96 Properties and Applications of the Degree#^lem-96-4|Lemma §96.4: The Gaussian Curvature Is a Determinant]]
+- [[§96 Properties and Applications of the Degree#^lem-96-5|Lemma §96.5: The Gauss Map of a Graph at a Critical Point]]
 
 ## Connections
 - **Used for.** The tangent spaces of the classical groups at I: Skew(n) for O(n), skew-Hermitian matrices for U(n), trace-zero matrices for SL(n,ℝ) ([[§25 The Geometric Tangent Space#^thm-25-5|§25.5]]). It is the input to the [[Transverse Preimage Theorem]], to transverse intersections ([[§26 Transversality#^prop-26-5|§26.5]]) and to [[Ambient and Abstract Tangent Spaces Agree]], and the [[Regular Value Theorem for Manifolds]] generalizes it to ι_*(T_pS) = ker F_*p.

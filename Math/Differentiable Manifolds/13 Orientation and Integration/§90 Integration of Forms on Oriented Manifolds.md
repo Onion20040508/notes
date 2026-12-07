@@ -2,41 +2,41 @@
 type: section
 subject: "[[Differentiable Manifolds]]"
 chapter: 13
-section: 89
+section: 90
 tags: [differentiable-manifolds, math591]
 ---
-← [[§88 Orientability]] · ↑ [[· 13 Orientation and Integration]] · [[§90 Orientation Forms]] →
+← [[§89 Orientability]] · ↑ [[· 13 Orientation and Integration]] · [[§91 Orientation Forms]] →
 
 *Stage: forms — Orientation-preserving diffeomorphisms leave integrals of top-degree forms unchanged; positive charts and a partition of unity then define the integral of a compactly supported top-degree form on an oriented manifold, independently of the choices.*
 
-*(Lecture 36.)* The first topic is the integration of forms on manifolds, using the definitions of [[§88 Orientability|§88]]. The lecture opened with a question from the class, whether integration on a manifold depends on a metric; the answer is the remark *Other Theories of Integration* below.
+*(Lecture 36.)* The first topic is the integration of forms on manifolds, using the definitions of [[§89 Orientability|§89]]. The lecture opened with a question from the class, whether integration on a manifold depends on a metric; the answer is the remark *Other Theories of Integration* below.
 
 > [!remark] Remark: Notation of Lecture 36
-> - *Compact supports.* $\Omega^k_0(M)$ is the space of smooth $k$-forms with compact support (Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-1|§89.1]]); the board writes “$\Omega^m_0$, compact supp”.
-> - *Jacobians.* The board writes $F'(p)$ for the Jacobian matrix, as in Definition [[§7 The Regular Value Theorem#^def-7-1|§7.1]] and Theorem [[§25 The Geometric Tangent Space#^thm-25-3|§25.3]]; [[§88 Orientability|§88]] writes $DF$. They are the same matrix.
-> - *o.p.* abbreviates orientation preserving (Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-3|§89.3]]).
+> - *Compact supports.* $\Omega^k_0(M)$ is the space of smooth $k$-forms with compact support (Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-1|§90.1]]); the board writes “$\Omega^m_0$, compact supp”.
+> - *Jacobians.* The board writes $F'(p)$ for the Jacobian matrix, as in Definition [[§7 The Regular Value Theorem#^def-7-1|§7.1]] and Theorem [[§25 The Geometric Tangent Space#^thm-25-3|§25.3]]; [[§89 Orientability|§89]] writes $DF$. They are the same matrix.
+> - *o.p.* abbreviates orientation preserving (Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-3|§90.3]]).
 > - *Two sets of data.* The integral is defined from finitely many positive charts $(U_i, \varphi_i)_{i \in I}$ and a partition of unity $(\chi_i)_{i \in I}$; a second choice is $(V_j, \psi_j)_{j \in J}$ with $(\sigma_j)_{j \in J}$. Here $\sigma_j$ is a function, not a permutation.
-> - *Charts of an atlas.* In [[§90 Orientation Forms|§90]] the charts of an atlas are $\varphi_\alpha = (x_\alpha^1, \ldots, x_\alpha^m)$, $\alpha \in \mathcal{A}$, with coordinate fields $\partial/\partial x_\alpha^j$ on $U_\alpha$. The index $\alpha$ names a chart; it is not a form.
+> - *Charts of an atlas.* In [[§91 Orientation Forms|§91]] the charts of an atlas are $\varphi_\alpha = (x_\alpha^1, \ldots, x_\alpha^m)$, $\alpha \in \mathcal{A}$, with coordinate fields $\partial/\partial x_\alpha^j$ on $U_\alpha$. The index $\alpha$ names a chart; it is not a form.
 > - *Orientation forms* are written $\nu$ (Lee: $\omega$). Tangent vectors are $v^1, \ldots, v^m$ (the board: $v_1, \ldots, v_m$).
 > - *Bases.* In the last part the board writes $b_i = \sum_j m_i^{\,j} f_j$ for a change of basis; since $m$ is the dimension, the notes write $a_i^{\,j}$.
 
-^rem-89-1
+^rem-90-1
 
 > [!remark] Remark: Other Theories of Integration
 > There are other theories of integration on manifolds, which integrate other objects. One can integrate densities; a Riemannian metric gives a natural density, so on a Riemannian manifold one can integrate functions. MATH 591 covers the integration of forms. These are different objects, and forms need no metric: one only needs to orient the manifold.
 >
 > *Source: Lecture 36 · question in class*
 
-^rem-89-2
+^rem-90-2
 
-> [!definition] Definition §89.1: Support of a Form
+> [!definition] Definition §90.1: Support of a Form
 > The **support** of a $k$-form $\omega$ on $M$ is the closure $\operatorname{supp}\omega = \overline{\{p \in M : \omega_p \neq 0\}}$, as for functions (Definition [[§56 Vector Fields#^def-56-10|§56.10]]). The space of smooth $k$-forms with compact support is written $\Omega^k_0(M)$; the board writes “compact supp” over the index $0$.
 >
 > *Source: Lecture 36 · filled in*
 
-^def-89-1
+^def-90-1
 
-> [!definition] Definition §89.2: Integral over an Open Subset of $\mathbb{R}^m$
+> [!definition] Definition §90.2: Integral over an Open Subset of $\mathbb{R}^m$
 > Let $U \subseteq \mathbb{R}^m$ be open and $\omega = f\, dx^1 \wedge \cdots \wedge dx^m \in \Omega^m_0(U)$. Then
 >
 > $$
@@ -49,24 +49,24 @@ tags: [differentiable-manifolds, math591]
 >
 > *Lee: Ch. 16, Integration of Differential Forms*
 
-^def-89-2
+^def-90-2
 
 > [!remark]- Connections
-> - On all of $\mathbb{R}^m$: [[§88 Orientability#^def-88-1|Def. §88.1]]; the invariance statement there, [[§88 Orientability#^prop-88-2|Prop. §88.2]], is the case $U = V = \mathbb{R}^m$ of [[§89 Integration of Forms on Oriented Manifolds#^thm-89-2|Thm. §89.2]].
+> - On all of $\mathbb{R}^m$: [[§89 Orientability#^def-89-1|Def. §89.1]]; the invariance statement there, [[§89 Orientability#^prop-89-2|Prop. §89.2]], is the case $U = V = \mathbb{R}^m$ of [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2|Thm. §90.2]].
 > - The generalized Stokes theorem of MATH 452, where forms are integrated over parametrized sets: [[§40 The Generalized Stokes' Theorem|452 §40]].
 
-Forms are always integrated in the degree equal to the dimension. In the notation $\int_U \omega$ there are no $d$'s: all of them are inside the form, already implicit. *(Filled in.)* Extending $f$ by zero outside $\operatorname{supp} f$ gives a function in $C^\infty_0(\mathbb{R}^m)$, and $\int_U \omega$ is the integral of Definition [[§88 Orientability#^def-88-1|§88.1]] of the extended form. The integral is linear in $\omega$.
+Forms are always integrated in the degree equal to the dimension. In the notation $\int_U \omega$ there are no $d$'s: all of them are inside the form, already implicit. *(Filled in.)* Extending $f$ by zero outside $\operatorname{supp} f$ gives a function in $C^\infty_0(\mathbb{R}^m)$, and $\int_U \omega$ is the integral of Definition [[§89 Orientability#^def-89-1|§89.1]] of the extended form. The integral is linear in $\omega$.
 
-> [!definition] Definition §89.3: Orientation-Preserving Diffeomorphism
+> [!definition] Definition §90.3: Orientation-Preserving Diffeomorphism
 > Let $U, V \subseteq \mathbb{R}^m$ be open and $F : V \to U$ a diffeomorphism. $F$ is **orientation preserving** (o.p.) if $\det F'(p) > 0$ for every $p \in V$, where $F'(p)$ is the Jacobian matrix (Definition [[§7 The Regular Value Theorem#^def-7-1|§7.1]]). It is **orientation reversing** if $\det F'(p) < 0$ for every $p \in V$.
 >
 > *Source: Lecture 36*
 >
 > *Lee: Ch. 15, Orientations of Manifolds; Exercise 15.14*
 
-^def-89-3
+^def-90-3
 
-> [!theorem] Lemma §89.1: Orientation-Preserving Diffeomorphisms Compose
+> [!theorem] Lemma §90.1: Orientation-Preserving Diffeomorphisms Compose
 > Let $F : V \to U$ and $G : U \to W$ be orientation-preserving diffeomorphisms between open subsets of $\mathbb{R}^m$.
 >
 > 1. $G \circ F$ is orientation preserving.
@@ -76,16 +76,16 @@ Forms are always integrated in the degree equal to the dimension. In the notatio
 >
 > *Lee: Exercise 15.14*
 
-^lem-89-1
+^lem-90-1
 
 > [!proof]+ Proof
 > *(Lecture 36 stated (1), as the observation that makes the theory self-consistent; (2) is filled in.)* *(1)* By the chain rule (Corollary [[§30 The Differential in Coordinates#^cor-30-3|§30.3]]), $(G \circ F)'(p) = G'(F(p))\, F'(p)$; the determinant of a product is the product of the determinants, and a product of positive numbers is positive. *(2)* $(F^{-1})'(F(p)) = F'(p)^{-1}$ has determinant $1/\det F'(p) > 0$.
 
-^pf-89-1
+^pf-90-1
 
 *Uses:* [[§30 The Differential in Coordinates#^cor-30-3|§30.3]]
 
-> [!theorem] Theorem §89.2: Integrals Are Invariant under Orientation-Preserving Diffeomorphisms
+> [!theorem] Theorem §90.2: Integrals Are Invariant under Orientation-Preserving Diffeomorphisms
 > Let $F : V \to U$ be a diffeomorphism between open subsets of $\mathbb{R}^m$ and $\omega \in \Omega^m_0(U)$.
 >
 > 1. If $F$ is orientation preserving, then $\displaystyle\int_V F^{\ast}\omega = \int_U \omega$.
@@ -95,16 +95,16 @@ Forms are always integrated in the degree equal to the dimension. In the notatio
 >
 > *Lee: Proposition 16.3*
 
-^thm-89-2
+^thm-90-2
 
 > [!proof]+ Proof
-> *(Lecture 36 stated (1), as the change of variables formula plus $\det F' > 0$, and mentioned (2) without writing it; written out as in Proposition [[§88 Orientability#^prop-88-2|§88.2]].)* Write $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ with $f \in C^\infty_0(U)$. By Corollary [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], $F^{\ast}\omega = (f \circ F)\, \det F'\; dy^1 \wedge \cdots \wedge dy^m$, whose coefficient vanishes outside the compact set $F^{-1}(\operatorname{supp} f)$; so $F^{\ast}\omega \in \Omega^m_0(V)$, and by Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-2|§89.2]] $\int_V F^{\ast}\omega = \int_V (f \circ F)\, \det F'\; dy^1 \cdots dy^m$. If $\det F' > 0$, the absolute value in the change of variables formula (Theorem [[§88 Orientability#^thm-88-1|§88.1]]) disappears, and the right-hand side is $\int_U f\; dx^1 \cdots dx^m = \int_U \omega$. If $\det F' < 0$, then $\det F' = -|\det F'|$ and the same theorem gives $-\int_U \omega$.
+> *(Lecture 36 stated (1), as the change of variables formula plus $\det F' > 0$, and mentioned (2) without writing it; written out as in Proposition [[§89 Orientability#^prop-89-2|§89.2]].)* Write $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ with $f \in C^\infty_0(U)$. By Corollary [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], $F^{\ast}\omega = (f \circ F)\, \det F'\; dy^1 \wedge \cdots \wedge dy^m$, whose coefficient vanishes outside the compact set $F^{-1}(\operatorname{supp} f)$; so $F^{\ast}\omega \in \Omega^m_0(V)$, and by Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]] $\int_V F^{\ast}\omega = \int_V (f \circ F)\, \det F'\; dy^1 \cdots dy^m$. If $\det F' > 0$, the absolute value in the change of variables formula (Theorem [[§89 Orientability#^thm-89-1|§89.1]]) disappears, and the right-hand side is $\int_U f\; dx^1 \cdots dx^m = \int_U \omega$. If $\det F' < 0$, then $\det F' = -|\det F'|$ and the same theorem gives $-\int_U \omega$.
 
-^pf-89-2
+^pf-90-2
 
-*Uses:* [[§88 Orientability#^prop-88-2|§88.2]], [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], [[§89 Integration of Forms on Oriented Manifolds#^def-89-2|Def. §89.2]], [[§88 Orientability#^thm-88-1|§88.1]]
+*Uses:* [[§89 Orientability#^prop-89-2|§89.2]], [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|Def. §90.2]], [[§89 Orientability#^thm-89-1|§89.1]]
 
-On a manifold, $F$ will be replaced by the transition maps between coordinate patches, and that prompts the definition of [[§88 Orientability|§88]].
+On a manifold, $F$ will be replaced by the transition maps between coordinate patches, and that prompts the definition of [[§89 Orientability|§89]].
 
 *Orientable and oriented* (Lecture 36). $M$ is orientable if there exists a $C^\infty$ atlas $\mathcal{A} = (\varphi_\alpha)_{\alpha \in \mathcal{A}}$ such that for all $\alpha, \beta$, the transition map $\varphi_\alpha \circ \varphi_\beta^{-1}$ is an o.p. diffeomorphism where defined:
 
@@ -112,40 +112,40 @@ $$
 (\ast) \qquad \det\big( \varphi_\alpha \circ \varphi_\beta^{-1} \big)' > 0 \quad \text{on } \varphi_\beta(U_\alpha \cap U_\beta) .
 $$
 
-This is an oriented atlas (Definition [[§88 Orientability#^def-88-2|§88.2]]). Not all manifolds are orientable. The next lemma shows that this agrees with Definition [[§88 Orientability#^def-88-4|§88.4]], where an orientable manifold is one with an orientation, an oriented atlas that is maximal among oriented atlases.
+This is an oriented atlas (Definition [[§89 Orientability#^def-89-2|§89.2]]). Not all manifolds are orientable. The next lemma shows that this agrees with Definition [[§89 Orientability#^def-89-4|§89.4]], where an orientable manifold is one with an orientation, an oriented atlas that is maximal among oriented atlases.
 
-> [!theorem] Lemma §89.3: An Oriented Atlas Determines an Orientation
+> [!theorem] Lemma §90.3: An Oriented Atlas Determines an Orientation
 > Let $\mathcal{A}_0$ be an oriented atlas of $M$. Let $\mathcal{A}$ be the set of all smooth charts $(U, \varphi)$ of $M$ such that $\varphi \circ \varphi_\alpha^{-1}$ and $\varphi_\alpha \circ \varphi^{-1}$ are o.p. for every $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$. Then $\mathcal{A}$ is an orientation containing $\mathcal{A}_0$, and it is the only orientation containing $\mathcal{A}_0$. In particular, $M$ has an oriented atlas if and only if it has an orientation.
 >
 > *Source: not from lecture · filled in*
 >
 > *Lee: Proposition 15.6*
 
-^lem-89-3
+^lem-90-3
 
 > [!proof]+ Proof
-> *(It reconciles the two forms of the definition.)* $\mathcal{A}_0 \subseteq \mathcal{A}$, since $\mathcal{A}_0$ is oriented (the inverses are o.p. by Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1|§89.1]](2)), so $\mathcal{A}$ is an atlas. *$\mathcal{A}$ is oriented.* Let $(U, \varphi), (V, \psi) \in \mathcal{A}$ and $p \in U \cap V$; choose $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$ at $p$. Near $\psi(p)$, $\varphi \circ \psi^{-1} = (\varphi \circ \varphi_\alpha^{-1}) \circ (\varphi_\alpha \circ \psi^{-1})$, a composite of o.p. maps, so its Jacobian determinant is positive at $\psi(p)$ (Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1|§89.1]](1)). *Maximal and unique.* If $\mathcal{A}'$ is any oriented atlas containing $\mathcal{A}_0$, every chart of $\mathcal{A}'$ has o.p. transitions with the charts of $\mathcal{A}_0$, so $\mathcal{A}' \subseteq \mathcal{A}$. Hence $\mathcal{A}$ is contained in no strictly larger oriented atlas, and an orientation containing $\mathcal{A}_0$ is contained in $\mathcal{A}$, and therefore equals it by its own maximality.
+> *(It reconciles the two forms of the definition.)* $\mathcal{A}_0 \subseteq \mathcal{A}$, since $\mathcal{A}_0$ is oriented (the inverses are o.p. by Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-1|§90.1]](2)), so $\mathcal{A}$ is an atlas. *$\mathcal{A}$ is oriented.* Let $(U, \varphi), (V, \psi) \in \mathcal{A}$ and $p \in U \cap V$; choose $(U_\alpha, \varphi_\alpha) \in \mathcal{A}_0$ at $p$. Near $\psi(p)$, $\varphi \circ \psi^{-1} = (\varphi \circ \varphi_\alpha^{-1}) \circ (\varphi_\alpha \circ \psi^{-1})$, a composite of o.p. maps, so its Jacobian determinant is positive at $\psi(p)$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-1|§90.1]](1)). *Maximal and unique.* If $\mathcal{A}'$ is any oriented atlas containing $\mathcal{A}_0$, every chart of $\mathcal{A}'$ has o.p. transitions with the charts of $\mathcal{A}_0$, so $\mathcal{A}' \subseteq \mathcal{A}$. Hence $\mathcal{A}$ is contained in no strictly larger oriented atlas, and an orientation containing $\mathcal{A}_0$ is contained in $\mathcal{A}$, and therefore equals it by its own maximality.
 
-^pf-89-3
+^pf-90-3
 
-*Uses:* [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1|§89.1]]
+*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-1|§90.1]]
 
-> [!definition] Definition §89.4: Oriented Manifold
-> An **oriented manifold** is a pair $(M, \mathcal{A})$, where $\mathcal{A}$ is an orientation of $M$ (Definition [[§88 Orientability#^def-88-3|§88.3]]): an atlas with property $(\ast)$, maximal among the atlases with that property. The charts in $\mathcal{A}$ are called **positive charts**.
+> [!definition] Definition §90.4: Oriented Manifold
+> An **oriented manifold** is a pair $(M, \mathcal{A})$, where $\mathcal{A}$ is an orientation of $M$ (Definition [[§89 Orientability#^def-89-3|§89.3]]): an atlas with property $(\ast)$, maximal among the atlases with that property. The charts in $\mathcal{A}$ are called **positive charts**.
 >
 > *Source: Lecture 36*
 >
 > *Lee: Ch. 15, Orientations of Manifolds*
 
-^def-89-4
+^def-90-4
 
-**Transcription notes (Lecture 36).** The handwritten notes write “$M$ is oriented iff $\exists$ a $C^\infty$ atlas \ldots”; the property defined is orientability (“$M$ is orientable if and only if there exists”), and an oriented manifold is the pair. They also write “a maximal $C^\infty$ atlas s.t. $(\ast)$ holds”; as in the transcription note of [[§88 Orientability|§88]], the atlas is maximal among those satisfying $(\ast)$, since a maximal atlas in the sense of Definition [[§17 Differentiable Structures#^def-17-10|§17.10]] never satisfies $(\ast)$ (Example [[§88 Orientability#^ex-88-1|§88.1]]).
+**Transcription notes (Lecture 36).** The handwritten notes write “$M$ is oriented iff $\exists$ a $C^\infty$ atlas \ldots”; the property defined is orientability (“$M$ is orientable if and only if there exists”), and an oriented manifold is the pair. They also write “a maximal $C^\infty$ atlas s.t. $(\ast)$ holds”; as in the transcription note of [[§89 Orientability|§89]], the atlas is maximal among those satisfying $(\ast)$, since a maximal atlas in the sense of Definition [[§17 Differentiable Structures#^def-17-10|§17.10]] never satisfies $(\ast)$ (Example [[§89 Orientability#^ex-89-1|§89.1]]).
 
-Lecture 36 announced here, for later, that a connected orientable manifold has exactly two orientations, and one with $25$ connected components, each orientable, has $2^{25}$. This is Proposition [[§90 Orientation Forms#^prop-90-4|§90.4]].
+Lecture 36 announced here, for later, that a connected orientable manifold has exactly two orientations, and one with $25$ connected components, each orientable, has $2^{25}$. This is Proposition [[§91 Orientation Forms#^prop-91-4|§91.4]].
 
 *Integrating a form.* To close the circle of ideas, here is the definition of the integral, before returning to orientability. Positive charts cover $M$, so the support of a compactly supported form is covered by finitely many of them.
 
-> [!definition] Definition §89.5: Integral of a Top-Degree Form on an Oriented Manifold
+> [!definition] Definition §90.5: Integral of a Top-Degree Form on an Oriented Manifold
 > Let $(M, \mathcal{A})$ be an oriented manifold of dimension $m$ and $\omega \in \Omega^m_0(M)$. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(U_i, \varphi_i)_{i \in I}$, and let $(\chi_i)_{i \in I}$ be a partition of unity of $\bigcup_{i \in I} U_i$ subordinate to $\{U_i\}$ (Theorem [[§65 Partitions of Unity#^thm-65-7|§65.7]]), so that $\operatorname{supp}\chi_i \subseteq U_i$ for every $i$. Define
 >
 > $$
@@ -156,26 +156,26 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 >
 > *Lee: Ch. 16, Integration on Manifolds (16.2)*
 
-^def-89-5
+^def-90-5
 
 > [!remark]- Connections
-> - Partitions of unity: [[§65 Partitions of Unity|§65]]; oriented atlases and orientations: [[§88 Orientability#^def-88-2|Def. §88.2]], [[§88 Orientability#^def-88-3|Def. §88.3]].
+> - Partitions of unity: [[§65 Partitions of Unity|§65]]; oriented atlases and orientations: [[§89 Orientability#^def-89-2|Def. §89.2]], [[§89 Orientability#^def-89-3|Def. §89.3]].
 > - The surface integrals of Calculus III, where a positive parametrization plays the role of a positive chart: [[§73 Stokes' Theorem in Calculus III#^def-73-4|Def. §73.4]], [[§73 Stokes' Theorem in Calculus III#^def-73-5|Def. §73.5]].
 
-*(Filled in: each term makes sense.)* For each $i$, the form $\chi_i\omega$ localizes $\omega$ to $U_i$: its support lies in $\operatorname{supp}\chi_i \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, hence compact, and contained in $U_i$. So $\chi_i\omega \in \Omega^m_0(U_i)$, and its pullback by the parametrization $\varphi_i^{-1} : \varphi_i(U_i) \to U_i$ (going from the bottom up) is a top-degree form in Euclidean space, compactly supported in $\varphi_i(U_i)$, which is integrated as in Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-2|§89.2]]. The sum is finite. Also $\omega = \sum_i \chi_i\omega$ on $M$: on $\bigcup U_i$ because $\sum_i \chi_i = 1$, and outside it both sides vanish.
+*(Filled in: each term makes sense.)* For each $i$, the form $\chi_i\omega$ localizes $\omega$ to $U_i$: its support lies in $\operatorname{supp}\chi_i \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, hence compact, and contained in $U_i$. So $\chi_i\omega \in \Omega^m_0(U_i)$, and its pullback by the parametrization $\varphi_i^{-1} : \varphi_i(U_i) \to U_i$ (going from the bottom up) is a top-degree form in Euclidean space, compactly supported in $\varphi_i(U_i)$, which is integrated as in Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]]. The sum is finite. Also $\omega = \sum_i \chi_i\omega$ on $M$: on $\bigcup U_i$ because $\sum_i \chi_i = 1$, and outside it both sides vanish.
 
 ![[m591-84-1.svg]]
 
-*(Figure after the board.)* Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-5|§89.5]]. The support of $\omega$ is covered by finitely many positive charts. Each piece $\chi_i\omega$ is supported in one chart domain $U_i$; it is pulled back to $\varphi_i(U_i) \subseteq \mathbb{R}^m$ by the parametrization $\varphi_i^{-1}$, integrated there as in Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-2|§89.2]], and the finitely many numbers are added.
+*(Figure after the board.)* Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]]. The support of $\omega$ is covered by finitely many positive charts. Each piece $\chi_i\omega$ is supported in one chart domain $U_i$; it is pulled back to $\varphi_i(U_i) \subseteq \mathbb{R}^m$ by the parametrization $\varphi_i^{-1}$, integrated there as in Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]], and the finitely many numbers are added.
 
-> [!theorem] Proposition §89.4: The Integral Does Not Depend on the Choices
-> The number $\int_M \omega$ of Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-5|§89.5]] does not depend on the choice of the positive charts $(U_i, \varphi_i)$ and the partition of unity $(\chi_i)$.
+> [!theorem] Proposition §90.4: The Integral Does Not Depend on the Choices
+> The number $\int_M \omega$ of Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] does not depend on the choice of the positive charts $(U_i, \varphi_i)$ and the partition of unity $(\chi_i)$.
 >
 > *Source: Lecture 36 · filled in*
 >
 > *Lee: Proposition 16.5*
 
-^prop-89-4
+^prop-90-4
 
 > [!proof]+ Proof
 > *(Details filled in where marked.)* Let $(V_j, \psi_j, \sigma_j)_{j \in J}$ be another choice, with $J$ finite. Localize both choices into common domains: consider
@@ -198,7 +198,7 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 > F_{ij}^{\ast}\Big( \big(\psi_j^{-1}\big)^{\ast}\eta_{ij} \Big) = \big(\varphi_i^{-1}\big)^{\ast}\eta_{ij} .
 > $$
 >
-> Very importantly, $F_{ij}$ is orientation preserving, because both charts $\varphi_i$ and $\psi_j$ are positive. So the claim follows from Theorem [[§89 Integration of Forms on Oriented Manifolds#^thm-89-2|§89.2]]. This is where orientability is needed. *(Filled in: the two integrands are compactly supported in $\varphi_i(W_{ij})$ and $\psi_j(W_{ij})$, so the integrals over $\varphi_i(U_i)$ and $\psi_j(V_j)$ are the integrals over these open subsets, to which the theorem applies.)*
+> Very importantly, $F_{ij}$ is orientation preserving, because both charts $\varphi_i$ and $\psi_j$ are positive. So the claim follows from Theorem [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2|§90.2]]. This is where orientability is needed. *(Filled in: the two integrands are compactly supported in $\varphi_i(W_{ij})$ and $\psi_j(W_{ij})$, so the integrals over $\varphi_i(U_i)$ and $\psi_j(V_j)$ are the integrals over these open subsets, to which the theorem applies.)*
 >
 > *Summing.* Fix $i$ and sum over $j$. The Euclidean integrals are linear and the sums are finite, so the sum can be brought inside:
 >
@@ -208,24 +208,24 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 >
 > since $\sum_j \sigma_j = 1$ on $\bigcup_j V_j \supseteq \operatorname{supp}\omega$ *(filled in: and $\omega$ vanishes elsewhere)*. Summing now over $i$, $\sum_{i, j} A_{ij}$ is $\int_M \omega$ computed with the data $(\varphi_i, U_i, \chi_i)$. In the same way, summing first over $i$, $\sum_{i, j} B_{ij}$ is $\int_M \omega$ computed with the data $(\psi_j, V_j, \sigma_j)$. Since $A_{ij} = B_{ij}$, the two numbers agree.
 
-^pf-89-4
+^pf-90-4
 
-*Uses:* [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§89 Integration of Forms on Oriented Manifolds#^thm-89-2|§89.2]]
+*Uses:* [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2|§90.2]]
 
 ![[m591-84-2.svg]]
 
-*(Figure after the board.)* The proof of Proposition [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4|§89.4]]. The form $\eta_{ij} = \chi_i\sigma_j\omega$ is supported in the overlap $W_{ij} = U_i \cap V_j$ (grey), and its two coordinate expressions are related by the transition map $F_{ij}$ between the images of $W_{ij}$; $F_{ij}$ is orientation preserving because both charts are positive.
+*(Figure after the board.)* The proof of Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]]. The form $\eta_{ij} = \chi_i\sigma_j\omega$ is supported in the overlap $W_{ij} = U_i \cap V_j$ (grey), and its two coordinate expressions are related by the transition map $F_{ij}$ between the images of $W_{ij}$; $F_{ij}$ is orientation preserving because both charts are positive.
 
 > [!remark] Remark: Computing Integrals in Practice
 > In practical terms, partitions of unity are never used to actually compute an integral, because one can never write them down; they are very useful for theoretical reasons, as in the proof above. To compute an integral over a manifold, use charts, and throw away the boundaries between charts, which have measure zero, as in Calculus III.
 >
 > *Source: Lecture 36*
 
-^rem-89-3
+^rem-90-3
 
-*Open subsets.* Later proofs cut a form into pieces supported in open subsets and integrate each piece there (the injectivity of the integral, [[§93 Injectivity of the Integral on Top-Degree Cohomology|§93]]; the degree at a regular value, [[§94 The Degree of a Map|§94]]). Three facts make this legitimate; the lectures use them without comment.
+*Open subsets.* Later proofs cut a form into pieces supported in open subsets and integrate each piece there (the injectivity of the integral, [[§94 Injectivity of the Integral on Top-Degree Cohomology|§94]]; the degree at a regular value, [[§95 The Degree of a Map|§95]]). Three facts make this legitimate; the lectures use them without comment.
 
-> [!theorem] Lemma §89.5: The Orientation of an Open Subset
+> [!theorem] Lemma §90.5: The Orientation of an Open Subset
 > Let $(W, \mathcal{A})$ be an oriented manifold and $A \subseteq W$ a nonempty open subset.
 >
 > 1. The restriction of a positive chart of $W$ to a nonempty open subset of its domain is a positive chart of $W$.
@@ -237,34 +237,34 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 >
 > *Lee: Proposition 15.11*
 
-^lem-89-5
+^lem-90-5
 
 > [!proof]+ Proof
-> (1) Let $(U, \varphi) \in \mathcal{A}$ and $U' \subseteq U$ open and nonempty. Then $(U', \varphi|_{U'})$ is a smooth chart of $W$, and its transition maps with any chart of $\mathcal{A}$ are restrictions, to open sets, of the transition maps of $\varphi$ with that chart; so their Jacobian determinants are positive. Hence $\mathcal{A} \cup \{(U', \varphi|_{U'})\}$ is an oriented atlas (Definition [[§88 Orientability#^def-88-2|§88.2]]). Since $\mathcal{A}$ is maximal among oriented atlases (Definition [[§88 Orientability#^def-88-3|§88.3]]), it contains $(U', \varphi|_{U'})$.
+> (1) Let $(U, \varphi) \in \mathcal{A}$ and $U' \subseteq U$ open and nonempty. Then $(U', \varphi|_{U'})$ is a smooth chart of $W$, and its transition maps with any chart of $\mathcal{A}$ are restrictions, to open sets, of the transition maps of $\varphi$ with that chart; so their Jacobian determinants are positive. Hence $\mathcal{A} \cup \{(U', \varphi|_{U'})\}$ is an oriented atlas (Definition [[§89 Orientability#^def-89-2|§89.2]]). Since $\mathcal{A}$ is maximal among oriented atlases (Definition [[§89 Orientability#^def-89-3|§89.3]]), it contains $(U', \varphi|_{U'})$.
 >
 > (2) Let $\mathcal{A}_A$ be the set of charts of $\mathcal{A}$ with domains in $A$. *It is an oriented atlas of $A$.* Its charts are smooth charts of the open submanifold $A$. They cover $A$: for $p \in A$ and $(U, \varphi) \in \mathcal{A}$ with $p \in U$, the restriction of $\varphi$ to $U \cap A$ is in $\mathcal{A}_A$ by (1). Its transition maps have positive Jacobian determinants, because $\mathcal{A}_A \subseteq \mathcal{A}$. *It is maximal.* Let $\mathcal{B} \supseteq \mathcal{A}_A$ be an oriented atlas of $A$ and $(U, \varphi) \in \mathcal{B}$; it is a smooth chart of $W$ with $U \subseteq A$. Let $(U_\alpha, \varphi_\alpha) \in \mathcal{A}$ with $U \cap U_\alpha \neq \varnothing$. The restriction of $\varphi_\alpha$ to $U_\alpha \cap A$ is in $\mathcal{A}_A \subseteq \mathcal{B}$ by (1), and since $U \cap U_\alpha \subseteq A$, the transition maps between $\varphi$ and $\varphi_\alpha$ are the transition maps between $\varphi$ and this restriction, two charts of the oriented atlas $\mathcal{B}$. So their Jacobian determinants are positive, $\mathcal{A} \cup \{(U, \varphi)\}$ is an oriented atlas, and $(U, \varphi) \in \mathcal{A}$ by maximality. As $U \subseteq A$, $(U, \varphi) \in \mathcal{A}_A$. Hence $\mathcal{B} = \mathcal{A}_A$.
 
-^pf-89-5
+^pf-90-5
 
-*Uses:* [[§88 Orientability#^def-88-2|Def. §88.2]], [[§88 Orientability#^def-88-3|Def. §88.3]]
+*Uses:* [[§89 Orientability#^def-89-2|Def. §89.2]], [[§89 Orientability#^def-89-3|Def. §89.3]]
 
-> [!theorem] Lemma §89.6: Extension by Zero
+> [!theorem] Lemma §90.6: Extension by Zero
 > Let $W$ be a manifold, $A \subseteq W$ open, and $\eta \in \Omega^k_0(A)$. The form $\tilde\eta$ on $W$ that equals $\eta$ on $A$ and $0$ on $W \setminus A$ is smooth, with $\operatorname{supp}\tilde\eta = \operatorname{supp}\eta$; so $\tilde\eta \in \Omega^k_0(W)$. Moreover $d\tilde\eta$ is the extension by zero of $d\eta$.
 >
 > *Source: not from lecture · filled in*
 
-^lem-89-6
+^lem-90-6
 
 > [!proof]+ Proof
 > $K = \operatorname{supp}\eta$ is compact, hence closed in the Hausdorff space $W$. So the closure in $W$ of the set where $\tilde\eta \neq 0$ is contained in $K$, and it equals $K$. The open sets $A$ and $W \setminus K$ cover $W$; $\tilde\eta$ is $\eta$ on the first and $0$ on the second, so it is smooth near every point (Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]). The exterior derivative is computed in charts (Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]]), so $d\tilde\eta$ is $d\eta$ on $A$ and $0$ on $W \setminus K$: it is the extension by zero of $d\eta$, whose support lies in $K$.
 
-^pf-89-6
+^pf-90-6
 
 *Uses:* [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]]
 
 By this lemma, $\Omega^k_0(A)$ is regarded as a subspace of $\Omega^k_0(W)$.
 
-> [!theorem] Lemma §89.7: Integrals of Forms Supported in an Open Subset
+> [!theorem] Lemma §90.7: Integrals of Forms Supported in an Open Subset
 > Let $W$ be an oriented $m$-manifold, $A \subseteq W$ open, and $\omega \in \Omega^m_0(W)$ with $\operatorname{supp}\omega \subseteq A$. Then $\omega|_A \in \Omega^m_0(A)$ and
 >
 > $$
@@ -273,11 +273,11 @@ By this lemma, $\Omega^k_0(A)$ is regarded as a subspace of $\Omega^k_0(W)$.
 >
 > *Source: not from lecture · filled in*
 
-^lem-89-7
+^lem-90-7
 
 > [!proof]+ Proof
-> The support of $\omega|_A$ in $A$ is $\operatorname{supp}\omega \cap A = \operatorname{supp}\omega$, which is compact. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(U_i, \varphi_i)$ of $W$ with domains in $A$ (restrict positive charts of $W$, Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-5|§89.5]](1)), and take a partition of unity $(\chi_i)$ of $\bigcup_i U_i$ subordinate to $\{U_i\}$. The $(U_i, \varphi_i)$ are also positive charts of $A$ (Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-5|§89.5]](2)), so Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-5|§89.5]] computes $\int_A \omega|_A$ and $\int_W \omega$ by the same sum; neither depends on the choices (Proposition [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4|§89.4]]).
+> The support of $\omega|_A$ in $A$ is $\operatorname{supp}\omega \cap A = \operatorname{supp}\omega$, which is compact. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(U_i, \varphi_i)$ of $W$ with domains in $A$ (restrict positive charts of $W$, Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]](1)), and take a partition of unity $(\chi_i)$ of $\bigcup_i U_i$ subordinate to $\{U_i\}$. The $(U_i, \varphi_i)$ are also positive charts of $A$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]](2)), so Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] computes $\int_A \omega|_A$ and $\int_W \omega$ by the same sum; neither depends on the choices (Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]]).
 
-^pf-89-7
+^pf-90-7
 
-*Uses:* [[§89 Integration of Forms on Oriented Manifolds#^lem-89-5|§89.5]], [[§89 Integration of Forms on Oriented Manifolds#^def-89-5|Def. §89.5]], [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4|§89.4]]
+*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]], [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|Def. §90.5]], [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]]

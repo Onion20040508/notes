@@ -395,10 +395,24 @@ The name: given $m$ vectors $v^1, \ldots, v^m$ at a point, $\mathrm{dvol}(v^1, \
 
 ^prop-85-6
 
-> [!proof]+ Proof (to be filled after the homework)
-> Lecture 34 stated this as a problem on Homework 10, so the proof is written here after the homework is handed in.
+> [!proof]+ Proof
+> *(Not the submitted solution of Assignment 10, which uses Cartan's formula and is Proposition [[§86 Cartan's Magic Formula#^prop-86-10|§86.10]]; this proof uses only the properties of this section.)* Write $\mathbf{X} = \sum_i f^i\, \partial/\partial x^i$. By the product rule (Theorem [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]](2)), applied $m - 1$ times,
+>
+> $$
+> \mathcal{L}_\mathbf{X}\big(dx^1 \wedge \cdots \wedge dx^m\big) = \sum_{i=1}^m dx^1 \wedge \cdots \wedge \mathcal{L}_\mathbf{X}(dx^i) \wedge \cdots \wedge dx^m .
+> $$
+>
+> The Lie derivative commutes with $d$ (Theorem [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]](3)) and is $\mathbf{X}$ on functions (Proposition [[§72 Lie Derivatives#^prop-72-1|§72.1]]), so
+>
+> $$
+> \mathcal{L}_\mathbf{X}(dx^i) = d\big(\mathcal{L}_\mathbf{X} x^i\big) = d\big(\mathbf{X} x^i\big) = df^i = \sum_{j=1}^m \frac{\partial f^i}{\partial x^j}\, dx^j .
+> $$
+>
+> In the $i$-th term of the sum only $j = i$ survives, since for $j \neq i$ the factor $dx^j$ appears twice. So the $i$-th term is $\frac{\partial f^i}{\partial x^i}\, \mathrm{dvol}$, and the sum is $(\operatorname{div}\mathbf{X})\, \mathrm{dvol}$.
 
 ^pf-85-6
+
+*Uses:* [[§86 Cartan's Magic Formula#^prop-86-10|§86.10]], [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]], [[§72 Lie Derivatives#^prop-72-1|§72.1]]
 
 So the divergence is the rate at which the flow changes volume: by Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]], $\frac{d}{dt}(\varphi_t^{\ast}\mathrm{dvol})_p = \big(\varphi_t^{\ast}((\operatorname{div}\mathbf{X})\,\mathrm{dvol})\big)_p$.
 
@@ -432,3 +446,5 @@ So the divergence is the rate at which the flow changes volume: by Corollary [[�
 > *Source: Lecture 34*
 
 ^rem-85-2
+
+Hamiltonian fields are defined, and the statement of the remark is proved, in [[§86 Cartan's Magic Formula|§86]] (Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-5|§87.5]](2), with Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]]).
