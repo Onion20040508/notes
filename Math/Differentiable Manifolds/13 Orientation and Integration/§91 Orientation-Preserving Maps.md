@@ -9,11 +9,11 @@ tags: [differentiable-manifolds, math591]
 
 *Stage: forms — Positive and negative bases of a tangent space, maps that preserve or reverse orientation at a point (checked by Jacobians in positive charts), and the sign of the integral under a diffeomorphism.*
 
-*(Lecture 37.)* Two definitions related to orientation, used in degree theory ([[§93 The Degree of a Map|§93]]) and in the homework. Throughout, $M$ and $N$ are oriented manifolds (Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-4|§89.4]]) of dimension $m \ge 1$.
+*(Lecture 37.)* Two definitions related to orientation, used in degree theory ([[§94 The Degree of a Map|§94]]) and in the homework. Throughout, $M$ and $N$ are oriented manifolds (Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-4|§89.4]]) of dimension $m \ge 1$.
 
 > [!remark] Remark: Notation of Lecture 37
 > - *Braces.* The board writes two cases at once in braces, $\left\{ \begin{smallmatrix} \text{pos} \\ \text{neg} \end{smallmatrix} \right\}$ with $\left\{ \begin{smallmatrix} > 0 \\ < 0 \end{smallmatrix} \right\}$; these notes spell out both cases. o.p. and o.r. abbreviate orientation preserving and reversing.
-> - *Coordinate representations.* The board writes $\tilde F$ for $\psi \circ F \circ \varphi^{-1}$; these notes write $\hat F$, and keep $\tilde F$ for the lift $\mathbb{R} \to \mathbb{R}$ of a circle map ([[§93 The Degree of a Map|§93]]).
+> - *Coordinate representations.* The board writes $\tilde F$ for $\psi \circ F \circ \varphi^{-1}$; these notes write $\hat F$, and keep $\tilde F$ for the lift $\mathbb{R} \to \mathbb{R}$ of a circle map ([[§94 The Degree of a Map|§94]]).
 > - *Omitted factors.* $dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$ means that $dx^j$ is omitted.
 > - *Preimage points.* The board writes $F^{-1}(q) = \{p_1, \ldots, p_k\}$ and uses $k$ also for the winding number; these notes write $K$ for the number of preimage points. $(-1)^{p_j}$ is a sign attached to the point $p_j$.
 > - *The circle.* $S^1$ is the set of unit complex numbers, and $t \mapsto e^{it}$ is the map $p(t) = (\cos t, \sin t)$ of Lemma [[§83 The First Cohomology of the Circle#^lem-83-3|§83.3]].

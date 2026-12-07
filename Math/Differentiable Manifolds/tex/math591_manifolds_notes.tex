@@ -38073,12 +38073,12 @@ Let $M$ be a compact, oriented, connected smooth manifold of dimension $m$. Then
 \int_M : H^m(M) \xrightarrow{\ \cong\ } \mathbb{R} .
 \]
 In particular $b_m(M) = 1$.
-\srcline{Lecture 33 · to be proved}
+\srcline{Lecture 33 · stated ahead of its proof}
 \leeref{Theorem 17.31}
 \end{thmbox}
 
-\begin{proof}[Proof (to be filled)]
-Stated in Lecture 33 without proof. It needs orientations and the integral of an $m$-form over a compact oriented manifold (\ref{sec:integration-forms}). Lecture~37 proved that the map $[\omega] \mapsto \int_M \omega$ is well defined and linear (Corollary~\ref{cor:integral-on-cohomology}) and onto (Proposition~\ref{prop:top-integral-onto}); injectivity remains, announced for the next lecture.
+\begin{proof}
+\textit{(The proof came in Lectures 37 and 38.)} It needs orientations and the integral of an $m$-form over a compact oriented manifold (\ref{sec:integration-forms}). The map $[\omega] \mapsto \int_M \omega$ is well defined and linear (Corollary~\ref{cor:integral-on-cohomology}), onto (Proposition~\ref{prop:top-integral-onto}), and injective (Corollary~\ref{cor:top-cohomology-injective}).
 \end{proof}
 
 For $S^1$ (compact, connected, and oriented by $d\theta$), this is Proposition~\ref{prop:h1-circle}, done by hand. The torus is more interesting, with both an $H^1$ and an $H^2$.
@@ -39510,6 +39510,48 @@ In practical terms, partitions of unity are never used to actually compute an in
 \srcline{Lecture 36}
 \end{rembox}
 
+\emph{Open subsets.} Later proofs cut a form into pieces supported in open subsets and integrate each piece there (the injectivity of the integral, \ref{sec:top-cohomology-injective}; the degree at a regular value, \ref{sec:degree}). Three facts make this legitimate; the lectures use them without comment.
+
+\begin{lembox}[The Orientation of an Open Subset]\thmlabel{lem:open-subset-orientation}
+Let $(W, \mathcal{A})$ be an oriented manifold and $A \subseteq W$ a nonempty open subset.
+\begin{enumerate}[nosep]
+\item The restriction of a positive chart of $W$ to a nonempty open subset of its domain is a positive chart of $W$.
+\item The positive charts of $W$ whose domains lie in $A$ form an orientation of $A$.
+\end{enumerate}
+Open subsets of oriented manifolds are always given this orientation.
+\srcline{not from lecture · filled in}
+\leeref{Proposition 15.11}
+\end{lembox}
+
+\begin{proof}
+(1) Let $(U, \varphi) \in \mathcal{A}$ and $U' \subseteq U$ open and nonempty. Then $(U', \varphi|_{U'})$ is a smooth chart of $W$, and its transition maps with any chart of $\mathcal{A}$ are restrictions, to open sets, of the transition maps of $\varphi$ with that chart; so their Jacobian determinants are positive. Hence $\mathcal{A} \cup \{(U', \varphi|_{U'})\}$ is an oriented atlas (Definition~\ref{def:oriented-atlas}). Since $\mathcal{A}$ is maximal among oriented atlases (Definition~\ref{def:orientation}), it contains $(U', \varphi|_{U'})$.
+
+(2) Let $\mathcal{A}_A$ be the set of charts of $\mathcal{A}$ with domains in $A$. \emph{It is an oriented atlas of $A$.} Its charts are smooth charts of the open submanifold $A$. They cover $A$: for $p \in A$ and $(U, \varphi) \in \mathcal{A}$ with $p \in U$, the restriction of $\varphi$ to $U \cap A$ is in $\mathcal{A}_A$ by (1). Its transition maps have positive Jacobian determinants, because $\mathcal{A}_A \subseteq \mathcal{A}$. \emph{It is maximal.} Let $\mathcal{B} \supseteq \mathcal{A}_A$ be an oriented atlas of $A$ and $(U, \varphi) \in \mathcal{B}$; it is a smooth chart of $W$ with $U \subseteq A$. Let $(U_\alpha, \varphi_\alpha) \in \mathcal{A}$ with $U \cap U_\alpha \neq \varnothing$. The restriction of $\varphi_\alpha$ to $U_\alpha \cap A$ is in $\mathcal{A}_A \subseteq \mathcal{B}$ by (1), and since $U \cap U_\alpha \subseteq A$, the transition maps between $\varphi$ and $\varphi_\alpha$ are the transition maps between $\varphi$ and this restriction, two charts of the oriented atlas $\mathcal{B}$. So their Jacobian determinants are positive, $\mathcal{A} \cup \{(U, \varphi)\}$ is an oriented atlas, and $(U, \varphi) \in \mathcal{A}$ by maximality. As $U \subseteq A$, $(U, \varphi) \in \mathcal{A}_A$. Hence $\mathcal{B} = \mathcal{A}_A$.
+\end{proof}
+
+\begin{lembox}[Extension by Zero]\thmlabel{lem:extension-by-zero}
+Let $W$ be a manifold, $A \subseteq W$ open, and $\eta \in \Omega^k_0(A)$. The form $\tilde\eta$ on $W$ that equals $\eta$ on $A$ and $0$ on $W \setminus A$ is smooth, with $\operatorname{supp}\tilde\eta = \operatorname{supp}\eta$; so $\tilde\eta \in \Omega^k_0(W)$. Moreover $d\tilde\eta$ is the extension by zero of $d\eta$.
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+$K = \operatorname{supp}\eta$ is compact, hence closed in the Hausdorff space $W$. So the closure in $W$ of the set where $\tilde\eta \neq 0$ is contained in $K$, and it equals $K$. The open sets $A$ and $W \setminus K$ cover $W$; $\tilde\eta$ is $\eta$ on the first and $0$ on the second, so it is smooth near every point (Definition~\ref{def:smooth-k-form}). The exterior derivative is computed in charts (Corollary~\ref{cor:d-coordinates}), so $d\tilde\eta$ is $d\eta$ on $A$ and $0$ on $W \setminus K$: it is the extension by zero of $d\eta$, whose support lies in $K$.
+\end{proof}
+
+By this lemma, $\Omega^k_0(A)$ is regarded as a subspace of $\Omega^k_0(W)$.
+
+\begin{lembox}[Integrals of Forms Supported in an Open Subset]\thmlabel{lem:integral-open-subset}
+Let $W$ be an oriented $m$-manifold, $A \subseteq W$ open, and $\omega \in \Omega^m_0(W)$ with $\operatorname{supp}\omega \subseteq A$. Then $\omega|_A \in \Omega^m_0(A)$ and
+\[
+\int_A \omega|_A = \int_W \omega .
+\]
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+The support of $\omega|_A$ in $A$ is $\operatorname{supp}\omega \cap A = \operatorname{supp}\omega$, which is compact. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(U_i, \varphi_i)$ of $W$ with domains in $A$ (restrict positive charts of $W$, Lemma~\ref{lem:open-subset-orientation}(1)), and take a partition of unity $(\chi_i)$ of $\bigcup_i U_i$ subordinate to $\{U_i\}$. The $(U_i, \varphi_i)$ are also positive charts of $A$ (Lemma~\ref{lem:open-subset-orientation}(2)), so Definition~\ref{def:integral-manifold} computes $\int_A \omega|_A$ and $\int_W \omega$ by the same sum; neither depends on the choices (Proposition~\ref{prop:integral-well-defined}).
+\end{proof}
+
 \section{Orientation Forms}\label{sec:orientation-forms}
 
 \roadmark{Stage: forms}{An oriented manifold has a top-degree form that is positive on every positive coordinate frame, and conversely a nowhere-vanishing top-degree form determines a unique orientation: orientable means having such a form. Examples: regular level sets and Lie groups. Pointwise, an orientation is one of the two classes of ordered bases.}
@@ -40011,11 +40053,274 @@ Take a positive chart $(U, \varphi = (x^1, \ldots, x^m))$ and a bump function: $
 the integral of a continuous function that is $\ge 0$ and positive somewhere. So the linear map of Corollary~\ref{cor:integral-on-cohomology} is not zero, and a nonzero linear map to the one-dimensional space $\mathbb{R}$ is onto: $\int_M \big[\tfrac{c}{\int_M \omega}\,\omega\big] = c$.
 \end{proof}
 
-Such \emph{bump forms} will be used again: in the sketch of Theorem~\ref{thm:degree-regular-value} below.
+Such \emph{bump forms} will be used again: in Lemma~\ref{lem:good-union} and in the proof of Theorem~\ref{thm:degree-regular-value}.
 
 \textbf{Transcription note (Lecture 37).} The handwritten notes write the positive chart as ``$\varphi : U \to M$''; the chart goes from $U \subseteq M$ to $\varphi(U) \subseteq \mathbb{R}^m$ (its inverse is the parametrization). They also take $\eta \in \Omega^{m-1}_0(M)$ in the proof of Corollary~\ref{cor:integral-on-cohomology}; on a compact $M$ every form has compact support, so $\Omega^{m-1}_0(M) = \Omega^{m-1}(M)$.
 
-\emph{Injectivity} is the hard part, postponed to the next lecture; the proof is delicate. It is an existence statement: if $\int_M \omega = 0$, there is $\eta \in \Omega^{m-1}(M)$ with $\omega = d\eta$. One has to solve $d\eta = \omega$ for the unknown $\eta$, with the sole assumption that the integral is zero.
+\emph{Injectivity} is the hard part, which Lecture~37 postponed; the proof is delicate, and it is the next section (\ref{sec:top-cohomology-injective}). It is an existence statement: if $\int_M \omega = 0$, there is $\eta \in \Omega^{m-1}(M)$ with $\omega = d\eta$. One has to solve $d\eta = \omega$ for the unknown $\eta$, with the sole assumption that the integral is zero.
+
+% ============================================================================
+% Lecture 38 (Mon Dec 7, 2026): injectivity of the integral on top-degree cohomology
+% ============================================================================
+
+\section{Injectivity of the Integral on Top-Degree Cohomology}\label{sec:top-cohomology-injective}
+
+\roadmark{Stage: forms}{A top-degree form with integral zero on a compact, connected, oriented manifold is exact. The proof passes to compactly supported forms on open sets: first on Euclidean space and balls, by induction on the dimension, then on unions of overlapping open sets, by a partition of unity.}
+
+\textit{(Lecture 38. The lecture gave this proof after the degree and its applications; it is placed here because the definition of the degree, \ref{sec:degree}, uses it.)} The theorem that allows the degree to be defined in the first place is that for $M$ compact, oriented and connected, $\int_M : H^m(M) \to \mathbb{R}$ is an isomorphism (Theorem~\ref{thm:top-cohomology}). It is well defined and onto (\ref{sec:integration-cohomology}). What remains is that its kernel is zero:
+\[
+\omega \in \Omega^m(M), \quad \int_M \omega = 0 \quad\Longrightarrow\quad \omega = d\eta \ \text{ for some } \eta \in \Omega^{m-1}(M) .
+\]
+The lecture sketched the proof in two steps and stated the key lemma; the details are filled in, along the lecture's route. Throughout, $m \ge 1$, and open subsets of an oriented manifold are oriented as in Lemma~\ref{lem:open-subset-orientation}.
+
+\begin{defbox}[Good Manifold]\deflabel{def:good-manifold}
+An oriented, connected manifold $W$ of dimension $m$, not necessarily compact, is \textbf{good} if for every $\omega \in \Omega^m_0(W)$,
+\[
+\int_W \omega = 0 \quad\Longrightarrow\quad \omega = d\eta \ \text{ for some } \eta \in \Omega^{m-1}_0(W) .
+\]
+\srcline{Lecture 38}
+\end{defbox}
+
+The word is used only for this proof; it is not a standard term. The integral is always defined, since $\omega$ has compact support (\ref{sec:integration-forms}). The primitive $\eta$ is required to have compact support too, and this is the point: the Poincaré lemma (Corollary~\ref{cor:poincare-lemma-ball}) makes every top-degree form on a ball exact, but its primitive need not have compact support. The hypothesis $\int_W \omega = 0$ cannot be dropped: if $\omega = d\eta$ with $\eta$ compactly supported, then $\int_W \omega = 0$ by Proposition~\ref{prop:integral-exact-zero}. In Lee's language, $W$ is good when integration is injective on the compactly supported cohomology $H^m_c(W)$ (Lee, Chapter~17, \emph{Compactly Supported Cohomology}). The end result of the section is that every connected oriented manifold is good (Theorem~\ref{thm:connected-good}).
+
+\begin{lembox}[Goodness Passes along Diffeomorphisms]\thmlabel{lem:good-diffeo-invariant}
+Let $W$ and $W'$ be oriented, connected manifolds and $F : W' \to W$ a diffeomorphism that is orientation preserving, or orientation reversing (Definition~\ref{def:op-at-point}). If $W$ is good, then $W'$ is good.
+\srcline{Lecture 38 · filled in}
+\end{lembox}
+
+\begin{proof}
+\textit{(The reason is from the lecture: the invariance of the integral; filled in.)} Let $\omega' \in \Omega^m_0(W')$ with $\int_{W'} \omega' = 0$, and put $\omega = (F^{-1})^*\omega' \in \Omega^m(W)$. Its support is $F(\operatorname{supp}\omega')$, which is compact, and $F^*\omega = \omega'$. By Corollary~\ref{cor:integral-diffeo-sign},
+\[
+\int_{W'} \omega' = \int_{W'} F^*\omega = \pm \int_W \omega ,
+\]
+so $\int_W \omega = 0$. Since $W$ is good, $\omega = d\eta$ with $\eta \in \Omega^{m-1}_0(W)$. Then $\omega' = F^*\omega = F^*(d\eta) = d(F^*\eta)$ (Theorem~\ref{thm:exterior-derivative}(4)), and $F^*\eta$ has the compact support $F^{-1}(\operatorname{supp}\eta)$.
+\end{proof}
+
+The lecture stated this for every diffeomorphism. That a diffeomorphism of connected oriented manifolds is always orientation preserving or orientation reversing is a problem of Assignment~11, so that remark is added after the homework is handed in; below, the hypothesis is checked directly each time.
+
+\subsection{Step 1: Euclidean Space and Balls Are Good}\label{sub:balls-good}
+
+This step does not follow from the Poincaré lemma, because of the compact supports. The proof is by induction on the dimension, and the case of dimension $1$ shows the idea.
+
+\begin{lembox}[The Line Is Good]\thmlabel{lem:line-good}
+$\mathbb{R}$ is good: if $f \in C^\infty_0(\mathbb{R})$ and $\int_{\mathbb{R}} f\, dx = 0$, then $f\, dx = dg$ for some $g \in C^\infty_0(\mathbb{R})$, namely
+\[
+g(x) = \int_{-R-1}^{x} f(t)\, dt ,
+\]
+where $\operatorname{supp} f \subseteq [-R, R]$. Moreover $\operatorname{supp} g \subseteq [-R, R]$.
+\srcline{Lecture 38}
+\leeref{Lemma 17.27 (the case $n = p = 1$)}
+\end{lembox}
+
+\begin{proof}
+A one-form on $\mathbb{R}$ is $\omega = f\, dx$; it is compactly supported if $f$ is, with support in some large interval $[-R, R]$. Define $g$ as above, the accumulation function of $f$, starting to the left of the support. By the fundamental theorem of calculus $g' = f$, so $g$ is smooth and $dg = g'\, dx = f\, dx = \omega$. For $x < -R$, $g(x) = 0$, since $f = 0$ on $[-R-1, x]$. For $x > R$, the integral runs across the entire support, so $g(x) = \int_{\mathbb{R}} f\, dt = 0$. So $\operatorname{supp} g \subseteq [-R, R]$.
+\end{proof}
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, xscale=0.95, yscale=1.1]
+\draw[->, gray!70] (-3.7,0) -- (3.9,0) node[right, font=\scriptsize] {$x$};
+\foreach \x/\lab in {-3.3/-R-1, -2.3/-R, 2.3/R} { \draw[gray!60] (\x,-0.06) -- (\x,0.06); \node[font=\scriptsize, below] at (\x,-0.06) {$\lab$}; }
+\fill[red!20, domain=-2:0, samples=60, smooth] (-2,0) -- plot (\x, {0.5*(-8*(\x/2)*(1-(\x/2)^2)^3)}) -- (0,0) -- cycle;
+\fill[blue!20, domain=0:2, samples=60, smooth] (0,0) -- plot (\x, {0.5*(-8*(\x/2)*(1-(\x/2)^2)^3)}) -- (2,0) -- cycle;
+\draw[thick, gray!40!black, domain=-2:2, samples=120, smooth] plot (\x, {0.5*(-8*(\x/2)*(1-(\x/2)^2)^3)});
+\draw[thick, orange!85!black, domain=-2:2, samples=120, smooth] plot (\x, {(1-(\x/2)^2)^4});
+\draw[thick, orange!85!black] (-3.6,0) -- (-2,0); \draw[thick, orange!85!black] (2,0) -- (3.7,0);
+\node[font=\scriptsize, gray!40!black, anchor=east] at (-1.45,0.75) {$f$};
+\node[font=\scriptsize, red!60!black] at (-0.8,0.3) {$+$};
+\node[font=\scriptsize, blue!60!black] at (0.8,-0.3) {$-$};
+\node[font=\scriptsize, orange!85!black, anchor=west] at (0.3,1.1) {$g = \int_{-R-1}^x f$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board; the primitive is added.)} Lemma~\ref{lem:line-good}, with the colours of the figure in \ref{sec:integration-cohomology}: $f$ (dark) is supported in $[-R, R]$ with $\int f = 0$, so the positive area (red) and the negative area (blue) cancel. Its accumulation function $g$ (orange) starts at $0$ and returns to $0$ once the whole support has been crossed: a compactly supported primitive.
+%% <<< END ADDED
+
+For dimension $2$ the lecture gave the plan. Now $\omega = f(x, y)\, dx \wedge dy$ with $\iint f\, dx\, dy = 0$, and one looks for compactly supported $P$, $Q$ with
+\[
+f = Q_x - P_y , \qquad\text{that is,}\qquad \omega = d(P\, dx + Q\, dy) .
+\]
+One integrates in the $x$ variable, $g(y) = \int f(x, y)\, dx$, a function of one variable, and reduces to the previous dimension. The next lemma carries this out in every dimension.
+
+\begin{lembox}[Compactly Supported Functions with Integral Zero Are Divergences]\thmlabel{lem:integral-zero-divergence}
+Let $m \ge 1$ and $f \in C^\infty_0(\mathbb{R}^m)$ with $\displaystyle\int_{\mathbb{R}^m} f = 0$. Then there are $u_1, \ldots, u_m \in C^\infty_0(\mathbb{R}^m)$ with
+\[
+f = \sum_{i=1}^m \frac{\partial u_i}{\partial x^i} .
+\]
+\srcline{Lecture 38 · filled in}
+\end{lembox}
+
+\begin{proof}
+\textit{(The lecture named the induction on the dimension, did the case of dimension $1$ and sketched the step for dimension $2$; the induction is filled in.)} For $m = 1$ this is Lemma~\ref{lem:line-good}, with $u_1 = g$. Let $m \ge 2$, assume the statement in dimension $m - 1$, and let $f \in C^\infty_0(\mathbb{R}^m)$ with $\int f = 0$ and $\operatorname{supp} f \subseteq [-R, R]^m$. Write points as $(s, y)$ with $s = x^1 \in \mathbb{R}$ and $y = (x^2, \ldots, x^m) \in \mathbb{R}^{m-1}$.
+
+\emph{Integrate out the first variable.} As in the lecture's plan, let
+\[
+g(y) = \int_{\mathbb{R}} f(s, y)\, ds = \int_{-R}^{R} f(s, y)\, ds .
+\]
+$g$ is smooth (differentiation under the integral sign over the compact interval $[-R, R]$; Lee, Theorem~C.14), $g(y) = 0$ unless $y \in [-R, R]^{m-1}$, and $\int_{\mathbb{R}^{m-1}} g = \int_{\mathbb{R}^m} f = 0$, by Fubini's theorem for a continuous function with compact support. By the induction hypothesis,
+\[
+g = \sum_{i=2}^m \frac{\partial h_i}{\partial x^i} \qquad \text{with } h_2, \ldots, h_m \in C^\infty_0(\mathbb{R}^{m-1}) .
+\]
+\emph{Correct $f$ along the lines in the $s$-direction.} Choose $e \in C^\infty_0(\mathbb{R})$ with $\operatorname{supp} e \subseteq [-R, R]$ and $\int_{\mathbb{R}} e = 1$ (a nonnegative bump function, Corollary~\ref{prop:bump-existence}, divided by its integral). The function $f(s, y) - g(y)\, e(s)$ has integral zero along every line in the $s$-direction, so, as for $m = 1$, put
+\[
+Q(s, y) = \int_{-R-1}^{s} \big( f(\sigma, y) - g(y)\, e(\sigma) \big)\, d\sigma .
+\]
+Then $\partial Q/\partial s = f(s, y) - g(y)\, e(s)$. $Q$ is smooth: substituting $\sigma = -R - 1 + u\,(s + R + 1)$ writes it as $(s + R + 1)$ times an integral over $u \in [0, 1]$ of a smooth function of $(u, s, y)$ (Lee, Theorem~C.14). $Q$ has compact support: it vanishes for $s < -R$, because the integrand vanishes there; for $s > R$, because then $Q(s, y) = g(y) - g(y) \cdot 1 = 0$; and for $y \notin [-R, R]^{m-1}$, because then $f(\sigma, y) = 0$ for all $\sigma$ and $g(y) = 0$. So $\operatorname{supp} Q \subseteq [-R, R]^m$.
+
+\emph{Conclusion.} Since $e(s)$ does not depend on $y$, $g(y)\, e(s) = \sum_{i=2}^m \partial_i \big( h_i(y)\, e(s) \big)$. So
+\[
+f = \frac{\partial Q}{\partial x^1} + \sum_{i=2}^m \frac{\partial}{\partial x^i} \big( h_i(y)\, e(s) \big) ,
+\]
+which is the statement with $u_1 = Q$ and $u_i = h_i(y)\, e(s)$ for $i \ge 2$, all smooth with compact support. For $m = 2$, with $(x, y)$ for $(x^1, x^2)$, this is the lecture's $f = Q_x - P_y$, with $P = -h_2(y)\, e(x)$.
+\end{proof}
+
+\begin{lembox}[An Open Ball Is Diffeomorphic to $\mathbb{R}^m$]\thmlabel{lem:ball-diffeo-rm}
+Let $B = B(c, r) \subseteq \mathbb{R}^m$ be an open ball. The map
+\[
+\Psi : B \to \mathbb{R}^m , \qquad \Psi(x) = \frac{x - c}{\sqrt{r^2 - |x - c|^2}} ,
+\]
+is a diffeomorphism with inverse $z \mapsto c + \dfrac{r z}{\sqrt{1 + |z|^2}}$, and $\det \Psi'(x) > 0$ for every $x \in B$: $\Psi$ is orientation preserving.
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+Both formulas are smooth, since the square roots are of positive smooth functions. Write $y = x - c$ and $s = \sqrt{r^2 - |y|^2}$. \emph{Inverse.} If $z = y/s$, then $1 + |z|^2 = r^2/s^2$, so $rz/\sqrt{1 + |z|^2} = y$. Conversely, if $y = rz/\sqrt{1 + |z|^2}$, then $|y| < r$ and $r^2 - |y|^2 = r^2/(1 + |z|^2)$, so $y/s = z$. \emph{Jacobian.} $\partial(y_i/s)/\partial x^j = \delta_{ij}/s + y_i y_j/s^3$, so
+\[
+\Psi'(x) = \frac{1}{s}\Big( I + \frac{y\, y^T}{s^2} \Big) .
+\]
+The matrix in brackets fixes every vector orthogonal to $y$ and multiplies $y$ by $1 + |y|^2/s^2 = r^2/s^2$, so its determinant is $r^2/s^2$, and $\det \Psi'(x) = r^2 / s^{m+2} > 0$. (The homeomorphism of Lemma~\ref{lem:ball-homeo-rn} is not smooth at the center, which is why a different formula is used.) The identity charts of $B$ and $\mathbb{R}^m$ are positive for the standard orientations, so $\Psi$ is orientation preserving by Lemma~\ref{lem:op-in-charts}.
+\end{proof}
+
+\begin{propbox}[Euclidean Space and Balls Are Good]\thmlabel{prop:balls-good}
+For every $m \ge 1$, $\mathbb{R}^m$ and every open ball $B \subseteq \mathbb{R}^m$, with the standard orientation, are good. So is every \emph{coordinate ball} of an oriented manifold $W$: the domain $V$ of a positive chart $(V, \varphi)$ of $W$ for which $\varphi(V)$ is an open ball.
+\srcline{Lecture 38 · filled in}
+\leeref{Lemma 17.27 (the case $p = n$)}
+\end{propbox}
+
+\begin{proof}
+\textit{(The statement for balls is from the lecture. Lee proves it differently, with the ordinary Poincaré lemma.)} \emph{$\mathbb{R}^m$.} A compactly supported $m$-form on $\mathbb{R}^m$ is $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ with $f \in C^\infty_0(\mathbb{R}^m)$, and $\int \omega = \int f$ (Definition~\ref{def:integral-open}). If this is zero, take $u_1, \ldots, u_m$ as in Lemma~\ref{lem:integral-zero-divergence} and let
+\[
+\eta = \sum_{i=1}^m (-1)^{i+1} u_i\; dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^m \in \Omega^{m-1}_0(\mathbb{R}^m) .
+\]
+By Lemma~\ref{lem:d-codim-one}, $d\eta = \big(\sum_i \partial u_i/\partial x^i\big)\, dx^1 \wedge \cdots \wedge dx^m = \omega$.
+
+\emph{Balls.} By Lemma~\ref{lem:ball-diffeo-rm} there is an orientation-preserving diffeomorphism $\Psi : B \to \mathbb{R}^m$, so $B$ is good by Lemma~\ref{lem:good-diffeo-invariant}.
+
+\emph{Coordinate balls.} $V$ is connected, being homeomorphic to a ball. The chart $\varphi : V \to \varphi(V)$ is a diffeomorphism onto the ball $\varphi(V)$. It is orientation preserving: with the positive charts $(V, \varphi)$ of $V$ and the identity of $\varphi(V)$, its coordinate representation is the identity, with Jacobian determinant $1$ (Lemma~\ref{lem:op-in-charts}). So $V$ is good by Lemma~\ref{lem:good-diffeo-invariant}.
+\end{proof}
+
+\subsection{Step 2: Connected Oriented Manifolds Are Good}\label{sub:manifolds-good}
+
+The key step is a lemma on unions.
+
+\begin{lembox}[A Union of Two Overlapping Good Sets Is Good]\thmlabel{lem:good-union}
+Let $W$ be an oriented manifold, and $A, B \subseteq W$ open, connected and good, with $A \cap B \neq \varnothing$. Then $A \cup B$ is good.
+\srcline{Lecture 38 · filled in}
+\leeref{Theorem 17.30 (the inductive step of the proof)}
+\end{lembox}
+
+\begin{proof}
+\textit{(The lecture stated the lemma and named the tool, a partition of unity; the argument is filled in, following Lee.)} $A \cup B$ is connected, as a union of two connected sets that meet. Let $\omega \in \Omega^m_0(A \cup B)$ with $\int_{A \cup B} \omega = 0$. Forms with compact support in $A$ or in $B$ are regarded as forms on $A \cup B$ (Lemma~\ref{lem:extension-by-zero}), with the same integrals (Lemma~\ref{lem:integral-open-subset}).
+
+\emph{An auxiliary bump form in the overlap.} As in the proof of Proposition~\ref{prop:top-integral-onto}, a bump function with support in the domain of a positive chart that lies in the nonempty open set $A \cap B$ gives $\theta \in \Omega^m_0(A \cup B)$ with $\operatorname{supp}\theta \subseteq A \cap B$ and $\int \theta = 1$.
+
+\emph{Splitting $\omega$.} Let $\{\rho_A, \rho_B\}$ be a partition of unity of $A \cup B$ subordinate to $\{A, B\}$ (Theorem~\ref{thm:partition-of-unity}), so $\omega = \rho_A\omega + \rho_B\omega$. The support of $\rho_A\omega$ lies in $\operatorname{supp}\rho_A \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, so it is compact, and it lies in $A$; likewise for $\rho_B\omega$ and $B$. Let
+\[
+c = \int_{A \cup B} \rho_A\,\omega .
+\]
+\emph{On $A$.} $\rho_A\omega - c\,\theta$ is compactly supported in $A$, with integral $c - c \cdot 1 = 0$. Since $A$ is good, $\rho_A\omega - c\,\theta = d\eta_A$ with $\eta_A \in \Omega^{m-1}_0(A)$.
+
+\emph{On $B$.} $\rho_B\omega + c\,\theta$ is compactly supported in $B$, with integral
+\[
+\int \rho_B\,\omega + c = \int \omega - \int \rho_A\,\omega + c = 0 - c + c = 0 .
+\]
+Since $B$ is good, $\rho_B\omega + c\,\theta = d\eta_B$ with $\eta_B \in \Omega^{m-1}_0(B)$.
+
+\emph{Gluing.} Extended by zero, $\eta = \eta_A + \eta_B \in \Omega^{m-1}_0(A \cup B)$, and
+\[
+d\eta = (\rho_A\omega - c\,\theta) + (\rho_B\omega + c\,\theta) = \omega . \qedhere
+\]
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[thick] (0,0) ellipse (1.8 and 1.0);
+\draw[thick, dashed] (2.3,0.1) ellipse (1.7 and 0.95);
+\fill[orange!35] (1.15,0.05) circle (0.22);
+\draw[orange!85!black] (1.15,0.05) circle (0.22);
+\node[font=\scriptsize] at (-1.0,0.2) {$A$};
+\node[font=\scriptsize] at (3.3,0.3) {$B$};
+\draw[orange!85!black] (1.15,-0.17) -- (1.15,-1.15); \node[font=\scriptsize, orange!85!black, below] at (1.15,-1.15) {$\operatorname{supp}\theta \subseteq A \cap B$};
+\node[font=\scriptsize, align=left, anchor=west] at (4.3,0.1) {$\rho_A\omega - c\,\theta = d\eta_A$ \ in $A$\\[2pt] $\rho_B\omega + c\,\theta = d\eta_B$ \ in $B$\\[2pt] $\omega = d(\eta_A + \eta_B)$};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from lecture; figure added.)} Lemma~\ref{lem:good-union}: the bump form $\theta$ (orange) in the overlap of $A$ (solid) and $B$ (dashed) carries the integral $c$ of the $A$-part of $\omega$ over to the $B$-part, so that both parts have integral zero.
+%% <<< END ADDED
+
+The lemma is applied to a cover, taken in a suitable order.
+
+\begin{lembox}[Ordering an Open Cover of a Connected Space]\thmlabel{lem:cover-ordering}
+Let $X$ be a connected topological space and $V_1, V_2, \ldots$ a finite or countably infinite cover of $X$ by nonempty open sets. Then the sets can be relabeled $U_1, U_2, \ldots$, each $V_i$ occurring exactly once, so that, with $W_k = U_1 \cup \cdots \cup U_k$,
+\[
+W_k \cap U_{k+1} \neq \varnothing \qquad \text{for every } k .
+\]
+\srcline{Lecture 38 · filled in}
+\end{lembox}
+
+\begin{proof}
+\textit{(The lecture's argument: start with any set; some other set must meet it, since otherwise the space would be disconnected; and so on. The case of infinitely many sets is filled in.)} \emph{One more set.} Suppose that $U_1, \ldots, U_k$ have been chosen among the $V_i$ and that some $V_i$ are still unused. Then some unused $V_i$ meets $W_k$. Otherwise $W_k$ and the union of the unused sets would be disjoint nonempty open sets covering $X$, contradicting connectedness.
+
+\emph{The relabeling.} Take $U_1 = V_1$, and at each stage let $U_{k+1}$ be the unused $V_i$ meeting $W_k$ with the smallest index $i$. If the cover is finite, the process stops when every set is used.
+
+\emph{Every $V_j$ is used.} Let the cover be infinite, and suppose that some $V_j$ is never used. If $V_j$ met some $W_k$, it would be a candidate at every later stage, since the $W_k$ increase. Each stage uses a candidate with an index smaller than $j$, a different one each time, and there are only $j - 1$ such indices: a contradiction. So $V_j$ is disjoint from $W_\infty = \bigcup_k W_k$, and so is every set that is never used. Then $W_\infty$ and the union of the sets never used are disjoint nonempty open sets covering $X$, contradicting connectedness again.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\fill[gray!15] (0,0) circle (0.75); \fill[gray!15] (1.2,0.35) circle (0.75); \fill[gray!15] (2.25,-0.25) circle (0.75);
+\foreach \x/\y/\lab in {0/0/U_1, 1.2/0.35/U_2, 2.25/-0.25/U_3} { \draw (\x,\y) circle (0.75); \node[font=\scriptsize] at (\x,\y-0.1) {$\lab$}; }
+\begin{scope}
+\clip (3.35,0.2) circle (0.75);
+\fill[orange!35] (2.25,-0.25) circle (0.75);
+\end{scope}
+\draw[thick, dashed] (3.35,0.2) circle (0.75); \node[font=\scriptsize] at (3.7,0.3) {$U_4$};
+\node[font=\scriptsize] at (1.1,-1.35) {$W_3 = U_1 \cup U_2 \cup U_3$};
+\node[font=\scriptsize, anchor=west] at (4.3,0.1) {$W_3 \cap U_4 \neq \varnothing$};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from lecture; figure added.)} The relabeling of Lemma~\ref{lem:cover-ordering}: each new set $U_{k+1}$ (dashed) meets the union $W_k$ of the earlier ones (grey). The overlap (orange) is where the bump form $\theta$ of Lemma~\ref{lem:good-union} lives, which passes goodness from $W_k$ to $W_{k+1}$.
+%% <<< END ADDED
+
+\begin{thmbox}[Connected Oriented Manifolds Are Good]\thmlabel{thm:connected-good}
+Every connected, oriented manifold $W$ of dimension $m \ge 1$ is good: every $\omega \in \Omega^m_0(W)$ with $\int_W \omega = 0$ is $d\eta$ for some $\eta \in \Omega^{m-1}_0(W)$.
+\srcline{Lecture 38}
+\leeref{Theorem 17.30}
+\end{thmbox}
+
+\begin{proof}
+\textit{(The passage from the sets $W_k$ to $W$ is filled in.)} \emph{A cover by good sets.} Every point of $W$ lies in a coordinate ball: restrict a positive chart at the point to the preimage of a small ball (Lemma~\ref{lem:open-subset-orientation}(1)). Coordinate balls are connected and good (Proposition~\ref{prop:balls-good}). By second countability, countably many of them cover $W$ (Lemma~\ref{lem:countable-subcover}); call them $V_1, V_2, \ldots$.
+
+\emph{The order.} By Lemma~\ref{lem:cover-ordering}, relabel them $U_1, U_2, \ldots$ so that $W_k \cap U_{k+1} \neq \varnothing$ for every $k$, where $W_k = U_1 \cup \cdots \cup U_k$.
+
+\emph{Each $W_k$ is connected and good,} by induction on $k$. $W_1 = U_1$ is a coordinate ball. If $W_k$ is connected and good, then $W_{k+1} = W_k \cup U_{k+1}$ is a union of two open, connected, good sets that meet, so it is connected and good by Lemma~\ref{lem:good-union}.
+
+\emph{$W$ is good.} Let $\omega \in \Omega^m_0(W)$ with $\int_W \omega = 0$. The compact set $\operatorname{supp}\omega$ is covered by the increasing open sets $W_k$, so $\operatorname{supp}\omega \subseteq W_k$ for some $k$. By Lemma~\ref{lem:integral-open-subset}, $\omega|_{W_k} \in \Omega^m_0(W_k)$ with integral $\int_W \omega = 0$, so $\omega|_{W_k} = d\eta$ with $\eta \in \Omega^{m-1}_0(W_k)$. Extended by zero, $\eta \in \Omega^{m-1}_0(W)$ and $d\eta = \omega$ (Lemma~\ref{lem:extension-by-zero}).
+\end{proof}
+
+\begin{corbox}[Integration Is Injective on Top-Degree Cohomology]\thmlabel{cor:top-cohomology-injective}
+Let $M$ be a compact, connected, oriented manifold of dimension $m \ge 1$. If $\omega \in \Omega^m(M)$ and $\int_M \omega = 0$, then $\omega$ is exact. Hence $\int_M : H^m(M) \to \mathbb{R}$ is injective, and Theorem~\ref{thm:top-cohomology} is proved.
+\srcline{Lecture 38}
+\leeref{Theorem 17.31}
+\end{corbox}
+
+\begin{proof}
+Since $M$ is compact, every form on $M$ has compact support: $\Omega^k_0(M) = \Omega^k(M)$. By Theorem~\ref{thm:connected-good}, $\omega = d\eta$ with $\eta \in \Omega^{m-1}(M)$. So the kernel of $\int_M$ on $H^m(M)$ is zero. With the surjectivity (Proposition~\ref{prop:top-integral-onto}), $\int_M$ is an isomorphism.
+\end{proof}
+
+For compact $M$ the compact supports are automatic in the statement, but the proof needs them: the induction passes through open sets, which are not compact even when $M$ is.
+
+\textbf{Transcription notes (Lecture 38, injectivity).} (1) The handwritten definition of ``good'' reads ``$\exists\, \eta \in \Omega^m_0(W)$''; the primitive of an $m$-form is an $(m-1)$-form, $\eta \in \Omega^{m-1}_0(W)$, as in the board's statement of what must be shown. (2) The handwritten case $n = 1$ reads ``$\deg g(x) = \int_{-R-1}^x f(t)\, dt$''; the word is ``def'': define $g(x) = \ldots$. (3) ``Let $\{U_i\}$ be an open cover of $M$ be a good manifold'' means an open cover of $M$ by good open sets, for example coordinate balls. (4) ``$A \cap B \neq 0$'' means $A \cap B \neq \varnothing$. (5) The definition was first spoken for a manifold $M$; the letter was changed to $W$, which need not be compact.
 
 % ============================================================================
 % Lecture 37 (Fri Dec 4, 2026): the degree of a map
@@ -40050,7 +40355,7 @@ H^m(N) \arrow[r, "F^*"] \arrow[d, "\int_N"', "\cong"] & H^m(M) \arrow[d, "\int_M
 \textit{(Filled in.)} $F^* : H^m(N) \to H^m(M)$ pulls back classes by pulling back forms, $F^*[\omega] = [F^*\omega]$ (Proposition~\ref{prop:cohomology-maps}). By Theorem~\ref{thm:top-cohomology}, $\int_N : H^m(N) \to \mathbb{R}$ is an isomorphism, so $\int_M \circ F^* \circ \big(\int_N\big)^{-1} : \mathbb{R} \to \mathbb{R}$ is linear, hence multiplication by a number $d$. For $\omega \in \Omega^m(N)$, applying it to $\int_N \omega$ gives $\int_M F^*\omega = d \int_N \omega$. The number is unique: by Proposition~\ref{prop:top-integral-onto} there is $\omega$ with $\int_N \omega = 1$, and then $d = \int_M F^*\omega$.
 \end{proof}
 
-So, in practice: pull back any top-degree form and integrate over $M$, or integrate over $N$ and multiply by $\deg(F)$; it is the same number, for every $\omega$. The definition uses the injectivity of $\int_N$, which is the part of Theorem~\ref{thm:top-cohomology} still to be proved. For $N = S^1$ that part is already known: by Lemma~\ref{lem:integral-circle} below, $\int_{S^1}$ on $H^1(S^1)$ is the isomorphism $\mathcal{S}$ of Proposition~\ref{prop:h1-circle}.
+So, in practice: pull back any top-degree form and integrate over $M$, or integrate over $N$ and multiply by $\deg(F)$; it is the same number, for every $\omega$. The definition uses the injectivity of $\int_N$ (Corollary~\ref{cor:top-cohomology-injective}); Lecture~37 defined the degree before Lecture~38 proved that part of Theorem~\ref{thm:top-cohomology}. For $N = S^1$ the injectivity is also seen directly: by Lemma~\ref{lem:integral-circle} below, $\int_{S^1}$ on $H^1(S^1)$ is the isomorphism $\mathcal{S}$ of Proposition~\ref{prop:h1-circle}.
 
 \emph{Maps of the circle} (Lecture 37). Let $M = N = S^1$, with the orientation for which $d\theta$ is an orientation form. The example can be done with much less machinery, but it shows the definition at work. A smooth map $S^1 \to S^1$ can be lifted to $\mathbb{R}$:
 
@@ -40166,6 +40471,33 @@ Let $F : M \to N$ be smooth, $M$ compact, $\dim M = \dim N = m$, and $q \in N$ a
 (2) $dF_p : T_pM \to T_qN$ is onto, since $q$ is a regular value, between spaces of the same dimension $m$, hence an isomorphism. In positive charts at $p$ and $q$, $\det \hat F'(\varphi(p)) \neq 0$ (Theorem~\ref{lem:differential-matrix}), so it is positive or negative, and Lemma~\ref{lem:op-in-charts} applies.
 \end{proof}
 
+\begin{lembox}[The Stack of Pancakes over a Regular Value]\thmlabel{lem:pancakes}
+Let $F : M \to N$ be smooth, $M$ compact, $\dim M = \dim N = m$, and $q \in N$ a regular value of $F$ with $F^{-1}(q) = \{p_1, \ldots, p_K\}$ (Lemma~\ref{lem:regular-value-finite}). Let $O \subseteq N$ be an open neighbourhood of $q$. Then there are an open neighbourhood $V \subseteq O$ of $q$ and open neighbourhoods $U_j$ of $p_j$, $j = 1, \ldots, K$, such that:
+\begin{enumerate}[nosep]
+\item the $U_j$ are pairwise disjoint, and $F|_{U_j} : U_j \to V$ is a diffeomorphism for every $j$;
+\item $F^{-1}(V) = U_1 \sqcup \cdots \sqcup U_K$; in particular, if $K = 0$, then $V$ is disjoint from $F(M)$;
+\item if $M$ and $N$ are oriented, then for every $j$, $F$ is orientation preserving at every point of $U_j$, or orientation reversing at every point of $U_j$.
+\end{enumerate}
+\srcline{Lecture 37 · filled in}
+\leeref{Theorem 17.35 (proof)}
+\end{lembox}
+
+\begin{proof}
+\textit{(Lecture 37 described the pancakes and said that a little point-set topology gives them; that part is filled in.)} \emph{Upstairs.} At each $p_j$, $dF_{p_j}$ is an isomorphism (Lemma~\ref{lem:regular-value-finite}(2)), so by the inverse function theorem, applied to a coordinate representation of $F$ in charts at $p_j$ and $q$ (Theorem~\ref{thm:inverse-function}), there are open sets $U_j' \ni p_j$ and $V_j' \ni q$ such that $F|_{U_j'} : U_j' \to V_j'$ is a diffeomorphism. Since $M$ is Hausdorff and there are finitely many $p_j$, there are pairwise disjoint open sets $O_j \ni p_j$. If $M$ and $N$ are oriented, $F$ is orientation preserving or orientation reversing at $p_j$ (Lemma~\ref{lem:regular-value-finite}(2)), and the $O_j$ can be shrunk so that $F$ is the same at every point of $O_j$ (Lemma~\ref{lem:op-open}). Replace $U_j'$ by $U_j' \cap O_j$ and $V_j'$ by the image $F(U_j' \cap O_j)$, which is open in $N$ and contains $q$; $F|_{U_j'} : U_j' \to V_j'$ is still a diffeomorphism.
+
+\emph{Downstairs.} $C = M \setminus \bigcup_j U_j'$ is closed in the compact $M$, so it is compact, and $F(C)$ is compact, hence closed in the Hausdorff space $N$. It does not contain $q$, since every preimage of $q$ lies in some $U_j'$. Let
+\[
+V = \Big( O \cap \bigcap_{j=1}^K V_j' \Big) \setminus F(C) ,
+\]
+an open neighbourhood of $q$ (for $K = 0$ this is $O \setminus F(M)$), and put $U_j = U_j' \cap F^{-1}(V)$.
+
+(1) The $U_j \subseteq U_j'$ are pairwise disjoint and open, and $p_j \in U_j$. Since $V \subseteq V_j'$, $F|_{U_j} : U_j \to V$ is the restriction of the diffeomorphism $F|_{U_j'}$ to the preimage of the open set $V$, a diffeomorphism onto $V$.
+
+(2) If $F(x) \in V$, then $x \notin C$, so $x \in U_j'$ for some $j$, and then $x \in U_j$. Conversely $F(U_j) = V$.
+
+(3) $U_j \subseteq O_j$.
+\end{proof}
+
 \begin{thmbox}[The Degree at a Regular Value]\thmlabel{thm:degree-regular-value}
 Let $F : M \to N$ be as in Definition~\ref{def:degree}, and let $q \in N$ be a regular value of $F$, with $F^{-1}(q) = \{p_1, \ldots, p_K\}$ (Lemma~\ref{lem:regular-value-finite}). For $j = 1, \ldots, K$ let
 \[
@@ -40180,8 +40512,22 @@ In particular $\deg F \in \mathbb{Z}$; if $F^{-1}(q) = \varnothing$, then $\deg 
 \leeref{Theorem 17.35(b)}
 \end{thmbox}
 
-\begin{proof}[Proof (sketch)]
-\textit{(Lecture 37 sketched the proof; a detailed proof is announced for the next lecture.)} \emph{A stack of pancakes.} A little point-set topology gives neighbourhoods $U_j$ of the $p_j$ and $V$ of $q$ such that $F$ maps each $U_j$ diffeomorphically onto $V$, $F|_{U_j} : U_j \cong V$ ($F$ is a local diffeomorphism near each $p_j$, by Lemma~\ref{lem:regular-value-finite}(2) and the inverse function theorem in charts, Theorem~\ref{thm:inverse-function}), and, the part that takes care, the preimage of $V$ is the union of the pancakes, $F^{-1}(V) = \bigcup_{j=1}^K U_j$. Compute the degree from $\int_M F^*\omega = \deg F \int_N \omega$ with a well-chosen $\omega$: a bump form supported in $V$, as in Proposition~\ref{prop:top-integral-onto}, normalized so that $\int_N \omega = 1$. Its pullback is a bump form on each $U_j$ and zero elsewhere, so $\int_M F^*\omega$ is the sum of the integrals over the $U_j$, and each of those is $+1$ or $-1$ by Corollary~\ref{cor:integral-diffeo-sign}, applied to the diffeomorphism $F|_{U_j} : U_j \to V$: plus if $F$ is orientation preserving on $U_j$, minus if it is reversing (taking the $U_j$ connected, Lemma~\ref{lem:op-open} gives one sign on each). If $F^{-1}(q) = \varnothing$ (a question in class), $F(M)$ is compact and misses $q$, so $V$ can be taken disjoint from $F(M)$; then $F^*\omega = 0$ and $\deg F = 0$.
+\begin{proof}
+\textit{(The idea is from Lecture 37: integrate a bump form supported near $q$, whose pullback lives on the stack of pancakes over $q$; the details are filled in.)} \emph{The pancakes.} Take a positive chart $(O, \psi)$ of $N$ with $q \in O$, and let $V \subseteq O$ and $U_1, \ldots, U_K$ be as in Lemma~\ref{lem:pancakes}. Open subsets of $M$ and $N$ are oriented as in Lemma~\ref{lem:open-subset-orientation}.
+
+\emph{A bump form at $q$.} As in the proof of Proposition~\ref{prop:top-integral-onto}, with the positive chart $(V, \psi|_V)$, there is $\omega \in \Omega^m(N)$ with compact support in $V$ and $\int_N \omega > 0$; dividing by this number, $\int_N \omega = 1$. So $\deg F = \int_M F^*\omega$ (Definition~\ref{def:degree}).
+
+\emph{The pullback.} $(F^*\omega)_x = 0$ unless $\omega_{F(x)} \neq 0$, so $\operatorname{supp} F^*\omega \subseteq F^{-1}(\operatorname{supp}\omega) \subseteq F^{-1}(V) = U_1 \sqcup \cdots \sqcup U_K$. If $K = 0$ (the case of an empty preimage was a question in class), $F^{-1}(V) = \varnothing$, so $F^*\omega = 0$ and $\deg F = 0$. Let $K \ge 1$, and let $\omega_j$ be the form on $M$ that equals $F^*\omega$ on $U_j$ and $0$ outside $U_j$. On $U_j$ it is the pullback $(F|_{U_j})^*(\omega|_V)$ by the diffeomorphism $F|_{U_j} : U_j \to V$, whose support $(F|_{U_j})^{-1}(\operatorname{supp}\omega)$ is compact. So $\omega_j$ is the extension by zero of a compactly supported form on $U_j$, which is smooth (Lemma~\ref{lem:extension-by-zero}), and
+\[
+F^*\omega = \sum_{j=1}^K \omega_j ,
+\]
+since the $U_j$ are disjoint and $F^*\omega$ vanishes outside their union.
+
+\emph{One pancake.} $F$ is orientation preserving at every point of $U_j$ if $(-1)^{p_j} = 1$, and orientation reversing at every point of $U_j$ if $(-1)^{p_j} = -1$ (Lemma~\ref{lem:pancakes}(3)). The same holds for the diffeomorphism $F|_{U_j} : U_j \to V$ of oriented manifolds, because the positive charts of $U_j$ and $V$ are positive charts of $M$ and $N$ (Lemma~\ref{lem:open-subset-orientation}(2)), so the criterion of Lemma~\ref{lem:op-in-charts} gives the same answer. By Lemma~\ref{lem:integral-open-subset}, used on $M$ and on $N$, and Corollary~\ref{cor:integral-diffeo-sign},
+\[
+\int_M \omega_j = \int_{U_j} (F|_{U_j})^*(\omega|_V) = (-1)^{p_j} \int_V \omega|_V = (-1)^{p_j} \int_N \omega = (-1)^{p_j} .
+\]
+\emph{Conclusion.} $\deg F = \int_M F^*\omega = \sum_{j=1}^K \int_M \omega_j = \sum_{j=1}^K (-1)^{p_j}$.
 \end{proof}
 
 %% >>> ADDED: figure (after the board's cartoon)
@@ -40205,12 +40551,445 @@ In particular $\deg F \in \mathbb{Z}$; if $F^{-1}(q) = \varnothing$, then $\deg 
 \node[font=\scriptsize, align=left, anchor=west] at (3.3,1.2) {$F|_{U_j} : U_j \xrightarrow{\ \cong\ } V$, \quad $F^{-1}(V) = \bigsqcup_{j=1}^K U_j$\\[2pt] $\int_M F^*\omega = \sum_j \int_{U_j} F^*\omega = \sum_j (-1)^{p_j}$};
 \end{tikzpicture}
 \end{center}
-\textit{(Figure after the board's cartoon.)} The stack of pancakes in the sketch of Theorem~\ref{thm:degree-regular-value}: a bump form $\omega$ (orange) with integral $1$ near the regular value $q$ pulls back to a bump form on each pancake $U_j$, with integral $+1$ or $-1$.
+\textit{(Figure after the board's cartoon.)} The stack of pancakes (Lemma~\ref{lem:pancakes}) in the proof of Theorem~\ref{thm:degree-regular-value}: a bump form $\omega$ (orange) with integral $1$ near the regular value $q$ pulls back to a bump form on each pancake $U_j$, with integral $+1$ or $-1$.
 %% <<< END ADDED
 
-By Sard's theorem (Theorem~\ref{thm:sard}) regular values exist, so the formula always applies. The degree is defined globally, by integrals over the whole manifold, and the theorem computes it locally. Something global remains: finding the preimage points, that is, solving $F(p) = q$; once the $p_j$ are known, the signs $(-1)^{p_j}$ are signs of Jacobian determinants (Lemma~\ref{lem:op-in-charts}). In particular the degree is an integer, which was not visible from the definition. Consequences include the fundamental theorem of algebra and the Gauss--Bonnet theorem.
+By Sard's theorem (Theorem~\ref{thm:sard}) regular values exist, so the formula always applies. The degree is defined globally, by integrals over the whole manifold, and the theorem computes it locally. Something global remains: finding the preimage points, that is, solving $F(p) = q$; once the $p_j$ are known, the signs $(-1)^{p_j}$ are signs of Jacobian determinants (Lemma~\ref{lem:op-in-charts}). In particular the degree is an integer, which was not visible from the definition. Consequences include the fundamental theorem of algebra and the Gauss--Bonnet theorem (\ref{sec:degree-applications}).
 
 \textbf{Transcription note (Lecture 37).} The handwritten statement reads ``$\forall\, i = 1, \ldots, k$ let $(-1)^{p_j} = \ldots$''; the index is $j$ throughout, and the number of points is written $K$ here (see the remark \emph{Notation of Lecture 37}).
+
+% ============================================================================
+% Lecture 38 (Mon Dec 7, 2026): properties and applications of the degree
+% ============================================================================
+
+\section{Properties and Applications of the Degree}\label{sec:degree-applications}
+
+\roadmark{Stage: forms}{The degree is unchanged by homotopies and multiplies under composition. Counting preimages of a regular value gives two applications: the Gauss--Bonnet theorem for surfaces in $\mathbb{R}^3$, by pictures, and the fundamental theorem of algebra, by way of the maps $z \mapsto z^k$ of the Riemann sphere.}
+
+\textit{(Lecture 38.)} The lecture began with a review of the degree (Definition~\ref{def:degree}) and of its computation at a regular value (Theorem~\ref{thm:degree-regular-value}), added two properties of the degree, and gave applications. The lecture ended with the proof that the integral is injective on top-degree cohomology (Theorem~\ref{thm:top-cohomology}), on which the definition of the degree rests; that proof is \ref{sec:top-cohomology-injective}, placed before the degree.
+
+\begin{rembox}[Notation of Lecture 38]\label{rem:notation-lecture-38}
+\begin{itemize}[nosep]
+\item \emph{Two uses of $G$.} In Proposition~\ref{prop:degree-composite}, $G : L \to M$ is a second map, composed as on the board, $F \circ G$. From \ref{sub:gauss-bonnet} on, $G : S \to S^2$ is the Gauss map. For homotopic maps the board writes $F \sim G$; these notes write $F_0 \sim F_1$, as in Definition~\ref{def:homotopy}.
+\item \emph{Genus and regular value.} $g$ is the genus of a surface (the number of holes), a number. The regular value of the Gauss map is $q \in S^2$, as in Theorem~\ref{thm:degree-regular-value}. $K$ is the number of preimage points, as in Lecture~37, not to be confused with the Gaussian curvature $\kappa$.
+\item \emph{Area forms.} $dA_S$ and $dA_{S^2}$ are the area forms of $S$ and of the unit sphere $S^2$ (Definition~\ref{def:area-form}, where the area form is called $\alpha$). The $d$ is part of the name: $dA_S$ is not the exterior derivative of a one-form $A_S$ (it cannot be, since its integral is not $0$; Proposition~\ref{prop:integral-exact-zero}).
+\item \emph{Homogeneous coordinates.} The board writes points of $\mathbb{CP}^1$ as $[z_1 : z_2]$, with $z = z_1/z_2$. These notes keep the convention of Definition~\ref{def:cpn-charts}: points are $[z_0 : z_1]$, the coordinate near $0 = [0 : 1]$ is $z = z_0/z_1$ (the chart $\varphi_1$), and the coordinate near $\infty = [1 : 0]$ is $w = z_1/z_0 = 1/z$ (the chart $\varphi_0$).
+\item \emph{Complex coordinates as real ones.} $z$ and $w$ are complex numbers, regarded as points of $\mathbb{R}^2$ by $\mathbb{C} \cong \mathbb{R}^2$, $x + iy \mapsto (x, y)$; $\mathbb{CP}^1$ is a real $2$-manifold, written in complex coordinates.
+\item \emph{The maps $F_k$.} $F_k$ is $z \mapsto z^k$ on $\mathbb{CP}^1$ (the board also writes $F^k$); it is not a power or an iterate of a map $F$. On the unit circle it restricts to the map $F_k$ of Example~\ref{ex:degree-circle}.
+\end{itemize}
+\end{rembox}
+
+\begin{propbox}[Homotopic Maps Have the Same Degree]\thmlabel{prop:degree-homotopy}
+Let $M$ and $N$ be compact, connected, oriented manifolds of the same dimension $m$. If $F_0 \sim F_1 : M \to N$ are homotopic smooth maps (Definition~\ref{def:homotopy}), then $\deg F_0 = \deg F_1$.
+\srcline{Lecture 38}
+\leeref{Proposition 17.36(c)}
+\end{propbox}
+
+\begin{proof}[Proof (to be filled after the homework)]
+The lecture gave the reason in one line: the pullback maps on cohomology induced by homotopic maps are the same, $F_0^* = F_1^*$ (Theorem~\ref{thm:homotopy-cohomology}). The written-out argument is part of Assignment~11, so it is added here after the homework is handed in.
+\end{proof}
+
+\begin{propbox}[The Degree of a Composite]\thmlabel{prop:degree-composite}
+Let $L$, $M$, $N$ be compact, connected, oriented manifolds of the same dimension $m$, and $G : L \to M$, $F : M \to N$ smooth maps. Then
+\[
+\deg(F \circ G) = \deg F \cdot \deg G .
+\]
+\srcline{Lecture 38}
+\leeref{Proposition 17.36(a)}
+\end{propbox}
+
+\begin{proof}
+\textit{(The reason, $(F \circ G)^* = G^* \circ F^*$, is from the lecture; written out.)} Let $\omega \in \Omega^m(N)$. By Lemma~\ref{lem:pullback-forms-functorial}, $(F \circ G)^*\omega = G^*(F^*\omega)$. Apply Definition~\ref{def:degree} first to $G$, with the form $F^*\omega \in \Omega^m(M)$, and then to $F$:
+\[
+\int_L (F \circ G)^*\omega = \int_L G^*(F^*\omega) = \deg G \int_M F^*\omega = \deg G \cdot \deg F \int_N \omega .
+\]
+So the number $\deg F \cdot \deg G$ has the property that defines $\deg(F \circ G)$, and that number is unique (Definition~\ref{def:degree}).
+\end{proof}
+
+%% >>> ADDED: diagram (not from lecture)
+\begin{center}
+\begin{tikzcd}[column sep=huge, row sep=large]
+H^m(N) \arrow[r, "F^*"] \arrow[d, "\int_N"'] & H^m(M) \arrow[r, "G^*"] \arrow[d, "\int_M"] & H^m(L) \arrow[d, "\int_L"] \\
+\mathbb{R} \arrow[r, "\times \deg F"'] & \mathbb{R} \arrow[r, "\times \deg G"'] & \mathbb{R}
+\end{tikzcd}
+\end{center}
+\textit{(Not from lecture; diagram added.)} Proposition~\ref{prop:degree-composite}: the two squares commute by Definition~\ref{def:degree}, so the outer rectangle does, and its top row is $(F \circ G)^* = G^* \circ F^*$. The degree is the $1 \times 1$ matrix of the pullback map after integration, and the matrix of a composite is the product of the matrices.
+%% <<< END ADDED
+
+\subsection{The Gauss--Bonnet Theorem}\label{sub:gauss-bonnet}
+
+The first application is the Gauss--Bonnet theorem for surfaces, with a proof by pictures. Throughout this subsection, a \emph{surface} is a $2$-dimensional regular submanifold $S \subseteq \mathbb{R}^3$ with a smooth unit normal field $\mathbf{n}$, as in \ref{sub:hw9-p2}: $\mathbf{n}_p \perp T_pS$ and $|\mathbf{n}_p| = 1$ for every $p \in S$. Tangent vectors to $S$ are vectors of $\mathbb{R}^3$, and $T_pS = \mathbf{n}_p^\perp$, the plane orthogonal to $\mathbf{n}_p$. The examples of the lecture are compact surfaces without boundary: a peanut, and a surface with $g$ holes (figure below).
+
+\begin{propbox}[Compact Surfaces in $\mathbb{R}^3$ Have a Unit Normal Field]\thmlabel{prop:compact-surface-normal}
+Every compact $2$-dimensional regular submanifold $S \subseteq \mathbb{R}^3$ has a smooth unit normal field.
+\srcline{Lecture 38 · stated, not proved}
+\end{propbox}
+
+\begin{proof}[Proof (not given in this course)]
+The lecture stated this and went on. The standard argument: a compact connected surface in $\mathbb{R}^3$ separates $\mathbb{R}^3$ into a bounded inside and an unbounded outside (the Jordan--Brouwer separation theorem), and the unit normal pointing to the outside is smooth.
+\end{proof}
+
+\begin{defbox}[The Orientation of a Surface by Its Area Form]\deflabel{def:surface-manifold-orientation}
+A surface $S$ with unit normal $\mathbf{n}$ is oriented, as a manifold, by the orientation for which its area form $dA_S$ (Definition~\ref{def:area-form}) is an orientation form. The unit sphere $S^2$ is oriented in this way by the outward normal, $\mathbf{n}_u = u$.
+\srcline{Lecture 38 · filled in}
+\end{defbox}
+
+The definition makes sense. By Lemma~\ref{lem:area-form-signed-area}(3), the number $(dA_S)_p(v, w) = \det(v, w, \mathbf{n}_p)$ is nonzero for every basis $(v, w)$ of $T_pS$. So $dA_S$ vanishes nowhere and determines an orientation (Proposition~\ref{prop:orientation-from-form}). By Lemma~\ref{lem:positive-bases}(1), a basis $(e_1, e_2)$ of $T_pS$ is positive exactly when $\det(e_1, e_2, \mathbf{n}_p) > 0$, that is, when $(e_1, e_2, \mathbf{n}_p)$ is right-handed; the lecture's positive bases are ``right-handed with respect to $\mathbf{n}$''.
+
+\begin{defbox}[Gauss Map]\deflabel{def:gauss-map}
+The \textbf{Gauss map} of a surface $S$ with unit normal $\mathbf{n}$ is
+\[
+G : S \to S^2, \qquad G(p) = \mathbf{n}_p ,
+\]
+the unit normal at $p$, translated to the origin.
+\srcline{Lecture 38}
+\end{defbox}
+
+$G$ is smooth: $\mathbf{n}$ is smooth as a map into $\mathbb{R}^3$, with values in the regular submanifold $S^2$. The translation to the origin uses that $\mathbb{R}^3$ has translations: all the tangent spaces $T_p\mathbb{R}^3$ are the one space $\mathbb{R}^3$.
+
+The curvature is defined by comparing two top-degree forms on $S$, which is possible by the following general fact.
+
+\begin{lembox}[Top-Degree Forms Are Multiples of a Nowhere-Vanishing Form]\thmlabel{lem:top-form-multiple}
+Let $M$ be a manifold of dimension $m$ and $\nu \in \Omega^m(M)$ with $\nu_p \neq 0$ for every $p$. For every $\omega \in \Omega^m(M)$ there is exactly one function $f : M \to \mathbb{R}$ with $\omega = f\, \nu$, and $f$ is smooth.
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+For each $p$, the space $\Lambda^m T_p^*M$ has dimension $\binom{m}{m} = 1$ (Proposition~\ref{prop:dim-k-forms}), and $\nu_p \neq 0$ is a basis of it. So $\omega_p = f(p)\, \nu_p$ for exactly one number $f(p)$. In a chart $(U, (x^i))$, $\omega = a\, dx^1 \wedge \cdots \wedge dx^m$ and $\nu = b\, dx^1 \wedge \cdots \wedge dx^m$ with $a, b \in C^\infty(U)$ (Definition~\ref{def:smooth-k-form}) and $b$ nowhere zero, so $f = a/b$ on $U$, which is smooth.
+\end{proof}
+
+\begin{defbox}[Gaussian Curvature]\deflabel{def:gaussian-curvature}
+The \textbf{Gaussian curvature} of a surface $S$ is the function $\kappa : S \to \mathbb{R}$ such that
+\[
+G^*\big(dA_{S^2}\big) = \kappa \; dA_S ,
+\]
+where $G$ is the Gauss map and $dA_{S^2}$ is the area form of the unit sphere. By Lemma~\ref{lem:top-form-multiple}, with $\nu = dA_S$ and $\omega = G^*(dA_{S^2})$, there is exactly one such function, and it is smooth.
+\srcline{Lecture 38}
+\end{defbox}
+
+This is how Gauss defined the curvature. Picture the unit normals along a small patch of $S$, translated to the origin: as the base point moves over the patch, their tips sweep out a patch of the sphere, and $\kappa$ is the ratio of the two signed areas, the area form of the sphere pulled back, divided by the area form of the surface.
+
+\begin{lembox}[The Gaussian Curvature Is a Determinant]\thmlabel{lem:gaussian-curvature-det}
+Let $p \in S$. The tangent planes $T_pS$ and $T_{G(p)}S^2$ are the same plane $\mathbf{n}_p^\perp$, so $dG_p$ is a linear map of this plane to itself, and
+\[
+\kappa(p) = \det\big( dG_p \big) .
+\]
+Consequently:
+\begin{enumerate}[nosep]
+\item $p$ is a regular point of $G$ if and only if $\kappa(p) \neq 0$;
+\item $G$ is orientation preserving at $p$ if and only if $\kappa(p) > 0$, and orientation reversing at $p$ if and only if $\kappa(p) < 0$.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+\textit{(It makes the signs in the proof by pictures below precise.)} $S^2$ is the level set $|x|^2 = 1$, so $T_uS^2 = u^\perp$ (Theorem~\ref{thm:tangent-kernel}), and $T_{G(p)}S^2 = \mathbf{n}_p^\perp = T_pS$. Let $L = dG_p$, a linear map of this plane, and $(e_1, e_2)$ a basis of it. The area form of the sphere at the point $G(p) = \mathbf{n}_p$ is $(a, b) \mapsto \det(a, b, \mathbf{n}_p)$, so by the definition of the pullback (Definition~\ref{def:pullback-k-form})
+\[
+\big(G^* dA_{S^2}\big)_p(e_1, e_2) = \det\big(Le_1, Le_2, \mathbf{n}_p\big) = \det L \cdot \det\big(e_1, e_2, \mathbf{n}_p\big) = \det L \cdot (dA_S)_p(e_1, e_2) .
+\]
+The middle step: in the basis $(e_1, e_2, \mathbf{n}_p)$ of $\mathbb{R}^3$, the linear map that is $L$ on the plane and fixes $\mathbf{n}_p$ has a block diagonal matrix, with blocks the matrix of $L$ and $1$, hence determinant $\det L$; it sends $(e_1, e_2, \mathbf{n}_p)$ to $(Le_1, Le_2, \mathbf{n}_p)$. Since $(dA_S)_p(e_1, e_2) \neq 0$, comparing with Definition~\ref{def:gaussian-curvature} gives $\kappa(p) = \det L$.
+
+(1) $L$ is onto if and only if $\det L \neq 0$.
+
+(2) A basis $e = (e_1, e_2)$ of $T_pS$ is positive if and only if $(dA_S)_p(e_1, e_2) > 0$ (Lemma~\ref{lem:positive-bases}(1)). If $\kappa(p) \neq 0$, then $(Le_1, Le_2)$ is a basis of $T_{G(p)}S^2$, and by the display it is positive if and only if $\kappa(p)\,(dA_S)_p(e_1, e_2) > 0$. So $L$ maps positive bases to positive bases if $\kappa(p) > 0$, and to negative bases if $\kappa(p) < 0$ (Definition~\ref{def:op-at-point}). If $\kappa(p) = 0$, $L$ maps no basis to a basis, and $G$ is neither.
+\end{proof}
+
+\begin{exbox}[The Curvature of the Sphere and the Plane and the Cylinder]\exlabel{ex:curvature-sphere-plane-cylinder}
+\begin{enumerate}[nosep]
+\item The sphere of radius $r$ centered at the origin, with the outward normal, has $\kappa = 1/r^2$.
+\item A plane has $\kappa = 0$.
+\item The cylinder $x^2 + y^2 = 1$ has $\kappa = 0$, and no point of it is a regular point of its Gauss map.
+\end{enumerate}
+\srcline{Lecture 38 · filled in}
+\end{exbox}
+
+\begin{proof}
+\textit{(The lecture mentioned the cylinder, as a surface whose normal does not change along a line; the rest is filled in.)} By Lemma~\ref{lem:gaussian-curvature-det}, $\kappa(p) = \det(dG_p)$, and $dG_p(v)$ is the derivative of $\mathbf{n}$ along a curve in $S$ through $p$ with velocity $v$. (1) $\mathbf{n}_p = p/r$, so $G(p) = p/r$ and $dG_p(v) = v/r$: $dG_p = \tfrac{1}{r}\,\mathrm{id}$ on the plane $T_pS$, with determinant $1/r^2$. (2) $\mathbf{n}$ is constant, so $dG_p = 0$. (3) $\mathbf{n}_{(x, y, z)} = (x, y, 0)$ does not change along the vertical line $t \mapsto (x, y, z + t)$, which lies in the cylinder; so $dG_p$ kills the tangent vector $(0, 0, 1)$ and $\det(dG_p) = 0$. By Lemma~\ref{lem:gaussian-curvature-det}(1), no point is a regular point.
+\end{proof}
+
+The signs in the pictures come from the following computation at a point where the tangent plane is horizontal.
+
+\begin{lembox}[The Gauss Map of a Graph at a Critical Point]\thmlabel{lem:gauss-map-graph}
+Suppose that near $p = (x_0, y_0, h(x_0, y_0))$ the surface $S$ is the graph $z = h(x, y)$ of a smooth function $h$, that $\nabla h(x_0, y_0) = 0$, and that $\mathbf{n}_p = (0, 0, 1)$. Then $T_pS$ is the horizontal plane, and in its basis $e_1 = (1, 0, 0)$, $e_2 = (0, 1, 0)$,
+\[
+dG_p = -\begin{pmatrix} h_{xx} & h_{xy} \\ h_{xy} & h_{yy} \end{pmatrix}(x_0, y_0) , \qquad \kappa(p) = \big( h_{xx} h_{yy} - h_{xy}^2 \big)(x_0, y_0) .
+\]
+In particular:
+\begin{enumerate}[nosep]
+\item at a nondegenerate local maximum of $h$ (the top of a bump), $\kappa(p) > 0$ and $G$ is orientation preserving at $p$;
+\item at a nondegenerate saddle point of $h$, $\kappa(p) < 0$ and $G$ is orientation reversing at $p$.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+The graph is the level set $z - h(x, y) = 0$, whose gradient $(-h_x, -h_y, 1)$ is normal to it (Theorem~\ref{thm:tangent-kernel}); at $p$ it is $(0, 0, 1)$, so $T_pS$ is horizontal. The unit normal with positive third component is
+\[
+\mathbf{n} = \frac{(-h_x, -h_y, 1)}{\sqrt{1 + h_x^2 + h_y^2}} ,
+\]
+and it is the given one near $p$: two unit normals differ at each point by a sign, the sign is their inner product, which is continuous, and at $p$ it is $+1$. In the parametrization $(x, y) \mapsto (x, y, h(x, y))$, $e_1$ and $e_2$ are the velocities at $p$ of the coordinate curves, since $h_x = h_y = 0$ there. The derivative of $1/\sqrt{1 + h_x^2 + h_y^2}$ at $(x_0, y_0)$ is zero, again since $h_x = h_y = 0$ there, and its value is $1$. So by the product rule
+\[
+dG_p(e_1) = \frac{\partial \mathbf{n}}{\partial x}(x_0, y_0) = (-h_{xx}, -h_{xy}, 0) , \qquad dG_p(e_2) = \frac{\partial \mathbf{n}}{\partial y}(x_0, y_0) = (-h_{xy}, -h_{yy}, 0) ,
+\]
+which is the matrix in the statement, and $\kappa(p) = \det(dG_p) = h_{xx}h_{yy} - h_{xy}^2$ (Lemma~\ref{lem:gaussian-curvature-det}; the two minus signs cancel). At a nondegenerate local maximum the Hessian matrix is negative definite, with positive determinant; at a nondegenerate saddle its eigenvalues have opposite signs, and the determinant is negative. The statements on orientation are Lemma~\ref{lem:gaussian-curvature-det}(2).
+\end{proof}
+
+So at the top of a bump, moving the base point in any direction tips the normal toward that direction; at a saddle, the normal tips toward the direction of motion along the direction in which the surface curves down, and against it along the direction in which the surface curves up.
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+\begin{scope}
+\fill (0,0) circle (1.2pt);
+\draw[->, thick, gray!30!black] (0,0) -- (1.3,0) node[right, font=\scriptsize] {$e_1$};
+\draw[->, thick, gray!30!black] (0,0) -- (0,1.3) node[above, font=\scriptsize] {$e_2$};
+\draw[->, thick, dashed, blue!70!black] (0,0) -- (0.85,0.18) node[above right, font=\scriptsize] {$dG(e_1)$};
+\draw[->, thick, dashed, blue!70!black] (0,0) -- (-0.18,0.85) node[left, font=\scriptsize] {$dG(e_2)$};
+\draw[->, blue!70!black] (12:0.45) arc[start angle=12, end angle=100, radius=0.45];
+\node[font=\scriptsize, blue!70!black] at (0.45,-0.95) {top of a bump: $+$};
+\end{scope}
+\begin{scope}[xshift=5cm]
+\fill (0,0) circle (1.2pt);
+\draw[->, thick, gray!30!black] (0,0) -- (1.3,0) node[right, font=\scriptsize] {$e_1$};
+\draw[->, thick, gray!30!black] (0,0) -- (0,1.3) node[above, font=\scriptsize] {$e_2$};
+\draw[->, thick, dashed, red!70!black] (0,0) -- (0.85,0.18) node[above right, font=\scriptsize] {$dG(e_1)$};
+\draw[->, thick, dashed, red!70!black] (0,0) -- (0.18,-0.85) node[right, font=\scriptsize] {$dG(e_2)$};
+\draw[->, red!70!black] (12:0.45) arc[start angle=12, end angle=-78, radius=0.45];
+\node[font=\scriptsize, red!70!black] at (0.45,-1.35) {saddle: $-$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} The signs at a top and at a saddle, drawn in the common plane $T_pS = T_qS^2$, seen from the tip of the normal. A positive basis $(e_1, e_2)$ (dark) and its images under $dG_p$ (dashed). At a top the images turn the same way as the basis: a positive basis, sign $+$ (blue). At a saddle the second image is reversed: a negative basis, sign $-$ (red).
+%% <<< END ADDED
+
+The proof of the theorem needs the total area of the sphere.
+
+\begin{lembox}[The Area of the Unit Sphere]\thmlabel{lem:sphere-area}
+$\displaystyle\int_{S^2} dA_{S^2} = 4\pi$.
+\srcline{Lecture 38 · stated, not proved}
+\leeref{Example 16.9; Proposition 16.8}
+\end{lembox}
+
+\begin{proof}[Proof (not given in this course)]
+In the coordinates longitude and height of Example~\ref{ex:hw9-sphere-area-form}, the area form is $d\theta \wedge dz$ on the rectangle $(-\pi, \pi) \times (-1, 1)$, with integral $2\pi \cdot 2 = 4\pi$; the coefficient is positive, so the chart is positive. The chart misses one meridian, a set of measure zero, and such a set does not change the integral (the remark \emph{Computing Integrals in Practice}, \ref{sec:integration-forms}). This last step has not been proved in the course; it is Lee's Proposition~16.8, and Lee's Example~16.9 computes the same integral in spherical coordinates.
+\end{proof}
+
+\begin{lembox}[The Total Curvature Is $4\pi$ Times the Degree of the Gauss Map]\thmlabel{lem:total-curvature-degree}
+Let $S$ be a compact connected surface, with Gauss map $G$ and Gaussian curvature $\kappa$. Then
+\[
+\int_S \kappa \; dA_S = 4\pi \deg G .
+\]
+\srcline{Lecture 38}
+\end{lembox}
+
+\begin{proof}
+$S$ and $S^2$ are compact, connected, oriented manifolds of dimension $2$ (Definition~\ref{def:surface-manifold-orientation}), so $G$ has a degree. By Definition~\ref{def:gaussian-curvature}, Definition~\ref{def:degree} and Lemma~\ref{lem:sphere-area},
+\[
+\int_S \kappa\, dA_S = \int_S G^*\big(dA_{S^2}\big) = \deg G \int_{S^2} dA_{S^2} = 4\pi \deg G . \qedhere
+\]
+\end{proof}
+
+\begin{thmbox}[Gauss--Bonnet Theorem]\thmlabel{thm:gauss-bonnet}
+Let $S \subseteq \mathbb{R}^3$ be a compact connected surface with $g$ holes, with Gaussian curvature $\kappa$. Then
+\[
+\int_S \kappa \; dA_S = (2 - 2g) \cdot 2\pi = 4\pi(1 - g) .
+\]
+The number $\chi(S) = 2 - 2g$ is the \emph{Euler characteristic} of $S$.
+\srcline{Lecture 38}
+\end{thmbox}
+
+\begin{proof}[Proof (by pictures)]
+\textit{(The lecture's argument, for a peanut and for a vertical string of beads; the signs are those of Lemma~\ref{lem:gauss-map-graph}.)} By Lemma~\ref{lem:total-curvature-degree}, the theorem is equivalent to
+\[
+\deg G = 1 - g .
+\]
+Pick a regular value $q \in S^2$ of $G$ and compute $\deg G$ by Theorem~\ref{thm:degree-regular-value}. In the pictures, $q$ is the vector pointing straight up, and $G^{-1}(q) = \{p_1, \ldots, p_K\}$ consists of the points where the normal points straight up. That $q$ is a regular value means that near each such point the tips of the normals sweep out a patch of the sphere: there is no direction in which the normal does not move. (A cylindrical piece of surface would fail this, Example~\ref{ex:curvature-sphere-plane-cylinder}(3).)
+
+\emph{The peanut.} Lying on its side, the peanut has three points with normal $q$: the tops $p_1$, $p_3$ of the two bumps, and the saddle point $p_2$ between them. At the bottom the normal is $-q$. For the signs, take a positive basis $(e_1, e_2)$ of $T_{p_3}S$, right-handed with respect to $\mathbf{n}$. Moving the base point from $p_3$ in the direction $e_1$ tips the normal in the direction $e_1$, and likewise for $e_2$: the images $dG(e_1)$, $dG(e_2)$ form a positive basis of $T_qS^2$, which is the same plane with the same normal. So $G$ is orientation preserving at $p_3$: sign $+$. The geometry at $p_1$ is identical: $+$. At the saddle $p_2$, one direction curves down and the other up: moving in the direction $e_1$ tips the normal toward $e_1$, but moving in the direction $e_2$ tips it toward $-e_2$. The images are a negative basis: sign $-$. Hence
+\[
+\deg G = 1 + 1 - 1 = 1 = 1 - 0 .
+\]
+\emph{Genus $g$.} For a symmetric vertical string of beads with $g$ holes, the normal points straight up at the top, with sign $+$ as for the bumps of the peanut, and at one saddle point inside each hole, at its lowest point, with sign $-$ as for the saddle of the peanut. No other point has normal $q$: at the bottom of the surface and at the highest point of each hole the normal is $-q$, and on the necks between the beads it is horizontal. Hence
+\[
+\deg G = 1 - g ,
+\]
+and the theorem follows.
+\end{proof}
+
+The left-hand side of the theorem is built from the curvature, a local quantity, defined point by point; the right-hand side is a topological invariant. Integrating a local quantity over the whole surface gives something topological. For the sphere of radius $r$, $g = 0$ and $\int_S \kappa\, dA_S = \frac{1}{r^2} \cdot 4\pi r^2 = 4\pi$, with the area $4\pi r^2$ of the sphere.
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+% peanut
+\draw[thick] plot[smooth cycle] coordinates {(-2,0) (-1.75,0.85) (-1.1,1.2) (-0.5,1.0) (0,0.75) (0.5,1.0) (1.1,1.2) (1.75,0.85) (2,0) (1.4,-0.85) (0,-1.05) (-1.4,-0.85)};
+\draw[dashed, gray] (-1.55,-0.3) arc[start angle=180, end angle=0, x radius=1.55, y radius=0.3];
+\draw[gray] (-1.55,-0.3) arc[start angle=180, end angle=360, x radius=1.55, y radius=0.3];
+\foreach \x/\y/\lab/\s/\c in {-1.1/1.2/p_1/+/blue!70!black, 0/0.75/p_2/-/red!70!black, 1.1/1.2/p_3/+/blue!70!black} {
+  \fill (\x,\y) circle (1.3pt);
+  \draw[->, thick, \c] (\x,\y) -- (\x,\y+0.65);
+  \node[font=\scriptsize, anchor=north] at (\x,\y-0.05) {$\lab$};
+  \node[font=\footnotesize, \c, anchor=west] at (\x+0.05,\y+0.5) {$\s$};
+}
+\draw[->, thick, gray] (0,-1.05) -- (0,-1.6);
+\node[font=\scriptsize, gray, anchor=west] at (0.05,-1.45) {$-q$};
+\node[font=\scriptsize] at (0,-2.0) {peanut, $g = 0$: \ $\deg G = 1 + 1 - 1 = 1$};
+% genus g
+\begin{scope}[xshift=5.6cm, yshift=0.1cm]
+\draw[thick] plot[smooth] coordinates {(-0.6,-0.75) (-0.8,-0.15) (-0.55,0.55) (-0.85,1.25) (-0.7,1.9) (0,2.2) (0.7,1.9) (0.85,1.25) (0.55,0.55) (0.8,-0.15) (0.6,-0.75)};
+\draw[thick, dotted] (-0.6,-0.75) -- (-0.6,-1.15); \draw[thick, dotted] (0.6,-0.75) -- (0.6,-1.15);
+\draw[thick] plot[smooth] coordinates {(-0.6,-1.15) (-0.8,-1.75) (-0.5,-2.3) (0,-2.42) (0.5,-2.3) (0.8,-1.75) (0.6,-1.15)};
+\foreach \y in {1.3, -0.1, -1.75} {
+  \draw (-0.36,\y+0.08) to[bend right=45] (0.36,\y+0.08);
+  \draw (-0.26,\y+0.02) to[bend left=40] (0.26,\y+0.02);
+  \fill (0,\y-0.08) circle (1.1pt);
+  \draw[->, thick, red!70!black] (0,\y-0.08) -- (0,\y+0.42);
+  \node[font=\footnotesize, red!70!black, anchor=west] at (0.04,\y+0.38) {$-$};
+}
+\fill (0,2.2) circle (1.3pt);
+\draw[->, thick, blue!70!black] (0,2.2) -- (0,2.8);
+\node[font=\footnotesize, blue!70!black, anchor=west] at (0.05,2.65) {$+$};
+\node[font=\scriptsize] at (0,-0.95) {$\vdots$};
+\node[font=\scriptsize, anchor=west] at (1.0,0.4) {$g$ holes};
+\node[font=\scriptsize] at (0,-2.85) {$\deg G = 1 - g$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} The proof by pictures of Theorem~\ref{thm:gauss-bonnet}, with $q$ pointing straight up. The arrows are the normals equal to $q$, coloured by the sign of $G$ at their base points: blue, $+$, at the tops of bumps; red, $-$, at saddle points. At the bottom of the peanut the normal is $-q$ (grey), which is not a preimage of $q$. On the right, a vertical string of beads with $g$ holes: $+$ at the top and $-$ at the saddle point at the bottom of each hole.
+%% <<< END ADDED
+
+\begin{rembox}[Which Points Count in the Pictures]\label{rem:gauss-bonnet-questions}
+\emph{Why only these points?} By Theorem~\ref{thm:degree-regular-value}, one regular value suffices, but all of its preimages must be found. In the pictures the points listed are all the points where the normal is $q$; the normals at the bottoms are $-q$, a different point of the sphere. \emph{Two kinds of saddles.} The waist between two beads is also saddle-shaped, but its normals are horizontal, so it contributes no preimage of $q$; only the saddle point inside each hole counts. A model of a saddle helps to check the signs: with the normal at the center of the saddle, moving along the horse tips the normal one way, and moving across tips it the other way.
+\srcline{Lecture 38 · question in class}
+\end{rembox}
+
+\subsection{Maps of the Riemann Sphere}\label{sub:riemann-sphere-maps}
+
+The next applications are self-maps of $\mathbb{CP}^1 \cong S^2 = \mathbb{C} \cup \{\infty\}$, the extended complex plane (Proposition~\ref{prop:cp1-sphere}). A point $[z_0 : z_1]$ is the complex line in $\mathbb{C}^2$ spanned by $(z_0, z_1)$ (the remark \emph{$\mathbb{CP}^n$ as the Space of Lines}, \ref{sec:ex-cpn}). There are two coordinate patches: near $0 = [0 : 1]$ the coordinate $z = z_0/z_1$, defined where $z_1 \neq 0$, and near $\infty = [1 : 0]$ the coordinate $w = z_1/z_0$, defined where $z_0 \neq 0$. Both ratios depend only on the line, and the transition function is $w = 1/z$ (Example~\ref{ex:cp1-standard-atlas}).
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.1]
+\draw[thick] (0,0) circle (1);
+\draw[dashed, gray] (-1,0) arc[start angle=180, end angle=0, x radius=1, y radius=0.3];
+\draw[gray] (-1,0) arc[start angle=180, end angle=360, x radius=1, y radius=0.3];
+\fill (0,1) circle (1.3pt) node[above, font=\scriptsize] {$\infty = [1 : 0]$, \ $w = 0$};
+\fill (0,-1) circle (1.3pt) node[below, font=\scriptsize] {$0 = [0 : 1]$, \ $z = 0$};
+\fill[blue!70!black] (1,0) circle (1.3pt) node[right, font=\scriptsize] {$1$};
+\fill[blue!70!black] (-0.5,-0.26) circle (1.3pt);
+\fill[blue!40!white] (-0.5,0.26) circle (1.3pt);
+\node[font=\scriptsize, blue!70!black, anchor=east] at (-1.05,-0.35) {$F_3^{-1}(1)$};
+\node[font=\scriptsize, gray!50!black, anchor=west] at (1.15,-0.55) {$|z| = 1$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board; the roots of unity are added.)} $\mathbb{CP}^1$ as the sphere $\mathbb{C} \cup \{\infty\}$: the coordinate $z$ covers everything except $\infty$, and $w = 1/z$ everything except $0$. The equator is the unit circle $|z| = 1$; on it lie the three cube roots of unity (blue, the one on the back paler), the preimage of $1$ under $F_3 : z \mapsto z^3$ (Example~\ref{ex:degree-zk}). Blue marks sign $+$, as before.
+%% <<< END ADDED
+
+To apply degree theory, $\mathbb{CP}^1$ must be oriented; the lecture orients the plane ``in the standard way''. That this gives an orientation of $\mathbb{CP}^1$ follows from the next lemma.
+
+\begin{lembox}[Holomorphic Maps Preserve Orientation]\thmlabel{lem:holomorphic-op}
+Let $U \subseteq \mathbb{C}$ be open and $f : U \to \mathbb{C}$ holomorphic (Definition~\ref{def:holomorphic}). Regarded as a map between open subsets of $\mathbb{R}^2$, its real Jacobian determinant is
+\[
+\det Df_p = |f'(p)|^2 \qquad (p \in U) .
+\]
+So $f$ is orientation preserving at every point where $f'(p) \neq 0$, for the standard orientation of $\mathbb{R}^2$. Complex conjugation $z \mapsto \bar z$ has real Jacobian determinant $-1$ everywhere.
+\srcline{Lecture 38 · filled in}
+\end{lembox}
+
+\begin{proof}
+\textit{(The lecture named holomorphy as the general reason why the maps below preserve orientation; the computation is filled in.)} $Df_p$ is $\mathbb{C}$-linear, multiplication by $f'(p) = a + ib$, so by Lemma~\ref{lem:complex-linear-real-matrix} its real matrix is $\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$, with determinant $a^2 + b^2 = |f'(p)|^2$. The identity chart of $\mathbb{R}^2$ is positive for the standard orientation, so the sign of this determinant decides (Lemma~\ref{lem:op-in-charts}). The matrix of conjugation is $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ (Example~\ref{ex:conjugation-not-holomorphic}).
+\end{proof}
+
+\begin{propbox}[The Standard Orientation of $\mathbb{CP}^1$]\thmlabel{prop:cp1-orientation}
+The two charts $z$ and $w$ of $\mathbb{CP}^1$ form an oriented atlas. With the orientation it determines, both charts are positive, and $\mathbb{CP}^1$ is a compact, connected, oriented $2$-manifold.
+\srcline{Lecture 38 · filled in}
+\end{propbox}
+
+\begin{proof}
+The transition function $w = 1/z$, in either direction, is holomorphic on $\mathbb{C} \setminus \{0\}$ with derivative $-1/z^2 \neq 0$, so its real Jacobian determinant is $|z|^{-4} > 0$ (Lemma~\ref{lem:holomorphic-op}). So the two charts form an oriented atlas (Definition~\ref{def:oriented-atlas}), which determines an orientation containing both (Lemma~\ref{lem:oriented-atlas-extends}). $\mathbb{CP}^1$ is compact (Proposition~\ref{prop:cpn-compact}) and connected, being homeomorphic to $S^2$ (Proposition~\ref{prop:cp1-sphere}).
+\end{proof}
+
+So smooth self-maps of $\mathbb{CP}^1$ have degrees.
+
+\begin{exbox}[{The Maps $z \mapsto z^k$}]\exlabel{ex:degree-zk}
+For $k = 1, 2, \ldots$ let
+\[
+F_k : \mathbb{CP}^1 \to \mathbb{CP}^1, \qquad F_k[z_0 : z_1] = [z_0^k : z_1^k] .
+\]
+In the coordinates, $F_k$ is $z \mapsto z^k$ and $\infty \mapsto \infty$, and near $\infty$ it is $w \mapsto w^k$. It is smooth, also at $\infty$, and
+\[
+\deg F_k = k .
+\]
+\srcline{Lecture 38 · filled in}
+\end{exbox}
+
+\begin{proof}
+\textit{(The lecture stated the regular value, its preimage and the signs; the computation is filled in.)} \emph{Well defined and smooth.} $(\lambda z_0)^k = \lambda^k z_0^k$ and $(\lambda z_1)^k = \lambda^k z_1^k$, so the class $[z_0^k : z_1^k]$ depends only on $[z_0 : z_1]$, and $(z_0^k, z_1^k) \neq (0, 0)$. $F_k$ maps the domain $\{z_1 \neq 0\}$ of the chart $z$ into itself, and there $z_0^k / z_1^k = z^k$; it maps the domain $\{z_0 \neq 0\}$ of the chart $w$ into itself, and there $z_1^k / z_0^k = w^k$. Both coordinate representations are polynomials, hence smooth (and holomorphic, Lemma~\ref{lem:complex-polynomials-holomorphic}); in particular $F_k(\infty) = \infty$ and $F_k$ is smooth at $\infty$, which is $w = 0$.
+
+\emph{The degree.} Take $q = 1$, that is $[1 : 1]$. The point $\infty$ is not a preimage, since $F_k(\infty) = \infty \neq 1$, so $F_k^{-1}(1) = \{z \in \mathbb{C} : z^k = 1\}$, the $k$-th roots of unity $e^{2\pi i j/k}$, $j = 0, \ldots, k - 1$: there are $k$ of them. At each of them the derivative of $z \mapsto z^k$ is $kz^{k-1} \neq 0$, so by Lemma~\ref{lem:holomorphic-op} the real Jacobian determinant is $|kz^{k-1}|^2 = k^2 > 0$ in the positive chart $z$. So $dF_k$ is invertible at every preimage, $1$ is a regular value, and $F_k$ is orientation preserving at each root of unity (Lemma~\ref{lem:op-in-charts}). By Theorem~\ref{thm:degree-regular-value}, $\deg F_k = 1 + \cdots + 1 = k$.
+\end{proof}
+
+The fundamental theorem of algebra follows, by comparing a polynomial with its leading term.
+
+\begin{lembox}[Monic Polynomials as Maps of the Riemann Sphere]\thmlabel{lem:polynomial-cp1}
+Let $F(z) = z^k + \sum_{j=0}^{k-1} a_j z^j$ with $k \ge 1$ and $a_j \in \mathbb{C}$, extended to $\mathbb{CP}^1$ by $F(\infty) = \infty$.
+\begin{enumerate}[nosep]
+\item $F : \mathbb{CP}^1 \to \mathbb{CP}^1$ is smooth, also at $\infty$.
+\item $F$ is homotopic to $F_k$, by the homotopy
+\[
+\Phi_t(z) = (1 - t)\Big(z^k + \sum_{j=0}^{k-1} a_j z^j\Big) + t\, z^k = z^k + (1 - t)\sum_{j=0}^{k-1} a_j z^j , \qquad \Phi_t(\infty) = \infty ,
+\]
+with $\Phi_0 = F$ and $\Phi_1 = F_k$.
+\item $\deg F = k$.
+\end{enumerate}
+\srcline{Lecture 38 · filled in}
+\end{lembox}
+
+\begin{proof}
+\textit{(The statements and the homotopy are from the lecture, which left the smoothness at $\infty$ as a check in the $w$ chart; the check is filled in.)} (1) In homogeneous coordinates, $F[z_0 : z_1] = \big[z_0^k + \sum_j a_j z_0^j z_1^{k-j} : z_1^k\big]$. Both entries are homogeneous of degree $k$, so the class depends only on $[z_0 : z_1]$; they do not both vanish, since $z_1 = 0$ forces $z_0 \neq 0$ and the first entry is then $z_0^k$. Where $z_1 \neq 0$ this is $[F(z) : 1]$, and at $[1 : 0]$ it is $[1 : 0] = \infty$. In the chart $z$, $F$ is the polynomial $z \mapsto F(z)$. Near $\infty$, put
+\[
+h(w) = 1 + \sum_{j=0}^{k-1} a_j w^{k-j} , \qquad\text{so that}\qquad F[1 : w] = [h(w) : w^k] .
+\]
+$h$ is a polynomial with $h(0) = 1$, so $h \neq 0$ on a disc $|w| < r$. There $F[1 : w]$ lies in the domain of the chart $w$, with coordinate
+\[
+w \longmapsto \frac{w^k}{h(w)} ,
+\]
+a smooth function (a quotient of polynomials in the real coordinates with nonvanishing denominator), which is $0$ at $w = 0$, consistent with $F(\infty) = \infty$. The domain of the chart $z$ and the disc $|w| < r$ cover $\mathbb{CP}^1$, so $F$ is smooth.
+
+(2) For each $t$, $\Phi_t$ is a polynomial of the same form, with coefficients $(1 - t)a_j$; so $\Phi_0 = F$ and $\Phi_1 = F_k$. It remains to see that $\Phi$ is smooth on $\mathbb{CP}^1 \times [0, 1]$, as Definition~\ref{def:homotopy} requires. The formula makes sense for all real $t$. In the chart $z$, $\Phi(z, t)$ is a polynomial in $(z, t)$. Near $\infty$, as in (1), the $w$-coordinate of $\Phi([1 : w], t)$ is $w^k / h_t(w)$ with $h_t(w) = 1 + (1 - t)\sum_j a_j w^{k-j}$. Choose $0 < r \le 1$ with $\sum_j |a_j|\, r^{k-j} \le \tfrac14$, which is possible because every exponent $k - j$ is at least $1$. For $|w| < r$ and $-1 < t < 2$, $|1 - t| < 2$ gives $|h_t(w)| \ge 1 - 2 \cdot \tfrac14 = \tfrac12$. So $\Phi$ is smooth on $\mathbb{CP}^1 \times (-1, 2)$, and its restriction to $\mathbb{CP}^1 \times [0, 1]$ is a homotopy from $F$ to $F_k$ (Definition~\ref{def:smooth-on-closed-interval}).
+
+(3) By (2), Proposition~\ref{prop:degree-homotopy} and Example~\ref{ex:degree-zk}.
+\end{proof}
+
+\begin{thmbox}[Fundamental Theorem of Algebra]\thmlabel{thm:fundamental-algebra}
+Every polynomial
+\[
+F(z) = z^k + \sum_{j=0}^{k-1} a_j z^j \qquad (k \ge 1,\ a_j \in \mathbb{C})
+\]
+has a root: there is $\xi \in \mathbb{C}$ with $F(\xi) = 0$.
+\srcline{Lecture 38}
+\end{thmbox}
+
+\begin{proof}[Proof (by degree)]
+Extend $F$ to $\mathbb{CP}^1$ by $F(\infty) = \infty$. By Lemma~\ref{lem:polynomial-cp1}, $F$ is a smooth map of $\mathbb{CP}^1$ with $\deg F = k \neq 0$. So $F$ is onto: otherwise the degree would be zero (Theorem~\ref{thm:degree-regular-value}, the case of an empty preimage). In particular $0 = [0 : 1]$ is in the image: $F(\xi) = 0$ for some $\xi \in \mathbb{CP}^1$, and $\xi \neq \infty$ since $F(\infty) = \infty$. So $\xi \in \mathbb{C}$.
+\end{proof}
+
+The lecture used here that a map of nonzero degree is onto. A statement of this kind is on Assignment~11, so it gets its own box after the homework is handed in.
+
+\begin{exbox}[{The Maps $z \mapsto \bar z^k$}]\exlabel{ex:degree-zbar-k}
+For $k = 1, 2, \ldots$, the map $\mathbb{CP}^1 \to \mathbb{CP}^1$ given by $z \mapsto \bar z^{\,k}$ and $\infty \mapsto \infty$ has degree $-k$.
+\srcline{Lecture 38 · filled in}
+\end{exbox}
+
+\begin{proof}
+\textit{(The lecture stated the degree; the computation is filled in.)} Let $c : \mathbb{CP}^1 \to \mathbb{CP}^1$, $c[z_0 : z_1] = [\bar z_0 : \bar z_1]$, complex conjugation. It is well defined ($\overline{\lambda z_j} = \bar\lambda\, \bar z_j$); it is $z \mapsto \bar z$ in the chart $z$ and $w \mapsto \bar w$ in the chart $w$, so it is smooth, with $c \circ c = \mathrm{id}$; and its Jacobian determinant in the positive charts is $-1$, so it is orientation reversing at every point (Lemma~\ref{lem:holomorphic-op}, Lemma~\ref{lem:op-in-charts}). Every value is regular, and $c^{-1}(1) = \{1\}$, so $\deg c = -1$ by Theorem~\ref{thm:degree-regular-value}. The map in question is $c \circ F_k$, so by Proposition~\ref{prop:degree-composite} and Example~\ref{ex:degree-zk}, its degree is $\deg c \cdot \deg F_k = -k$.
+\end{proof}
+
+On the equator $|z| = 1$, the maps $z \mapsto z^k$ and $z \mapsto \bar z^{\,k}$ restrict to the circle maps $F_k$ and $F_{-k}$ of Example~\ref{ex:degree-circle}, with the same degrees $k$ and $-k$.
+
+\textbf{Transcription notes (Lecture 38, degree).} (1) The handwritten review writes $H^1(N) \xrightarrow{F^*} H^1(M)$; for maps of $m$-manifolds it is $H^m(N) \to H^m(M)$, as in Definition~\ref{def:degree}. (2) The handwritten proof of Gauss--Bonnet writes $\deg G \cdot \int_S dA_{S^2}$; the area form of the sphere is integrated over the sphere, $\int_{S^2} dA_{S^2} = 4\pi$. (3) It continues ``pick a reg value of $G$, $p \in S^2$, $G^{-1}(g) = \{p_1, \ldots, p_k\}$''. The regular value is $q \in S^2$ and the preimage is $G^{-1}(q)$, as corrected in the lecture after a question; $g$ is the genus, a number, and $p_j$ are the preimage points. (4) The lecture once said that the degree of the Gauss map should be $1$; that is the peanut, and the general statement is $\deg G = 1 - g$, as written on the board. (5) The board first wrote $\mathbb{CP}^2$ and was corrected to $\mathbb{CP}^1$. (6) The first homotopy given for the fundamental theorem of algebra had $\Phi_0 = F_k$; it was corrected aloud to $\Phi_t = (1 - t)\big(z^k + \sum_{j=0}^{k-1} a_j z^j\big) + t\,z^k$, so that $\Phi_0 = F$ and $\Phi_1 = F_k$. The handwritten line $\Phi_t = (1 - t)\big(z^k + t\sum a_j z^j\big) + t\,z^k$ has an extra factor $t$, which would give $\Phi_0 = z^k = F_k$.
+
+The next lecture is on Stokes' theorem, which needs manifolds with boundary.
 
 \appendix
 \chapter{Concordance with Lee}\label{app:lee}
@@ -40331,7 +41110,9 @@ Linear algebra & The toolkit of \ref{sec:vector-spaces}, including the pairing t
 \ref{sec:orientation-forms}\ Orientation forms & Chapter 15, \emph{Orientations of Vector Spaces} (Proposition 15.3) and \emph{Orientations of Manifolds} (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) \\
 \ref{sec:op-maps}\ Orientation-preserving maps & Chapter 15, \emph{Orientations of Manifolds} (Exercise 15.13); Chapter 16, Proposition 16.6(d) \\
 \ref{sec:integration-cohomology}\ Integration on top-degree cohomology & Chapter 16, Theorem 16.11 and Corollary 16.13; Proposition 16.6(c); Chapter 17, Theorem 17.31 \\
+\ref{sec:top-cohomology-injective}\ Injectivity of the integral on top-degree cohomology & Chapter 17, Lemma 17.27 (the case $p = n$, proved differently), Theorems 17.30 and 17.31 \\
 \ref{sec:degree}\ The degree of a map & Chapter 17, \emph{Degree Theory} (Theorem 17.35); Appendix A, Proposition A.78 (lifting) \\
+\ref{sec:degree-applications}\ Properties and applications of the degree & Chapter 17, \emph{Degree Theory} (Proposition 17.36(a) and (c)); Chapter 16, Example 16.9 (the area of the sphere); the Gauss--Bonnet theorem and the fundamental theorem of algebra are not in Lee's text \\
 \bottomrule
 \end{longtable}
 
@@ -40534,6 +41315,7 @@ Proposition 15.3 & Prop.~\ref{prop:two-classes-bases}, Def.~\ref{def:orientation
 Proposition 15.5 & Lem.~\ref{lem:orientation-form-exists}, Prop.~\ref{prop:orientation-from-form}, Cor.~\ref{cor:orientable-iff-form}, Lem.~\ref{lem:positive-bases} \\
 Proposition 15.6 & Def.~\ref{def:orientation}, Lem.~\ref{lem:oriented-atlas-extends}, Lem.~\ref{lem:orientation-form-exists} \\
 Proposition 15.9 & Prop.~\ref{prop:two-orientations} \\
+Proposition 15.11 & Lem.~\ref{lem:open-subset-orientation} \\
 Exercise 15.13 & Lem.~\ref{lem:op-in-charts} \\
 Exercise 15.14 & Lem.~\ref{lem:op-compose} \\
 Proposition 15.19 & Ex.~\ref{ex:lie-group-orientable} \\
@@ -40543,6 +41325,8 @@ Proposition 16.1 & Prop.~\ref{prop:integral-invariance} \\
 Proposition 16.3 & Thm.~\ref{thm:op-invariance} \\
 Proposition 16.5 & Prop.~\ref{prop:integral-well-defined} \\
 Proposition 16.6 & Prop.~\ref{prop:top-integral-onto}, Cor.~\ref{cor:integral-diffeo-sign} \\
+Proposition 16.8 & Lem.~\ref{lem:sphere-area} \\
+Example 16.9 & Lem.~\ref{lem:sphere-area} \\
 Theorem 16.11 & Lem.~\ref{lem:d-codim-one}, Prop.~\ref{prop:integral-exact-zero} \\
 Corollary 16.13 & Prop.~\ref{prop:integral-exact-zero}, Cor.~\ref{cor:integral-on-cohomology} \\
 Theorem 16.34 & Thm.~\ref{thm:stokes-calc3} \\
@@ -40558,8 +41342,11 @@ Theorem 17.13 & Cor.~\ref{cor:contractible-cohomology} \\
 Theorem 17.14 & Cor.~\ref{cor:poincare-lemma-ball} \\
 Theorem 17.21 & Prop.~\ref{prop:h1-circle} \\
 Theorem 17.26 & Thm.~\ref{thm:inv-dim} \\
-Theorem 17.31 & Thm.~\ref{thm:top-cohomology}, Prop.~\ref{prop:top-integral-onto} \\
-Theorem 17.35 & Def.~\ref{def:degree}, Lem.~\ref{lem:regular-value-finite}, Thm.~\ref{thm:degree-regular-value} \\
+Lemma 17.27 & Lem.~\ref{lem:line-good}, Prop.~\ref{prop:balls-good} \\
+Theorem 17.30 & Lem.~\ref{lem:good-union}, Thm.~\ref{thm:connected-good} \\
+Theorem 17.31 & Thm.~\ref{thm:top-cohomology}, Prop.~\ref{prop:top-integral-onto}, Cor.~\ref{cor:top-cohomology-injective} \\
+Theorem 17.35 & Def.~\ref{def:degree}, Lem.~\ref{lem:regular-value-finite}, Thm.~\ref{thm:degree-regular-value}, Lem.~\ref{lem:pancakes} \\
+Proposition 17.36 & Prop.~\ref{prop:degree-composite}, Prop.~\ref{prop:degree-homotopy} \\
 Example 19.1 & Ex.~\ref{ex:no-integral-surface} \\
 Proposition 19.3 & Cor.~\ref{cor:integral-submanifold-necessary} \\
 Theorem 20.1 & Prop.~\ref{prop:one-parameter-subgroup}, Prop.~\ref{prop:one-parameter-converse} \\

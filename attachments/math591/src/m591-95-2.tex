@@ -1,0 +1,11 @@
+% Figure from MATH 591 notes §95 (Lecture 38; not from lecture): the union of two overlapping good sets
+\begin{tikzpicture}[>=Stealth]
+\draw[thick] (0,0) ellipse (1.8 and 1.0);
+\draw[thick, dashed] (2.3,0.1) ellipse (1.7 and 0.95);
+\fill[orange!35] (1.15,0.05) circle (0.22);
+\draw[orange!85!black] (1.15,0.05) circle (0.22);
+\node[font=\scriptsize] at (-1.0,0.2) {$A$};
+\node[font=\scriptsize] at (3.3,0.3) {$B$};
+\draw[orange!85!black] (1.15,-0.17) -- (1.15,-1.15); \node[font=\scriptsize, orange!85!black, below] at (1.15,-1.15) {$\operatorname{supp}\theta \subseteq A \cap B$};
+\node[font=\scriptsize, align=left, anchor=west] at (4.3,0.1) {$\rho_A\omega - c\,\theta = d\eta_A$ \ in $A$\\[2pt] $\rho_B\omega + c\,\theta = d\eta_B$ \ in $B$\\[2pt] $\omega = d(\eta_A + \eta_B)$};
+\end{tikzpicture}

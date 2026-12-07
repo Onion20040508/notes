@@ -1,0 +1,12 @@
+% Figure from MATH 591 notes §95 (Lecture 38; not from lecture): ordering an open cover of a connected space
+\begin{tikzpicture}[>=Stealth]
+\fill[gray!15] (0,0) circle (0.75); \fill[gray!15] (1.2,0.35) circle (0.75); \fill[gray!15] (2.25,-0.25) circle (0.75);
+\foreach \x/\y/\lab in {0/0/U_1, 1.2/0.35/U_2, 2.25/-0.25/U_3} { \draw (\x,\y) circle (0.75); \node[font=\scriptsize] at (\x,\y-0.1) {$\lab$}; }
+\begin{scope}
+\clip (3.35,0.2) circle (0.75);
+\fill[orange!35] (2.25,-0.25) circle (0.75);
+\end{scope}
+\draw[thick, dashed] (3.35,0.2) circle (0.75); \node[font=\scriptsize] at (3.7,0.3) {$U_4$};
+\node[font=\scriptsize] at (1.1,-1.35) {$W_3 = U_1 \cup U_2 \cup U_3$};
+\node[font=\scriptsize, anchor=west] at (4.3,0.1) {$W_3 \cap U_4 \neq \varnothing$};
+\end{tikzpicture}

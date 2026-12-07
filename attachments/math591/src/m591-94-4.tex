@@ -1,0 +1,13 @@
+% Figure from MATH 591 notes §94 (Lecture 38; after the board): the Riemann sphere with its two coordinates
+\begin{tikzpicture}[>=Stealth, scale=1.1]
+\draw[thick] (0,0) circle (1);
+\draw[dashed, gray] (-1,0) arc[start angle=180, end angle=0, x radius=1, y radius=0.3];
+\draw[gray] (-1,0) arc[start angle=180, end angle=360, x radius=1, y radius=0.3];
+\fill (0,1) circle (1.3pt) node[above, font=\scriptsize] {$\infty = [1 : 0]$, \ $w = 0$};
+\fill (0,-1) circle (1.3pt) node[below, font=\scriptsize] {$0 = [0 : 1]$, \ $z = 0$};
+\fill[blue!70!black] (1,0) circle (1.3pt) node[right, font=\scriptsize] {$1$};
+\fill[blue!70!black] (-0.5,-0.26) circle (1.3pt);
+\fill[blue!40!white] (-0.5,0.26) circle (1.3pt);
+\node[font=\scriptsize, blue!70!black, anchor=east] at (-1.05,-0.35) {$F_3^{-1}(1)$};
+\node[font=\scriptsize, gray!50!black, anchor=west] at (1.15,-0.55) {$|z| = 1$};
+\end{tikzpicture}

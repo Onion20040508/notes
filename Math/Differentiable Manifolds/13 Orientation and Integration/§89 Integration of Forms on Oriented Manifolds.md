@@ -51,7 +51,6 @@ tags: [differentiable-manifolds, math591]
 
 ^def-89-2
 
-
 > [!remark]- Connections
 > - On all of $\mathbb{R}^m$: [[§88 Orientability#^def-88-1|Def. §88.1]]; the invariance statement there, [[§88 Orientability#^prop-88-2|Prop. §88.2]], is the case $U = V = \mathbb{R}^m$ of [[§89 Integration of Forms on Oriented Manifolds#^thm-89-2|Thm. §89.2]].
 > - The generalized Stokes theorem of MATH 452, where forms are integrated over parametrized sets: [[§40 The Generalized Stokes' Theorem|452 §40]].
@@ -159,7 +158,6 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 
 ^def-89-5
 
-
 > [!remark]- Connections
 > - Partitions of unity: [[§65 Partitions of Unity|§65]]; oriented atlases and orientations: [[§88 Orientability#^def-88-2|Def. §88.2]], [[§88 Orientability#^def-88-3|Def. §88.3]].
 > - The surface integrals of Calculus III, where a positive parametrization plays the role of a positive chart: [[§73 Stokes' Theorem in Calculus III#^def-73-4|Def. §73.4]], [[§73 Stokes' Theorem in Calculus III#^def-73-5|Def. §73.5]].
@@ -224,3 +222,62 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 > *Source: Lecture 36*
 
 ^rem-89-3
+
+*Open subsets.* Later proofs cut a form into pieces supported in open subsets and integrate each piece there (the injectivity of the integral, [[§93 Injectivity of the Integral on Top-Degree Cohomology|§93]]; the degree at a regular value, [[§94 The Degree of a Map|§94]]). Three facts make this legitimate; the lectures use them without comment.
+
+> [!theorem] Lemma §89.5: The Orientation of an Open Subset
+> Let $(W, \mathcal{A})$ be an oriented manifold and $A \subseteq W$ a nonempty open subset.
+>
+> 1. The restriction of a positive chart of $W$ to a nonempty open subset of its domain is a positive chart of $W$.
+> 2. The positive charts of $W$ whose domains lie in $A$ form an orientation of $A$.
+>
+> Open subsets of oriented manifolds are always given this orientation.
+>
+> *Source: not from lecture · filled in*
+>
+> *Lee: Proposition 15.11*
+
+^lem-89-5
+
+> [!proof]+ Proof
+> (1) Let $(U, \varphi) \in \mathcal{A}$ and $U' \subseteq U$ open and nonempty. Then $(U', \varphi|_{U'})$ is a smooth chart of $W$, and its transition maps with any chart of $\mathcal{A}$ are restrictions, to open sets, of the transition maps of $\varphi$ with that chart; so their Jacobian determinants are positive. Hence $\mathcal{A} \cup \{(U', \varphi|_{U'})\}$ is an oriented atlas (Definition [[§88 Orientability#^def-88-2|§88.2]]). Since $\mathcal{A}$ is maximal among oriented atlases (Definition [[§88 Orientability#^def-88-3|§88.3]]), it contains $(U', \varphi|_{U'})$.
+>
+> (2) Let $\mathcal{A}_A$ be the set of charts of $\mathcal{A}$ with domains in $A$. *It is an oriented atlas of $A$.* Its charts are smooth charts of the open submanifold $A$. They cover $A$: for $p \in A$ and $(U, \varphi) \in \mathcal{A}$ with $p \in U$, the restriction of $\varphi$ to $U \cap A$ is in $\mathcal{A}_A$ by (1). Its transition maps have positive Jacobian determinants, because $\mathcal{A}_A \subseteq \mathcal{A}$. *It is maximal.* Let $\mathcal{B} \supseteq \mathcal{A}_A$ be an oriented atlas of $A$ and $(U, \varphi) \in \mathcal{B}$; it is a smooth chart of $W$ with $U \subseteq A$. Let $(U_\alpha, \varphi_\alpha) \in \mathcal{A}$ with $U \cap U_\alpha \neq \varnothing$. The restriction of $\varphi_\alpha$ to $U_\alpha \cap A$ is in $\mathcal{A}_A \subseteq \mathcal{B}$ by (1), and since $U \cap U_\alpha \subseteq A$, the transition maps between $\varphi$ and $\varphi_\alpha$ are the transition maps between $\varphi$ and this restriction, two charts of the oriented atlas $\mathcal{B}$. So their Jacobian determinants are positive, $\mathcal{A} \cup \{(U, \varphi)\}$ is an oriented atlas, and $(U, \varphi) \in \mathcal{A}$ by maximality. As $U \subseteq A$, $(U, \varphi) \in \mathcal{A}_A$. Hence $\mathcal{B} = \mathcal{A}_A$.
+
+^pf-89-5
+
+*Uses:* [[§88 Orientability#^def-88-2|Def. §88.2]], [[§88 Orientability#^def-88-3|Def. §88.3]]
+
+> [!theorem] Lemma §89.6: Extension by Zero
+> Let $W$ be a manifold, $A \subseteq W$ open, and $\eta \in \Omega^k_0(A)$. The form $\tilde\eta$ on $W$ that equals $\eta$ on $A$ and $0$ on $W \setminus A$ is smooth, with $\operatorname{supp}\tilde\eta = \operatorname{supp}\eta$; so $\tilde\eta \in \Omega^k_0(W)$. Moreover $d\tilde\eta$ is the extension by zero of $d\eta$.
+>
+> *Source: not from lecture · filled in*
+
+^lem-89-6
+
+> [!proof]+ Proof
+> $K = \operatorname{supp}\eta$ is compact, hence closed in the Hausdorff space $W$. So the closure in $W$ of the set where $\tilde\eta \neq 0$ is contained in $K$, and it equals $K$. The open sets $A$ and $W \setminus K$ cover $W$; $\tilde\eta$ is $\eta$ on the first and $0$ on the second, so it is smooth near every point (Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]). The exterior derivative is computed in charts (Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]]), so $d\tilde\eta$ is $d\eta$ on $A$ and $0$ on $W \setminus K$: it is the extension by zero of $d\eta$, whose support lies in $K$.
+
+^pf-89-6
+
+*Uses:* [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]]
+
+By this lemma, $\Omega^k_0(A)$ is regarded as a subspace of $\Omega^k_0(W)$.
+
+> [!theorem] Lemma §89.7: Integrals of Forms Supported in an Open Subset
+> Let $W$ be an oriented $m$-manifold, $A \subseteq W$ open, and $\omega \in \Omega^m_0(W)$ with $\operatorname{supp}\omega \subseteq A$. Then $\omega|_A \in \Omega^m_0(A)$ and
+>
+> $$
+> \int_A \omega|_A = \int_W \omega .
+> $$
+>
+> *Source: not from lecture · filled in*
+
+^lem-89-7
+
+> [!proof]+ Proof
+> The support of $\omega|_A$ in $A$ is $\operatorname{supp}\omega \cap A = \operatorname{supp}\omega$, which is compact. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(U_i, \varphi_i)$ of $W$ with domains in $A$ (restrict positive charts of $W$, Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-5|§89.5]](1)), and take a partition of unity $(\chi_i)$ of $\bigcup_i U_i$ subordinate to $\{U_i\}$. The $(U_i, \varphi_i)$ are also positive charts of $A$ (Lemma [[§89 Integration of Forms on Oriented Manifolds#^lem-89-5|§89.5]](2)), so Definition [[§89 Integration of Forms on Oriented Manifolds#^def-89-5|§89.5]] computes $\int_A \omega|_A$ and $\int_W \omega$ by the same sum; neither depends on the choices (Proposition [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4|§89.4]]).
+
+^pf-89-7
+
+*Uses:* [[§89 Integration of Forms on Oriented Manifolds#^lem-89-5|§89.5]], [[§89 Integration of Forms on Oriented Manifolds#^def-89-5|Def. §89.5]], [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4|§89.4]]

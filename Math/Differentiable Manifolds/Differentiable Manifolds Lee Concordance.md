@@ -112,7 +112,9 @@ Each row is expanded in a **Comparison with Lee** paragraph at the place indicat
 | [[§90 Orientation Forms\|§90]] Orientation forms | Chapter 15, *Orientations of Vector Spaces* (Proposition 15.3) and *Orientations of Manifolds* (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) |
 | [[§91 Orientation-Preserving Maps\|§91]] Orientation-preserving maps | Chapter 15, *Orientations of Manifolds* (Exercise 15.13); Chapter 16, Proposition 16.6(d) |
 | [[§92 Integration on Top-Degree Cohomology\|§92]] Integration on top-degree cohomology | Chapter 16, Theorem 16.11 and Corollary 16.13; Proposition 16.6(c); Chapter 17, Theorem 17.31 |
-| [[§93 The Degree of a Map\|§93]] The degree of a map | Chapter 17, *Degree Theory* (Theorem 17.35); Appendix A, Proposition A.78 (lifting) |
+| [[§93 Injectivity of the Integral on Top-Degree Cohomology\|§93]] Injectivity of the integral on top-degree cohomology | Chapter 17, Lemma 17.27 (the case $p = n$, proved differently), Theorems 17.30 and 17.31 |
+| [[§94 The Degree of a Map\|§94]] The degree of a map | Chapter 17, *Degree Theory* (Theorem 17.35); Appendix A, Proposition A.78 (lifting) |
+| [[§95 Properties and Applications of the Degree\|§95]] Properties and applications of the degree | Chapter 17, *Degree Theory* (Proposition 17.36(a) and (c)); Chapter 16, Example 16.9 (the area of the sphere); the Gauss–Bonnet theorem and the fundamental theorem of algebra are not in Lee's text |
 
 ## A.4 Index from Lee to these notes
 
@@ -182,7 +184,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 4.22 | [[§41 Embeddings#^thm-41-11\|Thm. §41.11]], [[§41 Embeddings#^cor-41-12\|Cor. §41.12]] |
 | Proposition 4.28 | [[§36 Submersions#^cor-36-9\|Cor. §36.9]] |
 | Problem 4-5 | [[§18 Projective Spaces as Smooth Manifolds#^prop-18-4\|Prop. §18.4]], [[§47 The Hopf Fibration#^ex-47-1\|Ex. §47.1]], [[§47 The Hopf Fibration#^ex-47-2\|Ex. §47.2]] |
-| Proposition 4.33 | [[§93 The Degree of a Map#^prop-93-1\|Prop. §93.1]] |
+| Proposition 4.33 | [[§94 The Degree of a Map#^prop-94-1\|Prop. §94.1]] |
 | Proposition 5.2 | [[§41 Embeddings#^thm-41-1\|Thm. §41.1]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
 | Proposition 5.5 | [[§41 Embeddings#^prop-41-16\|Prop. §41.16]] |
 | Theorem 5.8 | [[§37 Regular Submanifolds#^def-37-2\|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3\|Def. §37.3]], [[§37 Regular Submanifolds#^prop-37-3\|Prop. §37.3]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
@@ -308,6 +310,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 15.5 | [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]], [[§90 Orientation Forms#^prop-90-2\|Prop. §90.2]], [[§90 Orientation Forms#^cor-90-3\|Cor. §90.3]], [[§91 Orientation-Preserving Maps#^lem-91-1\|Lem. §91.1]] |
 | Proposition 15.6 | [[§88 Orientability#^def-88-3\|Def. §88.3]], [[§89 Integration of Forms on Oriented Manifolds#^lem-89-3\|Lem. §89.3]], [[§90 Orientation Forms#^lem-90-1\|Lem. §90.1]] |
 | Proposition 15.9 | [[§90 Orientation Forms#^prop-90-4\|Prop. §90.4]] |
+| Proposition 15.11 | [[§89 Integration of Forms on Oriented Manifolds#^lem-89-5\|Lem. §89.5]] |
 | Exercise 15.13 | [[§91 Orientation-Preserving Maps#^lem-91-3\|Lem. §91.3]] |
 | Exercise 15.14 | [[§89 Integration of Forms on Oriented Manifolds#^lem-89-1\|Lem. §89.1]] |
 | Proposition 15.19 | [[§90 Orientation Forms#^ex-90-2\|Ex. §90.2]] |
@@ -317,6 +320,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 16.3 | [[§89 Integration of Forms on Oriented Manifolds#^thm-89-2\|Thm. §89.2]] |
 | Proposition 16.5 | [[§89 Integration of Forms on Oriented Manifolds#^prop-89-4\|Prop. §89.4]] |
 | Proposition 16.6 | [[§92 Integration on Top-Degree Cohomology#^prop-92-5\|Prop. §92.5]], [[§91 Orientation-Preserving Maps#^cor-91-5\|Cor. §91.5]] |
+| Proposition 16.8 | [[§95 Properties and Applications of the Degree#^lem-95-6\|Lem. §95.6]] |
+| Example 16.9 | [[§95 Properties and Applications of the Degree#^lem-95-6\|Lem. §95.6]] |
 | Theorem 16.11 | [[§92 Integration on Top-Degree Cohomology#^lem-92-2\|Lem. §92.2]], [[§92 Integration on Top-Degree Cohomology#^prop-92-3\|Prop. §92.3]] |
 | Corollary 16.13 | [[§92 Integration on Top-Degree Cohomology#^prop-92-3\|Prop. §92.3]], [[§92 Integration on Top-Degree Cohomology#^cor-92-4\|Cor. §92.4]] |
 | Theorem 16.34 | [[§73 Stokes' Theorem in Calculus III#^thm-73-2\|Thm. §73.2]] |
@@ -332,8 +337,11 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Theorem 17.14 | [[§87 Homotopy Invariance of De Rham Cohomology#^cor-87-9\|Cor. §87.9]] |
 | Theorem 17.21 | [[§83 The First Cohomology of the Circle#^prop-83-4\|Prop. §83.4]] |
 | Theorem 17.26 | [[§2 Topological Manifolds#^thm-2-1\|Thm. §2.1]] |
-| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§92 Integration on Top-Degree Cohomology#^prop-92-5\|Prop. §92.5]] |
-| Theorem 17.35 | [[§93 The Degree of a Map#^def-93-1\|Def. §93.1]], [[§93 The Degree of a Map#^lem-93-4\|Lem. §93.4]], [[§93 The Degree of a Map#^thm-93-5\|Thm. §93.5]] |
+| Lemma 17.27 | [[§93 Injectivity of the Integral on Top-Degree Cohomology#^lem-93-2\|Lem. §93.2]], [[§93 Injectivity of the Integral on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]] |
+| Theorem 17.30 | [[§93 Injectivity of the Integral on Top-Degree Cohomology#^lem-93-6\|Lem. §93.6]], [[§93 Injectivity of the Integral on Top-Degree Cohomology#^thm-93-8\|Thm. §93.8]] |
+| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§92 Integration on Top-Degree Cohomology#^prop-92-5\|Prop. §92.5]], [[§93 Injectivity of the Integral on Top-Degree Cohomology#^cor-93-9\|Cor. §93.9]] |
+| Theorem 17.35 | [[§94 The Degree of a Map#^def-94-1\|Def. §94.1]], [[§94 The Degree of a Map#^lem-94-4\|Lem. §94.4]], [[§94 The Degree of a Map#^thm-94-6\|Thm. §94.6]], [[§94 The Degree of a Map#^lem-94-5\|Lem. §94.5]] |
+| Proposition 17.36 | [[§95 Properties and Applications of the Degree#^prop-95-2\|Prop. §95.2]], [[§95 Properties and Applications of the Degree#^prop-95-1\|Prop. §95.1]] |
 | Example 19.1 | [[§59 Related Vector Fields#^ex-59-2\|Ex. §59.2]] |
 | Proposition 19.3 | [[§59 Related Vector Fields#^cor-59-9\|Cor. §59.9]] |
 | Theorem 20.1 | [[§71 The Exponential Map#^prop-71-1\|Prop. §71.1]], [[§71 The Exponential Map#^prop-71-3\|Prop. §71.3]] |
@@ -372,7 +380,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Lemma A.52 | [[§1 Point-Set Topology Review#^prop-1-8\|Prop. §1.8]] |
 | Theorem A.57 | [[§41 Embeddings#^prop-41-10\|Prop. §41.10]] |
 | Proposition A.60 | [[§65 Partitions of Unity#^lem-65-4\|Lem. §65.4]] |
-| Proposition A.78 | [[§93 The Degree of a Map#^prop-93-1\|Prop. §93.1]] |
+| Proposition A.78 | [[§94 The Degree of a Map#^prop-94-1\|Prop. §94.1]] |
 | Corollary B.21 | [[§21 Linear Algebra Toolkit#^prop-21-1\|Prop. §21.1]] |
 | Proposition B.24 | [[§21 Linear Algebra Toolkit#^prop-21-1\|Prop. §21.1]] |
 | Theorem C.15 | [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-5\|Lem. §29.5]], [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-6\|Lem. §29.6]] |

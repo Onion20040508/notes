@@ -5,7 +5,7 @@ chapter: 13
 section: 92
 tags: [differentiable-manifolds, math591]
 ---
-← [[§91 Orientation-Preserving Maps]] · ↑ [[· 13 Orientation and Integration]] · [[§93 The Degree of a Map]] →
+← [[§91 Orientation-Preserving Maps]] · ↑ [[· 13 Orientation and Integration]] · [[§93 Injectivity of the Integral on Top-Degree Cohomology]] →
 
 *Stage: forms — A special case of Stokes' theorem, $\int_M d\eta = 0$ for compactly supported $\eta$, reduces to the fundamental theorem of calculus; so integration is a well-defined linear map on $H^m$ of a compact oriented manifold, and it is onto.*
 
@@ -75,7 +75,6 @@ The second ingredient is the exterior derivative of an $(m-1)$-form on $\mathbb{
 > *Lee: Theorem 16.11 (with $\partial M = \varnothing$); Corollary 16.13 (compact $M$)*
 
 ^prop-92-3
-
 
 > [!remark]- Connections
 > - Stokes' theorem of Calculus III, where a boundary term appears: [[§73 Stokes' Theorem in Calculus III|§73]]; the generalized Stokes theorem of MATH 452: [[§40 The Generalized Stokes' Theorem#^thm-40-1|452 §40]].
@@ -171,8 +170,8 @@ In Stokes' theorem the integral will be over a region with boundary, not over al
 
 *Uses:* [[§56 Vector Fields#^cor-56-7|§56.7]], [[§92 Integration on Top-Degree Cohomology#^cor-92-4|§92.4]]
 
-Such *bump forms* will be used again: in the sketch of Theorem [[§93 The Degree of a Map#^thm-93-5|§93.5]] below.
+Such *bump forms* will be used again: in Lemma [[§93 Injectivity of the Integral on Top-Degree Cohomology#^lem-93-6|§93.6]] and in the proof of Theorem [[§94 The Degree of a Map#^thm-94-6|§94.6]].
 
 **Transcription note (Lecture 37).** The handwritten notes write the positive chart as “$\varphi : U \to M$”; the chart goes from $U \subseteq M$ to $\varphi(U) \subseteq \mathbb{R}^m$ (its inverse is the parametrization). They also take $\eta \in \Omega^{m-1}_0(M)$ in the proof of Corollary [[§92 Integration on Top-Degree Cohomology#^cor-92-4|§92.4]]; on a compact $M$ every form has compact support, so $\Omega^{m-1}_0(M) = \Omega^{m-1}(M)$.
 
-*Injectivity* is the hard part, postponed to the next lecture; the proof is delicate. It is an existence statement: if $\int_M \omega = 0$, there is $\eta \in \Omega^{m-1}(M)$ with $\omega = d\eta$. One has to solve $d\eta = \omega$ for the unknown $\eta$, with the sole assumption that the integral is zero.
+*Injectivity* is the hard part, which Lecture 37 postponed; the proof is delicate, and it is the next section ([[§93 Injectivity of the Integral on Top-Degree Cohomology|§93]]). It is an existence statement: if $\int_M \omega = 0$, there is $\eta \in \Omega^{m-1}(M)$ with $\omega = d\eta$. One has to solve $d\eta = \omega$ for the unknown $\eta$, with the sole assumption that the integral is zero.

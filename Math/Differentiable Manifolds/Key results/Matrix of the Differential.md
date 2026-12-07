@@ -59,7 +59,7 @@ tags: [differentiable-manifolds, hub]
 - [[§81 The Exterior Derivative#^prop-81-10|Proposition §81.10: Every One-Form Is a Pullback of the Tautological One-Form]]
 - [[§91 Orientation-Preserving Maps#^lem-91-3|Lemma §91.3: Orientation Preserving in Positive Charts]]
 - [[§91 Orientation-Preserving Maps#^cor-91-5|Corollary §91.5: Integrals under Orientation-Preserving or Reversing Diffeomorphisms]]
-- [[§93 The Degree of a Map#^lem-93-4|Lemma §93.4: The Preimage of a Regular Value in Equal Dimensions]]
+- [[§94 The Degree of a Map#^lem-94-4|Lemma §94.4: The Preimage of a Regular Value in Equal Dimensions]]
 
 ## Connections
 - **Used for.** Every local computation with differentials: the chain rule and change of coordinates in matrices ([[§30 The Differential in Coordinates#^cor-30-3|§30.3]], [[§30 The Differential in Coordinates#^cor-30-4|§30.4]]), agreement with the Jacobian on ℝⁿ ([[§30 The Differential in Coordinates#^prop-30-5|§30.5]]), regular values inside one chart ([[§30 The Differential in Coordinates#^prop-30-9|§30.9]]), the [[Local Diffeomorphism Criterion]], the [[Submersion Normal Form]] and the transition maps of TM ([[Tangent Bundle Is a Smooth Manifold]]).

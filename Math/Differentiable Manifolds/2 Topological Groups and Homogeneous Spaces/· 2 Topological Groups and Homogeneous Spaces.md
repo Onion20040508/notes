@@ -29,7 +29,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§11 Topological Groups and Classical Matrix Groups#^prop-11-3|Proposition §11.3: Determinant Is Continuous]]: 482 later results
-- [[§11 Topological Groups and Classical Matrix Groups#^prop-11-6|Proposition §11.6: Equivalent Description of O(n,ℝ)]]: 468 later results
-- [[§14 Homogeneous Spaces#^lem-14-3|Lemma §14.3: When Two Cosets Coincide]]: 468 later results
-- [[§15 The Topology of G∕H and Real Grassmannians#^prop-15-1|Proposition §15.1: Three Descriptions of the Open Sets]]: 467 later results
+- [[§11 Topological Groups and Classical Matrix Groups#^prop-11-3|Proposition §11.3: Determinant Is Continuous]]: 504 later results
+- [[§11 Topological Groups and Classical Matrix Groups#^prop-11-6|Proposition §11.6: Equivalent Description of O(n,ℝ)]]: 489 later results
+- [[§14 Homogeneous Spaces#^lem-14-3|Lemma §14.3: When Two Cosets Coincide]]: 489 later results
+- [[§15 The Topology of G∕H and Real Grassmannians#^prop-15-1|Proposition §15.1: Three Descriptions of the Open Sets]]: 488 later results

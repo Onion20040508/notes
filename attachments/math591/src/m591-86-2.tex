@@ -1,0 +1,14 @@
+% Figure from MATH 591 notes §86 (Assignment 10, Problem 3(b); not from the assignment): the Hamiltonian field of the harmonic oscillator
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+\draw[->, gray!70] (-2.3,0) -- (2.5,0) node[right, font=\scriptsize] {$q$};
+\draw[->, gray!70] (0,-2.1) -- (0,2.3) node[above, font=\scriptsize] {$p$};
+\foreach \r in {0.6,1.2,1.8} { \draw[blue!70!black] (0,0) circle (\r); }
+\foreach \r in {0.6,1.2,1.8} {
+  \foreach \a in {30,120,210,300} {
+    \draw[->, thick, orange!85!black] (\a:\r) -- ++(\a-90:0.33*\r+0.12);
+  }
+}
+\node[font=\scriptsize, blue!70!black, anchor=west] at (1.35,1.55) {$f = \text{const}$};
+\node[font=\scriptsize, orange!85!black, anchor=west] at (2.0,-0.8) {$\Xi_f = p\, \partial_q - q\, \partial_p$};
+\node[font=\scriptsize] at (0,-2.5) {$f = \tfrac12(p^2 + q^2)$, \ $\omega = dp \wedge dq$};
+\end{tikzpicture}

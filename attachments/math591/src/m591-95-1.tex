@@ -1,0 +1,14 @@
+% Figure from MATH 591 notes §95 (Lecture 38; after the board): a compactly supported primitive on the line
+\begin{tikzpicture}[>=Stealth, xscale=0.95, yscale=1.1]
+\draw[->, gray!70] (-3.7,0) -- (3.9,0) node[right, font=\scriptsize] {$x$};
+\foreach \x/\lab in {-3.3/-R-1, -2.3/-R, 2.3/R} { \draw[gray!60] (\x,-0.06) -- (\x,0.06); \node[font=\scriptsize, below] at (\x,-0.06) {$\lab$}; }
+\fill[red!20, domain=-2:0, samples=60, smooth] (-2,0) -- plot (\x, {0.5*(-8*(\x/2)*(1-(\x/2)^2)^3)}) -- (0,0) -- cycle;
+\fill[blue!20, domain=0:2, samples=60, smooth] (0,0) -- plot (\x, {0.5*(-8*(\x/2)*(1-(\x/2)^2)^3)}) -- (2,0) -- cycle;
+\draw[thick, gray!40!black, domain=-2:2, samples=120, smooth] plot (\x, {0.5*(-8*(\x/2)*(1-(\x/2)^2)^3)});
+\draw[thick, orange!85!black, domain=-2:2, samples=120, smooth] plot (\x, {(1-(\x/2)^2)^4});
+\draw[thick, orange!85!black] (-3.6,0) -- (-2,0); \draw[thick, orange!85!black] (2,0) -- (3.7,0);
+\node[font=\scriptsize, gray!40!black, anchor=east] at (-1.45,0.75) {$f$};
+\node[font=\scriptsize, red!60!black] at (-0.8,0.3) {$+$};
+\node[font=\scriptsize, blue!60!black] at (0.8,-0.3) {$-$};
+\node[font=\scriptsize, orange!85!black, anchor=west] at (0.3,1.1) {$g = \int_{-R-1}^x f$};
+\end{tikzpicture}
