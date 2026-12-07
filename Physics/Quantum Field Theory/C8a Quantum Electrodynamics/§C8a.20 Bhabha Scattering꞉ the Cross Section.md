@@ -6,7 +6,6 @@ chapter: C8a
 section: C8a.20
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
-publish: false
 ---
 ← [[§C8a.19 Bhabha Scattering꞉ the Spin Average|§C8a.19]] · ↑ [[· C8a Quantum Electrodynamics]] · [[§C8a.21 The Photon Green's Function꞉ the Field Equation, Gauge Invariance and the Null Vector|§C8a.21]] →
 

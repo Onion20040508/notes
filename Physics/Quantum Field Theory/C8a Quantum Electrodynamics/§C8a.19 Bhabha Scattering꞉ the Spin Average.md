@@ -6,7 +6,6 @@ chapter: C8a
 section: C8a.19
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
-publish: false
 ---
 ← [[§C8a.18 Bhabha Scattering꞉ the Two Diagrams and Their Relative Sign|§C8a.18]] · ↑ [[· C8a Quantum Electrodynamics]] · [[§C8a.20 Bhabha Scattering꞉ the Cross Section|§C8a.20]] →
 

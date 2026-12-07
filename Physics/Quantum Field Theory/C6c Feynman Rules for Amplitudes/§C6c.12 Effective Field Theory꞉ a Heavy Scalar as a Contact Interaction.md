@@ -6,7 +6,6 @@ chapter: C6c
 section: C6c.12
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
-publish: false
 ---
 ← [[§C6c.11 Feynman Rules from the Lagrangian|§C6c.11]] · ↑ [[· C6c Feynman Rules for Amplitudes]] · [[§C6c.13 From the Question to the Formula|§C6c.13]] →
 

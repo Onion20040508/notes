@@ -6,7 +6,6 @@ chapter: C8a
 section: C8a.18
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
-publish: false
 ---
 ← [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy|§C8a.17]] · ↑ [[· C8a Quantum Electrodynamics]] · [[§C8a.19 Bhabha Scattering꞉ the Spin Average|§C8a.19]] →
 
