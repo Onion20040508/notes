@@ -1,0 +1,30 @@
+% figure (2026-12-07): ADDED: the exact lowest-order cross section of e- mu- -> e- mu- in the muon rest frame divided by Mott's formula, against the scattering angle, for m_mu/E = 2, 5, 20, 100 at beta = 0.9 (data: qft-C/tools/hw13/figs/ratio_data.txt, same functions as verify.py block W2); source qft-C/tools/hw13/figs/
+\tikzset{
+  fdl/.style={line width=0.8pt, black},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+  fdS/.style={font=\small},
+  fline/.style={line width=0.8pt, black, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  sline/.style={line width=0.8pt, black, dash pattern=on 3.5pt off 2.2pt},
+  pline/.style={line width=0.8pt, black, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+}
+\providecommand{\mom}{}
+\renewcommand{\mom}[5][0.22cm]{\draw[fdmom] ($($(#2)!0.3!(#3)$)!#1!#5:(#3)$) -- ($($(#2)!0.62!(#3)$)!#1!#5:(#3)$); \node[fdlab] at ($($(#2)!0.46!(#3)$)!0.5cm!#5:(#3)$) {$#4$};}
+\begin{tikzpicture}
+\begin{axis}[nfig, width=0.72\textwidth, height=0.44\textwidth, xmin=0, xmax=180, ymin=0.74, ymax=1.5,
+  xlabel={scattering angle $\theta$ (degrees)}, ylabel={exact lowest order $/$ Mott},
+  xtick={0,30,60,90,120,150,180}, ytick={0.8,0.9,1.0,1.1,1.2,1.3,1.4},
+  legend style={at={(0.04,0.97)}, anchor=north west, draw=none, fill=none, font=\scriptsize, row sep=1pt}, legend cell align=left]
+  \addplot[black!45, line width=0.6pt, dash pattern=on 3pt off 2pt, forget plot] coordinates {(0,1) (180,1)};
+  \addplot[figR, line width=1.0pt, smooth] coordinates {(5,0.9984) (10,0.9936) (15,0.9859) (20,0.9754) (25,0.9626) (30,0.9480) (35,0.9319) (40,0.9149) (45,0.8975) (50,0.8802) (55,0.8634) (60,0.8475) (65,0.8331) (70,0.8203) (75,0.8097) (80,0.8014) (85,0.7959) (90,0.7933) (95,0.7940) (100,0.7983) (105,0.8064) (110,0.8188) (115,0.8356) (120,0.8572) (125,0.8837) (130,0.9152) (135,0.9518) (140,0.9929) (145,1.0378) (150,1.0853) (155,1.1333) (160,1.1794) (165,1.2203) (170,1.2528) (175,1.2737)};
+  \addlegendentry{$m_\mu/E = 2$}
+  \addplot[figO, line width=1.0pt, smooth] coordinates {(5,0.9994) (10,0.9975) (15,0.9944) (20,0.9902) (25,0.9850) (30,0.9789) (35,0.9719) (40,0.9644) (45,0.9563) (50,0.9480) (55,0.9396) (60,0.9312) (65,0.9232) (70,0.9156) (75,0.9087) (80,0.9027) (85,0.8978) (90,0.8941) (95,0.8920) (100,0.8917) (105,0.8933) (110,0.8971) (115,0.9032) (120,0.9120) (125,0.9235) (130,0.9379) (135,0.9552) (140,0.9752) (145,0.9974) (150,1.0213) (155,1.0458) (160,1.0694) (165,1.0906) (170,1.1075) (175,1.1184)};
+  \addlegendentry{$m_\mu/E = 5$}
+  \addplot[figG, line width=1.0pt, smooth] coordinates {(5,0.9998) (10,0.9994) (15,0.9986) (20,0.9976) (25,0.9962) (30,0.9947) (35,0.9929) (40,0.9908) (45,0.9887) (50,0.9864) (55,0.9839) (60,0.9815) (65,0.9790) (70,0.9766) (75,0.9742) (80,0.9720) (85,0.9700) (90,0.9683) (95,0.9669) (100,0.9659) (105,0.9653) (110,0.9653) (115,0.9659) (120,0.9671) (125,0.9691) (130,0.9718) (135,0.9753) (140,0.9795) (145,0.9844) (150,0.9897) (155,0.9953) (160,1.0008) (165,1.0058) (170,1.0098) (175,1.0124)};
+  \addlegendentry{$m_\mu/E = 20$}
+  \addplot[figB, line width=1.0pt, smooth] coordinates {(5,1.0000) (10,0.9999) (15,0.9997) (20,0.9995) (25,0.9992) (30,0.9989) (35,0.9986) (40,0.9982) (45,0.9977) (50,0.9972) (55,0.9967) (60,0.9962) (65,0.9957) (70,0.9952) (75,0.9947) (80,0.9942) (85,0.9937) (90,0.9933) (95,0.9929) (100,0.9927) (105,0.9925) (110,0.9924) (115,0.9924) (120,0.9925) (125,0.9928) (130,0.9932) (135,0.9938) (140,0.9945) (145,0.9954) (150,0.9963) (155,0.9973) (160,0.9983) (165,0.9993) (170,1.0000) (175,1.0005)};
+  \addlegendentry{$m_\mu/E = 100$}
+  \node[font=\scriptsize, anchor=south west] at (axis cs:58,1.004) {Mott's formula ($m_\mu \to \infty$)};
+\end{axis}
+\end{tikzpicture}

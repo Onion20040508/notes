@@ -1,0 +1,44 @@
+% figure (2026-12-07): the space of photon amplitudes at fixed k split into the pure-gauge line along k and its orthogonal complement; action of the Maxwell and the gauge-fixed inverse Green's function (PHY 513 Problem Set 13, Problem 1; ADDED); source qft-C/tools/hw13/figs/
+\tikzset{
+  fdl/.style={line width=0.8pt, black},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+  fdS/.style={font=\small},
+  fline/.style={line width=0.8pt, black, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  sline/.style={line width=0.8pt, black, dash pattern=on 3.5pt off 2.2pt},
+  pline/.style={line width=0.8pt, black, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+}
+\providecommand{\mom}{}
+\renewcommand{\mom}[5][0.22cm]{\draw[fdmom] ($($(#2)!0.3!(#3)$)!#1!#5:(#3)$) -- ($($(#2)!0.62!(#3)$)!#1!#5:(#3)$); \node[fdlab] at ($($(#2)!0.46!(#3)$)!0.5cm!#5:(#3)$) {$#4$};}
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{ax/.style={black!55, line width=0.5pt, ->}, vec/.style={black, line width=1.0pt, ->}, part/.style={black, line width=0.7pt, densely dashed, ->}, img/.style={figB, line width=1.2pt, ->}, guide/.style={black!40, line width=0.4pt, densely dotted}}
+  % panel (a): Maxwell
+  \begin{scope}
+    \draw[ax] (-0.4,0)--(4.6,0); \draw[ax] (0,-0.4)--(0,3.6);
+    \node[anchor=north, font=\footnotesize] at (2.5,-0.12) {along $k_\mu$ (pure gauge)};
+    \node[anchor=south, rotate=90, font=\footnotesize] at (-0.18,1.7) {orthogonal to $k$ (3 dimensions)};
+    \draw[figR, line width=2.2pt, opacity=0.35] (0,0)--(4.4,0);
+    \node[figR, font=\footnotesize, anchor=south west] at (2.15,0.05) {eigenvalue $0$};
+    \node[font=\footnotesize, anchor=west] at (0.08,3.35) {eigenvalue $ik^2$};
+    \draw[guide] (3.2,0)--(3.2,2.4); \draw[guide] (0,2.4)--(3.2,2.4);
+    \draw[part] (0,0)--(3.2,0); \draw[part] (0.06,0)--(0.06,2.4);
+    \draw[vec] (0,0)--(3.2,2.4) node[anchor=south west, inner sep=1pt] {$\tilde A$};
+    \draw[img] (-0.06,0)--(-0.06,2.4);
+    \node[figB, font=\footnotesize, anchor=east] at (-0.12,2.75) {image};
+    \node[font=\small] at (2.1,-1.0) {(a) Maxwell: $\tilde D_F^{-1} = ik^2\,P_T$, no inverse};
+  \end{scope}
+  % panel (b): gauge fixed
+  \begin{scope}[xshift=6.9cm]
+    \draw[ax] (-0.4,0)--(4.6,0); \draw[ax] (0,-0.4)--(0,3.6);
+    \node[anchor=north, font=\footnotesize] at (2.5,-0.12) {along $k_\mu$ (pure gauge)};
+    \node[anchor=south, rotate=90, font=\footnotesize] at (-0.18,1.7) {orthogonal to $k$ (3 dimensions)};
+    \node[figB, font=\footnotesize, anchor=south west] at (2.15,0.05) {eigenvalue $ik^2/\xi$};
+    \node[font=\footnotesize, anchor=west] at (0.08,3.35) {eigenvalue $ik^2$};
+    \draw[guide] (3.2,0)--(3.2,2.4); \draw[guide] (0,2.4)--(3.2,2.4); \draw[guide] (1.6,0)--(1.6,2.4);
+    \draw[part] (0,0)--(3.2,0); \draw[part] (0,0)--(0,2.4);
+    \draw[vec] (0,0)--(3.2,2.4) node[anchor=south west, inner sep=1pt] {$\tilde A$};
+    \draw[img] (0,0)--(1.6,2.4) node[figB, anchor=south, inner sep=2pt, font=\footnotesize] {image};
+    \node[font=\small] at (2.1,-1.0) {(b) gauge fixed: $\tilde D_F^{-1} = ik^2\bigl(P_T + \tfrac1\xi P_L\bigr)$};
+  \end{scope}
+\end{tikzpicture}

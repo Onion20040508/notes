@@ -1,0 +1,32 @@
+% figure (2026-12-07): ADDED: angular distribution of e- e+ -> gamma gamma in the centre-of-mass frame, s dsigma/dOmega / alpha^2 against cos(theta): massless (1+cos^2)/sin^2 and with the electron mass kept (beta = 0.99, 0.9; PS (5.106), Yu (8.468)); the distribution is symmetric about cos(theta) = 0 because the photons are identical; source qft-C/tools/hw13/figs/
+\tikzset{
+  fdl/.style={line width=0.8pt, black},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+  fdS/.style={font=\small},
+  fline/.style={line width=0.8pt, black, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  sline/.style={line width=0.8pt, black, dash pattern=on 3.5pt off 2.2pt},
+  pline/.style={line width=0.8pt, black, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+}
+\providecommand{\mom}{}
+\renewcommand{\mom}[5][0.22cm]{\draw[fdmom] ($($(#2)!0.3!(#3)$)!#1!#5:(#3)$) -- ($($(#2)!0.62!(#3)$)!#1!#5:(#3)$); \node[fdlab] at ($($(#2)!0.46!(#3)$)!0.5cm!#5:(#3)$) {$#4$};}
+\begin{tikzpicture}
+\begin{axis}[nfig, width=0.74\textwidth, height=0.48\textwidth, xmin=-1.04, xmax=1.04, ymin=0.7, ymax=400, ymode=log,
+  xlabel={$\cos\theta$}, ylabel={$s\,\dfrac{d\sigma}{d\Omega}\,\big/\,\alpha^2$},
+  xtick={-1,-0.5,0,0.5,1}, ytick={1,10,100}, yticklabels={$1$,$10$,$100$},
+  legend style={at={(0.5,0.97)}, anchor=north, draw=none, fill=none, font=\scriptsize, row sep=1pt}, legend cell align=left,
+  samples=241, clip=true]
+  \addplot[black, line width=1.2pt, domain=-0.9975:0.9975] {(1+x^2)/(1-x^2)};
+  \addlegendentry{$m = 0$: $\frac{1+\cos^2\theta}{\sin^2\theta}$}
+  \addplot[figB, line width=1.0pt, domain=-1:1] {(1/0.99)*((1+0.9801*x^2)/(1-0.9801*x^2) + 2*(1-0.9801)/(1-0.9801*x^2) - 2*(1-0.9801)^2/(1-0.9801*x^2)^2)};
+  \addlegendentry{mass kept, $\beta = 0.99$}
+  \addplot[figR, line width=1.0pt, domain=-1:1] {(1/0.9)*((1+0.81*x^2)/(1-0.81*x^2) + 2*(1-0.81)/(1-0.81*x^2) - 2*(1-0.81)^2/(1-0.81*x^2)^2)};
+  \addlegendentry{mass kept, $\beta = 0.9$}
+  \addplot[black!45, line width=0.6pt, dash pattern=on 3pt off 2pt, forget plot] coordinates {(0,0.7) (0,5.5)};
+  \draw[<->, black!60, line width=0.5pt] (axis cs:-0.5,5.5) -- (axis cs:0.5,5.5);
+  \node[font=\scriptsize, anchor=south] at (axis cs:-0.5,5.9) {$\pi-\theta$};
+  \node[font=\scriptsize, anchor=south] at (axis cs:0.5,5.9) {$\theta$};
+  \node[font=\scriptsize, anchor=north] at (axis cs:0,5.0) {same photon pair};
+\end{axis}
+\end{tikzpicture}
