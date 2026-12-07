@@ -75,7 +75,7 @@ graph TD
   X1 -.->|5| C7
   X1 -.->|2| C9
   X1 -.->|8| C11
-  X1 -.->|15| C12
+  X1 -.->|16| C12
   X1 -.->|4| C13
   X2 -.->|10| C1
   X2 -.->|5| C2
@@ -98,7 +98,7 @@ graph TD
 - [[· 13 The Regular Representation]]
 
 ## Planned topics (syllabus)
-First half (before fall break): groups and group actions ✓; the orbit–stabilizer theorem ✓; normal subgroups and quotient groups ✓; the isomorphism theorems (first ✓, second ✓, third stated); the Sylow theorems ✓ (§54–§55); solvable groups ✓ (§48–§49); composition series and the Jordan–Hölder theorem ✓ (§50–§52); simplicity of alternating groups ✓ and of $PSL_n(F)$ (stated); classification of small simple groups ✓ (orders ≤ 100, §56; orders 30, 56, 90 and 60 on Problem Sets 7 and 8); solvable and nilpotent groups; direct and semidirect products ✓ (§57–§60); central and abelian extensions, ideally culminating in the Schur–Zassenhaus theorem. Second half: the representation theory of finite groups (begun: §61–§79; Maschke's theorem ✓, Schur's Lemma ✓, characters and the character table ✓; the character tables of the cyclic groups ✓, of $S_4$ ✓ and of $A_4$ ✓; the regular representation ✓, the Peter–Weyl theorem ✓; as many simple complex representations as conjugacy classes ✓; Frobenius's group determinant ✓; Worksheet 20, column orthogonality (statements entered, proofs to come)).
+First half (before fall break): groups and group actions ✓; the orbit–stabilizer theorem ✓; normal subgroups and quotient groups ✓; the isomorphism theorems (first ✓, second ✓, third stated); the Sylow theorems ✓ (§54–§55); solvable groups ✓ (§48–§49); composition series and the Jordan–Hölder theorem ✓ (§50–§52); simplicity of alternating groups ✓ and of $PSL_n(F)$ (stated); classification of small simple groups ✓ (orders ≤ 100, §56; orders 30, 56, 90 and 60 on Problem Sets 7 and 8); solvable and nilpotent groups; direct and semidirect products ✓ (§57–§60); central and abelian extensions, ideally culminating in the Schur–Zassenhaus theorem. Second half: the representation theory of finite groups (begun: §61–§79; Maschke's theorem ✓, Schur's Lemma ✓, characters and the character table ✓; the character tables of the cyclic groups ✓, of $S_4$ ✓ and of $A_4$ ✓; the regular representation ✓, the Peter–Weyl theorem ✓; as many simple complex representations as conjugacy classes ✓; Frobenius's group determinant ✓; the character table is square, proved in class from the invariants of the diagonal subgroup (Worksheet 20.1) ✓; column orthogonality (Worksheet 20.2–20.3: statements; not reached in class)).
 
 ## Central results
 - [[Cancellation Laws in Groups]] (§2.1)
@@ -160,7 +160,7 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Frobenius's Factorization of the Group Determinant]] (§77.2)
 - [[Characters Separate Conjugacy Classes]] (§78.6)
 - [[Number of Simple Representations Equals Number of Conjugacy Classes]] (§78.8)
-- [[Column Orthogonality of the Character Table]] (§79.4)
+- [[Column Orthogonality of the Character Table]] (§79.7)
 
 ## Summaries
 - [[Group Theory Conventions and Notation]]: symbols and the course's conventions (right-to-left composition, $e$ for the identity, …), each linked to where it is defined.

@@ -2,7 +2,7 @@
 subject: math
 type: theorem
 source: "[[Group Theory]]"
-aliases: ["MATH 493 78.8", "as many simple representations as conjugacy classes", "characters form a basis of class functions"]
+aliases: ["MATH 493 78.8", "as many simple representations as conjugacy classes", "characters form a basis of class functions", "the character table is square"]
 tags: [group-theory, hub]
 ---
 ![[§78 Characters Separate Conjugacy Classes#^thm-78-8]]
@@ -19,7 +19,7 @@ tags: [group-theory, hub]
 - [[§78 Characters Separate Conjugacy Classes#^thm-78-6|Theorem §78.6: Characters Separate Conjugacy Classes]]
 
 ## Used in (Group Theory)
-- [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-4|Theorem §79.4: Column Orthogonality]]
+- [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|Theorem §79.7: Column Orthogonality]]
 
 ## Connections
 - TODO

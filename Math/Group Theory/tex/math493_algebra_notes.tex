@@ -336,6 +336,7 @@ $V_2$, $V_3$, $V_4$; \ $\chi_0, \ldots, \chi_4$ & The simple representations of 
 $\varphi^\ast V$ & Pullback of a representation $V$ of $H$ along a homomorphism $\varphi: G \to H$: the space $V$ with $g$ acting by $\rho_V(\varphi(g))$ (\ref{sec:character-table-s4}). \\
 $kG$ & Regular representation of a finite group $G$: basis $e_h$, $h \in G$, with $g \star e_h = e_{gh}$ (\ref{sec:character-table-s4}). \\
 $\phi_V$, \ $\mathrm{PW}$ & The linear map $\mathbb{C}G \to \operatorname{Hom}(V, V)$, $\sum_g a_ge_g \mapsto \sum_g a_g\rho_V(g)$; the Peter--Weyl map $\mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$, $x \mapsto (\phi_{S_1}(x), \ldots, \phi_{S_r}(x))$ (\ref{sec:peter-weyl}). \\
+$\Delta$, \ $W^H$, \ $e_C$ & The diagonal subgroup $\{(g, g) : g \in G\}$ of $G \times G$; the vectors of $W$ fixed by every element of the subgroup $H$; the class sum $\sum_{x \in C} e_x$ of a conjugacy class $C$ (\ref{sec:pw-consequences}). \\
 $Q_8$, \ $W$ & The quaternion group $\{\pm\mathrm{Id}_2, \pm I, \pm J, \pm K\} \subseteq SL_2(\mathbb{C})$ and its representation on $\mathbb{C}^2$ by these matrices; in that subsection $I$, $J$, $K$ are three matrices (\ref{sec:q8-a4}). \\
 $D$, \ $C_+$, \ $C_-$; \ $\rho_c$, \ $U$ & The conjugacy classes of $A_4$ other than $\{e\}$: the double transpositions and the two classes of $3$-cycles; the one-dimensional representations $\rho_1, \rho_\omega, \rho_{\omega^2}$ and the three-dimensional simple representation of $A_4$ (\ref{sec:q8-a4}). \\
 $\mathbb{C}^G$, \ $V_j$, \ $n_e(g)$ & Functions $G \to \mathbb{C}$ with $(g \ast \phi)(h) = \phi(g^{-1}h)$, a form of the regular representation; its subrepresentation $\{\phi : \phi(hg_1) = \zeta^j\phi(h)\}$ for $g_1$ of order $m$ and $\zeta = e^{2\pi i/m}$; the number of $h$ with $h^{-1}gh = g_1^e$ (\ref{sec:characters-separate-classes}). \\
@@ -14214,13 +14215,13 @@ the two-dimensional one & $2$ & $2$ & $-1$ & $-1$ & isomorphic to $\rho_\omega \
 \end{exbox}
 
 % ============================================================================
-% CHAPTER 13: THE REGULAR REPRESENTATION (lectures and Worksheet 19, Mon Nov 30 and Wed Dec 2; lecture Fri Dec 4; Worksheet 20)
+% CHAPTER 13: THE REGULAR REPRESENTATION (lectures and Worksheet 19, Mon Nov 30 and Wed Dec 2; lecture Fri Dec 4; lecture and Worksheet 20, Mon Dec 7)
 % ============================================================================
 \chapter{The Regular Representation}\label{ch:regular-representation}
 
-\textit{Source: Lectures and Worksheet 19 (Mon Nov 30, Wed Dec 2); Problem Set 11, Problem 11.3; lecture (Fri Dec 4); Worksheet 20 (statements; to be done in class).}
+\textit{Source: Lectures and Worksheet 19 (Mon Nov 30, Wed Dec 2); Problem Set 11, Problem 11.3; lecture (Fri Dec 4); lecture and Worksheet 20 (Mon Dec 7: Problem 20.1; Problems 20.2--20.3 as statements).}
 
-Chapters~\ref{ch:representations} and~\ref{ch:rep-characters} developed the tools: decomposition into simple representations, characters, the dimension formula for $\operatorname{Hom}_G$, Schur's Lemma and the orthogonality of the rows of the character table. This chapter puts them together, over $\mathbb{C}$, through one representation in which, in the lecture's phrase, every simple representation is hiding: the group acting on itself. Its character is $|G|$ at $e$ and $0$ elsewhere, so it contains every simple representation $S$, with multiplicity $\dim S$, and $|G| = \sum_i (\dim S_i)^2$ (\ref{sec:regular-decomposition}). Regarded as a representation of $G \times G$, it is the domain of the Peter--Weyl map to $\bigoplus_i \operatorname{Hom}(S_i, S_i)$, which is an isomorphism of representations of $G \times G$: an element of $\mathbb{C}G$ that acts by $0$ on every simple representation is $0$ (\ref{sec:peter-weyl}). The matrix of $\phi_{\mathbb{C}G}(x)$ has the coefficient $a_{g_1g_2^{-1}}$ of $x$ in position $(g_1, g_2)$, and its determinant, with the coefficients as variables, is Frobenius's group determinant: it factors into the determinants of the simple representations, each raised to the power of its dimension, which is where representations were first found (\ref{sec:group-determinant}). In the form of functions on $G$, the regular representation contains subrepresentations $V_j$ whose characters count conjugates; they show that two elements with the same character values are conjugate, and from this that there are exactly as many simple representations as conjugacy classes (\ref{sec:characters-separate-classes}). Worksheet 20 takes invariants and characters on both sides of the Peter--Weyl isomorphism: the invariants of the diagonal subgroup count the simple representations, and the characters give the orthogonality of the columns of the character table (\ref{sec:pw-consequences}).
+Chapters~\ref{ch:representations} and~\ref{ch:rep-characters} developed the tools: decomposition into simple representations, characters, the dimension formula for $\operatorname{Hom}_G$, Schur's Lemma and the orthogonality of the rows of the character table. This chapter puts them together, over $\mathbb{C}$, through one representation in which, in the lecture's phrase, every simple representation is hiding: the group acting on itself. Its character is $|G|$ at $e$ and $0$ elsewhere, so it contains every simple representation $S$, with multiplicity $\dim S$, and $|G| = \sum_i (\dim S_i)^2$ (\ref{sec:regular-decomposition}). Regarded as a representation of $G \times G$, it is the domain of the Peter--Weyl map to $\bigoplus_i \operatorname{Hom}(S_i, S_i)$, which is an isomorphism of representations of $G \times G$: an element of $\mathbb{C}G$ that acts by $0$ on every simple representation is $0$ (\ref{sec:peter-weyl}). The matrix of $\phi_{\mathbb{C}G}(x)$ has the coefficient $a_{g_1g_2^{-1}}$ of $x$ in position $(g_1, g_2)$, and its determinant, with the coefficients as variables, is Frobenius's group determinant: it factors into the determinants of the simple representations, each raised to the power of its dimension, which is where representations were first found (\ref{sec:group-determinant}). In the form of functions on $G$, the regular representation contains subrepresentations $V_j$ whose characters count conjugates; they show that two elements with the same character values are conjugate, and from this that there are exactly as many simple representations as conjugacy classes (\ref{sec:characters-separate-classes}). Worksheet 20 takes invariants and characters on both sides of the Peter--Weyl isomorphism: the invariants of the diagonal subgroup count the simple representations, which is the proof given in class that the character table is square, and the characters give the orthogonality of the columns of the character table (\ref{sec:pw-consequences}).
 
 \section{The Regular Representation and Its Decomposition}\label{sec:regular-decomposition}
 
@@ -14253,7 +14254,7 @@ Over $\mathbb{C}$, two basic facts about the representations of a finite group a
     \item the number of simple representations, up to isomorphism, \emph{equals} the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem~\ref{thm:cyclic-simple-complex}, Example~\ref{ex:s3-all-simple}, Theorem~\ref{thm:character-table-s4});
     \item the columns of the character table are orthogonal.
 \end{enumerate}
-This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem~\ref{thm:characters-separate-classes}), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem~\ref{thm:simples-equal-classes}. According to the lecture, both facts also follow from a more general statement, the Peter--Weyl theorem (\ref{sec:peter-weyl}). The main tool is the regular representation.
+This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem~\ref{thm:characters-separate-classes}), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem~\ref{thm:simples-equal-classes}. According to the lecture, both facts also follow from a more general statement, the Peter--Weyl theorem (\ref{sec:peter-weyl}): the first was proved in this way in class on 12/7 (WS 20.1, Proposition~\ref{prop:diagonal-invariants}(4)), and the second is the subject of WS 20.2--20.3 (Theorem~\ref{thm:column-orthogonality}). The main tool is the regular representation.
 \srcline{lecture 11/30}
 \end{rembox}
 
@@ -15264,7 +15265,7 @@ Let $G = S_3$ and $g_1 = (1\,2\,3)$, so $m = 3$, $\zeta = \omega = e^{2\pi i/3}$
     \item \emph{Which representations.} $(2, 0, 2) = (1, 1, 1) + (1, -1, 1)$, so $V_0$ is isomorphic to the sum of the trivial and the sign representation, and $(2, 0, -1) = \chi_U$, so $V_1$ and $V_2$ are both isomorphic to $U$ (Example~\ref{ex:characters-s3}, Corollary~\ref{cor:same-character-isomorphic}).
     \item \emph{The sum.} $\chi_{V_0} + \chi_{V_1} + \chi_{V_2} = (6, 0, 0)$, the character of the regular representation (Proposition~\ref{prop:character-regular}): the trivial and the sign representation once, and $U$ twice, as on the hexagon (Example~\ref{ex:s3-hexagon}).
 \end{enumerate}
-\textit{$S_3$ thread:} previous Example~\ref{ex:characters-from-group-determinant-s3}; next Example~\ref{ex:column-orthogonality-s3}.
+\textit{$S_3$ thread:} previous Example~\ref{ex:characters-from-group-determinant-s3}; next Example~\ref{ex:two-bases-s3}.
 \srcline{not from class}
 \end{exbox}
 
@@ -15333,7 +15334,7 @@ Let $G$ be a finite group and $g_1, g_2 \in G$. Then $g_1$ and $g_2$ are conjuga
 If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition~\ref{prop:character-class-function}(2)). The converse for all $V$ is Theorem~\ref{thm:characters-separate-classes}. Finally, every character is a sum of characters of simple representations (Proposition~\ref{prop:multiplicities-from-character}(1), with Corollary~\ref{cor:decomposition-multiplicities}); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
 \end{proof}
 
-The next lemma replaces the tensor product, which these notes have only in outline.
+The proof of the next theorem multiplies characters. That a product of two characters is a character is Lemma~\ref{lem:product-characters}, which replaces the tensor product, which these notes have only in outline.
 
 \begin{thmbox}[{The Number of Simple Representations Equals the Number of Conjugacy Classes}]\label{thm:simples-equal-classes}
 Let $G$ be a finite group with $c$ conjugacy classes, and let $S_1, \ldots, S_r$ be its finite-dimensional simple complex representations, each isomorphism class listed once. Then
@@ -15341,12 +15342,12 @@ Let $G$ be a finite group with $c$ conjugacy classes, and let $S_1, \ldots, S_r$
     \item the characters $\chi_{S_1}, \ldots, \chi_{S_r}$ form a basis of the space $\operatorname{Cl}(G)$ of complex class functions (Definition~\ref{def:class-function});
     \item $r = c$.
 \end{enumerate}
-\srcline{lecture 11/30 (stated as still missing); not from class}
+\srcline{lecture 11/30 (stated as still missing); part (2) proved in class 12/7 (WS 20.1(4)); this proof not from class}
 \end{thmbox}
 
 \begin{proof}
 \textit{Idea:} the span of all characters is closed under products and separates the conjugacy classes, so it contains the function that is $1$ on one class and $0$ on the others.\par
-\textit{(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The lecture's own route is through the Peter--Weyl theorem.)} Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
+\textit{(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The proof of (2) given in class, through the Peter--Weyl theorem, is Proposition~\ref{prop:diagonal-invariants}(4).)} Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
 
 \emph{Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.} Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary~\ref{cor:decomposition-multiplicities}), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition~\ref{prop:multiplicities-from-character}(1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition~\ref{prop:characters-independent}).
 
@@ -15359,22 +15360,24 @@ lies in $A$; it is a class function with the value $1$ on $C$ and $0$ on $C'$. B
 \emph{Conclusion.} The indicator functions of the $c$ classes form a basis of $\operatorname{Cl}(G)$ (Proposition~\ref{prop:dimension-class-functions}), so $A = \operatorname{Cl}(G)$. By Step 1, $\chi_{S_1}, \ldots, \chi_{S_r}$ is a basis of $\operatorname{Cl}(G)$, and $r = \dim\operatorname{Cl}(G) = c$.
 \end{proof}
 
-So over $\mathbb{C}$ the inequality of Corollary~\ref{cor:simples-at-most-classes} is always an equality, and the character table is a square table. \begin{exbox}[{Over $\mathbb{R}$ the Character Table Need Not Be Square}]\label{ex:real-table-not-square}
+So over $\mathbb{C}$ the inequality of Corollary~\ref{cor:simples-at-most-classes} is always an equality, and the character table is a square table. The class proved $r = c$ in a second way, by computing the dimension of the invariants of the diagonal subgroup of $G \times G$ in $\mathbb{C}G$ on both sides of the Peter--Weyl isomorphism (WS 20.1, Proposition~\ref{prop:diagonal-invariants}(4)); that proof needs the Peter--Weyl theorem and not Problem 11.3.
+
+\begin{exbox}[{Over $\mathbb{R}$ the Character Table Need Not Be Square}]\label{ex:real-table-not-square}
 $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes, but up to isomorphism only three simple real representations: the trivial one, the sign-like one $j \mapsto (-1)^j$, and the rotation representation on $\mathbb{R}^2$ (Proposition~\ref{prop:z4-real-simples}). So Theorem~\ref{thm:simples-equal-classes} fails over $\mathbb{R}$. Its proof uses $\mathbb{C}$ through Theorem~\ref{thm:characters-separate-classes}, where the $m$-th roots of unity are needed.
 \textit{$\mathbb{Z}/4\mathbb{Z}$ thread:} previous Example~\ref{ex:peter-weyl-z4}.
 \srcline{not from class}
 \end{exbox}
 
 % ============================================================================
-% SECTION: CONSEQUENCES OF THE PETER-WEYL THEOREM (Worksheet 20; statements, to be done in class)
+% SECTION: CONSEQUENCES OF THE PETER-WEYL THEOREM (Worksheet 20; WS 20.1 in class Mon Dec 7; WS 20.2-20.3 statements)
 % ============================================================================
 \section{Consequences of the Peter--Weyl Theorem}\label{sec:pw-consequences}
 
-\textit{Source: Worksheet 20, the last worksheet (printed sheet, posted before class). The worksheet is to be done in class from Mon Dec 7; the statements are entered here, and the proofs are to be filled from the class.}
+\textit{Source: Worksheet 20, the last worksheet (printed sheet). Problem 20.1 was done in class on Mon Dec 7, in the worksheet session and then on the board (board page and transcript). Problems 20.2--20.3 were not reached; their statements are entered here, and the proofs are to be filled from the class.}
 
 Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once; $\sum_S$ denotes the sum over $S = S_1, \ldots, S_r$. The Peter--Weyl theorem (Theorem~\ref{thm:peter-weyl}) is an isomorphism
 \[ \mathbb{C}G \cong \bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i) \]
-of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2) \star g = h_1gh_2^{-1}$ (Lemma~\ref{lem:two-sided-action}, Definition~\ref{def:regular-g-times-g}) and on $\operatorname{Hom}(S, S)$ by $(h_1, h_2) \ast \alpha = \rho_S(h_1) \circ \alpha \circ \rho_S(h_2^{-1})$ (Definition~\ref{def:hom-g-times-g}). Worksheet 20 takes invariants and characters of both sides. Invariants under the diagonal copy of $G$ count the simple representations: the character table is square, which \ref{sec:characters-separate-classes} proved from Problem 11.3 (Theorem~\ref{thm:simples-equal-classes}). Characters give the orthogonality of the columns of the character table, a sum over the simple representations, where row orthogonality (Proposition~\ref{prop:rows-orthogonal}) is a sum over the group.
+of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2) \star g = h_1gh_2^{-1}$ (Lemma~\ref{lem:two-sided-action}, Definition~\ref{def:regular-g-times-g}) and on $\operatorname{Hom}(S, S)$ by $(h_1, h_2) \ast \alpha = \rho_S(h_1) \circ \alpha \circ \rho_S(h_2^{-1})$ (Definition~\ref{def:hom-g-times-g}). Worksheet 20 takes invariants and characters of both sides. Invariants under the diagonal copy of $G$ count the simple representations: the character table is square. This is the proof given in class (Proposition~\ref{prop:diagonal-invariants}(4)); \ref{sec:characters-separate-classes} proved the same statement from Problem 11.3 (Theorem~\ref{thm:simples-equal-classes}). Characters give the orthogonality of the columns of the character table, a sum over the simple representations, where row orthogonality (Proposition~\ref{prop:rows-orthogonal}) is a sum over the group.
 
 \subsection{Counting Simple Representations}\label{sub:pw-counting}
 
@@ -15382,25 +15385,186 @@ of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2
 Let $G$ be a group. The \textbf{diagonal subgroup} of $G \times G$ is
 \[ \Delta = \{(g, g) : g \in G\} \subseteq G \times G. \]
 It is a subgroup isomorphic to $G$, through $g \mapsto (g, g)$: $(g, g)(h, h) = (gh, gh)$ and $(g, g)^{-1} = (g^{-1}, g^{-1})$ in the direct product (Definition~\ref{def:direct-products}).
-\srcline{WS 20}
+\srcline{WS 20.1; lecture 12/7}
+\end{defbox}
+
+\begin{defbox}[{Invariant Vectors of a Subgroup}]\label{def:subgroup-invariants}
+Let $W$ be a representation of a group $\Gamma$, and let $H \subseteq \Gamma$ be a subgroup. Then $W$ is also a representation of $H$, in which only the elements of $H$ act: it is the pullback of $W$ along the inclusion $H \to \Gamma$ (Definition~\ref{def:pullback-representation}). Its invariant vectors (Definition~\ref{def:invariant-vectors}) are written
+\[ W^H = \{w \in W : \rho_W(h)(w) = w \text{ for all } h \in H\}. \]
+\srcline{lecture 12/7}
+\end{defbox}
+
+In this section $\Gamma = G \times G$ and $H = \Delta$. The first lemma was written on the board; the second was used there without comment, in the step $(\mathbb{C}G)^\Delta \cong \big(\bigoplus_i \operatorname{Hom}(S_i, S_i)\big)^\Delta$.
+
+\begin{lembox}[{Invariants of a Direct Sum}]\label{lem:invariants-direct-sum}
+Let $H$ be a group and $V_1, \ldots, V_n$ representations of $H$ over the same field. In the direct sum $V_1 \oplus \cdots \oplus V_n$ (Definition~\ref{def:external-direct-sum-representations}),
+\[ (V_1 \oplus V_2 \oplus \cdots \oplus V_n)^H = V_1^H \oplus V_2^H \oplus \cdots \oplus V_n^H, \]
+the subspace of the tuples $(v_1, \ldots, v_n)$ with $v_j \in V_j^H$ for every $j$. If the $V_j$ are finite-dimensional, then $\dim\,(V_1 \oplus \cdots \oplus V_n)^H = \dim V_1^H + \cdots + \dim V_n^H$.
+\srcline{board 12/7}
+\end{lembox}
+
+\begin{proof}
+\textit{(The proof is filled in.)} $H$ acts on each coordinate, $h\,(v_1, \ldots, v_n) = (hv_1, \ldots, hv_n)$ (Definition~\ref{def:external-direct-sum-representations}). Two tuples are equal exactly when all their coordinates are equal, so $(v_1, \ldots, v_n)$ is fixed by $h$ if and only if $hv_j = v_j$ for every $j$. This holds for all $h \in H$ if and only if $v_j \in V_j^H$ for every $j$. The dimension of a direct sum is the sum of the dimensions of the summands.
+\end{proof}
+
+\begin{lembox}[{Homomorphisms of Representations Preserve Invariant Vectors}]\label{lem:homomorphisms-preserve-invariants}
+Let $H$ be a group and $T: V \to W$ a homomorphism of representations of $H$ (Definition~\ref{def:homomorphism-representations}).
+\begin{enumerate}
+    \item $T(V^H) \subseteq W^H$.
+    \item If $T$ is an isomorphism of representations (Definition~\ref{def:isomorphism-representations}), then $T$ restricts to an isomorphism of vector spaces $V^H \to W^H$. In particular $\dim V^H = \dim W^H$ when these are finite.
+\end{enumerate}
+\srcline{used on the board 12/7; statement and proof not from class}
+\end{lembox}
+
+\begin{proof}
+\textbf{(1)} Let $v \in V^H$ and $h \in H$. Then $h\,T(v) = T(hv) = T(v)$, the first equality because $T$ is a homomorphism of representations and the second because $hv = v$. So $T(v) \in W^H$.
+
+\textbf{(2)} The inverse $T^{-1}: W \to V$ is linear, and it is a homomorphism of representations: for $w \in W$, applying $T$ to $h\,T^{-1}(w)$ gives $h\,T(T^{-1}(w)) = hw$, and applying $T$ to $T^{-1}(hw)$ gives $hw$ as well; $T$ is injective, so $T^{-1}(hw) = h\,T^{-1}(w)$. By (1) for $T$ and for $T^{-1}$, $T(V^H) \subseteq W^H$ and $T^{-1}(W^H) \subseteq V^H$. So the restrictions $V^H \to W^H$ of $T$ and $W^H \to V^H$ of $T^{-1}$ are linear maps inverse to each other.
+\end{proof}
+
+\begin{defbox}[{Class Sums}]\label{def:class-sum}
+Let $G$ be a finite group and $C \subseteq G$ a conjugacy class (Definition~\ref{def:conjugacy-class}). The \textbf{class sum} of $C$ is the element
+\[ e_C = \sum_{x \in C} e_x \]
+of $\mathbb{C}G$.
+\srcline{lecture 12/7; the name is not from class}
 \end{defbox}
 
 \begin{propbox}[{Invariants of the Diagonal Subgroup}]\label{prop:diagonal-invariants}
-Let $G$ be a finite group, $\Delta$ the diagonal subgroup (Definition~\ref{def:diagonal-subgroup}), and for a representation $X$ of $G \times G$ let $X^\Delta$ be the vectors fixed by every element of $\Delta$ (Definition~\ref{def:invariant-vectors}).
+Let $G$ be a finite group with $c$ conjugacy classes and with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Let $\Delta$ be the diagonal subgroup (Definition~\ref{def:diagonal-subgroup}), and take the invariant vectors of $\Delta$ (Definition~\ref{def:subgroup-invariants}) in the representations $\mathbb{C}G$ and $\operatorname{Hom}(S, S)$ of $G \times G$.
 \begin{enumerate}
-    \item For each simple representation $S$, $\operatorname{Hom}(S, S)^\Delta \cong \operatorname{Hom}_G(S, S)$.
-    \item $\dim \operatorname{Hom}(S, S)^\Delta = 1$.
-    \item $\dim (\mathbb{C}G)^\Delta$ is the number of conjugacy classes of $G$.
-    \item Over $\mathbb{C}$, the number of isomorphism classes of simple representations of $G$ equals the number of conjugacy classes of $G$ (Theorem~\ref{thm:simples-equal-classes}).
+    \item For each simple representation $S$, $\operatorname{Hom}(S, S)^\Delta = \operatorname{Hom}_G(S, S)$, as subspaces of $\operatorname{Hom}(S, S)$.
+    \item $\operatorname{Hom}(S, S)^\Delta = \mathbb{C}\,\mathrm{Id}_S$, so $\dim \operatorname{Hom}(S, S)^\Delta = 1$.
+    \item An element $\sum_x a_xe_x$ of $\mathbb{C}G$ lies in $(\mathbb{C}G)^\Delta$ if and only if $a_{hxh^{-1}} = a_x$ for all $x, h \in G$, that is, if and only if $x \mapsto a_x$ is constant on conjugacy classes. The class sums (Definition~\ref{def:class-sum}) form a basis of $(\mathbb{C}G)^\Delta$, so $\dim (\mathbb{C}G)^\Delta = c$.
+    \item The Peter--Weyl map restricts to an isomorphism of vector spaces $(\mathbb{C}G)^\Delta \to \bigoplus_{i=1}^r \mathbb{C}\,\mathrm{Id}_{S_i}$, so $\dim (\mathbb{C}G)^\Delta = r$. Hence $r = c$: over $\mathbb{C}$, the number of isomorphism classes of simple representations of $G$ equals the number of conjugacy classes of $G$.
 \end{enumerate}
-\srcline{WS 20.1}
+\srcline{WS 20.1; lecture 12/7}
 \end{propbox}
 
-\begin{proof}[Proof (to be filled)]
-To be filled from the class (Worksheet 20).
+\begin{proof}
+\textit{Idea:} compute $\dim (\mathbb{C}G)^\Delta$ in two ways, in $\mathbb{C}G$ itself and on the other side of the Peter--Weyl isomorphism.\par
+\textit{(The linear independence of the class sums is filled in.)} \textbf{(1)} By Definition~\ref{def:hom-g-times-g} with $h_1 = h_2 = g$, the element $(g, g)$ acts on $\operatorname{Hom}(S, S)$ by
+\[ (g, g) \ast \alpha = \rho_S(g) \circ \alpha \circ \rho_S(g)^{-1}, \]
+which is the action $g \ast \alpha$ of $g$ on the representation $\operatorname{Hom}(S, S)$ of $G$ (Definition~\ref{def:hom-representation} with $V = W = S$). So $\operatorname{Hom}(S, S)^\Delta = \operatorname{Hom}(S, S)^G$, and this is $\operatorname{Hom}_G(S, S)$ (WS 16.1, Proposition~\ref{prop:hom-is-representation}(2)): $\rho_S(g) \circ \alpha \circ \rho_S(g)^{-1} = \alpha$ rearranges to $\rho_S(g) \circ \alpha = \alpha \circ \rho_S(g)$. The worksheet asks for an isomorphism; the two subspaces are equal.
+
+\textbf{(2)} By Schur's Lemma over $\mathbb{C}$ (Proposition~\ref{prop:schur-complex}), $\operatorname{Hom}_G(S, S) = \mathbb{C}\,\mathrm{Id}_S$, of dimension $1$. Now use (1).
+
+\textbf{(3)} The element $(h, h)$ acts on the set $G$ by $(h, h) \star x = hxh^{-1}$ (Lemma~\ref{lem:two-sided-action}), so $\Delta$ acts on $G$ by conjugation, and its orbits are the conjugacy classes. On $\mathbb{C}G$ (Definition~\ref{def:regular-g-times-g}), substituting $y = hxh^{-1}$,
+\[ (h, h) \star \sum_{x \in G} a_xe_x = \sum_{x \in G} a_x\,e_{hxh^{-1}} = \sum_{y \in G} a_{h^{-1}yh}\,e_y. \]
+This equals $\sum_y a_ye_y$ if and only if $a_{h^{-1}yh} = a_y$ for all $y$. So $\sum_x a_xe_x$ is fixed by every element of $\Delta$ if and only if $a_{h^{-1}yh} = a_y$ for all $y, h \in G$; replacing $h$ by $h^{-1}$, if and only if $a_{hyh^{-1}} = a_y$ for all $y, h$, that is, if and only if two conjugate elements always have the same coefficient. Such an element is $\sum_C a_C\,e_C$, the sum over the conjugacy classes $C$ with $a_C$ the common coefficient on $C$: one coefficient is chosen for each class. So the class sums span $(\mathbb{C}G)^\Delta$. Each class sum is $\Delta$-invariant, by the criterion just proved. They are linearly independent, because distinct conjugacy classes are disjoint, so distinct class sums involve disjoint sets of the basis vectors $e_x$, and no class is empty. This is the case $X = G$, with $\Delta \cong G$ acting by conjugation, of Corollary~\ref{cor:burnside-from-characters}(1): the invariant vectors of a permutation representation have the orbit sums as a basis.
+
+\textbf{(4)} $\mathrm{PW}$ is an isomorphism of representations of $G \times G$ (Theorem~\ref{thm:peter-weyl}). The condition of Definition~\ref{def:homomorphism-representations} then holds for every element of $G \times G$, in particular for the elements of $\Delta$, so $\mathrm{PW}$ is an isomorphism of representations of $\Delta$. By Lemma~\ref{lem:homomorphisms-preserve-invariants}(2) it restricts to an isomorphism of vector spaces
+\[ (\mathbb{C}G)^\Delta \to \Big(\bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i)\Big)^\Delta = \bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i)^\Delta = \bigoplus_{i=1}^r \mathbb{C}\,\mathrm{Id}_{S_i}, \]
+the first equality by Lemma~\ref{lem:invariants-direct-sum} and the second by (2). Each summand has dimension $1$, so
+\[ \dim (\mathbb{C}G)^\Delta = \sum_{i=1}^r \dim \operatorname{Hom}(S_i, S_i)^\Delta = \sum_{i=1}^r 1 = r. \]
+By (3) the same dimension is $c$. So $r = c$.
 \end{proof}
 
-Two facts already in the notes bear on (1) and (2). The elements $(g, g)$ act on $\operatorname{Hom}(S, S)$ by $\alpha \mapsto \rho_S(g) \circ \alpha \circ \rho_S(g^{-1})$, which is the action of $G$ of Definition~\ref{def:hom-representation} (the paragraph after Definition~\ref{def:hom-product-action}). For (2), Schur's Lemma over $\mathbb{C}$ gives $\dim\operatorname{Hom}_G(S, S) = 1$ (Proposition~\ref{prop:schur-complex}). Part (4) is Theorem~\ref{thm:simples-equal-classes}, proved in \ref{sec:characters-separate-classes} from Problem 11.3; the worksheet's argument through the Peter--Weyl theorem is to be added as a second proof of that theorem.
+Part (4) is the proof given in class that the character table is square. \ref{sec:characters-separate-classes} proved $r = c$ from Problem 11.3, without the Peter--Weyl theorem (Theorem~\ref{thm:simples-equal-classes}(2)). Part (1) of that theorem follows again from $r = c$: the characters $\chi_{S_1}, \ldots, \chi_{S_r}$ are linearly independent (Proposition~\ref{prop:characters-independent}) in the space of class functions, which has dimension $c = r$ (Proposition~\ref{prop:dimension-class-functions}), so they form a basis of it.
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, >=Stealth]
+\draw[blue!70!black, thick, rounded corners=4pt, fill=blue!70!black!8] (-0.95,-0.55) rectangle (0.95,1.75);
+\draw[orange!85!black, thick, rounded corners=4pt, fill=orange!85!black!10] (1.45,-0.55) rectangle (6.05,1.75);
+\draw[green!45!black, thick, rounded corners=4pt, fill=green!45!black!8] (6.75,-0.55) rectangle (10.05,1.75);
+\node (e) at (0,0.45) {$e$};
+\node (t1) at (2.2,0.45) {$(1\,2)$}; \node (t2) at (3.75,0.45) {$(1\,3)$}; \node (t3) at (5.3,0.45) {$(2\,3)$};
+\node (r1) at (7.55,0.45) {$(1\,2\,3)$}; \node (r2) at (9.25,0.45) {$(1\,3\,2)$};
+\draw[<->, orange!85!black] (t1) to[bend left=38] (t2); \draw[<->, orange!85!black] (t2) to[bend left=38] (t3);
+\draw[<->, orange!85!black] (t1) to[bend right=30] (t3);
+\draw[<->, green!45!black] (r1) to[bend left=38] (r2);
+\draw[->, blue!70!black] (e) to[out=60, in=120, looseness=6] (e);
+\node[blue!70!black] at (0,-0.25) {coefficient $a_1$};
+\node[orange!85!black] at (3.75,-0.3) {coefficient $a_2$ on all three};
+\node[green!45!black] at (8.4,-0.25) {coefficient $a_3$ on both};
+\node[anchor=south] at (0,1.8) {$\{e\}$};
+\node[anchor=south] at (3.75,1.8) {transpositions};
+\node[anchor=south] at (8.4,1.8) {$3$-cycles};
+\node[align=center] at (4.65,-1.35) {$(h, h) \star x = hxh^{-1}$: the orbits of $\Delta$ on $S_3$ are the conjugacy classes (arrows: conjugation by some $h$).};
+\node[align=center] at (4.65,-2.05) {$\Delta$-invariant elements of $\mathbb{C}S_3$: \ ${\color{blue!70!black}a_1}\,e_e + {\color{orange!85!black}a_2}\,\big(e_{(1\,2)} + e_{(1\,3)} + e_{(2\,3)}\big) + {\color{green!45!black}a_3}\,\big(e_{(1\,2\,3)} + e_{(1\,3\,2)}\big)$, \ so $\dim(\mathbb{C}S_3)^\Delta = 3$.};
+\end{tikzpicture}
+\end{center}
+
+\textit{(Not from lecture; figure added.)} The diagonal subgroup acts on $S_3$ by conjugation, and its orbits are the three conjugacy classes. An element of $\mathbb{C}S_3$ is fixed by $\Delta$ exactly when its coefficients are constant on each class, so $(\mathbb{C}S_3)^\Delta$ has the three class sums as a basis.
+%% <<< END ADDED
+
+\begin{propbox}[{The Peter--Weyl Map on Class Sums}]\label{prop:pw-class-sums}
+Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Let $C_1, \ldots, C_r$ be the conjugacy classes of $G$, of which there are $r$ by Proposition~\ref{prop:diagonal-invariants}(4), and choose $g_j \in C_j$.
+\begin{enumerate}
+    \item An element $x \in \mathbb{C}G$ lies in $(\mathbb{C}G)^\Delta$ if and only if $\phi_{S_i}(x)$ is a scalar multiple of $\mathrm{Id}_{S_i}$ for every $i$.
+    \item For all $i$ and $j$,
+    \[ \phi_{S_i}(e_{C_j}) = M_{ij}\,\mathrm{Id}_{S_i} \qquad\text{with}\qquad M_{ij} = \frac{|C_j|\,\chi_{S_i}(g_j)}{\dim S_i}. \]
+    \item The $r \times r$ matrix $M = (M_{ij})$ is invertible, and so is the character table (Definition~\ref{def:character-table}) $X = \big(\chi_{S_i}(g_j)\big)_{i, j}$.
+\end{enumerate}
+\srcline{lecture 12/7 (part (1), and that the character table is a change of basis); formula and proof not from class}
+\end{propbox}
+
+\begin{proof}
+\textit{Idea:} a class sum acts on a simple representation by a scalar, and the trace finds the scalar.\par
+\textbf{(1)} If $x \in (\mathbb{C}G)^\Delta$, then $\mathrm{PW}(x) = \big(\phi_{S_1}(x), \ldots, \phi_{S_r}(x)\big)$ lies in $\bigoplus_i \mathbb{C}\,\mathrm{Id}_{S_i}$ by Proposition~\ref{prop:diagonal-invariants}(4). Conversely, let every $\phi_{S_i}(x)$ be a scalar multiple of $\mathrm{Id}_{S_i}$. Then $\mathrm{PW}(x) \in \bigoplus_i \mathbb{C}\,\mathrm{Id}_{S_i}$, which is the image of $(\mathbb{C}G)^\Delta$ by Proposition~\ref{prop:diagonal-invariants}(4). So $\mathrm{PW}(x) = \mathrm{PW}(x')$ for some $x' \in (\mathbb{C}G)^\Delta$, and $x = x'$ because $\mathrm{PW}$ is injective (Theorem~\ref{thm:peter-weyl}).
+
+\textbf{(2)} The class sum $e_{C_j}$ lies in $(\mathbb{C}G)^\Delta$ (Proposition~\ref{prop:diagonal-invariants}(3)), so by (1) $\phi_{S_i}(e_{C_j}) = \lambda\,\mathrm{Id}_{S_i}$ for a scalar $\lambda$. By Definition~\ref{def:phi-v}, $\phi_{S_i}(e_{C_j}) = \sum_{x \in C_j} \rho_{S_i}(x)$. Taking the trace of both expressions,
+\[ \lambda \dim S_i = \sum_{x \in C_j} \chi_{S_i}(x) = |C_j|\,\chi_{S_i}(g_j), \]
+because a character is constant on a conjugacy class (WS 18.1, Proposition~\ref{prop:character-class-function}(2)). A simple representation is not zero, so $\dim S_i \neq 0$ and $\lambda = M_{ij}$.
+
+\textbf{(3)} Let $\iota_i = (0, \ldots, 0, \mathrm{Id}_{S_i}, 0, \ldots, 0)$, with $\mathrm{Id}_{S_i}$ in the $i$-th place; $\iota_1, \ldots, \iota_r$ is a basis of $\bigoplus_i \mathbb{C}\,\mathrm{Id}_{S_i}$. By (2),
+\[ \mathrm{PW}(e_{C_j}) = \big(M_{1j}\,\mathrm{Id}_{S_1}, \ldots, M_{rj}\,\mathrm{Id}_{S_r}\big) = \sum_{i=1}^r M_{ij}\,\iota_i. \]
+So $M$ is the matrix of the restriction of $\mathrm{PW}$ to $(\mathbb{C}G)^\Delta$, in the basis of the class sums (Proposition~\ref{prop:diagonal-invariants}(3)) and the basis $\iota_1, \ldots, \iota_r$. The restriction is an isomorphism (Proposition~\ref{prop:diagonal-invariants}(4)), so $M$ is invertible. Finally $M = DXE$ with the diagonal matrices $D = \operatorname{diag}(1/\dim S_i)$ and $E = \operatorname{diag}(|C_j|)$, which are invertible, so $X = D^{-1}ME^{-1}$ is invertible.
+\end{proof}
+
+\begin{rembox}[{Two Bases of the $\Delta$-Invariants}]\label{rem:two-bases-invariants}
+The proof that $r = c$ describes the one space $(\mathbb{C}G)^\Delta$ in two ways. In the coordinates of $\mathbb{C}G$ it consists of the combinations of class sums. In terms of the simple representations it consists of the elements that act on every $S_i$ by a scalar (Proposition~\ref{prop:pw-class-sums}(1)), and the $r$ scalars can be chosen independently; the elements that act by $1$ on one $S_i$ and by $0$ on the others form a second basis. The two bases are of very different kinds, and the theorem says that they have the same number of elements. The character table is the change of basis between them, up to the factors $|C_j|$ and $1/\dim S_i$ (Proposition~\ref{prop:pw-class-sums}(2)--(3)).
+\srcline{lecture 12/7}
+\end{rembox}
+
+\begin{exbox}[{The Two Bases of $(\mathbb{C}S_3)^\Delta$}]\label{ex:two-bases-s3}
+$S_3$ has the conjugacy classes $\{e\}$, the three transpositions $T$ and the two $3$-cycles $R$, and the simple representations trivial, sign and $U$, with characters $(1, 1, 1)$, $(1, -1, 1)$ and $(2, 0, -1)$ on these classes (Example~\ref{ex:s3-characters-elementwise}).
+\begin{enumerate}
+    \item \emph{The matrix $M$.} With the rows trivial, sign, $U$ and the columns $e_{\{e\}} = e_e$, $e_T$, $e_R$, Proposition~\ref{prop:pw-class-sums}(2) gives
+    \[ M = \begin{pmatrix} \frac{1 \cdot 1}{1} & \frac{3 \cdot 1}{1} & \frac{2 \cdot 1}{1} \\[3pt] \frac{1 \cdot 1}{1} & \frac{3 \cdot (-1)}{1} & \frac{2 \cdot 1}{1} \\[3pt] \frac{1 \cdot 2}{2} & \frac{3 \cdot 0}{2} & \frac{2 \cdot (-1)}{2} \end{pmatrix} = \begin{pmatrix} 1 & 3 & 2 \\ 1 & -3 & 2 \\ 1 & 0 & -1 \end{pmatrix}. \]
+    So the sum of the three transpositions acts by $3$ on the trivial representation, by $-3$ on the sign representation and by $0$ on $U$; the sum of the two $3$-cycles acts by $2$, $2$ and $-1$.
+    \item \emph{A direct check on $U$.} For $v = (x_1, x_2, x_3) \in U$, every coordinate of $v + (1\,2\,3)v + (1\,3\,2)v$ is $x_1 + x_2 + x_3 = 0$, so $e_R$ acts on $U$ by $v \mapsto (1\,2\,3)v + (1\,3\,2)v = -v$.
+    \item \emph{$M$ is invertible.} Expanding along the first row, $\det M = 1 \cdot (3 - 0) - 3 \cdot (-1 - 2) + 2 \cdot (0 + 3) = 18$.
+    \item \emph{The second basis.} The elements
+    \[ \varepsilon_{\mathrm{triv}} = \tfrac{1}{6}(e_e + e_T + e_R), \qquad \varepsilon_{\mathrm{sign}} = \tfrac{1}{6}(e_e - e_T + e_R), \qquad \varepsilon_U = \tfrac{1}{3}(2e_e - e_R) \]
+    act by $1$ on the representation named and by $0$ on the other two: by the rows of $M$, $\varepsilon_{\mathrm{triv}}$ acts by $\tfrac{1}{6}(1 + 3 + 2) = 1$, $\tfrac{1}{6}(1 - 3 + 2) = 0$, $\tfrac{1}{6}(1 + 0 - 1) = 0$; $\varepsilon_{\mathrm{sign}}$ by $\tfrac{1}{6}(1 - 3 + 2) = 0$, $\tfrac{1}{6}(1 + 3 + 2) = 1$, $\tfrac{1}{6}(1 - 0 - 1) = 0$; $\varepsilon_U$ by $\tfrac{1}{3}(2 - 2) = 0$, $\tfrac{1}{3}(2 - 2) = 0$, $\tfrac{1}{3}(2 + 1) = 1$. Their sum is $e_e$, which acts as the identity on every representation.
+\end{enumerate}
+\textit{$S_3$ thread:} previous Example~\ref{ex:vj-s3}; next Example~\ref{ex:column-orthogonality-s3}.
+\srcline{not from class}
+\end{exbox}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, >=Stealth]
+\node[anchor=south] at (1.8,2.25) {in $\mathbb{C}S_3$: coefficients of $e_x$};
+\fill[blue!70!black!12] (0,1.2) rectangle (0.6,1.8);
+\fill[orange!85!black!14] (0.6,1.2) rectangle (2.4,1.8);
+\fill[green!45!black!12] (2.4,1.2) rectangle (3.6,1.8);
+\foreach \i in {0,...,6} \draw[black!45, very thin] (0.6*\i,1.2) -- (0.6*\i,1.8);
+\draw[thick] (0,1.2) rectangle (3.6,1.8);
+\node[blue!70!black] at (0.3,1.5) {$a_1$};
+\foreach \x in {0.9,1.5,2.1} \node[orange!85!black] at (\x,1.5) {$a_2$};
+\foreach \x in {2.7,3.3} \node[green!45!black] at (\x,1.5) {$a_3$};
+\node[anchor=north, blue!70!black] at (0.3,1.2) {$e$};
+\node[anchor=north, orange!85!black] at (1.5,1.2) {transpositions};
+\node[anchor=north, green!45!black] at (3.0,1.2) {$3$-cycles};
+\node[align=center] at (1.8,0.2) {constant on each class:\\one coefficient for each\\conjugacy class, $c = 3$};
+\draw[->, thick] (4.0,1.5) -- node[above] {$\mathrm{PW}$} node[below] {$\cong$} (5.5,1.5);
+\node[anchor=south] at (7.5,2.85) {in $\bigoplus_i \operatorname{Hom}(S_i, S_i)$: scalar on each $S_i$};
+\fill[red!65!black!12] (6.0,1.95) rectangle (6.75,2.7); \fill[red!65!black!12] (6.75,1.2) rectangle (7.5,1.95); \fill[red!65!black!12] (7.5,-0.3) rectangle (9.0,1.2);
+\draw[black!45, very thin] (6.0,-0.3) rectangle (9.0,2.7);
+\draw[red!65!black, thick] (6.0,1.95) rectangle (6.75,2.7); \draw[red!65!black, thick] (6.75,1.2) rectangle (7.5,1.95); \draw[red!65!black, thick] (7.5,-0.3) rectangle (9.0,1.2);
+\draw[black!45, very thin] (8.25,-0.3) -- (8.25,1.2); \draw[black!45, very thin] (7.5,0.45) -- (9.0,0.45);
+\node at (6.375,2.325) {$\lambda_1$}; \node at (7.125,1.575) {$\lambda_2$};
+\node at (7.875,0.825) {$\lambda_3$}; \node at (8.625,0.075) {$\lambda_3$}; \node[black!50] at (8.625,0.825) {$0$}; \node[black!50] at (7.875,0.075) {$0$};
+\node[anchor=west] at (9.1,2.325) {trivial}; \node[anchor=west] at (9.1,1.575) {sign}; \node[anchor=west] at (9.1,0.45) {$U$};
+\node[align=center] at (7.5,-1.0) {one scalar for each simple\\representation, $r = 3$};
+\node at (4.9,-2.2) {$\begin{pmatrix} \lambda_1 \\ \lambda_2 \\ \lambda_3 \end{pmatrix} = \begin{pmatrix} 1 & 3 & 2 \\ 1 & -3 & 2 \\ 1 & 0 & -1 \end{pmatrix} \begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix}$, \quad entries $\dfrac{|C|\,\chi_{S_i}(C)}{\dim S_i}$: the character table, rescaled};
+\end{tikzpicture}
+\end{center}
+
+\textit{(Not from lecture; figure added.)} The two descriptions of $(\mathbb{C}S_3)^\Delta$. On the left, an element of $\mathbb{C}S_3$ with coefficients constant on the conjugacy classes; on the right, its image under the Peter--Weyl map, a scalar on each simple representation. The matrix that takes the three coefficients to the three scalars is the character table with the column of a class multiplied by its size and the row of a representation divided by its dimension.
+%% <<< END ADDED
 
 \subsection{Column Orthogonality}\label{sub:pw-column-orthogonality}
 
@@ -15465,7 +15629,7 @@ All values are real, so the complex conjugate in Theorem~\ref{thm:column-orthogo
     \item \emph{A column with itself.} $c_e \cdot c_e = 1 + 1 + 4 = 6 = |C_{S_3}(e)|$; $c_{(1\,2)} \cdot c_{(1\,2)} = 1 + 1 + 0 = 2 = |C_{S_3}((1\,2))|$, the centralizer being $\{e, (1\,2)\}$; $c_{(1\,2\,3)} \cdot c_{(1\,2\,3)} = 1 + 1 + 1 = 3 = |C_{S_3}((1\,2\,3))|$, the centralizer being $\{e, (1\,2\,3), (1\,3\,2)\}$.
 \end{enumerate}
 The class sizes $1$, $3$, $2$ are $6/6$, $6/2$, $6/3$, as Proposition~\ref{prop:column-orthogonality-conjugate}(1) says. The plain dot product of columns works here; for the rows, the orthogonality relation (Proposition~\ref{prop:rows-orthogonal}) needs the class sizes as weights.
-\textit{$S_3$ thread:} previous Example~\ref{ex:vj-s3}.
+\textit{$S_3$ thread:} previous Example~\ref{ex:two-bases-s3}.
 \srcline{not from class}
 \end{exbox}
 
@@ -15529,7 +15693,7 @@ The class sizes $1$, $3$, $2$ are $6/6$, $6/2$, $6/3$, as Proposition~\ref{prop:
     \item \textbf{To find or check the simple representations of $G$ ($G$ finite, $\mathbb{Q} \subseteq k$).} There are at most as many as conjugacy classes (Corollary~\ref{cor:simples-at-most-classes}). The rows of the character table are orthogonal for the pairing $\langle \alpha, \beta \rangle = \frac{1}{|G|}\sum_i |\operatorname{Conj}(g_i)|\,\alpha(g_i^{-1})\beta(g_i)$, and $\langle \chi_S, \chi_S \rangle = \dim\operatorname{Hom}_G(S, S)$, which is $1$ over $\mathbb{C}$ (Proposition~\ref{prop:rows-orthogonal}). The multiplicity of a simple representation $S$ in $V$ is $\langle \chi_V, \chi_S \rangle / \langle \chi_S, \chi_S \rangle$ (Proposition~\ref{prop:dim-hom-sums-of-simples} and Corollary~\ref{cor:dim-hom-pairing}; for $S_3$, Example~\ref{ex:s3-all-simple}).
     \item \textbf{To describe a representation of $\mathbb{Z}/N\mathbb{Z}$.} It is one matrix $g$ with $g^N = \mathrm{Id}$, with $j$ acting by $g^j$; the subrepresentations are the subspaces $U$ with $gU \subseteq U$, and the homomorphisms are the matrices $\alpha$ with $\alpha g = h\alpha$ (Proposition~\ref{prop:cyclic-representation-matrix}, Lemma~\ref{lem:cyclic-subrepresentations-homomorphisms}). Over $\mathbb{C}$, diagonalize $g$: the eigenvalues are $N$-th roots of unity, and the multiplicity $a_k$ of the simple representation on which $j$ acts by $e^{2\pi ijk/N}$ is the number of times $e^{2\pi ik/N}$ occurs on the diagonal, also $a_k = \frac{1}{N}\sum_j \chi_V(j)e^{-2\pi ijk/N}$ (Corollary~\ref{cor:finite-order-diagonalizable}, Proposition~\ref{prop:cyclic-multiplicities}).
     \item \textbf{To show a representation is simple.} Rule out subrepresentations other than $\{0\}$ and $V$; in dimension $2$ these are invariant lines, i.e.\ common eigenvectors of all $\rho(g)$ (a rotation by $120^\circ$ has no real eigenvector; Example~\ref{ex:s3-r3-simples}). Under Maschke's hypotheses, simple is the same as irreducible (not a direct sum of two nonzero subrepresentations; Proposition~\ref{prop:simple-iff-irreducible}), and every representation is a direct sum of simple ones (Corollary~\ref{cor:direct-sum-of-simples}). With characters ($G$ finite, $\mathbb{Q} \subseteq k$): compute $\dim\operatorname{Hom}_G(V, V) = \frac{1}{|G|}\sum_g \chi_V(g^{-1})\chi_V(g)$; if it is $1$, then $V$ is simple (Lemma~\ref{lem:simplicity-test}), and over $\mathbb{C}$ the converse holds (Corollary~\ref{cor:simple-iff-hom-one-complex}).
-    \item \textbf{To build a character table ($G$ finite, $\mathbb{Q} \subseteq k$).} List the conjugacy classes and their sizes, $|\operatorname{Conj}(g)| = |G|/|C_G(g)|$. Start with the trivial representation, the one-dimensional representations and the permutation representations; subtract the characters of known summands; multiply characters ($\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\chi_W(g)$, in particular twist by the sign). A row with $\langle \chi, \chi \rangle = 1$ is simple (Lemma~\ref{lem:simplicity-test}). The multiplicity of a simple $S$ in $V$ is $\langle \chi_V, \chi_S \rangle / \langle \chi_S, \chi_S \rangle$, and $\langle \chi_V, \chi_V \rangle = \sum_i a_i^2\langle \chi_{S_i}, \chi_{S_i} \rangle$ (Proposition~\ref{prop:multiplicities-from-character}); what is left after subtracting the known summands is the character of a representation. When there are as many pairwise non-isomorphic simple rows as conjugacy classes, the table is complete (Corollary~\ref{cor:simples-at-most-classes}; for $S_4$, Theorem~\ref{thm:character-table-s4}).
+    \item \textbf{To build a character table ($G$ finite, $\mathbb{Q} \subseteq k$).} List the conjugacy classes and their sizes, $|\operatorname{Conj}(g)| = |G|/|C_G(g)|$. Start with the trivial representation, the one-dimensional representations and the permutation representations; subtract the characters of known summands; multiply characters ($\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\chi_W(g)$, in particular twist by the sign). A row with $\langle \chi, \chi \rangle = 1$ is simple (Lemma~\ref{lem:simplicity-test}). The multiplicity of a simple $S$ in $V$ is $\langle \chi_V, \chi_S \rangle / \langle \chi_S, \chi_S \rangle$, and $\langle \chi_V, \chi_V \rangle = \sum_i a_i^2\langle \chi_{S_i}, \chi_{S_i} \rangle$ (Proposition~\ref{prop:multiplicities-from-character}); what is left after subtracting the known summands is the character of a representation. When there are as many pairwise non-isomorphic simple rows as conjugacy classes, the table is complete (Corollary~\ref{cor:simples-at-most-classes}; for $S_4$, Theorem~\ref{thm:character-table-s4}). Over $\mathbb{C}$ this always happens: the table is square (Proposition~\ref{prop:diagonal-invariants}(4), Theorem~\ref{thm:simples-equal-classes}).
     \item \textbf{To check that a list of simple complex representations is complete ($G$ finite).} The squares of their dimensions must add up to $|G|$ (Corollary~\ref{cor:sum-of-squares}); for $S_4$, $1 + 1 + 9 + 9 + 4 = 24$. Every simple representation occurs in the regular representation $\mathbb{C}G$, whose character is $|G|$ at $e$ and $0$ elsewhere (Propositions~\ref{prop:character-regular} and~\ref{prop:regular-decomposition}).
     \item \textbf{To find the one-dimensional representations of $G$.} They are the homomorphisms $\rho: G \to k^\times$. Such a $\rho$ is constant on conjugacy classes and equal to $1$ on commutators (Propositions~\ref{prop:characters-constant-conjugacy-classes} and~\ref{prop:characters-kill-commutators}), and $\rho(g)^n = 1$ when $g^n = e$; this bounds the candidates. To show that a candidate exists, write it as a homomorphism out of an abelian quotient of $G$ (for $A_4$: three of them, through $A_4/V_4 \cong \mathbb{Z}/3\mathbb{Z}$, Proposition~\ref{prop:a4-one-dimensional}).
     \item \textbf{To show that $x = \sum_g a_ge_g \in \mathbb{C}G$ is zero.} Let $x$ act on $\mathbb{C}G$ itself and apply the result to $e_e$: $\phi_{\mathbb{C}G}(x)(e_e) = x$ (Lemma~\ref{lem:regular-recovers-x}). So $x = 0$ as soon as $x$ acts by $0$ on every simple representation, because then it acts by $0$ on every representation (WS 19.6, Proposition~\ref{prop:peter-weyl-injective}).
@@ -15651,6 +15815,7 @@ Mon Nov 23 \newline lecture & Conjugacy classes of $S_4$; the character table of
 Mon Nov 30 \newline lecture; Worksheet 19 & Summary of the theory and the two facts still missing; the regular representation and its character; every simple representation occurs, with multiplicity its dimension; $|G| = \sum_i (\dim S_i)^2$; $S_3$ on a hexagon; the Peter--Weyl map (statement) & \ref{sec:regular-decomposition} (19.1--19.4), \ref{sec:peter-weyl} \\
 Wed Dec 2 \newline lecture; Worksheet 19 & $\mathbb{C}G$ as a representation of $G \times G$; $\phi_V$ and $\mathrm{PW}$ commute with $G \times G$; $\mathrm{PW}$ is injective; the Peter--Weyl theorem; $\mathbb{Z}/4\mathbb{Z}$ worked out in two bases; $\phi_V$ has a kernel for $S_3$ on $\{1, 2, 3\}$ & \ref{sec:peter-weyl} (19.5--19.6) \\
 Fri Dec 4 \newline lecture & Matrix entries of $\phi_{\mathbb{C}G}(x)$ (the class's solution of WS 19.6(2)); the group matrix of $S_3$; Frobenius's group determinant and its factorization $\prod_i \Phi_{S_i}^{\dim S_i}$; the character inside each factor; outlook (WS 20: square character table, column orthogonality) & \ref{sec:group-determinant} \\
+Mon Dec 7 \newline lecture; Worksheet 20 & The diagonal subgroup $\Delta \subseteq G \times G$; invariants of a direct sum; $\dim(\mathbb{C}G)^\Delta$ computed in two ways, by class sums and through the Peter--Weyl isomorphism; the character table is square; the two bases of $(\mathbb{C}G)^\Delta$ & \ref{sec:pw-consequences} (20.1) \\
 Thu Dec 10 \newline Problem Set 11 (submitted Dec 1) & The quaternion group $Q_8$: the character of its two-dimensional representation, simplicity, no real form; $A_4$: conjugacy classes, the three one-dimensional representations, a three-dimensional simple representation; two elements with equal character values in all representations are conjugate, through the representations $V_j \subseteq \mathbb{C}^G$ & \ref{sec:q8-a4} (11.1, 11.2), \ref{sec:characters-separate-classes} (11.3) \\
 Tue Oct 13 \newline Problem Set 6 (submitted) & Normality is not transitive; simple abelian groups; groups of order $p^2$; the order of $GL_n(\mathbb{F}_p)$ & \ref{sec:normal-sources} (6.1), \ref{sec:simple} (6.2), \ref{sec:p-groups} (6.3, 6.4) \\
 \end{longtable}}
@@ -16250,6 +16415,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em character\dotfill \pageref{def:character}, \pageref{def:character-representation}\par
 \noindent\hangindent=1em character table\dotfill \pageref{def:character-table}\par
 \noindent\hangindent=1em class function\dotfill \pageref{def:class-function}\par
+\noindent\hangindent=1em class sum\dotfill \pageref{def:class-sum}\par
 \noindent\hangindent=1em commutative\dotfill \pageref{def:abelian-group}, \pageref{def:commuting-elements}\par
 \noindent\hangindent=1em commutative ring\dotfill \pageref{def:commutative-ring-provisional}\par
 \noindent\hangindent=1em commutator\dotfill \pageref{def:commutator}\par
@@ -16320,6 +16486,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em internal direct sum\dotfill \pageref{def:internal-direct-sum-subspaces}\par
 \noindent\hangindent=1em internal semidirect product\dotfill \pageref{def:internal-semidirect-product}\par
 \noindent\hangindent=1em invariant vectors\dotfill \pageref{def:invariant-vectors}\par
+\noindent\hangindent=1em Invariant Vectors of a Subgroup\dotfill \pageref{def:subgroup-invariants}\par
 \noindent\hangindent=1em inverse of $a$ modulo $n$\dotfill \pageref{def:invertibility-modulo-n}\par
 \noindent\hangindent=1em inversion\dotfill \pageref{def:inversions-permutation}\par
 \noindent\hangindent=1em invertible modulo $n$\dotfill \pageref{def:invertibility-modulo-n}\par
@@ -16603,6 +16770,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em Homomorphisms into a Simple Group\dotfill \pageref{prop:homomorphisms-into-simple-group}\par
 \noindent\hangindent=1em Homomorphisms into the Regular Representation\dotfill \pageref{cor:hom-into-regular}\par
 \noindent\hangindent=1em Homomorphisms of Representations Form a Subspace\dotfill \pageref{lem:homomorphisms-subspace}\par
+\noindent\hangindent=1em Homomorphisms of Representations Preserve Invariant Vectors\dotfill \pageref{lem:homomorphisms-preserve-invariants}\par
 \noindent\hangindent=1em Homomorphisms out of a Simple Group\dotfill \pageref{prop:homomorphisms-out-simple-group}\par
 \noindent\hangindent=1em Homomorphisms Preserve Identity and Inverses\dotfill \pageref{prop:homomorphisms-preserve-identity-inverses}\par
 \noindent\hangindent=1em Homomorphisms That Leave $A_N$\dotfill \pageref{lem:leave-an}\par
@@ -16626,6 +16794,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em Internal Direct Sums Are External Direct Sums\dotfill \pageref{lem:internal-external-direct-sum}\par
 \noindent\hangindent=1em Intersections in the Grid\dotfill \pageref{lem:jh-grid-intersections}\par
 \noindent\hangindent=1em Intersections of Subgroups\dotfill \pageref{prop:intersections-subgroups}\par
+\noindent\hangindent=1em Invariants of a Direct Sum\dotfill \pageref{lem:invariants-direct-sum}\par
 \noindent\hangindent=1em Invariants of the Diagonal Subgroup\dotfill \pageref{prop:diagonal-invariants}\par
 \noindent\hangindent=1em Invariants Split Off\dotfill \pageref{cor:invariants-split-off}\par
 \noindent\hangindent=1em Inverse of a Product\dotfill \pageref{prop:inverse-product}\par
@@ -16811,6 +16980,7 @@ Terms defined in the definition boxes, and named theorems, propositions, lemmas 
 \noindent\hangindent=1em The Permutation Representation Is a Representation\dotfill \pageref{prop:permutation-representation-is-representation}\par
 \noindent\hangindent=1em The Permutation Representation $k^4$ and the Representation $V_2$\dotfill \pageref{prop:s4-permutation-splits}\par
 \noindent\hangindent=1em The Peter--Weyl Map Is Injective\dotfill \pageref{prop:peter-weyl-injective}\par
+\noindent\hangindent=1em The Peter--Weyl Map on Class Sums\dotfill \pageref{prop:pw-class-sums}\par
 \noindent\hangindent=1em The Peter--Weyl Theorem for Finite Groups\dotfill \pageref{thm:peter-weyl}\par
 \noindent\hangindent=1em The Peter--Weyl Theorem Restricted to $G \times \{e\}$\dotfill \pageref{cor:peter-weyl-left}\par
 \noindent\hangindent=1em The Product and Its Universal Property\dotfill \pageref{prop:product-universal-property}\par

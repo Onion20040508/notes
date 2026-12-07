@@ -37,7 +37,7 @@ The central chapter of the first half of the course. A group [[§25 Actions#^def
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§24 Equivalence Relations and Partitions#^prop-24-1|Proposition §24.1: Equivalence Classes Partition a Set]]: 159 later results
-- [[Cosets Partition a Group|Proposition §28.3: Cosets Are the Equivalence Classes]]: 157 later results
-- [[§25 Actions#^prop-25-2|Proposition §25.2: Each Group Element Acts Bijectively]]: 122 later results
-- [[Actions Are Homomorphisms to S_X|Theorem §25.3: Actions Are Homomorphisms to S_X]]: 121 later results
+- [[§24 Equivalence Relations and Partitions#^prop-24-1|Proposition §24.1: Equivalence Classes Partition a Set]]: 160 later results
+- [[Cosets Partition a Group|Proposition §28.3: Cosets Are the Equivalence Classes]]: 158 later results
+- [[§25 Actions#^prop-25-2|Proposition §25.2: Each Group Element Acts Bijectively]]: 123 later results
+- [[Actions Are Homomorphisms to S_X|Theorem §25.3: Actions Are Homomorphisms to S_X]]: 122 later results

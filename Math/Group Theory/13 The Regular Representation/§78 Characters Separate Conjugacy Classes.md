@@ -347,7 +347,7 @@ Only the $m$ representations $V_0, \ldots, V_{m-1}$ are used in the proof, not a
 
 *Uses:* [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]
 
-The next lemma replaces the tensor product, which these notes have only in outline.
+The proof of the next theorem multiplies characters. That a product of two characters is a character is Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]], which replaces the tensor product, which these notes have only in outline.
 
 > [!theorem] Theorem §78.8: The Number of Simple Representations Equals the Number of Conjugacy Classes
 > Let $G$ be a finite group with $c$ conjugacy classes, and let $S_1, \ldots, S_r$ be its finite-dimensional simple complex representations, each isomorphism class listed once. Then
@@ -355,14 +355,14 @@ The next lemma replaces the tensor product, which these notes have only in outli
 > 1. the characters $\chi_{S_1}, \ldots, \chi_{S_r}$ form a basis of the space $\operatorname{Cl}(G)$ of complex class functions (Definition [[§71 The Character Table#^def-71-1|§71.1]]);
 > 2. $r = c$.
 >
-> *Source: lecture 11/30 (stated as still missing); not from class*
+> *Source: lecture 11/30 (stated as still missing); part (2) proved in class 12/7 (WS 20.1(4)); this proof not from class*
 
 ^thm-78-8
 
 > [!proof]+ Proof
 > *Idea:* the span of all characters is closed under products and separates the conjugacy classes, so it contains the function that is $1$ on one class and $0$ on the others.
 >
-> *(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The lecture's own route is through the Peter–Weyl theorem.)* Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
+> *(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The proof of (2) given in class, through the Peter–Weyl theorem, is Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4).)* Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
 >
 > *Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.* Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-7|§71.7]]).
 >
@@ -382,7 +382,7 @@ The next lemma replaces the tensor product, which these notes have only in outli
 
 *Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§71 The Character Table#^prop-71-7|§71.7]], [[§73 The Character Table of S₄#^lem-73-5|§73.5]], [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], [[§71 The Character Table#^prop-71-1|§71.1]]
 
-So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor-71-8|§71.8]] is always an equality, and the character table is a square table.
+So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor-71-8|§71.8]] is always an equality, and the character table is a square table. The class proved $r = c$ in a second way, by computing the dimension of the invariants of the diagonal subgroup of $G \times G$ in $\mathbb{C}G$ on both sides of the Peter–Weyl isomorphism (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)); that proof needs the Peter–Weyl theorem and not Problem 11.3.
 
 > [!example] Example §78.2: Over $\mathbb{R}$ the Character Table Need Not Be Square
 > $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes, but up to isomorphism only three simple real representations: the trivial one, the sign-like one $j \mapsto (-1)^j$, and the rotation representation on $\mathbb{R}^2$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). So Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]] fails over $\mathbb{R}$. Its proof uses $\mathbb{C}$ through Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], where the $m$-th roots of unity are needed.

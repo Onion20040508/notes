@@ -26,6 +26,7 @@ tags: [linear-algebra, hub]
 - [[§36 Submersions#^prop-36-1|Proposition §36.1: Dimension Constraints]]
 
 ## Used in (Group Theory)
+- [[§69 Dual Representations#^prop-69-7|Proposition §69.7: Real Representations of a Finite Group Are Self-Dual]]
 - [[§76 The Peter–Weyl Theorem#^thm-76-8|Theorem §76.8: The Peter–Weyl Theorem for Finite Groups]]
 
 ## Connections
