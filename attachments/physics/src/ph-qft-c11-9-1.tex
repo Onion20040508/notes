@@ -1,0 +1,25 @@
+% figure (2026-12-07): level lines of the quadratic form of the Maxwell kernel at fixed k (k^2 != 0), in the plane of the component along k (pure gauge) and one component orthogonal to k; (a) Maxwell, (b) gauge fixed, xi = 2 (PHY 513 Lecture 25; ADDED); source qft-C/tools/l25/figs/
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{ax/.style={black!60, line width=0.5pt, ->}, lev/.style={figB, line width=0.8pt}, lab/.style={font=\footnotesize}}
+  % (a) Maxwell
+  \begin{scope}
+    \fill[figR!10] (-2.6,-0.22) rectangle (2.6,0.22);
+    \foreach \c in {0.75,1.25,1.75} { \draw[lev] (-2.6,\c)--(2.6,\c); \draw[lev] (-2.6,-\c)--(2.6,-\c); }
+    \draw[ax] (-2.8,0)--(2.9,0); \draw[ax] (0,-2.1)--(0,2.2);
+    \node[lab, anchor=north] at (1.6,-2.2) {component along $k$ (pure gauge)};
+    \node[lab, anchor=south, rotate=90] at (-2.85,0) {component orthogonal to $k$};
+    \node[lab, figR, anchor=north west, inner sep=1pt] at (0.12,-0.27) {exponent $0$ on the whole line};
+    \draw[figR, <->, line width=0.7pt] (-2.4,-2.05)--(2.4,-2.05); \node[lab, figR, fill=white, inner sep=1pt] at (-1.2,-2.05) {length $L$};
+    \node[align=center] at (0,-3.05) {(a) Maxwell kernel $-k^2P_T$:\\ level lines parallel to $k$, no damping along $k$};
+  \end{scope}
+  % (b) gauge fixed, xi = 2
+  \begin{scope}[xshift=7.2cm]
+    \foreach \c in {0.55,1.1,1.65} { \draw[lev] (0,0) ellipse ({1.41421*\c} and {\c}); }
+    \draw[ax] (-2.8,0)--(2.9,0); \draw[ax] (0,-2.1)--(0,2.2);
+    \node[lab, anchor=north] at (1.6,-2.15) {component along $k$};
+    \node[lab, anchor=south, rotate=90] at (-2.85,0) {component orthogonal to $k$};
+    \node[lab, anchor=west, fill=white, inner sep=1pt] at (0.25,1.9) {eigenvalue $-k^2$};
+    \node[lab, anchor=north west, inner sep=1pt] at (2.42,-0.2) {$-k^2/\xi$};
+    \node[align=center] at (0,-3.05) {(b) gauge fixed, $-k^2\bigl(P_T + \tfrac1\xi P_L\bigr)$, $\xi = 2$:\\ closed level lines, damped in every direction};
+  \end{scope}
+\end{tikzpicture}
