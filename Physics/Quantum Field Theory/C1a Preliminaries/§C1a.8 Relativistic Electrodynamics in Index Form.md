@@ -71,6 +71,8 @@ The components, their raising and lowering, gauge invariance and the matrix are 
 >
 > *Assumptions:* classical; $J^\mu$ external and conserved, $\partial_\mu J^\mu = 0$ (electric charge is conserved in every observed process, [[§C1a.1 Why Quantum Field Theory#^law-c1a-1-1|Law §C1a.1.1]]; needed for the consistency of the field equation, and for the coupling to change by a total derivative under $A^\mu \to A^\mu + \partial^\mu\lambda$); flat spacetime; Heaviside–Lorentz natural units ([[§C1a.8 Relativistic Electrodynamics in Index Form#^def-c1a-8-1|Def. §C1a.8.1]]). For $J = 0$ it is [[§C4.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^mod-c4-6-2|Model §C4.6.2]].
 >
+> *Problem-set form (Problem Set 13):* [[§C8a.21 The Photon Green's Function꞉ the Field Equation, Gauge Invariance and the Null Vector#^mod-c8a-21-2|Model §C8a.21.2]] (the source term written $+J_\mu A^\mu$, so that the two currents differ by a sign); the change of the coupling by a total derivative for a conserved current, derived: [[§C8a.21 The Photon Green's Function꞉ the Field Equation, Gauge Invariance and the Null Vector#^thm-c8a-21-5|Theorem §C8a.21.5]].
+>
 > *Source: the user's PHY 513 notes, Ch. 1 §1.7 ("Gauge invariance", "Inhomogeneous equations"), Ch. 3 §3.3 (Derivation "The Euler–Lagrange equation for other kinds of field", vector field) · PHY 513 Lecture 1, Part C · Yu §1.5, eqs. (1.123), (1.151)*
 
 ^mod-c1a-8-1

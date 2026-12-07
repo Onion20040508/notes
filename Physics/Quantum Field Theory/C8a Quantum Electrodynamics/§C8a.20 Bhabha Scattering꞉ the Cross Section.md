@@ -8,7 +8,7 @@ conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
 publish: false
 ---
-← [[§C8a.19 Bhabha Scattering꞉ the Spin Average|§C8a.19]] · ↑ [[· C8a Quantum Electrodynamics]] · [[§C8a.21★ Derivative Couplings and Scalar QED|§C8a.21★]] →
+← [[§C8a.19 Bhabha Scattering꞉ the Spin Average|§C8a.19]] · ↑ [[· C8a Quantum Electrodynamics]] · [[§C8a.21 The Photon Green's Function꞉ the Field Equation, Gauge Invariance and the Null Vector|§C8a.21]] →
 
 *Sources: PHY 513, Problem Set 12 ("QED Processes and Effective Field Theory", due 6 Dec 2026), Problem 2(c) (statement, and the user's solution, 2026-12-02) · Peskin & Schroeder, An Introduction to Quantum Field Theory, Problem 5.2, p. 170 (the statement of the problem), and §5.4, p. 157 (page images checked) · Yu Zhao-Huan, 量子场论讲义, §8.5, eqs. (8.313)–(8.318), and Exercise 8.3, eq. (8.471) (page images of the current build checked) · the homes cited in each box.*
 

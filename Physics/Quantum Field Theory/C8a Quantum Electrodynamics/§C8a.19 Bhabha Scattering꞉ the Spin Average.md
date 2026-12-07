@@ -194,6 +194,8 @@ How is an amplitude with two diagrams squared and averaged over spins? The squar
 > 1. The two traces are $4\bigl[p^\mu p'^\nu + p^\nu p'^\mu - g^{\mu\nu}(p\cdot p' - m^2)\bigr]$ and $4\bigl[k'_\mu k_\nu + k'_\nu k_\mu - g_{\mu\nu}(k\cdot k' - m^2)\bigr]$.
 > 2. In the contraction the terms $(p\cdot p')(k\cdot k')$ cancel, $-2 - 2 + 4 = 0$.
 >
+> *Equivalently,* $\frac14$ of this is the spin average of electron–muon scattering with both masses ([[§C8a.23 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-23-2|Theorem §C8a.23.2]]; Problem Set 13, Problem 2(a)) at $m_e = m_\mu = m$.
+>
 > *Model:* [[§C8a.1 The QED Lagrangian and the Covariant Derivative#^mod-c8a-1-1|Model §C8a.1.1]]; *applies:* order $e^2$, on-shell momenta of the one mass $m$, any frame, $t \neq 0$; the $t$-channel diagram alone.
 >
 > *Source: PHY 513, Problem Set 12, Problem 2(b), paragraph "The $t$-channel squared" (the user's solution) · numerical check against the explicit sum over the sixteen spin combinations: `qft-C/tools/hw12/verify.py`*
