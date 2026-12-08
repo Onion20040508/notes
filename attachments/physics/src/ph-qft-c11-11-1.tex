@@ -1,0 +1,27 @@
+% figure (2026-12-07): averaging over the gauge conditions d.A = omega: (left) slices of the flat model, shaded by the Gaussian weight; (right) the normalized Euclidean weight for xi = 1, 0.25, 0.04, narrowing to delta(omega) (PHY 513 Lecture 25; ADDED); source qft-C/tools/l25/figs/
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{ax/.style={black!60, line width=0.5pt, ->}, orb/.style={black!30, line width=0.6pt, densely dashed}, lab/.style={font=\footnotesize}}
+  \begin{scope}
+    \foreach \u in {-2.4,-1.8,...,2.4} { \draw[orb] (\u,-2.0)--(\u,2.0); }
+    \foreach \w in {-1.6,-1.2,...,1.7} {
+      \pgfmathsetmacro{\op}{exp(-(\w*\w)/(2*0.35))}
+      \draw[figB, line width=1.1pt, opacity=\op] (-2.6,\w)--(2.6,\w);
+    }
+    \draw[ax] (-2.8,-2.2)--(2.9,-2.2); \draw[ax] (-2.8,-2.2)--(-2.8,2.3);
+    \node[lab, anchor=north] at (0,-2.25) {physical configurations ($u$)};
+    \node[lab, anchor=south, rotate=90] at (-2.85,0) {along the orbit ($t$)};
+    \node[lab, figB, anchor=west, fill=white, inner sep=1pt] at (2.65,0) {$\partial\cdot A = 0$};
+    \node[lab, figB, anchor=west, fill=white, inner sep=1pt] at (2.65,1.2) {$\partial\cdot A = \omega$};
+    \node[lab, black!55, anchor=south] at (-1.8,2.0) {orbits};
+    \node[align=center] at (0.2,-3.25) {slices $\partial\cdot A = \omega$, each meeting every orbit once,\\ weighted by $e^{-\omega^2/2\xi}$ (drawn darker where larger)};
+  \end{scope}
+  \begin{scope}[xshift=7.6cm, yshift=-2.2cm]
+    \begin{axis}[nfig, width=6.6cm, height=5.0cm, xmin=-3, xmax=3, ymin=0, ymax=2.15, xlabel={$\omega$}, ylabel={weight}, ytick={0,1,2}, xtick={-2,0,2},
+      legend style={font=\scriptsize, draw=none, fill=white, fill opacity=0.9, at={(1.0,1.0)}, anchor=north east}, anchor=origin]
+      \addplot[figB, domain=-3:3, samples=161] {exp(-x^2/2)/sqrt(2*pi)}; \addlegendentry{$\xi = 1$}
+      \addplot[figG, domain=-3:3, samples=161] {exp(-x^2/(2*0.25))/sqrt(2*pi*0.25)}; \addlegendentry{$\xi = 0.25$}
+      \addplot[figR, domain=-3:3, samples=401] {exp(-x^2/(2*0.04))/sqrt(2*pi*0.04)}; \addlegendentry{$\xi = 0.04$}
+    \end{axis}
+    \node[align=center] at (2.6,-1.3) {normalized weight $e^{-\omega^2/2\xi}/\sqrt{2\pi\xi}$:\\ as $\xi \to 0$ it narrows to $\delta(\omega)$, the Lorenz slice};
+  \end{scope}
+\end{tikzpicture}

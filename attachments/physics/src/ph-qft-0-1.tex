@@ -1,4 +1,4 @@
-% ADDED figure (2026-12-07): roadmap of the QFT notes. Bands = the five parts of PHY 513 (after the roadmap of the user's PHY 513 notes, "Roadmap and schedule", state of the Lecture 23-24 update); boxes = chapters of the vault; colour = spin of the field; arrow labels = the bridges. qft-C/tools/roadmap
+% ADDED figure (2026-12-07; Part V updated after Lecture 25 the same day): roadmap of the QFT notes. Bands = the five parts of PHY 513 (after the roadmap of the user's PHY 513 notes, "Roadmap and schedule", state of the Lecture 23-24 update); boxes = chapters of the vault; colour = spin of the field; arrow labels = the bridges. qft-C/tools/roadmap
 \begin{tikzpicture}[>=Stealth, font=\footnotesize, x=1cm, y=1cm,
   ch/.style={draw=black!55, fill=black!5, thick, rounded corners=3pt, align=center, text width=4.4cm, execute at begin node={\hyphenpenalty=10000 \exhyphenpenalty=10000 }, minimum height=1.05cm, inner sep=3pt},
   s0/.style={ch, draw=figB, fill=figB!8},
@@ -39,8 +39,8 @@
   \node[s1, text width=1.78cm, font=\scriptsize] (c8a) at (1.15,\yIV-0.15) {\textbf{C8a}\\ QED: $e^+e^-$,\\ Compton, Bhabha};
   \node[s12, text width=1.78cm, font=\scriptsize] (c8b) at (-1.25,\yIV-0.15) {\textbf{C8b}\\ spin, helicity,\\ chirality};
   % V (right to left)
-  \node[s0, text width=3.7cm] (c11) at (9.85,\yV-0.15) {\textbf{C11}\enspace Path Integral\\ $e^{iS}$, $Z[J]$, Wick, rules};
-  \node[todo, text width=2.5cm] (p) at (5.55,\yV-0.15) {Lectures 25--26\\ photons, fermions};
+  \node[s0, text width=3.7cm] (c11) at (9.85,\yV-0.15) {\textbf{C11}\enspace Path Integral\\ $Z[J]$, Wick, rules; photons};
+  \node[todo, text width=2.5cm] (p) at (5.55,\yV-0.15) {Lecture 26\\ fermions};
   \node[s1, text width=4.2cm] (c4) at (1.2,\yV-0.15) {\textbf{C4}\enspace Quantum Vector Field\\ gauge fixing, photons};
   % mathematics
   \node[ch, text width=7.0cm, minimum height=0.9cm] (ca) at (1.3,\yM-0.08) {\textbf{CA}\enspace Mathematical Methods\\ {\scriptsize distributions, Fourier, contours, Gaussians, pairings}};
@@ -53,7 +53,8 @@
   \draw[arr] (c5b) -- (c9);   \node[lab] at ($(c5b.east)!0.5!(c9.west)+(0,-0.78)$) {P, C, T};
   \draw[arr] (c6a) -- (c6b); \draw[arr] (c6b) -- (c6c); \draw[arr] (c6c) -- (c6d); \draw[arr] (c6d) -- (c8a); \draw[arr] (c8a) -- (c8b);
   \draw[arr] (c11) -- (p);
-  \draw[arr, dashed] (c4) -- (p);
+  \draw[arr, dashed] ($(c11.south)+(-0.6,0)$) -- ++(0,-0.3) -| (c4.south);
+  \node[lab, fill=black!3] at (5.55,\yV-0.98) {photon propagator: canonical route in C4};
   % I -> II
   \draw[arr] ($(c1b.south)+(-1.0,0)$) -- ++(0,-0.72) -| ($(c2a.north)+(0.6,0)$);
   \draw[white, line width=4pt] (2.7,\yI-1.25) -- (2.7,\yI-1.55);

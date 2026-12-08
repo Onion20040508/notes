@@ -305,7 +305,7 @@ How is the null vector of the Maxwell operator removed, and what does the photon
 >
 > *Model:* [[§C8a.6 Electron–Positron Annihilation꞉ the Amplitude and the Virtual Photon#^mod-c8a-6-1|Model §C8a.6.1]] for item 2; *applies:* a photon line attached at both ends to currents with $k_\nu\tilde J^\nu = 0$: on-shell fermion lines with one photon vertex each, at order $e^2$.
 >
-> *Source: PS §9.4, p. 297 (as quoted in [[§C4.11 Vector-Field Propagators#^thm-c4-11-9|Theorem §C4.11.9]]) · the homes linked · the scattering line written here (checked numerically: `qft-C/tools/hw13/verify.py`)*
+> *Source: PS §9.4, p. 297 (as quoted in [[§C4.11 Vector-Field Propagators#^thm-c4-11-9|Theorem §C4.11.9]]) · the homes linked · the scattering line written here (checked numerically: `qft-C/tools/hw13/verify.py`) · PHY 513 Lecture 25, slides 24–25 and 27 (the $\xi$-independence of $e^-e^+ \to \mu^-\mu^+$ and its reason, current conservation: [[§C11.11 Covariant Gauges꞉ the Photon Propagator and the Ward Identity#^ex-c11-11-1|Example §C11.11.1]], [[§C11.11 Covariant Gauges꞉ the Photon Propagator and the Ward Identity#^pr-c11-11-8|Principle §C11.11.8]])*
 
 ^thm-c8a-22-7
 

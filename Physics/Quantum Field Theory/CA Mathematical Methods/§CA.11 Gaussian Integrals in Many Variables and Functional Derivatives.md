@@ -520,6 +520,104 @@ The Gaussian integral in one variable ([[§CA.6 Gaussian Integrals, Stationary P
 
 *Uses:* [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-4|Theorem §CA.11.4]], [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-5|Theorem §CA.11.5]], [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^def-ca-11-4|Def. §CA.11.4]], [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-6|Theorem §CA.11.6]]
 
+## Delta functions of maps, null directions and complementary projectors
+
+> [!theorem] Theorem §CA.11.9: The Delta Function of a Map and Its Jacobian
+> Let $f: \mathbb R^n \to \mathbb R^n$ be smooth with exactly one zero $x_\ast$, which is nondegenerate: $\det Df(x_\ast) \ne 0$, where $Df = (\partial f_i/\partial x_j)$. Assume also that $|f|$ is bounded below outside every neighbourhood of $x_\ast$. Let $\rho \in \mathcal D(\mathbb R^n)$ with $\int\rho = 1$ and $\rho_\varepsilon(y) = \varepsilon^{-n}\rho(y/\varepsilon)$ ([[§CA.2 Generalized Functions#^thm-ca-2-6|Theorem §CA.2.6]]). Then $\delta^n(f(x)) \equiv \lim_{\varepsilon\to0^+}\rho_\varepsilon(f(x))$ exists in $\mathcal D'(\mathbb R^n)$, and
+>
+> $$
+> \delta^n\bigl(f(x)\bigr) = \frac{\delta^n(x - x_\ast)}{|\det Df(x_\ast)|} , \qquad\text{so that}\qquad 1 = \int d^nx\;\delta^n\bigl(f(x)\bigr)\,\Bigl|\det\frac{\partial f_i}{\partial x_j}\Bigr| .
+> $$
+>
+> 1. **One variable.** For $n = 1$ this is [[§CA.2 Generalized Functions#^thm-ca-2-6|Theorem §CA.2.6]], 2 for a function with a single simple zero: $1 = \int dx\,\delta(f(x))\,|f'(x)|$.
+> 2. **Linear maps.** For $f(x) = Cx - \omega$ with $\det C \ne 0$ the Jacobian is the constant $|\det C|$: $1 = |\det C|\int d^nx\,\delta^n(Cx - \omega)$ for every $\omega \in \mathbb R^n$.
+> 3. **A family.** If $g(a, \alpha)$ satisfies the hypotheses as a function of $\alpha \in \mathbb R^n$ for each fixed value of a parameter $a$, then $1 = \int d^n\alpha\;\delta^n\bigl(g(a, \alpha)\bigr)\,\bigl|\det(\partial g_i/\partial\alpha_j)\bigr|$ for every $a$.
+> 4. **The modulus.** With $\det$ in place of $|\det|$ the integral is $\operatorname{sign}\det Df(x_\ast) = \pm1$. Where the determinant is a constant, its sign is one more constant factor.
+>
+> *Source: Peskin & Schroeder §9.4, p. 295, the display after eq. (9.53) ("$1 = (\prod_i\int da_i)\,\delta^{(n)}(\mathbf g(\mathbf a))\det(\partial g_i/\partial a_j)$ for discrete $n$-dimensional vectors") · Yu §11.4.1, eq. (11.419) (page images checked; both write $\det$ without the modulus) · the user's PHY 513 notes, Lecture 25 update, Derivation "The Faddeev–Popov identity" ("for $n$ variables the derivative becomes the Jacobian determinant") · hypotheses and proof written here; checked numerically for $n = 2$, including an orientation-reversing map (`qft-C/tools/l25/verify.py`, W1)*
+
+^thm-ca-11-9
+
+> [!derivation]- Derivation
+> **Step 1** (localize). By the inverse function theorem there are neighbourhoods $U$ of $x_\ast$ and $V$ of $0$ such that $f: U \to V$ is a diffeomorphism. Outside $U$, $|f| \ge c > 0$ by hypothesis; $\rho$ has compact support, say in $|y| \le R$, so $\rho_\varepsilon(f(x)) = 0$ outside $U$ as soon as $\varepsilon R < c$.
+>
+> **Step 2** (change variables). For a test function $\varphi$ and such $\varepsilon$, substitute $y = f(x)$ on $U$, $d^nx = d^ny/|\det Df(f^{-1}(y))|$:
+>
+> $$
+> \int d^nx\;\rho_\varepsilon\bigl(f(x)\bigr)\,\varphi(x) = \int_Vd^ny\;\rho_\varepsilon(y)\,\frac{\varphi\bigl(f^{-1}(y)\bigr)}{\bigl|\det Df\bigl(f^{-1}(y)\bigr)\bigr|} .
+> $$
+>
+> **Step 3** (the limit and the identity). $\rho_\varepsilon \to \delta^n$ and the function multiplying it is continuous at $y = 0$, where $f^{-1}(0) = x_\ast$: the limit is $\varphi(x_\ast)/|\det Df(x_\ast)|$. This is the first formula. Pair with the smooth function $|\det Df(x)|$, which is nonzero near $x_\ast$ (the pairing uses only values near $x_\ast$): the result is $|\det Df(x_\ast)|/|\det Df(x_\ast)| = 1$. Items 2 and 3 are special cases; in item 4 the same pairing with $\det Df$ gives $\det Df(x_\ast)/|\det Df(x_\ast)|$.
+>
+> **What the derivation shows.**
+> - The Jacobian is the price of using $f$, and not $x$, as the argument of the delta function. It is constant exactly when the map is affine.
+
+^der-ca-11-9
+
+*Uses:* [[§CA.2 Generalized Functions#^thm-ca-2-6|Theorem §CA.2.6]], [[§CA.2 Generalized Functions#^def-ca-2-11|Def. §CA.2.11]]
+
+> [!theorem] Theorem §CA.11.10: A Gaussian Integral with a Null Direction
+> Let $M$ be a real symmetric $N \times N$ matrix that is positive semidefinite, with kernel the line spanned by a unit vector $n$. For $J \in \mathbb C^N$ write $J_\parallel = n^TJ$ and $J_\perp = J - J_\parallel n$; let $M^+$ be the inverse of $M$ on the orthogonal complement of $n$, extended by $M^+n = 0$, and $\det{}'M$ the product of the $N - 1$ nonzero eigenvalues. Then, for $L > 0$,
+>
+> $$
+> \int_{|n^Tx| \le L/2}d^Nx\;e^{-\frac12x^TMx + J^Tx} = \Bigl[\int_{-L/2}^{L/2}dt\;e^{J_\parallel t}\Bigr]\;\frac{(2\pi)^{(N-1)/2}}{\sqrt{\det{}'M}}\;e^{\frac12J_\perp^TM^+J_\perp} .
+> $$
+>
+> 1. **No source along $n$** ($J_\parallel = 0$). The bracket is $L$, the length of the null direction inside the region: that integral is not Gaussian. The formula $(2\pi)^{N/2}/\sqrt{\det M}$ of [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-1|Theorem §CA.11.1]] has no meaning, since $\det M = 0$, and the integral over $\mathbb R^N$ diverges. The ratio to the value at $J = 0$ is $e^{\frac12J^TM^+J}$, independent of $L$.
+> 2. **A real component along $n$.** The bracket is $\frac{2}{J_\parallel}\sinh\frac{J_\parallel L}{2}$; its ratio to $L$ grows without bound as $L \to \infty$.
+> 3. **An imaginary component along $n$**, $J_\parallel = i\kappa$. The bracket is $\frac{2}{\kappa}\sin\frac{\kappa L}{2}$, bounded in $L$, and tends to $2\pi\,\delta(\kappa)$ in $\mathcal S'(\mathbb R)$ as $L \to \infty$: the integral over the null direction enforces $J_\parallel = 0$.
+>
+> So the result of [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-4|Theorem §CA.11.4]] survives a null direction, with $M^+$ in place of $M^{-1}$ and a length in place of one factor $\sqrt{2\pi/\lambda}$, exactly when the linear term is orthogonal to that direction.
+>
+> *Source: PHY 513 Lecture 25 (Larsen, 7 Dec 2026), slide 9 ("Convergent Gaussian: $\int d\xi\,e^{-b\xi^2} = \sqrt{\pi/b}$ false for $b = 0$. Undamped Gaussian $\int dA\,e^{0\cdot A^2}$ = 'Volume of field space'") · statement with a linear term and proof written here; checked numerically for $N = 3$ (`qft-C/tools/l25/verify.py`, W1)*
+
+^thm-ca-11-10
+
+> [!derivation]- Derivation
+> **Step 1** (adapted coordinates). Let $R$ be an orthogonal matrix whose last column is $n$ ([[§24 Spectral Theorem#^ladr-7-29|LADR 7.29]] gives one that diagonalizes $M$), and $x = R\binom{y}{t}$ with $y \in \mathbb R^{N-1}$, $t = n^Tx$; $|\det R| = 1$. Since $Mn = 0$ and $M^T = M$, $x^TMx = y^TM'y$ with $M'$ the $(N-1)\times(N-1)$ block of $R^TMR$, positive definite with $\det M' = \det{}'M$, and $J^Tx = J'^Ty + J_\parallel t$ with $J'$ the first $N - 1$ components of $R^TJ$.
+>
+> **Step 2** (the integral factorizes). $\int_{|t| \le L/2}d^{N-1}y\,dt\;e^{-\frac12y^TM'y + J'^Ty}\,e^{J_\parallel t} = \bigl[\int_{-L/2}^{L/2}dt\,e^{J_\parallel t}\bigr]\,(2\pi)^{(N-1)/2}(\det M')^{-1/2}\,e^{\frac12J'^TM'^{-1}J'}$ by [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-4|Theorem §CA.11.4]] in $N - 1$ variables; $J'^TM'^{-1}J' = J_\perp^TM^+J_\perp = J^TM^+J$.
+>
+> **Step 3** (the null direction). $\int_{-L/2}^{L/2}dt = L$; $\int_{-L/2}^{L/2}e^{jt}dt = \frac2j\sinh\frac{jL}{2}$; for $j = i\kappa$ this is $\frac2\kappa\sin\frac{\kappa L}{2} = \int_{-L/2}^{L/2}e^{i\kappa t}dt \to 2\pi\delta(\kappa)$ ([[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-3|Theorem §CA.4.3]]).
+>
+> **What the derivation shows.**
+> - A kernel of dimension $r$ gives $r$ such factors: a volume $L^r$ when the linear term is orthogonal to the kernel.
+
+^der-ca-11-10
+
+*Uses:* [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-4|Theorem §CA.11.4]], [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-3|Theorem §CA.4.3]]
+
+> [!theorem] Theorem §CA.11.11: Inverting a Combination of Complementary Projectors
+> Let $P$ be a linear map on a finite-dimensional vector space $V$ with $P^2 = P$, and $Q = 1 - P$. Then:
+>
+> 1. $Q^2 = Q$ and $PQ = QP = 0$; $V$ is the direct sum of the ranges of $P$ and $Q$, and $\operatorname{tr}P = \dim\operatorname{ran}P$. Such $P$, $Q$ are **complementary projectors**.
+> 2. For numbers $a$, $b$ the map $T = aP + bQ$ multiplies vectors of $\operatorname{ran}P$ by $a$ and vectors of $\operatorname{ran}Q$ by $b$, and $T^m = a^mP + b^mQ$.
+> 3. If $P \ne 0 \ne Q$, then $T$ is invertible if and only if $a \ne 0$ and $b \ne 0$, and
+>
+> $$
+> (aP + bQ)^{-1} = \frac1a\,P + \frac1b\,Q , \qquad \det(aP + bQ) = a^{\operatorname{tr}P}\,b^{\operatorname{tr}Q} .
+> $$
+>
+> 4. If $b = 0$ and $a \ne 0$, the kernel of $T = aP$ is $\operatorname{ran}Q$ and $T$ has no inverse, but it is inverted on $\operatorname{ran}P$: $(a^{-1}P)\,T = P$.
+>
+> *Source: PHY 513 Lecture 25, transcript (a projector squares to itself; the two projectors of the gauge-fixed kernel are inverted coefficient by coefficient) · statement and proof written here; checked with random, not necessarily orthogonal, projectors (`qft-C/tools/l25/verify.py`, W1)*
+
+^thm-ca-11-11
+
+> [!derivation]- Derivation
+> **Step 1** (item 1). $Q^2 = 1 - 2P + P^2 = 1 - P = Q$; $PQ = P - P^2 = 0 = QP$. Every $v = Pv + Qv$; if $v = Pu = Qw$ then $v = Pv = PQw = 0$: the sum is direct. On $\operatorname{ran}P$, $P$ is the identity, on $\operatorname{ran}Q$ it is zero, so its trace is $\dim\operatorname{ran}P$.
+>
+> **Step 2** (item 2). $T(Pv) = aP^2v + bQPv = a\,Pv$ and $T(Qv) = b\,Qv$. $(aP + bQ)^2 = a^2P^2 + ab(PQ + QP) + b^2Q^2 = a^2P + b^2Q$, and by induction for $m$.
+>
+> **Step 3** (items 3 and 4). $(aP + bQ)(a^{-1}P + b^{-1}Q) = P^2 + \frac ab PQ + \frac ba QP + Q^2 = P + Q = 1$. In a basis adapted to $V = \operatorname{ran}P \oplus \operatorname{ran}Q$ the matrix of $T$ is diagonal with $\operatorname{tr}P$ entries $a$ and $\operatorname{tr}Q$ entries $b$: this gives the determinant, and $T$ is not injective if $a = 0$ or $b = 0$. $aPv = 0$ if and only if $Pv = 0$, that is, $v = Qv$. $(a^{-1}P)(aP) = P^2 = P$.
+>
+> **What the derivation shows.**
+> - The projectors need not be orthogonal with respect to any inner product: only $P^2 = P$ is used.
+
+^der-ca-11-11
+
+*Uses:* [[§3 Subspaces#^ladr-1-41|LADR 1.41]] (direct sum)
+
 > [!remark]- Connections
 > - The one-dimensional Gaussian with complex coefficients is the only integral evaluated in this section; the $N$-dimensional Gaussian of [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-2|Theorem §CA.6.2]], 1 is the case $M = 2s\,1$, $J = i\mathbf x$ of [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-4|Theorem §CA.11.4]], up to its factor $(2\pi)^{-n}$ — [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-1|Theorem §CA.6.1]].
 > - The sum over pairings of products of a symmetric array is the algebraic object of §CA.8; here it appears as the value of a Gaussian average, which proves the formula quoted there without proof for real kernels and extends it to complex symmetric ones — [[§CA.8 Pairings, Diagrams and Symmetry Factors#^def-ca-8-1|Def. §CA.8.1]], [[§CA.8 Pairings, Diagrams and Symmetry Factors#^rem-ca-8-1|§CA.8, ★ Remark: The same sum is the moment formula of a Gaussian]], [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-5|Theorem §CA.11.5]].
@@ -527,3 +625,4 @@ The Gaussian integral in one variable ([[§CA.6 Gaussian Integrals, Stationary P
 > - The inverse kernel of a differential operator is a fundamental solution; it is unique only when the homogeneous equation has no solution in the class considered, which a small positive real part of the kernel ensures — [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^def-ca-7-1|Def. §CA.7.1]], [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|Theorem §CA.7.7]].
 > - The functional derivative of an action with respect to a field configuration is the same notion with other names for the function and the functional (a physics pointer, on which nothing here rests) — [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^def-c1b-2-4|Def. §C1b.2.4]], [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^rem-c1b-2-2|§C1b.2, Remark: The functional derivative is a distribution]].
 > - **Used in** (C11 places, Lecture 24): Theorem §CA.11.1 — the Gaussian in $N$ dimensions of slide 9 ([[§C11.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants#^thm-c11-5-6|Theorem §C11.5.6]]); Lemma §CA.11.2, Def. §CA.11.1 and Theorem §CA.11.3 — the damped Gaussians of the free path integral and its kernel $i(\partial^2 + m^2 - i\epsilon)$ ([[§C11.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants#^thm-c11-5-5|Theorem §C11.5.5]], [[§C11.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants#^thm-c11-5-6|Theorem §C11.5.6]], [[§C11.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants#^cau-c11-5-2|§C11.5, Caution: The kernel on slide 9]]); Theorem §CA.11.4 — completing the square with a source ([[§C11.6 The Generating Functional and Wick's Theorem#^thm-c11-6-3|Theorem §C11.6.3]], [[§C11.6 The Generating Functional and Wick's Theorem#^thm-c11-6-5|Theorem §C11.6.5]]); Theorem §CA.11.5 — the Gaussian averages behind Wick's theorem ([[§C11.6 The Generating Functional and Wick's Theorem#^thm-c11-6-8|Theorem §C11.6.8]]); Def. §CA.11.3 and Theorem §CA.11.6 — the derivative with respect to the source ([[§C11.6 The Generating Functional and Wick's Theorem#^thm-c11-6-1|Theorem §C11.6.1]], [[§C11.7 Feynman Rules from the Path Integral#^thm-c11-7-1|Theorem §C11.7.1]]); Theorem §CA.11.7 — the two-point, four-point and $n$-point functions of the free field ([[§C11.6 The Generating Functional and Wick's Theorem#^thm-c11-6-6|Theorem §C11.6.6]], [[§C11.6 The Generating Functional and Wick's Theorem#^thm-c11-6-7|Theorem §C11.6.7]], [[§C11.6 The Generating Functional and Wick's Theorem#^thm-c11-6-8|Theorem §C11.6.8]]) and the expansion in the interaction ([[§C11.7 Feynman Rules from the Path Integral#^thm-c11-7-2|Theorem §C11.7.2]], [[§C11.7 Feynman Rules from the Path Integral#^ex-c11-7-1|Example §C11.7.1]]); Def. §CA.11.4 and Theorem §CA.11.8 — the functional determinant, the inverse of the kernel and the cancellation of constants ([[§C11.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants#^def-c11-5-3|Def. §C11.5.3]], [[§C11.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants#^thm-c11-5-6|Theorem §C11.5.6]], [[§C11.6 The Generating Functional and Wick's Theorem#^thm-c11-6-4|Theorem §C11.6.4]], [[§C11.8 The Path Integral and Statistical Mechanics꞉ the Wick Rotation#^thm-c11-8-4|Theorem §C11.8.4]]).
+> - **Used in** (C11 places, Lecture 25): Theorem §CA.11.9 — the Faddeev–Popov identity in $n$ variables and its functional form ([[§C11.10 The Faddeev–Popov Procedure#^thm-c11-10-1|Theorem §C11.10.1]], [[§C11.10 The Faddeev–Popov Procedure#^thm-c11-10-2|Theorem §C11.10.2]]); Theorem §CA.11.10 — the undamped zero-mode direction of the Maxwell kernel and a source along it ([[§C11.9 The Maxwell Path Integral꞉ the Kernel, the Zero Mode and Gauge Fixing#^thm-c11-9-7|Theorem §C11.9.7]]); Theorem §CA.11.11 — the inverse of the gauge-fixed kernel by projectors ([[§C11.11 Covariant Gauges꞉ the Photon Propagator and the Ward Identity#^thm-c11-11-4|Theorem §C11.11.4]], [[§C11.11 Covariant Gauges꞉ the Photon Propagator and the Ward Identity#^thm-c11-11-5|Theorem §C11.11.5]]) and the Maxwell kernel inverted on the transverse directions only ([[§C11.9 The Maxwell Path Integral꞉ the Kernel, the Zero Mode and Gauge Fixing#^thm-c11-9-7|Theorem §C11.9.7]], item 3).

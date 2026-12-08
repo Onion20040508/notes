@@ -205,7 +205,7 @@ tags: [quantum-field-theory, level-c]
 >
 > In momentum space the overall $(2\pi)^4\delta^4$ is stripped. *Equivalence:* these are the rules of [[§C6d.6 Momentum-Space Feynman Rules#^thm-c6d-6-2|Theorem §C6d.6.2]] with the scalar line replaced by the photon line ($\frac{i}{q^2 - m_\phi^2 + i\varepsilon} \to \frac{-ig_{\mu\nu}}{q^2 + i\varepsilon}$, external $1 \to \epsilon_\mu$, $\epsilon^\ast_\mu$) and the vertex $-ig \to -ie\gamma^\mu$; the fermion items are identical. Conversely, replacing $\gamma^\mu$ by $\mathbb 1$, dropping the index and giving the boson a mass returns the Yukawa rules.
 >
-> *Model:* [[§C8a.1 The QED Lagrangian and the Covariant Derivative#^mod-c8a-1-1|Model §C8a.1.1]]; *applies:* with the prescription of [[§C6b.1 The S-Matrix and the Invariant Amplitude#^pr-c6b-1-3|Principle §C6b.1.3]]: at the lowest order of a process exact; loop corrections on internal lines by these rules; corrections on external legs excluded by amputation, with their $\sqrt Z$ and the physical masses deferred (second semester); Feynman gauge for the photon line; the proof of the photon rules from the quantized field is the course's Lecture 25 (PS p. 123: "though difficult to prove, is easy to guess").
+> *Model:* [[§C8a.1 The QED Lagrangian and the Covariant Derivative#^mod-c8a-1-1|Model §C8a.1.1]]; *applies:* with the prescription of [[§C6b.1 The S-Matrix and the Invariant Amplitude#^pr-c6b-1-3|Principle §C6b.1.3]]: at the lowest order of a process exact; loop corrections on internal lines by these rules; corrections on external legs excluded by amputation, with their $\sqrt Z$ and the physical masses deferred (second semester); Feynman gauge for the photon line; the proof of the photon rules from the quantized field is the course's Lecture 25 (the photon propagator: [[§C11.11 Covariant Gauges꞉ the Photon Propagator and the Ward Identity#^thm-c11-11-6|Theorem §C11.11.6]]) (PS p. 123: "though difficult to prove, is easy to guess").
 >
 > *Source: PHY 513 Lecture 18, slides 14–15, 19 · the user's PHY 513 notes, Lecture 18 update, §18.6, Principle "Feynman rules for $i\mathcal M$ in QED (momentum space)"; §18.8, Principle "QED" (fourth item) · PS §4.8, p. 123 (new vertex, photon propagator, external photon lines) · Yu §8.1, rules 1–9 ($\varepsilon_\mu(\mathbf p, \lambda)$, $\varepsilon^\ast_\mu(\mathbf p, \lambda)$, $\frac{-ig_{\mu\nu}}{p^2 + i\epsilon}$ "Feynman 规范", $-iQ_fe\gamma^\mu$) · PHY 513 Lecture 14, slide 18 (item 3) · derivation written here from [[§C6d.6 Momentum-Space Feynman Rules#^der-c6d-6-2|Derivation §C6d.6.2]]*
 
@@ -232,7 +232,7 @@ tags: [quantum-field-theory, level-c]
 >
 > **What the derivation shows.**
 > - Nothing in the derivation of the rules is new; the photon adds a Lorentz index on each of its ends, contracted with the $\gamma^\mu$ of the vertices.
-> - The photon steps rest on the Feynman-gauge quantization of [[§C4.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra|§C4.8]], whose use in the interacting theory the course justifies later (Lecture 25).
+> - The photon steps rest on the Feynman-gauge quantization of [[§C4.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra|§C4.8]], whose use in the interacting theory the course justifies later (Lecture 25: [[§C11.9 The Maxwell Path Integral꞉ the Kernel, the Zero Mode and Gauge Fixing|§C11.9]]–[[§C11.11 Covariant Gauges꞉ the Photon Propagator and the Ward Identity|§C11.11]]).
 
 ^der-c8a-4-4
 

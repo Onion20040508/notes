@@ -1,0 +1,30 @@
+% figure (2026-12-07): two finite-dimensional models of the Faddeev-Popov procedure: (a) translations, orbits = vertical lines, three gauge conditions each meeting every orbit once; (b) rotations, orbits = circles, slice = positive x1 axis (PHY 513 Lecture 25; ADDED); source qft-C/tools/l25/figs/
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{ax/.style={black!60, line width=0.5pt, ->}, orb/.style={black!35, line width=0.6pt, densely dashed}, sl/.style={line width=1.0pt}, lab/.style={font=\footnotesize}}
+  % (a) translations
+  \begin{scope}
+    \foreach \u in {-2.4,-1.8,...,2.4} { \draw[orb] (\u,-2.0)--(\u,2.0); }
+    \draw[ax] (-2.8,0)--(2.9,0); \draw[ax] (0,-2.2)--(0,2.3);
+    \node[lab, anchor=west] at (2.9,0) {$u$};
+    \node[lab, anchor=south east] at (0,2.3) {$t$};
+    \draw[figB, sl] (-2.6,0.9)--(2.6,0.9);
+    \draw[figG, sl] (-2.6,-1.6)--(2.6,0.5);
+    \draw[figR, sl, domain=-2.6:2.6, samples=60] plot (\x, {0.35*sin(\x r) + 0.12*\x*\x - 1.35});
+    \node[lab, figB, anchor=south west, fill=white, inner sep=1pt] at (0.9,0.95) {$t = \omega$};
+    \node[lab, figG, anchor=north west, fill=white, inner sep=1pt] at (1.2,-0.33) {$c_uu + c_tt = \omega$};
+    \node[lab, figR, anchor=north, fill=white, inner sep=1pt] at (-0.9,-1.75) {$t = h(u)$};
+    \node[lab, black!60, anchor=south] at (-1.8,2.0) {orbits};
+    \node[align=center] at (0,-3.25) {(a) translations $t \to t + \alpha$:\\ orbits are parallel lines; every slice gives\\ the same integral, with Jacobian $|c_t|$ or $1$};
+  \end{scope}
+  % (b) rotations
+  \begin{scope}[xshift=7.8cm]
+    \foreach \r in {0.5,1.0,1.5,2.0} { \draw[orb] (0,0) circle (\r); }
+    \draw[ax] (-2.4,0)--(2.6,0); \draw[ax] (0,-2.3)--(0,2.4);
+    \node[lab, anchor=north west] at (2.6,0) {$x_1$}; \node[lab, anchor=south east] at (0,2.4) {$x_2$};
+    \draw[figR, sl] (0,0)--(2.35,0);
+    \node[lab, figR, anchor=south west, fill=white, inner sep=1pt] at (2.05,0.3) {slice};
+    \draw[->, figB, line width=0.7pt] (1.5,0) arc (0:52:1.5); \node[lab, figB, anchor=south west] at (1.0,1.2) {$\alpha$};
+    \node[lab, black!60, anchor=north west] at (1.45,-1.5) {orbits};
+    \node[align=center] at (0,-3.25) {(b) rotations by $\alpha$: orbits are circles\\ of length $2\pi r$; on the slice $x_2 = 0$, $x_1 > 0$\\ the Jacobian $x_1 = r$ depends on the point};
+  \end{scope}
+\end{tikzpicture}
