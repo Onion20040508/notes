@@ -11,7 +11,7 @@ tags: [quantum-field-theory, level-c]
 
 *Sources (planned for the proofs; each to be checked against the text when the proof is written): P. Woit, Quantum Theory, Groups and Representations, Ch. 30 (§30.1 "The Grassmann algebra of polynomials on anticommuting generators") (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · the user's PHY 513 notes, Ch. 3 §3.3 (derivatives from one side) · Henneaux & Teitelboim, Quantization of Gauge Systems (as cited in [[§C5b.1 Canonical Quantization of the Dirac Field|§C5b.1]]) · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44 (left and right derivatives, Berezin integration, linear change of variables, Gaussian integrals; checked for Theorem §CB.23.9) · Linear Algebra (LADR) §36–§37 · the rest written here.*
 
-*Deferred section: the skeleton is complete; the proofs are to be written together with the path integral for fermions (QFT C11, planned).*
+*Deferred section: the skeleton is complete; the proofs are to be written together with the path integral for fermions (QFT C11, Lecture 26; not yet written).*
 
 What are anticommuting "numbers", how does one differentiate and integrate with respect to them, and why does a fermionic Gaussian integral give a determinant? A Grassmann algebra is the exterior algebra ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-14|Def. §CB.8.14]]) of a space of generators — equivalently, the Clifford algebra of the zero quadratic form ([[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-6|Def. §CB.12.6]]). The classical Dirac field with Grassmann-odd components and its graded bracket ([[§C5b.1 Canonical Quantization of the Dirac Field#^def-c5b-1-4|★ Def. §C5b.1.4]]) already use it; fermionic path integrals will use Berezin integration.
 
@@ -146,7 +146,7 @@ The course's graded bracket and the side of the derivative, in [[§C5b.1 Canonic
 > **What the proof shows.**
 > - Only the top-degree component of $f$ matters; a linear substitution preserves degrees and multiplies the top monomial by $\det A$.
 > - Invertibility of $A$ was not used in the computation; it is needed only for the $\theta'$ to be generators again (so that $d^n\theta'$ is a Berezin integral of the same kind).
-> - Used next: the Gaussian integral (Theorem §CB.23.10) and, later, the fermionic path integral (QFT C11, planned).
+> - Used next: the Gaussian integral (Theorem §CB.23.10) and, later, the fermionic path integral (QFT C11, Lecture 26; not yet written).
 
 ^pf-cb-23-9
 

@@ -306,14 +306,14 @@ Which Green's function is a vacuum expectation value of field operators? The Fey
 >
 > **What the derivation shows.**
 > - The field equation holds inside time-ordered products except at coincident points, where the canonical commutator supplies delta functions.
-> - With interactions the right side gains the interaction's contribution: the Schwinger–Dyson equations (QFT C10–C11, planned).
+> - With interactions the right side gains the interaction's contribution: the Schwinger–Dyson equations (not in [[· C11 Path-Integral Quantization|C11]], which treats the free generating functional and the Feynman rules; QFT C10, planned).
 
 ^der-c2b-7-5
 
 *Uses:* [[§C2b.1 Heisenberg Fields#^thm-c2b-1-2|Theorem §C2b.1.2]], [[§C2b.2 The Wightman Function#^thm-c2b-2-4|Theorem §C2b.2.4]], [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-2|Theorem §C2b.5.2]], [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-11|Theorem §C2b.5.11]], [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-1|Theorem §C2b.7.1]], [[§C2a.1 Canonical Quantization of Fields#^pr-c2a-1-2|Principle §C2a.1.2]], [[§CA.2 Generalized Functions#^thm-ca-2-4|Theorem §CA.2.4]], [[§C2b.2 The Wightman Function#^thm-c2b-2-2|Theorem §C2b.2.2]], [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-12|Theorem §C2b.5.12]]
 
 > [!remark] Remark: The field equation inside time-ordered products
-> Theorem §C2b.7.5 says that the field equation holds inside time-ordered products except at coincident points, where delta functions of strength fixed by the canonical commutator replace it. This is the operator counterpart of Theorem §C2b.6.3, 1, where the same source appeared when $\partial^2 + m^2$ cancelled the denominator. With interactions the right side gains the interaction's contribution to the equation of motion: the Schwinger–Dyson equations, one route into perturbation theory (QFT C10–C11, planned).
+> Theorem §C2b.7.5 says that the field equation holds inside time-ordered products except at coincident points, where delta functions of strength fixed by the canonical commutator replace it. This is the operator counterpart of Theorem §C2b.6.3, 1, where the same source appeared when $\partial^2 + m^2$ cancelled the denominator. With interactions the right side gains the interaction's contribution to the equation of motion: the Schwinger–Dyson equations, one route into perturbation theory (not in [[· C11 Path-Integral Quantization|C11]], which treats the free generating functional and the Feynman rules; QFT C10, planned).
 >
 > *Source: the user's PHY 513 notes, Ch. 6 §6.7*
 
