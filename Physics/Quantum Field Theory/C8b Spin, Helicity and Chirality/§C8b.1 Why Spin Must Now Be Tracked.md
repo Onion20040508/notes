@@ -62,7 +62,7 @@ All three statements of the remark rest on one construction, due to Wigner. A Lo
 6. [[§C8b.6 Helicity Conservation at the QED Vertex|§C8b.6]] Helicity Conservation at the QED Vertex: the projectors select helicities of fast particles, and both fermions at a QED vertex carry the same projection. *Status:* Lecture 20; PS §5.2; Yu §8.3.
 7. [[§C8b.7 Polarized Cross Sections for Muon Pair Production|§C8b.7]] Polarized Cross Sections for Muon Pair Production: $e^+e^- \to \mu^+\mu^-$ helicity by helicity. *Status:* Lecture 20; PS §5.2.
 8. [[§C8b.8★ Polarized Amplitudes with Masses|§C8b.8★]] Polarized Amplitudes with Masses: the sixteen helicity amplitudes with both masses kept. *Status:* ★ beyond the lecture: Yu §8.2.4.
-9. [[§C8b.9 Photon Helicity|§C8b.9]] Photon Helicity: the two helicities of the photon and the helicity of massive vector quanta; last, because the fermion story does not need it. *Status:* draft, written ahead of Lecture 25 in Yu's notation (Yu §4.3–§4.4); its Proca and Noether-spin boxes are ★.
+9. [[§C8b.9 Photon Helicity|§C8b.9]] Photon Helicity: the two helicities of the photon and the helicity of massive vector quanta; last, because the fermion story does not need it. *Status:* written ahead of the lectures from Yu §4.3–§4.4 and completed with C4's canonical route on 2026-12-07 (no longer a draft), its photon part in the course's notation since then; photon helicity was touched in Lectures 18, 20 and 22, not in Lecture 25, and the helicity operators and the photon's Noether spin were not lectured in PHY 513; its Proca and Noether-spin boxes are ★.
 
 > [!abstract]- Mathematical background
 > Proved in CB; nothing in this section relies on it directly. The sections that follow use:

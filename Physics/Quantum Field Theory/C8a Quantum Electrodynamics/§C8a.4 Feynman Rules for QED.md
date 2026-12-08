@@ -26,7 +26,7 @@ tags: [quantum-field-theory, level-c]
 > \hat A_\mu(x) = \int\frac{d^3p}{(2\pi)^3}\frac{1}{\sqrt{2E_{\mathbf p}}}\sum_{r=0}^{3}\Bigl(\underbrace{\hat a^r_{\mathbf p}\,\epsilon^r_\mu(p)\,e^{-ip\cdot x}}_{\hat A^+_\mu}\; + \;\underbrace{\hat a^{r\dagger}_{\mathbf p}\,\epsilon^{r\ast}_\mu(p)\,e^{+ip\cdot x}}_{\hat A^-_\mu}\Bigr) ,
 > $$
 >
-> so that $\hat A^+_\mu|0\rangle = 0$, $\langle0|\hat A^-_\mu = 0$ and $\hat A^-_\mu = (\hat A^+_\mu)^\dagger$. This is [[§C4.10 The Gupta–Bleuler Condition and Physical Photons#^def-c4-10-1|Def. §C4.10.1]] with the index lowered ($\hat A^\pm_\mu = g_{\mu\nu}\hat A^{\nu(\pm)}$); the scalar's split is [[§C2b.1 Heisenberg Fields#^thm-c2b-1-5|Theorem §C2b.1.5]], the Dirac field's [[§C6d.2 Contractions with External Fermions#^def-c6d-2-1|Def. §C6d.2.1]].
+> so that $\hat A^+_\mu|0\rangle = 0$, $\langle0|\hat A^-_\mu = 0$ and $\hat A^-_\mu = (\hat A^+_\mu)^\dagger$. This is [[§C4.10 The Gupta–Bleuler Condition and Physical Photons#^def-c4-10-1|Def. §C4.10.1]] with the index lowered ($\hat A^\pm_\mu = g_{\mu\nu}\hat A^{\pm\nu}$); the scalar's split is [[§C2b.1 Heisenberg Fields#^thm-c2b-1-5|Theorem §C2b.1.5]], the Dirac field's [[§C6d.2 Contractions with External Fermions#^def-c6d-2-1|Def. §C6d.2.1]].
 >
 > *Model:* [[§C4.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^mod-c4-8-4|Model §C4.8.4]]; *applies:* free (interaction-picture) photon field, exact.
 >
@@ -43,7 +43,7 @@ tags: [quantum-field-theory, level-c]
 >
 > with the relativistic normalization of [[§C2a.4 Particles and Relativistic Normalization#^def-c2a-4-1|Def. §C2a.4.1]]. External photons are physical: $r = 1, 2$ or a circular pair ([[§C8a.3 Photon Lines꞉ the Quantized Photon Field, Polarizations and the Propagator#^def-c8a-3-2|Def. §C8a.3.2]]). In a state with several particles the photon operators are further factors $\sqrt{2E}\,\hat a^{r\dagger}$; they commute with one another and with the Dirac operators, so their position in the product of [[§C6d.2 Contractions with External Fermions#^def-c6d-2-2|Def. §C6d.2.2]] does not matter and brings no sign.
 >
-> *Equivalently,* these are the states $|\mathbf p, \sigma\rangle = \sqrt{2E_{\mathbf p}}\,\hat b^\dagger_{\mathbf p,\sigma}|0\rangle$ of [[§C4.9 Energy, Momentum and the Indefinite Fock Space#^pr-c4-9-5|Principle §C4.9.5]] with $\sigma = r$; for $r = 1, 2$ their norm is positive ([[§C4.9 Energy, Momentum and the Indefinite Fock Space#^thm-c4-9-6|Theorem §C4.9.6]], 1). The scalar twin is $|\mathbf p\rangle = \sqrt{2E_{\mathbf p}}\,\hat a^\dagger_{\mathbf p}|0\rangle$.
+> *Equivalently,* these are the states $|\mathbf p, r\rangle = \sqrt{2E_{\mathbf p}}\,\hat a^{r\dagger}_{\mathbf p}|0\rangle$ of [[§C4.9 Energy, Momentum and the Indefinite Fock Space#^pr-c4-9-5|Principle §C4.9.5]]; for $r = 1, 2$ their norm is positive ([[§C4.9 Energy, Momentum and the Indefinite Fock Space#^thm-c4-9-6|Theorem §C4.9.6]], 1). The scalar twin is $|\mathbf p\rangle = \sqrt{2E_{\mathbf p}}\,\hat a^\dagger_{\mathbf p}|0\rangle$.
 >
 > *Model:* [[§C4.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^mod-c4-8-4|Model §C4.8.4]]; *applies:* free states over $|0\rangle$; physical for transverse $\epsilon^r$.
 >
