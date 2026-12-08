@@ -215,8 +215,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Problem 6-2 | [[§66 The Whitney Embedding Theorem#^lem-66-4\|Lem. §66.4]], [[§66 The Whitney Embedding Theorem#^lem-66-5\|Lem. §66.5]], [[§66 The Whitney Embedding Theorem#^thm-66-6\|Thm. §66.6]] |
 | Theorem 6.30 | [[§26 Transversality#^thm-26-1\|Thm. §26.1]], [[§26 Transversality#^def-26-3\|Def. §26.3]], [[§26 Transversality#^prop-26-5\|Prop. §26.5]], [[§39 Transversality and Lagrange Multipliers#^thm-39-1\|Thm. §39.1]], [[§39 Transversality and Lagrange Multipliers#^cor-39-5\|Cor. §39.5]], [[§39 Transversality and Lagrange Multipliers#^thm-39-9\|Thm. §39.9]] |
 | Example 7.3 | [[§11 Topological Groups and Classical Matrix Groups#^prop-11-4\|Prop. §11.4]], [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1\|Prop. §60.1]] |
-| Theorem 7.5 | [[§61 Lie Group Morphisms and Linear Groups#^cor-61-3\|Cor. §61.3]] |
-| Proposition 7.11 | [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4\|Prop. §61.4]] |
+| Theorem 7.5 | [[§61 Lie Group Morphisms and Linear Groups#^cor-61-4\|Cor. §61.4]] |
+| Proposition 7.11 | [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5\|Prop. §61.5]] |
 | Proposition 7.26 | [[§14 Homogeneous Spaces#^def-14-4\|Def. §14.4]] |
 | Example 7.27 | [[§11 Topological Groups and Classical Matrix Groups#^prop-11-6\|Prop. §11.6]], [[§12 The Classical Groups Are Topological Manifolds#^thm-12-6\|Thm. §12.6]], [[§23 The Orthogonal and Unitary Groups as Smooth Manifolds#^ex-23-1\|Ex. §23.1]], [[§23 The Orthogonal and Unitary Groups as Smooth Manifolds#^cor-23-3\|Cor. §23.3]], [[§25 The Geometric Tangent Space#^thm-25-5\|Thm. §25.5]], [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1\|Prop. §60.1]] |
 | Example 7.28 | [[§12 The Classical Groups Are Topological Manifolds#^thm-12-6\|Thm. §12.6]], [[§25 The Geometric Tangent Space#^thm-25-5\|Thm. §25.5]], [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1\|Prop. §60.1]] |
@@ -240,9 +240,9 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Corollary 8.32 | [[§59 Related Vector Fields#^prop-59-7\|Prop. §59.7]] |
 | Proposition 8.33 | [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6\|Cor. §60.6]] |
 | Theorem 8.37 | [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5\|Def. §60.5]], [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7\|Lem. §60.7]], [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8\|Prop. §60.8]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-9\|Thm. §60.9]] |
-| Proposition 8.41 | [[§61 Lie Group Morphisms and Linear Groups#^thm-61-7\|Thm. §61.7]] |
-| Theorem 8.44 | [[§61 Lie Group Morphisms and Linear Groups#^lem-61-1\|Lem. §61.1]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-2\|Prop. §61.2]] |
-| Theorem 8.46 | [[§61 Lie Group Morphisms and Linear Groups#^thm-61-7\|Thm. §61.7]] |
+| Proposition 8.41 | [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8\|Thm. §61.8]] |
+| Theorem 8.44 | [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2\|Lem. §61.2]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3\|Prop. §61.3]] |
+| Theorem 8.46 | [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8\|Thm. §61.8]] |
 | Problem 8-15 | [[§65 Partitions of Unity#^thm-65-11\|Thm. §65.11]], [[§59 Related Vector Fields#^lem-59-10\|Lem. §59.10]], [[§65 Partitions of Unity#^ex-65-7\|Ex. §65.7]] |
 | Example 9.1 | [[§68 Local Existence and Uniqueness#^ex-68-1\|Ex. §68.1]] |
 | Proposition 9.2 | [[§68 Local Existence and Uniqueness#^thm-68-2\|Thm. §68.2]] |
@@ -281,12 +281,12 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Problem 11-4 | [[§28 Derivations and the Abstract Tangent Space#^def-28-3\|Def. §28.3]], [[§28 Derivations and the Abstract Tangent Space#^def-28-4\|Def. §28.4]], [[§34 The Cotangent Space from Germs#^prop-34-1\|Prop. §34.1]], [[§34 The Cotangent Space from Germs#^prop-34-2\|Prop. §34.2]], [[§34 The Cotangent Space from Germs#^thm-34-4\|Thm. §34.4]] |
 | Corollary 11.50 | [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-10\|Lem. §88.10]] |
 | Exercise 12.17 | [[§75 Multilinear Algebra#^lem-75-1\|Lem. §75.1]] |
-| Proposition 12.25 | [[§81 The Exterior Derivative#^lem-81-4\|Lem. §81.4]] |
-| Lemma 12.30 | [[§85 Lie Derivatives of Forms#^lem-85-2\|Lem. §85.2]] |
-| Proposition 12.32 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]] |
+| Proposition 12.25 | [[§81 The Exterior Derivative#^lem-81-5\|Lem. §81.5]] |
+| Lemma 12.30 | [[§85 Lie Derivatives of Forms#^lem-85-3\|Lem. §85.3]] |
+| Proposition 12.32 | [[§85 Lie Derivatives of Forms#^thm-85-6\|Thm. §85.6]] |
 | Corollary 12.33 | [[§86 Cartan's Magic Formula#^lem-86-12\|Lem. §86.12]] |
-| Proposition 12.36 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]], [[§85 Lie Derivatives of Forms#^cor-85-5\|Cor. §85.5]] |
-| Theorem 12.37 | [[§85 Lie Derivatives of Forms#^cor-85-5\|Cor. §85.5]] |
+| Proposition 12.36 | [[§85 Lie Derivatives of Forms#^thm-85-6\|Thm. §85.6]], [[§85 Lie Derivatives of Forms#^cor-85-7\|Cor. §85.7]] |
+| Theorem 12.37 | [[§85 Lie Derivatives of Forms#^cor-85-7\|Cor. §85.7]] |
 | Lemma 14.1 | [[§75 Multilinear Algebra#^lem-75-2\|Lem. §75.2]] |
 | Proposition 14.3 | [[§77 The Wedge Product#^lem-77-1\|Lem. §77.1]] |
 | Lemma 14.7 | [[§75 Multilinear Algebra#^lem-75-5\|Lem. §75.5]] |
@@ -295,25 +295,25 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 14.11 | [[§78 Properties of the Wedge Product#^lem-78-2\|Lem. §78.2]], [[§78 Properties of the Wedge Product#^prop-78-4\|Prop. §78.4]] |
 | Lemma 14.13 | [[§84 Contraction by Vector Fields#^def-84-1\|Def. §84.1]], [[§86 Cartan's Magic Formula#^lem-86-1\|Lem. §86.1]] |
 | Exercise 14.14 | [[§80 Differential Forms on Manifolds#^prop-80-3\|Prop. §80.3]] |
-| Lemma 14.16 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§79 Pullbacks of Linear Forms#^prop-79-4\|Prop. §79.4]], [[§80 Differential Forms on Manifolds#^prop-80-6\|Prop. §80.6]] |
+| Lemma 14.16 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§79 Pullbacks of Linear Forms#^prop-79-4\|Prop. §79.4]], [[§80 Differential Forms on Manifolds#^prop-80-7\|Prop. §80.7]] |
 | Example 14.18 | [[§80 Differential Forms on Manifolds#^ex-80-1\|Ex. §80.1]] |
 | Example 14.19 | [[§80 Differential Forms on Manifolds#^ex-80-2\|Ex. §80.2]] |
-| Proposition 14.20 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§80 Differential Forms on Manifolds#^cor-80-7\|Cor. §80.7]] |
-| Corollary 14.21 | [[§80 Differential Forms on Manifolds#^cor-80-7\|Cor. §80.7]] |
-| Proposition 14.23 | [[§81 The Exterior Derivative#^prop-81-3\|Prop. §81.3]] |
-| Theorem 14.24 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-7\|Thm. §81.7]], [[§81 The Exterior Derivative#^def-81-3\|Def. §81.3]], [[§81 The Exterior Derivative#^lem-81-5\|Lem. §81.5]], [[§81 The Exterior Derivative#^cor-81-6\|Cor. §81.6]] |
-| Proposition 14.26 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-7\|Thm. §81.7]] |
+| Proposition 14.20 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§80 Differential Forms on Manifolds#^cor-80-8\|Cor. §80.8]] |
+| Corollary 14.21 | [[§80 Differential Forms on Manifolds#^cor-80-8\|Cor. §80.8]] |
+| Proposition 14.23 | [[§81 The Exterior Derivative#^prop-81-4\|Prop. §81.4]] |
+| Theorem 14.24 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-8\|Thm. §81.8]], [[§81 The Exterior Derivative#^def-81-3\|Def. §81.3]], [[§81 The Exterior Derivative#^lem-81-6\|Lem. §81.6]], [[§81 The Exterior Derivative#^cor-81-7\|Cor. §81.7]] |
+| Proposition 14.26 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-8\|Thm. §81.8]] |
 | Example 14.27 | [[§81 The Exterior Derivative#^ex-81-1\|Ex. §81.1]] |
 | Proposition 14.29 | [[§84 Contraction by Vector Fields#^thm-84-5\|Thm. §84.5]] |
 | Proposition 14.32 | [[§84 Contraction by Vector Fields#^thm-84-6\|Thm. §84.6]], [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-9\|Lem. §87.9]] |
-| Proposition 14.33 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]] |
+| Proposition 14.33 | [[§85 Lie Derivatives of Forms#^thm-85-6\|Thm. §85.6]] |
 | Theorem 14.35 | [[§86 Cartan's Magic Formula#^thm-86-2\|Thm. §86.2]] |
-| Corollary 14.36 | [[§85 Lie Derivatives of Forms#^thm-85-4\|Thm. §85.4]], [[§86 Cartan's Magic Formula#^cor-86-3\|Cor. §86.3]] |
+| Corollary 14.36 | [[§85 Lie Derivatives of Forms#^thm-85-6\|Thm. §85.6]], [[§86 Cartan's Magic Formula#^cor-86-3\|Cor. §86.3]] |
 | Proposition 15.3 | [[§91 Orientation Forms#^prop-91-6\|Prop. §91.6]], [[§91 Orientation Forms#^def-91-3\|Def. §91.3]] |
 | Proposition 15.5 | [[§91 Orientation Forms#^lem-91-1\|Lem. §91.1]], [[§91 Orientation Forms#^prop-91-2\|Prop. §91.2]], [[§91 Orientation Forms#^cor-91-3\|Cor. §91.3]], [[§92 Orientation-Preserving Maps#^lem-92-1\|Lem. §92.1]] |
 | Proposition 15.6 | [[§89 Orientability#^def-89-3\|Def. §89.3]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-3\|Lem. §90.3]], [[§91 Orientation Forms#^lem-91-1\|Lem. §91.1]] |
 | Proposition 15.9 | [[§91 Orientation Forms#^prop-91-4\|Prop. §91.4]] |
-| Proposition 15.11 | [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5\|Lem. §90.5]] |
+| Proposition 15.11 | [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6\|Lem. §90.6]] |
 | Exercise 15.13 | [[§92 Orientation-Preserving Maps#^lem-92-3\|Lem. §92.3]] |
 | Exercise 15.14 | [[§90 Integration of Forms on Oriented Manifolds#^lem-90-1\|Lem. §90.1]] |
 | Proposition 15.19 | [[§91 Orientation Forms#^ex-91-2\|Ex. §91.2]] |
@@ -321,10 +321,10 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 15.23 | [[§91 Orientation Forms#^ex-91-1\|Ex. §91.1]] |
 | Proposition 16.1 | [[§89 Orientability#^prop-89-2\|Prop. §89.2]] |
 | Proposition 16.3 | [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2\|Thm. §90.2]] |
-| Proposition 16.5 | [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4\|Prop. §90.4]] |
+| Proposition 16.5 | [[§90 Integration of Forms on Oriented Manifolds#^prop-90-5\|Prop. §90.5]] |
 | Proposition 16.6 | [[§93 Integration on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]], [[§92 Orientation-Preserving Maps#^cor-92-5\|Cor. §92.5]] |
-| Proposition 16.8 | [[§96 Properties and Applications of the Degree#^lem-96-6\|Lem. §96.6]] |
-| Example 16.9 | [[§96 Properties and Applications of the Degree#^lem-96-6\|Lem. §96.6]] |
+| Proposition 16.8 | [[§96 Properties and Applications of the Degree#^lem-96-7\|Lem. §96.7]] |
+| Example 16.9 | [[§96 Properties and Applications of the Degree#^lem-96-7\|Lem. §96.7]] |
 | Theorem 16.11 | [[§93 Integration on Top-Degree Cohomology#^lem-93-2\|Lem. §93.2]], [[§93 Integration on Top-Degree Cohomology#^prop-93-3\|Prop. §93.3]] |
 | Corollary 16.13 | [[§93 Integration on Top-Degree Cohomology#^prop-93-3\|Prop. §93.3]], [[§93 Integration on Top-Degree Cohomology#^cor-93-4\|Cor. §93.4]] |
 | Theorem 16.34 | [[§73 Stokes' Theorem in Calculus III#^thm-73-2\|Thm. §73.2]] |

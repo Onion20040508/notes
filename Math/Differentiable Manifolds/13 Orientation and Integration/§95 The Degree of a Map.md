@@ -114,7 +114,7 @@ So, in practice: pull back any top-degree form and integrate over $M$, or integr
 > F^{\ast}(d\theta) = \big( h'(t) + k \big)\, dt .
 > $$
 >
-> *(Filled in: precisely, $p^{\ast}F^{\ast}(d\theta) = (F \circ p)^{\ast} d\theta = (p \circ \tilde F)^{\ast} d\theta = \tilde F^{\ast}(dt) = \tilde F'(t)\, dt$ by Lemma [[§81 The Exterior Derivative#^lem-81-4|§81.4]] and $p^{\ast}(d\theta) = dt$; so $F^{\ast}(d\theta) = g\, d\theta$ with $g(e^{it}) = \tilde F'(t) = h'(t) + k$, by Lemma [[§83 The First Cohomology of the Circle#^lem-83-3|§83.3]](3).)* By Lemma [[§95 The Degree of a Map#^lem-95-2|§95.2]],
+> *(Filled in: precisely, $p^{\ast}F^{\ast}(d\theta) = (F \circ p)^{\ast} d\theta = (p \circ \tilde F)^{\ast} d\theta = \tilde F^{\ast}(dt) = \tilde F'(t)\, dt$ by Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]] and $p^{\ast}(d\theta) = dt$; so $F^{\ast}(d\theta) = g\, d\theta$ with $g(e^{it}) = \tilde F'(t) = h'(t) + k$, by Lemma [[§83 The First Cohomology of the Circle#^lem-83-3|§83.3]](3).)* By Lemma [[§95 The Degree of a Map#^lem-95-2|§95.2]],
 >
 > $$
 > \int_{S^1} F^{\ast}(d\theta) = \int_0^{2\pi} h'(t)\, dt + 2\pi k = 2\pi k ,
@@ -124,7 +124,7 @@ So, in practice: pull back any top-degree form and integrate over $M$, or integr
 
 ^pf-95-3
 
-*Uses:* [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§83 The First Cohomology of the Circle#^lem-83-3|§83.3]], [[§95 The Degree of a Map#^lem-95-2|§95.2]], [[§95 The Degree of a Map#^def-95-1|Def. §95.1]]
+*Uses:* [[§81 The Exterior Derivative#^lem-81-5|§81.5]], [[§83 The First Cohomology of the Circle#^lem-83-3|§83.3]], [[§95 The Degree of a Map#^lem-95-2|§95.2]], [[§95 The Degree of a Map#^def-95-1|Def. §95.1]]
 
 ![[m591-93-a1.gif|600]]
 
@@ -234,11 +234,11 @@ The degree is remarkable because it can be computed in a second way, by counting
 ^thm-95-6
 
 > [!proof]+ Proof
-> *(The idea is from Lecture 37: integrate a bump form supported near $q$, whose pullback lives on the stack of pancakes over $q$; the details are filled in.)* *The pancakes.* Take a positive chart $(O, \psi)$ of $N$ with $q \in O$, and let $V \subseteq O$ and $U_1, \ldots, U_K$ be as in Lemma [[§95 The Degree of a Map#^lem-95-5|§95.5]]. Open subsets of $M$ and $N$ are oriented as in Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]].
+> *(The idea is from Lecture 37: integrate a bump form supported near $q$, whose pullback lives on the stack of pancakes over $q$; the details are filled in.)* *The pancakes.* Take a positive chart $(O, \psi)$ of $N$ with $q \in O$, and let $V \subseteq O$ and $U_1, \ldots, U_K$ be as in Lemma [[§95 The Degree of a Map#^lem-95-5|§95.5]]. Open subsets of $M$ and $N$ are oriented as in Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]].
 >
 > *A bump form at $q$.* As in the proof of Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], with the positive chart $(V, \psi|_V)$, there is $\omega \in \Omega^m(N)$ with compact support in $V$ and $\int_N \omega > 0$; dividing by this number, $\int_N \omega = 1$. So $\deg F = \int_M F^{\ast}\omega$ (Definition [[§95 The Degree of a Map#^def-95-1|§95.1]]).
 >
-> *The pullback.* $(F^{\ast}\omega)_x = 0$ unless $\omega_{F(x)} \neq 0$, so $\operatorname{supp} F^{\ast}\omega \subseteq F^{-1}(\operatorname{supp}\omega) \subseteq F^{-1}(V) = U_1 \sqcup \cdots \sqcup U_K$. If $K = 0$ (the case of an empty preimage was a question in class), $F^{-1}(V) = \varnothing$, so $F^{\ast}\omega = 0$ and $\deg F = 0$. Let $K \ge 1$, and let $\omega_j$ be the form on $M$ that equals $F^{\ast}\omega$ on $U_j$ and $0$ outside $U_j$. On $U_j$ it is the pullback $(F|_{U_j})^{\ast}(\omega|_V)$ by the diffeomorphism $F|_{U_j} : U_j \to V$, whose support $(F|_{U_j})^{-1}(\operatorname{supp}\omega)$ is compact. So $\omega_j$ is the extension by zero of a compactly supported form on $U_j$, which is smooth (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]]), and
+> *The pullback.* $(F^{\ast}\omega)_x = 0$ unless $\omega_{F(x)} \neq 0$, so $\operatorname{supp} F^{\ast}\omega \subseteq F^{-1}(\operatorname{supp}\omega) \subseteq F^{-1}(V) = U_1 \sqcup \cdots \sqcup U_K$. If $K = 0$ (the case of an empty preimage was a question in class), $F^{-1}(V) = \varnothing$, so $F^{\ast}\omega = 0$ and $\deg F = 0$. Let $K \ge 1$, and let $\omega_j$ be the form on $M$ that equals $F^{\ast}\omega$ on $U_j$ and $0$ outside $U_j$. On $U_j$ it is the pullback $(F|_{U_j})^{\ast}(\omega|_V)$ by the diffeomorphism $F|_{U_j} : U_j \to V$, whose support $(F|_{U_j})^{-1}(\operatorname{supp}\omega)$ is compact. So $\omega_j$ is the extension by zero of a compactly supported form on $U_j$, which is smooth (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]), and
 >
 > $$
 > F^{\ast}\omega = \sum_{j=1}^K \omega_j ,
@@ -246,7 +246,7 @@ The degree is remarkable because it can be computed in a second way, by counting
 >
 > since the $U_j$ are disjoint and $F^{\ast}\omega$ vanishes outside their union.
 >
-> *One pancake.* $F$ is orientation preserving at every point of $U_j$ if $(-1)^{p_j} = 1$, and orientation reversing at every point of $U_j$ if $(-1)^{p_j} = -1$ (Lemma [[§95 The Degree of a Map#^lem-95-5|§95.5]](3)). The same holds for the diffeomorphism $F|_{U_j} : U_j \to V$ of oriented manifolds, because the positive charts of $U_j$ and $V$ are positive charts of $M$ and $N$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]](2)), so the criterion of Lemma [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]] gives the same answer. By Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]], used on $M$ and on $N$, and Corollary [[§92 Orientation-Preserving Maps#^cor-92-5|§92.5]],
+> *One pancake.* $F$ is orientation preserving at every point of $U_j$ if $(-1)^{p_j} = 1$, and orientation reversing at every point of $U_j$ if $(-1)^{p_j} = -1$ (Lemma [[§95 The Degree of a Map#^lem-95-5|§95.5]](3)). The same holds for the diffeomorphism $F|_{U_j} : U_j \to V$ of oriented manifolds, because the positive charts of $U_j$ and $V$ are positive charts of $M$ and $N$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]](2)), so the criterion of Lemma [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]] gives the same answer. By Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]], used on $M$ and on $N$, and Corollary [[§92 Orientation-Preserving Maps#^cor-92-5|§92.5]],
 >
 > $$
 > \int_M \omega_j = \int_{U_j} (F|_{U_j})^{\ast}(\omega|_V) = (-1)^{p_j} \int_V \omega|_V = (-1)^{p_j} \int_N \omega = (-1)^{p_j} .
@@ -256,7 +256,7 @@ The degree is remarkable because it can be computed in a second way, by counting
 
 ^pf-95-6
 
-*Uses:* [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], [[§92 Orientation-Preserving Maps#^cor-92-5|§92.5]], [[§95 The Degree of a Map#^lem-95-5|§95.5]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]], [[§95 The Degree of a Map#^def-95-1|Def. §95.1]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]], [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]
+*Uses:* [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], [[§92 Orientation-Preserving Maps#^cor-92-5|§92.5]], [[§95 The Degree of a Map#^lem-95-5|§95.5]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]], [[§95 The Degree of a Map#^def-95-1|Def. §95.1]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]], [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]]
 
 ![[m591-93-4.svg]]
 

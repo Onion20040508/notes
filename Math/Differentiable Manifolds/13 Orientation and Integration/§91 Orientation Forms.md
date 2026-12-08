@@ -76,7 +76,7 @@ tags: [differentiable-manifolds, math591]
 
 
 > [!remark]- Connections
-> - The volume form of an open subset of $\mathbb{R}^m$ is an orientation form for the atlas of the identity chart: [[§85 Lie Derivatives of Forms#^def-85-4|Def. §85.4]]; the area form of a surface with a unit normal: [[§80 Differential Forms on Manifolds#^def-80-10|Def. §80.10]], nowhere zero by [[§80 Differential Forms on Manifolds#^lem-80-8|Lem. §80.8]].
+> - The volume form of an open subset of $\mathbb{R}^m$ is an orientation form for the atlas of the identity chart: [[§85 Lie Derivatives of Forms#^def-85-4|Def. §85.4]]; the area form of a surface with a unit normal: [[§80 Differential Forms on Manifolds#^def-80-10|Def. §80.10]], nowhere zero by [[§80 Differential Forms on Manifolds#^lem-80-9|Lem. §80.9]].
 > - A symplectic form $\omega$ on a $2m$-dimensional manifold is non-degenerate at each point: [[§81 The Exterior Derivative#^def-81-6|Def. §81.6]].
 
 An orientation form vanishes nowhere, since at each point it is nonzero on a basis. Conversely, and this is why the formulation is so nice:
@@ -172,11 +172,11 @@ So the complicated existence of an atlas reduces to the existence of a single fo
 > \tilde\nu = \iota_{\nabla F^k} \cdots \iota_{\nabla F^1}\big( dx^1 \wedge \cdots \wedge dx^{m+k} \big) ,
 > $$
 >
-> since each contraction inserts its field in the first free slot (Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]]), and the volume form on $m + k$ vectors is the determinant of the matrix with these columns (Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]). So $\tilde\nu$ is smooth (Lemma [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]]), and $\nu = \iota^{\ast}\tilde\nu$ for the inclusion $\iota : M \hookrightarrow \mathbb{R}^{m+k}$ is smooth (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](5)).
+> since each contraction inserts its field in the first free slot (Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]]), and the volume form on $m + k$ vectors is the determinant of the matrix with these columns (Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]). So $\tilde\nu$ is smooth (Lemma [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]]), and $\nu = \iota^{\ast}\tilde\nu$ for the inclusion $\iota : M \hookrightarrow \mathbb{R}^{m+k}$ is smooth (Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](5)).
 
 ^pf-ex-91-1
 
-*Uses:* [[§85 Lie Derivatives of Forms#^def-85-4|Def. §85.4]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]]
+*Uses:* [[§85 Lie Derivatives of Forms#^def-85-4|Def. §85.4]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]], [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]]
 
 ![[m591-84-3.svg]]
 

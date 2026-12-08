@@ -5645,11 +5645,14 @@ A parametrization (Definition~\ref{def:parametrization}) is just another name fo
 
 \textit{Lecture 6. Theorem~\ref{thm:regular-value} produced a \emph{topological} manifold from a regular level set. The charts it produced were not arbitrary, and the point of this subsection is that they are automatically smoothly compatible --- so the regular value theorem is in fact a machine for manufacturing smooth manifolds.}
 
-Recall the construction in the proof of Theorem~\ref{thm:regular-value}. Index the coordinates of $\mathbb{R}^{n+k}$ by $\{1, \ldots, n+k\}$. For $p \in M = F^{-1}(c)$, the hypothesis $\operatorname{rank} F'(p) = k$ says that some $k$ of the $n+k$ columns of $F'(p)$ are linearly independent. Choose such a set of indices $J$, $|J| = k$, and let $I = \{1,\ldots,n+k\} \setminus J$ be the complementary $n$ indices. Write $x_J \in \mathbb{R}^J$ and $x_I \in \mathbb{R}^I$ for the corresponding groups of coordinates. The implicit function theorem then solves for $x_J$ in terms of $x_I$: there are an open box $V_J \times V_J' \ni p$, with $V_J \subseteq \mathbb{R}^I$ and $V_J' \subseteq \mathbb{R}^J$ open, and a smooth $h_J : V_J \to V_J'$ with
+The charts are the ones constructed in the proof of Theorem~\ref{thm:regular-value}. They are used so often that they get a name.
+
+\begin{defbox}[Graph Chart of a Regular Level Set]\deflabel{def:graph-chart}
+Let $M = F^{-1}(c)$ be a regular level set in $\mathbb{R}^{n+k}$, as in Theorem~\ref{thm:regular-value} (or in an open subset, Corollary~\ref{cor:rvt-open}), and $p \in M$. Index the coordinates of $\mathbb{R}^{n+k}$ by $\{1, \ldots, n+k\}$. For $p \in M = F^{-1}(c)$, the hypothesis $\operatorname{rank} F'(p) = k$ says that some $k$ of the $n+k$ columns of $F'(p)$ are linearly independent. Choose such a set of indices $J$, $|J| = k$, and let $I = \{1,\ldots,n+k\} \setminus J$ be the complementary $n$ indices. Write $x_J \in \mathbb{R}^J$ and $x_I \in \mathbb{R}^I$ for the corresponding groups of coordinates. The implicit function theorem then solves for $x_J$ in terms of $x_I$: there are an open box $V_J \times V_J' \ni p$, with $V_J \subseteq \mathbb{R}^I$ and $V_J' \subseteq \mathbb{R}^J$ open, and a smooth $h_J : V_J \to V_J'$ with
 \[
 F(x) = c \iff x_J = h_J(x_I) \qquad \text{for } x \text{ in the box},
 \]
-and the chart, with domain $U_J = M \cap (V_J \times V_J')$, is the restriction to $M$ of the linear projection $\pi_I : \mathbb{R}^{n+k} \to \mathbb{R}^I$,
+The \textbf{graph chart} of $M$ at $p$ belonging to $J$, with domain $U_J = M \cap (V_J \times V_J')$, is the restriction to $M$ of the linear projection $\pi_I : \mathbb{R}^{n+k} \to \mathbb{R}^I$,
 \[
 \begin{aligned}
 \varphi_J &: U_J \to V_J \subseteq \mathbb{R}^I, &\quad \varphi_J &= \pi_I|_{U_J}, \\
@@ -5657,6 +5660,8 @@ and the chart, with domain $U_J = M \cap (V_J \times V_J')$, is the restriction 
 \end{aligned}
 \]
 The inverse $\varphi_J^{-1}$ is the parametrization of that piece of $M$ determined by the chart $(U_J, \varphi_J)$ (Definition~\ref{def:parametrization}).
+\srcline{Lecture~6}
+\end{defbox}
 
 \begin{propbox}[Regular Level Sets Are Smooth Manifolds]\thmlabel{prop:level-set-smooth}
 Let $W \subseteq \mathbb{R}^{n+k}$ be open, $F : W \to \mathbb{R}^k$ smooth, and $c \in \mathbb{R}^k$ a regular value. Then the charts $\{(U_J, \varphi_J)\}$ above form a $C^\infty$ atlas on $M = F^{-1}(c)$, and $M$ is a smooth manifold of dimension $n$.
@@ -6726,7 +6731,7 @@ The four-chart atlas (Example~\ref{ex:circle-four}), the angle atlas (Example~\r
 \end{propbox}
 
 \begin{proof}
-\emph{The graph charts are the four projection charts.} Here $F(x,y) = x^2 + y^2$, $c = 1$, $n = k = 1$, and $F'(x,y) = (2x \ \ 2y)$. At a point of $S^1$ with $y \neq 0$ the column $\partial F/\partial y = 2y$ is nonzero, and one solves for $y$ in terms of $x$; at a point with $x \neq 0$, for $x$ in terms of $y$. What the construction before Proposition~\ref{prop:level-set-smooth} needs of the box is that the equation be equivalent to the graph of a smooth function there, and the boxes may be taken as large as that allows: on $(-1,1) \times (0,\infty)$,
+\emph{The graph charts are the four projection charts.} Here $F(x,y) = x^2 + y^2$, $c = 1$, $n = k = 1$, and $F'(x,y) = (2x \ \ 2y)$. At a point of $S^1$ with $y \neq 0$ the column $\partial F/\partial y = 2y$ is nonzero, and one solves for $y$ in terms of $x$; at a point with $x \neq 0$, for $x$ in terms of $y$. What Definition~\ref{def:graph-chart} needs of the box is that the equation be equivalent to the graph of a smooth function there, and the boxes may be taken as large as that allows: on $(-1,1) \times (0,\infty)$,
 \[
 x^2 + y^2 = 1 \iff y = \sqrt{1 - x^2}
 \]
@@ -11633,7 +11638,7 @@ Let $W \subseteq \mathbb{R}^{n+k}$ be open, $F : W \to \mathbb{R}^k$ smooth, $c$
 \begin{proof}
 \textit{(Not from lecture; filled in.)} First, $c$ is a regular value in both senses, since the matrix of $F_{*p}$ in the standard coordinates is $F'(p)$ (Theorem~\ref{lem:differential-matrix}). In detail: with the identity charts on $W$ and on $\mathbb{R}^k$, the coordinate representation of $F$ is $F$ itself, so Theorem~\ref{lem:differential-matrix} says the matrix of $F_{*p}$ in the coordinate bases is $F'(p)$. A linear map is onto $T_{F(p)}\mathbb{R}^k$ iff its rank is $k$, and its rank is that of its matrix (Proposition~\ref{fact:linalg}(3)); so $F_{*p}$ is onto (Definitions~\ref{def:manifold-regular-point} and~\ref{def:manifold-regular}) iff $F'(p)$ has rank $k$ (Definition~\ref{def:regular-value}). Hence Theorem~\ref{thm:rvt-manifolds} applies to $F : W \to \mathbb{R}^k$, and $S$ is a regular submanifold of $W$ of codimension $k$.
 
-(1) Let $p \in S$. As in the construction of the graph charts, after reordering the coordinates write the points of $\mathbb{R}^{n+k}$ as $(x, y) \in \mathbb{R}^n \times \mathbb{R}^k$ with $\partial F/\partial y\,(p)$ invertible, so that the graph chart near $p$ is $(x, y) \mapsto x$ on $S$. (Here $x = x_I$, $y = x_J$ in the notation of the construction before Proposition~\ref{prop:level-set-smooth}, and the graph chart is $\varphi_J = \pi_I|_{U_J}$. The reordering is a permutation $P$ of coordinates; the chart produced below is then $\Phi \circ P$, with the same last $k$ components, a smooth chart by Lemma~\ref{lem:smooth-chart-modify}: (2), applied to the identity chart with the linear isomorphism $h = P$, and (1), restricting to an open set, make $P$ a smooth chart on $P^{-1}(U)$, and (2) again, with the diffeomorphism $h = \Phi|_U$, gives $\Phi \circ P$. We suppress $P$.) Let $\Phi(x, y) = (x, F(x, y) - c)$. Its Jacobian at $p$ is $\begin{pmatrix} I_n & 0 \\ \partial F/\partial x & \partial F/\partial y \end{pmatrix}$, which is invertible: it is block lower triangular, so its determinant is $\det I_n \cdot \det\big(\partial F/\partial y\,(p)\big) \ne 0$. Written out, with $x = (x^1, \ldots, x^n)$, $y = (y^1, \ldots, y^k)$, $F = (F^1, \ldots, F^k)$ and all partials at $p$,
+(1) Let $p \in S$. As in the construction of the graph charts, after reordering the coordinates write the points of $\mathbb{R}^{n+k}$ as $(x, y) \in \mathbb{R}^n \times \mathbb{R}^k$ with $\partial F/\partial y\,(p)$ invertible, so that the graph chart near $p$ is $(x, y) \mapsto x$ on $S$. (Here $x = x_I$, $y = x_J$ in the notation of Definition~\ref{def:graph-chart}, and the graph chart is $\varphi_J = \pi_I|_{U_J}$. The reordering is a permutation $P$ of coordinates; the chart produced below is then $\Phi \circ P$, with the same last $k$ components, a smooth chart by Lemma~\ref{lem:smooth-chart-modify}: (2), applied to the identity chart with the linear isomorphism $h = P$, and (1), restricting to an open set, make $P$ a smooth chart on $P^{-1}(U)$, and (2) again, with the diffeomorphism $h = \Phi|_U$, gives $\Phi \circ P$. We suppress $P$.) Let $\Phi(x, y) = (x, F(x, y) - c)$. Its Jacobian at $p$ is $\begin{pmatrix} I_n & 0 \\ \partial F/\partial x & \partial F/\partial y \end{pmatrix}$, which is invertible: it is block lower triangular, so its determinant is $\det I_n \cdot \det\big(\partial F/\partial y\,(p)\big) \ne 0$. Written out, with $x = (x^1, \ldots, x^n)$, $y = (y^1, \ldots, y^k)$, $F = (F^1, \ldots, F^k)$ and all partials at $p$,
 \[
 \Phi'(p) = \left(\begin{array}{ccc|ccc} 1 & \cdots & 0 & 0 & \cdots & 0 \\ \vdots & \ddots & \vdots & \vdots & & \vdots \\ 0 & \cdots & 1 & 0 & \cdots & 0 \\ \hline \dfrac{\partial F^1}{\partial x^1} & \cdots & \dfrac{\partial F^1}{\partial x^n} & \dfrac{\partial F^1}{\partial y^1} & \cdots & \dfrac{\partial F^1}{\partial y^k} \\ \vdots & & \vdots & \vdots & & \vdots \\ \dfrac{\partial F^k}{\partial x^1} & \cdots & \dfrac{\partial F^k}{\partial x^n} & \dfrac{\partial F^k}{\partial y^1} & \cdots & \dfrac{\partial F^k}{\partial y^k} \end{array}\right) = \begin{pmatrix} I_n & 0 \\ \dfrac{\partial F}{\partial x} & \dfrac{\partial F}{\partial y} \end{pmatrix} .
 \] So by the inverse function theorem (Theorem~\ref{thm:inverse-function}, with $\Phi$ on $W$ and $a = p$) $\Phi$ restricts to a diffeomorphism of an open $U \ni p$ onto an open set, and by Lemma~\ref{lem:diffeo-chart} (with $M = W$, the diffeomorphism being one of manifolds by Proposition~\ref{prop:diffeo-agree}) it is a smooth chart of $W$. Its last $k$ components are $F - c$, which vanish exactly on $S \cap U$, so $\Phi$ is adapted, and its induced chart is $\Phi_S = x|_{S \cap U}$: the graph chart. More precisely, $\Phi_S$ and the graph chart $\varphi_J$ are both restrictions of the projection $(x, y) \mapsto x$, so they agree on $S \cap U \cap U_J$, an open neighbourhood of $p$ in $S$. The same construction works at every point $p'$ of the graph chart's domain $U_J$, with the same splitting $(x, y)$: there $S$ is the graph $y = h_J(x)$, and differentiating $F(x, h_J(x)) = c$ gives $\partial F/\partial x = -\,\partial F/\partial y \cdot h_J'$, so $F'(p') = \partial F/\partial y\,(p') \cdot \big({-h_J'} \mid I_k\big)$; as $F'(p')$ has rank $k$, the $k \times k$ matrix $\partial F/\partial y\,(p')$ has rank $k$, i.e.\ is invertible. So near each of its points, every graph chart is an induced chart. Induced charts are pairwise compatible, and smoothness of a transition map is local, so every graph chart is compatible with every induced chart, and the two atlases determine the same maximal atlas (Theorem~\ref{thm:maximal-atlas}). In detail: let $(U_J, \varphi_J)$ be a graph chart and $(V \cap S, \psi_S)$ an induced chart. Near each point $\varphi_J(p')$ of the domain of $\psi_S \circ \varphi_J^{-1}$, by what was just shown, $\varphi_J$ agrees with an induced chart $\Phi_S$ on an open neighbourhood $O$ of $p'$ in $S$; on $\varphi_J(O \cap V)$ the map $\psi_S \circ \varphi_J^{-1}$ equals $\psi_S \circ \Phi_S^{-1}$, a transition map between induced charts, smooth by Proposition~\ref{prop:submanifold-structure}(2). The same holds for $\varphi_J \circ \psi_S^{-1}$ near each point. So the two charts are compatible, the union of the two atlases is an atlas, and both generate the maximal atlas containing it.
@@ -20744,7 +20749,18 @@ Let $H$ and $G$ be Lie groups. A \textbf{Lie group morphism} (homomorphism) $F :
 \leeref{Ch.~7, \emph{Lie Group Homomorphisms}}
 \end{defbox}
 
-A Lie group is a manifold and a group whose group operations are smooth, so a morphism preserves both structures. In particular $F(e_H) = e_G$. \textit{(Filled in: $F(e_H) = F(e_He_H) = F(e_H)F(e_H)$; multiply on the left by $F(e_H)^{-1}$.)} So $F$ has a differential at the identity,
+A Lie group is a manifold and a group whose group operations are smooth, so a morphism preserves both structures. In particular it preserves the identity:
+
+\begin{lembox}[A Lie Group Morphism Preserves the Identity]\thmlabel{lem:morphism-identity}
+If $F : H \to G$ is a Lie group morphism, then $F(e_H) = e_G$.
+\srcline{Lecture~18 · filled in}
+\end{lembox}
+
+\begin{proof}
+$F(e_H) = F(e_He_H) = F(e_H)F(e_H)$; multiplying on the left by $F(e_H)^{-1}$ gives $e_G = F(e_H)$.
+\end{proof}
+
+So $F$ has a differential at the identity,
 \[
 dF_e : T_{e}H \longrightarrow T_{e}G, \qquad \text{that is,} \qquad dF_e : \mathfrak{h} \longrightarrow \mathfrak{g},
 \]
@@ -20761,7 +20777,7 @@ dF_h\big(\mathbf{X}^A_h\big) = \mathbf{Y}^{\tilde A}_{F(h)} \in T_{F(h)}G \qquad
 \end{lembox}
 
 \begin{proof}
-\textit{(Lecture~18: the claim in the proof that Lie group morphisms preserve brackets. The final diagram chase, left to the class, is completed.)} Fix $h \in H$; the displayed equality is to be shown. \emph{$F(e) = e$.} As noted after Definition~\ref{def:lie-group-morphism}, $F(e_H) = F(e_He_H) = F(e_H)F(e_H)$, and multiplying on the left by $F(e_H)^{-1}$ gives $F(e_H) = e_G$; so $dF_e$ maps $T_eH$ to $T_eG$, and $\tilde A \in T_eG$.
+\textit{(Lecture~18: the claim in the proof that Lie group morphisms preserve brackets. The final diagram chase, left to the class, is completed.)} Fix $h \in H$; the displayed equality is to be shown. \emph{$F(e) = e$.} By Lemma~\ref{lem:morphism-identity}, $F(e_H) = e_G$; so $dF_e$ maps $T_eH$ to $T_eG$, and $\tilde A \in T_eG$.
 
 \emph{The square.} Here it is essential that $F$ is a group morphism. Consider the square
 \[
@@ -35370,7 +35386,7 @@ the sum over all $k$-element subsets $A = \{a_1 < \cdots < a_k\}$ of $\{1, \ldot
 \end{propbox}
 
 \begin{proof}
-\textit{(Lecture~28 for the vector space; Lecture~29 for the basis, which is constructed in the course of the proof. The notation follows the remark \emph{Notation in This Section} above.)} That $\Lambda^k V^*$ is a vector space was noted after Definition~\ref{def:lambda-k}. There are exactly $\binom{m}{k}$ subsets $A$ of $\{1, \ldots, m\}$ with $k$ elements, by the definition of the binomial coefficient, so it is enough to show that the forms $\varepsilon^A$, which lie in $\Lambda^k V^*$ by Lemma~\ref{lem:epsilon-A-dual}(1), are linearly independent and span. Let $(e_j)$ be the basis of $V$ dual to $(\varepsilon^i)$ (Lemma~\ref{lem:predual-basis}).
+\textit{(Lecture~28 for the vector space; Lecture~29 for the basis, which is constructed in the course of the proof. The notation follows the remark \emph{Notation in This Section} above.)} $\Lambda^k V^*$ is a vector space, a subspace of the space of all functions $V^k \to \mathbb{R}$: sums and scalar multiples of alternating multilinear maps are again alternating and multilinear (Definition~\ref{def:lambda-k}). There are exactly $\binom{m}{k}$ subsets $A$ of $\{1, \ldots, m\}$ with $k$ elements, by the definition of the binomial coefficient, so it is enough to show that the forms $\varepsilon^A$, which lie in $\Lambda^k V^*$ by Lemma~\ref{lem:epsilon-A-dual}(1), are linearly independent and span. Let $(e_j)$ be the basis of $V$ dual to $(\varepsilon^i)$ (Lemma~\ref{lem:predual-basis}).
 
 \emph{Linear independence.} Suppose $\sum_A c_A\, \varepsilon^A = 0$ with $c_A \in \mathbb{R}$. Fix a $k$-element subset $B = \{b_1 < \cdots < b_k\}$ and evaluate both sides on $(e_{b_1}, \ldots, e_{b_k})$. By Lemma~\ref{lem:epsilon-A-dual}(2),
 \[
@@ -36892,7 +36908,22 @@ For a $0$-form $f$, $f \wedge \eta = f\eta$. The same formula is used on an open
 \leeref{Ch.~14, \emph{Differential Forms on Manifolds}}
 \end{defbox}
 
-The properties of Proposition~\ref{prop:wedge-properties} hold pointwise, hence for forms on $M$: the wedge product is bilinear (also over functions: $(f\omega) \wedge \eta = f\, (\omega \wedge \eta) = \omega \wedge (f\eta)$, since $f(p)$ is a scalar at each point), associative, and $\eta \wedge \omega = (-1)^{kl}\, \omega \wedge \eta$. In particular functions, of degree $0$, commute with all forms, and a one-form $\theta$ has $\theta \wedge \theta = 0$ (Corollary~\ref{cor:odd-forms-square-zero}).
+The algebraic properties of the wedge product carry over from one vector space to forms on $M$.
+
+\begin{propbox}[Properties of the Wedge Product of Forms]\thmlabel{prop:forms-wedge-properties}
+Let $\omega, \omega'$ be $k$-forms, $\eta$ an $l$-form and $\zeta$ a $j$-form on $M$, and $f$ a function on $M$.
+\begin{enumerate}[nosep]
+\item \emph{Bilinear, also over functions.} $(\omega + \omega') \wedge \eta = \omega \wedge \eta + \omega' \wedge \eta$, likewise in the second factor, and $(f\omega) \wedge \eta = f\, (\omega \wedge \eta) = \omega \wedge (f\eta)$.
+\item \emph{Associative.} $(\omega \wedge \eta) \wedge \zeta = \omega \wedge (\eta \wedge \zeta)$.
+\item \emph{Graded anticommutative.} $\eta \wedge \omega = (-1)^{kl}\, \omega \wedge \eta$. In particular functions, of degree $0$, commute with all forms, and a one-form $\theta$ has $\theta \wedge \theta = 0$.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\leeref{Proposition 14.11, applied pointwise}
+\end{propbox}
+
+\begin{proof}
+Both sides of each identity are forms, so it is enough to compare them at each $p \in M$ (Definition~\ref{def:forms-wedge}). There (1)--(3) are the properties of the wedge product on the vector space $T_pM$ (Proposition~\ref{prop:wedge-properties}); for the function $f$, $f(p)$ is a scalar, and scalars come out of the bilinear wedge product. The last statement is Corollary~\ref{cor:odd-forms-square-zero}.
+\end{proof}
 
 \begin{propbox}[Pointwise Operations Preserve Smoothness]\thmlabel{prop:forms-operations-smooth}
 If $\omega, \omega' \in \Omega^k(M)$, $\eta \in \Omega^l(M)$, $f \in C^\infty(M)$ and $c \in \mathbb{R}$, then $\omega + c\,\omega' \in \Omega^k(M)$, $f\omega \in \Omega^k(M)$ and $\omega \wedge \eta \in \Omega^{k+l}(M)$. In particular $\Omega^k(M)$ is a vector space.
@@ -37358,11 +37389,36 @@ Let $U \subseteq \mathbb{R}^m$ be open, with the standard coordinates $x^1, \ldo
 \]
 the sum over $A = \{a_1 < \cdots < a_k\} \subseteq \{1, \ldots, m\}$ (Definition~\ref{def:k-form-components} for the identity chart, Lemma~\ref{lem:k-form-smooth-any-chart}).
 
-\emph{The formula is forced.} Suppose that operators $d$ with properties (1)--(3) exist on $U$. By linearity, $d\alpha = \sum_A d(f_A\, dx^A)$. Since $f_A$ is a $0$-form, $f_A\, dx^A = f_A \wedge dx^A$, and the product rule (2), with $|f_A| = 0$, gives
+The properties of Definition~\ref{def:d-properties} leave no choice for $d$ on $U$:
+
+\begin{lembox}[The Exterior Derivative on an Open Subset of $\mathbb{R}^m$ Is Forced]\thmlabel{lem:d-forced}
+Let $U \subseteq \mathbb{R}^m$ be open, and suppose that linear maps $d : \Omega^k(U) \to \Omega^{k+1}(U)$, $k \ge 0$, are given that have properties (1)--(3) of Definition~\ref{def:d-properties} for the forms on $U$. Then:
+\begin{enumerate}[nosep]
+\item $d(dx^A) = 0$ for every index set $A = \{a_1 < \cdots < a_k\}$;
+\item for every $\alpha = \sum_A f_A\, dx^A \in \Omega^k(U)$,
 \[
-d\alpha = \sum_A \Big( df_A \wedge dx^A + f_A\, d\big(dx^A\big) \Big) .
+d\alpha = \sum_A df_A \wedge dx^A .
 \]
-Now $d(dx^A) = d\big(dx^{a_1} \wedge \cdots \wedge dx^{a_k}\big)$ can be expanded by the product rule again, and each term of the expansion contains a factor $d(dx^{a_i}) = d\big(d(x^{a_i})\big)$, which is zero by (1) and (3). So $d(dx^A) = 0$ and $d\alpha = \sum_A df_A \wedge dx^A$. The logic: if $d$ exists, this computation can be done, and it leads to this formula. The formula is now taken as the definition, and the properties have to be checked.
+\end{enumerate}
+\srcline{Lecture 32}
+\leeref{Theorem 14.24 (proof of uniqueness)}
+\end{lembox}
+
+\begin{proof}
+\textit{(The induction in (1) is written out.)} (1) By induction on $k$. For $k = 0$, $dx^\varnothing$ is the constant function $1$, whose differential is zero, so $d(1) = 0$ by (1) of the definition. For $k = 1$, the one-form $dx^a$ is the differential of the coordinate function $x^a$, which is $d(x^a)$ by property~(1); so $d(dx^a) = d\big(d(x^a)\big) = 0$ by property~(3). For $k \ge 2$, write $dx^A = dx^{a_1} \wedge dx^{A'}$ with $A' = \{a_2 < \cdots < a_k\}$. By the product rule (2), with $|dx^{a_1}| = 1$,
+\[
+d\big(dx^A\big) = d\big(dx^{a_1}\big) \wedge dx^{A'} - dx^{a_1} \wedge d\big(dx^{A'}\big) = 0 ,
+\]
+the first term by the case $k = 1$ and the second by the induction hypothesis.
+
+(2) By linearity, $d\alpha = \sum_A d(f_A\, dx^A)$. Since $f_A$ is a $0$-form, $f_A\, dx^A = f_A \wedge dx^A$, and the product rule (2), with $|f_A| = 0$, gives
+\[
+d\alpha = \sum_A \Big( df_A \wedge dx^A + f_A\, d\big(dx^A\big) \Big) = \sum_A df_A \wedge dx^A ,
+\]
+where $d f_A$ is the differential of $f_A$, by property~(1), and the second terms vanish by part (1) of the lemma.
+\end{proof}
+
+The logic: if $d$ exists, it is given by this formula. The formula is now taken as the definition, and the properties have to be checked.
 
 \begin{defbox}[Exterior Derivative on Open Subsets of $\mathbb{R}^m$]\deflabel{def:d-euclidean}
 Let $U \subseteq \mathbb{R}^m$ be open and $\alpha = \sum_A f_A\, dx^A \in \Omega^k(U)$. Its \textbf{exterior derivative} is
@@ -37591,7 +37647,7 @@ d(F^*\beta)|_U &= \varphi^*\, d\, (\varphi^{-1})^* \varphi^*\, \hat F^*\, (\psi^
 \end{aligned}
 \]
 \end{enumerate}
-\emph{Uniqueness.} Suppose operators $d'$ on all smooth manifolds satisfy (1)--(4). On an open subset of $\mathbb{R}^m$, the computation before Definition~\ref{def:d-euclidean} used only linearity and (1)--(3), so $d'$ is the Euclidean $d$. On $M$, let $(U, \varphi)$ be a chart and $\iota : U \hookrightarrow M$ the inclusion. Naturality (4) for $\iota$ gives $(d'\alpha)|_U = \iota^*(d'\alpha) = d'(\iota^*\alpha) = d'(\alpha|_U)$: $d'$ is local. Naturality for the smooth map $\varphi : U \to \varphi(U)$, applied to $(\varphi^{-1})^*\alpha$, gives
+\emph{Uniqueness.} Suppose operators $d'$ on all smooth manifolds satisfy (1)--(4). An open subset of $\mathbb{R}^m$ is a manifold, and on it the operators $d'$ are linear with properties (1)--(3); so by Lemma~\ref{lem:d-forced}(2) and Definition~\ref{def:d-euclidean}, $d'$ is the Euclidean $d$ there. On $M$, let $(U, \varphi)$ be a chart and $\iota : U \hookrightarrow M$ the inclusion. Naturality (4) for $\iota$ gives $(d'\alpha)|_U = \iota^*(d'\alpha) = d'(\iota^*\alpha) = d'(\alpha|_U)$: $d'$ is local. Naturality for the smooth map $\varphi : U \to \varphi(U)$, applied to $(\varphi^{-1})^*\alpha$, gives
 \[
 d'\big(\alpha|_U\big) = d'\big(\varphi^*\, (\varphi^{-1})^*\alpha\big) = \varphi^*\, d'\big((\varphi^{-1})^*\alpha\big) = \varphi^*\, d\, (\varphi^{-1})^*\alpha = d\alpha|_U ,
 \]
@@ -38549,7 +38605,18 @@ The curve is \emph{smooth} if every $c^i$ is smooth. Neither notion, nor the vec
 \srcline{not from lecture · filled in}
 \end{defbox}
 
-Since $(c^i)'(t_0) = \lim_{h \to 0} \big(c^i(t_0 + h) - c^i(t_0)\big)/h$, the vector $c'(t_0)$ is the limit of the difference quotients $\frac{1}{h}\big(c(t_0 + h) - c(t_0)\big)$, taken component by component. For $c(t) = f(t)\, w$ with a function $f$ and a fixed vector $w = \sum_i a^i w_i$, the components are $a^i f(t)$, so $c'(t_0) = f'(t_0)\, w$.
+\begin{lembox}[Difference Quotients and Multiples of a Fixed Vector]\thmlabel{lem:curve-difference-quotient}
+Let $c : I \to W$ be a curve in a finite-dimensional real vector space and $t_0 \in I$.
+\begin{enumerate}[nosep]
+\item If $c$ is differentiable at $t_0$, then $c'(t_0)$ is the limit of the difference quotients $\frac{1}{h}\big(c(t_0 + h) - c(t_0)\big)$ as $h \to 0$, taken component by component.
+\item If $c(t) = f(t)\, w$ with a function $f : I \to \mathbb{R}$ differentiable at $t_0$ and a fixed vector $w \in W$, then $c$ is differentiable at $t_0$ and $c'(t_0) = f'(t_0)\, w$.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+(1) The $i$-th component of the difference quotient is $\big(c^i(t_0 + h) - c^i(t_0)\big)/h$, which tends to $(c^i)'(t_0)$, the $i$-th component of $c'(t_0)$ (Definition~\ref{def:curve-derivative-vs}). (2) Write $w = \sum_i a^i w_i$. The components of $c$ are $a^i f(t)$, with derivatives $a^i f'(t_0)$ at $t_0$, so $c'(t_0) = \sum_i a^i f'(t_0)\, w_i = f'(t_0)\, w$.
+\end{proof}
 
 \begin{lembox}[Derivatives of Curves under Linear and Bilinear Maps]\thmlabel{lem:curve-derivative-rules}
 Let $W$, $W_1$, $W_2$, $Z$ be finite-dimensional real vector spaces, $I \subseteq \mathbb{R}$ an open interval, and $t_0 \in I$.
@@ -38583,7 +38650,7 @@ So the $j$-th component of $L \circ c$ in the basis $(z_j)$ is $\sum_i L^j_i\, c
 \[
 B\big(a(t), b(t)\big) = \sum_{i, j} a^i(t)\, b^j(t)\; B(u_i, v_j) .
 \]
-Each term is a real function times a fixed vector of $Z$. The function $a^i b^j$ is differentiable at $t_0$, with derivative $(a^i)'(t_0)\, b^j(t_0) + a^i(t_0)\, (b^j)'(t_0)$, by the product rule of calculus; so the term is differentiable at $t_0$ with derivative this number times $B(u_i, v_j)$ (the sentence after Definition~\ref{def:curve-derivative-vs}). By (2) the sum is differentiable at $t_0$, with derivative
+Each term is a real function times a fixed vector of $Z$. The function $a^i b^j$ is differentiable at $t_0$, with derivative $(a^i)'(t_0)\, b^j(t_0) + a^i(t_0)\, (b^j)'(t_0)$, by the product rule of calculus; so the term is differentiable at $t_0$ with derivative this number times $B(u_i, v_j)$ (Lemma~\ref{lem:curve-difference-quotient}(2)). By (2) the sum is differentiable at $t_0$, with derivative
 \begin{align*}
 &\sum_{i, j} \Big( (a^i)'(t_0)\, b^j(t_0) + a^i(t_0)\, (b^j)'(t_0) \Big)\, B(u_i, v_j) \\
 &\qquad= B\Big( \sum_i (a^i)'(t_0)\, u_i,\ \sum_j b^j(t_0)\, v_j \Big) + B\Big( \sum_i a^i(t_0)\, u_i,\ \sum_j (b^j)'(t_0)\, v_j \Big) \\
@@ -38651,7 +38718,19 @@ with $g_A$ smooth on $(-\varepsilon, \varepsilon) \times U'$. Consequently $\mat
 The coefficient $g_A(t, x)$ is a sum of products of smooth functions of $(t, x)$. At $x = p$, the components of $t \mapsto \alpha_p(t)$ in the basis $dx^A|_p$ are the smooth functions $g_A(t, p)$, so the curve is smooth and its derivative at $0$ has components $\partial_t g_A(0, p)$. These are smooth functions of $x \in U'$, so $\mathcal{L}_\mathbf{X}\alpha$ is smooth near $p$, for every $p$ (Definition~\ref{def:smooth-k-form}).
 \end{proof}
 
-\textit{Observation} (Lecture 34). If $k = 0$, $\alpha = f \in C^\infty(M)$, then $\mathcal{L}_\mathbf{X} f = \mathbf{X}(f)$. Indeed $\Lambda^0 T_p^*M = \mathbb{R}$, $\alpha_p(t) = (\varphi_t^*f)(p) = f(\varphi_t(p))$, and Definition~\ref{def:lie-derivative-form} is Definition~\ref{def:lie-derivative-function}; this is Proposition~\ref{prop:lie-derivative-function}. This is the green vertical arrow $\mathcal{L}_\mathbf{X}$ of the diagram in \ref{sec:cartan}, in degree $0$.
+\begin{lembox}[The Lie Derivative of a Zero-Form]\thmlabel{lem:lie-derivative-zero-form}
+For $k = 0$, that is, for $\alpha = f \in C^\infty(M)$, the Lie derivative of Definition~\ref{def:lie-derivative-form} is the Lie derivative of the function $f$ (Definition~\ref{def:lie-derivative-function}):
+\[
+\mathcal{L}_\mathbf{X} f = \mathbf{X}(f) .
+\]
+\srcline{Lecture 34 · observation}
+\end{lembox}
+
+\begin{proof}
+$\Lambda^0 T_p^*M = \mathbb{R}$ and $\alpha_p(t) = (\varphi_t^*f)(p) = f(\varphi_t(p))$, so Definition~\ref{def:lie-derivative-form} for $k = 0$ is Definition~\ref{def:lie-derivative-function}, and that Lie derivative is $\mathbf{X}(f)$ by Proposition~\ref{prop:lie-derivative-function}.
+\end{proof}
+
+This is the green vertical arrow $\mathcal{L}_\mathbf{X}$ of the diagram in \ref{sec:cartan}, in degree $0$.
 
 \begin{exbox}[The Lie Derivative in Straightening Coordinates]\exlabel{ex:lie-derivative-form-straight}
 Take $\mathbf{X} = \partial/\partial x^1$ in local coordinates $(x^1, \ldots, x^m)$, and $\alpha = f_A\, dx^A$, one of the monomials that generate forms in local coordinates, with $f_A$ smooth. By the canonical form near a regular point (Lemma~\ref{lem:straightening}) this is the normal form of a vector field near any point where it does not vanish. Then
@@ -38746,7 +38825,7 @@ d(\mathcal{L}_\mathbf{X}\alpha) = \sum_A \sum_{j=1}^m \frac{\partial^2 g_A}{\par
 \[
 \varphi_t^*(d\alpha) = d(\varphi_t^*\alpha) = d\Big( \sum_A g_A(t, x)\, dx^A \Big) = \sum_A \sum_{j=1}^m \frac{\partial g_A}{\partial x^j}(t, x)\; dx^j \wedge dx^A .
 \]
-Now fix $x \in U'$ and let $t$ vary. The curve $t \mapsto \big(\varphi_t^*(d\alpha)\big)_x$ in $\Lambda^{k+1} T_x^*M$ is a sum of terms, each a function of $t$, namely $\frac{\partial g_A}{\partial x^j}(t, x)$, times the fixed vector $(dx^j \wedge dx^A)|_x$. The derivative of such a term is the derivative of the function times the vector (the sentence after Definition~\ref{def:curve-derivative-vs}), and the derivative of a sum is the sum of the derivatives (Lemma~\ref{lem:curve-derivative-rules}(2)); the vectors $(dx^j \wedge dx^A)|_x$ need not be linearly independent for this. So, by Definition~\ref{def:lie-derivative-form},
+Now fix $x \in U'$ and let $t$ vary. The curve $t \mapsto \big(\varphi_t^*(d\alpha)\big)_x$ in $\Lambda^{k+1} T_x^*M$ is a sum of terms, each a function of $t$, namely $\frac{\partial g_A}{\partial x^j}(t, x)$, times the fixed vector $(dx^j \wedge dx^A)|_x$. The derivative of such a term is the derivative of the function times the vector (Lemma~\ref{lem:curve-difference-quotient}(2)), and the derivative of a sum is the sum of the derivatives (Lemma~\ref{lem:curve-derivative-rules}(2)); the vectors $(dx^j \wedge dx^A)|_x$ need not be linearly independent for this. So, by Definition~\ref{def:lie-derivative-form},
 \[
 \big(\mathcal{L}_\mathbf{X}(d\alpha)\big)_x = \frac{d}{dt}\Big|_{t=0} \big(\varphi_t^*(d\alpha)\big)_x = \sum_A \sum_{j=1}^m \frac{\partial^2 g_A}{\partial t\, \partial x^j}(0, x)\; (dx^j \wedge dx^A)\big|_x .
 \]
@@ -38846,7 +38925,7 @@ Let $M \subseteq \mathbb{R}^m$ be open and $\mathbf{X} \in \mathfrak{X}(M)$. The
 \[
 \mathcal{L}_\mathbf{X}\big(dx^1 \wedge \cdots \wedge dx^m\big) = \sum_{i=1}^m dx^1 \wedge \cdots \wedge \mathcal{L}_\mathbf{X}(dx^i) \wedge \cdots \wedge dx^m .
 \]
-The Lie derivative commutes with $d$ (Theorem~\ref{thm:lie-derivative-form-properties}(3)) and is $\mathbf{X}$ on functions (Proposition~\ref{prop:lie-derivative-function}), so
+The Lie derivative commutes with $d$ (Theorem~\ref{thm:lie-derivative-form-properties}(3)) and is $\mathbf{X}$ on functions (Lemma~\ref{lem:lie-derivative-zero-form}), so
 \[
 \mathcal{L}_\mathbf{X}(dx^i) = d\big(\mathcal{L}_\mathbf{X} x^i\big) = d\big(\mathbf{X} x^i\big) = df^i = \sum_{j=1}^m \frac{\partial f^i}{\partial x^j}\, dx^j .
 \]
@@ -39608,7 +39687,19 @@ and cyclically $\omega([\Xi_g, \Xi_h], \Xi_f) = -\{f, \{g, h\}\}$, $\omega([\Xi_
 \emph{Conclusion.} $J = -J$, so $J = 0$.
 \end{proof}
 
-So $C^\infty(M)$ with the Poisson bracket is a Lie algebra (the bracket is bilinear because $f \mapsto \Xi_f$ is linear, by the uniqueness in Proposition~\ref{prop:hamiltonian-field-exists}), and by Lemma~\ref{lem:poisson-first}(3) the map $f \mapsto \Xi_f$ carries the Poisson bracket to the bracket of vector fields.
+\begin{corbox}[The Poisson Bracket Makes the Functions a Lie Algebra]\thmlabel{cor:poisson-lie-algebra}
+\begin{enumerate}[nosep]
+\item The map $f \mapsto \Xi_f$, from $C^\infty(M)$ to $\mathfrak{X}(M)$, is linear.
+\item $C^\infty(M)$ with the Poisson bracket is a Lie algebra (Definition~\ref{def:lie-algebra}).
+\item $f \mapsto \Xi_f$ is a morphism of Lie algebras (Definition~\ref{def:lie-algebra-morphism}): $\Xi_{\{f, g\}} = [\Xi_f, \Xi_g]$.
+\end{enumerate}
+\srcline{not from the assignment}
+\leeref{Corollary 22.20; Proposition 22.19}
+\end{corbox}
+
+\begin{proof}
+(1) For $f, g \in C^\infty(M)$ and $a, b \in \mathbb{R}$, the contraction is linear in the field (Lemma~\ref{lem:contraction-smooth}), so $\iota_{a\Xi_f + b\Xi_g}\omega = -a\, df - b\, dg = -d(af + bg)$, and $a\Xi_f + b\Xi_g = \Xi_{af + bg}$ by the uniqueness in Proposition~\ref{prop:hamiltonian-field-exists}. (2) By (1) and the bilinearity of $\omega$, $\{f, g\} = \omega(\Xi_f, \Xi_g)$ is bilinear in $(f, g)$; it is antisymmetric (Lemma~\ref{lem:poisson-first}(2)) and satisfies the Jacobi identity (Theorem~\ref{thm:poisson-jacobi}). (3) is Lemma~\ref{lem:poisson-first}(3), with (1).
+\end{proof}
 
 % ============================================================================
 % Lecture 35 (Mon Nov 30, 2026): homotopy invariance; orientability
@@ -40219,7 +40310,19 @@ Let $(M, \mathcal{A})$ be an oriented manifold of dimension $m$ and $\omega \in 
 \leeref{Ch.~16, \emph{Integration on Manifolds} (16.2)}
 \end{defbox}
 
-\textit{(Filled in: each term makes sense.)} For each $i$, the form $\chi_i\omega$ localizes $\omega$ to $U_i$: its support lies in $\operatorname{supp}\chi_i \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, hence compact, and contained in $U_i$. So $\chi_i\omega \in \Omega^m_0(U_i)$, and its pullback by the parametrization $\varphi_i^{-1} : \varphi_i(U_i) \to U_i$ (going from the bottom up) is a top-degree form in Euclidean space, compactly supported in $\varphi_i(U_i)$, which is integrated as in Definition~\ref{def:integral-open}. The sum is finite. Also $\omega = \sum_i \chi_i\omega$ on $M$: on $\bigcup U_i$ because $\sum_i \chi_i = 1$, and outside it both sides vanish.
+\begin{lembox}[The Terms of the Integral Are Defined]\thmlabel{lem:integral-terms-defined}
+In Definition~\ref{def:integral-manifold}:
+\begin{enumerate}[nosep]
+\item for each $i$, $\chi_i\omega \in \Omega^m_0(U_i)$: the form $\chi_i\omega$ localizes $\omega$ to $U_i$;
+\item its pullback $\big(\varphi_i^{-1}\big)^*(\chi_i\omega)$ by the parametrization $\varphi_i^{-1} : \varphi_i(U_i) \to U_i$ is a top-degree form with compact support in the open set $\varphi_i(U_i) \subseteq \mathbb{R}^m$, so it is integrated as in Definition~\ref{def:integral-open}, and the sum is finite;
+\item $\omega = \sum_i \chi_i\omega$ on $M$.
+\end{enumerate}
+\srcline{Lecture 36 · filled in}
+\end{lembox}
+
+\begin{proof}
+(1) The support of $\chi_i\omega$ lies in $\operatorname{supp}\chi_i \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, hence compact, and contained in $U_i$. (2) The support of the pullback is the image under the homeomorphism $\varphi_i$ of the support of $\chi_i\omega$, hence compact; and $I$ is finite. (3) On $\bigcup_i U_i$ because $\sum_i \chi_i = 1$ there, and outside it both sides vanish.
+\end{proof}
 
 %% >>> ADDED: figure (after the board)
 \begin{center}
@@ -41426,12 +41529,25 @@ Every compact $2$-dimensional regular submanifold $S \subseteq \mathbb{R}^3$ has
 The lecture stated this and went on. The standard argument: a compact connected surface in $\mathbb{R}^3$ separates $\mathbb{R}^3$ into a bounded inside and an unbounded outside (the Jordan--Brouwer separation theorem), and the unit normal pointing to the outside is smooth.
 \end{proof}
 
+\begin{lembox}[The Area Form Orients a Surface]\thmlabel{lem:area-form-orients}
+Let $S$ be a surface with unit normal $\mathbf{n}$ and area form $dA_S$ (Definition~\ref{def:area-form}).
+\begin{enumerate}[nosep]
+\item $dA_S$ vanishes nowhere, so there is exactly one orientation of the manifold $S$ for which $dA_S$ is an orientation form.
+\item For this orientation, a basis $(e_1, e_2)$ of $T_pS$ is positive if and only if $\det(e_1, e_2, \mathbf{n}_p) > 0$, that is, if and only if $(e_1, e_2, \mathbf{n}_p)$ is right-handed.
+\end{enumerate}
+\srcline{Lecture 38 · filled in}
+\end{lembox}
+
+\begin{proof}
+(1) By Lemma~\ref{lem:area-form-signed-area}(3), the number $(dA_S)_p(v, w) = \det(v, w, \mathbf{n}_p)$ is nonzero for every basis $(v, w)$ of $T_pS$, so $(dA_S)_p \neq 0$ for every $p$; Proposition~\ref{prop:orientation-from-form} gives the orientation. (2) By Lemma~\ref{lem:positive-bases}(1), a basis is positive exactly when the orientation form $dA_S$ is positive on it.
+\end{proof}
+
 \begin{defbox}[The Orientation of a Surface by Its Area Form]\deflabel{def:surface-manifold-orientation}
-A surface $S$ with unit normal $\mathbf{n}$ is oriented, as a manifold, by the orientation for which its area form $dA_S$ (Definition~\ref{def:area-form}) is an orientation form. The unit sphere $S^2$ is oriented in this way by the outward normal, $\mathbf{n}_u = u$.
+A surface $S$ with unit normal $\mathbf{n}$ is oriented, as a manifold, by the orientation of Lemma~\ref{lem:area-form-orients}, for which its area form $dA_S$ is an orientation form. The unit sphere $S^2$ is oriented in this way by the outward normal, $\mathbf{n}_u = u$.
 \srcline{Lecture 38 · filled in}
 \end{defbox}
 
-The definition makes sense. By Lemma~\ref{lem:area-form-signed-area}(3), the number $(dA_S)_p(v, w) = \det(v, w, \mathbf{n}_p)$ is nonzero for every basis $(v, w)$ of $T_pS$. So $dA_S$ vanishes nowhere and determines an orientation (Proposition~\ref{prop:orientation-from-form}). By Lemma~\ref{lem:positive-bases}(1), a basis $(e_1, e_2)$ of $T_pS$ is positive exactly when $\det(e_1, e_2, \mathbf{n}_p) > 0$, that is, when $(e_1, e_2, \mathbf{n}_p)$ is right-handed; the lecture's positive bases are ``right-handed with respect to $\mathbf{n}$''.
+The lecture's positive bases are ``right-handed with respect to $\mathbf{n}$'', which is Lemma~\ref{lem:area-form-orients}(2).
 
 \begin{defbox}[Gauss Map]\deflabel{def:gauss-map}
 The \textbf{Gauss map} of a surface $S$ with unit normal $\mathbf{n}$ is
@@ -41442,7 +41558,7 @@ the unit normal at $p$, translated to the origin.
 \srcline{Lecture 38}
 \end{defbox}
 
-$G$ is smooth: $\mathbf{n}$ is smooth as a map into $\mathbb{R}^3$, with values in the regular submanifold $S^2$. The translation to the origin uses that $\mathbb{R}^3$ has translations: all the tangent spaces $T_p\mathbb{R}^3$ are the one space $\mathbb{R}^3$.
+$G$ is smooth: $\mathbf{n}$ is smooth as a map into $\mathbb{R}^3$, with values in the regular submanifold $S^2$ (Lemma~\ref{lem:maps-into-submanifold}(2)). The translation to the origin uses that $\mathbb{R}^3$ has translations: all the tangent spaces $T_p\mathbb{R}^3$ are the one space $\mathbb{R}^3$.
 
 The curvature is defined by comparing two top-degree forms on $S$, which is possible by Lemma~\ref{lem:top-form-multiple}: a top-degree form is a unique smooth multiple of a nowhere-vanishing one.
 

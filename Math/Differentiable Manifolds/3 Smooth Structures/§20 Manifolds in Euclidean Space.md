@@ -102,22 +102,29 @@ The circle in its three descriptions is collected in [[§24 The Circle|§24]].
 
 *Lecture 6. Theorem [[§7 The Regular Value Theorem#^thm-7-6|§7.6]] produced a* topological *manifold from a regular level set. The charts it produced were not arbitrary, and the point of this subsection is that they are automatically smoothly compatible — so the regular value theorem is in fact a machine for manufacturing smooth manifolds.*
 
-Recall the construction in the proof of Theorem [[§7 The Regular Value Theorem#^thm-7-6|§7.6]]. Index the coordinates of $\mathbb{R}^{n+k}$ by $\{1, \ldots, n+k\}$. For $p \in M = F^{-1}(c)$, the hypothesis $\operatorname{rank} F'(p) = k$ says that some $k$ of the $n+k$ columns of $F'(p)$ are linearly independent. Choose such a set of indices $J$, $|J| = k$, and let $I = \{1,\ldots,n+k\} \setminus J$ be the complementary $n$ indices. Write $x_J \in \mathbb{R}^J$ and $x_I \in \mathbb{R}^I$ for the corresponding groups of coordinates. The [[§7 The Regular Value Theorem#^thm-7-2|implicit function theorem]] then solves for $x_J$ in terms of $x_I$: there are an open box $V_J \times V_J' \ni p$, with $V_J \subseteq \mathbb{R}^I$ and $V_J' \subseteq \mathbb{R}^J$ open, and a smooth $h_J : V_J \to V_J'$ with
+The charts are the ones constructed in the proof of Theorem [[§7 The Regular Value Theorem#^thm-7-6|§7.6]]. They are used so often that they get a name.
 
-$$
-F(x) = c \iff x_J = h_J(x_I) \qquad \text{for } x \text{ in the box},
-$$
+> [!definition] Definition §20.4: Graph Chart of a Regular Level Set
+> Let $M = F^{-1}(c)$ be a regular level set in $\mathbb{R}^{n+k}$, as in Theorem [[§7 The Regular Value Theorem#^thm-7-6|§7.6]] (or in an open subset, Corollary [[§7 The Regular Value Theorem#^cor-7-7|§7.7]]), and $p \in M$. Index the coordinates of $\mathbb{R}^{n+k}$ by $\{1, \ldots, n+k\}$. For $p \in M = F^{-1}(c)$, the hypothesis $\operatorname{rank} F'(p) = k$ says that some $k$ of the $n+k$ columns of $F'(p)$ are linearly independent. Choose such a set of indices $J$, $|J| = k$, and let $I = \{1,\ldots,n+k\} \setminus J$ be the complementary $n$ indices. Write $x_J \in \mathbb{R}^J$ and $x_I \in \mathbb{R}^I$ for the corresponding groups of coordinates. The [[§7 The Regular Value Theorem#^thm-7-2|implicit function theorem]] then solves for $x_J$ in terms of $x_I$: there are an open box $V_J \times V_J' \ni p$, with $V_J \subseteq \mathbb{R}^I$ and $V_J' \subseteq \mathbb{R}^J$ open, and a smooth $h_J : V_J \to V_J'$ with
+>
+> $$
+> F(x) = c \iff x_J = h_J(x_I) \qquad \text{for } x \text{ in the box},
+> $$
+>
+> The **graph chart** of $M$ at $p$ belonging to $J$, with domain $U_J = M \cap (V_J \times V_J')$, is the restriction to $M$ of the linear projection $\pi_I : \mathbb{R}^{n+k} \to \mathbb{R}^I$,
+>
+> $$
+> \begin{aligned}
+> \varphi_J &: U_J \to V_J \subseteq \mathbb{R}^I, &\quad \varphi_J &= \pi_I|_{U_J}, \\
+> \varphi_J^{-1} &: V_J \to \mathbb{R}^{n+k}, &\quad \varphi_J^{-1}(u) &= \text{the point with } x_I = u,\ x_J = h_J(u).
+> \end{aligned}
+> $$
+>
+> The inverse $\varphi_J^{-1}$ is the parametrization of that piece of $M$ determined by the chart $(U_J, \varphi_J)$ (Definition [[§20 Manifolds in Euclidean Space#^def-20-3|§20.3]]).
+>
+> *Source: Lecture 6*
 
-and the chart, with domain $U_J = M \cap (V_J \times V_J')$, is the restriction to $M$ of the linear projection $\pi_I : \mathbb{R}^{n+k} \to \mathbb{R}^I$,
-
-$$
-\begin{aligned}
-\varphi_J &: U_J \to V_J \subseteq \mathbb{R}^I, &\quad \varphi_J &= \pi_I|_{U_J}, \\
-\varphi_J^{-1} &: V_J \to \mathbb{R}^{n+k}, &\quad \varphi_J^{-1}(u) &= \text{the point with } x_I = u,\ x_J = h_J(u).
-\end{aligned}
-$$
-
-The inverse $\varphi_J^{-1}$ is the parametrization of that piece of $M$ determined by the chart $(U_J, \varphi_J)$ (Definition [[§20 Manifolds in Euclidean Space#^def-20-3|§20.3]]).
+^def-20-4
 
 > [!theorem] Proposition §20.2: Regular Level Sets Are Smooth Manifolds
 > Let $W \subseteq \mathbb{R}^{n+k}$ be open, $F : W \to \mathbb{R}^k$ smooth, and $c \in \mathbb{R}^k$ a regular value. Then the charts $\{(U_J, \varphi_J)\}$ above form a $C^\infty$ atlas on $M = F^{-1}(c)$, and $M$ is a smooth manifold of dimension $n$.

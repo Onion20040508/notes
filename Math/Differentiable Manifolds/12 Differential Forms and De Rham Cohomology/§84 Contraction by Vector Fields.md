@@ -163,7 +163,7 @@ Lecture 33 stated the next lemma as the first step of the proof of Theorem [[§8
 >
 > *The first step* is Lemma [[§84 Contraction by Vector Fields#^lem-84-4|§84.4]](2). The left-hand side has the same property, pointwise: $d\alpha(f\mathbf{X}, g\mathbf{Y})(p) = f(p)\, g(p)\, (d\alpha)_p(\mathbf{X}_p, \mathbf{Y}_p)$. Both sides are additive in $\mathbf{X}$ and in $\mathbf{Y}$ (Lemma [[§84 Contraction by Vector Fields#^lem-84-4|§84.4]](1)).
 >
-> *The second step.* Let $(U, (x^1, \ldots, x^m))$ be a chart, $\partial_a = \partial/\partial x^a$, and $\alpha = \sum_j \alpha_j\, dx^j$ on $U$. The coordinate fields commute, $[\partial_a, \partial_b] = 0$ (Proposition [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], with constant components), and $\alpha(\partial_b) = \alpha_b$, so $\mathcal{R}(\partial_a, \partial_b) = \partial_a \alpha_b - \partial_b \alpha_a$. On the other side, $d\alpha = \sum_{i, j} \partial_i \alpha_j\; dx^i \wedge dx^j$ (Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]]), and $(dx^i \wedge dx^j)(\partial_a, \partial_b) = \delta^i_a \delta^j_b - \delta^i_b \delta^j_a$ (Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]), so
+> *The second step.* Let $(U, (x^1, \ldots, x^m))$ be a chart, $\partial_a = \partial/\partial x^a$, and $\alpha = \sum_j \alpha_j\, dx^j$ on $U$. The coordinate fields commute, $[\partial_a, \partial_b] = 0$ (Proposition [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], with constant components), and $\alpha(\partial_b) = \alpha_b$, so $\mathcal{R}(\partial_a, \partial_b) = \partial_a \alpha_b - \partial_b \alpha_a$. On the other side, $d\alpha = \sum_{i, j} \partial_i \alpha_j\; dx^i \wedge dx^j$ (Corollary [[§81 The Exterior Derivative#^cor-81-7|§81.7]]), and $(dx^i \wedge dx^j)(\partial_a, \partial_b) = \delta^i_a \delta^j_b - \delta^i_b \delta^j_a$ (Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]), so
 >
 > $$
 > d\alpha(\partial_a, \partial_b) = \partial_a \alpha_b - \partial_b \alpha_a = \mathcal{R}(\partial_a, \partial_b) .
@@ -177,11 +177,11 @@ Lecture 33 stated the next lemma as the first step of the proof of Theorem [[§8
 
 ^pf-84-5
 
-*Uses:* [[§84 Contraction by Vector Fields#^lem-84-4|§84.4]], [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§59 Related Vector Fields#^cor-59-8|§59.8]]
+*Uses:* [[§84 Contraction by Vector Fields#^lem-84-4|§84.4]], [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§81 The Exterior Derivative#^cor-81-7|§81.7]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§59 Related Vector Fields#^cor-59-8|§59.8]]
 
 > [!remark]- Connections
 > - The Lie bracket: [[§58 Lie Bracket and Lie Algebra#^def-58-1|Def. §58.1]]; in coordinates, where the coordinate fields commute: [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]].
-> - $d$ in coordinates: [[§81 The Exterior Derivative#^cor-81-6|§81.6]].
+> - $d$ in coordinates: [[§81 The Exterior Derivative#^cor-81-7|§81.7]].
 
 > [!example] Example §84.1: A Check of the Global Formula
 > For $\alpha = u\, dv$ with functions $u, v \in C^\infty(M)$, $d\alpha = du \wedge dv$, so by Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]
@@ -232,7 +232,7 @@ Lecture 33 stated the next lemma as the first step of the proof of Theorem [[§8
 Throughout, $G$ is a Lie group with identity $e$, $L_g$ is left translation by $g$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-2|§60.2]]), $\mathfrak{g} = T_eG$ with the bracket of Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|§60.6]], and for $v \in \mathfrak{g}$, $\mathbf{X}^v$ is the left-invariant extension, $\mathbf{X}^v_g = d(L_g)_e v$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]]). So $\Lambda^k\mathfrak{g}^{\ast} = \Lambda^k T_e^{\ast}G$ is the space of alternating $k$-linear maps on $T_eG$.
 
 > [!definition] Definition §84.2: Left-Invariant Form
-> A $k$-form $\omega$ on $G$ is **left-invariant** if $L_g^{\ast}\omega = \omega$ for all $g \in G$. The set of all smooth left-invariant $k$-forms is denoted $\Omega^k_G$; it is a linear subspace of $\Omega^k(G)$, because each $L_g^{\ast}$ is linear (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](1)).
+> A $k$-form $\omega$ on $G$ is **left-invariant** if $L_g^{\ast}\omega = \omega$ for all $g \in G$. The set of all smooth left-invariant $k$-forms is denoted $\Omega^k_G$; it is a linear subspace of $\Omega^k(G)$, because each $L_g^{\ast}$ is linear (Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](1)).
 >
 > *Source: Assignment 9, Problem 4*
 
@@ -357,11 +357,11 @@ The definition makes sense for $k$-forms that are not assumed smooth (Definition
 ^prop-84-10
 
 > [!proof]+ Proof
-> *(Assignment 9, Problem 4(b), as submitted.)* Let $\omega \in \Omega^k_G$. For every $g \in G$, $L_g^{\ast}(d\omega) = d(L_g^{\ast}\omega) = d\omega$: the first equality is the naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)) for the smooth map $L_g : G \to G$, and the second is $L_g^{\ast}\omega = \omega$.
+> *(Assignment 9, Problem 4(b), as submitted.)* Let $\omega \in \Omega^k_G$. For every $g \in G$, $L_g^{\ast}(d\omega) = d(L_g^{\ast}\omega) = d\omega$: the first equality is the naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)) for the smooth map $L_g : G \to G$, and the second is $L_g^{\ast}\omega = \omega$.
 
 ^pf-84-10
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-7|§81.7]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-8|§81.8]]
 
 > [!theorem] Theorem §84.11: The Exterior Derivative on the Lie Algebra
 > Under the isomorphisms $\Phi$ of Proposition [[§84 Contraction by Vector Fields#^prop-84-9|§84.9]], $d : \Omega^k_G \to \Omega^{k+1}_G$ corresponds to the operator
@@ -425,7 +425,7 @@ The definition makes sense for $k$-forms that are not assumed smooth (Definition
 ^cor-84-12
 
 > [!proof]+ Proof
-> *(The formula of Theorem [[§84 Contraction by Vector Fields#^thm-84-11|§84.11]] is read off for small $k$, together with what $d \circ d = 0$ gives.)* *(1)* For $k = 0$ the sum over $i < j$ in $\{0\}$ is empty. A left-invariant function $f$ satisfies $f \circ L_g = f$, so $f(g) = f(L_g(e)) = f(e)$. *(2)* For $k = 1$ the only pair is $(i, j) = (0, 1)$, with sign $(-1)^{0+1} = -1$: $(D\eta)(v_0, v_1) = -\eta([v_0, v_1])$. For $\theta = \omega^\eta$, $\mathbf{X} = \mathbf{X}^v$ and $\mathbf{Y} = \mathbf{X}^w$, both sides of the second formula are constant functions, by Lemma [[§84 Contraction by Vector Fields#^lem-84-8|§84.8]]: $d\theta$ is left-invariant (Proposition [[§84 Contraction by Vector Fields#^prop-84-10|§84.10]]), and $[\mathbf{X}, \mathbf{Y}]$ is a left-invariant field (Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]]). Their values at $e$ are $(D\eta)(v, w)$ and $-\eta([v, w])$. *(3)* $D \circ D = \Phi \circ d \circ \Psi \circ \Phi \circ d \circ \Psi = \Phi \circ d \circ d \circ \Psi = 0$, by $\Psi \circ \Phi = \mathrm{id}$ and $d \circ d = 0$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](3)). *(4)* By the formula for $k = 2$ and then (2),
+> *(The formula of Theorem [[§84 Contraction by Vector Fields#^thm-84-11|§84.11]] is read off for small $k$, together with what $d \circ d = 0$ gives.)* *(1)* For $k = 0$ the sum over $i < j$ in $\{0\}$ is empty. A left-invariant function $f$ satisfies $f \circ L_g = f$, so $f(g) = f(L_g(e)) = f(e)$. *(2)* For $k = 1$ the only pair is $(i, j) = (0, 1)$, with sign $(-1)^{0+1} = -1$: $(D\eta)(v_0, v_1) = -\eta([v_0, v_1])$. For $\theta = \omega^\eta$, $\mathbf{X} = \mathbf{X}^v$ and $\mathbf{Y} = \mathbf{X}^w$, both sides of the second formula are constant functions, by Lemma [[§84 Contraction by Vector Fields#^lem-84-8|§84.8]]: $d\theta$ is left-invariant (Proposition [[§84 Contraction by Vector Fields#^prop-84-10|§84.10]]), and $[\mathbf{X}, \mathbf{Y}]$ is a left-invariant field (Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]]). Their values at $e$ are $(D\eta)(v, w)$ and $-\eta([v, w])$. *(3)* $D \circ D = \Phi \circ d \circ \Psi \circ \Phi \circ d \circ \Psi = \Phi \circ d \circ d \circ \Psi = 0$, by $\Psi \circ \Phi = \mathrm{id}$ and $d \circ d = 0$ (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](3)). *(4)* By the formula for $k = 2$ and then (2),
 >
 > $$
 > \begin{aligned}\big(D(D\eta)\big)(v_0, v_1, v_2) &= -(D\eta)([v_0, v_1], v_2) + (D\eta)([v_0, v_2], v_1) - (D\eta)([v_1, v_2], v_0) \\
@@ -436,7 +436,7 @@ The definition makes sense for $k$-forms that are not assumed smooth (Definition
 
 ^pf-84-12
 
-*Uses:* [[§84 Contraction by Vector Fields#^lem-84-8|§84.8]], [[§84 Contraction by Vector Fields#^prop-84-10|§84.10]], [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]], [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§84 Contraction by Vector Fields#^thm-84-11|§84.11]]
+*Uses:* [[§84 Contraction by Vector Fields#^lem-84-8|§84.8]], [[§84 Contraction by Vector Fields#^prop-84-10|§84.10]], [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]], [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§84 Contraction by Vector Fields#^thm-84-11|§84.11]]
 
 > [!definition] Definition §84.3: Lie Algebra Cohomology
 > The formula of Theorem [[§84 Contraction by Vector Fields#^thm-84-11|§84.11]] uses only the bracket, so it defines operators $D : \Lambda^k\mathfrak{g}^{\ast} \to \Lambda^{k+1}\mathfrak{g}^{\ast}$ for any finite-dimensional Lie algebra $\mathfrak{g}$. The **cohomology of the Lie algebra** $\mathfrak{g}$ is
@@ -540,8 +540,8 @@ The proof does not use that $\alpha$ vanishes nowhere. The assignment adds, as a
 ^ex-84-3
 
 > [!proof]+ Proof
-> $\alpha(\mathbf{X}) = -\frac{y}{2} + \frac{y}{2} = 0$ and $\alpha(\mathbf{Y}) = \frac{x}{2} - \frac{x}{2} = 0$, and $\mathbf{X}_p$, $\mathbf{Y}_p$ are linearly independent, so they span the plane $\mathcal{K}_p$. By Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]], $d\alpha = \frac12\, dy \wedge dx - \frac12\, dx \wedge dy = -\,dx \wedge dy$, so $d\alpha(\mathbf{X}, \mathbf{Y}) = -\big(dx(\mathbf{X})\, dy(\mathbf{Y}) - dx(\mathbf{Y})\, dy(\mathbf{X})\big) = -1$ (Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]). By Example [[§59 Related Vector Fields#^ex-59-2|§59.2]](1), $[\mathbf{X}, \mathbf{Y}] = \partial/\partial z$, and $\alpha(\partial/\partial z) = 1$, as Lemma [[§84 Contraction by Vector Fields#^lem-84-13|§84.13]] predicts. Finally $\alpha \wedge d\alpha = -\,dz \wedge dx \wedge dy = -\,dx \wedge dy \wedge dz$, the other two terms of $\alpha$ containing $dx$ or $dy$ twice.
+> $\alpha(\mathbf{X}) = -\frac{y}{2} + \frac{y}{2} = 0$ and $\alpha(\mathbf{Y}) = \frac{x}{2} - \frac{x}{2} = 0$, and $\mathbf{X}_p$, $\mathbf{Y}_p$ are linearly independent, so they span the plane $\mathcal{K}_p$. By Corollary [[§81 The Exterior Derivative#^cor-81-7|§81.7]], $d\alpha = \frac12\, dy \wedge dx - \frac12\, dx \wedge dy = -\,dx \wedge dy$, so $d\alpha(\mathbf{X}, \mathbf{Y}) = -\big(dx(\mathbf{X})\, dy(\mathbf{Y}) - dx(\mathbf{Y})\, dy(\mathbf{X})\big) = -1$ (Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]]). By Example [[§59 Related Vector Fields#^ex-59-2|§59.2]](1), $[\mathbf{X}, \mathbf{Y}] = \partial/\partial z$, and $\alpha(\partial/\partial z) = 1$, as Lemma [[§84 Contraction by Vector Fields#^lem-84-13|§84.13]] predicts. Finally $\alpha \wedge d\alpha = -\,dz \wedge dx \wedge dy = -\,dx \wedge dy \wedge dz$, the other two terms of $\alpha$ containing $dx$ or $dy$ twice.
 
 ^pf-ex-84-3
 
-*Uses:* [[§81 The Exterior Derivative#^cor-81-6|§81.6]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§59 Related Vector Fields#^ex-59-2|Ex. §59.2]], [[§84 Contraction by Vector Fields#^lem-84-13|§84.13]]
+*Uses:* [[§81 The Exterior Derivative#^cor-81-7|§81.7]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§59 Related Vector Fields#^ex-59-2|Ex. §59.2]], [[§84 Contraction by Vector Fields#^lem-84-13|§84.13]]

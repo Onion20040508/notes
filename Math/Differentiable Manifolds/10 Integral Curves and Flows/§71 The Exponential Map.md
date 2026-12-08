@@ -258,12 +258,12 @@ This explains the name: it is an exponential law. In particular $\exp(0) = e$ an
 *Uses:* [[§71 The Exponential Map#^lem-71-5|§71.5]]
 
 > [!theorem] Lemma §71.8: Integral Curves of a Left-Invariant Field on a Lie Subgroup
-> Let $H$ be a Lie group and $G \subseteq H$ a subgroup that is a Lie group with the inclusion $\iota : G \hookrightarrow H$ smooth and $d\iota_e$ injective — a Lie subgroup (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|§61.3]]), as in Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-7|§61.7]] — so that $\mathfrak{g} = T_eG$ is identified with $d\iota_e(\mathfrak{g}) \subseteq \mathfrak{h} = T_eH$. For $A \in \mathfrak{g}$ let $\mathbf{A}^G \in \mathfrak{X}(G)$ and $\mathbf{A}^H \in \mathfrak{X}(H)$ be the left-invariant fields with $\mathbf{A}^G_e = A$ and $\mathbf{A}^H_e = d\iota_e(A)$ (the fields written $\mathbf{X}^A$ in the notation of this section, one on each group). Then $\mathbf{A}^G$ is $\iota$-related to $\mathbf{A}^H$, and for every integral curve $\gamma$ of $\mathbf{A}^G$, $\iota \circ \gamma$ is an integral curve of $\mathbf{A}^H$.
+> Let $H$ be a Lie group and $G \subseteq H$ a subgroup that is a Lie group with the inclusion $\iota : G \hookrightarrow H$ smooth and $d\iota_e$ injective — a Lie subgroup (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|§61.3]]), as in Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]] — so that $\mathfrak{g} = T_eG$ is identified with $d\iota_e(\mathfrak{g}) \subseteq \mathfrak{h} = T_eH$. For $A \in \mathfrak{g}$ let $\mathbf{A}^G \in \mathfrak{X}(G)$ and $\mathbf{A}^H \in \mathfrak{X}(H)$ be the left-invariant fields with $\mathbf{A}^G_e = A$ and $\mathbf{A}^H_e = d\iota_e(A)$ (the fields written $\mathbf{X}^A$ in the notation of this section, one on each group). Then $\mathbf{A}^G$ is $\iota$-related to $\mathbf{A}^H$, and for every integral curve $\gamma$ of $\mathbf{A}^G$, $\iota \circ \gamma$ is an integral curve of $\mathbf{A}^H$.
 
 ^lem-71-8
 
 > [!proof]+ Proof
-> *(Assignment 7, Problem 5(a): the submitted solution. The relatedness is also Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-1|§61.1]] for the morphism $\iota$, and the second statement Proposition [[§70 Complete Vector Fields#^prop-70-10|§70.10]]; the solution proves both directly.)* $\iota$ is a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]), and by Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]]
+> *(Assignment 7, Problem 5(a): the submitted solution. The relatedness is also Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]] for the morphism $\iota$, and the second statement Proposition [[§70 Complete Vector Fields#^prop-70-10|§70.10]]; the solution proves both directly.)* $\iota$ is a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]), and by Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]]
 >
 > $$
 > \mathbf{A}^G_g = d(L_g)_e(A) \quad (g \in G), \qquad \mathbf{A}^H_h = d(L_h)_e\big(d\iota_e(A)\big) \quad (h \in H),
@@ -293,7 +293,7 @@ This explains the name: it is an exponential law. In particular $\exp(0) = e$ an
 
 ^pf-71-8
 
-*Uses:* [[§61 Lie Group Morphisms and Linear Groups#^lem-61-1|§61.1]], [[§70 Complete Vector Fields#^prop-70-10|§70.10]], [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|Def. §61.2]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|Def. §60.5]]
+*Uses:* [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]], [[§70 Complete Vector Fields#^prop-70-10|§70.10]], [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|Def. §61.2]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|Def. §60.5]]
 
 > [!theorem] Corollary §71.9: The Exponential Map of a Lie Subgroup
 > In the setting of Lemma [[§71 The Exponential Map#^lem-71-8|§71.8]], for $A \in \mathfrak{g}$ and $t \in \mathbb{R}$,
@@ -321,14 +321,14 @@ This explains the name: it is an exponential law. In particular $\exp(0) = e$ an
 ^cor-71-10
 
 > [!proof]+ Proof
-> *(Not from the assignment; filled in: the proof of Corollary [[§71 The Exponential Map#^cor-71-9|§71.9]] with $F$ in place of $\iota$.)* Let $\mathbf{X}^A \in \mathfrak{X}(H)$ and $\mathbf{Y}^{\tilde A} \in \mathfrak{X}(G)$, $\tilde A = dF_e(A)$, be the left-invariant extensions; they are $F$-related (Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-1|§61.1]]). The integral curve $t \mapsto \exp_H(tA)$ of $\mathbf{X}^A$ starting at $e$ is defined on $\mathbb{R}$ (Theorem [[§70 Complete Vector Fields#^thm-70-11|§70.11]], Proposition [[§71 The Exponential Map#^prop-71-2|§71.2]]), so $t \mapsto F(\exp_H(tA))$ is an integral curve of $\mathbf{Y}^{\tilde A}$ on $\mathbb{R}$ (Proposition [[§70 Complete Vector Fields#^prop-70-10|§70.10]]) starting at $F(e) = e$. By Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]] it is $t \mapsto \exp_G(t\tilde A)$ (Proposition [[§71 The Exponential Map#^prop-71-2|§71.2]]); take $t = 1$.
+> *(Not from the assignment; filled in: the proof of Corollary [[§71 The Exponential Map#^cor-71-9|§71.9]] with $F$ in place of $\iota$.)* Let $\mathbf{X}^A \in \mathfrak{X}(H)$ and $\mathbf{Y}^{\tilde A} \in \mathfrak{X}(G)$, $\tilde A = dF_e(A)$, be the left-invariant extensions; they are $F$-related (Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]]). The integral curve $t \mapsto \exp_H(tA)$ of $\mathbf{X}^A$ starting at $e$ is defined on $\mathbb{R}$ (Theorem [[§70 Complete Vector Fields#^thm-70-11|§70.11]], Proposition [[§71 The Exponential Map#^prop-71-2|§71.2]]), so $t \mapsto F(\exp_H(tA))$ is an integral curve of $\mathbf{Y}^{\tilde A}$ on $\mathbb{R}$ (Proposition [[§70 Complete Vector Fields#^prop-70-10|§70.10]]) starting at $F(e) = e$. By Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]] it is $t \mapsto \exp_G(t\tilde A)$ (Proposition [[§71 The Exponential Map#^prop-71-2|§71.2]]); take $t = 1$.
 
 ^pf-71-10
 
-*Uses:* [[§71 The Exponential Map#^cor-71-9|§71.9]], [[§61 Lie Group Morphisms and Linear Groups#^lem-61-1|§61.1]], [[§70 Complete Vector Fields#^thm-70-11|§70.11]], [[§71 The Exponential Map#^prop-71-2|§71.2]], [[§70 Complete Vector Fields#^prop-70-10|§70.10]], [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]]
+*Uses:* [[§71 The Exponential Map#^cor-71-9|§71.9]], [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]], [[§70 Complete Vector Fields#^thm-70-11|§70.11]], [[§71 The Exponential Map#^prop-71-2|§71.2]], [[§70 Complete Vector Fields#^prop-70-10|§70.10]], [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]]
 
 > [!theorem] Proposition §71.11: Integral Curves of Left-Invariant Fields on a Linear Group
-> Let $G \subseteq \mathrm{GL}(n, \mathbb{R})$ be a linear group that is a Lie subgroup (Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-7|§61.7]]), with $\mathfrak{g}$ identified with a subspace of $\operatorname{Mat}(n, \mathbb{R})$, and $A \in \mathfrak{g}$. For every $g \in G$ the integral curve of the left-invariant field $\mathbf{A}^G$ (with $\mathbf{A}^G_e = A$, as in Lemma [[§71 The Exponential Map#^lem-71-8|§71.8]]) starting at $g$ is
+> Let $G \subseteq \mathrm{GL}(n, \mathbb{R})$ be a linear group that is a Lie subgroup (Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]]), with $\mathfrak{g}$ identified with a subspace of $\operatorname{Mat}(n, \mathbb{R})$, and $A \in \mathfrak{g}$. For every $g \in G$ the integral curve of the left-invariant field $\mathbf{A}^G$ (with $\mathbf{A}^G_e = A$, as in Lemma [[§71 The Exponential Map#^lem-71-8|§71.8]]) starting at $g$ is
 >
 > $$
 > t \longmapsto g\, e^{tA} = g \Big(\sum_{\ell=0}^\infty \frac{t^\ell}{\ell!} A^\ell\Big), \qquad t \in \mathbb{R} .
@@ -368,7 +368,7 @@ This explains the name: it is an exponential law. In particular $\exp(0) = e$ an
 *Uses:* [[§71 The Exponential Map#^lem-71-6|§71.6]], [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|Ex. §60.1]], [[§70 Complete Vector Fields#^thm-70-11|§70.11]], [[§71 The Exponential Map#^lem-71-8|§71.8]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]], [[§71 The Exponential Map#^lem-71-5|§71.5]]
 
 > [!theorem] Theorem §71.12: The Exponential Map of a Linear Group
-> Let $G \subseteq \mathrm{GL}(n, \mathbb{R})$ be a linear group (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]) that is a Lie subgroup (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|§61.3]]; Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-7|§61.7]]), and $A \in \mathfrak{g}$, a matrix. Then
+> Let $G \subseteq \mathrm{GL}(n, \mathbb{R})$ be a linear group (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]) that is a Lie subgroup (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|§61.3]]; Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]]), and $A \in \mathfrak{g}$, a matrix. Then
 >
 > $$
 > \exp(A) = \sum_{\ell=0}^\infty \frac{1}{\ell!} A^\ell ,
@@ -452,7 +452,7 @@ This explains the name: it is an exponential law. In particular $\exp(0) = e$ an
 >
 > *(1).* Let $A \in T_I\mathrm{O}(n)$. The curve $t \mapsto \exp(tA)$ is an integral curve in $\mathrm{O}(n)$ (Proposition [[§71 The Exponential Map#^prop-71-2|§71.2]]), so it is continuous. Every $g \in \mathrm{O}(n)$ has $\det(g)^2 = \det(g)\det(g^{\mathsf T}) = \det I = 1$, so $\det g = \pm 1$. Hence $t \mapsto \det \exp(tA)$ is a continuous function $\mathbb{R} \to \{1, -1\}$ with the value $\det I = 1$ at $t = 0$; by the intermediate value theorem it is constant, and $\det \exp(A) = 1$: $\exp(A) \in \mathrm{SO}(n)$ (Definition [[§11 Topological Groups and Classical Matrix Groups#^def-11-8|§11.8]]). The matrix $\mathrm{diag}(-1, 1, \ldots, 1)$ is orthogonal with determinant $-1$, so $\mathrm{O}(n) \setminus \mathrm{SO}(n)$ is not empty.
 >
-> *(2), the exponential.* $\mathrm{SL}(2, \mathbb{R})$ is a linear group that is a Lie subgroup of $\mathrm{GL}(2, \mathbb{R})$ (Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-7|§61.7]]), with $\mathfrak{sl}(2, \mathbb{R}) = \{ A \in \operatorname{Mat}(2, \mathbb{R}) : \operatorname{tr} A = 0 \}$ (Theorem [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]]); so $\exp(A) = \sum_{\ell \ge 0} A^\ell/\ell!$ (Theorem [[§71 The Exponential Map#^thm-71-12|§71.12]]).
+> *(2), the exponential.* $\mathrm{SL}(2, \mathbb{R})$ is a linear group that is a Lie subgroup of $\mathrm{GL}(2, \mathbb{R})$ (Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]]), with $\mathfrak{sl}(2, \mathbb{R}) = \{ A \in \operatorname{Mat}(2, \mathbb{R}) : \operatorname{tr} A = 0 \}$ (Theorem [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]]); so $\exp(A) = \sum_{\ell \ge 0} A^\ell/\ell!$ (Theorem [[§71 The Exponential Map#^thm-71-12|§71.12]]).
 >
 > *(2), the series for a traceless matrix.* Let $A = \begin{psmallmatrix} a & b \\ c & -a \end{psmallmatrix}$ and $d = \det A = -a^2 - bc$. Then
 >
@@ -578,7 +578,7 @@ What is always true is the following local statement.
 >
 > 1. $e^{A(a, b, c)} = I + A + \tfrac12 A^2 = u\big( a,\ b,\ c + \tfrac{ab}{2} \big)$. So the matrix exponential maps $\mathfrak{h}_3$ bijectively onto $H_3$, with inverse $u(x, y, z) \mapsto A\big( x,\ y,\ z - \tfrac{xy}{2} \big)$.
 > 2. $u(x, y, z)\, u(x', y', z') = u(x + x',\ y + y',\ z + z' + xy')$ and $u(x, y, z)^{-1} = u(-x,\ -y,\ -z + xy)$. So $H_3$ is a subgroup of $\mathrm{GL}(3, \mathbb{R})$, the *Heisenberg group*; and if $u(x, y, z) = e^{A}$, then $u(x, y, z)^{-1} = e^{-A}$.
-> 3. $H_3$ is a closed regular submanifold of $\mathrm{GL}(3, \mathbb{R})$ of dimension $3$, with the global chart $(g_{12}, g_{23}, g_{13})|_{H_3}$, whose inverse is $u : \mathbb{R}^3 \to H_3$. So $H_3$ is an embedded Lie subgroup of $\mathrm{GL}(3, \mathbb{R})$ (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]]), diffeomorphic to $\mathbb{R}^3$.
+> 3. $H_3$ is a closed regular submanifold of $\mathrm{GL}(3, \mathbb{R})$ of dimension $3$, with the global chart $(g_{12}, g_{23}, g_{13})|_{H_3}$, whose inverse is $u : \mathbb{R}^3 \to H_3$. So $H_3$ is an embedded Lie subgroup of $\mathrm{GL}(3, \mathbb{R})$ (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]), diffeomorphic to $\mathbb{R}^3$.
 > 4. $T_IH_3 = \mathfrak{h}_3$, and the exponential map of the Lie group $H_3$ is the matrix exponential of (1). So $\exp : \mathfrak{h}_3 \to H_3$ is a diffeomorphism.
 
 ^ex-71-3
@@ -629,7 +629,7 @@ What is always true is the following local statement.
 > H_3 = \big\{\, g \in \mathrm{GL}(3, \mathbb{R}) : g_{11} = g_{22} = g_{33} = 1,\ g_{21} = g_{31} = g_{32} = 0 \,\big\} :
 > $$
 >
-> a matrix with these six entries is $u(g_{12}, g_{23}, g_{13})$. So $H_3$ is cut out, in one chart whose domain is all of $\mathrm{GL}(3, \mathbb{R})$, by setting six of the nine coordinates equal to constants: it is a regular submanifold of codimension $6$, with induced chart the remaining three coordinates $(g_{12}, g_{23}, g_{13})|_{H_3}$ (Proposition [[§37 Regular Submanifolds#^prop-37-2|§37.2]], Proposition [[§37 Regular Submanifolds#^prop-37-3|§37.3]]). This chart is defined on all of $H_3$, has image $\mathbb{R}^3$, and its inverse is $u$; so $u : \mathbb{R}^3 \to H_3$ is a diffeomorphism (Proposition [[§28 Derivations and the Abstract Tangent Space#^prop-28-9|§28.9]]). $H_3$ is closed in $\mathrm{GL}(3, \mathbb{R})$, as the set where six continuous functions take prescribed values. Being a subgroup by (2), it is an embedded Lie subgroup (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]]).
+> a matrix with these six entries is $u(g_{12}, g_{23}, g_{13})$. So $H_3$ is cut out, in one chart whose domain is all of $\mathrm{GL}(3, \mathbb{R})$, by setting six of the nine coordinates equal to constants: it is a regular submanifold of codimension $6$, with induced chart the remaining three coordinates $(g_{12}, g_{23}, g_{13})|_{H_3}$ (Proposition [[§37 Regular Submanifolds#^prop-37-2|§37.2]], Proposition [[§37 Regular Submanifolds#^prop-37-3|§37.3]]). This chart is defined on all of $H_3$, has image $\mathbb{R}^3$, and its inverse is $u$; so $u : \mathbb{R}^3 \to H_3$ is a diffeomorphism (Proposition [[§28 Derivations and the Abstract Tangent Space#^prop-28-9|§28.9]]). $H_3$ is closed in $\mathrm{GL}(3, \mathbb{R})$, as the set where six continuous functions take prescribed values. Being a subgroup by (2), it is an embedded Lie subgroup (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]).
 >
 > The submitted solution reaches the Lie group structure by hand, which shows what the proposition does in this case: in the chart $(x, y, z)$, by $(\star)$ and the formula for inverses, multiplication and inversion are the polynomial maps
 >
@@ -643,7 +643,7 @@ What is always true is the following local statement.
 
 ^pf-ex-71-3
 
-*Uses:* [[§71 The Exponential Map#^lem-71-7|§71.7]], [[§71 The Exponential Map#^lem-71-6|§71.6]], [[§37 Regular Submanifolds#^prop-37-2|§37.2]], [[§37 Regular Submanifolds#^prop-37-3|§37.3]], [[§28 Derivations and the Abstract Tangent Space#^prop-28-9|§28.9]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]], [[§71 The Exponential Map#^thm-71-12|§71.12]]
+*Uses:* [[§71 The Exponential Map#^lem-71-7|§71.7]], [[§71 The Exponential Map#^lem-71-6|§71.6]], [[§37 Regular Submanifolds#^prop-37-2|§37.2]], [[§37 Regular Submanifolds#^prop-37-3|§37.3]], [[§28 Derivations and the Abstract Tangent Space#^prop-28-9|§28.9]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]], [[§71 The Exponential Map#^thm-71-12|§71.12]]
 
 For the Heisenberg group the exponential map is a diffeomorphism; for $\mathrm{SL}(2, \mathbb{R})$ it is not even surjective (Example [[§71 The Exponential Map#^ex-71-2|§71.2]]).
 
@@ -710,7 +710,7 @@ This is the correction to the false rule $\exp(A + B) = \exp(A)\exp(B)$ of the r
 > \mathbf{X} = \frac{\partial}{\partial a} - \frac{b}{2}\, \frac{\partial}{\partial c}, \qquad \mathbf{Y} = \frac{\partial}{\partial b} + \frac{a}{2}\, \frac{\partial}{\partial c}, \qquad \mathbf{Z} = \frac{\partial}{\partial c} .
 > $$
 >
-> They satisfy $[\mathbf{X}, \mathbf{Y}] = \mathbf{Z}$ and $[\mathbf{X}, \mathbf{Z}] = [\mathbf{Y}, \mathbf{Z}] = 0$, the relations of the matrices $m_X$, $m_Y$, $m_Z$, as Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-7|§61.7]] requires. With $(a, b, c)$ renamed $(x, y, z)$, $\mathbf{X}$ and $\mathbf{Y}$ are the two fields of Example [[§59 Related Vector Fields#^ex-59-2|§59.2]].
+> They satisfy $[\mathbf{X}, \mathbf{Y}] = \mathbf{Z}$ and $[\mathbf{X}, \mathbf{Z}] = [\mathbf{Y}, \mathbf{Z}] = 0$, the relations of the matrices $m_X$, $m_Y$, $m_Z$, as Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]] requires. With $(a, b, c)$ renamed $(x, y, z)$, $\mathbf{X}$ and $\mathbf{Y}$ are the two fields of Example [[§59 Related Vector Fields#^ex-59-2|§59.2]].
 >
 > *Source: not from the assignment*
 
@@ -762,7 +762,7 @@ The classical groups through the course: defined in [[§11 Topological Groups an
 > with $R(\theta)$ the rotation of Example [[§41 Embeddings#^ex-41-3|§41.3]].
 >
 > 3. $K = \exp(\mathfrak{k}) = \mathrm{SO}(2)$, $A = \exp(\mathfrak{a}) = \big\{ \begin{psmallmatrix} s & 0 \\ 0 & s^{-1} \end{psmallmatrix} : s > 0 \big\}$ and $N = \exp(\mathfrak{n}) = \{ n(b) : b \in \mathbb{R} \}$ are subgroups of $\mathrm{SL}(2, \mathbb{R})$, with $a(\lambda)\, a(\lambda') = a(\lambda + \lambda')$ and $n(b)\, n(b') = n(b + b')$.
-> 4. $\exp : \mathfrak{a} \to A$ and $\exp : \mathfrak{n} \to N$ are bijections. $A$ and $N$ are regular submanifolds of $\mathrm{SL}(2, \mathbb{R})$ of dimension $1$, with the global charts $g \mapsto \log g_{11}$ on $A$ and $g \mapsto g_{12}$ on $N$, for which these exponentials are diffeomorphisms. So $A$ and $N$ are embedded Lie subgroups of $\mathrm{SL}(2, \mathbb{R})$ (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]]), and $\lambda \mapsto a(\lambda)$, $b \mapsto n(b)$ are isomorphisms of Lie groups from $(\mathbb{R}, +)$.
+> 4. $\exp : \mathfrak{a} \to A$ and $\exp : \mathfrak{n} \to N$ are bijections. $A$ and $N$ are regular submanifolds of $\mathrm{SL}(2, \mathbb{R})$ of dimension $1$, with the global charts $g \mapsto \log g_{11}$ on $A$ and $g \mapsto g_{12}$ on $N$, for which these exponentials are diffeomorphisms. So $A$ and $N$ are embedded Lie subgroups of $\mathrm{SL}(2, \mathbb{R})$ (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]), and $\lambda \mapsto a(\lambda)$, $b \mapsto n(b)$ are isomorphisms of Lie groups from $(\mathbb{R}, +)$.
 
 ^ex-71-5
 
@@ -804,11 +804,11 @@ The classical groups through the course: defined in [[§11 Topological Groups an
 >
 > are smooth on open subsets of $\operatorname{Mat}(2, \mathbb{R})$ containing $A$ and $N$, and $L_A(a(\lambda)) = \log e^{\lambda} = \lambda$, $L_N(n(b)) = b$. By Lemma [[§41 Embeddings#^lem-41-6|§41.6]](2), $a$ and $n$ are embeddings. (Directly, as in the submitted solution: the derivatives $(e^{\lambda}, 0, 0, -e^{-\lambda})$ and $(0, 1, 0, 0)$ of their coordinate representations never vanish, so they are immersions; and the inverses $a^{-1} = L_A|_A$, $n^{-1} = L_N|_N$ are restrictions of continuous functions.) So $A$ and $N$ are regular submanifolds of $\operatorname{Mat}(2, \mathbb{R})$ of dimension $1$ (Theorem [[§41 Embeddings#^thm-41-1|§41.1]]), and $a : \mathbb{R} \to A$, $n : \mathbb{R} \to N$ are diffeomorphisms (Corollary [[§41 Embeddings#^cor-41-3|§41.3]]); their inverses $\log g_{11}$ and $g_{12}$ are global charts (Lemma [[§36 Submersions#^lem-36-5|§36.5]]).
 >
-> *(4), into $\mathrm{SL}(2, \mathbb{R})$.* $\mathrm{SL}(2, \mathbb{R}) = \det^{-1}(1)$ is a regular submanifold of $\operatorname{Mat}(2, \mathbb{R})$ (Corollary [[§12 The Classical Groups Are Topological Manifolds#^cor-12-3|§12.3]], Theorem [[§38 The Regular Value Theorem for Manifolds#^thm-38-2|§38.2]]), and $A, N \subseteq \mathrm{SL}(2, \mathbb{R})$. So $A$ and $N$ are regular submanifolds of $\mathrm{SL}(2, \mathbb{R})$, with the same smooth structures (Corollary [[§41 Embeddings#^cor-41-8|§41.8]]; the submitted solution argues through the inclusions, as in Lemma [[§41 Embeddings#^lem-41-7|§41.7]]). Being subgroups, they are embedded Lie subgroups (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]]). The diffeomorphisms $a$ and $n$ are group morphisms from $(\mathbb{R}, +)$ by (3), with smooth inverses: isomorphisms of Lie groups.
+> *(4), into $\mathrm{SL}(2, \mathbb{R})$.* $\mathrm{SL}(2, \mathbb{R}) = \det^{-1}(1)$ is a regular submanifold of $\operatorname{Mat}(2, \mathbb{R})$ (Corollary [[§12 The Classical Groups Are Topological Manifolds#^cor-12-3|§12.3]], Theorem [[§38 The Regular Value Theorem for Manifolds#^thm-38-2|§38.2]]), and $A, N \subseteq \mathrm{SL}(2, \mathbb{R})$. So $A$ and $N$ are regular submanifolds of $\mathrm{SL}(2, \mathbb{R})$, with the same smooth structures (Corollary [[§41 Embeddings#^cor-41-8|§41.8]]; the submitted solution argues through the inclusions, as in Lemma [[§41 Embeddings#^lem-41-7|§41.7]]). Being subgroups, they are embedded Lie subgroups (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]). The diffeomorphisms $a$ and $n$ are group morphisms from $(\mathbb{R}, +)$ by (3), with smooth inverses: isomorphisms of Lie groups.
 
 ^pf-ex-71-5
 
-*Uses:* [[§71 The Exponential Map#^thm-71-12|§71.12]], [[§71 The Exponential Map#^lem-71-7|§71.7]], [[§41 Embeddings#^ex-41-3|Ex. §41.3]], [[§41 Embeddings#^lem-41-6|§41.6]], [[§41 Embeddings#^thm-41-1|§41.1]], [[§41 Embeddings#^cor-41-3|§41.3]], [[§36 Submersions#^lem-36-5|§36.5]], [[§12 The Classical Groups Are Topological Manifolds#^cor-12-3|§12.3]], [[§38 The Regular Value Theorem for Manifolds#^thm-38-2|§38.2]], [[§41 Embeddings#^cor-41-8|§41.8]], [[§41 Embeddings#^lem-41-7|§41.7]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]]
+*Uses:* [[§71 The Exponential Map#^thm-71-12|§71.12]], [[§71 The Exponential Map#^lem-71-7|§71.7]], [[§41 Embeddings#^ex-41-3|Ex. §41.3]], [[§41 Embeddings#^lem-41-6|§41.6]], [[§41 Embeddings#^thm-41-1|§41.1]], [[§41 Embeddings#^cor-41-3|§41.3]], [[§36 Submersions#^lem-36-5|§36.5]], [[§12 The Classical Groups Are Topological Manifolds#^cor-12-3|§12.3]], [[§38 The Regular Value Theorem for Manifolds#^thm-38-2|§38.2]], [[§41 Embeddings#^cor-41-8|§41.8]], [[§41 Embeddings#^lem-41-7|§41.7]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]
 
 > [!theorem] Proposition §71.15: The Iwasawa Decomposition of $\mathrm{SL}({2,\mathbb{R}})$
 > With $K = \mathrm{SO}(2)$, $A$ and $N$ as in Example [[§71 The Exponential Map#^ex-71-5|§71.5]], the map
@@ -834,7 +834,7 @@ The classical groups through the course: defined in [[§11 Topological Groups an
 > [!proof]+ Proof
 > *(Assignment 8, Problem 3(c): the submitted solution.)* By Examples [[§41 Embeddings#^ex-41-3|§41.3]] and [[§71 The Exponential Map#^ex-71-5|§71.5]], $K$, $A$, $N$ are $1$-dimensional regular submanifolds of $\operatorname{Mat}(2, \mathbb{R})$, so $K \times A \times N$ is a $3$-dimensional manifold (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-8|§19.8]]), and $\dim \mathrm{SL}(2, \mathbb{R}) = 3$.
 >
-> *$\Phi$ is smooth.* Matrix multiplication $\operatorname{Mat}(2, \mathbb{R})^3 \to \operatorname{Mat}(2, \mathbb{R})$, $(X, Y, Z) \mapsto XYZ$, is smooth, since each entry of $XYZ$ is a polynomial in the $12$ entries of $X$, $Y$, $Z$. The inclusions of $K$, $A$, $N$ into $\operatorname{Mat}(2, \mathbb{R})$ are smooth (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](1)), so their product $K \times A \times N \to \operatorname{Mat}(2, \mathbb{R})^3$ is smooth, as in the proof of Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]]. So $\Phi$ is smooth as a map into $\operatorname{Mat}(2, \mathbb{R})$. Since $\det(kan) = \det k \det a \det n = 1$, it has values in the regular submanifold $\mathrm{SL}(2, \mathbb{R})$, so it is smooth as a map into $\mathrm{SL}(2, \mathbb{R})$ (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](2)).
+> *$\Phi$ is smooth.* Matrix multiplication $\operatorname{Mat}(2, \mathbb{R})^3 \to \operatorname{Mat}(2, \mathbb{R})$, $(X, Y, Z) \mapsto XYZ$, is smooth, since each entry of $XYZ$ is a polynomial in the $12$ entries of $X$, $Y$, $Z$. The inclusions of $K$, $A$, $N$ into $\operatorname{Mat}(2, \mathbb{R})$ are smooth (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](1)), so their product $K \times A \times N \to \operatorname{Mat}(2, \mathbb{R})^3$ is smooth, as in the proof of Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]. So $\Phi$ is smooth as a map into $\operatorname{Mat}(2, \mathbb{R})$. Since $\det(kan) = \det k \det a \det n = 1$, it has values in the regular submanifold $\mathrm{SL}(2, \mathbb{R})$, so it is smooth as a map into $\mathrm{SL}(2, \mathbb{R})$ (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](2)).
 >
 > *$\Phi$ is bijective.* For $\theta, \lambda, b \in \mathbb{R}$ write $c = \cos\theta$, $s = \sin\theta$, $u_1 = (c, s)^{\mathsf T}$, $u_2 = (-s, c)^{\mathsf T}$. Then
 >
@@ -866,7 +866,7 @@ The classical groups through the course: defined in [[§11 Topological Groups an
 >
 > So $kan = g$ has exactly one solution $(k, a, n) \in K \times A \times N$, the one of the statement: $\Phi$ is bijective, with the inverse displayed there.
 >
-> *$\Phi^{-1}$ is smooth.* On the open set $W = \{ g \in \operatorname{Mat}(2, \mathbb{R}) : g_{11}^2 + g_{21}^2 > 0 \}$, which contains $\mathrm{SL}(2, \mathbb{R})$, each of the three components of the displayed formula is a smooth map into $\operatorname{Mat}(2, \mathbb{R})$, since $r = \sqrt{g_{11}^2 + g_{21}^2}$ is smooth and positive on $W$. Restricted to $\mathrm{SL}(2, \mathbb{R})$ they are smooth (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](1)) and take values in the regular submanifolds $K$, $A$, $N$ of $\operatorname{Mat}(2, \mathbb{R})$, so they are smooth as maps into $K$, $A$, $N$ (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](2)). A map into a product manifold is smooth when its components are (as in the proof of Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]]). So $\Phi^{-1}$ is smooth, and $\Phi$ is a diffeomorphism.
+> *$\Phi^{-1}$ is smooth.* On the open set $W = \{ g \in \operatorname{Mat}(2, \mathbb{R}) : g_{11}^2 + g_{21}^2 > 0 \}$, which contains $\mathrm{SL}(2, \mathbb{R})$, each of the three components of the displayed formula is a smooth map into $\operatorname{Mat}(2, \mathbb{R})$, since $r = \sqrt{g_{11}^2 + g_{21}^2}$ is smooth and positive on $W$. Restricted to $\mathrm{SL}(2, \mathbb{R})$ they are smooth (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](1)) and take values in the regular submanifolds $K$, $A$, $N$ of $\operatorname{Mat}(2, \mathbb{R})$, so they are smooth as maps into $K$, $A$, $N$ (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](2)). A map into a product manifold is smooth when its components are (as in the proof of Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]). So $\Phi^{-1}$ is smooth, and $\Phi$ is a diffeomorphism.
 >
 > *$\Phi$ is not a group morphism.* Let $k = R(\tfrac{\pi}{2}) = \begin{psmallmatrix} 0 & -1 \\ 1 & 0 \end{psmallmatrix} \in K$ and $n = n(1) = \begin{psmallmatrix} 1 & 1 \\ 0 & 1 \end{psmallmatrix} \in N$. In the product group, $(I, I, n)\,(k, I, I) = (k, I, n)$, so
 >
@@ -878,7 +878,7 @@ The classical groups through the course: defined in [[§11 Topological Groups an
 
 ^pf-71-15
 
-*Uses:* [[§41 Embeddings#^ex-41-3|Ex. §41.3]], [[§71 The Exponential Map#^ex-71-5|Ex. §71.5]], [[§19 Smooth Functions and Smooth Maps#^def-19-8|Def. §19.8]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-4|§61.4]]
+*Uses:* [[§41 Embeddings#^ex-41-3|Ex. §41.3]], [[§71 The Exponential Map#^ex-71-5|Ex. §71.5]], [[§19 Smooth Functions and Smooth Maps#^def-19-8|Def. §19.8]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]
 
 The inverse is the Gram–Schmidt process applied to the columns $g_1, g_2$ of $g$: $u_1 = g_1/|g_1|$ and the unit vector $u_2$ orthogonal to it are the columns of $k$, $r = |g_1|$ is the stretch, and $g_2 = r b\, u_1 + r^{-1} u_2$. In other words $g = k \cdot (an)$ is the factorization of $g$ into a rotation and an upper triangular matrix with positive diagonal (the $QR$ factorization). The decomposition generalizes to many other groups, under the name *Iwasawa decomposition*.
 

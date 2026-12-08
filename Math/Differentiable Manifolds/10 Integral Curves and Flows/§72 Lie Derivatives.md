@@ -699,13 +699,13 @@ The statement is local, so on a manifold it holds in any chart at $p$, with the 
 >
 > in components, $\big( \mathcal{L}_{\mathbf{X}^A}\mathbf{V} \big)^i = \mathbf{X}^A(V^i) - \sum_j V^j a_{ji}$.
 >
-> 3. For $\mathbf{V} = \mathbf{X}^B$: $\mathcal{L}_{\mathbf{X}^A}\mathbf{X}^B = \mathbf{X}^{[A, B]}$, in agreement with Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-9|§61.9]] and Theorem [[§72 Lie Derivatives#^thm-72-6|§72.6]].
+> 3. For $\mathbf{V} = \mathbf{X}^B$: $\mathcal{L}_{\mathbf{X}^A}\mathbf{X}^B = \mathbf{X}^{[A, B]}$, in agreement with Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-10|§61.10]] and Theorem [[§72 Lie Derivatives#^thm-72-6|§72.6]].
 
 ^prop-72-14
 
 > [!remark]- Connections
 > - The flow $p \mapsto p\,e^{tA}$ is the solution of the linear system $x' = xA$: [[Matrix Exponential Solution]].
-> - The bracket of two linear fields, computed with derivations: [[§61 Lie Group Morphisms and Linear Groups#^prop-61-9|§61.9]].
+> - The bracket of two linear fields, computed with derivations: [[§61 Lie Group Morphisms and Linear Groups#^prop-61-10|§61.10]].
 
 > [!proof]+ Proof
 > *(Not from the assignment: the computation of Example [[§72 Lie Derivatives#^ex-72-3|§72.3]] for any matrix $A$. There $A = \begin{psmallmatrix} 0 & 1 \\ 1 & 0 \end{psmallmatrix}$, $pA = (y, x)$ and $V = (f, g)$, $VA = (g, f)$.)*

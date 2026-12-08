@@ -55,11 +55,11 @@ These notes used the term *closed* before Lecture 33, in the material of Lecture
 ^lem-82-1
 
 > [!proof]+ Proof
-> *(Lecture 33 stated the equivalence; the one-line proof is filled in.)* $B^k(M) \subseteq Z^k(M)$ says that $d(d\eta) = 0$ for every $\eta \in \Omega^{k-1}(M)$, which is $d \circ d = 0$ on $\Omega^{k-1}(M)$. By Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](3) it holds. For $k = 0$, $B^0(M) = 0$.
+> *(Lecture 33 stated the equivalence; the one-line proof is filled in.)* $B^k(M) \subseteq Z^k(M)$ says that $d(d\eta) = 0$ for every $\eta \in \Omega^{k-1}(M)$, which is $d \circ d = 0$ on $\Omega^{k-1}(M)$. By Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](3) it holds. For $k = 0$, $B^0(M) = 0$.
 
 ^pf-82-1
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-7|§81.7]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-8|§81.8]]
 
 So the image is a linear subspace of the kernel, and the quotient vector space makes sense.
 
@@ -108,11 +108,11 @@ The board writes $\beta_k$ (see the remark *Notation of Lecture 32* in [[§81 Th
 ^prop-82-2
 
 > [!proof]+ Proof
-> *(Written out.)* By naturality (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), $d F^{\ast} = F^{\ast} d$: if $d\omega = 0$ then $d(F^{\ast}\omega) = F^{\ast}(d\omega) = 0$, and if $\omega = d\eta$ then $F^{\ast}\omega = d(F^{\ast}\eta)$. So the linear map $F^{\ast}$ sends $Z^k(N)$ into $Z^k(M)$ and $B^k(N)$ into $B^k(M)$, and therefore induces a linear map of the quotients, by pulling back representatives of classes; $[F^{\ast}\omega]$ does not depend on the representative $\omega$, because two representatives differ by an exact form, whose pullback is exact. The composition rules follow from Lemma [[§81 The Exterior Derivative#^lem-81-4|§81.4]](1) on representatives. For a diffeomorphism, take $G = F^{-1}$: then $F^{\ast} \circ (F^{-1})^{\ast} = (F^{-1} \circ F)^{\ast} = \mathrm{id}$ and likewise in the other order, so $(F^{-1})^{\ast}$ is an inverse of $F^{\ast}$ on $H^k$.
+> *(Written out.)* By naturality (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)), $d F^{\ast} = F^{\ast} d$: if $d\omega = 0$ then $d(F^{\ast}\omega) = F^{\ast}(d\omega) = 0$, and if $\omega = d\eta$ then $F^{\ast}\omega = d(F^{\ast}\eta)$. So the linear map $F^{\ast}$ sends $Z^k(N)$ into $Z^k(M)$ and $B^k(N)$ into $B^k(M)$, and therefore induces a linear map of the quotients, by pulling back representatives of classes; $[F^{\ast}\omega]$ does not depend on the representative $\omega$, because two representatives differ by an exact form, whose pullback is exact. The composition rules follow from Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]](1) on representatives. For a diffeomorphism, take $G = F^{-1}$: then $F^{\ast} \circ (F^{-1})^{\ast} = (F^{-1} \circ F)^{\ast} = \mathrm{id}$ and likewise in the other order, so $(F^{-1})^{\ast}$ is an inverse of $F^{\ast}$ on $H^k$.
 
 ^pf-82-2
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§81 The Exterior Derivative#^lem-81-5|§81.5]]
 
 ![[m591-80-1.svg]]
 

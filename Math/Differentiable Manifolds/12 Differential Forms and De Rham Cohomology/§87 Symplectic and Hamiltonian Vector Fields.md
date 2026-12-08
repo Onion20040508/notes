@@ -9,7 +9,7 @@ tags: [differentiable-manifolds, math591]
 
 *Stage: forms — On a symplectic manifold, a field is symplectic when its flow preserves the symplectic form, and Hamiltonian when its contraction into the form is exact. Cartan's formula and the commutator of the Lie derivative with the contraction give the relation between the two, the bracket of symplectic fields, and the Jacobi identity for the Poisson bracket.*
 
-*From Assignment 10, Problem 3 (submitted). Basic facts of symplectic geometry, as an exercise in the formulas for exterior and Lie derivatives of [[§86 Cartan's Magic Formula|§86]]: Cartan's formula for closed forms (Corollary [[§86 Cartan's Magic Formula#^cor-86-6|§86.6]]) and the commutator of Proposition [[§86 Cartan's Magic Formula#^prop-86-13|§86.13]]. Throughout, $(M, \omega)$ is a symplectic manifold: $\omega$ is a closed two-form on $M$ that is non-degenerate at each point (Definition [[§81 The Exterior Derivative#^def-81-6|§81.6]]); for example $M = T^{\ast}N$ with $\omega = d\lambda$ (Theorem [[§81 The Exterior Derivative#^thm-81-12|§81.12]]). The dimension of $M$ is written $n$.*
+*From Assignment 10, Problem 3 (submitted). Basic facts of symplectic geometry, as an exercise in the formulas for exterior and Lie derivatives of [[§86 Cartan's Magic Formula|§86]]: Cartan's formula for closed forms (Corollary [[§86 Cartan's Magic Formula#^cor-86-6|§86.6]]) and the commutator of Proposition [[§86 Cartan's Magic Formula#^prop-86-13|§86.13]]. Throughout, $(M, \omega)$ is a symplectic manifold: $\omega$ is a closed two-form on $M$ that is non-degenerate at each point (Definition [[§81 The Exterior Derivative#^def-81-6|§81.6]]); for example $M = T^{\ast}N$ with $\omega = d\lambda$ (Theorem [[§81 The Exterior Derivative#^thm-81-13|§81.13]]). The dimension of $M$ is written $n$.*
 
 *Part (a).*
 
@@ -20,7 +20,7 @@ tags: [differentiable-manifolds, math591]
 
 ^def-87-1
 
-By Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]], this means that the flow of $\mathbf{X}$ preserves $\omega$: $\varphi_t^{\ast}\omega = \omega$ wherever defined.
+By Corollary [[§85 Lie Derivatives of Forms#^cor-85-7|§85.7]], this means that the flow of $\mathbf{X}$ preserves $\omega$: $\varphi_t^{\ast}\omega = \omega$ wherever defined.
 
 > [!theorem] Proposition §87.1: Symplectic Fields and Closed One-Forms
 > $\mathbf{X}$ is symplectic if and only if the one-form $\iota_\mathbf{X}\omega$ is closed.
@@ -84,11 +84,11 @@ By Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]], this means that
 > (\iota_{\Xi_f}\omega)(\partial_j) = \omega(\Xi_f, \partial_j) = \sum_{i=1}^n \omega_{ij}\, \xi^i = -\sum_{i=1}^n \omega_{ji}\, \xi^i , \qquad -df(\partial_j) = -\frac{\partial f}{\partial x^j} .
 > $$
 >
-> So the condition $\iota_{\Xi_f}\omega = -df$ on $U$ reads $\Omega(q)\, \xi(q) = \nabla f(q)$ for $q \in U$, with $\xi = (\xi^1, \ldots, \xi^n)^T$ and $\nabla f = (\partial_1 f, \ldots, \partial_n f)^T$. The matrix $\Omega(q)$ is the matrix of the non-degenerate form $\omega_q$ in the basis $(\partial_i|_q)$, so it is invertible (Lemma [[§81 The Exterior Derivative#^lem-81-11|§81.11]]), and $\xi(q) = \Omega(q)^{-1}\nabla f(q)$. By Cramer's rule, each entry of $\Omega^{-1}$ is a cofactor of $\Omega$ divided by $\det\Omega$; cofactors and $\det\Omega$ are polynomials in the smooth functions $\omega_{ij}$, and $\det\Omega$ vanishes nowhere on $U$. So the $\xi^i$ are smooth, and $\Xi_f$ is a smooth vector field.
+> So the condition $\iota_{\Xi_f}\omega = -df$ on $U$ reads $\Omega(q)\, \xi(q) = \nabla f(q)$ for $q \in U$, with $\xi = (\xi^1, \ldots, \xi^n)^T$ and $\nabla f = (\partial_1 f, \ldots, \partial_n f)^T$. The matrix $\Omega(q)$ is the matrix of the non-degenerate form $\omega_q$ in the basis $(\partial_i|_q)$, so it is invertible (Lemma [[§81 The Exterior Derivative#^lem-81-12|§81.12]]), and $\xi(q) = \Omega(q)^{-1}\nabla f(q)$. By Cramer's rule, each entry of $\Omega^{-1}$ is a cofactor of $\Omega$ divided by $\det\Omega$; cofactors and $\det\Omega$ are polynomials in the smooth functions $\omega_{ij}$, and $\det\Omega$ vanishes nowhere on $U$. So the $\xi^i$ are smooth, and $\Xi_f$ is a smooth vector field.
 
 ^pf-87-3
 
-*Uses:* [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-2|§87.2]], [[§81 The Exterior Derivative#^lem-81-11|§81.11]]
+*Uses:* [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-2|§87.2]], [[§81 The Exterior Derivative#^lem-81-12|§81.12]]
 
 > [!definition] Definition §87.2: Hamiltonian Vector Field
 > The field $\Xi_f$ of Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]], with $\iota_{\Xi_f}\omega = -df$, is the **Hamiltonian vector field** of $f$. A vector field is **Hamiltonian** if it is $\Xi_f$ for some $f \in C^\infty(M)$.
@@ -101,7 +101,7 @@ By Corollary [[§85 Lie Derivatives of Forms#^cor-85-5|§85.5]], this means that
 
 > [!remark]- Connections
 > - Hamilton's equations in classical mechanics: [[§B7.1 The Legendre Transform and Hamilton's Equations#^thm-b7-1-2|Classical Mechanics §B7.1]]; the flow preserves phase-space volume (Liouville's theorem): [[§B7.2 Phase Space and Liouville's Theorem|Classical Mechanics §B7.2]].
-> - The symplectic form of a cotangent bundle: [[§81 The Exterior Derivative#^thm-81-12|Thm. §81.12]]; the remark of Lecture 34 that Hamiltonian flows preserve it: [[§85 Lie Derivatives of Forms|§85]].
+> - The symplectic form of a cotangent bundle: [[§81 The Exterior Derivative#^thm-81-13|Thm. §81.13]]; the remark of Lecture 34 that Hamiltonian flows preserve it: [[§85 Lie Derivatives of Forms|§85]].
 
 The negative sign is chosen, the assignment says, so that the formulas agree with the physicists':
 
@@ -119,7 +119,7 @@ The negative sign is chosen, the assignment says, so that the formulas agree wit
 ^ex-87-1
 
 > [!proof]+ Proof
-> *(Stated in a footnote of the assignment; the check is filled in.)* $\omega$ is closed, and its matrix in the coordinate basis is invertible, so it is a symplectic form; it is the form of Theorem [[§81 The Exterior Derivative#^thm-81-12|§81.12]] on $T^{\ast}\mathbb{R}^k$, with $q = \bar x$ and $p = \xi$. For the field $\Xi$ on the right, by Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]],
+> *(Stated in a footnote of the assignment; the check is filled in.)* $\omega$ is closed, and its matrix in the coordinate basis is invertible, so it is a symplectic form; it is the form of Theorem [[§81 The Exterior Derivative#^thm-81-13|§81.13]] on $T^{\ast}\mathbb{R}^k$, with $q = \bar x$ and $p = \xi$. For the field $\Xi$ on the right, by Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]],
 >
 > $$
 > \iota_\Xi(dp_j \wedge dq_j) = dp_j(\Xi)\, dq_j - dq_j(\Xi)\, dp_j = -\frac{\partial f}{\partial q_j}\, dq_j - \frac{\partial f}{\partial p_j}\, dp_j .
@@ -129,7 +129,7 @@ The negative sign is chosen, the assignment says, so that the formulas agree wit
 
 ^pf-ex-87-1
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-12|§81.12]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-13|§81.13]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]]
 
 > [!theorem] Corollary §87.4: Conservation of Energy
 > $\Xi_f(f) = 0$ for every $f \in C^\infty(M)$: $f$ is constant along the integral curves of its Hamiltonian field.
@@ -174,11 +174,11 @@ The negative sign is chosen, the assignment says, so that the formulas agree wit
 ^prop-87-5
 
 > [!proof]+ Proof
-> (1) If $\mathbf{X} = \Xi_f$, then $\iota_\mathbf{X}\omega = -df = d(-f)$ is exact. Conversely, if $\iota_\mathbf{X}\omega = dg$, then $\iota_\mathbf{X}\omega = -d(-g)$, so $\mathbf{X} = \Xi_{-g}$ by the uniqueness in Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]]. (2) An exact form is closed, since $d \circ d = 0$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](3)): $d(\iota_{\Xi_f}\omega) = -d(df) = 0$. So $\Xi_f$ is symplectic by Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-1|§87.1]].
+> (1) If $\mathbf{X} = \Xi_f$, then $\iota_\mathbf{X}\omega = -df = d(-f)$ is exact. Conversely, if $\iota_\mathbf{X}\omega = dg$, then $\iota_\mathbf{X}\omega = -d(-g)$, so $\mathbf{X} = \Xi_{-g}$ by the uniqueness in Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]]. (2) An exact form is closed, since $d \circ d = 0$ (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](3)): $d(\iota_{\Xi_f}\omega) = -d(df) = 0$. So $\Xi_f$ is symplectic by Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-1|§87.1]].
 
 ^pf-87-5
 
-*Uses:* [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]], [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-1|§87.1]]
+*Uses:* [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]], [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-1|§87.1]]
 
 So the question whether a symplectic field is Hamiltonian is the question whether a closed one-form is exact:
 
@@ -214,13 +214,13 @@ The converse of Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^pro
 ^ex-87-2
 
 > [!proof]+ Proof
-> *The manifold.* $\omega = d\lambda$ is a symplectic form on $T^{\ast}S^1$ (Theorem [[§81 The Exterior Derivative#^thm-81-12|§81.12]]). Cover $S^1 \subseteq \mathbb{R}^2$ by two angle charts, $\theta : S^1 \setminus \{(-1, 0)\} \to (-\pi, \pi)$ and $\tilde\theta : S^1 \setminus \{(1, 0)\} \to (0, 2\pi)$, each inverse to $t \mapsto (\cos t, \sin t)$. On each component of the overlap, $\tilde\theta = \theta + c$ with $c \in \{0, 2\pi\}$ constant. Let $(\theta, \xi)$ and $(\tilde\theta, \tilde\xi)$ be the corresponding standard coordinates on $T^{\ast}S^1$, so that a covector is written $\xi\, d\theta = \tilde\xi\, d\tilde\theta$. Since $d\tilde\theta = d\theta$ on the overlap, $\tilde\xi = \xi$, and the transition map is $(\theta, \xi) \mapsto (\theta + c, \xi)$. Its Jacobian matrix is the identity, so on the overlap
+> *The manifold.* $\omega = d\lambda$ is a symplectic form on $T^{\ast}S^1$ (Theorem [[§81 The Exterior Derivative#^thm-81-13|§81.13]]). Cover $S^1 \subseteq \mathbb{R}^2$ by two angle charts, $\theta : S^1 \setminus \{(-1, 0)\} \to (-\pi, \pi)$ and $\tilde\theta : S^1 \setminus \{(1, 0)\} \to (0, 2\pi)$, each inverse to $t \mapsto (\cos t, \sin t)$. On each component of the overlap, $\tilde\theta = \theta + c$ with $c \in \{0, 2\pi\}$ constant. Let $(\theta, \xi)$ and $(\tilde\theta, \tilde\xi)$ be the corresponding standard coordinates on $T^{\ast}S^1$, so that a covector is written $\xi\, d\theta = \tilde\xi\, d\tilde\theta$. Since $d\tilde\theta = d\theta$ on the overlap, $\tilde\xi = \xi$, and the transition map is $(\theta, \xi) \mapsto (\theta + c, \xi)$. Its Jacobian matrix is the identity, so on the overlap
 >
 > $$
 > d\tilde\theta = d\theta , \qquad \frac{\partial}{\partial \tilde\xi} = \frac{\partial}{\partial \xi} .
 > $$
 >
-> Hence there are a smooth one-form, denoted $d\theta$, and a smooth vector field $\mathbf{X} = \partial/\partial\xi$, both defined on all of $T^{\ast}S^1$ and given in each of the two charts by these formulas. By Proposition [[§81 The Exterior Derivative#^prop-81-9|§81.9]], $\lambda = \xi\, d\theta$ in each chart, so $\omega = d\lambda = d\xi \wedge d\theta$.
+> Hence there are a smooth one-form, denoted $d\theta$, and a smooth vector field $\mathbf{X} = \partial/\partial\xi$, both defined on all of $T^{\ast}S^1$ and given in each of the two charts by these formulas. By Proposition [[§81 The Exterior Derivative#^prop-81-10|§81.10]], $\lambda = \xi\, d\theta$ in each chart, so $\omega = d\lambda = d\xi \wedge d\theta$.
 >
 > *$\mathbf{X}$ is symplectic.* By Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]] with $k = 2$,
 >
@@ -240,7 +240,7 @@ The converse of Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^pro
 
 ^pf-ex-87-2
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-12|§81.12]], [[§81 The Exterior Derivative#^prop-81-9|§81.9]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-1|§87.1]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-5|§87.5]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-13|§81.13]], [[§81 The Exterior Derivative#^prop-81-10|§81.10]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-1|§87.1]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-5|§87.5]]
 
 ![[m591-86-3.svg]]
 
@@ -387,4 +387,20 @@ The converse of Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^pro
 
 *Uses:* [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-8|§87.8]], [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-9|§87.9]]
 
-So $C^\infty(M)$ with the Poisson bracket is a Lie algebra (the bracket is bilinear because $f \mapsto \Xi_f$ is linear, by the uniqueness in Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]]), and by Lemma [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-8|§87.8]](3) the map $f \mapsto \Xi_f$ carries the Poisson bracket to the bracket of vector fields.
+> [!theorem] Corollary §87.11: The Poisson Bracket Makes the Functions a Lie Algebra
+> 1. The map $f \mapsto \Xi_f$, from $C^\infty(M)$ to $\mathfrak{X}(M)$, is linear.
+> 2. $C^\infty(M)$ with the Poisson bracket is a Lie algebra (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-2|§58.2]]).
+> 3. $f \mapsto \Xi_f$ is a morphism of Lie algebras (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]]): $\Xi_{\{f, g\}} = [\Xi_f, \Xi_g]$.
+>
+> *Source: not from the assignment*
+>
+> *Lee: Corollary 22.20; Proposition 22.19*
+
+^cor-87-11
+
+> [!proof]+ Proof
+> (1) For $f, g \in C^\infty(M)$ and $a, b \in \mathbb{R}$, the contraction is linear in the field (Lemma [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]]), so $\iota_{a\Xi_f + b\Xi_g}\omega = -a\, df - b\, dg = -d(af + bg)$, and $a\Xi_f + b\Xi_g = \Xi_{af + bg}$ by the uniqueness in Proposition [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]]. (2) By (1) and the bilinearity of $\omega$, $\{f, g\} = \omega(\Xi_f, \Xi_g)$ is bilinear in $(f, g)$; it is antisymmetric (Lemma [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-8|§87.8]](2)) and satisfies the Jacobi identity (Theorem [[§87 Symplectic and Hamiltonian Vector Fields#^thm-87-10|§87.10]]). (3) is Lemma [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-8|§87.8]](3), with (1).
+
+^pf-87-11
+
+*Uses:* [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-3|§87.3]], [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-8|§87.8]], [[§87 Symplectic and Hamiltonian Vector Fields#^thm-87-10|§87.10]]

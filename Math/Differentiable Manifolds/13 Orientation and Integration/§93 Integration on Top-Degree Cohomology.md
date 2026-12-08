@@ -57,11 +57,11 @@ The second ingredient is the exterior derivative of an $(m-1)$-form on $\mathbb{
 > d\alpha = \sum_{j=1}^m (-1)^{j+1} \sum_{k=1}^m \frac{\partial f_j}{\partial x^k}\; dx^k \wedge dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m .
 > $$
 >
-> For $k \neq j$, $dx^k$ already occurs among the remaining factors, maybe not next to the new one, and the product is $0$ (Lemma [[§81 The Exterior Derivative#^lem-81-1|§81.1]]). Only $k = j$ survives, the factor that is missing. Moving $dx^j$ to its place past $dx^1, \ldots, dx^{j-1}$ takes $j - 1$ exchanges, so $dx^j \wedge dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m = (-1)^{j-1}\, dx^1 \wedge \cdots \wedge dx^m$ (Lemma [[§81 The Exterior Derivative#^lem-81-1|§81.1]], with $j - 1$ elements of $A$ smaller than $j$). The sign $(-1)^{j-1}$ cancels the sign $(-1)^{j+1}$ put in.
+> For $k \neq j$, $dx^k$ already occurs among the remaining factors, maybe not next to the new one, and the product is $0$ (Lemma [[§81 The Exterior Derivative#^lem-81-2|§81.2]]). Only $k = j$ survives, the factor that is missing. Moving $dx^j$ to its place past $dx^1, \ldots, dx^{j-1}$ takes $j - 1$ exchanges, so $dx^j \wedge dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m = (-1)^{j-1}\, dx^1 \wedge \cdots \wedge dx^m$ (Lemma [[§81 The Exterior Derivative#^lem-81-2|§81.2]], with $j - 1$ elements of $A$ smaller than $j$). The sign $(-1)^{j-1}$ cancels the sign $(-1)^{j+1}$ put in.
 
 ^pf-93-2
 
-*Uses:* [[§75 Multilinear Algebra#^prop-75-6|§75.6]], [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]], [[§81 The Exterior Derivative#^def-81-2|Def. §81.2]], [[§81 The Exterior Derivative#^lem-81-1|§81.1]]
+*Uses:* [[§75 Multilinear Algebra#^prop-75-6|§75.6]], [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]], [[§81 The Exterior Derivative#^def-81-2|Def. §81.2]], [[§81 The Exterior Derivative#^lem-81-2|§81.2]]
 
 > [!theorem] Proposition §93.3: The Integral of an Exact Form Vanishes
 > Let $M$ be an oriented $m$-manifold and $\eta \in \Omega^{m-1}_0(M)$. Then
@@ -86,13 +86,13 @@ The second ingredient is the exterior derivative of an $(m-1)$-form on $\mathbb{
 > \eta = \sum_i \chi_i\,\eta \qquad\Longrightarrow\qquad d\eta = \sum_i d(\chi_i\,\eta) ,
 > $$
 >
-> since $\sum_i \chi_i = 1$ on $\operatorname{supp}\eta$, and $d$ is linear and the sum finite. *(Filled in.)* For fixed choices the sum of Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] is linear in the form (Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]]), so $\int_M$ is linear by Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]]. Each $d(\chi_i\eta)$ is supported in the compact set $\operatorname{supp}(\chi_i\eta) \subseteq U_i$, so it may be integrated with the single chart $\varphi_i$ (Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] with a one-element cover). Hence
+> since $\sum_i \chi_i = 1$ on $\operatorname{supp}\eta$, and $d$ is linear and the sum finite. *(Filled in.)* For fixed choices the sum of Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] is linear in the form (Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]]), so $\int_M$ is linear by Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-5|§90.5]]. Each $d(\chi_i\eta)$ is supported in the compact set $\operatorname{supp}(\chi_i\eta) \subseteq U_i$, so it may be integrated with the single chart $\varphi_i$ (Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] with a one-element cover). Hence
 >
 > $$
 > \int_M d\eta = \sum_i \int_{\varphi_i(U_i)} \big(\varphi_i^{-1}\big)^{\ast} d(\chi_i\,\eta) = \sum_i \int_{W_i} d\alpha_i , \qquad W_i = \varphi_i(U_i), \quad \alpha_i = \big(\varphi_i^{-1}\big)^{\ast}(\chi_i\,\eta) ,
 > $$
 >
-> because $d$ and the pullback commute (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)). This is the point of localizing $\eta$: $d$ is applied to $\chi_i\eta$ as a whole, so no product rule and no second term appear. Now $\alpha_i$ is a smooth, compactly supported $(m-1)$-form on $W_i$; extended by zero outside $W_i$, it is a form in $\Omega^{m-1}_0(\mathbb{R}^m)$ with the same integral of $d\alpha_i$. So it suffices to show:
+> because $d$ and the pullback commute (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)). This is the point of localizing $\eta$: $d$ is applied to $\chi_i\eta$ as a whole, so no product rule and no second term appear. Now $\alpha_i$ is a smooth, compactly supported $(m-1)$-form on $W_i$; extended by zero outside $W_i$, it is a form in $\Omega^{m-1}_0(\mathbb{R}^m)$ with the same integral of $d\alpha_i$. So it suffices to show:
 >
 > $$
 > \alpha \in \Omega^{m-1}_0(\mathbb{R}^m) \quad\Longrightarrow\quad \int_{\mathbb{R}^m} d\alpha = 0 .
@@ -120,7 +120,7 @@ The second ingredient is the exterior derivative of an $(m-1)$-form on $\mathbb{
 
 ^pf-93-3
 
-*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|Def. §90.5]], [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|Def. §90.2]], [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]], [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§93 Integration on Top-Degree Cohomology#^lem-93-2|§93.2]], [[§93 Integration on Top-Degree Cohomology#^lem-93-1|§93.1]]
+*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|Def. §90.5]], [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|Def. §90.2]], [[§90 Integration of Forms on Oriented Manifolds#^prop-90-5|§90.5]], [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§93 Integration on Top-Degree Cohomology#^lem-93-2|§93.2]], [[§93 Integration on Top-Degree Cohomology#^lem-93-1|§93.1]]
 
 In Stokes' theorem the integral will be over a region with boundary, not over all of $\mathbb{R}^m$, and the same computation leaves a boundary term.
 

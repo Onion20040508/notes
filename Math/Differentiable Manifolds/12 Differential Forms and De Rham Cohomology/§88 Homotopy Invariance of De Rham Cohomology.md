@@ -27,9 +27,9 @@ tags: [differentiable-manifolds, math591]
 ^lem-88-1
 
 > [!proof]+ Proof
-> *(In three steps; the analysis of the curves and of the integral is filled in.)* *$i_t^{\ast}\omega$ is closed.* By naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), $d(i_t^{\ast}\omega) = i_t^{\ast}(d\omega) = i_t^{\ast}0 = 0$. So $[i_t^{\ast}\omega] \in H^k(M)$ is defined (Definition [[§82 De Rham Cohomology#^def-82-3|§82.3]]). If $k = 0$, then $\iota_\mathbf{X}\omega = 0$ (Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]]), so $\eta = 0$ and the claim is $i_{t_1}^{\ast}\omega = i_{t_0}^{\ast}\omega$; the proof below covers this case too, with $\eta = 0$ throughout. Write $\omega_t = i_t^{\ast}\omega$.
+> *(In three steps; the analysis of the curves and of the integral is filled in.)* *$i_t^{\ast}\omega$ is closed.* By naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)), $d(i_t^{\ast}\omega) = i_t^{\ast}(d\omega) = i_t^{\ast}0 = 0$. So $[i_t^{\ast}\omega] \in H^k(M)$ is defined (Definition [[§82 De Rham Cohomology#^def-82-3|§82.3]]). If $k = 0$, then $\iota_\mathbf{X}\omega = 0$ (Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]]), so $\eta = 0$ and the claim is $i_{t_1}^{\ast}\omega = i_{t_0}^{\ast}\omega$; the proof below covers this case too, with $\eta = 0$ throughout. Write $\omega_t = i_t^{\ast}\omega$.
 >
-> *The curves.* For each $p \in M$, $t \mapsto (\omega_t)_p$ is a curve in the vector space $\Lambda^k T_p^{\ast}M$, which does not depend on $t$. It is smooth, and smooth in $p$ as well: let $(U, (x^i))$ be a chart of $M$; then $(U \times (a, b), (x^i, t))$ is a chart of $M \times (a, b)$, and there $\omega = \sum_A f_A(x, t)\, dx^A + \sum_B g_B(x, t)\, dt \wedge dx^B$ with smooth coefficients. Since $t \circ i_s$ is constant, $i_s^{\ast}dt = 0$, and $i_s^{\ast}dx^a = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)), so
+> *The curves.* For each $p \in M$, $t \mapsto (\omega_t)_p$ is a curve in the vector space $\Lambda^k T_p^{\ast}M$, which does not depend on $t$. It is smooth, and smooth in $p$ as well: let $(U, (x^i))$ be a chart of $M$; then $(U \times (a, b), (x^i, t))$ is a chart of $M \times (a, b)$, and there $\omega = \sum_A f_A(x, t)\, dx^A + \sum_B g_B(x, t)\, dt \wedge dx^B$ with smooth coefficients. Since $t \circ i_s$ is constant, $i_s^{\ast}dt = 0$, and $i_s^{\ast}dx^a = dx^a$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](3)), so
 >
 > $$
 > \omega_s = \sum_A f_A(x, s)\, dx^A \qquad \text{on } U .
@@ -37,19 +37,19 @@ tags: [differentiable-manifolds, math591]
 >
 > Write $\dot\omega_t$ for the derivative of the curve $s \mapsto (\omega_s)_p$ at $s = t$ (Definition [[§85 Lie Derivatives of Forms#^def-85-1|§85.1]]); in the chart its components are $\partial f_A/\partial t\,(x, t)$, smooth in $(x, t)$, so $\dot\omega_t$ is a smooth $k$-form on $M$. It is enough to show that $\dot\omega_t$ is exact for every $t$, with an explicit primitive.
 >
-> *1st: the derivative is a Lie derivative.* The flow of $\mathbf{X} = \partial/\partial t$ on $M \times (a, b)$ is the translation $\varphi_s(p, t) = (p, t + s)$, defined when $t + s \in (a, b)$: the curve $s \mapsto (p, t + s)$ is an integral curve of $\mathbf{X}$ (Definition [[§67 Integral Curves#^def-67-1|§67.1]]), and integral curves are unique (Proposition [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]]). Since $\varphi_s \circ i_t = i_{t+s}$, Lemma [[§81 The Exterior Derivative#^lem-81-4|§81.4]](1) gives
+> *1st: the derivative is a Lie derivative.* The flow of $\mathbf{X} = \partial/\partial t$ on $M \times (a, b)$ is the translation $\varphi_s(p, t) = (p, t + s)$, defined when $t + s \in (a, b)$: the curve $s \mapsto (p, t + s)$ is an integral curve of $\mathbf{X}$ (Definition [[§67 Integral Curves#^def-67-1|§67.1]]), and integral curves are unique (Proposition [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]]). Since $\varphi_s \circ i_t = i_{t+s}$, Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]](1) gives
 >
 > $$
 > \omega_{t+s} = i_{t+s}^{\ast}\omega = i_t^{\ast}\big( \varphi_s^{\ast}\omega \big) .
 > $$
 >
-> At a point $p$, by Definition [[§80 Differential Forms on Manifolds#^def-80-9|§80.9]], the right-hand side is $(di_t)_p^{\ast}\big( (\varphi_s^{\ast}\omega)_{(p, t)} \big)$: the fixed linear map $(di_t)_p^{\ast} : \Lambda^k T_{(p,t)}^{\ast}(M \times (a, b)) \to \Lambda^k T_p^{\ast}M$ applied to the curve $s \mapsto (\varphi_s^{\ast}\omega)_{(p, t)}$. The derivative of the image of a curve under a linear map is the image of the derivative (Lemma [[§85 Lie Derivatives of Forms#^lem-85-1|§85.1]](2)), and the derivative of that curve at $s = 0$ is $(\mathcal{L}_\mathbf{X}\omega)_{(p, t)}$ (Definition [[§85 Lie Derivatives of Forms#^def-85-2|§85.2]]). Hence
+> At a point $p$, by Definition [[§80 Differential Forms on Manifolds#^def-80-9|§80.9]], the right-hand side is $(di_t)_p^{\ast}\big( (\varphi_s^{\ast}\omega)_{(p, t)} \big)$: the fixed linear map $(di_t)_p^{\ast} : \Lambda^k T_{(p,t)}^{\ast}(M \times (a, b)) \to \Lambda^k T_p^{\ast}M$ applied to the curve $s \mapsto (\varphi_s^{\ast}\omega)_{(p, t)}$. The derivative of the image of a curve under a linear map is the image of the derivative (Lemma [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]](2)), and the derivative of that curve at $s = 0$ is $(\mathcal{L}_\mathbf{X}\omega)_{(p, t)}$ (Definition [[§85 Lie Derivatives of Forms#^def-85-2|§85.2]]). Hence
 >
 > $$
 > \dot\omega_t = i_t^{\ast}\big( \mathcal{L}_\mathbf{X}\omega \big) .
 > $$
 >
-> *2nd: Cartan's formula.* By Theorem [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]] and $d\omega = 0$, $\mathcal{L}_\mathbf{X}\omega = d(\iota_\mathbf{X}\omega) + \iota_\mathbf{X}(d\omega) = d(\iota_\mathbf{X}\omega)$. With naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)),
+> *2nd: Cartan's formula.* By Theorem [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]] and $d\omega = 0$, $\mathcal{L}_\mathbf{X}\omega = d(\iota_\mathbf{X}\omega) + \iota_\mathbf{X}(d\omega) = d(\iota_\mathbf{X}\omega)$. With naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)),
 >
 > $$
 > \dot\omega_t = i_t^{\ast}\big( d(\iota_\mathbf{X}\omega) \big) = d\big( i_t^{\ast}(\iota_\mathbf{X}\omega) \big) .
@@ -63,7 +63,7 @@ tags: [differentiable-manifolds, math591]
 > \eta = \sum_B \Big( \int_{t_0}^{t_1} g_B(x, s)\, ds \Big)\, dx^B \qquad \text{on } U .
 > $$
 >
-> The coefficients are integrals over a compact interval of functions smooth in $(x, s)$, hence smooth in $x$, and their partial derivatives in $x$ may be taken under the integral sign (differentiation under the integral sign, from calculus). So $\eta$ is a smooth $(k-1)$-form, and, computing $d$ in the chart (Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]]),
+> The coefficients are integrals over a compact interval of functions smooth in $(x, s)$, hence smooth in $x$, and their partial derivatives in $x$ may be taken under the integral sign (differentiation under the integral sign, from calculus). So $\eta$ is a smooth $(k-1)$-form, and, computing $d$ in the chart (Corollary [[§81 The Exterior Derivative#^cor-81-7|§81.7]]),
 >
 > $$
 > d\eta = \int_{t_0}^{t_1} d\big( i_s^{\ast}(\iota_\mathbf{X}\omega) \big)\, ds = \int_{t_0}^{t_1} \dot\omega_s\, ds = \omega_{t_1} - \omega_{t_0} ,
@@ -73,7 +73,7 @@ tags: [differentiable-manifolds, math591]
 
 ^pf-88-1
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§82 De Rham Cohomology#^def-82-3|Def. §82.3]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]], [[§85 Lie Derivatives of Forms#^def-85-1|Def. §85.1]], [[§67 Integral Curves#^def-67-1|Def. §67.1]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§85 Lie Derivatives of Forms#^lem-85-1|§85.1]], [[§85 Lie Derivatives of Forms#^def-85-2|Def. §85.2]], [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§82 De Rham Cohomology#^def-82-3|Def. §82.3]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]], [[§85 Lie Derivatives of Forms#^def-85-1|Def. §85.1]], [[§67 Integral Curves#^def-67-1|Def. §67.1]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]], [[§81 The Exterior Derivative#^lem-81-5|§81.5]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]], [[§85 Lie Derivatives of Forms#^def-85-2|Def. §85.2]], [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§81 The Exterior Derivative#^cor-81-7|§81.7]]
 
 ![[m591-83-1.svg]]
 
@@ -193,17 +193,17 @@ To prove that $\sim$ is an equivalence relation, homotopies have to be glued smo
 ^thm-88-5
 
 > [!proof]+ Proof
-> *(The extension to an open interval is filled in.)* Let $\Phi$ be a homotopy from $F_0$ to $F_1$, and $\widetilde\Phi : M \times (-\varepsilon, 1 + \varepsilon) \to N$ a smooth extension (Definition [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-1|§88.1]]). Let $[\eta] \in H^k(N)$, so $d\eta = 0$, and put $\omega = \widetilde\Phi^{\ast}\eta \in \Omega^k\big(M \times (-\varepsilon, 1 + \varepsilon)\big)$. Then $d\omega = \widetilde\Phi^{\ast}(d\eta) = 0$ by naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), so Lemma [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1|§88.1]] applies, with $(a, b) = (-\varepsilon, 1 + \varepsilon)$ and the heights $0$ and $1$:
+> *(The extension to an open interval is filled in.)* Let $\Phi$ be a homotopy from $F_0$ to $F_1$, and $\widetilde\Phi : M \times (-\varepsilon, 1 + \varepsilon) \to N$ a smooth extension (Definition [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-1|§88.1]]). Let $[\eta] \in H^k(N)$, so $d\eta = 0$, and put $\omega = \widetilde\Phi^{\ast}\eta \in \Omega^k\big(M \times (-\varepsilon, 1 + \varepsilon)\big)$. Then $d\omega = \widetilde\Phi^{\ast}(d\eta) = 0$ by naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)), so Lemma [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1|§88.1]] applies, with $(a, b) = (-\varepsilon, 1 + \varepsilon)$ and the heights $0$ and $1$:
 >
 > $$
 > [i_0^{\ast}\omega] = [i_1^{\ast}\omega] \in H^k(M) .
 > $$
 >
-> By Lemma [[§81 The Exterior Derivative#^lem-81-4|§81.4]](1), $i_0^{\ast}\omega = (\widetilde\Phi \circ i_0)^{\ast}\eta = F_0^{\ast}\eta$ and $i_1^{\ast}\omega = F_1^{\ast}\eta$. Hence $F_0^{\ast}[\eta] = [F_0^{\ast}\eta] = [F_1^{\ast}\eta] = F_1^{\ast}[\eta]$, for every $[\eta] \in H^k(N)$.
+> By Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]](1), $i_0^{\ast}\omega = (\widetilde\Phi \circ i_0)^{\ast}\eta = F_0^{\ast}\eta$ and $i_1^{\ast}\omega = F_1^{\ast}\eta$. Hence $F_0^{\ast}[\eta] = [F_0^{\ast}\eta] = [F_1^{\ast}\eta] = F_1^{\ast}[\eta]$, for every $[\eta] \in H^k(N)$.
 
 ^pf-88-5
 
-*Uses:* [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-1|Def. §88.1]], [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1|§88.1]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]]
+*Uses:* [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-1|Def. §88.1]], [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1|§88.1]], [[§81 The Exterior Derivative#^lem-81-5|§81.5]]
 
 > [!definition] Definition §88.3: Homotopy Type
 > Two manifolds $M$ and $N$ **have the same homotopy type**, or are **homotopy equivalent**, if there are smooth maps $F : M \to N$ and $G : N \to M$ with
@@ -388,7 +388,7 @@ The lecture announced that the Poincaré lemma will be used in a later proof. So
 ^lem-88-10
 
 > [!proof]+ Proof
-> Choose a chart $(V, \psi)$ at $p$ and an open ball $B \subseteq \psi(V)$ centered at $\psi(p)$. Let $U = \psi^{-1}(B)$ and $\varphi = \psi|_U$, a diffeomorphism $U \to B$. Let $\beta = (\varphi^{-1})^{\ast}(\alpha|_U) \in \Omega^1(B)$. By the naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), $d\beta = (\varphi^{-1})^{\ast}(d\alpha|_U) = 0$. By the Poincaré lemma (Corollary [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9|§88.9]]) there is $g \in C^\infty(B)$ with $\beta = dg$. Let $f = g \circ \varphi$. Since $\varphi^{\ast} \circ (\varphi^{-1})^{\ast} = (\varphi^{-1} \circ \varphi)^{\ast} = \mathrm{id}$ (Lemma [[§81 The Exterior Derivative#^lem-81-4|§81.4]]), using naturality again,
+> Choose a chart $(V, \psi)$ at $p$ and an open ball $B \subseteq \psi(V)$ centered at $\psi(p)$. Let $U = \psi^{-1}(B)$ and $\varphi = \psi|_U$, a diffeomorphism $U \to B$. Let $\beta = (\varphi^{-1})^{\ast}(\alpha|_U) \in \Omega^1(B)$. By the naturality of $d$ (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)), $d\beta = (\varphi^{-1})^{\ast}(d\alpha|_U) = 0$. By the Poincaré lemma (Corollary [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9|§88.9]]) there is $g \in C^\infty(B)$ with $\beta = dg$. Let $f = g \circ \varphi$. Since $\varphi^{\ast} \circ (\varphi^{-1})^{\ast} = (\varphi^{-1} \circ \varphi)^{\ast} = \mathrm{id}$ (Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]]), using naturality again,
 >
 > $$
 > \alpha|_U = \varphi^{\ast}\beta = \varphi^{\ast}(dg) = d(\varphi^{\ast} g) = d(g \circ \varphi) = df .
@@ -396,7 +396,7 @@ The lecture announced that the Poincaré lemma will be used in a later proof. So
 
 ^pf-88-10
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9|§88.9]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9|§88.9]], [[§81 The Exterior Derivative#^lem-81-5|§81.5]]
 
 > [!theorem] Proposition §88.11: Hypersurfaces Tangent to the Kernel of a Closed One-Form
 > Let $\alpha$ be a closed one-form on $M$ that vanishes nowhere, with kernel $\mathcal{K}$, and let $p \in M$.

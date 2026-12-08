@@ -121,7 +121,7 @@ The chosen rows and columns need not be adjacent, so the entries need not fill a
 
 > [!remark]- Connections
 > - The same determinant in the change of variables formula for multiple integrals: [[§25 Change of Variables on General Domains#^thm-25-6|452 Thm. §25.6]].
-> - On manifolds, for the Jacobian of a map between manifolds of the same dimension: [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]].
+> - On manifolds, for the Jacobian of a map between manifolds of the same dimension: [[§80 Differential Forms on Manifolds#^cor-80-8|§80.8]].
 > - The determinant is multiplicative, which is $(G \circ F)^{\ast} = F^{\ast} \circ G^{\ast}$ in top degree: [[§37 Determinants#^ladr-9-49|LADR 9.49]].
 
 > [!proof]+ Proof
@@ -133,7 +133,7 @@ The chosen rows and columns need not be adjacent, so the entries need not fill a
 
 *Uses:* [[§75 Multilinear Algebra#^prop-75-6|§75.6]], [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]], [[§79 Pullbacks of Linear Forms#^prop-79-2|§79.2]], [[§79 Pullbacks of Linear Forms#^lem-79-1|§79.1]], [[§21 Linear Algebra Toolkit#^prop-21-1|§21.1]]
 
-The formula is boxed because it is what allows top-degree forms to be integrated. It has been seen before, in the change of variables formula for multiple integrals, where the determinant of the Jacobian appears: that is the same determinant, and it is what will allow the integral of a top-degree form to be defined intrinsically (Corollary [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]] and Example [[§80 Differential Forms on Manifolds#^ex-80-2|§80.2]] below).
+The formula is boxed because it is what allows top-degree forms to be integrated. It has been seen before, in the change of variables formula for multiple integrals, where the determinant of the Jacobian appears: that is the same determinant, and it is what will allow the integral of a top-degree form to be defined intrinsically (Corollary [[§80 Differential Forms on Manifolds#^cor-80-8|§80.8]] and Example [[§80 Differential Forms on Manifolds#^ex-80-2|§80.2]] below).
 
 *(Lecture 31, later in the lecture.)* The pullback is compatible with the wedge product (Definition [[§77 The Wedge Product#^def-77-1|§77.1]]).
 

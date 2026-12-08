@@ -15,7 +15,7 @@ $$
 \omega \in \Omega^m(M), \quad \int_M \omega = 0 \quad\Longrightarrow\quad \omega = d\eta \ \text{ for some } \eta \in \Omega^{m-1}(M) .
 $$
 
-The lecture sketched the proof in two steps and stated the key lemma; the details are filled in, along the lecture's route. Throughout, $m \ge 1$, and open subsets of an oriented manifold are oriented as in Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]].
+The lecture sketched the proof in two steps and stated the key lemma; the details are filled in, along the lecture's route. Throughout, $m \ge 1$, and open subsets of an oriented manifold are oriented as in Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]].
 
 > [!definition] Definition §94.1: Good Manifold
 > An oriented, connected manifold $W$ of dimension $m$, not necessarily compact, is **good** if for every $\omega \in \Omega^m_0(W)$,
@@ -44,11 +44,11 @@ The word is used only for this proof; it is not a standard term. The integral is
 > \int_{W'} \omega' = \int_{W'} F^{\ast}\omega = \pm \int_W \omega ,
 > $$
 >
-> so $\int_W \omega = 0$. Since $W$ is good, $\omega = d\eta$ with $\eta \in \Omega^{m-1}_0(W)$. Then $\omega' = F^{\ast}\omega = F^{\ast}(d\eta) = d(F^{\ast}\eta)$ (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](4)), and $F^{\ast}\eta$ has the compact support $F^{-1}(\operatorname{supp}\eta)$.
+> so $\int_W \omega = 0$. Since $W$ is good, $\omega = d\eta$ with $\eta \in \Omega^{m-1}_0(W)$. Then $\omega' = F^{\ast}\omega = F^{\ast}(d\eta) = d(F^{\ast}\eta)$ (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)), and $F^{\ast}\eta$ has the compact support $F^{-1}(\operatorname{supp}\eta)$.
 
 ^pf-94-1
 
-*Uses:* [[§92 Orientation-Preserving Maps#^cor-92-5|§92.5]], [[§81 The Exterior Derivative#^thm-81-7|§81.7]]
+*Uses:* [[§92 Orientation-Preserving Maps#^cor-92-5|§92.5]], [[§81 The Exterior Derivative#^thm-81-8|§81.8]]
 
 The lecture stated this for every diffeomorphism. That a diffeomorphism of connected oriented manifolds is always orientation preserving or orientation reversing is a problem of Assignment 11, so that remark is added after the homework is handed in; below, the hypothesis is checked directly each time.
 
@@ -200,7 +200,7 @@ The key step is a lemma on unions.
 ^lem-94-6
 
 > [!proof]+ Proof
-> *(The lecture stated the lemma and named the tool, a partition of unity; the argument is filled in, following Lee.)* $A \cup B$ is connected, as a union of two connected sets that meet. Let $\omega \in \Omega^m_0(A \cup B)$ with $\int_{A \cup B} \omega = 0$. Forms with compact support in $A$ or in $B$ are regarded as forms on $A \cup B$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]]), with the same integrals (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]).
+> *(The lecture stated the lemma and named the tool, a partition of unity; the argument is filled in, following Lee.)* $A \cup B$ is connected, as a union of two connected sets that meet. Let $\omega \in \Omega^m_0(A \cup B)$ with $\int_{A \cup B} \omega = 0$. Forms with compact support in $A$ or in $B$ are regarded as forms on $A \cup B$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]), with the same integrals (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]]).
 >
 > *An auxiliary bump form in the overlap.* As in the proof of Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], a bump function with support in the domain of a positive chart that lies in the nonempty open set $A \cap B$ gives $\theta \in \Omega^m_0(A \cup B)$ with $\operatorname{supp}\theta \subseteq A \cap B$ and $\int \theta = 1$.
 >
@@ -228,7 +228,7 @@ The key step is a lemma on unions.
 
 ^pf-94-6
 
-*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], [[§65 Partitions of Unity#^thm-65-7|§65.7]]
+*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], [[§65 Partitions of Unity#^thm-65-7|§65.7]]
 
 ![[m591-95-2.svg]]
 
@@ -270,17 +270,17 @@ The lemma is applied to a cover, taken in a suitable order.
 ^thm-94-8
 
 > [!proof]+ Proof
-> *(The passage from the sets $W_k$ to $W$ is filled in.)* *A cover by good sets.* Every point of $W$ lies in a coordinate ball: restrict a positive chart at the point to the preimage of a small ball (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]](1)). Coordinate balls are connected and good (Proposition [[§94 Injectivity of the Integral on Top-Degree Cohomology#^prop-94-5|§94.5]]). By second countability, countably many of them cover $W$ (Lemma [[§62 Sets of Measure Zero#^lem-62-3|§62.3]]); call them $V_1, V_2, \ldots$.
+> *(The passage from the sets $W_k$ to $W$ is filled in.)* *A cover by good sets.* Every point of $W$ lies in a coordinate ball: restrict a positive chart at the point to the preimage of a small ball (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]](1)). Coordinate balls are connected and good (Proposition [[§94 Injectivity of the Integral on Top-Degree Cohomology#^prop-94-5|§94.5]]). By second countability, countably many of them cover $W$ (Lemma [[§62 Sets of Measure Zero#^lem-62-3|§62.3]]); call them $V_1, V_2, \ldots$.
 >
 > *The order.* By Lemma [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-7|§94.7]], relabel them $U_1, U_2, \ldots$ so that $W_k \cap U_{k+1} \neq \varnothing$ for every $k$, where $W_k = U_1 \cup \cdots \cup U_k$.
 >
 > *Each $W_k$ is connected and good,* by induction on $k$. $W_1 = U_1$ is a coordinate ball. If $W_k$ is connected and good, then $W_{k+1} = W_k \cup U_{k+1}$ is a union of two open, connected, good sets that meet, so it is connected and good by Lemma [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6|§94.6]].
 >
-> *$W$ is good.* Let $\omega \in \Omega^m_0(W)$ with $\int_W \omega = 0$. The compact set $\operatorname{supp}\omega$ is covered by the increasing open sets $W_k$, so $\operatorname{supp}\omega \subseteq W_k$ for some $k$. By Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]], $\omega|_{W_k} \in \Omega^m_0(W_k)$ with integral $\int_W \omega = 0$, so $\omega|_{W_k} = d\eta$ with $\eta \in \Omega^{m-1}_0(W_k)$. Extended by zero, $\eta \in \Omega^{m-1}_0(W)$ and $d\eta = \omega$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]]).
+> *$W$ is good.* Let $\omega \in \Omega^m_0(W)$ with $\int_W \omega = 0$. The compact set $\operatorname{supp}\omega$ is covered by the increasing open sets $W_k$, so $\operatorname{supp}\omega \subseteq W_k$ for some $k$. By Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]], $\omega|_{W_k} \in \Omega^m_0(W_k)$ with integral $\int_W \omega = 0$, so $\omega|_{W_k} = d\eta$ with $\eta \in \Omega^{m-1}_0(W_k)$. Extended by zero, $\eta \in \Omega^{m-1}_0(W)$ and $d\eta = \omega$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]).
 
 ^pf-94-8
 
-*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^prop-94-5|§94.5]], [[§62 Sets of Measure Zero#^lem-62-3|§62.3]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-7|§94.7]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6|§94.6]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]]
+*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^prop-94-5|§94.5]], [[§62 Sets of Measure Zero#^lem-62-3|§62.3]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-7|§94.7]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6|§94.6]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]
 
 > [!theorem] Corollary §94.9: Integration Is Injective on Top-Degree Cohomology
 > Let $M$ be a compact, connected, oriented manifold of dimension $m \ge 1$. If $\omega \in \Omega^m(M)$ and $\int_M \omega = 0$, then $\omega$ is exact. Hence $\int_M : H^m(M) \to \mathbb{R}$ is injective, and Theorem [[§83 The First Cohomology of the Circle#^thm-83-5|§83.5]] is proved.

@@ -5107,7 +5107,7 @@ $\mathfrak{g}$, the left-invariant vector fields with the bracket of vector fiel
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-4|§60.4]], Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|§60.6]]; Q2: Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-9|§60.9]]. Q3: Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]].
-> - Q4: Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]]. Q5: Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]], Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]], Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-1|§61.1]], Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-2|§61.2]].
+> - Q4: Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]]. Q5: Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]], Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]], Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]], Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]].
 
 #### The classical groups are Lie groups
 
@@ -5259,7 +5259,7 @@ The Lie bracket on $T_I\mathrm{GL}(d,\mathbb{R})=\mathrm{Mat}(d,\mathbb{R})$ is 
 - [ ] Q1 **[state]** State the theorem, including how the bracket on $T_IG$ is defined.
 - [ ] Q2 Write the left-invariant extensions $\mathbf X^A$, $\mathbf X^B$ (Example [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|§60.1]]) and the three steps "extend, commute, evaluate at $I$".
 - [ ] Q3 **[why]** With right-invariant fields, what would the answer be?
-- [ ] Q4 How used: for a linear group $H\subseteq\mathrm{GL}(d,\mathbb{R})$, how does Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-2|§61.2]] applied to the inclusion compute the bracket on $T_IH$?
+- [ ] Q4 How used: for a linear group $H\subseteq\mathrm{GL}(d,\mathbb{R})$, how does Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]] applied to the inclusion compute the bracket on $T_IH$?
 - [ ] Q5 How used: check that $\mathfrak{so}(3)$, the skew matrices, is closed under $AB-BA$.
 
 > [!tip]- Hints: what to know about the statement
@@ -5270,7 +5270,7 @@ The Lie bracket on $T_I\mathrm{GL}(d,\mathbb{R})=\mathrm{Mat}(d,\mathbb{R})$ is 
 
 #### Left-invariant fields related by a morphism
 
-For a Lie group morphism $F:H\to G$ and $A\in T_eH$, the left-invariant extensions $\mathbf X^A$ and $\mathbf Y^{\tilde A}$, $\tilde A=dF_e(A)$, are $F$-related, see Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-1|§61.1]]. *Source: Lecture 18 (the "claim"); the diagram chase, left to the class ("just chase where $A$ goes under this diagram"), is completed in the notes.* **[class exercise, Lecture 18]**
+For a Lie group morphism $F:H\to G$ and $A\in T_eH$, the left-invariant extensions $\mathbf X^A$ and $\mathbf Y^{\tilde A}$, $\tilde A=dF_e(A)$, are $F$-related, see Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]]. *Source: Lecture 18 (the "claim"); the diagram chase, left to the class ("just chase where $A$ goes under this diagram"), is completed in the notes.* **[class exercise, Lecture 18]**
 
 ^nd-lem-57-9
 
@@ -5287,13 +5287,13 @@ For a Lie group morphism $F:H\to G$ and $A\in T_eH$, the left-invariant extensio
 
 #### Lie group morphisms preserve brackets
 
-For a Lie group morphism $F:H\to G$, $dF_e([A,B])=[dF_e(A),dF_e(B)]$: $dF_e:\mathfrak h\to\mathfrak g$ is a Lie algebra morphism, see Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-2|§61.2]]. *Source: Lecture 18 ("I claim that the proposition follows from this. Can you see why?").* **[class exercise, Lecture 18]**
+For a Lie group morphism $F:H\to G$, $dF_e([A,B])=[dF_e(A),dF_e(B)]$: $dF_e:\mathfrak h\to\mathfrak g$ is a Lie algebra morphism, see Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]]. *Source: Lecture 18 ("I claim that the proposition follows from this. Can you see why?").* **[class exercise, Lecture 18]**
 
 ^nd-prop-57-10
 
 - [ ] Q1 **[state]** State the proposition. **[def]** Define a Lie algebra morphism (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]]).
 - [ ] Q2 Why must one pass to vector fields to prove it?
-- [ ] Q3 Given the claim (Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-1|§61.1]]), which proposition gives relatedness of the brackets?
+- [ ] Q3 Given the claim (Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]]), which proposition gives relatedness of the brackets?
 - [ ] Q4 Evaluate at $e$ and identify both sides with Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|§60.6]].
 - [ ] Q5 **[why]** Where is $F(e)=e$ used in the last step?
 

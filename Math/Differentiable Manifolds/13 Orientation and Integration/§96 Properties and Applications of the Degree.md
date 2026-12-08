@@ -51,7 +51,7 @@ tags: [differentiable-manifolds, math591]
 ^prop-96-2
 
 > [!proof]+ Proof
-> *(The reason, $(F \circ G)^{\ast} = G^{\ast} \circ F^{\ast}$, is from the lecture; written out.)* Let $\omega \in \Omega^m(N)$. By Lemma [[§81 The Exterior Derivative#^lem-81-4|§81.4]], $(F \circ G)^{\ast}\omega = G^{\ast}(F^{\ast}\omega)$. Apply Definition [[§95 The Degree of a Map#^def-95-1|§95.1]] first to $G$, with the form $F^{\ast}\omega \in \Omega^m(M)$, and then to $F$:
+> *(The reason, $(F \circ G)^{\ast} = G^{\ast} \circ F^{\ast}$, is from the lecture; written out.)* Let $\omega \in \Omega^m(N)$. By Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]], $(F \circ G)^{\ast}\omega = G^{\ast}(F^{\ast}\omega)$. Apply Definition [[§95 The Degree of a Map#^def-95-1|§95.1]] first to $G$, with the form $F^{\ast}\omega \in \Omega^m(M)$, and then to $F$:
 >
 > $$
 > \int_L (F \circ G)^{\ast}\omega = \int_L G^{\ast}(F^{\ast}\omega) = \deg G \int_M F^{\ast}\omega = \deg G \cdot \deg F \int_N \omega .
@@ -61,7 +61,7 @@ tags: [differentiable-manifolds, math591]
 
 ^pf-96-2
 
-*Uses:* [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§95 The Degree of a Map#^def-95-1|Def. §95.1]]
+*Uses:* [[§81 The Exterior Derivative#^lem-81-5|§81.5]], [[§95 The Degree of a Map#^def-95-1|Def. §95.1]]
 
 ![[m591-94-1.svg]]
 
@@ -83,14 +83,31 @@ The first application is the Gauss–Bonnet theorem for surfaces, with a proof b
 
 ^pf-96-3
 
+> [!theorem] Lemma §96.4: The Area Form Orients a Surface
+> Let $S$ be a surface with unit normal $\mathbf{n}$ and area form $dA_S$ (Definition [[§80 Differential Forms on Manifolds#^def-80-10|§80.10]]).
+>
+> 1. $dA_S$ vanishes nowhere, so there is exactly one orientation of the manifold $S$ for which $dA_S$ is an orientation form.
+> 2. For this orientation, a basis $(e_1, e_2)$ of $T_pS$ is positive if and only if $\det(e_1, e_2, \mathbf{n}_p) > 0$, that is, if and only if $(e_1, e_2, \mathbf{n}_p)$ is right-handed.
+>
+> *Source: Lecture 38 · filled in*
+
+^lem-96-4
+
+> [!proof]+ Proof
+> (1) By Lemma [[§80 Differential Forms on Manifolds#^lem-80-9|§80.9]](3), the number $(dA_S)_p(v, w) = \det(v, w, \mathbf{n}_p)$ is nonzero for every basis $(v, w)$ of $T_pS$, so $(dA_S)_p \neq 0$ for every $p$; Proposition [[§91 Orientation Forms#^prop-91-2|§91.2]] gives the orientation. (2) By Lemma [[§92 Orientation-Preserving Maps#^lem-92-1|§92.1]](1), a basis is positive exactly when the orientation form $dA_S$ is positive on it.
+
+^pf-96-4
+
+*Uses:* [[§80 Differential Forms on Manifolds#^lem-80-9|§80.9]], [[§91 Orientation Forms#^prop-91-2|§91.2]], [[§92 Orientation-Preserving Maps#^lem-92-1|§92.1]]
+
 > [!definition] Definition §96.1: The Orientation of a Surface by Its Area Form
-> A surface $S$ with unit normal $\mathbf{n}$ is oriented, as a manifold, by the orientation for which its area form $dA_S$ (Definition [[§80 Differential Forms on Manifolds#^def-80-10|§80.10]]) is an orientation form. The unit sphere $S^2$ is oriented in this way by the outward normal, $\mathbf{n}_u = u$.
+> A surface $S$ with unit normal $\mathbf{n}$ is oriented, as a manifold, by the orientation of Lemma [[§96 Properties and Applications of the Degree#^lem-96-4|§96.4]], for which its area form $dA_S$ is an orientation form. The unit sphere $S^2$ is oriented in this way by the outward normal, $\mathbf{n}_u = u$.
 >
 > *Source: Lecture 38 · filled in*
 
 ^def-96-1
 
-The definition makes sense. By Lemma [[§80 Differential Forms on Manifolds#^lem-80-8|§80.8]](3), the number $(dA_S)_p(v, w) = \det(v, w, \mathbf{n}_p)$ is nonzero for every basis $(v, w)$ of $T_pS$. So $dA_S$ vanishes nowhere and determines an orientation (Proposition [[§91 Orientation Forms#^prop-91-2|§91.2]]). By Lemma [[§92 Orientation-Preserving Maps#^lem-92-1|§92.1]](1), a basis $(e_1, e_2)$ of $T_pS$ is positive exactly when $\det(e_1, e_2, \mathbf{n}_p) > 0$, that is, when $(e_1, e_2, \mathbf{n}_p)$ is right-handed; the lecture's positive bases are “right-handed with respect to $\mathbf{n}$”.
+The lecture's positive bases are “right-handed with respect to $\mathbf{n}$”, which is Lemma [[§96 Properties and Applications of the Degree#^lem-96-4|§96.4]](2).
 
 > [!definition] Definition §96.2: Gauss Map
 > The **Gauss map** of a surface $S$ with unit normal $\mathbf{n}$ is
@@ -105,7 +122,7 @@ The definition makes sense. By Lemma [[§80 Differential Forms on Manifolds#^lem
 
 ^def-96-2
 
-$G$ is smooth: $\mathbf{n}$ is smooth as a map into $\mathbb{R}^3$, with values in the regular submanifold $S^2$. The translation to the origin uses that $\mathbb{R}^3$ has translations: all the tangent spaces $T_p\mathbb{R}^3$ are the one space $\mathbb{R}^3$.
+$G$ is smooth: $\mathbf{n}$ is smooth as a map into $\mathbb{R}^3$, with values in the regular submanifold $S^2$ (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](2)). The translation to the origin uses that $\mathbb{R}^3$ has translations: all the tangent spaces $T_p\mathbb{R}^3$ are the one space $\mathbb{R}^3$.
 
 The curvature is defined by comparing two top-degree forms on $S$, which is possible by Lemma [[§86 Cartan's Magic Formula#^lem-86-5|§86.5]]: a top-degree form is a unique smooth multiple of a nowhere-vanishing one.
 
@@ -124,7 +141,7 @@ The curvature is defined by comparing two top-degree forms on $S$, which is poss
 
 This is how Gauss defined the curvature. Picture the unit normals along a small patch of $S$, translated to the origin: as the base point moves over the patch, their tips sweep out a patch of the sphere, and $\kappa$ is the ratio of the two signed areas, the area form of the sphere pulled back, divided by the area form of the surface.
 
-> [!theorem] Lemma §96.4: The Gaussian Curvature Is a Determinant
+> [!theorem] Lemma §96.5: The Gaussian Curvature Is a Determinant
 > Let $p \in S$. The tangent planes $T_pS$ and $T_{G(p)}S^2$ are the same plane $\mathbf{n}_p^\perp$, so $dG_p$ is a linear map of this plane to itself, and
 >
 > $$
@@ -138,7 +155,7 @@ This is how Gauss defined the curvature. Picture the unit normals along a small 
 >
 > *Source: not from lecture · filled in*
 
-^lem-96-4
+^lem-96-5
 
 > [!proof]+ Proof
 > *(It makes the signs in the proof by pictures below precise.)* $S^2$ is the level set $|x|^2 = 1$, so $T_uS^2 = u^\perp$ (Theorem [[§25 The Geometric Tangent Space#^thm-25-3|§25.3]]), and $T_{G(p)}S^2 = \mathbf{n}_p^\perp = T_pS$. Let $L = dG_p$, a linear map of this plane, and $(e_1, e_2)$ a basis of it. The area form of the sphere at the point $G(p) = \mathbf{n}_p$ is $(a, b) \mapsto \det(a, b, \mathbf{n}_p)$, so by the definition of the pullback (Definition [[§80 Differential Forms on Manifolds#^def-80-9|§80.9]])
@@ -153,7 +170,7 @@ This is how Gauss defined the curvature. Picture the unit normals along a small 
 >
 > (2) A basis $e = (e_1, e_2)$ of $T_pS$ is positive if and only if $(dA_S)_p(e_1, e_2) > 0$ (Lemma [[§92 Orientation-Preserving Maps#^lem-92-1|§92.1]](1)). If $\kappa(p) \neq 0$, then $(Le_1, Le_2)$ is a basis of $T_{G(p)}S^2$, and by the display it is positive if and only if $\kappa(p)\,(dA_S)_p(e_1, e_2) > 0$. So $L$ maps positive bases to positive bases if $\kappa(p) > 0$, and to negative bases if $\kappa(p) < 0$ (Definition [[§92 Orientation-Preserving Maps#^def-92-2|§92.2]]). If $\kappa(p) = 0$, $L$ maps no basis to a basis, and $G$ is neither.
 
-^pf-96-4
+^pf-96-5
 
 *Uses:* [[§25 The Geometric Tangent Space#^thm-25-3|§25.3]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§96 Properties and Applications of the Degree#^def-96-3|Def. §96.3]], [[§92 Orientation-Preserving Maps#^lem-92-1|§92.1]], [[§92 Orientation-Preserving Maps#^def-92-2|Def. §92.2]]
 
@@ -167,15 +184,15 @@ This is how Gauss defined the curvature. Picture the unit normals along a small 
 ^ex-96-1
 
 > [!proof]+ Proof
-> *(The lecture mentioned the cylinder, as a surface whose normal does not change along a line; the rest is filled in.)* By Lemma [[§96 Properties and Applications of the Degree#^lem-96-4|§96.4]], $\kappa(p) = \det(dG_p)$, and $dG_p(v)$ is the derivative of $\mathbf{n}$ along a curve in $S$ through $p$ with velocity $v$. (1) $\mathbf{n}_p = p/r$, so $G(p) = p/r$ and $dG_p(v) = v/r$: $dG_p = \tfrac{1}{r}\,\mathrm{id}$ on the plane $T_pS$, with determinant $1/r^2$. (2) $\mathbf{n}$ is constant, so $dG_p = 0$. (3) $\mathbf{n}_{(x, y, z)} = (x, y, 0)$ does not change along the vertical line $t \mapsto (x, y, z + t)$, which lies in the cylinder; so $dG_p$ kills the tangent vector $(0, 0, 1)$ and $\det(dG_p) = 0$. By Lemma [[§96 Properties and Applications of the Degree#^lem-96-4|§96.4]](1), no point is a regular point.
+> *(The lecture mentioned the cylinder, as a surface whose normal does not change along a line; the rest is filled in.)* By Lemma [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]], $\kappa(p) = \det(dG_p)$, and $dG_p(v)$ is the derivative of $\mathbf{n}$ along a curve in $S$ through $p$ with velocity $v$. (1) $\mathbf{n}_p = p/r$, so $G(p) = p/r$ and $dG_p(v) = v/r$: $dG_p = \tfrac{1}{r}\,\mathrm{id}$ on the plane $T_pS$, with determinant $1/r^2$. (2) $\mathbf{n}$ is constant, so $dG_p = 0$. (3) $\mathbf{n}_{(x, y, z)} = (x, y, 0)$ does not change along the vertical line $t \mapsto (x, y, z + t)$, which lies in the cylinder; so $dG_p$ kills the tangent vector $(0, 0, 1)$ and $\det(dG_p) = 0$. By Lemma [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]](1), no point is a regular point.
 
 ^pf-ex-96-1
 
-*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-4|§96.4]]
+*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]]
 
 The signs in the pictures come from the following computation at a point where the tangent plane is horizontal.
 
-> [!theorem] Lemma §96.5: The Gauss Map of a Graph at a Critical Point
+> [!theorem] Lemma §96.6: The Gauss Map of a Graph at a Critical Point
 > Suppose that near $p = (x_0, y_0, h(x_0, y_0))$ the surface $S$ is the graph $z = h(x, y)$ of a smooth function $h$, that $\nabla h(x_0, y_0) = 0$, and that $\mathbf{n}_p = (0, 0, 1)$. Then $T_pS$ is the horizontal plane, and in its basis $e_1 = (1, 0, 0)$, $e_2 = (0, 1, 0)$,
 >
 > $$
@@ -189,7 +206,7 @@ The signs in the pictures come from the following computation at a point where t
 >
 > *Source: not from lecture · filled in*
 
-^lem-96-5
+^lem-96-6
 
 > [!proof]+ Proof
 > The graph is the level set $z - h(x, y) = 0$, whose gradient $(-h_x, -h_y, 1)$ is normal to it (Theorem [[§25 The Geometric Tangent Space#^thm-25-3|§25.3]]); at $p$ it is $(0, 0, 1)$, so $T_pS$ is horizontal. The unit normal with positive third component is
@@ -204,11 +221,11 @@ The signs in the pictures come from the following computation at a point where t
 > dG_p(e_1) = \frac{\partial \mathbf{n}}{\partial x}(x_0, y_0) = (-h_{xx}, -h_{xy}, 0) , \qquad dG_p(e_2) = \frac{\partial \mathbf{n}}{\partial y}(x_0, y_0) = (-h_{xy}, -h_{yy}, 0) ,
 > $$
 >
-> which is the matrix in the statement, and $\kappa(p) = \det(dG_p) = h_{xx}h_{yy} - h_{xy}^2$ (Lemma [[§96 Properties and Applications of the Degree#^lem-96-4|§96.4]]; the two minus signs cancel). At a nondegenerate local maximum the Hessian matrix is negative definite, with positive determinant; at a nondegenerate saddle its eigenvalues have opposite signs, and the determinant is negative. The statements on orientation are Lemma [[§96 Properties and Applications of the Degree#^lem-96-4|§96.4]](2).
+> which is the matrix in the statement, and $\kappa(p) = \det(dG_p) = h_{xx}h_{yy} - h_{xy}^2$ (Lemma [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]]; the two minus signs cancel). At a nondegenerate local maximum the Hessian matrix is negative definite, with positive determinant; at a nondegenerate saddle its eigenvalues have opposite signs, and the determinant is negative. The statements on orientation are Lemma [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]](2).
 
-^pf-96-5
+^pf-96-6
 
-*Uses:* [[§25 The Geometric Tangent Space#^thm-25-3|§25.3]], [[§96 Properties and Applications of the Degree#^lem-96-4|§96.4]]
+*Uses:* [[§25 The Geometric Tangent Space#^thm-25-3|§25.3]], [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]]
 
 So at the top of a bump, moving the base point in any direction tips the normal toward that direction; at a saddle, the normal tips toward the direction of motion along the direction in which the surface curves down, and against it along the direction in which the surface curves up.
 
@@ -218,27 +235,27 @@ So at the top of a bump, moving the base point in any direction tips the normal 
 
 ![[m591-94-a1.gif|600]]
 
-*(Not from lecture; animation added, vault only.)* Lemma [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]] in motion. The base point (black) goes once counterclockwise around $p$, on a bump (top) and on a saddle (bottom); the grey arrow is the normal $q$ at $p$. On the right, the tip of the normal at the base point, seen from above $q$. On the bump the tip goes around $q$ the same way: $G$ preserves orientation, sign $+$ (blue). On the saddle the tip goes around the other way: $G$ reverses orientation, sign $-$ (red).
+*(Not from lecture; animation added, vault only.)* Lemma [[§96 Properties and Applications of the Degree#^lem-96-6|§96.6]] in motion. The base point (black) goes once counterclockwise around $p$, on a bump (top) and on a saddle (bottom); the grey arrow is the normal $q$ at $p$. On the right, the tip of the normal at the base point, seen from above $q$. On the bump the tip goes around $q$ the same way: $G$ preserves orientation, sign $+$ (blue). On the saddle the tip goes around the other way: $G$ reverses orientation, sign $-$ (red).
 
 The proof of the theorem needs the total area of the sphere.
 
-> [!theorem] Lemma §96.6: The Area of the Unit Sphere
+> [!theorem] Lemma §96.7: The Area of the Unit Sphere
 > $\displaystyle\int_{S^2} dA_{S^2} = 4\pi$.
 >
 > *Source: Lecture 38 · stated, not proved*
 >
 > *Lee: Example 16.9; Proposition 16.8*
 
-^lem-96-6
+^lem-96-7
 
 > [!proof]+ Proof (not given in this course)
 > In the coordinates longitude and height of Example [[§80 Differential Forms on Manifolds#^ex-80-4|§80.4]], the area form is $d\theta \wedge dz$ on the rectangle $(-\pi, \pi) \times (-1, 1)$, with integral $2\pi \cdot 2 = 4\pi$; the coefficient is positive, so the chart is positive. The chart misses one meridian, a set of measure zero, and such a set does not change the integral (the remark *Computing Integrals in Practice*, [[§90 Integration of Forms on Oriented Manifolds|§90]]). This last step has not been proved in the course; it is Lee's Proposition 16.8, and Lee's Example 16.9 computes the same integral in spherical coordinates.
 
-^pf-96-6
+^pf-96-7
 
 *Uses:* [[§80 Differential Forms on Manifolds#^ex-80-4|Ex. §80.4]]
 
-> [!theorem] Lemma §96.7: The Total Curvature Is $4\pi$ Times the Degree of the Gauss Map
+> [!theorem] Lemma §96.8: The Total Curvature Is $4\pi$ Times the Degree of the Gauss Map
 > Let $S$ be a compact connected surface, with Gauss map $G$ and Gaussian curvature $\kappa$. Then
 >
 > $$
@@ -247,20 +264,20 @@ The proof of the theorem needs the total area of the sphere.
 >
 > *Source: Lecture 38*
 
-^lem-96-7
+^lem-96-8
 
 > [!proof]+ Proof
-> $S$ and $S^2$ are compact, connected, oriented manifolds of dimension $2$ (Definition [[§96 Properties and Applications of the Degree#^def-96-1|§96.1]]), so $G$ has a degree. By Definition [[§96 Properties and Applications of the Degree#^def-96-3|§96.3]], Definition [[§95 The Degree of a Map#^def-95-1|§95.1]] and Lemma [[§96 Properties and Applications of the Degree#^lem-96-6|§96.6]],
+> $S$ and $S^2$ are compact, connected, oriented manifolds of dimension $2$ (Definition [[§96 Properties and Applications of the Degree#^def-96-1|§96.1]]), so $G$ has a degree. By Definition [[§96 Properties and Applications of the Degree#^def-96-3|§96.3]], Definition [[§95 The Degree of a Map#^def-95-1|§95.1]] and Lemma [[§96 Properties and Applications of the Degree#^lem-96-7|§96.7]],
 >
 > $$
 > \int_S \kappa\, dA_S = \int_S G^{\ast}\big(dA_{S^2}\big) = \deg G \int_{S^2} dA_{S^2} = 4\pi \deg G .
 > $$
 
-^pf-96-7
+^pf-96-8
 
-*Uses:* [[§96 Properties and Applications of the Degree#^def-96-1|Def. §96.1]], [[§96 Properties and Applications of the Degree#^def-96-3|Def. §96.3]], [[§95 The Degree of a Map#^def-95-1|Def. §95.1]], [[§96 Properties and Applications of the Degree#^lem-96-6|§96.6]]
+*Uses:* [[§96 Properties and Applications of the Degree#^def-96-1|Def. §96.1]], [[§96 Properties and Applications of the Degree#^def-96-3|Def. §96.3]], [[§95 The Degree of a Map#^def-95-1|Def. §95.1]], [[§96 Properties and Applications of the Degree#^lem-96-7|§96.7]]
 
-> [!theorem] Theorem §96.8: Gauss–Bonnet Theorem
+> [!theorem] Theorem §96.9: Gauss–Bonnet Theorem
 > Let $S \subseteq \mathbb{R}^3$ be a compact connected surface with $g$ holes, with Gaussian curvature $\kappa$. Then
 >
 > $$
@@ -271,13 +288,13 @@ The proof of the theorem needs the total area of the sphere.
 >
 > *Source: Lecture 38*
 
-^thm-96-8
+^thm-96-9
 
 > [!remark]- Connections
 > - In general relativity the scalar curvature of a surface is $R = 2K$, and the theorem says that the two-dimensional Einstein–Hilbert action does not depend on the metric: [[§C5.2 The Einstein–Hilbert Action#^ex-c5-2-1|Relativity §C5.2]]; the curvature of a torus, positive outside and negative inside: [[§C3.11 The Ricci and Einstein Tensors#^ex-c3-11-3|Relativity §C3.11]].
 
 > [!proof]+ Proof (by pictures)
-> *(The lecture's argument, for a peanut and for a vertical string of beads; the signs are those of Lemma [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]].)* By Lemma [[§96 Properties and Applications of the Degree#^lem-96-7|§96.7]], the theorem is equivalent to
+> *(The lecture's argument, for a peanut and for a vertical string of beads; the signs are those of Lemma [[§96 Properties and Applications of the Degree#^lem-96-6|§96.6]].)* By Lemma [[§96 Properties and Applications of the Degree#^lem-96-8|§96.8]], the theorem is equivalent to
 >
 > $$
 > \deg G = 1 - g .
@@ -299,15 +316,15 @@ The proof of the theorem needs the total area of the sphere.
 >
 > and the theorem follows.
 
-^pf-96-8
+^pf-96-9
 
-*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-5|§96.5]], [[§96 Properties and Applications of the Degree#^lem-96-7|§96.7]], [[§95 The Degree of a Map#^thm-95-6|§95.6]], [[§96 Properties and Applications of the Degree#^ex-96-1|Ex. §96.1]]
+*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-6|§96.6]], [[§96 Properties and Applications of the Degree#^lem-96-8|§96.8]], [[§95 The Degree of a Map#^thm-95-6|§95.6]], [[§96 Properties and Applications of the Degree#^ex-96-1|Ex. §96.1]]
 
 The left-hand side of the theorem is built from the curvature, a local quantity, defined point by point; the right-hand side is a topological invariant. Integrating a local quantity over the whole surface gives something topological. For the sphere of radius $r$, $g = 0$ and $\int_S \kappa\, dA_S = \frac{1}{r^2} \cdot 4\pi r^2 = 4\pi$, with the area $4\pi r^2$ of the sphere.
 
 ![[m591-94-3.svg]]
 
-*(Figure after the board.)* The proof by pictures of Theorem [[§96 Properties and Applications of the Degree#^thm-96-8|§96.8]], with $q$ pointing straight up. The arrows are the normals equal to $q$, coloured by the sign of $G$ at their base points: blue, $+$, at the tops of bumps; red, $-$, at saddle points. At the bottom of the peanut the normal is $-q$ (grey), which is not a preimage of $q$. On the right, a vertical string of beads with $g$ holes: $+$ at the top and $-$ at the saddle point at the bottom of each hole.
+*(Figure after the board.)* The proof by pictures of Theorem [[§96 Properties and Applications of the Degree#^thm-96-9|§96.9]], with $q$ pointing straight up. The arrows are the normals equal to $q$, coloured by the sign of $G$ at their base points: blue, $+$, at the tops of bumps; red, $-$, at saddle points. At the bottom of the peanut the normal is $-q$ (grey), which is not a preimage of $q$. On the right, a vertical string of beads with $g$ holes: $+$ at the top and $-$ at the saddle point at the bottom of each hole.
 
 > [!remark] Remark: Which Points Count in the Pictures
 > *Why only these points?* By Theorem [[§95 The Degree of a Map#^thm-95-6|§95.6]], one regular value suffices, but all of its preimages must be found. In the pictures the points listed are all the points where the normal is $q$; the normals at the bottoms are $-q$, a different point of the sphere. *Two kinds of saddles.* The waist between two beads is also saddle-shaped, but its normals are horizontal, so it contributes no preimage of $q$; only the saddle point inside each hole counts. A model of a saddle helps to check the signs: with the normal at the center of the saddle, moving along the horse tips the normal one way, and moving across tips it the other way.
@@ -326,7 +343,7 @@ The next applications are self-maps of $\mathbb{CP}^1 \cong S^2 = \mathbb{C} \cu
 
 To apply degree theory, $\mathbb{CP}^1$ must be oriented; the lecture orients the plane “in the standard way”. That this gives an orientation of $\mathbb{CP}^1$ follows from the next lemma.
 
-> [!theorem] Lemma §96.9: Holomorphic Maps Preserve Orientation
+> [!theorem] Lemma §96.10: Holomorphic Maps Preserve Orientation
 > Let $U \subseteq \mathbb{C}$ be open and $f : U \to \mathbb{C}$ holomorphic (Definition [[§7 The Regular Value Theorem#^def-7-5|§7.5]]). Regarded as a map between open subsets of $\mathbb{R}^2$, its real Jacobian determinant is
 >
 > $$
@@ -337,7 +354,7 @@ To apply degree theory, $\mathbb{CP}^1$ must be oriented; the lecture orients th
 >
 > *Source: Lecture 38 · filled in*
 
-^lem-96-9
+^lem-96-10
 
 > [!remark]- Connections
 > - The real Jacobian matrix of an analytic function, from the Cauchy–Riemann equations: [[§21 Cauchy–Riemann Equations#^def-21-1|Complex Variables §21]]; the same matrix as a rotation and a scaling, hence angle-preserving: [[§112★ Preservation of Angles and Scale Factors|Complex Variables §112★]].
@@ -345,23 +362,23 @@ To apply degree theory, $\mathbb{CP}^1$ must be oriented; the lecture orients th
 > [!proof]+ Proof
 > *(The lecture named holomorphy as the general reason why the maps below preserve orientation; the computation is filled in.)* $Df_p$ is $\mathbb{C}$-linear, multiplication by $f'(p) = a + ib$, so by Lemma [[§7 The Regular Value Theorem#^lem-7-9|§7.9]] its real matrix is $\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$, with determinant $a^2 + b^2 = |f'(p)|^2$. The identity chart of $\mathbb{R}^2$ is positive for the standard orientation, so the sign of this determinant decides (Lemma [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]]). The matrix of conjugation is $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ (Example [[§7 The Regular Value Theorem#^ex-7-8|§7.8]]).
 
-^pf-96-9
+^pf-96-10
 
 *Uses:* [[§7 The Regular Value Theorem#^lem-7-9|§7.9]], [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]], [[§7 The Regular Value Theorem#^ex-7-8|Ex. §7.8]]
 
-> [!theorem] Proposition §96.10: The Standard Orientation of $\mathbb{CP}^1$
+> [!theorem] Proposition §96.11: The Standard Orientation of $\mathbb{CP}^1$
 > The two charts $z$ and $w$ of $\mathbb{CP}^1$ form an oriented atlas. With the orientation it determines, both charts are positive, and $\mathbb{CP}^1$ is a compact, connected, oriented $2$-manifold.
 >
 > *Source: Lecture 38 · filled in*
 
-^prop-96-10
+^prop-96-11
 
 > [!proof]+ Proof
-> The transition function $w = 1/z$, in either direction, is holomorphic on $\mathbb{C} \setminus \{0\}$ with derivative $-1/z^2 \neq 0$, so its real Jacobian determinant is $|z|^{-4} > 0$ (Lemma [[§96 Properties and Applications of the Degree#^lem-96-9|§96.9]]). So the two charts form an oriented atlas (Definition [[§89 Orientability#^def-89-2|§89.2]]), which determines an orientation containing both (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-3|§90.3]]). $\mathbb{CP}^1$ is compact (Proposition [[§9 Complex Projective Space#^prop-9-2|§9.2]]) and connected, being homeomorphic to $S^2$ (Proposition [[§18 Projective Spaces as Smooth Manifolds#^prop-18-4|§18.4]]).
+> The transition function $w = 1/z$, in either direction, is holomorphic on $\mathbb{C} \setminus \{0\}$ with derivative $-1/z^2 \neq 0$, so its real Jacobian determinant is $|z|^{-4} > 0$ (Lemma [[§96 Properties and Applications of the Degree#^lem-96-10|§96.10]]). So the two charts form an oriented atlas (Definition [[§89 Orientability#^def-89-2|§89.2]]), which determines an orientation containing both (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-3|§90.3]]). $\mathbb{CP}^1$ is compact (Proposition [[§9 Complex Projective Space#^prop-9-2|§9.2]]) and connected, being homeomorphic to $S^2$ (Proposition [[§18 Projective Spaces as Smooth Manifolds#^prop-18-4|§18.4]]).
 
-^pf-96-10
+^pf-96-11
 
-*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-9|§96.9]], [[§89 Orientability#^def-89-2|Def. §89.2]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-3|§90.3]], [[§9 Complex Projective Space#^prop-9-2|§9.2]], [[§18 Projective Spaces as Smooth Manifolds#^prop-18-4|§18.4]]
+*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-10|§96.10]], [[§89 Orientability#^def-89-2|Def. §89.2]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-3|§90.3]], [[§9 Complex Projective Space#^prop-9-2|§9.2]], [[§18 Projective Spaces as Smooth Manifolds#^prop-18-4|§18.4]]
 
 So smooth self-maps of $\mathbb{CP}^1$ have degrees.
 
@@ -385,15 +402,15 @@ So smooth self-maps of $\mathbb{CP}^1$ have degrees.
 > [!proof]+ Proof
 > *(The lecture stated the regular value, its preimage and the signs; the computation is filled in.)* *Well defined and smooth.* $(\lambda z_0)^k = \lambda^k z_0^k$ and $(\lambda z_1)^k = \lambda^k z_1^k$, so the class $[z_0^k : z_1^k]$ depends only on $[z_0 : z_1]$, and $(z_0^k, z_1^k) \neq (0, 0)$. $F_k$ maps the domain $\{z_1 \neq 0\}$ of the chart $z$ into itself, and there $z_0^k / z_1^k = z^k$; it maps the domain $\{z_0 \neq 0\}$ of the chart $w$ into itself, and there $z_1^k / z_0^k = w^k$. Both coordinate representations are polynomials, hence smooth (and holomorphic, Lemma [[§7 The Regular Value Theorem#^lem-7-10|§7.10]]); in particular $F_k(\infty) = \infty$ and $F_k$ is smooth at $\infty$, which is $w = 0$.
 >
-> *The degree.* Take $q = 1$, that is $[1 : 1]$. The point $\infty$ is not a preimage, since $F_k(\infty) = \infty \neq 1$, so $F_k^{-1}(1) = \{z \in \mathbb{C} : z^k = 1\}$, the $k$-th roots of unity $e^{2\pi i j/k}$, $j = 0, \ldots, k - 1$: there are $k$ of them. At each of them the derivative of $z \mapsto z^k$ is $kz^{k-1} \neq 0$, so by Lemma [[§96 Properties and Applications of the Degree#^lem-96-9|§96.9]] the real Jacobian determinant is $|kz^{k-1}|^2 = k^2 > 0$ in the positive chart $z$. So $dF_k$ is invertible at every preimage, $1$ is a regular value, and $F_k$ is orientation preserving at each root of unity (Lemma [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]]). By Theorem [[§95 The Degree of a Map#^thm-95-6|§95.6]], $\deg F_k = 1 + \cdots + 1 = k$.
+> *The degree.* Take $q = 1$, that is $[1 : 1]$. The point $\infty$ is not a preimage, since $F_k(\infty) = \infty \neq 1$, so $F_k^{-1}(1) = \{z \in \mathbb{C} : z^k = 1\}$, the $k$-th roots of unity $e^{2\pi i j/k}$, $j = 0, \ldots, k - 1$: there are $k$ of them. At each of them the derivative of $z \mapsto z^k$ is $kz^{k-1} \neq 0$, so by Lemma [[§96 Properties and Applications of the Degree#^lem-96-10|§96.10]] the real Jacobian determinant is $|kz^{k-1}|^2 = k^2 > 0$ in the positive chart $z$. So $dF_k$ is invertible at every preimage, $1$ is a regular value, and $F_k$ is orientation preserving at each root of unity (Lemma [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]]). By Theorem [[§95 The Degree of a Map#^thm-95-6|§95.6]], $\deg F_k = 1 + \cdots + 1 = k$.
 
 ^pf-ex-96-2
 
-*Uses:* [[§7 The Regular Value Theorem#^lem-7-10|§7.10]], [[§96 Properties and Applications of the Degree#^lem-96-9|§96.9]], [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]], [[§95 The Degree of a Map#^thm-95-6|§95.6]]
+*Uses:* [[§7 The Regular Value Theorem#^lem-7-10|§7.10]], [[§96 Properties and Applications of the Degree#^lem-96-10|§96.10]], [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]], [[§95 The Degree of a Map#^thm-95-6|§95.6]]
 
 The fundamental theorem of algebra follows, by comparing a polynomial with its leading term.
 
-> [!theorem] Lemma §96.11: Monic Polynomials as Maps of the Riemann Sphere
+> [!theorem] Lemma §96.12: Monic Polynomials as Maps of the Riemann Sphere
 > Let $F(z) = z^k + \sum_{j=0}^{k-1} a_j z^j$ with $k \ge 1$ and $a_j \in \mathbb{C}$, extended to $\mathbb{CP}^1$ by $F(\infty) = \infty$.
 >
 > 1. $F : \mathbb{CP}^1 \to \mathbb{CP}^1$ is smooth, also at $\infty$.
@@ -409,7 +426,7 @@ The fundamental theorem of algebra follows, by comparing a polynomial with its l
 >
 > *Source: Lecture 38 · filled in*
 
-^lem-96-11
+^lem-96-12
 
 > [!proof]+ Proof
 > *(The statements and the homotopy are from the lecture, which left the smoothness at $\infty$ as a check in the $w$ chart; the check is filled in.)* (1) In homogeneous coordinates, $F[z_0 : z_1] = \big[z_0^k + \sum_j a_j z_0^j z_1^{k-j} : z_1^k\big]$. Both entries are homogeneous of degree $k$, so the class depends only on $[z_0 : z_1]$; they do not both vanish, since $z_1 = 0$ forces $z_0 \neq 0$ and the first entry is then $z_0^k$. Where $z_1 \neq 0$ this is $[F(z) : 1]$, and at $[1 : 0]$ it is $[1 : 0] = \infty$. In the chart $z$, $F$ is the polynomial $z \mapsto F(z)$. Near $\infty$, put
@@ -430,15 +447,15 @@ The fundamental theorem of algebra follows, by comparing a polynomial with its l
 >
 > (3) By (2), Proposition [[§96 Properties and Applications of the Degree#^prop-96-1|§96.1]] and Example [[§96 Properties and Applications of the Degree#^ex-96-2|§96.2]].
 
-^pf-96-11
+^pf-96-12
 
 *Uses:* [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-2|Def. §88.2]], [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-1|Def. §88.1]], [[§96 Properties and Applications of the Degree#^prop-96-1|§96.1]], [[§96 Properties and Applications of the Degree#^ex-96-2|Ex. §96.2]]
 
 ![[m591-94-a2.gif|600]]
 
-*(Not from lecture; animation added, vault only.)* The homotopy of Lemma [[§96 Properties and Applications of the Degree#^lem-96-11|§96.11]](2) for a cubic, as a phase portrait (hue $= \arg$) of $\Phi_t(z) - 1$: its zeros (white dots) are the preimages of $q = 1$ under $\Phi_t$. As $t$ goes from $0$ to $1$ the lower-order terms are switched off and the three preimages move to the cube roots of unity (circles), the preimages under $z^3$. There are three at every $t$, each with sign $+$ since $\Phi_t$ is holomorphic ([[§96 Properties and Applications of the Degree#^lem-96-9|Lem. §96.9]]), and none escapes to $\infty$: the degree stays $3$.
+*(Not from lecture; animation added, vault only.)* The homotopy of Lemma [[§96 Properties and Applications of the Degree#^lem-96-12|§96.12]](2) for a cubic, as a phase portrait (hue $= \arg$) of $\Phi_t(z) - 1$: its zeros (white dots) are the preimages of $q = 1$ under $\Phi_t$. As $t$ goes from $0$ to $1$ the lower-order terms are switched off and the three preimages move to the cube roots of unity (circles), the preimages under $z^3$. There are three at every $t$, each with sign $+$ since $\Phi_t$ is holomorphic ([[§96 Properties and Applications of the Degree#^lem-96-10|Lem. §96.10]]), and none escapes to $\infty$: the degree stays $3$.
 
-> [!theorem] Theorem §96.12: Fundamental Theorem of Algebra
+> [!theorem] Theorem §96.13: Fundamental Theorem of Algebra
 > Every polynomial
 >
 > $$
@@ -449,18 +466,18 @@ The fundamental theorem of algebra follows, by comparing a polynomial with its l
 >
 > *Source: Lecture 38*
 
-^thm-96-12
+^thm-96-13
 
 > [!remark]- Connections
 > - Other proofs of the same theorem in the vault: by Liouville's theorem, [[§58 Liouville's Theorem and the Fundamental Theorem of Algebra#^thm-58-2|Complex Variables §58]]; by Rouché's theorem, [[§94 Rouché's Theorem#^ex-94-2|Complex Variables §94]]; by the fundamental group of the circle, [[§33 The Fundamental Theorem of Algebra#^thm-33-1|Topology §33]], where the same homotopy to $z^k$ is used.
 > - Where linear algebra uses it: [[Fundamental theorem of algebra, first version]].
 
 > [!proof]+ Proof (by degree)
-> Extend $F$ to $\mathbb{CP}^1$ by $F(\infty) = \infty$. By Lemma [[§96 Properties and Applications of the Degree#^lem-96-11|§96.11]], $F$ is a smooth map of $\mathbb{CP}^1$ with $\deg F = k \neq 0$. So $F$ is onto: otherwise the degree would be zero (Theorem [[§95 The Degree of a Map#^thm-95-6|§95.6]], the case of an empty preimage). In particular $0 = [0 : 1]$ is in the image: $F(\xi) = 0$ for some $\xi \in \mathbb{CP}^1$, and $\xi \neq \infty$ since $F(\infty) = \infty$. So $\xi \in \mathbb{C}$.
+> Extend $F$ to $\mathbb{CP}^1$ by $F(\infty) = \infty$. By Lemma [[§96 Properties and Applications of the Degree#^lem-96-12|§96.12]], $F$ is a smooth map of $\mathbb{CP}^1$ with $\deg F = k \neq 0$. So $F$ is onto: otherwise the degree would be zero (Theorem [[§95 The Degree of a Map#^thm-95-6|§95.6]], the case of an empty preimage). In particular $0 = [0 : 1]$ is in the image: $F(\xi) = 0$ for some $\xi \in \mathbb{CP}^1$, and $\xi \neq \infty$ since $F(\infty) = \infty$. So $\xi \in \mathbb{C}$.
 
-^pf-96-12
+^pf-96-13
 
-*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-11|§96.11]], [[§95 The Degree of a Map#^thm-95-6|§95.6]]
+*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-12|§96.12]], [[§95 The Degree of a Map#^thm-95-6|§95.6]]
 
 The lecture used here that a map of nonzero degree is onto. A statement of this kind is on Assignment 11, so it gets its own box after the homework is handed in.
 
@@ -472,11 +489,11 @@ The lecture used here that a map of nonzero degree is onto. A statement of this 
 ^ex-96-3
 
 > [!proof]+ Proof
-> *(The lecture stated the degree; the computation is filled in.)* Let $c : \mathbb{CP}^1 \to \mathbb{CP}^1$, $c[z_0 : z_1] = [\bar z_0 : \bar z_1]$, complex conjugation. It is well defined ($\overline{\lambda z_j} = \bar\lambda\, \bar z_j$); it is $z \mapsto \bar z$ in the chart $z$ and $w \mapsto \bar w$ in the chart $w$, so it is smooth, with $c \circ c = \mathrm{id}$; and its Jacobian determinant in the positive charts is $-1$, so it is orientation reversing at every point (Lemma [[§96 Properties and Applications of the Degree#^lem-96-9|§96.9]], Lemma [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]]). Every value is regular, and $c^{-1}(1) = \{1\}$, so $\deg c = -1$ by Theorem [[§95 The Degree of a Map#^thm-95-6|§95.6]]. The map in question is $c \circ F_k$, so by Proposition [[§96 Properties and Applications of the Degree#^prop-96-2|§96.2]] and Example [[§96 Properties and Applications of the Degree#^ex-96-2|§96.2]], its degree is $\deg c \cdot \deg F_k = -k$.
+> *(The lecture stated the degree; the computation is filled in.)* Let $c : \mathbb{CP}^1 \to \mathbb{CP}^1$, $c[z_0 : z_1] = [\bar z_0 : \bar z_1]$, complex conjugation. It is well defined ($\overline{\lambda z_j} = \bar\lambda\, \bar z_j$); it is $z \mapsto \bar z$ in the chart $z$ and $w \mapsto \bar w$ in the chart $w$, so it is smooth, with $c \circ c = \mathrm{id}$; and its Jacobian determinant in the positive charts is $-1$, so it is orientation reversing at every point (Lemma [[§96 Properties and Applications of the Degree#^lem-96-10|§96.10]], Lemma [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]]). Every value is regular, and $c^{-1}(1) = \{1\}$, so $\deg c = -1$ by Theorem [[§95 The Degree of a Map#^thm-95-6|§95.6]]. The map in question is $c \circ F_k$, so by Proposition [[§96 Properties and Applications of the Degree#^prop-96-2|§96.2]] and Example [[§96 Properties and Applications of the Degree#^ex-96-2|§96.2]], its degree is $\deg c \cdot \deg F_k = -k$.
 
 ^pf-ex-96-3
 
-*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-9|§96.9]], [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]], [[§95 The Degree of a Map#^thm-95-6|§95.6]], [[§96 Properties and Applications of the Degree#^prop-96-2|§96.2]], [[§96 Properties and Applications of the Degree#^ex-96-2|Ex. §96.2]]
+*Uses:* [[§96 Properties and Applications of the Degree#^lem-96-10|§96.10]], [[§92 Orientation-Preserving Maps#^lem-92-3|§92.3]], [[§95 The Degree of a Map#^thm-95-6|§95.6]], [[§96 Properties and Applications of the Degree#^prop-96-2|§96.2]], [[§96 Properties and Applications of the Degree#^ex-96-2|Ex. §96.2]]
 
 On the equator $|z| = 1$, the maps $z \mapsto z^k$ and $z \mapsto \bar z^{\,k}$ restrict to the circle maps $F_k$ and $F_{-k}$ of Example [[§95 The Degree of a Map#^ex-95-1|§95.1]], with the same degrees $k$ and $-k$.
 

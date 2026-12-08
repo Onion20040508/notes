@@ -13,7 +13,7 @@ tags: [differentiable-manifolds, math591]
 
 ![[m591-81-3.svg]]
 
-*(Figure after the board.)* Here $\mathbf{X} \in \mathfrak{X}(M)$. Two copies of the de Rham complex of one manifold $M$. The vertical arrows are $\mathcal{L}_\mathbf{X}$ (green on the board), and they commute with $d$ (Theorem [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]](3)): the squares commute. The diagonal arrows are $\iota_\mathbf{X}$, which go down one degree. Cartan's formula says that the vertical arrow out of $\Omega^k(M)$ is the sum of the two paths made of one $d$ and one $\iota_\mathbf{X}$: first $\iota_\mathbf{X}$ (the diagonal) and then the bottom $d$, plus first the top $d$ and then the next diagonal $\iota_\mathbf{X}$. There are different $d$'s and different $\iota$'s, in different degrees, all written the same way.
+*(Figure after the board.)* Here $\mathbf{X} \in \mathfrak{X}(M)$. Two copies of the de Rham complex of one manifold $M$. The vertical arrows are $\mathcal{L}_\mathbf{X}$ (green on the board), and they commute with $d$ (Theorem [[§85 Lie Derivatives of Forms#^thm-85-6|§85.6]](3)): the squares commute. The diagonal arrows are $\iota_\mathbf{X}$, which go down one degree. Cartan's formula says that the vertical arrow out of $\Omega^k(M)$ is the sum of the two paths made of one $d$ and one $\iota_\mathbf{X}$: first $\iota_\mathbf{X}$ (the diagonal) and then the bottom $d$, plus first the top $d$ and then the next diagonal $\iota_\mathbf{X}$. There are different $d$'s and different $\iota$'s, in different degrees, all written the same way.
 
 The proof uses one more property of the contraction, which Lecture 34 stated in the middle of the proof.
 
@@ -72,20 +72,20 @@ For $k = 0$, $\alpha = f$, the formula reads $\iota_\mathbf{X}(f\beta) = f\, \io
 
 > [!remark]- Connections
 > - The proof has the same format as the proof that the Lie derivative of a vector field is the bracket, through straightening coordinates: [[§72 Lie Derivatives#^thm-72-6|Thm. §72.6]], with [[§72 Lie Derivatives#^lem-72-5|Lem. §72.5]].
-> - The contraction: [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]]; the exterior derivative: [[§81 The Exterior Derivative#^thm-81-7|Thm. §81.7]].
+> - The contraction: [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]]; the exterior derivative: [[§81 The Exterior Derivative#^thm-81-8|Thm. §81.8]].
 
 The formula has several applications; the first is Corollary [[§86 Cartan's Magic Formula#^cor-86-4|§86.4]] below. In algebraic topology (MATH 592) an identity of this shape is called a *chain homotopy*: $\iota_\mathbf{X}$ is a chain homotopy between $\mathcal{L}_\mathbf{X}$ and the zero map. The proof below is different from Lee's (which uses induction on the degree, with the product rules); it has exactly the same format as the proof that the Lie derivative of a vector field is the bracket (Theorem [[§72 Lie Derivatives#^thm-72-6|§72.6]]), through the normal form of a non-vanishing field.
 
 > [!proof]+ Proof
-> *(Lecture 34; the details marked are filled in.)* Both sides are $k$-forms. Fix $p \in M$. *(Filled in.)* Both sides at $p$ depend only on $\alpha$ and $\mathbf{X}$ near $p$: the left side through the flow near $p$ for small $|t|$, the right side because $d$ and $\iota_\mathbf{X}$ are local (Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]]; Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]] is pointwise).
+> *(Lecture 34; the details marked are filled in.)* Both sides are $k$-forms. Fix $p \in M$. *(Filled in.)* Both sides at $p$ depend only on $\alpha$ and $\mathbf{X}$ near $p$: the left side through the flow near $p$ for small $|t|$, the right side because $d$ and $\iota_\mathbf{X}$ are local (Corollary [[§81 The Exterior Derivative#^cor-81-7|§81.7]]; Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]] is pointwise).
 >
-> *1st: $\mathbf{X}_p \neq 0$.* Work locally near $p$, in coordinates $(x^1, \ldots, x^m)$ where $\mathbf{X} = \partial/\partial x^1$ (Lemma [[§72 Lie Derivatives#^lem-72-5|§72.5]]). Both sides are linear in $\alpha$ (Theorem [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]](1) in $\alpha$; $d$ and $\iota_\mathbf{X}$ are linear), so without loss of generality $\alpha = f_A\, dx^A$ is a monomial. The left-hand side was computed in Example [[§85 Lie Derivatives of Forms#^ex-85-1|§85.1]]:
+> *1st: $\mathbf{X}_p \neq 0$.* Work locally near $p$, in coordinates $(x^1, \ldots, x^m)$ where $\mathbf{X} = \partial/\partial x^1$ (Lemma [[§72 Lie Derivatives#^lem-72-5|§72.5]]). Both sides are linear in $\alpha$ (Theorem [[§85 Lie Derivatives of Forms#^thm-85-6|§85.6]](1) in $\alpha$; $d$ and $\iota_\mathbf{X}$ are linear), so without loss of generality $\alpha = f_A\, dx^A$ is a monomial. The left-hand side was computed in Example [[§85 Lie Derivatives of Forms#^ex-85-1|§85.1]]:
 >
 > $$
 > \mathcal{L}_\mathbf{X}\alpha = \frac{\partial f_A}{\partial x^1}\, dx^A .
 > $$
 >
-> For the right-hand side there are two terms. Recall that $\iota_\mathbf{X}$ inserts $\mathbf{X}$ in the first slot, so it does nothing to the function $f_A$: $\iota_\mathbf{X}\alpha = f_A\, \iota_\mathbf{X}(dx^A)$. *(Filled in.)* The form $\iota_\mathbf{X}(dx^A) = \iota_{\partial/\partial x^1}(dx^A)$ has constant coefficients: by Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]] and Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], $(\iota_{\partial_1} dx^A)(v^1, \ldots, v^{k-1}) = \det$ of the $k \times k$ matrix whose first column is $\big(dx^{a_i}(\partial_1)\big)_i = (\delta^{a_i}_1)_i$; if $1 \notin A$ this column is zero, and if $1 \in A$ then $a_1 = 1$, the column is $e_1$, and expanding along it gives $dx^{a_2} \wedge \cdots \wedge dx^{a_k}$. Either way $d\big(\iota_\mathbf{X}(dx^A)\big) = 0$, and by the product rule (Theorem [[§81 The Exterior Derivative#^thm-81-7|§81.7]](2)),
+> For the right-hand side there are two terms. Recall that $\iota_\mathbf{X}$ inserts $\mathbf{X}$ in the first slot, so it does nothing to the function $f_A$: $\iota_\mathbf{X}\alpha = f_A\, \iota_\mathbf{X}(dx^A)$. *(Filled in.)* The form $\iota_\mathbf{X}(dx^A) = \iota_{\partial/\partial x^1}(dx^A)$ has constant coefficients: by Definition [[§84 Contraction by Vector Fields#^def-84-1|§84.1]] and Lemma [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], $(\iota_{\partial_1} dx^A)(v^1, \ldots, v^{k-1}) = \det$ of the $k \times k$ matrix whose first column is $\big(dx^{a_i}(\partial_1)\big)_i = (\delta^{a_i}_1)_i$; if $1 \notin A$ this column is zero, and if $1 \in A$ then $a_1 = 1$, the column is $e_1$, and expanding along it gives $dx^{a_2} \wedge \cdots \wedge dx^{a_k}$. Either way $d\big(\iota_\mathbf{X}(dx^A)\big) = 0$, and by the product rule (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](2)),
 >
 > $$
 > d\,\iota_\mathbf{X}\alpha = d\big(f_A\, \iota_\mathbf{X}(dx^A)\big) = df_A \wedge \iota_\mathbf{X}(dx^A) .
@@ -107,11 +107,11 @@ The formula has several applications; the first is Corollary [[§86 Cartan's Mag
 >
 > *2nd: $p \in M \setminus \operatorname{supp}\mathbf{X}$*, where $\operatorname{supp}\mathbf{X} = \overline{\{q \in M : \mathbf{X}_q \neq 0\}}$, as for functions (Definition [[§56 Vector Fields#^def-56-10|§56.10]]). Both sides are zero at $p$. *(Filled in.)* $\mathbf{X}$ vanishes on a neighbourhood $W$ of $p$, so the constant curves are its integral curves there, $\varphi_t = \mathrm{id}$ on $W$, $\alpha_p(t) = \alpha_p$ and $(\mathcal{L}_\mathbf{X}\alpha)_p = 0$; and $\iota_\mathbf{X}\alpha$ and $\iota_\mathbf{X}\,d\alpha$ vanish on $W$, so $d(\iota_\mathbf{X}\alpha)$ vanishes at $p$ as well.
 >
-> *The remaining points: $\mathbf{X}_p = 0$ and $p \in \operatorname{supp}\mathbf{X}$*, for instance $p$ on the boundary of the support. The formula follows by continuity. *(Filled in.)* Every neighbourhood of $p$ contains points $q$ with $\mathbf{X}_q \neq 0$, where the formula holds by the first case; both sides are smooth, in particular continuous, $k$-forms (Lemma [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]]), so in a chart at $p$ their components are continuous functions that agree at points accumulating at $p$, hence at $p$. This step, written out, is Lemma [[§85 Lie Derivatives of Forms#^lem-85-3|§85.3]], applied to the two sides of the formula.
+> *The remaining points: $\mathbf{X}_p = 0$ and $p \in \operatorname{supp}\mathbf{X}$*, for instance $p$ on the boundary of the support. The formula follows by continuity. *(Filled in.)* Every neighbourhood of $p$ contains points $q$ with $\mathbf{X}_q \neq 0$, where the formula holds by the first case; both sides are smooth, in particular continuous, $k$-forms (Lemma [[§85 Lie Derivatives of Forms#^lem-85-3|§85.3]]), so in a chart at $p$ their components are continuous functions that agree at points accumulating at $p$, hence at $p$. This step, written out, is Lemma [[§85 Lie Derivatives of Forms#^lem-85-5|§85.5]], applied to the two sides of the formula.
 
 ^pf-86-2
 
-*Uses:* [[§81 The Exterior Derivative#^cor-81-6|§81.6]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§72 Lie Derivatives#^lem-72-5|§72.5]], [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]], [[§85 Lie Derivatives of Forms#^ex-85-1|Ex. §85.1]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§81 The Exterior Derivative#^thm-81-7|§81.7]], [[§86 Cartan's Magic Formula#^lem-86-1|§86.1]], [[§56 Vector Fields#^def-56-10|Def. §56.10]], [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]], [[§85 Lie Derivatives of Forms#^lem-85-3|§85.3]]
+*Uses:* [[§81 The Exterior Derivative#^cor-81-7|§81.7]], [[§84 Contraction by Vector Fields#^def-84-1|Def. §84.1]], [[§72 Lie Derivatives#^lem-72-5|§72.5]], [[§85 Lie Derivatives of Forms#^thm-85-6|§85.6]], [[§85 Lie Derivatives of Forms#^ex-85-1|Ex. §85.1]], [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§86 Cartan's Magic Formula#^lem-86-1|§86.1]], [[§56 Vector Fields#^def-56-10|Def. §56.10]], [[§85 Lie Derivatives of Forms#^lem-85-3|§85.3]], [[§85 Lie Derivatives of Forms#^lem-85-5|§85.5]]
 
 **Transcription notes (Lecture 34).** In the handwritten notes the first term appears as $d\,\iota_\mathbf{X}\alpha = df_A \wedge d\,\iota_\mathbf{X}(dx^A)$ and the second as $\iota_\mathbf{X} d\alpha = (\iota_\mathbf{X} df_A) \wedge dx^A - df_A \wedge d\big(\iota_\mathbf{X}(dx^A)\big)$; in both places the term is $df_A \wedge \iota_\mathbf{X}(dx^A)$, with no second $d$, as said in the lecture, and it cancels. In the second case the lecture first said the complement of the support of $\alpha$, and corrected it to the support of $\mathbf{X}$. The board's last case, “$p \in \partial\operatorname{supp}(\mathbf{X})$”, should include all zeros of $\mathbf{X}$ in its support, not only the boundary points: the three cases must cover $M$, and the continuity argument applies to all of them.
 
@@ -123,7 +123,7 @@ The formula has several applications; the first is Corollary [[§86 Cartan's Mag
 > Let $\alpha \in \Omega^k(M)$.
 >
 > 1. $\mathcal{L}_{\mathbf{X} + c\mathbf{Y}}\alpha = \mathcal{L}_\mathbf{X}\alpha + c\,\mathcal{L}_\mathbf{Y}\alpha$ for $\mathbf{X}, \mathbf{Y} \in \mathfrak{X}(M)$ and $c \in \mathbb{R}$.
-> 2. $d\,\mathcal{L}_\mathbf{X}\alpha = d\,\iota_\mathbf{X}\, d\alpha = \mathcal{L}_\mathbf{X}\, d\alpha$: Cartan's formula gives Theorem [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]](3) again.
+> 2. $d\,\mathcal{L}_\mathbf{X}\alpha = d\,\iota_\mathbf{X}\, d\alpha = \mathcal{L}_\mathbf{X}\, d\alpha$: Cartan's formula gives Theorem [[§85 Lie Derivatives of Forms#^thm-85-6|§85.6]](3) again.
 >
 > *Source: Lecture 34 · proof filled in*
 >
@@ -132,11 +132,11 @@ The formula has several applications; the first is Corollary [[§86 Cartan's Mag
 ^cor-86-3
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in. Lecture 34 stated (1) together with Theorem [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]](1).)* (1) The right-hand side of Cartan's formula is linear in $\mathbf{X}$, because $\iota_{\mathbf{X} + c\mathbf{Y}} = \iota_\mathbf{X} + c\,\iota_\mathbf{Y}$ (Lemma [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]]) and $d$ is linear. (2) $d \circ d = 0$ kills one term on each side: $d\,\mathcal{L}_\mathbf{X} = d\,d\,\iota_\mathbf{X} + d\,\iota_\mathbf{X}\, d = d\,\iota_\mathbf{X}\, d$ and $\mathcal{L}_\mathbf{X}\, d = d\,\iota_\mathbf{X}\, d + \iota_\mathbf{X}\, d\, d = d\,\iota_\mathbf{X}\, d$. The proof of Theorem [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]] used only linearity in $\alpha$ from Theorem [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]], so there is no circularity.
+> *(Not from lecture; filled in. Lecture 34 stated (1) together with Theorem [[§85 Lie Derivatives of Forms#^thm-85-6|§85.6]](1).)* (1) The right-hand side of Cartan's formula is linear in $\mathbf{X}$, because $\iota_{\mathbf{X} + c\mathbf{Y}} = \iota_\mathbf{X} + c\,\iota_\mathbf{Y}$ (Lemma [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]]) and $d$ is linear. (2) $d \circ d = 0$ kills one term on each side: $d\,\mathcal{L}_\mathbf{X} = d\,d\,\iota_\mathbf{X} + d\,\iota_\mathbf{X}\, d = d\,\iota_\mathbf{X}\, d$ and $\mathcal{L}_\mathbf{X}\, d = d\,\iota_\mathbf{X}\, d + \iota_\mathbf{X}\, d\, d = d\,\iota_\mathbf{X}\, d$. The proof of Theorem [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]] used only linearity in $\alpha$ from Theorem [[§85 Lie Derivatives of Forms#^thm-85-6|§85.6]], so there is no circularity.
 
 ^pf-86-3
 
-*Uses:* [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]], [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]], [[§85 Lie Derivatives of Forms#^thm-85-4|§85.4]]
+*Uses:* [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]], [[§86 Cartan's Magic Formula#^thm-86-2|§86.2]], [[§85 Lie Derivatives of Forms#^thm-85-6|§85.6]]
 
 The first application concerns the maps induced on de Rham cohomology (Proposition [[§82 De Rham Cohomology#^prop-82-2|§82.2]]).
 
@@ -337,10 +337,10 @@ The form $\mathrm{dvol}$ of an open subset of $\mathbb{R}^m$ (Definition [[§85 
 ^def-86-2
 
 > [!remark]- Connections
-> - The divergence of Calculus III on open subsets of $\mathbb{R}^m$, and the first proof that $\mathcal{L}_\mathbf{X}\,\mathrm{dvol} = (\operatorname{div}\mathbf{X})\,\mathrm{dvol}$: [[§85 Lie Derivatives of Forms#^def-85-3|Def. §85.3]], [[§85 Lie Derivatives of Forms#^prop-85-6|Prop. §85.6]].
+> - The divergence of Calculus III on open subsets of $\mathbb{R}^m$, and the first proof that $\mathcal{L}_\mathbf{X}\,\mathrm{dvol} = (\operatorname{div}\mathbf{X})\,\mathrm{dvol}$: [[§85 Lie Derivatives of Forms#^def-85-3|Def. §85.3]], [[§85 Lie Derivatives of Forms#^prop-85-8|Prop. §85.8]].
 > - A volume form is the same thing as an orientation form for the orientation it determines: [[§91 Orientation Forms#^prop-91-2|Prop. §91.2]].
 
-For $\nu = \mathrm{dvol}$ on an open subset of $\mathbb{R}^m$ this is the divergence of Definition [[§85 Lie Derivatives of Forms#^def-85-3|§85.3]], by Proposition [[§85 Lie Derivatives of Forms#^prop-85-6|§85.6]]; Proposition [[§86 Cartan's Magic Formula#^prop-86-10|§86.10]] below proves the same on every manifold, in adapted coordinates.
+For $\nu = \mathrm{dvol}$ on an open subset of $\mathbb{R}^m$ this is the divergence of Definition [[§85 Lie Derivatives of Forms#^def-85-3|§85.3]], by Proposition [[§85 Lie Derivatives of Forms#^prop-85-8|§85.8]]; Proposition [[§86 Cartan's Magic Formula#^prop-86-10|§86.10]] below proves the same on every manifold, in adapted coordinates.
 
 > [!theorem] Lemma §86.9: Contracting a Field into a Coordinate Volume Form
 > Let $(V, (x^1, \ldots, x^m))$ be a chart and $h_1, \ldots, h_m \in C^\infty(V)$.
@@ -378,7 +378,7 @@ For $\nu = \mathrm{dvol}$ on an open subset of $\mathbb{R}^m$ this is the diverg
 >
 > (2) The contraction is $C^\infty$-linear in the field (Lemma [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]]), so this follows from (1).
 >
-> (3) By the coordinate formula for $d$ (Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]]) and $dh_i = \sum_j \frac{\partial h_i}{\partial x^j}\, dx^j$, the left-hand side is
+> (3) By the coordinate formula for $d$ (Corollary [[§81 The Exterior Derivative#^cor-81-7|§81.7]]) and $dh_i = \sum_j \frac{\partial h_i}{\partial x^j}\, dx^j$, the left-hand side is
 >
 > $$
 > \sum_{i=1}^m (-1)^{i-1} \sum_{j=1}^m \frac{\partial h_i}{\partial x^j}\; dx^j \wedge dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^m .
@@ -388,7 +388,7 @@ For $\nu = \mathrm{dvol}$ on an open subset of $\mathbb{R}^m$ this is the diverg
 
 ^pf-86-9
 
-*Uses:* [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]]
+*Uses:* [[§78 Properties of the Wedge Product#^lem-78-2|§78.2]], [[§84 Contraction by Vector Fields#^lem-84-1|§84.1]], [[§81 The Exterior Derivative#^cor-81-7|§81.7]]
 
 Part (3) is the formula that Lecture 37 uses for Stokes' theorem (Lemma [[§93 Integration on Top-Degree Cohomology#^lem-93-2|§93.2]]).
 
@@ -482,7 +482,7 @@ For example, for $\nu = dx \wedge dy = r\, dr \wedge d\vartheta$ in polar coordi
 > \eta_p(t)\big(w_1(t), \ldots, w_\ell(t)\big) = \eta_{\varphi_t(p)}\big( d(\varphi_t)_p w_1(t), \ldots, d(\varphi_t)_p w_\ell(t) \big) = g\big(\varphi_t(p)\big) .
 > $$
 >
-> *Differentiate at $t = 0$.* The right-hand side has derivative $\mathbf{X}_p g$, because $t \mapsto \varphi_t(p)$ is the integral curve of $\mathbf{X}$ through $p$. The left-hand side is the full contraction $\iota_{w_\ell(t)} \cdots \iota_{w_1(t)}\, \eta_p(t)$. Each contraction $(\beta, v) \mapsto \iota_v\beta$ is a bilinear map $\Lambda^j T_p^{\ast}M \times T_pM \to \Lambda^{j-1} T_p^{\ast}M$, so the product rule for bilinear maps (Lemma [[§85 Lie Derivatives of Forms#^lem-85-1|§85.1]](3)), applied $\ell$ times, gives
+> *Differentiate at $t = 0$.* The right-hand side has derivative $\mathbf{X}_p g$, because $t \mapsto \varphi_t(p)$ is the integral curve of $\mathbf{X}$ through $p$. The left-hand side is the full contraction $\iota_{w_\ell(t)} \cdots \iota_{w_1(t)}\, \eta_p(t)$. Each contraction $(\beta, v) \mapsto \iota_v\beta$ is a bilinear map $\Lambda^j T_p^{\ast}M \times T_pM \to \Lambda^{j-1} T_p^{\ast}M$, so the product rule for bilinear maps (Lemma [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]](3)), applied $\ell$ times, gives
 >
 > $$
 > \frac{d}{dt}\Big|_{t=0} \eta_p(t)\big(w_1(t), \ldots, w_\ell(t)\big) = \eta_p'(0)\big(w_1(0), \ldots, w_\ell(0)\big) + \sum_{i=1}^\ell \eta_p\big(w_1(0), \ldots, w_i'(0), \ldots, w_\ell(0)\big) .
@@ -498,7 +498,7 @@ For example, for $\nu = dx \wedge dy = r\, dr \wedge d\vartheta$ in polar coordi
 
 ^pf-86-12
 
-*Uses:* [[§85 Lie Derivatives of Forms#^def-85-2|Def. §85.2]], [[§72 Lie Derivatives#^def-72-2|Def. §72.2]], [[§72 Lie Derivatives#^lem-72-4|§72.4]], [[§72 Lie Derivatives#^thm-72-6|§72.6]], [[§85 Lie Derivatives of Forms#^lem-85-1|§85.1]]
+*Uses:* [[§85 Lie Derivatives of Forms#^def-85-2|Def. §85.2]], [[§72 Lie Derivatives#^def-72-2|Def. §72.2]], [[§72 Lie Derivatives#^lem-72-4|§72.4]], [[§72 Lie Derivatives#^thm-72-6|§72.6]], [[§85 Lie Derivatives of Forms#^lem-85-2|§85.2]]
 
 > [!theorem] Proposition §86.13: The Commutator of the Lie Derivative and the Contraction
 > For $\mathbf{X}, \mathbf{Y} \in \mathfrak{X}(M)$,

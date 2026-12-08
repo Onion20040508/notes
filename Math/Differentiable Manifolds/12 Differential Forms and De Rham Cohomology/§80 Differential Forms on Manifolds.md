@@ -223,17 +223,37 @@ The lectures use this without stating it: the sequence of exterior derivatives s
 
 ^def-80-8
 
-The properties of Proposition [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]] hold pointwise, hence for forms on $M$: the wedge product is bilinear (also over functions: $(f\omega) \wedge \eta = f\, (\omega \wedge \eta) = \omega \wedge (f\eta)$, since $f(p)$ is a scalar at each point), associative, and $\eta \wedge \omega = (-1)^{kl}\, \omega \wedge \eta$. In particular functions, of degree $0$, commute with all forms, and a one-form $\theta$ has $\theta \wedge \theta = 0$ (Corollary [[§78 Properties of the Wedge Product#^cor-78-5|§78.5]]).
+The algebraic properties of the wedge product carry over from one vector space to forms on $M$.
 
-> [!theorem] Proposition §80.5: Pointwise Operations Preserve Smoothness
-> If $\omega, \omega' \in \Omega^k(M)$, $\eta \in \Omega^l(M)$, $f \in C^\infty(M)$ and $c \in \mathbb{R}$, then $\omega + c\,\omega' \in \Omega^k(M)$, $f\omega \in \Omega^k(M)$ and $\omega \wedge \eta \in \Omega^{k+l}(M)$. In particular $\Omega^k(M)$ is a vector space.
+> [!theorem] Proposition §80.5: Properties of the Wedge Product of Forms
+> Let $\omega, \omega'$ be $k$-forms, $\eta$ an $l$-form and $\zeta$ a $j$-form on $M$, and $f$ a function on $M$.
+>
+> 1. *Bilinear, also over functions.* $(\omega + \omega') \wedge \eta = \omega \wedge \eta + \omega' \wedge \eta$, likewise in the second factor, and $(f\omega) \wedge \eta = f\, (\omega \wedge \eta) = \omega \wedge (f\eta)$.
+> 2. *Associative.* $(\omega \wedge \eta) \wedge \zeta = \omega \wedge (\eta \wedge \zeta)$.
+> 3. *Graded anticommutative.* $\eta \wedge \omega = (-1)^{kl}\, \omega \wedge \eta$. In particular functions, of degree $0$, commute with all forms, and a one-form $\theta$ has $\theta \wedge \theta = 0$.
+>
+> *Source: not from lecture · filled in*
+>
+> *Lee: Proposition 14.11, applied pointwise*
 
 ^prop-80-5
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in.)* Fix $p \in M$ and a chart $(U, \varphi = (x^i))$ at $p$. By Lemma [[§80 Differential Forms on Manifolds#^lem-80-2|§80.2]] the components $f_A$, $f'_A$ of $\omega$, $\omega'$ and $h_C$ of $\eta$ in this chart are smooth on $U$. The components of $\omega + c\,\omega'$ and of $f\omega$ are $f_A + c f'_A$ and $f f_A$, smooth. For the wedge product, bilinearity gives $\omega \wedge \eta = \sum_{A, C} f_A h_C\, dx^A \wedge dx^C$ on $U$, with $C$ running over the $l$-element subsets. By associativity, $dx^A \wedge dx^C = dx^{a_1} \wedge \cdots \wedge dx^{a_k} \wedge dx^{c_1} \wedge \cdots \wedge dx^{c_l}$. If $A \cap C \neq \varnothing$, two factors are equal; moving them next to each other changes at most the sign (graded anticommutativity for one-forms, $dx^a \wedge dx^b = -dx^b \wedge dx^a$), and then $dx^c \wedge dx^c = 0$ makes the product $0$. If $A \cap C = \varnothing$, sorting the $k + l$ factors into increasing order by exchanges of neighbours gives $dx^A \wedge dx^C = \pm\, dx^{A \cup C}$, with a sign that depends only on $A$ and $C$, not on the point. So each component of $\omega \wedge \eta$ is a finite sum of terms $\pm f_A h_C$, smooth on $U$. As $p$ was arbitrary, the forms are smooth by Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]].
+> Both sides of each identity are forms, so it is enough to compare them at each $p \in M$ (Definition [[§80 Differential Forms on Manifolds#^def-80-8|§80.8]]). There (1)–(3) are the properties of the wedge product on the vector space $T_pM$ (Proposition [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]]); for the function $f$, $f(p)$ is a scalar, and scalars come out of the bilinear wedge product. The last statement is Corollary [[§78 Properties of the Wedge Product#^cor-78-5|§78.5]].
 
 ^pf-80-5
+
+*Uses:* [[§80 Differential Forms on Manifolds#^def-80-8|Def. §80.8]], [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]], [[§78 Properties of the Wedge Product#^cor-78-5|§78.5]]
+
+> [!theorem] Proposition §80.6: Pointwise Operations Preserve Smoothness
+> If $\omega, \omega' \in \Omega^k(M)$, $\eta \in \Omega^l(M)$, $f \in C^\infty(M)$ and $c \in \mathbb{R}$, then $\omega + c\,\omega' \in \Omega^k(M)$, $f\omega \in \Omega^k(M)$ and $\omega \wedge \eta \in \Omega^{k+l}(M)$. In particular $\Omega^k(M)$ is a vector space.
+
+^prop-80-6
+
+> [!proof]+ Proof
+> *(Not from lecture; filled in.)* Fix $p \in M$ and a chart $(U, \varphi = (x^i))$ at $p$. By Lemma [[§80 Differential Forms on Manifolds#^lem-80-2|§80.2]] the components $f_A$, $f'_A$ of $\omega$, $\omega'$ and $h_C$ of $\eta$ in this chart are smooth on $U$. The components of $\omega + c\,\omega'$ and of $f\omega$ are $f_A + c f'_A$ and $f f_A$, smooth. For the wedge product, bilinearity gives $\omega \wedge \eta = \sum_{A, C} f_A h_C\, dx^A \wedge dx^C$ on $U$, with $C$ running over the $l$-element subsets. By associativity, $dx^A \wedge dx^C = dx^{a_1} \wedge \cdots \wedge dx^{a_k} \wedge dx^{c_1} \wedge \cdots \wedge dx^{c_l}$. If $A \cap C \neq \varnothing$, two factors are equal; moving them next to each other changes at most the sign (graded anticommutativity for one-forms, $dx^a \wedge dx^b = -dx^b \wedge dx^a$), and then $dx^c \wedge dx^c = 0$ makes the product $0$. If $A \cap C = \varnothing$, sorting the $k + l$ factors into increasing order by exchanges of neighbours gives $dx^A \wedge dx^C = \pm\, dx^{A \cup C}$, with a sign that depends only on $A$ and $C$, not on the point. So each component of $\omega \wedge \eta$ is a finite sum of terms $\pm f_A h_C$, smooth on $U$. As $p$ was arbitrary, the forms are smooth by Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]].
+
+^pf-80-6
 
 *Uses:* [[§80 Differential Forms on Manifolds#^lem-80-2|§80.2]], [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]]
 
@@ -256,9 +276,9 @@ The properties of Proposition [[§78 Properties of the Wedge Product#^prop-78-4|
 > - The earlier cases: functions, [[§53 One-Forms#^def-53-7|Def. §53.7]]; one-forms, [[§53 One-Forms#^def-53-8|Def. §53.8]]; covectors at a point, [[§34 The Cotangent Space from Germs#^def-34-3|Def. §34.3]].
 > - The linear algebra at each point: [[§79 Pullbacks of Linear Forms#^def-79-1|Def. §79.1]].
 
-The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^k(N) \to \Omega^k(M)$; that $F^{\ast}\omega$ is smooth when $\omega$ is, is Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](5) below. The definition is pointwise. Fix $p$; the differential $dF_p$ is a linear map $T_pM \to T_{F(p)}N$, and $\omega_{F(p)}$ is in $\Lambda^k$ of the dual of the target, so it can be pulled back as in [[§79 Pullbacks of Linear Forms|§79]]. For $k = 0$, $(dF_p)^{\ast}$ is the identity of $\mathbb{R}$, so $(F^{\ast}g)(p) = g(F(p))$: $F^{\ast}g = g \circ F$ is the pullback of functions (Definition [[§53 One-Forms#^def-53-7|§53.7]]). For $k = 1$ it is the pullback of one-forms (Definition [[§53 One-Forms#^def-53-8|§53.8]]). In charts, the matrix of the linear map $dF_p$ is the Jacobian of $F$ (Theorem [[§30 The Differential in Coordinates#^thm-30-2|§30.2]]), and induced coordinates give induced bases $dx^A$, $dy^B$ of the wedges; so the pullback is computed by minors of the Jacobian, part (4) below. None of these determinants has to be remembered: in practice, by parts (2) and (3), one only substitutes and computes wedges.
+The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^k(N) \to \Omega^k(M)$; that $F^{\ast}\omega$ is smooth when $\omega$ is, is Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](5) below. The definition is pointwise. Fix $p$; the differential $dF_p$ is a linear map $T_pM \to T_{F(p)}N$, and $\omega_{F(p)}$ is in $\Lambda^k$ of the dual of the target, so it can be pulled back as in [[§79 Pullbacks of Linear Forms|§79]]. For $k = 0$, $(dF_p)^{\ast}$ is the identity of $\mathbb{R}$, so $(F^{\ast}g)(p) = g(F(p))$: $F^{\ast}g = g \circ F$ is the pullback of functions (Definition [[§53 One-Forms#^def-53-7|§53.7]]). For $k = 1$ it is the pullback of one-forms (Definition [[§53 One-Forms#^def-53-8|§53.8]]). In charts, the matrix of the linear map $dF_p$ is the Jacobian of $F$ (Theorem [[§30 The Differential in Coordinates#^thm-30-2|§30.2]]), and induced coordinates give induced bases $dx^A$, $dy^B$ of the wedges; so the pullback is computed by minors of the Jacobian, part (4) below. None of these determinants has to be remembered: in practice, by parts (2) and (3), one only substitutes and computes wedges.
 
-> [!theorem] Proposition §80.6: Properties of the Pullback of Forms
+> [!theorem] Proposition §80.7: Properties of the Pullback of Forms
 > Let $F : M \to N$ be smooth.
 >
 > 1. $F^{\ast}(\omega + c\,\omega') = F^{\ast}\omega + c\, F^{\ast}\omega'$ for $k$-forms $\omega, \omega'$ on $N$ and $c \in \mathbb{R}$.
@@ -274,7 +294,7 @@ The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^
 >
 > *Lee: Lemma 14.16*
 
-^prop-80-6
+^prop-80-7
 
 > [!proof]+ Proof
 > *(Lecture 31 observed (3), by the chain rule, and (2), from its linear version; the rest is filled in.)* (1) and (2) hold at each point $p$, by Lemma [[§79 Pullbacks of Linear Forms#^lem-79-1|§79.1]](2) and Proposition [[§79 Pullbacks of Linear Forms#^prop-79-4|§79.4]] for the linear map $dF_p$. For a function $g$ (a $0$-form), $g\,\omega = g \wedge \omega$ and $F^{\ast}g = g \circ F$, so $F^{\ast}(g\,\omega) = (g \circ F) \wedge F^{\ast}\omega = (g \circ F)\, F^{\ast}\omega$.
@@ -300,7 +320,7 @@ The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^
 >
 > (5) Let $p \in M$. By Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-3|§19.3]] there are charts $(U, \varphi)$ at $p$ and $(V, \psi)$ at $F(p)$ with $F(U) \subseteq V$. The components $g_B$ of $\omega$ are smooth on $V$ (Lemma [[§80 Differential Forms on Manifolds#^lem-80-2|§80.2]]), so $g_B \circ F$ is smooth on $U$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]); each $F^b = y^b \circ F$ is smooth on $U$, so $\partial F^b/\partial x^a$ is smooth on $U$ (Lemma [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-3|§29.3]]). By (4) the components of $F^{\ast}\omega$ in the chart $(U, \varphi)$ are sums of products of these, hence smooth, and $F^{\ast}\omega$ is smooth by Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]. Linearity is (1).
 
-^pf-80-6
+^pf-80-7
 
 *Uses:* [[§79 Pullbacks of Linear Forms#^lem-79-1|§79.1]], [[§79 Pullbacks of Linear Forms#^prop-79-4|§79.4]], [[§53 One-Forms#^cor-53-5|§53.5]], [[§79 Pullbacks of Linear Forms#^prop-79-2|§79.2]], [[§33 Covectors in Coordinates#^lem-33-1|§33.1]], [[§34 The Cotangent Space from Germs#^def-34-3|Def. §34.3]], [[§34 The Cotangent Space from Germs#^prop-34-7|§34.7]], [[§32 The Cotangent Space#^prop-32-2|§32.2]], [[§30 The Differential in Coordinates#^thm-30-2|§30.2]], [[§19 Smooth Functions and Smooth Maps#^lem-19-3|§19.3]], [[§80 Differential Forms on Manifolds#^lem-80-2|§80.2]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-3|§29.3]], [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]]
 
@@ -334,9 +354,9 @@ The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^
 ^ex-80-1
 
 > [!proof]+ Justification
-> *(Lecture 31 did the computation first and justified it afterwards in words; the justification is written out.)* The first line is Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](4) with $\omega = g\, dy \wedge dz$, $g = xy$ and $B = \{2, 3\}$: $g \circ F = (u + v)(u - v)$, and $dF^2 = d(u - v) = du - dv$, $dF^3 = d\big(\tfrac{u^2 + v^2}{2}\big) = u\, du + v\, dv$ by Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]]. For the second, distribute the wedge product (bilinearity): $du \wedge du = dv \wedge dv = 0$ (Corollary [[§78 Properties of the Wedge Product#^cor-78-5|§78.5]]), so only the cross terms remain, $du \wedge (v\, dv) = v\, du \wedge dv$ (functions commute with forms, being forms of even degree) and $(-dv) \wedge (u\, du) = -u\, dv \wedge du$. For the third, $dv \wedge du = -du \wedge dv$, so the bracket is $(v + u)\, du \wedge dv$.
+> *(Lecture 31 did the computation first and justified it afterwards in words; the justification is written out.)* The first line is Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](4) with $\omega = g\, dy \wedge dz$, $g = xy$ and $B = \{2, 3\}$: $g \circ F = (u + v)(u - v)$, and $dF^2 = d(u - v) = du - dv$, $dF^3 = d\big(\tfrac{u^2 + v^2}{2}\big) = u\, du + v\, dv$ by Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]]. For the second, distribute the wedge product (bilinearity): $du \wedge du = dv \wedge dv = 0$ (Corollary [[§78 Properties of the Wedge Product#^cor-78-5|§78.5]]), so only the cross terms remain, $du \wedge (v\, dv) = v\, du \wedge dv$ (functions commute with forms, being forms of even degree) and $(-dv) \wedge (u\, du) = -u\, dv \wedge du$. For the third, $dv \wedge du = -du \wedge dv$, so the bracket is $(v + u)\, du \wedge dv$.
 >
-> *Check with the determinant formula.* By the second equality of Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](4), with $A = \{1, 2\}$ and $B = \{2, 3\}$, the coefficient is $g \circ F$ times the minor of the Jacobian of $F$ in the rows $2, 3$:
+> *Check with the determinant formula.* By the second equality of Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](4), with $A = \{1, 2\}$ and $B = \{2, 3\}$, the coefficient is $g \circ F$ times the minor of the Jacobian of $F$ in the rows $2, 3$:
 >
 > $$
 > \det \begin{pmatrix} \partial F^2/\partial u & \partial F^2/\partial v \\ \partial F^3/\partial u & \partial F^3/\partial v \end{pmatrix} = \det \begin{pmatrix} 1 & -1 \\ u & v \end{pmatrix} = u + v .
@@ -346,18 +366,18 @@ The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^
 
 ^pf-ex-80-1
 
-*Uses:* [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]], [[§33 Covectors in Coordinates#^lem-33-1|§33.1]], [[§78 Properties of the Wedge Product#^cor-78-5|§78.5]]
+*Uses:* [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]], [[§33 Covectors in Coordinates#^lem-33-1|§33.1]], [[§78 Properties of the Wedge Product#^cor-78-5|§78.5]]
 
 **Transcription note (Lecture 31).** The board first wrote $dz = u\, du + 2v\, dv$, and the $2$ was then struck out. The correct $dz = u\, du + v\, dv$ is the one used in the computation.
 
 > [!remark] Remark: Putting $F^{\ast}$ Everywhere
-> This returns to Example [[§80 Differential Forms on Manifolds#^ex-80-1|§80.1]] to justify the practical computation. Regard $\omega = x\, y\, dy \wedge dz$ as a wedge product of four factors, the $0$-forms $x$ and $y$ (for which the wedge product is the ordinary product) and the one-forms $dy$ and $dz$. The pullback of a wedge product is the wedge product of the pullbacks (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](2)), a pointwise property, so
+> This returns to Example [[§80 Differential Forms on Manifolds#^ex-80-1|§80.1]] to justify the practical computation. Regard $\omega = x\, y\, dy \wedge dz$ as a wedge product of four factors, the $0$-forms $x$ and $y$ (for which the wedge product is the ordinary product) and the one-forms $dy$ and $dz$. The pullback of a wedge product is the wedge product of the pullbacks (Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](2)), a pointwise property, so
 >
 > $$
 > F^{\ast}\omega = F^{\ast}(x)\, F^{\ast}(y)\; F^{\ast}(dy) \wedge F^{\ast}(dz) ,
 > $$
 >
-> and since the pullback commutes with $d$ on functions (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3), from September),
+> and since the pullback commutes with $d$ on functions (Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](3), from September),
 >
 > $$
 > F^{\ast}\omega = F^{\ast}(x)\, F^{\ast}(y)\; d\big(F^{\ast}y\big) \wedge d\big(F^{\ast}z\big) .
@@ -381,7 +401,7 @@ The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^
 
 *Not from lecture: top degree on manifolds.* For a map between manifolds of the same dimension, part (4) has one term, the boxed formula of Proposition [[§79 Pullbacks of Linear Forms#^prop-79-3|§79.3]] at every point; this is the formula that will make integrals of top-degree forms independent of the chart.
 
-> [!theorem] Corollary §80.7: Pullback of Top-Degree Forms
+> [!theorem] Corollary §80.8: Pullback of Top-Degree Forms
 > Let $F : M \to N$ be smooth with $\dim M = \dim N = m$, and let $(U, (x^i))$, $(V, (y^j))$ be smooth charts with $F(U) \subseteq V$. For a function $g$ on $V$, on $U$
 >
 > $$
@@ -394,14 +414,14 @@ The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^
 >
 > *Lee: Proposition 14.20; Corollary 14.21*
 
-^cor-80-7
+^cor-80-8
 
 > [!proof]+ Proof
-> *(Filled in.)* Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](4) with $k = m$ has the single term $A = B = \{1, \ldots, m\}$, whose minor is the whole Jacobian (the determinant of a matrix equals that of its transpose, so it does not matter which index labels rows). That proof uses only the pointwise formulas, so it applies to any function $g$, smooth or not. The second statement is the first for the identity map of $U \cap V$, in the charts $(x^i)$ on the domain and $(y^j)$ on the target; it is also Lemma [[§80 Differential Forms on Manifolds#^lem-80-1|§80.1]] with $k = m$.
+> *(Filled in.)* Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](4) with $k = m$ has the single term $A = B = \{1, \ldots, m\}$, whose minor is the whole Jacobian (the determinant of a matrix equals that of its transpose, so it does not matter which index labels rows). That proof uses only the pointwise formulas, so it applies to any function $g$, smooth or not. The second statement is the first for the identity map of $U \cap V$, in the charts $(x^i)$ on the domain and $(y^j)$ on the target; it is also Lemma [[§80 Differential Forms on Manifolds#^lem-80-1|§80.1]] with $k = m$.
 
-^pf-80-7
+^pf-80-8
 
-*Uses:* [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]], [[§80 Differential Forms on Manifolds#^lem-80-1|§80.1]]
+*Uses:* [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]], [[§80 Differential Forms on Manifolds#^lem-80-1|§80.1]]
 
 > [!example] Example §80.2: Polar Coordinates
 > On $\mathbb{R}^2$ minus a closed ray from the origin, use the polar coordinates $(r, \vartheta)$ in the domain and $(x, y)$ in the target of the identity map, $x = r\cos\vartheta$, $y = r\sin\vartheta$. Substituting as in Example [[§80 Differential Forms on Manifolds#^ex-80-1|§80.1]],
@@ -413,7 +433,7 @@ The lecture stated the definition for smooth forms, as a map $F^{\ast} : \Omega^
 > \end{aligned}
 > $$
 >
-> and $r = \det \begin{pmatrix} \cos\vartheta & -r\sin\vartheta \\ \sin\vartheta & r\cos\vartheta \end{pmatrix}$ is the Jacobian determinant of Corollary [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]]: the factor $r$ of $dx\, dy = r\, dr\, d\vartheta$ in the change of variables formula for double integrals.
+> and $r = \det \begin{pmatrix} \cos\vartheta & -r\sin\vartheta \\ \sin\vartheta & r\cos\vartheta \end{pmatrix}$ is the Jacobian determinant of Corollary [[§80 Differential Forms on Manifolds#^cor-80-8|§80.8]]: the factor $r$ of $dx\, dy = r\, dr\, d\vartheta$ in the change of variables formula for double integrals.
 >
 > *Source: not from lecture*
 >
@@ -448,9 +468,9 @@ Throughout, $S \subseteq \mathbb{R}^3$ is a $2$-dimensional regular submanifold 
 > - Surfaces with a unit normal, and parametrizations whose cross product points along it, in the Calculus III picture: [[§73 Stokes' Theorem in Calculus III#^def-73-3|Def. §73.3]], [[§73 Stokes' Theorem in Calculus III#^def-73-4|Def. §73.4]]; the surface integrand as a determinant: [[§73 Stokes' Theorem in Calculus III#^lem-73-3|Lem. §73.3]].
 > - The integrand of a surface integral as a two-form: [[§74 The Integrand Is a Two-Form|§74]].
 
-Each $\alpha_p$ is bilinear and alternating, because the determinant is linear in each column and changes sign when two columns are exchanged; so $\alpha$ is a two-form on $S$ (Definition [[§80 Differential Forms on Manifolds#^def-80-1|§80.1]]). It is smooth by Proposition [[§80 Differential Forms on Manifolds#^prop-80-9|§80.9]](1).
+Each $\alpha_p$ is bilinear and alternating, because the determinant is linear in each column and changes sign when two columns are exchanged; so $\alpha$ is a two-form on $S$ (Definition [[§80 Differential Forms on Manifolds#^def-80-1|§80.1]]). It is smooth by Proposition [[§80 Differential Forms on Manifolds#^prop-80-10|§80.10]](1).
 
-> [!theorem] Lemma §80.8: The Area Form Is the Signed Area
+> [!theorem] Lemma §80.9: The Area Form Is the Signed Area
 > For $p \in S$ and $v, w \in T_pS$:
 >
 > 1. $\alpha_p(v, w) = (v \times w) \cdot \mathbf{n}_p$;
@@ -459,7 +479,7 @@ Each $\alpha_p$ is bilinear and alternating, because the determinant is linear i
 >
 > *Source: Assignment 9, Problem 2(a) · submitted solution*
 
-^lem-80-8
+^lem-80-9
 
 > [!proof]+ Proof
 > *(From the submitted solution of Problem 2(a), where the computation is done for $F_s$ and $F_t$; here it is done for two arbitrary tangent vectors. The statement is not in the assignment.)* *(1)* Write $v = (v_1, v_2, v_3)$, $w = (w_1, w_2, w_3)$ and $\mathbf{n}_p = (n^1, n^2, n^3)$. Expanding the determinant along its third column,
@@ -473,13 +493,13 @@ Each $\alpha_p$ is bilinear and alternating, because the determinant is linear i
 >
 > *(2), (3)* If $v$ and $w$ are linearly dependent, then $v \times w = 0$ and both sides of every statement are $0$. If they are linearly independent, they span the $2$-dimensional space $T_pS$, and $v \times w$ is nonzero and perpendicular to both, hence perpendicular to $T_pS$. The vectors perpendicular to $T_pS$ form a line, spanned by the unit vector $\mathbf{n}_p$, so $v \times w = \lambda\, \mathbf{n}_p$ with $\lambda \neq 0$. Taking the inner product with $\mathbf{n}_p$ and using (1), $\lambda = (v \times w) \cdot \mathbf{n}_p = \alpha_p(v, w)$; and $|\lambda| = |v \times w|$ because $|\mathbf{n}_p| = 1$. The sign of $\lambda$ is positive exactly when $v \times w$ and $\mathbf{n}_p$ point in the same direction. That $|v \times w|$ is the area of the parallelogram is the Calculus III property of the cross product.
 
-^pf-80-8
+^pf-80-9
 
 ![[m591-82-1.svg]]
 
-*(Not from the assignment; figure added.)* Lemma [[§80 Differential Forms on Manifolds#^lem-80-8|§80.8]]: for $v, w$ in the tangent plane, $v \times w$ lies on the normal line, and its coefficient with respect to the unit normal $\mathbf{n}_p$ is $\alpha_p(v, w)$. The absolute value is the area of the parallelogram; the sign says whether $(v, w)$ turns from $v$ to $w$ counterclockwise as seen from the tip of $\mathbf{n}_p$.
+*(Not from the assignment; figure added.)* Lemma [[§80 Differential Forms on Manifolds#^lem-80-9|§80.9]]: for $v, w$ in the tangent plane, $v \times w$ lies on the normal line, and its coefficient with respect to the unit normal $\mathbf{n}_p$ is $\alpha_p(v, w)$. The absolute value is the area of the parallelogram; the sign says whether $(v, w)$ turns from $v$ to $w$ counterclockwise as seen from the tip of $\mathbf{n}_p$.
 
-> [!theorem] Proposition §80.9: The Area Form in a Parametrization
+> [!theorem] Proposition §80.10: The Area Form in a Parametrization
 > Let $F : V \to U \subseteq S$ be a parametrization, the inverse of a coordinate chart of $S$ (Definition [[§20 Manifolds in Euclidean Space#^def-20-3|§20.3]]), with $V \subseteq \mathbb{R}^2$ open and coordinates $(s, t)$ on $V$. Write $F = (x, y, z)$, $F_s = (x_s, y_s, z_s)$ and $F_t = (x_t, y_t, z_t)$.
 >
 > 1. For every parametrization, $F^{\ast}\alpha = \varphi\; ds \wedge dt$ with
@@ -499,7 +519,7 @@ Each $\alpha_p$ is bilinear and alternating, because the determinant is linear i
 >
 > *Source: Assignment 9, Problem 2(a) · Assignment 9, Problem 2(b)*
 
-^prop-80-9
+^prop-80-10
 
 > [!proof]+ Proof
 > *(The submitted solution of Problem 2(a), with the part of 2(b) that does not use the hypothesis on the direction; the smoothness statements are filled in.)* *The component function.* $F^{\ast}\alpha$ is a two-form on $V \subseteq \mathbb{R}^2$. The only increasing multi-index of length $2$ in $\{1, 2\}$ is $\{1, 2\}$, so by Definition [[§80 Differential Forms on Manifolds#^def-80-3|§80.3]], for $q \in V$,
@@ -522,15 +542,15 @@ Each $\alpha_p$ is bilinear and alternating, because the determinant is linear i
 >
 > which under the identification above is the vector $F_s(q)$. Likewise $dF_q(\partial/\partial t|_q) = F_t(q)$.
 >
-> *(1)* Combining the three steps, $\varphi(q) = \det\big(F_s(q), F_t(q), \mathbf{n}_{F(q)}\big)$, and this is $(F_s \times F_t) \cdot \mathbf{n}$ by Lemma [[§80 Differential Forms on Manifolds#^lem-80-8|§80.8]](1). The entries of the determinant are smooth functions on $V$ ($F$ and $\mathbf{n}$ are smooth), so $\varphi$ is smooth. In the chart $(U, F^{-1})$ of $S$ the component function of $\alpha$ is $\varphi \circ F^{-1}$, which is smooth; the domains of such charts cover $S$, so $\alpha$ is smooth (Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]).
+> *(1)* Combining the three steps, $\varphi(q) = \det\big(F_s(q), F_t(q), \mathbf{n}_{F(q)}\big)$, and this is $(F_s \times F_t) \cdot \mathbf{n}$ by Lemma [[§80 Differential Forms on Manifolds#^lem-80-9|§80.9]](1). The entries of the determinant are smooth functions on $V$ ($F$ and $\mathbf{n}$ are smooth), so $\varphi$ is smooth. In the chart $(U, F^{-1})$ of $S$ the component function of $\alpha$ is $\varphi \circ F^{-1}$, which is smooth; the domains of such charts cover $S$, so $\alpha$ is smooth (Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]).
 >
-> *(2)* Since $F$ is a parametrization, $dF_q$ is injective, so $F_s(q)$ and $F_t(q)$ are linearly independent tangent vectors at $F(q)$. By Lemma [[§80 Differential Forms on Manifolds#^lem-80-8|§80.8]](2) and (3), $F_s \times F_t = \varphi\, (\mathbf{n} \circ F)$ with $\varphi \neq 0$ and $|\varphi| = |F_s \times F_t|$, and $\varphi > 0$ exactly where $F_s \times F_t$ points in the direction of $\mathbf{n}$. Since $\varphi$ is continuous and never zero, its sign is constant on each connected component of $V$, but it may differ between components.
+> *(2)* Since $F$ is a parametrization, $dF_q$ is injective, so $F_s(q)$ and $F_t(q)$ are linearly independent tangent vectors at $F(q)$. By Lemma [[§80 Differential Forms on Manifolds#^lem-80-9|§80.9]](2) and (3), $F_s \times F_t = \varphi\, (\mathbf{n} \circ F)$ with $\varphi \neq 0$ and $|\varphi| = |F_s \times F_t|$, and $\varphi > 0$ exactly where $F_s \times F_t$ points in the direction of $\mathbf{n}$. Since $\varphi$ is continuous and never zero, its sign is constant on each connected component of $V$, but it may differ between components.
 >
 > *(3)* By (2) the hypothesis means $\varphi > 0$ everywhere, so $\varphi = |F_s \times F_t|$.
 
-^pf-80-9
+^pf-80-10
 
-*Uses:* [[§80 Differential Forms on Manifolds#^def-80-3|Def. §80.3]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§30 The Differential in Coordinates#^thm-30-2|§30.2]], [[§80 Differential Forms on Manifolds#^lem-80-8|§80.8]], [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]]
+*Uses:* [[§80 Differential Forms on Manifolds#^def-80-3|Def. §80.3]], [[§80 Differential Forms on Manifolds#^def-80-9|Def. §80.9]], [[§30 The Differential in Coordinates#^thm-30-2|§30.2]], [[§80 Differential Forms on Manifolds#^lem-80-9|§80.9]], [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]]
 
 *What the hypotheses are used for.* Part (1) uses nothing about the direction of $F_s \times F_t$, and its formula $\varphi = \det(F_s, F_t, \mathbf{n} \circ F)$ holds for every smooth map $F : V \to S$. That $F$ is the inverse of a chart is used only through the injectivity of $dF_q$, in (2).
 
@@ -541,7 +561,7 @@ Each $\alpha_p$ is bilinear and alternating, because the determinant is linear i
 > \operatorname{Area}(U) = \int_V |F_s \times F_t|\; ds\, dt ,
 > $$
 >
-> whose integrand is positive on $V$. By Proposition [[§80 Differential Forms on Manifolds#^prop-80-9|§80.9]](2), for any parametrization $\varphi = \pm\,|F_s \times F_t|$ pointwise. With the condition that $F_s \times F_t$ points in the direction of $\mathbf{n}$, $\varphi = |F_s \times F_t|$ everywhere, which is exactly the integrand of the area formula, so $\int_V \varphi\, ds\, dt = \operatorname{Area}(U)$; for this reason $\alpha$ is called the area form associated with $\mathbf{n}$. Without the condition, $\varphi$ has the correct absolute value but possibly the wrong sign. If $F_s \times F_t$ points opposite to $\mathbf{n}$ everywhere, then $\varphi = -|F_s \times F_t|$ and
+> whose integrand is positive on $V$. By Proposition [[§80 Differential Forms on Manifolds#^prop-80-10|§80.10]](2), for any parametrization $\varphi = \pm\,|F_s \times F_t|$ pointwise. With the condition that $F_s \times F_t$ points in the direction of $\mathbf{n}$, $\varphi = |F_s \times F_t|$ everywhere, which is exactly the integrand of the area formula, so $\int_V \varphi\, ds\, dt = \operatorname{Area}(U)$; for this reason $\alpha$ is called the area form associated with $\mathbf{n}$. Without the condition, $\varphi$ has the correct absolute value but possibly the wrong sign. If $F_s \times F_t$ points opposite to $\mathbf{n}$ everywhere, then $\varphi = -|F_s \times F_t|$ and
 >
 > $$
 > \int_V \varphi\; ds\, dt = -\operatorname{Area}(U) < 0 ,
@@ -595,11 +615,11 @@ Each $\alpha_p$ is bilinear and alternating, because the determinant is linear i
 >
 > *The outward normal.* For $p \in S^2$, $\mathbf{n}_p = p$: $T_pS^2 = p^\perp$ (Example [[§25 The Geometric Tangent Space#^ex-25-1|§25.1]]), $|p| = 1$, and $p$ points away from the origin.
 >
-> *The direction and the magnitude.* With $p = F(\theta, z)$, the two previous steps give $F_\theta \times F_z = p = 1 \cdot \mathbf{n}_p$, a positive multiple of $\mathbf{n}_p$. So $F$ satisfies the hypothesis of Proposition [[§80 Differential Forms on Manifolds#^prop-80-9|§80.9]](3), with $(s, t) = (\theta, z)$, and $\varphi = |F_\theta \times F_z| = |p| = 1$. Therefore $F^{\ast}\alpha = d\theta \wedge dz$.
+> *The direction and the magnitude.* With $p = F(\theta, z)$, the two previous steps give $F_\theta \times F_z = p = 1 \cdot \mathbf{n}_p$, a positive multiple of $\mathbf{n}_p$. So $F$ satisfies the hypothesis of Proposition [[§80 Differential Forms on Manifolds#^prop-80-10|§80.10]](3), with $(s, t) = (\theta, z)$, and $\varphi = |F_\theta \times F_z| = |p| = 1$. Therefore $F^{\ast}\alpha = d\theta \wedge dz$.
 
 ^pf-ex-80-4
 
-*Uses:* [[§25 The Geometric Tangent Space#^ex-25-1|Ex. §25.1]], [[§80 Differential Forms on Manifolds#^prop-80-9|§80.9]]
+*Uses:* [[§25 The Geometric Tangent Space#^ex-25-1|Ex. §25.1]], [[§80 Differential Forms on Manifolds#^prop-80-10|§80.10]]
 
 ![[m591-82-2.svg]]
 

@@ -98,11 +98,11 @@ Forms are always integrated in the degree equal to the dimension. In the notatio
 ^thm-90-2
 
 > [!proof]+ Proof
-> *(Lecture 36 stated (1), as the change of variables formula plus $\det F' > 0$, and mentioned (2) without writing it; written out as in Proposition [[§89 Orientability#^prop-89-2|§89.2]].)* Write $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ with $f \in C^\infty_0(U)$. By Corollary [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], $F^{\ast}\omega = (f \circ F)\, \det F'\; dy^1 \wedge \cdots \wedge dy^m$, whose coefficient vanishes outside the compact set $F^{-1}(\operatorname{supp} f)$; so $F^{\ast}\omega \in \Omega^m_0(V)$, and by Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]] $\int_V F^{\ast}\omega = \int_V (f \circ F)\, \det F'\; dy^1 \cdots dy^m$. If $\det F' > 0$, the absolute value in the change of variables formula (Theorem [[§89 Orientability#^thm-89-1|§89.1]]) disappears, and the right-hand side is $\int_U f\; dx^1 \cdots dx^m = \int_U \omega$. If $\det F' < 0$, then $\det F' = -|\det F'|$ and the same theorem gives $-\int_U \omega$.
+> *(Lecture 36 stated (1), as the change of variables formula plus $\det F' > 0$, and mentioned (2) without writing it; written out as in Proposition [[§89 Orientability#^prop-89-2|§89.2]].)* Write $\omega = f\, dx^1 \wedge \cdots \wedge dx^m$ with $f \in C^\infty_0(U)$. By Corollary [[§80 Differential Forms on Manifolds#^cor-80-8|§80.8]], $F^{\ast}\omega = (f \circ F)\, \det F'\; dy^1 \wedge \cdots \wedge dy^m$, whose coefficient vanishes outside the compact set $F^{-1}(\operatorname{supp} f)$; so $F^{\ast}\omega \in \Omega^m_0(V)$, and by Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]] $\int_V F^{\ast}\omega = \int_V (f \circ F)\, \det F'\; dy^1 \cdots dy^m$. If $\det F' > 0$, the absolute value in the change of variables formula (Theorem [[§89 Orientability#^thm-89-1|§89.1]]) disappears, and the right-hand side is $\int_U f\; dx^1 \cdots dx^m = \int_U \omega$. If $\det F' < 0$, then $\det F' = -|\det F'|$ and the same theorem gives $-\int_U \omega$.
 
 ^pf-90-2
 
-*Uses:* [[§89 Orientability#^prop-89-2|§89.2]], [[§80 Differential Forms on Manifolds#^cor-80-7|§80.7]], [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|Def. §90.2]], [[§89 Orientability#^thm-89-1|§89.1]]
+*Uses:* [[§89 Orientability#^prop-89-2|§89.2]], [[§80 Differential Forms on Manifolds#^cor-80-8|§80.8]], [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|Def. §90.2]], [[§89 Orientability#^thm-89-1|§89.1]]
 
 On a manifold, $F$ will be replaced by the transition maps between coordinate patches, and that prompts the definition of [[§89 Orientability|§89]].
 
@@ -158,24 +158,38 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 
 ^def-90-5
 
+> [!theorem] Lemma §90.4: The Terms of the Integral Are Defined
+> In Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]]:
+>
+> 1. for each $i$, $\chi_i\omega \in \Omega^m_0(U_i)$: the form $\chi_i\omega$ localizes $\omega$ to $U_i$;
+> 2. its pullback $\big(\varphi_i^{-1}\big)^{\ast}(\chi_i\omega)$ by the parametrization $\varphi_i^{-1} : \varphi_i(U_i) \to U_i$ is a top-degree form with compact support in the open set $\varphi_i(U_i) \subseteq \mathbb{R}^m$, so it is integrated as in Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]], and the sum is finite;
+> 3. $\omega = \sum_i \chi_i\omega$ on $M$.
+>
+> *Source: Lecture 36 · filled in*
+
+^lem-90-4
+
+> [!proof]+ Proof
+> (1) The support of $\chi_i\omega$ lies in $\operatorname{supp}\chi_i \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, hence compact, and contained in $U_i$. (2) The support of the pullback is the image under the homeomorphism $\varphi_i$ of the support of $\chi_i\omega$, hence compact; and $I$ is finite. (3) On $\bigcup_i U_i$ because $\sum_i \chi_i = 1$ there, and outside it both sides vanish.
+
+^pf-90-4
+
 > [!remark]- Connections
 > - Partitions of unity: [[§65 Partitions of Unity|§65]]; oriented atlases and orientations: [[§89 Orientability#^def-89-2|Def. §89.2]], [[§89 Orientability#^def-89-3|Def. §89.3]].
 > - The surface integrals of Calculus III, where a positive parametrization plays the role of a positive chart: [[§73 Stokes' Theorem in Calculus III#^def-73-4|Def. §73.4]], [[§73 Stokes' Theorem in Calculus III#^def-73-5|Def. §73.5]].
-
-*(Filled in: each term makes sense.)* For each $i$, the form $\chi_i\omega$ localizes $\omega$ to $U_i$: its support lies in $\operatorname{supp}\chi_i \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, hence compact, and contained in $U_i$. So $\chi_i\omega \in \Omega^m_0(U_i)$, and its pullback by the parametrization $\varphi_i^{-1} : \varphi_i(U_i) \to U_i$ (going from the bottom up) is a top-degree form in Euclidean space, compactly supported in $\varphi_i(U_i)$, which is integrated as in Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]]. The sum is finite. Also $\omega = \sum_i \chi_i\omega$ on $M$: on $\bigcup U_i$ because $\sum_i \chi_i = 1$, and outside it both sides vanish.
 
 ![[m591-84-1.svg]]
 
 *(Figure after the board.)* Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]]. The support of $\omega$ is covered by finitely many positive charts. Each piece $\chi_i\omega$ is supported in one chart domain $U_i$; it is pulled back to $\varphi_i(U_i) \subseteq \mathbb{R}^m$ by the parametrization $\varphi_i^{-1}$, integrated there as in Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-2|§90.2]], and the finitely many numbers are added.
 
-> [!theorem] Proposition §90.4: The Integral Does Not Depend on the Choices
+> [!theorem] Proposition §90.5: The Integral Does Not Depend on the Choices
 > The number $\int_M \omega$ of Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] does not depend on the choice of the positive charts $(U_i, \varphi_i)$ and the partition of unity $(\chi_i)$.
 >
 > *Source: Lecture 36 · filled in*
 >
 > *Lee: Proposition 16.5*
 
-^prop-90-4
+^prop-90-5
 
 > [!proof]+ Proof
 > *(Details filled in where marked.)* Let $(V_j, \psi_j, \sigma_j)_{j \in J}$ be another choice, with $J$ finite. Localize both choices into common domains: consider
@@ -192,7 +206,7 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 > A_{ij} := \int_{\varphi_i(U_i)} \big(\varphi_i^{-1}\big)^{\ast}\eta_{ij} \;=\; \int_{\psi_j(V_j)} \big(\psi_j^{-1}\big)^{\ast}\eta_{ij} =: B_{ij} .
 > $$
 >
-> Both sides integrate the same form $\eta_{ij}$, on the left through $\varphi_i$, on the right through $\psi_j$; this is the change of variables formula again. Let $F_{ij} = \psi_j \circ \varphi_i^{-1} : \varphi_i(W_{ij}) \to \psi_j(W_{ij})$ be the transition map. Following the diagram, $\psi_j^{-1} \circ F_{ij} = \varphi_i^{-1}$ on $\varphi_i(W_{ij})$, so by Lemma [[§81 The Exterior Derivative#^lem-81-4|§81.4]](1)
+> Both sides integrate the same form $\eta_{ij}$, on the left through $\varphi_i$, on the right through $\psi_j$; this is the change of variables formula again. Let $F_{ij} = \psi_j \circ \varphi_i^{-1} : \varphi_i(W_{ij}) \to \psi_j(W_{ij})$ be the transition map. Following the diagram, $\psi_j^{-1} \circ F_{ij} = \varphi_i^{-1}$ on $\varphi_i(W_{ij})$, so by Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]](1)
 >
 > $$
 > F_{ij}^{\ast}\Big( \big(\psi_j^{-1}\big)^{\ast}\eta_{ij} \Big) = \big(\varphi_i^{-1}\big)^{\ast}\eta_{ij} .
@@ -208,13 +222,13 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 >
 > since $\sum_j \sigma_j = 1$ on $\bigcup_j V_j \supseteq \operatorname{supp}\omega$ *(filled in: and $\omega$ vanishes elsewhere)*. Summing now over $i$, $\sum_{i, j} A_{ij}$ is $\int_M \omega$ computed with the data $(\varphi_i, U_i, \chi_i)$. In the same way, summing first over $i$, $\sum_{i, j} B_{ij}$ is $\int_M \omega$ computed with the data $(\psi_j, V_j, \sigma_j)$. Since $A_{ij} = B_{ij}$, the two numbers agree.
 
-^pf-90-4
+^pf-90-5
 
-*Uses:* [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2|§90.2]]
+*Uses:* [[§81 The Exterior Derivative#^lem-81-5|§81.5]], [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2|§90.2]]
 
 ![[m591-84-2.svg]]
 
-*(Figure after the board.)* The proof of Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]]. The form $\eta_{ij} = \chi_i\sigma_j\omega$ is supported in the overlap $W_{ij} = U_i \cap V_j$ (grey), and its two coordinate expressions are related by the transition map $F_{ij}$ between the images of $W_{ij}$; $F_{ij}$ is orientation preserving because both charts are positive.
+*(Figure after the board.)* The proof of Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-5|§90.5]]. The form $\eta_{ij} = \chi_i\sigma_j\omega$ is supported in the overlap $W_{ij} = U_i \cap V_j$ (grey), and its two coordinate expressions are related by the transition map $F_{ij}$ between the images of $W_{ij}$; $F_{ij}$ is orientation preserving because both charts are positive.
 
 > [!remark] Remark: Computing Integrals in Practice
 > In practical terms, partitions of unity are never used to actually compute an integral, because one can never write them down; they are very useful for theoretical reasons, as in the proof above. To compute an integral over a manifold, use charts, and throw away the boundaries between charts, which have measure zero, as in Calculus III.
@@ -225,7 +239,7 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 
 *Open subsets.* Later proofs cut a form into pieces supported in open subsets and integrate each piece there (the injectivity of the integral, [[§94 Injectivity of the Integral on Top-Degree Cohomology|§94]]; the degree at a regular value, [[§95 The Degree of a Map|§95]]). Three facts make this legitimate; the lectures use them without comment.
 
-> [!theorem] Lemma §90.5: The Orientation of an Open Subset
+> [!theorem] Lemma §90.6: The Orientation of an Open Subset
 > Let $(W, \mathcal{A})$ be an oriented manifold and $A \subseteq W$ a nonempty open subset.
 >
 > 1. The restriction of a positive chart of $W$ to a nonempty open subset of its domain is a positive chart of $W$.
@@ -237,34 +251,34 @@ Lecture 36 announced here, for later, that a connected orientable manifold has e
 >
 > *Lee: Proposition 15.11*
 
-^lem-90-5
+^lem-90-6
 
 > [!proof]+ Proof
 > (1) Let $(U, \varphi) \in \mathcal{A}$ and $U' \subseteq U$ open and nonempty. Then $(U', \varphi|_{U'})$ is a smooth chart of $W$, and its transition maps with any chart of $\mathcal{A}$ are restrictions, to open sets, of the transition maps of $\varphi$ with that chart; so their Jacobian determinants are positive. Hence $\mathcal{A} \cup \{(U', \varphi|_{U'})\}$ is an oriented atlas (Definition [[§89 Orientability#^def-89-2|§89.2]]). Since $\mathcal{A}$ is maximal among oriented atlases (Definition [[§89 Orientability#^def-89-3|§89.3]]), it contains $(U', \varphi|_{U'})$.
 >
 > (2) Let $\mathcal{A}_A$ be the set of charts of $\mathcal{A}$ with domains in $A$. *It is an oriented atlas of $A$.* Its charts are smooth charts of the open submanifold $A$. They cover $A$: for $p \in A$ and $(U, \varphi) \in \mathcal{A}$ with $p \in U$, the restriction of $\varphi$ to $U \cap A$ is in $\mathcal{A}_A$ by (1). Its transition maps have positive Jacobian determinants, because $\mathcal{A}_A \subseteq \mathcal{A}$. *It is maximal.* Let $\mathcal{B} \supseteq \mathcal{A}_A$ be an oriented atlas of $A$ and $(U, \varphi) \in \mathcal{B}$; it is a smooth chart of $W$ with $U \subseteq A$. Let $(U_\alpha, \varphi_\alpha) \in \mathcal{A}$ with $U \cap U_\alpha \neq \varnothing$. The restriction of $\varphi_\alpha$ to $U_\alpha \cap A$ is in $\mathcal{A}_A \subseteq \mathcal{B}$ by (1), and since $U \cap U_\alpha \subseteq A$, the transition maps between $\varphi$ and $\varphi_\alpha$ are the transition maps between $\varphi$ and this restriction, two charts of the oriented atlas $\mathcal{B}$. So their Jacobian determinants are positive, $\mathcal{A} \cup \{(U, \varphi)\}$ is an oriented atlas, and $(U, \varphi) \in \mathcal{A}$ by maximality. As $U \subseteq A$, $(U, \varphi) \in \mathcal{A}_A$. Hence $\mathcal{B} = \mathcal{A}_A$.
 
-^pf-90-5
+^pf-90-6
 
 *Uses:* [[§89 Orientability#^def-89-2|Def. §89.2]], [[§89 Orientability#^def-89-3|Def. §89.3]]
 
-> [!theorem] Lemma §90.6: Extension by Zero
+> [!theorem] Lemma §90.7: Extension by Zero
 > Let $W$ be a manifold, $A \subseteq W$ open, and $\eta \in \Omega^k_0(A)$. The form $\tilde\eta$ on $W$ that equals $\eta$ on $A$ and $0$ on $W \setminus A$ is smooth, with $\operatorname{supp}\tilde\eta = \operatorname{supp}\eta$; so $\tilde\eta \in \Omega^k_0(W)$. Moreover $d\tilde\eta$ is the extension by zero of $d\eta$.
 >
 > *Source: not from lecture · filled in*
 
-^lem-90-6
+^lem-90-7
 
 > [!proof]+ Proof
-> $K = \operatorname{supp}\eta$ is compact, hence closed in the Hausdorff space $W$. So the closure in $W$ of the set where $\tilde\eta \neq 0$ is contained in $K$, and it equals $K$. The open sets $A$ and $W \setminus K$ cover $W$; $\tilde\eta$ is $\eta$ on the first and $0$ on the second, so it is smooth near every point (Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]). The exterior derivative is computed in charts (Corollary [[§81 The Exterior Derivative#^cor-81-6|§81.6]]), so $d\tilde\eta$ is $d\eta$ on $A$ and $0$ on $W \setminus K$: it is the extension by zero of $d\eta$, whose support lies in $K$.
+> $K = \operatorname{supp}\eta$ is compact, hence closed in the Hausdorff space $W$. So the closure in $W$ of the set where $\tilde\eta \neq 0$ is contained in $K$, and it equals $K$. The open sets $A$ and $W \setminus K$ cover $W$; $\tilde\eta$ is $\eta$ on the first and $0$ on the second, so it is smooth near every point (Definition [[§80 Differential Forms on Manifolds#^def-80-4|§80.4]]). The exterior derivative is computed in charts (Corollary [[§81 The Exterior Derivative#^cor-81-7|§81.7]]), so $d\tilde\eta$ is $d\eta$ on $A$ and $0$ on $W \setminus K$: it is the extension by zero of $d\eta$, whose support lies in $K$.
 
-^pf-90-6
+^pf-90-7
 
-*Uses:* [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]], [[§81 The Exterior Derivative#^cor-81-6|§81.6]]
+*Uses:* [[§80 Differential Forms on Manifolds#^def-80-4|Def. §80.4]], [[§81 The Exterior Derivative#^cor-81-7|§81.7]]
 
 By this lemma, $\Omega^k_0(A)$ is regarded as a subspace of $\Omega^k_0(W)$.
 
-> [!theorem] Lemma §90.7: Integrals of Forms Supported in an Open Subset
+> [!theorem] Lemma §90.8: Integrals of Forms Supported in an Open Subset
 > Let $W$ be an oriented $m$-manifold, $A \subseteq W$ open, and $\omega \in \Omega^m_0(W)$ with $\operatorname{supp}\omega \subseteq A$. Then $\omega|_A \in \Omega^m_0(A)$ and
 >
 > $$
@@ -273,11 +287,11 @@ By this lemma, $\Omega^k_0(A)$ is regarded as a subspace of $\Omega^k_0(W)$.
 >
 > *Source: not from lecture · filled in*
 
-^lem-90-7
+^lem-90-8
 
 > [!proof]+ Proof
-> The support of $\omega|_A$ in $A$ is $\operatorname{supp}\omega \cap A = \operatorname{supp}\omega$, which is compact. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(U_i, \varphi_i)$ of $W$ with domains in $A$ (restrict positive charts of $W$, Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]](1)), and take a partition of unity $(\chi_i)$ of $\bigcup_i U_i$ subordinate to $\{U_i\}$. The $(U_i, \varphi_i)$ are also positive charts of $A$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]](2)), so Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] computes $\int_A \omega|_A$ and $\int_W \omega$ by the same sum; neither depends on the choices (Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]]).
+> The support of $\omega|_A$ in $A$ is $\operatorname{supp}\omega \cap A = \operatorname{supp}\omega$, which is compact. Cover $\operatorname{supp}\omega$ by finitely many positive charts $(U_i, \varphi_i)$ of $W$ with domains in $A$ (restrict positive charts of $W$, Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]](1)), and take a partition of unity $(\chi_i)$ of $\bigcup_i U_i$ subordinate to $\{U_i\}$. The $(U_i, \varphi_i)$ are also positive charts of $A$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]](2)), so Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|§90.5]] computes $\int_A \omega|_A$ and $\int_W \omega$ by the same sum; neither depends on the choices (Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-5|§90.5]]).
 
-^pf-90-7
+^pf-90-8
 
-*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-5|§90.5]], [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|Def. §90.5]], [[§90 Integration of Forms on Oriented Manifolds#^prop-90-4|§90.4]]
+*Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]], [[§90 Integration of Forms on Oriented Manifolds#^def-90-5|Def. §90.5]], [[§90 Integration of Forms on Oriented Manifolds#^prop-90-5|§90.5]]

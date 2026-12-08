@@ -150,7 +150,7 @@ Lecture 33 used $C^\infty(S^1)$ as the space of $2\pi$-periodic functions of $\t
 > [!proof]+ Proof
 > (1) $p$ is smooth into $\mathbb{R}^2$ with values in the regular submanifold $S^1$, hence smooth into $S^1$, so $g \circ p$ is smooth, and it is $2\pi$-periodic. Conversely, let $G$ be smooth and $2\pi$-periodic. Then $G = g \circ p$ for exactly one function $g$ on $S^1$, since $p(t) = p(t')$ if and only if $t - t' \in 2\pi\mathbb{Z}$. On the chart domains $U_a$ and $U_b$ of the angle atlas (Example [[§17 Differentiable Structures#^ex-17-4|§17.4]]), $p$ restricted to $(0, 2\pi)$, respectively $(\pi, 3\pi)$, is the inverse of the chart $\varphi_a$, respectively $\varphi_b$. So $g = G \circ \varphi_a$ on $U_a$ and $g = G \circ \varphi_b$ on $U_b$, both smooth (the angle atlas belongs to the smooth structure of $S^1$, Proposition [[§24 The Circle#^prop-24-1|§24.1]]).
 >
-> (2) $p^{\ast}(d\theta) = (\iota \circ p)^{\ast}\omega$ (Lemma [[§81 The Exterior Derivative#^lem-81-4|§81.4]]), and with $x = \cos t$, $y = \sin t$, $x^2 + y^2 = 1$,
+> (2) $p^{\ast}(d\theta) = (\iota \circ p)^{\ast}\omega$ (Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]]), and with $x = \cos t$, $y = \sin t$, $x^2 + y^2 = 1$,
 >
 > $$
 > (\iota \circ p)^{\ast}\omega = -\sin t\; d(\cos t) + \cos t\; d(\sin t) = (\sin^2 t + \cos^2 t)\, dt = dt .
@@ -158,11 +158,11 @@ Lecture 33 used $C^\infty(S^1)$ as the space of $2\pi$-periodic functions of $\t
 >
 > The velocity of $p$ at $t$ is $(-\sin t, \cos t) = \partial_\theta|_{p(t)}$, that is, $dp_t(\partial_t) = \partial_\theta|_{p(t)}$; hence $(d\theta)_{p(t)}(\partial_\theta) = (p^{\ast}d\theta)_t(\partial_t) = dt(\partial_t) = 1$. Since $T_q^{\ast}S^1$ is one-dimensional and $(d\theta)_q \neq 0$, $(d\theta)_q$ is a basis of it, and $\alpha_q = \alpha_q(\partial_\theta|_q)\, (d\theta)_q$; the function $f = \alpha(\partial_\theta)$ is smooth, because $\alpha$ and the field $\partial_\theta$ (the restriction to $S^1$ of the smooth field $(-y, x)$, which is tangent to $S^1$) are smooth.
 >
-> (3) $p^{\ast}(dg) = d(g \circ p) = (g \circ p)'\, dt$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]](3)) and $p^{\ast}(f\, d\theta) = (f \circ p)\, dt$ by (2). For each $q \in S^1$ there is $t$ with $p(t) = q$ in $(0, 2\pi)$ or $(\pi, 3\pi)$, where $p$ is the inverse of a chart, so $dp_t$ is an isomorphism; hence a one-form $\beta$ on $S^1$ with $p^{\ast}\beta = 0$ is zero. Applied to $\beta = dg - f\, d\theta$, this gives the equivalence.
+> (3) $p^{\ast}(dg) = d(g \circ p) = (g \circ p)'\, dt$ (Proposition [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]](3)) and $p^{\ast}(f\, d\theta) = (f \circ p)\, dt$ by (2). For each $q \in S^1$ there is $t$ with $p(t) = q$ in $(0, 2\pi)$ or $(\pi, 3\pi)$, where $p$ is the inverse of a chart, so $dp_t$ is an isomorphism; hence a one-form $\beta$ on $S^1$ with $p^{\ast}\beta = 0$ is zero. Applied to $\beta = dg - f\, d\theta$, this gives the equivalence.
 
 ^pf-83-3
 
-*Uses:* [[§17 Differentiable Structures#^ex-17-4|Ex. §17.4]], [[§24 The Circle#^prop-24-1|§24.1]], [[§81 The Exterior Derivative#^lem-81-4|§81.4]], [[§80 Differential Forms on Manifolds#^prop-80-6|§80.6]]
+*Uses:* [[§17 Differentiable Structures#^ex-17-4|Ex. §17.4]], [[§24 The Circle#^prop-24-1|§24.1]], [[§81 The Exterior Derivative#^lem-81-5|§81.5]], [[§80 Differential Forms on Manifolds#^prop-80-7|§80.7]]
 
 > [!theorem] Proposition §83.4: The First Cohomology of the Circle
 > Let $\mathcal{S} : \Omega^1(S^1) \to \mathbb{R}$ be the linear map

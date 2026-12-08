@@ -503,7 +503,7 @@ By construction $\mathrm{ev}$ is then an isomorphism of [[§58 Lie Bracket and L
 ^thm-60-10
 
 > [!proof]+ Proof
-> *(Lecture 19: here diagram chasing no longer suffices, and something has to be computed. The lecture's computation, with the index bookkeeping written out. Lecture 19 proved this together with Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-7|§61.7]], which reduces every linear group in $\mathrm{GL}(d, \mathbb{R})$ to this case; the linear groups in $\mathrm{GL}(d, \mathbb{C})$ are reduced to it through Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-6|§61.6]].)*
+> *(Lecture 19: here diagram chasing no longer suffices, and something has to be computed. The lecture's computation, with the index bookkeeping written out. Lecture 19 proved this together with Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]], which reduces every linear group in $\mathrm{GL}(d, \mathbb{R})$ to this case; the linear groups in $\mathrm{GL}(d, \mathbb{C})$ are reduced to it through Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]].)*
 >
 > *Coordinates.* Write $A = (a^i_j)$, with $i$ the row index and $j$ the column index, and call a general group element $X = (x^i_j) \in \mathrm{GL}(d, \mathbb{R})$ rather than $g$, to think of it as a variable. Written out,
 >
@@ -552,7 +552,7 @@ By construction $\mathrm{ev}$ is then an isomorphism of [[§58 Lie Bracket and L
 
 ^pf-60-10
 
-*Uses:* [[§30 The Differential in Coordinates#^cor-30-6|§30.6]], [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|Ex. §60.1]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|Def. §60.6]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-6|§61.6]]
+*Uses:* [[§30 The Differential in Coordinates#^cor-30-6|§30.6]], [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|Ex. §60.1]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|Def. §60.6]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]]
 
 Coordinate-free, the computation says: a field $X \mapsto XC$ on an open subset of $\operatorname{Mat}(d,\mathbb{R})$ is linear in $X$, and the bracket of the linear fields $X \mapsto XA$ and $X \mapsto XB$ is the linear field $X \mapsto X(AB - BA)$.
 
@@ -932,8 +932,8 @@ For connected groups the converse holds, a fact that needs the exponential map (
 ^ex-60-5
 
 > [!proof]+ Proof
-> *(Not from the assignment.)* $R_g$ is the restriction to $G$ of the linear map $h \mapsto hg$ of $\operatorname{Mat}(n,\mathbb{R})$, so, exactly as for $L_g$ in the proof of Example [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|§60.1]], $d(R_g)_h(v) = vg$; at $h = I$, $\mathbf{Y}^A_g = d(R_g)_I(A) = Ag$. Then $\mathbf{X}^A_g = gA = gAg^{-1}g = \mathbf{Y}^{gAg^{-1}}_g$. Finally $[A, B]^R = -[A, B] = -(AB - BA) = BA - AB$ by Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-19|§60.19]] and Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]]. As a check without the theorem: the fields $X \mapsto AX$ are the column-vector linear fields of Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-10|§61.10]], applied to each column of $X$, and their brackets carry the same sign $BA - AB$.
+> *(Not from the assignment.)* $R_g$ is the restriction to $G$ of the linear map $h \mapsto hg$ of $\operatorname{Mat}(n,\mathbb{R})$, so, exactly as for $L_g$ in the proof of Example [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|§60.1]], $d(R_g)_h(v) = vg$; at $h = I$, $\mathbf{Y}^A_g = d(R_g)_I(A) = Ag$. Then $\mathbf{X}^A_g = gA = gAg^{-1}g = \mathbf{Y}^{gAg^{-1}}_g$. Finally $[A, B]^R = -[A, B] = -(AB - BA) = BA - AB$ by Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-19|§60.19]] and Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]]. As a check without the theorem: the fields $X \mapsto AX$ are the column-vector linear fields of Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-11|§61.11]], applied to each column of $X$, and their brackets carry the same sign $BA - AB$.
 
 ^pf-ex-60-5
 
-*Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|Ex. §60.1]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-19|§60.19]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-10|§61.10]]
+*Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|Ex. §60.1]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-19|§60.19]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-11|§61.11]]
