@@ -2,7 +2,7 @@
 subject: math
 type: theorem
 source: "[[Group Theory]]"
-aliases: ["MATH 493 71.6", "rows of the character table are orthogonal", "row orthogonality", "first orthogonality relation"]
+aliases: ["MATH 493 71.7", "rows of the character table are orthogonal", "row orthogonality", "first orthogonality relation"]
 tags: [group-theory, hub]
 ---
 ![[§71 The Character Table#^prop-71-7]]

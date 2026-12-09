@@ -154,7 +154,7 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Dimension of the Invariants]] (§66.13)
 - [[Dimension of Hom_G(V, W)]] (§68.6)
 - [[Schur's Lemma]] (§70.6)
-- [[Orthogonality of Characters]] (§71.6)
+- [[Orthogonality of Characters]] (§71.7)
 - [[Character Table of S4]] (§73.9)
 - [[Character Table of A4]] (§74.11)
 - [[Decomposition of the Regular Representation]] (§75.4)

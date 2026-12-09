@@ -30,7 +30,7 @@ This chapter studies maps that respect the group operation. After multiplication
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§15 Homomorphisms#^prop-15-1|Proposition §15.1: Homomorphisms Preserve Identity and Inverses]]: 208 later results
-- [[§15 Homomorphisms#^prop-15-2|Proposition §15.2: Image and Kernel Are Subgroups]]: 128 later results
-- [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|Proposition §18.1: Conjugation Is an Automorphism]]: 105 later results
-- [[Injective iff Trivial Kernel|Proposition §15.3: Surjectivity and Injectivity via Image and Kernel]]: 90 later results
+- [[§15 Homomorphisms#^prop-15-1|Proposition §15.1: Homomorphisms Preserve Identity and Inverses]]: 210 later results
+- [[§15 Homomorphisms#^prop-15-2|Proposition §15.2: Image and Kernel Are Subgroups]]: 129 later results
+- [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|Proposition §18.1: Conjugation Is an Automorphism]]: 106 later results
+- [[Injective iff Trivial Kernel|Proposition §15.3: Surjectivity and Injectivity via Image and Kernel]]: 91 later results

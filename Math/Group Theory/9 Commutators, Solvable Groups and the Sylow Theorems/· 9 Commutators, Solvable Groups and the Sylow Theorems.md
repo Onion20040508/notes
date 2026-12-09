@@ -45,7 +45,7 @@ The last part of the chapter turns to the Sylow theorems. [[§29 The Index and L
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§46 Characters#^thm-46-3|Theorem §46.3: A Common Eigenvector Yields a Character]]: 65 later results
+- [[§46 Characters#^thm-46-3|Theorem §46.3: A Common Eigenvector Yields a Character]]: 66 later results
 - [[§55 The Sylow Theorems#^prop-55-3|Proposition §55.3: Sylow Subgroups of a Subgroup]]: 21 later results
 - [[§54 p-Groups and Sylow Subgroups#^lem-54-3|Lemma §54.3: Invertible Matrices Have Independent Columns]]: 18 later results
 - [[§54 p-Groups and Sylow Subgroups#^lem-54-4|Lemma §54.4: Counting Linearly Independent Tuples]]: 18 later results

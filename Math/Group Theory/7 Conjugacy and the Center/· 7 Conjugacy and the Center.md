@@ -28,7 +28,7 @@ Conjugation is the action of a group on itself that detects non-commutativity. T
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§33 Conjugacy Classes#^prop-33-5|Proposition §33.5: Central iff Singleton Conjugacy Class]]: 72 later results
-- [[§34 Conjugation as an Action and the Class Equation#^prop-34-1|Proposition §34.1: The Conjugation Action]]: 71 later results
-- [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|Corollary §34.2: Class Sizes Divide the Group Order]]: 65 later results
-- [[§33 Conjugacy Classes#^lem-33-1|Lemma §33.1: Conjugation Relabels the Entries]]: 53 later results
+- [[§33 Conjugacy Classes#^prop-33-5|Proposition §33.5: Central iff Singleton Conjugacy Class]]: 73 later results
+- [[§34 Conjugation as an Action and the Class Equation#^prop-34-1|Proposition §34.1: The Conjugation Action]]: 72 later results
+- [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|Corollary §34.2: Class Sizes Divide the Group Order]]: 66 later results
+- [[§33 Conjugacy Classes#^lem-33-1|Lemma §33.1: Conjugation Relabels the Entries]]: 54 later results

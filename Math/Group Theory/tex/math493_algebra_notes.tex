@@ -11482,7 +11482,7 @@ Let $G$ be a finite group, $V$ a finite-dimensional representation of $G$ over $
     \item $\rho_V(g)$ is diagonalizable, and its eigenvalues are $N$-th roots of unity. In particular they are complex numbers of norm $1$.
     \item In a basis of eigenvectors of $\rho_V(g)$, the matrix of $\rho_V(g^{-1})$ is the complex conjugate of the matrix of $\rho_V(g)$. Consequently $\chi_V(g^{-1}) = \overline{\chi_V(g)}$.
 \end{enumerate}
-\srcline{PS 10.1; WS 16.4--16.5}
+\srcline{PS 10.1; WS 16.4--16.5; review 12/9}
 \end{propbox}
 
 \begin{proof}
@@ -11579,7 +11579,7 @@ Let $V$ and $W$ be representations of $G$.
     \item The rule of Definition~\ref{def:hom-representation} is an action of $G$ on $\operatorname{Hom}(V, W)$ by linear maps. So $\operatorname{Hom}(V, W)$ is a representation of $G$.
     \item Its invariant vectors are exactly the homomorphisms of $G$-representations: $\operatorname{Hom}(V, W)^G = \operatorname{Hom}_G(V, W)$.
 \end{enumerate}
-\srcline{WS 16.1; worksheet session 11/11}
+\srcline{WS 16.1; worksheet session 11/11; review 12/9}
 \end{propbox}
 
 \begin{proof}
@@ -11590,6 +11590,15 @@ Each map $\alpha \mapsto g \ast \alpha$ is linear, because composition is linear
 
 \textbf{(2)} Since $\rho_V(g^{-1}) = \rho_V(g)^{-1}$, the equation $g \ast \alpha = \alpha$ reads $\rho_W(g) \circ \alpha \circ \rho_V(g)^{-1} = \alpha$. Composing on the right with $\rho_V(g)$, it is equivalent to $\rho_W(g) \circ \alpha = \alpha \circ \rho_V(g)$. This holds for all $g \in G$ exactly when $\alpha \in \operatorname{Hom}_G(V, W)$ (Definition~\ref{def:hom-g}).
 \end{proof}
+
+\textit{(Board 12/9.)} So for $\alpha \in \operatorname{Hom}(V, W)$ and $g \in G$, the following four conditions are equivalent:
+\begin{enumerate}
+    \item $\alpha(gv) = g\,\alpha(v)$ for all $v \in V$;
+    \item $\alpha \circ \rho_V(g) = \rho_W(g) \circ \alpha$;
+    \item $\alpha = \rho_W(g) \circ \alpha \circ \rho_V(g)^{-1}$;
+    \item $g \ast \alpha = \alpha$, that is, $g$ fixes $\alpha$.
+\end{enumerate}
+(1) is (2) evaluated at $v$; (2) and (3) differ by composing with $\rho_V(g)^{-1}$ on the right; (3) is (4) by Definition~\ref{def:hom-representation}. In words: moving a vector and then mapping it gives the same as mapping it and then moving it. Requiring this for every $g \in G$ gives $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$, part (2) of the proposition.
 
 In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(V, W)$ (Lemma~\ref{lem:invariants-subrepresentation}).
 
@@ -11735,7 +11744,7 @@ The notation gives a check of index computations: every index that is summed occ
 \begin{propbox}[{The Character of $\operatorname{Hom}(V, W)$}]\label{prop:character-hom}
 Let $V$ and $W$ be finite-dimensional representations of $G$ over $k$. Then for every $g \in G$
 \[ \chi_{\operatorname{Hom}(V, W)}(g) = \operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = \big(\operatorname{Tr}\rho_W(g)\big)\big(\operatorname{Tr}\rho_V(g^{-1})\big) = \chi_W(g)\,\chi_V(g^{-1}). \]
-\srcline{WS 16.2; board 11/11}
+\srcline{WS 16.2; board 11/11; review 12/9}
 \end{propbox}
 
 \begin{proof}
@@ -11748,7 +11757,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 Let $k$ be a field containing $\mathbb{Q}$, let $G$ be a finite group, and let $V$ and $W$ be finite-dimensional representations of $G$ over $k$, with characters $\chi_V$ and $\chi_W$. Then
 \[ \dim \operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_{g \in G} \chi_V(g^{-1})\,\chi_W(g) = \frac{1}{|G|}\sum_{g \in G} \chi_V(g)\,\chi_W(g^{-1}). \]
 The first form is the board's, the second the worksheet's.
-\srcline{WS 16, theorem; lecture 11/11}
+\srcline{WS 16, theorem; lecture 11/11; review 12/9}
 \end{thmbox}
 
 \begin{proof}
@@ -12491,7 +12500,7 @@ By Schur's Lemma (Proposition~\ref{prop:schur-lemma}(3)), every $\alpha \in \ope
 \begin{propbox}[{$\dim\operatorname{Hom}_G$ Between Sums of Simple Representations}]\label{prop:dim-hom-sums-of-simples}
 Let $G$ be a finite group and $k$ a field containing $\mathbb{Q}$. Let $S_1, \ldots, S_r$ be finite-dimensional simple representations of $G$ over $k$ with $S_i \not\cong S_j$ for $i \neq j$, and let $a_1, \ldots, a_r \geq 0$ and $b_1, \ldots, b_r \geq 0$ be integers. Then
 \[ \dim\operatorname{Hom}_G\Big(\bigoplus_{i=1}^r S_i^{\oplus a_i},\ \bigoplus_{j=1}^r S_j^{\oplus b_j}\Big) = \sum_{i=1}^r a_ib_i\,\dim\operatorname{Hom}_G(S_i, S_i). \]
-\srcline{WS 17.3; worksheet session 11/16}
+\srcline{WS 17.3; worksheet session 11/16; review 12/9}
 \end{propbox}
 
 \begin{proof}
@@ -12512,7 +12521,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 Let $G$ be a group and $S$ a finite-dimensional simple representation of $G$ over $\mathbb{C}$. Then
 \[ \operatorname{Hom}_G(S, S) = \mathbb{C}\,\mathrm{Id}_S, \]
 the set of multiples of the identity. In particular $\dim\operatorname{Hom}_G(S, S) = 1$.
-\srcline{WS 17.4; board 11/16}
+\srcline{WS 17.4; board 11/16; review 12/9}
 \end{propbox}
 
 \begin{proof}
@@ -12633,7 +12642,7 @@ In Example~\ref{ex:s3-characters-elementwise} the argument runs the other way. I
 
 \begin{lembox}[{A Simplicity Test}]\label{lem:simplicity-test}
 Let $G$ be a finite group, $k$ a field containing $\mathbb{Q}$, and $V$ a finite-dimensional representation of $G$ over $k$. If $\dim\operatorname{Hom}_G(V, V) = 1$, then $V$ is simple.
-\srcline{board 11/16}
+\srcline{board 11/16; review 12/9}
 \end{lembox}
 
 \begin{proof}
@@ -12651,7 +12660,7 @@ Each term is at least $1$: $a_i^2 \geq 1$ is the square of a positive integer, a
 
 \begin{corbox}[{Simplicity over $\mathbb{C}$}]\label{cor:simple-iff-hom-one-complex}
 Let $G$ be a finite group and $V$ a finite-dimensional representation of $G$ over $\mathbb{C}$. Then $V$ is simple if and only if $\dim\operatorname{Hom}_G(V, V) = 1$.
-\srcline{not from class; WS 17.4; board 11/16}
+\srcline{WS 17.4; board 11/16; review 12/9}
 \end{corbox}
 
 \begin{proof}
@@ -12718,10 +12727,12 @@ In this subsection $G$ and $H$ are finite groups, $V$ is a finite-dimensional re
 \begin{defbox}[{The Action of $G \times H$ on $\operatorname{Hom}(V, W)$}]\label{def:hom-product-action}
 Let $V$ be a representation of $G$ and $W$ a representation of $H$ over the same field. The \textbf{action of $G \times H$ on $\operatorname{Hom}(V, W)$}, for the direct product $G \times H$ (Definition~\ref{def:direct-products}) and $X = \operatorname{Hom}(V, W)$, is
 \[ (g, h) \ast \alpha = \rho_W(h) \circ \alpha \circ \rho_V(g^{-1}). \]
-\srcline{PS 10.3; lecture 11/13 (announced)}
+\srcline{PS 10.3; lecture 11/13 (announced); review 12/9}
 \end{defbox}
 
 For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g^{-1})$, which is the action of $G$ on $\operatorname{Hom}(V, W)$ of Definition~\ref{def:hom-representation}.
+
+The inverse on the $V$ side is needed (board 12/9). The map $\alpha$ takes its input in $V$, so $g$ can only act before $\alpha$, by composing on the right. Without the inverse, $\alpha \circ \rho_V(g_1g_2) = \big(\alpha \circ \rho_V(g_1)\big) \circ \rho_V(g_2)$: the rule $\alpha \mapsto \alpha \circ \rho_V(g)$ applies $g_1$ first and then $g_2$, so it is a right action (Definition~\ref{def:right-action}). Replacing $g$ by $g^{-1}$ turns it into a left action, as in A Left Action Gives a Right Action (Proposition~\ref{prop:left-action-gives-right-action}).
 
 \begin{propbox}[{$\operatorname{Hom}(V, W)$ Is a Representation of $G \times H$}]\label{prop:hom-product-representation}
 The rule of Definition~\ref{def:hom-product-action} is an action of $G \times H$ on $X = \operatorname{Hom}(V, W)$ by linear maps. So $X$ is a representation of $G \times H$.
@@ -12750,7 +12761,7 @@ Therefore $*$ is a linear action of $G \times H$ on $X$, i.e.\ $X$ is a represen
 \begin{propbox}[{The Character of $\operatorname{Hom}(V, W)$ as a Representation of $G \times H$}]\label{prop:hom-product-character}
 Let $V$ and $W$ be finite-dimensional, and let $X = \operatorname{Hom}(V, W)$ with the action of Definition~\ref{def:hom-product-action}. Then for all $(g, h) \in G \times H$
 \[ \chi_X(g, h) = \chi_V(g^{-1})\,\chi_W(h). \]
-\srcline{PS 10.3(2)}
+\srcline{PS 10.3(2); review 12/9}
 \end{propbox}
 
 \begin{proof}
@@ -12770,6 +12781,8 @@ Hence, under the isomorphism $\alpha \mapsto [\alpha]$, the operator $\rho_X(g, 
 \chi_X(g, h) = \operatorname{Tr}(L) = \operatorname{Tr}\big(\rho_W(h)\big)\operatorname{Tr}\big(\rho_V(g^{-1})\big) = \chi_V(g^{-1})\,\chi_W(h) .
 \]
 \end{proof}
+
+For $H = G$ and the diagonal elements $(g, g)$, the proposition gives $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$, the character of WS 16.2 (Proposition~\ref{prop:character-hom}). The computation is the same, with the two matrices coming from the two different groups (board 12/9).
 
 \begin{propbox}[{$\dim\operatorname{Hom}_{G \times H}(X, X)$ Is a Product}]\label{prop:hom-product-dimension}
 Let the field contain $\mathbb{Q}$, and let $X = \operatorname{Hom}(V, W)$ with the action of Definition~\ref{def:hom-product-action}. Then
@@ -12994,6 +13007,25 @@ By Theorem~\ref{thm:dim-hom-g}, $\dim\operatorname{Hom}_G(V, W) = \frac{1}{|G|}\
 
 \textit{(Not from lecture; figure added.)} Lemma~\ref{lem:class-function-sums} for $S_3$ and the character of $U$. The six elements fall into three conjugacy classes of sizes $1$, $3$, $2$, and a class function has one value on each class. So a sum over the six elements is a sum over the three classes with the class sizes as weights. The second row gives $\langle \chi_U, \chi_U \rangle = \frac{6}{6} = 1 = \dim\operatorname{Hom}_{S_3}(U, U)$ (Corollary~\ref{cor:dim-hom-pairing}).
 %% <<< END ADDED
+
+\begin{corbox}[{Simplicity from the Character}]\label{cor:simple-iff-character-norm}
+Let $G$ be a finite group and $V$ a finite-dimensional representation of $G$ over $\mathbb{C}$, with character $\chi_V$. Then the following are equivalent:
+\begin{enumerate}
+    \item $V$ is simple (Definition~\ref{def:simple-representation});
+    \item $\langle \chi_V, \chi_V \rangle = 1$ (Definition~\ref{def:pairing-class-functions});
+    \item $\displaystyle\frac{1}{|G|}\sum_{g \in G} |\chi_V(g)|^2 = 1$.
+\end{enumerate}
+\srcline{board 12/9}
+\end{corbox}
+
+\begin{proof}
+\textit{Idea:} the pairing $\langle \chi_V, \chi_V \rangle$ is $\dim\operatorname{Hom}_G(V, V)$, and over $\mathbb{C}$ that dimension is $1$ exactly for simple $V$.\par
+\textbf{(1) $\Leftrightarrow$ (2).} By Corollary~\ref{cor:dim-hom-pairing} with $W = V$, $\langle \chi_V, \chi_V \rangle = \dim\operatorname{Hom}_G(V, V)$. By Corollary~\ref{cor:simple-iff-hom-one-complex}, $V$ is simple if and only if $\dim\operatorname{Hom}_G(V, V) = 1$.
+
+\textbf{(2) $\Leftrightarrow$ (3).} By Lemma~\ref{lem:pairing-sum-over-g}, $\langle \chi_V, \chi_V \rangle = \frac{1}{|G|}\sum_{g \in G} \chi_V(g^{-1})\,\chi_V(g)$. Over $\mathbb{C}$, $\chi_V(g^{-1}) = \overline{\chi_V(g)}$ (Proposition~\ref{prop:finite-group-diagonalizable}(3)), so each term is $\overline{\chi_V(g)}\,\chi_V(g) = |\chi_V(g)|^2$. So (2) and (3) state the same equation.
+\end{proof}
+
+The direction (2) $\Rightarrow$ (1) holds over any field containing $\mathbb{Q}$, with the same proof, since it uses only the Simplicity Test (Lemma~\ref{lem:simplicity-test}); the direction (1) $\Rightarrow$ (2) needs Schur's Lemma over $\mathbb{C}$ (Proposition~\ref{prop:schur-complex}). Over $\mathbb{R}$ it fails: the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ is simple, and $\dim\operatorname{Hom}_G = 2$ (Example~\ref{ex:z4-rotation-worked}).
 
 \begin{rembox}[{In What Sense the Pairing Is an Inner Product}]\label{rem:pairing-inner-product}
 The pairing is bilinear and symmetric (Proposition~\ref{prop:pairing-symmetric}). Over a general field there is no notion of positivity, so it is not an inner product in the sense of Definition~\ref{def:inner-product-real}. For characters over $\mathbb{R}$ and $\mathbb{C}$ it becomes a familiar expression:
@@ -13824,7 +13856,7 @@ Every finite-dimensional simple (Definition~\ref{def:simple-representation}) rea
     \item $\mathbb{R}$ with $j$ acting by $(-1)^j$;
     \item $R = \mathbb{R}^2$ with $j$ acting by $J^j$, $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$.
 \end{enumerate}
-\srcline{board 11/18}
+\srcline{board 11/18; second proof board 12/9}
 \end{propbox}
 
 \begin{proof}
@@ -13843,6 +13875,20 @@ is bijective, and it satisfies $\beta J = g\beta$: $\beta(J(x, y)) = \beta(-y, x
 
 \emph{Exactly one.} The three representations are simple: (1) and (2) are one-dimensional, and $R$ is simple by Problem 10.4(1) (Example~\ref{ex:z4-rotation-worked}(1)). Their characters are the three different rows $(1, 1, 1, 1)$, $(1, -1, 1, -1)$, $(2, 0, -2, 0)$ of Example~\ref{ex:z4-real-complex}, so no two of them are isomorphic (Lemma~\ref{lem:isomorphic-same-character}).
 \end{proof}
+
+\begin{corbox}[{Real Matrices with $A^4 = \mathrm{Id}$}]\label{cor:real-matrix-order-four}
+Let $A$ be a real $n \times n$ matrix with $A^4 = \mathrm{Id}$. Then there is an invertible real matrix $P$ such that $P^{-1}AP$ is block diagonal, and each diagonal block is $[\,1\,]$, $[\,-1\,]$, or $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$, the rotation by $90^\circ$.
+\srcline{board 12/9}
+\end{corbox}
+
+\begin{proof}
+\textit{Idea:} $A$ is a real representation of $\mathbb{Z}/4\mathbb{Z}$; split it into simple pieces and use the three simple pieces of Proposition~\ref{prop:z4-real-simples}.\par
+By Proposition~\ref{prop:cyclic-representation-matrix}(2), $\rho(j) = A^j$ is a representation of $\mathbb{Z}/4\mathbb{Z}$ on $V = \mathbb{R}^n$ with $\rho(1) = A$. Since $\mathbb{Z}/4\mathbb{Z}$ is finite, Corollary~\ref{cor:direct-sum-of-simples} gives $V = V_1 \oplus \cdots \oplus V_r$ with simple subrepresentations $V_i$. By Proposition~\ref{prop:z4-real-simples}, each $V_i$ is isomorphic to one of the three representations listed there: there is an isomorphism of representations $\beta_i: T_i \to V_i$ with $T_i$ the trivial representation $\mathbb{R}$, or $\mathbb{R}$ with $j$ acting by $(-1)^j$, or $R = \mathbb{R}^2$ with $1$ acting by $J$. Let $t_i = [\,1\,]$, $[\,-1\,]$ or $J$ be the matrix of $\rho_{T_i}(1)$ in the standard basis of $T_i$.
+
+Take as basis of $V_i$ the images under $\beta_i$ of the standard basis of $T_i$. Since $\beta_i$ commutes with the action, $A\,\beta_i = \beta_i\,\rho_{T_i}(1)$ on $T_i$, so in this basis the matrix of $A|_{V_i}$ is $t_i$. The bases of $V_1, \ldots, V_r$ together form a basis of $V$ (Proposition~\ref{prop:bases-direct-sum}, applied $r - 1$ times). In it, $A$ maps each $V_i$ into itself, so its matrix is block diagonal with blocks $t_1, \ldots, t_r$ (Proposition~\ref{prop:direct-sum-block-diagonal}, applied $r - 1$ times). Let $P$ be the matrix whose columns are these basis vectors. Then $P$ is invertible and $P^{-1}AP$ is this block diagonal matrix.
+\end{proof}
+
+Over $\mathbb{C}$ one can go further: $J$ has the eigenvalues $i$ and $-i$, and $A$ is diagonalizable (Proposition~\ref{prop:finite-group-diagonalizable}).
 
 \begin{rembox}[{$\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{R}$ and over $\mathbb{C}$}]\label{rem:z4-real-versus-complex}
 $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes. Over $\mathbb{C}$ it has four simple representations, $\mathbb{C}_0, \mathbb{C}_1, \mathbb{C}_2, \mathbb{C}_3$ (Theorem~\ref{thm:cyclic-simple-complex}); over $\mathbb{R}$ it has three (Proposition~\ref{prop:z4-real-simples}), so the inequality of WS 18.4(2) (Corollary~\ref{cor:simples-at-most-classes}) is strict over $\mathbb{R}$. The trivial representation and $(-1)^j$ are $\mathbb{C}_0$ and $\mathbb{C}_2$, whose characters are real. The characters $\chi_1$ and $\chi_3$ are not real, and they are complex conjugates of each other; neither $\mathbb{C}_1$ nor $\mathbb{C}_3$ is defined over $\mathbb{R}$, but their sum is, and it is the simple real representation $R$ (Example~\ref{ex:z4-rotation-complexified}). The weights in WS 18.3 (Proposition~\ref{prop:rows-orthogonal}(1)) record this: $\langle \chi_R, \chi_R \rangle = \dim\operatorname{Hom}_G(R, R) = 2 = 1^2 + 1^2$.
@@ -14792,7 +14838,7 @@ the two-dimensional one & $2$ & $2$ & $-1$ & $-1$ & isomorphic to $\rho_\omega \
 % ============================================================================
 \chapter{The Regular Representation}\label{ch:regular-representation}
 
-\textit{Source: Lectures and Worksheet 19 (Mon Nov 30, Wed Dec 2); Problem Set 11, Problem 11.3; Problem Set 12, Problems 12.2--12.4; lecture (Fri Dec 4); lecture and Worksheet 20 (Mon Dec 7: Problem 20.1; Problems 20.2--20.3 not done in class).}
+\textit{Source: Lectures and Worksheet 19 (Mon Nov 30, Wed Dec 2); Problem Set 11, Problem 11.3; Problem Set 12, Problems 12.2--12.4; lecture (Fri Dec 4); lecture and Worksheet 20 (Mon Dec 7: Problem 20.1; Problems 20.2--20.3 not done in class); review (Wed Dec 9).}
 
 Chapters~\ref{ch:representations} and~\ref{ch:rep-characters} developed the tools: decomposition into simple representations, characters, the dimension formula for $\operatorname{Hom}_G$, Schur's Lemma and the orthogonality of the rows of the character table. This chapter puts them together, over $\mathbb{C}$, through one representation in which, in the lecture's phrase, every simple representation is hiding: the group acting on itself. Its character is $|G|$ at $e$ and $0$ elsewhere, so it contains every simple representation $S$, with multiplicity $\dim S$, and $|G| = \sum_i (\dim S_i)^2$ (\ref{sec:regular-decomposition}). Regarded as a representation of $G \times G$, it is the domain of the Peter--Weyl map to $\bigoplus_i \operatorname{Hom}(S_i, S_i)$, which is an isomorphism of representations of $G \times G$: an element of $\mathbb{C}G$ that acts by $0$ on every simple representation is $0$ (\ref{sec:peter-weyl}). The matrix of $\phi_{\mathbb{C}G}(x)$ has the coefficient $a_{g_1g_2^{-1}}$ of $x$ in position $(g_1, g_2)$, and its determinant, with the coefficients as variables, is Frobenius's group determinant: it factors into the determinants of the simple representations, each raised to the power of its dimension, which is where representations were first found (\ref{sec:group-determinant}). In the form of functions on $G$, the regular representation contains subrepresentations $V_j$ whose characters count conjugates; they show that two elements with the same character values are conjugate, and from this that there are exactly as many simple representations as conjugacy classes (\ref{sec:characters-separate-classes}). Worksheet 20 takes invariants and characters on both sides of the Peter--Weyl isomorphism: the invariants of the diagonal subgroup count the simple representations, which is the proof given in class that the character table is square, and the characters give the orthogonality of the columns of the character table (\ref{sec:pw-consequences}).
 
@@ -15066,7 +15112,7 @@ Over $\mathbb{C}$ every simple representation $S$ occurs in the regular represen
 Let $G$ be a finite group, $k$ a field with $\mathbb{Q} \subseteq k$, and $kG$ the regular representation (Definition~\ref{def:regular-representation}; $G$ acting by left multiplication). Then
 \[ kG \cong \bigoplus_S S^{\oplus(\dim S / \dim\operatorname{Hom}_G(S, S))}, \]
 where $S$ runs over the simple representations of $G$ over $k$, one from each isomorphism class. In particular every simple representation occurs in $kG$, and $\dim\operatorname{Hom}_G(S, S)$ divides $\dim S$.
-\srcline{PS 12.2(1)}
+\srcline{PS 12.2(1); board 12/9}
 \end{propbox}
 
 \begin{proof}
@@ -15118,7 +15164,7 @@ Let $G = \mathbb{Z}/4\mathbb{Z}$ and $\mathbb{R}G$ the real regular representati
 \[ \mathbb{R}G = U_+ \oplus U_- \oplus W, \quad U_\pm = \mathbb{R}(e_0 \pm e_1 + e_2 \pm e_3), \quad W = \operatorname{span}(e_0 - e_2,\ e_1 - e_3), \]
 with $G$ acting trivially on $U_+$, by $j \mapsto (-1)^j$ on $U_-$, and with $1$ acting on $W$ by the rotation by $\pi/2$ in the basis $(e_0 - e_2, e_1 - e_3)$; all three are simple.
 \textit{$\mathbb{Z}/4\mathbb{Z}$ thread:} previous Example~\ref{ex:sum-of-squares}; next Example~\ref{ex:peter-weyl-z4}.
-\srcline{PS 12.2(2)}
+\srcline{PS 12.2(2); board 12/9}
 \end{exbox}
 
 \begin{proof}
@@ -15171,6 +15217,8 @@ where $U_+ = \mathbb{R}(e_0 + e_1 + e_2 + e_3)$ is the trivial representation, $
 \end{proof}
 
 These are the three simple real representations of $\mathbb{Z}/4\mathbb{Z}$ (Proposition~\ref{prop:z4-real-simples}), each once. That matches Proposition~\ref{prop:regular-decomposition-general}: the rotation representation $W$ has $\dim\operatorname{Hom}_G(W, W) = 2$ (Example~\ref{ex:z4-rotation-worked}), so its multiplicity is $2/2 = 1$, while the one-dimensional ones have $1/1 = 1$.
+
+\textbf{A second proof that there are no other simple real representations (board 12/9).} Proposition~\ref{prop:regular-decomposition-general} also gives the list of Proposition~\ref{prop:z4-real-simples} without the case analysis of its proof. Write $\mathbb{R}G \cong \bigoplus_S S^{\oplus a_S}$ as there, with every simple real representation $S$ occurring, $a_S \geq 1$. The three simple representations $U_+$, $U_-$, $W$ are pairwise non-isomorphic (their characters differ, Lemma~\ref{lem:isomorphic-same-character}), so they contribute at least $1 + 1 + 2 = 4 = \dim \mathbb{R}G$ to the dimension. A fourth simple representation $S$, isomorphic to none of them, would add at least $\dim S \geq 1$, which is too much. So every simple real representation of $\mathbb{Z}/4\mathbb{Z}$ is isomorphic to $U_+$, $U_-$ or $W$.
 
 \section{The Peter--Weyl Theorem}\label{sec:peter-weyl}
 
@@ -16673,6 +16721,7 @@ Mon Nov 30 \newline lecture; Worksheet 19 & Summary of the theory and the two fa
 Wed Dec 2 \newline lecture; Worksheet 19 & $\mathbb{C}G$ as a representation of $G \times G$; $\phi_V$ and $\mathrm{PW}$ commute with $G \times G$; $\mathrm{PW}$ is injective; the Peter--Weyl theorem; $\mathbb{Z}/4\mathbb{Z}$ worked out in two bases; $\phi_V$ has a kernel for $S_3$ on $\{1, 2, 3\}$ & \ref{sec:peter-weyl} (19.5--19.6) \\
 Fri Dec 4 \newline lecture & Matrix entries of $\phi_{\mathbb{C}G}(x)$ (the class's solution of WS 19.6(2)); the group matrix of $S_3$; Frobenius's group determinant and its factorization $\prod_i \Phi_{S_i}^{\dim S_i}$; the character inside each factor; outlook (WS 20: square character table, column orthogonality) & \ref{sec:group-determinant} \\
 Mon Dec 7 \newline lecture; Worksheet 20 & The diagonal subgroup $\Delta \subseteq G \times G$; invariants of a direct sum; $\dim(\mathbb{C}G)^\Delta$ computed in two ways, by class sums and through the Peter--Weyl isomorphism; the character table is square; the two bases of $(\mathbb{C}G)^\Delta$ & \ref{sec:pw-consequences} (20.1) \\
+Wed Dec 9 \newline review & $G \times H$ acting on $\operatorname{Hom}(V, W)$, why the inverse, and its character; four ways to say that $\alpha$ is a $G$-map; simplicity through $\dim\operatorname{Hom}_G(V, V)$ and $\langle \chi_V, \chi_V \rangle$; $kG \cong \bigoplus_S S^{\oplus \dim S/\dim\operatorname{Hom}_G(S, S)}$ for $k \supseteq \mathbb{Q}$; $\mathbb{R}[\mathbb{Z}/4\mathbb{Z}]$ and the simple real representations of $\mathbb{Z}/4\mathbb{Z}$; real matrices with $A^4 = \mathrm{Id}$ & \ref{sub:hom-product-group}, \ref{sec:hom-representation}, \ref{sec:schur-multiplicities}, \ref{sec:character-table}, \ref{sec:cyclic-representations}, \ref{sub:regular-other-fields} \\
 Thu Dec 10 \newline Problem Set 11 (submitted Dec 1) & The quaternion group $Q_8$: the character of its two-dimensional representation, simplicity, no real form; $A_4$: conjugacy classes, the three one-dimensional representations, a three-dimensional simple representation; two elements with equal character values in all representations are conjugate, through the representations $V_j \subseteq \mathbb{C}^G$ & \ref{sec:q8-a4} (11.1, 11.2), \ref{sec:characters-separate-classes} (11.3) \\
 Thu Dec 10 \newline Problem Set 12 (submitted Dec 9) & Permutation representations: invariants and $\operatorname{Hom}_G(\mathbb{C}X, \mathbb{C}X)$ count orbits on $X$ and on $X \times X$; $V_X$ is simple when $G$ has one orbit on $X$ and on pairs of distinct points; the regular representation over $k \supseteq \mathbb{Q}$ and $\mathbb{R}[\mathbb{Z}/4\mathbb{Z}]$; a direct proof that the Peter--Weyl map is surjective & \ref{sec:invariants} (12.1(1)), \ref{sub:permutation-pairs} (12.1(2)--(3)), \ref{sub:regular-other-fields} (12.2), \ref{sub:pw-surjective-direct} (12.3--12.4) \\
 \end{longtable}}

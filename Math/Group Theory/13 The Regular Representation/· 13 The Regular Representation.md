@@ -33,7 +33,7 @@ Chapters [[· 11 Representations and Maschke's Theorem|11]] and [[· 12 Characte
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§75 The Regular Representation and Its Decomposition#^prop-75-1|Proposition §75.1: The Character of the Regular Representation]]: 41 later results
-- [[§78 Characters Separate Conjugacy Classes#^prop-78-5|Proposition §78.5: The Character of V_j by Conjugates]]: 41 later results
-- [[§75 The Regular Representation and Its Decomposition#^prop-75-2|Proposition §75.2: Every Simple Representation Occurs in ℂG]]: 40 later results
-- [[§76 The Peter–Weyl Theorem#^lem-76-1|Lemma §76.1: G × G Acts on G by Multiplication on Both Sides]]: 40 later results
+- [[§75 The Regular Representation and Its Decomposition#^prop-75-1|Proposition §75.1: The Character of the Regular Representation]]: 42 later results
+- [[§78 Characters Separate Conjugacy Classes#^prop-78-5|Proposition §78.5: The Character of V_j by Conjugates]]: 42 later results
+- [[§75 The Regular Representation and Its Decomposition#^prop-75-2|Proposition §75.2: Every Simple Representation Occurs in ℂG]]: 41 later results
+- [[§76 The Peter–Weyl Theorem#^lem-76-1|Lemma §76.1: G × G Acts on G by Multiplication on Both Sides]]: 41 later results

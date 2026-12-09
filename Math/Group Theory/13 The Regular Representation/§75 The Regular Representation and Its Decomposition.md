@@ -311,7 +311,7 @@ Over $\mathbb{C}$ every simple representation $S$ occurs in the regular represen
 >
 > where $S$ runs over the simple representations of $G$ over $k$, one from each isomorphism class. In particular every simple representation occurs in $kG$, and $\dim\operatorname{Hom}_G(S, S)$ divides $\dim S$.
 >
-> *Source: PS 12.2(1)*
+> *Source: PS 12.2(1); board 12/9*
 
 ^prop-75-8
 
@@ -382,7 +382,7 @@ The divisibility is the equation $a_id_i = \dim S_i$ of the proof. Over $\mathbb
 > with $G$ acting trivially on $U_+$, by $j \mapsto (-1)^j$ on $U_-$, and with $1$ acting on $W$ by the rotation by $\pi/2$ in the basis $(e_0 - e_2, e_1 - e_3)$; all three are simple.
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]]; next Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]].
 >
-> *Source: PS 12.2(2)*
+> *Source: PS 12.2(2); board 12/9*
 
 ^ex-75-4
 
@@ -454,3 +454,5 @@ The divisibility is the equation $a_id_i = \dim S_i$ of the proof. Over $\mathbb
 ^pf-ex-75-4
 
 These are the three simple real representations of $\mathbb{Z}/4\mathbb{Z}$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]), each once. That matches Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-8|§75.8]]: the rotation representation $W$ has $\dim\operatorname{Hom}_G(W, W) = 2$ (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]), so its multiplicity is $2/2 = 1$, while the one-dimensional ones have $1/1 = 1$.
+
+**A second proof that there are no other simple real representations (board 12/9).** Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-8|§75.8]] also gives the list of Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]] without the case analysis of its proof. Write $\mathbb{R}G \cong \bigoplus_S S^{\oplus a_S}$ as there, with every simple real representation $S$ occurring, $a_S \geq 1$. The three simple representations $U_+$, $U_-$, $W$ are pairwise non-isomorphic (their characters differ, Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]), so they contribute at least $1 + 1 + 2 = 4 = \dim \mathbb{R}G$ to the dimension. A fourth simple representation $S$, isomorphic to none of them, would add at least $\dim S \geq 1$, which is too much. So every simple real representation of $\mathbb{Z}/4\mathbb{Z}$ is isomorphic to $U_+$, $U_-$ or $W$.

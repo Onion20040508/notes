@@ -533,7 +533,7 @@ Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the resul
 > 2. $\mathbb{R}$ with $j$ acting by $(-1)^j$;
 > 3. $R = \mathbb{R}^2$ with $j$ acting by $J^j$, $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$.
 >
-> *Source: board 11/18*
+> *Source: board 11/18; second proof board 12/9*
 
 ^prop-72-10
 
@@ -565,6 +565,26 @@ Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the resul
 ^pf-72-10
 
 *Uses:* [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]], [[§72 Representations of Cyclic Groups#^lem-72-2|§72.2]], [[§72 Representations of Cyclic Groups#^ex-72-4|Ex. §72.4]], [[§72 Representations of Cyclic Groups#^ex-72-5|Ex. §72.5]], [[§67 Characters of Representations#^lem-67-5|§67.5]]
+
+> [!theorem] Corollary §72.11: Real Matrices with $A^4 = \mathrm{Id}$
+> Let $A$ be a real $n \times n$ matrix with $A^4 = \mathrm{Id}$. Then there is an invertible real matrix $P$ such that $P^{-1}AP$ is block diagonal, and each diagonal block is $[\,1\,]$, $[\,-1\,]$, or $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$, the rotation by $90^\circ$.
+>
+> *Source: board 12/9*
+
+^cor-72-11
+
+> [!proof]+ Proof
+> *Idea:* $A$ is a real representation of $\mathbb{Z}/4\mathbb{Z}$; split it into simple pieces and use the three simple pieces of Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]].
+>
+> By Proposition [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]](2), $\rho(j) = A^j$ is a representation of $\mathbb{Z}/4\mathbb{Z}$ on $V = \mathbb{R}^n$ with $\rho(1) = A$. Since $\mathbb{Z}/4\mathbb{Z}$ is finite, Corollary [[§65 Simple Representations#^cor-65-3|§65.3]] gives $V = V_1 \oplus \cdots \oplus V_r$ with simple subrepresentations $V_i$. By Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]], each $V_i$ is isomorphic to one of the three representations listed there: there is an isomorphism of representations $\beta_i: T_i \to V_i$ with $T_i$ the trivial representation $\mathbb{R}$, or $\mathbb{R}$ with $j$ acting by $(-1)^j$, or $R = \mathbb{R}^2$ with $1$ acting by $J$. Let $t_i = [\,1\,]$, $[\,-1\,]$ or $J$ be the matrix of $\rho_{T_i}(1)$ in the standard basis of $T_i$.
+>
+> Take as basis of $V_i$ the images under $\beta_i$ of the standard basis of $T_i$. Since $\beta_i$ commutes with the action, $A\,\beta_i = \beta_i\,\rho_{T_i}(1)$ on $T_i$, so in this basis the matrix of $A|_{V_i}$ is $t_i$. The bases of $V_1, \ldots, V_r$ together form a basis of $V$ (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]], applied $r - 1$ times). In it, $A$ maps each $V_i$ into itself, so its matrix is block diagonal with blocks $t_1, \ldots, t_r$ (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]], applied $r - 1$ times). Let $P$ be the matrix whose columns are these basis vectors. Then $P$ is invertible and $P^{-1}AP$ is this block diagonal matrix.
+
+^pf-72-11
+
+*Uses:* [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]], [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]], [[§65 Simple Representations#^cor-65-3|§65.3]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]
+
+Over $\mathbb{C}$ one can go further: $J$ has the eigenvalues $i$ and $-i$, and $A$ is diagonalizable (Proposition [[§67 Characters of Representations#^prop-67-9|§67.9]]).
 
 > [!remark] Remark: $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{R}$ and over $\mathbb{C}$
 > $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes. Over $\mathbb{C}$ it has four simple representations, $\mathbb{C}_0, \mathbb{C}_1, \mathbb{C}_2, \mathbb{C}_3$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]]); over $\mathbb{R}$ it has three (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]), so the inequality of WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]) is strict over $\mathbb{R}$. The trivial representation and $(-1)^j$ are $\mathbb{C}_0$ and $\mathbb{C}_2$, whose characters are real. The characters $\chi_1$ and $\chi_3$ are not real, and they are complex conjugates of each other; neither $\mathbb{C}_1$ nor $\mathbb{C}_3$ is defined over $\mathbb{R}$, but their sum is, and it is the simple real representation $R$ (Example [[§72 Representations of Cyclic Groups#^ex-72-2|§72.2]]). The weights in WS 18.3 (Proposition [[§71 The Character Table#^prop-71-7|§71.7]](1)) record this: $\langle \chi_R, \chi_R \rangle = \dim\operatorname{Hom}_G(R, R) = 2 = 1^2 + 1^2$.
