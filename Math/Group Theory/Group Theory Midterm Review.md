@@ -20,12 +20,12 @@ tags: [group-theory, math493, review]
 - [ ] The definitions of action, orbit and stabilizer: Definition [[§25 Actions#^def-25-1|§25.1]] Action (WS 4), Definition [[§27 Orbits#^def-27-1|§27.1]] Orbit (WS 4), Definition [[§26 Stabilizers and Fixed Points#^def-26-1|§26.1]] Stabilizer (WS 4).
 - [ ] The orbit–stabilizer theorem: Theorem [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]] Orbit–Stabilizer (WS 5.3).
 - [ ] The definition of normal subgroups and quotient groups: Definition [[§38 Normal Subgroups#^def-38-1|§38.1]] Normal Subgroup (lecture; WS 6), Theorem [[§38 Normal Subgroups#^thm-38-4|§38.4]] Five Characterizations of Normality (WS 6.1), Definition [[§40 Quotient Groups#^def-40-1|§40.1]] Quotient Group (lecture), Theorem [[§40 Quotient Groups#^thm-40-1|§40.1]] $G/N$ Is a Group (lecture).
-- [ ] The first, second and third isomorphism theorems: Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]] First Isomorphism Theorem (lecture), Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]] Second Isomorphism Theorem (lecture 10/2, 10/5; WS 8.2), Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|§42.6]] Third Isomorphism Theorem (named in lecture 10/2; not covered) (with the correspondence theorem Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-3|§42.3]] The Correspondence Theorem (the ``third/fourth isomorphism theorem'' of WS 8)).
+- [ ] The first, second and third isomorphism theorems: Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]] First Isomorphism Theorem (lecture), Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]] Second Isomorphism Theorem (lecture 10/2, 10/5; WS 8.2), Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|§42.6]] Third Isomorphism Theorem (named in lecture 10/2; not covered) (with the correspondence theorem Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-3|§42.3]] The Correspondence Theorem (the ``third/fourth isomorphism theorem'' of WS 8)).
 - [ ] The definition of simple groups: Definition [[§43 Simple Groups#^def-43-1|§43.1]] Simple Group (lecture 9/21, 9/28; WS 7).
 - [ ] The alternating group is simple (for $n \geq 5$): Theorem [[§43 Simple Groups#^thm-43-9|§43.9]] $A_n$ Is Simple for $n \geq 5$ (WS 7.5; lecture 9/28, 9/30), Proposition [[§43 Simple Groups#^prop-43-6|§43.6]] $A_5$ Is Simple (WS 7.4; class 9/30).
 - [ ] The definition and basic properties of solvable groups: Definition [[§48 Solvable Groups#^def-48-1|§48.1]] Solvable Group (WS 9), Proposition [[§48 Solvable Groups#^prop-48-3|§48.3]] Subgroups of Solvable Groups Are Solvable (WS 9.2; lecture 10/7, 10/9), Proposition [[§48 Solvable Groups#^prop-48-4|§48.4]] Quotients of Solvable Groups Are Solvable (WS 9.3; lecture 10/9), Theorem [[§49 The Derived Series#^thm-49-1|§49.1]] Solvability via the Derived Series (WS 9.6; lecture 10/9, 10/12).
 - [ ] The derived subgroup: Definition [[§47 Commutators#^def-47-2|§47.2]] Commutator Subgroup, Proposition [[§47 Commutators#^prop-47-4|§47.4]] Properties of the Commutator Subgroup ((1) is PS 4.4(1), WS 9.4), Proposition [[§47 Commutators#^prop-47-13|§47.13]] Abelian Quotients and Commutators (lecture 10/9).
-- [ ] The Sylow theorems: Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]] The First Sylow Theorem (WS 10.4; class 10/14), Theorem [[§55 The Sylow Theorems#^thm-55-6|§55.6]] The Second Sylow Theorem (WS 10.6; lecture 10/16), Theorem [[§55 The Sylow Theorems#^thm-55-9|§55.9]] The Third Sylow Theorem (stated on WS 10; lecture 10/16).
+- [ ] The Sylow theorems: Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]] The First Sylow Theorem (WS 10.4; class 10/14), Theorem [[§55 The Sylow Theorems#^thm-55-7|§55.7]] The Second Sylow Theorem (WS 10.6; lecture 10/16), Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]] The Third Sylow Theorem (stated on WS 10; lecture 10/16).
 
 **Your one page of notes.** A printable sheet (both sides of one sheet, 5.4 pt) is in the OneDrive `493 Honor Algebra/Midterm` folder (and `~/Downloads/math493_midterm_notes_page.pdf`), in priority order: all main definitions; every worksheet theorem (with the lecture's main results) as statement plus numbered proof steps; every problem-set theorem the same way; then the toolkit results proved in the notes, examples, and small groups.
 
@@ -44,13 +44,13 @@ tags: [group-theory, math493, review]
 Tick a problem when you can do it closed-book. "Proof not yet in the notes" marks a worksheet problem whose proof the notes do not contain yet.
 
 **Worksheet 1**
-- [ ] WS 1.1: Proposition [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]] Cancellation, and What the Mixed Hypothesis Really Gives · [[Group Theory Notes Drill#^nd-prop-2-1|drill]]; Example [[§2 First Consequences of the Axioms#^ex-2-1|§2.1]] The Mixed Hypothesis Does Not Cancel; Example [[§13 The Symmetric Group S₃#^ex-13-1|§13.1]] The Mixed Hypothesis of WS 1.1, Revisited
+- [ ] WS 1.1: Proposition [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]] Cancellation, and What the Mixed Hypothesis Really Gives · [[Group Theory Notes Drill#^nd-prop-2-1|drill]]; Example [[§2 First Consequences of the Axioms#^ex-2-1|§2.1]] The Mixed Hypothesis Does Not Cancel; Example [[§13 Subgroups of S₃#^ex-13-1|§13.1]] The Mixed Hypothesis of WS 1.1, Revisited
 - [ ] WS 1.2: Proposition [[§2 First Consequences of the Axioms#^prop-2-2|§2.2]] Uniqueness of the Identity · [[Group Theory Notes Drill#^nd-prop-2-2|drill]]
 - [ ] WS 1.3: Proposition [[§2 First Consequences of the Axioms#^prop-2-3|§2.3]] Uniqueness of Inverses · [[Group Theory Notes Drill#^nd-prop-2-3|drill]]
 - [ ] WS 1.4: Proposition [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]] Inverse of a Product · [[Group Theory Notes Drill#^nd-prop-2-4|drill]]
 - [ ] WS 1.5: Proposition [[§4 Subgroups#^prop-4-5|§4.5]] $\langle g \rangle$ Is a Subgroup · [[Group Theory Notes Drill#^nd-prop-4-5|drill]]
 - [ ] WS 1.6: Example [[§4 Subgroups#^ex-4-3|§4.3]] Crafting the Definition of $\langle g_1, \ldots, g_k \rangle$ · [[Group Theory Notes Drill#^nd-ex-4-1|drill]]
-- [ ] WS 1.7: Proposition [[§5 A Zoo of Subgroups#^prop-5-1|§5.1]] Subgroups of $\mathbb{Z}$ · [[Group Theory Notes Drill#^nd-prop-5-1|drill]]; Example [[§5 A Zoo of Subgroups#^ex-5-2|§5.2]] Subgroups of $\mathbb{Z}^2$: a Partial List · [[Group Theory Notes Drill#^nd-ex-5-1|drill]]; Example [[§5 A Zoo of Subgroups#^ex-5-3|§5.3]] Subgroups of $\mathbb{R}$: a List; Example [[§5 A Zoo of Subgroups#^ex-5-5|§5.5]] Subgroups of $GL_2(\mathbb{R})$ and $GL_3(\mathbb{R})$ · [[Group Theory Notes Drill#^nd-ex-5-4|drill]]; Proposition [[§13 The Symmetric Group S₃#^prop-13-1|§13.1]] Subgroups of $S_3$ · [[Group Theory Notes Drill#^nd-prop-13-1|drill]]
+- [ ] WS 1.7: Proposition [[§5 A Zoo of Subgroups#^prop-5-1|§5.1]] Subgroups of $\mathbb{Z}$ · [[Group Theory Notes Drill#^nd-prop-5-1|drill]]; Example [[§5 A Zoo of Subgroups#^ex-5-2|§5.2]] Subgroups of $\mathbb{Z}^2$: a Partial List · [[Group Theory Notes Drill#^nd-ex-5-1|drill]]; Example [[§5 A Zoo of Subgroups#^ex-5-3|§5.3]] Subgroups of $\mathbb{R}$: a List; Example [[§5 A Zoo of Subgroups#^ex-5-5|§5.5]] Subgroups of $GL_2(\mathbb{R})$ and $GL_3(\mathbb{R})$ · [[Group Theory Notes Drill#^nd-ex-5-4|drill]]; Proposition [[§13 Subgroups of S₃#^prop-13-1|§13.1]] Subgroups of $S_3$ · [[Group Theory Notes Drill#^nd-prop-13-1|drill]]
 
 **Worksheet 2**
 - [ ] WS 2.1: Example [[§14 Multiplication Tables#^ex-14-2|§14.2]] Table of $\mathbb{Z}/6\mathbb{Z}$ · [[Group Theory Notes Drill#^nd-ex-14-2|drill]]
@@ -65,12 +65,12 @@ Tick a problem when you can do it closed-book. "Proof not yet in the notes" mark
 - [ ] WS 2.10: Proposition [[§15 Homomorphisms#^prop-15-2|§15.2]] Image and Kernel Are Subgroups · [[Group Theory Notes Drill#^nd-prop-15-2|drill]]
 
 **Worksheet 3**
-- [ ] WS 3.1: Proposition [[§17 Cyclic Groups#^prop-17-3|§17.3]] The Homomorphism $k \mapsto g^k$ and $\langle g \rangle \cong \mathbb{Z}/N\mathbb{Z}$ · [[Group Theory Notes Drill#^nd-prop-17-3|drill]]
+- [ ] WS 3.1: Proposition [[§17 Cyclic Groups#^prop-17-4|§17.4]] The Homomorphism $k \mapsto g^k$ and $\langle g \rangle \cong \mathbb{Z}/N\mathbb{Z}$ · [[Group Theory Notes Drill#^nd-prop-17-3|drill]]
 - [ ] WS 3.2: Proposition [[§33 Conjugacy Classes#^prop-33-2|§33.2]] Conjugacy Class of $(1\,2)$ in $S_n$ · [[Group Theory Notes Drill#^nd-prop-33-2|drill]]
 - [ ] WS 3.3: Proposition [[§33 Conjugacy Classes#^prop-33-4|§33.4]] Conjugacy Class of a Diagonal Matrix · [[Group Theory Notes Drill#^nd-prop-33-4|drill]]
-- [ ] WS 3.4: Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-5|§18.5]] Characterizations of Abelian Groups, Worksheet Form · [[Group Theory Notes Drill#^nd-prop-18-5|drill]]
-- [ ] WS 3.5: Proposition [[§35 The Center#^prop-35-1|§35.1]] Central iff Singleton Conjugacy Class · [[Group Theory Notes Drill#^nd-prop-35-1|drill]]
-- [ ] WS 3.6: Proposition [[§35 The Center#^prop-35-2|§35.2]] The Center Is a Subgroup · [[Group Theory Notes Drill#^nd-prop-35-2|drill]]
+- [ ] WS 3.4: Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|§18.4]] Characterizations of Abelian Groups, Worksheet Form · [[Group Theory Notes Drill#^nd-prop-18-5|drill]]
+- [ ] WS 3.5: Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]] Central iff Singleton Conjugacy Class · [[Group Theory Notes Drill#^nd-prop-35-1|drill]]
+- [ ] WS 3.6: Proposition [[§35 The Center#^prop-35-1|§35.1]] The Center Is a Subgroup · [[Group Theory Notes Drill#^nd-prop-35-2|drill]]
 
 **Worksheet 4**
 - [ ] WS 4.1: Proposition [[§25 Actions#^prop-25-1|§25.1]] A Left Action Gives a Right Action · [[Group Theory Notes Drill#^nd-prop-25-1|drill]]
@@ -105,9 +105,9 @@ Tick a problem when you can do it closed-book. "Proof not yet in the notes" mark
 - [ ] WS 7.5: Theorem [[§43 Simple Groups#^thm-43-9|§43.9]] $A_n$ Is Simple for $n \geq 5$ · [[Group Theory Notes Drill#^nd-thm-43-9|drill]]
 
 **Worksheet 8**
-- [ ] WS 8.1: Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]] $HN$ Is a Subgroup When $N$ Is Normal
-- [ ] WS 8.2: Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]] Second Isomorphism Theorem · [[Group Theory Notes Drill#^nd-thm-41-5|drill]]
-- [ ] WS 8.3: Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-6|§41.6]] The Order of $SN$ · [[Group Theory Notes Drill#^nd-cor-41-6|drill]]
+- [ ] WS 8.1: Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]] $HN$ Is a Subgroup When $N$ Is Normal
+- [ ] WS 8.2: Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]] Second Isomorphism Theorem · [[Group Theory Notes Drill#^nd-thm-41-5|drill]]
+- [ ] WS 8.3: Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-7|§41.7]] The Order of $SN$ · [[Group Theory Notes Drill#^nd-cor-41-6|drill]]
 - [ ] WS 8.4: Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-1|§42.1]] Images of Subgroups Containing $N$ · [[Group Theory Notes Drill#^nd-prop-42-1|drill]]
 - [ ] WS 8.5: Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-2|§42.2]] Preimages of Subgroups of $G/N$ · [[Group Theory Notes Drill#^nd-prop-42-2|drill]]
 - [ ] WS 8.6: Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|§42.4]] Quotients Along the Correspondence · [[Group Theory Notes Drill#^nd-prop-42-4|drill]]
@@ -121,12 +121,12 @@ Tick a problem when you can do it closed-book. "Proof not yet in the notes" mark
 - [ ] WS 9.6: Theorem [[§49 The Derived Series#^thm-49-1|§49.1]] Solvability via the Derived Series · [[Group Theory Notes Drill#^nd-thm-49-1|drill]]
 
 **Worksheet 10**
-- [ ] WS 10.1: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-1|§54.1]] Fixed Points of a $p$-Group Action · [[Group Theory Notes Drill#^nd-prop-51-1|drill]]
-- [ ] WS 10.2: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]] The Unitriangular Matrices Are a Sylow $p$-Subgroup of $GL_n(\mathbb{F}_p)$ · [[Group Theory Notes Drill#^nd-prop-51-5|drill]]
+- [ ] WS 10.1: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-2|§54.2]] Fixed Points of a $p$-Group Action · [[Group Theory Notes Drill#^nd-prop-51-1|drill]]
+- [ ] WS 10.2: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-6|§54.6]] The Unitriangular Matrices Are a Sylow $p$-Subgroup of $GL_n(\mathbb{F}_p)$ · [[Group Theory Notes Drill#^nd-prop-51-5|drill]]
 - [ ] WS 10.3: Proposition [[§55 The Sylow Theorems#^prop-55-3|§55.3]] Sylow Subgroups of a Subgroup · [[Group Theory Notes Drill#^nd-prop-52-3|drill]]
 - [ ] WS 10.4: Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]] The First Sylow Theorem · [[Group Theory Notes Drill#^nd-thm-52-4|drill]]
-- [ ] WS 10.5: Proposition [[§55 The Sylow Theorems#^prop-55-5|§55.5]] $p$-Subgroups and Conjugates of a Sylow Subgroup · [[Group Theory Notes Drill#^nd-prop-52-5|drill]]
-- [ ] WS 10.6: Theorem [[§55 The Sylow Theorems#^thm-55-6|§55.6]] The Second Sylow Theorem · [[Group Theory Notes Drill#^nd-thm-52-6|drill]]
+- [ ] WS 10.5: Proposition [[§55 The Sylow Theorems#^prop-55-6|§55.6]] $p$-Subgroups and Conjugates of a Sylow Subgroup · [[Group Theory Notes Drill#^nd-prop-52-5|drill]]
+- [ ] WS 10.6: Theorem [[§55 The Sylow Theorems#^thm-55-7|§55.7]] The Second Sylow Theorem · [[Group Theory Notes Drill#^nd-thm-52-6|drill]]
 
 ## T1. Groups and subgroups (§1–§5)
 **Language**
@@ -140,11 +140,11 @@ Tick a problem when you can do it closed-book. "Proof not yet in the notes" mark
 
 ## T2. Arithmetic modulo n (§6–§9)
 **Language**
-- [ ] Definition [[§6 Divisibility and Congruence#^def-6-3|§6.3]] Congruence Modulo $n$, Definition [[§7 The Group ℤ∕nℤ#^def-7-1|§7.1]] The Cyclic Group $\mathbb{Z}/n\mathbb{Z} = C_n$, Definition [[§7 The Group ℤ∕nℤ#^def-7-2|§7.2]] Well-Defined, Definition [[§8 Invertibility and Unit Groups#^def-8-2|§8.2]] Invertibility Modulo $n$, Definition [[§8 Invertibility and Unit Groups#^def-8-4|§8.4]] The Unit Group $(\mathbb{Z}/n\mathbb{Z})^\times = U_n$
+- [ ] Definition [[§6 Divisibility and Congruence#^def-6-3|§6.3]] Congruence Modulo $n$, Definition [[§7 The Group ℤ∕nℤ#^def-7-2|§7.2]] The Cyclic Group $\mathbb{Z}/n\mathbb{Z} = C_n$, Definition [[§7 The Group ℤ∕nℤ#^def-7-1|§7.1]] Well-Defined, Definition [[§8 Invertibility and Unit Groups#^def-8-2|§8.2]] Invertibility Modulo $n$, Definition [[§8 Invertibility and Unit Groups#^def-8-4|§8.4]] The Unit Group $(\mathbb{Z}/n\mathbb{Z})^\times = U_n$
 **Proofs**
-- [ ] ★ Proposition [[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]] Addition of Residue Classes Is Well-Defined; $\mathbb{Z}/n\mathbb{Z}$ Is a Group (well-definedness: G2), Proposition [[§8 Invertibility and Unit Groups#^prop-8-1|§8.1]] Invertibility Criterion, Proposition [[§8 Invertibility and Unit Groups#^prop-8-4|§8.4]] $\mathbb{Z}/n\mathbb{Z}$ Is a Field if and only if $n$ Is Prime
-- [ ] ★ Theorem [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-3|§9.3]] Chinese Remainder Theorem Chinese Remainder Theorem: used in groups of order $pq$.
-**Examples** Example [[§8 Invertibility and Unit Groups#^ex-8-5|§8.5]] The Unit Groups for Small $n$, Example [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^ex-9-1|§9.1]] A CRT Computation.
+- [ ] ★ Proposition [[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]] Addition of Residue Classes Is Well-Defined; $\mathbb{Z}/n\mathbb{Z}$ Is a Group (well-definedness: G2), Proposition [[§8 Invertibility and Unit Groups#^prop-8-1|§8.1]] Invertibility Criterion, Proposition [[§8 Invertibility and Unit Groups#^prop-8-5|§8.5]] $\mathbb{Z}/n\mathbb{Z}$ Is a Field if and only if $n$ Is Prime
+- [ ] ★ Theorem [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-2|§9.2]] Chinese Remainder Theorem Chinese Remainder Theorem: used in groups of order $pq$.
+**Examples** Example [[§8 Invertibility and Unit Groups#^ex-8-6|§8.6]] The Unit Groups for Small $n$, Example [[§9 Unique Factorization and the Chinese Remainder Theorem#^ex-9-1|§9.1]] A CRT Computation.
 
 ## T3. Permutations (§10–§13)
 **Language**
@@ -160,7 +160,7 @@ Tick a problem when you can do it closed-book. "Proof not yet in the notes" mark
 **Proofs**
 - [ ] ★★ Proposition [[§15 Homomorphisms#^prop-15-2|§15.2]] Image and Kernel Are Subgroups (WS 2.10), Proposition [[§15 Homomorphisms#^prop-15-3|§15.3]] Surjectivity and Injectivity via Image and Kernel: injective iff trivial kernel.
 - [ ] ★★ Proposition [[§16 Isomorphisms#^prop-16-5|§16.5]] Isomorphism Invariants: isomorphism invariants (orders of elements, abelian, cyclic) — the tool for "not isomorphic".
-- [ ] ★★ Theorem [[§17 Cyclic Groups#^thm-17-1|§17.1]] Classification of Cyclic Groups, Theorem [[§17 Cyclic Groups#^thm-17-4|§17.4]] Subgroups of Cyclic Groups Are Cyclic, Proposition [[§17 Cyclic Groups#^prop-17-5|§17.5]] The Order of a Power: cyclic groups, their subgroups, the order of a power.
+- [ ] ★★ Theorem [[§17 Cyclic Groups#^thm-17-2|§17.2]] Classification of Cyclic Groups, Theorem [[§17 Cyclic Groups#^thm-17-5|§17.5]] Subgroups of Cyclic Groups Are Cyclic, Proposition [[§17 Cyclic Groups#^prop-17-6|§17.6]] The Order of a Power: cyclic groups, their subgroups, the order of a power.
 - [ ] ★ Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]] Conjugation Is an Automorphism (PS 1.2) (conjugation is an automorphism), Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-3|§18.3]] The Product and Its Universal Property (PS 1.4(1)–(2)) (the universal property of a product).
 **Examples** Example [[§14 Multiplication Tables#^ex-14-4|§14.4]] Table of $U_8$ (WS 2.3) ($U_8$ is not cyclic), Proposition [[§16 Isomorphisms#^prop-16-7|§16.7]] $\mathbb{Z}/4\mathbb{Z} \cong U_5$ (WS 2.5) ($\mathbb{Z}/4 \cong U_5$), Example [[§17 Cyclic Groups#^ex-17-4|§17.4]] The Subgroups of $\mathbb{Z}/12\mathbb{Z}$.
 
@@ -184,11 +184,11 @@ Tick a problem when you can do it closed-book. "Proof not yet in the notes" mark
 
 ## T7. Conjugacy, the center, the class equation, p-groups (§33–§36)
 **Language**
-- [ ] Definition [[§33 Conjugacy Classes#^def-33-1|§33.1]] Conjugacy Class (WS 3), Definition [[§34 Conjugation as an Action and the Class Equation#^def-34-1|§34.1]] Centralizer (centralizer), Definition [[§35 The Center#^def-35-2|§35.2]] The Center $Z(G)$ (WS 3) (center), Definition [[§35 The Center#^def-35-3|§35.3]] $p$-Group ($p$-group)
+- [ ] Definition [[§33 Conjugacy Classes#^def-33-1|§33.1]] Conjugacy Class (WS 3), Definition [[§34 Conjugation as an Action and the Class Equation#^def-34-1|§34.1]] Centralizer (centralizer), Definition [[§33 Conjugacy Classes#^def-33-5|§33.5]] The Center $Z(G)$ (WS 3) (center), Definition [[§35 The Center#^def-35-1|§35.1]] $p$-Group ($p$-group)
 **Proofs**
 - [ ] ★★ Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]] Conjugacy Classes in $S_n$ Are Cycle Types: conjugacy classes of $S_n$ are cycle types.
-- [ ] ★★ Theorem [[§34 Conjugation as an Action and the Class Equation#^thm-34-4|§34.4]] The Class Equation the class equation; Theorem [[§35 The Center#^thm-35-3|§35.3]] Groups of Prime-Power Order Have Nontrivial Center (PS 3.5) $p$-groups have nontrivial center (G12).
-- [ ] ★ Corollary [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]] Class Sizes Divide the Group Order (PS 3.4(1)), Proposition [[§35 The Center#^prop-35-1|§35.1]] Central iff Singleton Conjugacy Class (WS 3.5).
+- [ ] ★★ Theorem [[§34 Conjugation as an Action and the Class Equation#^thm-34-4|§34.4]] The Class Equation the class equation; Theorem [[§35 The Center#^thm-35-2|§35.2]] Groups of Prime-Power Order Have Nontrivial Center (PS 3.5) $p$-groups have nontrivial center (G12).
+- [ ] ★ Corollary [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]] Class Sizes Divide the Group Order (PS 3.4(1)), Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]] Central iff Singleton Conjugacy Class (WS 3.5).
 **Examples** Example [[§33 Conjugacy Classes#^ex-33-2|§33.2]] Conjugacy Classes of $S_3$ and $S_4$, Example [[§34 Conjugation as an Action and the Class Equation#^ex-34-1|§34.1]] Class Equations of $S_3$ and $S_4$ (class equations of $S_3$, $S_4$).
 
 ## T8. Normal subgroups, quotients, isomorphism theorems, simple groups (§37–§45)
@@ -196,7 +196,7 @@ Tick a problem when you can do it closed-book. "Proof not yet in the notes" mark
 - [ ] Definition [[§38 Normal Subgroups#^def-38-1|§38.1]] Normal Subgroup (lecture; WS 6) and its five forms Theorem [[§38 Normal Subgroups#^thm-38-4|§38.4]] Five Characterizations of Normality (WS 6.1); Definition [[§40 Quotient Groups#^def-40-1|§40.1]] Quotient Group (lecture); Definition [[§41 The First and Second Isomorphism Theorems#^def-41-1|§41.1]] The Product Set $HN$ ($HN$); Definition [[§43 Simple Groups#^def-43-1|§43.1]] Simple Group (lecture 9/21, 9/28; WS 7) (simple)
 **Proofs**
 - [ ] ★★ Proposition [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]] Subgroups of Index $2$ Are Normal (lecture) (index 2 ⇒ normal), Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]] Kernels Are Normal (lecture; WS 6.4) (kernels are normal), Proposition [[§40 Quotient Groups#^prop-40-2|§40.2]] Every Normal Subgroup Is a Kernel (lecture) (every normal subgroup is a kernel).
-- [ ] ★★ Theorem [[§40 Quotient Groups#^thm-40-1|§40.1]] $G/N$ Is a Group (lecture) ($G/N$ is a group: G2), Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]] First Isomorphism Theorem (lecture) First Isomorphism Theorem (G5), Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]] Second Isomorphism Theorem (lecture 10/2, 10/5; WS 8.2) Second, Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-3|§42.3]] The Correspondence Theorem (the ``third/fourth isomorphism theorem'' of WS 8) Correspondence.
+- [ ] ★★ Theorem [[§40 Quotient Groups#^thm-40-1|§40.1]] $G/N$ Is a Group (lecture) ($G/N$ is a group: G2), Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]] First Isomorphism Theorem (lecture) First Isomorphism Theorem (G5), Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]] Second Isomorphism Theorem (lecture 10/2, 10/5; WS 8.2) Second, Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-3|§42.3]] The Correspondence Theorem (the ``third/fourth isomorphism theorem'' of WS 8) Correspondence.
 - [ ] ★★ Proposition [[§43 Simple Groups#^prop-43-6|§43.6]] $A_5$ Is Simple (WS 7.4; class 9/30) $A_5$ is simple and Theorem [[§43 Simple Groups#^thm-43-9|§43.9]] $A_n$ Is Simple for $n \geq 5$ (WS 7.5; lecture 9/28, 9/30) $A_n$ simple for $n \ge 5$ (G13): normal subgroups are unions of classes Proposition [[§39 Sources of Normal Subgroups#^prop-39-7|§39.7]] Normal Subgroups Are Unions of Conjugacy Classes.
 - [ ] ★ Proposition [[§43 Simple Groups#^prop-43-3|§43.3]] Homomorphisms out of a Simple Group (WS 7.1; lecture 9/28), Proposition [[§43 Simple Groups#^prop-43-4|§43.4]] Homomorphisms into a Simple Group (WS 7.2; lecture 9/28) (maps out of / into simple groups), Theorem [[§39 Sources of Normal Subgroups#^thm-39-5|§39.5]] A Normal Subgroup Inside a Subgroup of Finite Index (PS 3.2; PS 4.3) (PS 3.2: the normal core).
 **Examples** Example [[§38 Normal Subgroups#^ex-38-1|§38.1]] A Non-Normal Subgroup of $S_3$ (lecture; WS 6.2(1)), Example [[§39 Sources of Normal Subgroups#^ex-39-3|§39.3]] Normal Subgroups of $S_3$ and $S_4$ (normal subgroups of $S_3$, $S_4$), Example [[§39 Sources of Normal Subgroups#^ex-39-4|§39.4]] Normality Is Not Transitive (PS 6.1) (normality is not transitive), Example [[§40 Quotient Groups#^ex-40-3|§40.3]] $S_3/A_3$ (lecture 10/2), Example [[§41 The First and Second Isomorphism Theorems#^ex-41-2|§41.2]] The First Isomorphism Theorem in Action, Example [[§45 S₃, S₄, A₄ and A₅#^ex-45-2|§45.2]] The Correspondence for $S_4$ and $K$.
@@ -214,10 +214,10 @@ Tick a problem when you can do it closed-book. "Proof not yet in the notes" mark
 **Language**
 - [ ] Definition [[§54 p-Groups and Sylow Subgroups#^def-54-1|§54.1]] $p$-Subgroup (WS 10), Definition [[§54 p-Groups and Sylow Subgroups#^def-54-2|§54.2]] Sylow $p$-Subgroup (WS 10)
 **Proofs**
-- [ ] ★★ Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-1|§54.1]] Fixed Points of a $p$-Group Action (WS 10.1) (fixed points of a $p$-group action, mod $p$ counting), Proposition [[§55 The Sylow Theorems#^prop-55-3|§55.3]] Sylow Subgroups of a Subgroup (WS 10.3; class 10/14) (WS 10.3), Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]] The First Sylow Theorem (WS 10.4; class 10/14) Sylow I.
-- [ ] ★★ Theorem [[§55 The Sylow Theorems#^thm-55-6|§55.6]] The Second Sylow Theorem (WS 10.6; lecture 10/16) Sylow II, Theorem [[§55 The Sylow Theorems#^thm-55-9|§55.9]] The Third Sylow Theorem (stated on WS 10; lecture 10/16) Sylow III, Corollary [[§55 The Sylow Theorems#^cor-55-7|§55.7]] A Normal Sylow Subgroup Is the Only One (lecture 10/16), Corollary [[§55 The Sylow Theorems#^cor-55-10|§55.10]] The Number of Sylow Subgroups Divides $|G|$ (lecture 10/16).
-- [ ] ★★ Theorem [[§54 p-Groups and Sylow Subgroups#^thm-54-7|§54.7]] Groups of Order $p^2$ (PS 6.3) groups of order $p^2$ (PS 6.3), Proposition [[§55 The Sylow Theorems#^prop-55-11|§55.11]] Groups of Order $pq$ (lecture 10/16: ``same for $|G| = pq$'') groups of order $pq$.
-- [ ] ★ Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-4|§54.4]] The Order of $GL_n(\mathbb{F}_p)$ (stated on WS 10; PS 6) $|GL_n(\mathbb{F}_p)|$ (PS 6.4), Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]] The Unitriangular Matrices Are a Sylow $p$-Subgroup of $GL_n(\mathbb{F}_p)$ (WS 10.2) (unitriangular matrices).
+- [ ] ★★ Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-2|§54.2]] Fixed Points of a $p$-Group Action (WS 10.1) (fixed points of a $p$-group action, mod $p$ counting), Proposition [[§55 The Sylow Theorems#^prop-55-3|§55.3]] Sylow Subgroups of a Subgroup (WS 10.3; class 10/14) (WS 10.3), Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]] The First Sylow Theorem (WS 10.4; class 10/14) Sylow I.
+- [ ] ★★ Theorem [[§55 The Sylow Theorems#^thm-55-7|§55.7]] The Second Sylow Theorem (WS 10.6; lecture 10/16) Sylow II, Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]] The Third Sylow Theorem (stated on WS 10; lecture 10/16) Sylow III, Corollary [[§55 The Sylow Theorems#^cor-55-8|§55.8]] A Normal Sylow Subgroup Is the Only One (lecture 10/16), Corollary [[§55 The Sylow Theorems#^cor-55-12|§55.12]] The Number of Sylow Subgroups Divides $|G|$ (lecture 10/16).
+- [ ] ★★ Theorem [[§54 p-Groups and Sylow Subgroups#^thm-54-8|§54.8]] Groups of Order $p^2$ (PS 6.3) groups of order $p^2$ (PS 6.3), Proposition [[§55 The Sylow Theorems#^prop-55-13|§55.13]] Groups of Order $pq$ (lecture 10/16: ``same for $|G| = pq$'') groups of order $pq$.
+- [ ] ★ Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]] The Order of $GL_n(\mathbb{F}_p)$ (stated on WS 10; PS 6) $|GL_n(\mathbb{F}_p)|$ (PS 6.4), Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-6|§54.6]] The Unitriangular Matrices Are a Sylow $p$-Subgroup of $GL_n(\mathbb{F}_p)$ (WS 10.2) (unitriangular matrices).
 **Examples** Example [[§54 p-Groups and Sylow Subgroups#^ex-54-1|§54.1]] Sylow Subgroups of $S_3$ and $S_4$ (lecture 10/12; the counts are not from class), Example [[§55 The Sylow Theorems#^ex-55-2|§55.2]] The Sylow $5$-Subgroups of $S_5$ (lecture 10/16) ($n_5 = 6$ in $S_5$), Example [[§55 The Sylow Theorems#^ex-55-3|§55.3]] Groups of Order $15$ (lecture 10/16) (order 15).
 
 ## The example library

@@ -128,7 +128,7 @@ $$
 
 > [!remark]- Connections
 > - Developed further in: [[§22a Constructing ℚ and ℤ#^def-22a-2|Def. §22a.2]] constructs $\Q$ as the set of classes of pairs $(a, b)$, $b \ne 0$, under $(a, b) \sim (c, d) \iff ad = bc$, the relation of Proposition [[§13 Number Systems#^prop-13-1|§13.1]]; the operations are well defined by [[§22a Constructing ℚ and ℤ#^prop-22a-3|§22a.3]] and $\Q$ is a field by [[§22a Constructing ℚ and ℤ#^thm-22a-4|§22a.4]].
-> - "Well defined" as a general notion: [[§7 The Group ℤ∕nℤ#^def-7-2|493 Def. §7.2]]; $\Q$ is a field, [[§2 The Set ℚ of Rational Numbers#^def-2-4|451 Def. §2.4]].
+> - "Well defined" as a general notion: [[§7 The Group ℤ∕nℤ#^def-7-1|493 Def. §7.1]]; $\Q$ is a field, [[§2 The Set ℚ of Rational Numbers#^def-2-4|451 Def. §2.4]].
 
 ## 13.2 The Irrationality of √2
 

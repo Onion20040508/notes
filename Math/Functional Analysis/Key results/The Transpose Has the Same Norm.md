@@ -2,13 +2,13 @@
 subject: math
 type: theorem
 source: "[[Functional Analysis]]"
-aliases: ["MATH 556 46.4", "norm of the transpose", "Lax §15.1, Thm 5"]
+aliases: ["MATH 556 46.5", "norm of the transpose", "Lax §15.1, Thm 5"]
 tags: [functional-analysis, hub]
 ---
-![[§46 The Transpose#^prop-46-4]]
+![[§46 The Transpose#^prop-46-5]]
 
 ## Treated in
-- [[§46 The Transpose#^prop-46-4|Proposition §46.4: Properties of the Transpose]], in [[§46 The Transpose]]
+- [[§46 The Transpose#^prop-46-5|Proposition §46.5: Properties of the Transpose]], in [[§46 The Transpose]]
 
 ## Its proof uses
 - [[§30 Boundedness and Continuity#^prop-30-1|Proposition §30.1: The Operator Norm]]
@@ -16,7 +16,7 @@ tags: [functional-analysis, hub]
 
 ## Used in (Functional Analysis)
 - [[§52 Schauder's Theorem#^thm-52-5|Theorem §52.5: Schauder's Theorem]]
-- [[§54 The Spectrum of the Transpose#^lem-54-1|Lemma §54.1: If M is Invertible, so is M']]
+- [[§54 The Spectrum of the Transpose#^lem-54-1|Lemma §54.1: If M Has a Bounded Inverse, so Has M']]
 
 ## Connections
 - **How.** $\|M'\| \le \|M\|$ is one line: $|(M'\ell)(x)| = |\ell(Mx)| \le \|\ell\|\,\|M\|\,\|x\|$. The reverse writes $\|Mx\|$ as a maximum over functionals of norm $1$ ([[The Norm as a Maximum over the Dual]], a consequence of Hahn–Banach) and exchanges the two suprema. Technique: [[Functional Analysis Problem-Solving Techniques#^rem-t33|T33]].

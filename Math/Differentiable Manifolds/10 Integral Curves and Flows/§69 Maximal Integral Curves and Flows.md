@@ -41,14 +41,14 @@ The union is nonempty, since an integral curve starting at $p$ exists (Theorem [
 
 *Uses:* [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]]
 
-> [!definition] Definition §69.2: Flow Domain and Flow
-> Let $\mathbf{X} \in \mathfrak{X}(M)$, and for each $p \in M$ let $\varphi^p : (\alpha(p), \beta(p)) \to M$ be the maximal integral curve of $\mathbf{X}$ starting at $p$ (Definition [[§69 Maximal Integral Curves and Flows#^def-69-1|§69.1]], Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]]). The **flow domain** of $\mathbf{X}$ and the **flow** of $\mathbf{X}$ are
+> [!definition] Definition §69.2: Flow Domain
+> Let $\mathbf{X} \in \mathfrak{X}(M)$, and for each $p \in M$ let $\varphi^p : (\alpha(p), \beta(p)) \to M$ be the maximal integral curve of $\mathbf{X}$ starting at $p$ (Definition [[§69 Maximal Integral Curves and Flows#^def-69-1|§69.1]], Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]]). The **flow domain** of $\mathbf{X}$ is
 >
 > $$
-> \mathcal{D} = \bigcup_{p \in M} \big(\alpha(p), \beta(p)\big) \times \{p\} \ \subseteq\ \mathbb{R} \times M, \qquad \varphi : \mathcal{D} \longrightarrow M, \quad (t, p) \longmapsto \varphi^p(t).
+> \mathcal{D} = \bigcup_{p \in M} \big(\alpha(p), \beta(p)\big) \times \{p\} \ \subseteq\ \mathbb{R} \times M .
 > $$
 >
-> So $\mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in (\alpha(p), \beta(p)) \}$, and, in words, $\varphi(t, p)$ is the integral curve starting at $p$, evaluated at $t$. The notation of Definition [[§68 Local Existence and Uniqueness#^def-68-1|§68.1]] is kept: $\varphi_t(p) = \varphi(t, p) = \varphi^p(t)$.
+> So $\mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in (\alpha(p), \beta(p)) \}$.
 >
 > *Source: Lecture 23 · Lecture 25*
 >
@@ -56,26 +56,41 @@ The union is nonempty, since an integral curve starting at $p$ exists (Theorem [
 
 ^def-69-2
 
-Lecture 23 gave this inside the statement of Theorem [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]](2), and Lecture 25 recalled it; it is stated here as a definition.
+> [!definition] Definition §69.3: Flow
+> Let $\mathbf{X} \in \mathfrak{X}(M)$, with maximal integral curves $\varphi^p : (\alpha(p), \beta(p)) \to M$ and flow domain $\mathcal{D}$ (Definition [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]]). The **flow** of $\mathbf{X}$ is
+>
+> $$
+> \varphi : \mathcal{D} \longrightarrow M, \qquad (t, p) \longmapsto \varphi^p(t).
+> $$
+>
+> In words, $\varphi(t, p)$ is the integral curve starting at $p$, evaluated at $t$. The notation of Definition [[§68 Local Existence and Uniqueness#^def-68-1|§68.1]] is kept: $\varphi_t(p) = \varphi(t, p) = \varphi^p(t)$.
+>
+> *Source: Lecture 23 · Lecture 25*
+>
+> *Lee: Theorem 9.12*
+
+^def-69-3
+
+Lecture 23 gave these inside the statement of Theorem [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]](2), and Lecture 25 recalled them; they are stated here as definitions.
 
 The maximal domains of the examples: $\mathbb{R}$ for the rotation and Euler fields (Examples [[§68 Local Existence and Uniqueness#^ex-68-1|§68.1]] and [[§68 Local Existence and Uniqueness#^ex-68-5|§68.5]]); $(-\infty, 1/(x_0y_0))$ and $(-\infty, -x_0)$ for the two examples that follow.
 
-The next example is problematic: examples like it are what make the theory of flows necessarily elaborate.
+In the next example integral curves escape to infinity in finite time, at a time that depends on the starting point; examples like it are why the flow is defined only on the flow domain $\mathcal{D}$, not on all of $\mathbb{R} \times M$.
 
 > [!example] Example §69.1: Escape in Finite Time
-> On $\mathbb{R}^2$ let $\mathbf{X} = y x^2\, \dfrac{\partial}{\partial x} + 0 \cdot \dfrac{\partial}{\partial y}$. The integral curves solve
+> On the open first quadrant $M = \{x > 0,\ y > 0\}$ let $\mathbf{X} = y x^2\, \dfrac{\partial}{\partial x} + 0 \cdot \dfrac{\partial}{\partial y}$. (The same formula defines a vector field on $\mathbb{R}^2$; there the sign of $x_0y_0$ decides which end of the maximal domain is finite, and nothing new happens.) The integral curves solve
 >
 > $$
 > \dot x = y(t)\, x(t)^2, \qquad \dot y = 0 .
 > $$
 >
-> So $y(t) = y(0) = y_0$ for all $t$, and $dx/dt = y_0 x^2$ separates, for $x_0 \neq 0$, as $dx/x^2 = y_0\, dt$: $-1/x(t) = y_0 t + C$ with $C = -1/x_0$. Hence
+> So $y(t) = y(0) = y_0$ for all $t$, and $dx/dt = y_0 x^2$ separates, since $x_0 > 0$, as $dx/x^2 = y_0\, dt$: $-1/x(t) = y_0 t + C$ with $C = -1/x_0$. Hence
 >
 > $$
 > x(t) = \frac{x_0}{1 - x_0 y_0\, t}, \qquad y(t) = y_0 .
 > $$
 >
-> *Observation:* the denominator is zero at $t = 1/(x_0y_0)$. Take $M$ to be the open first quadrant $\{x > 0,\ y > 0\}$ (otherwise there are sign issues, and nothing more interesting happens). Fix $T > 0$, and let $q = (x_0, y_0)$ lie on the hyperbola $xy = 1/T$. Then
+> *Observation:* the denominator is zero at $t = 1/(x_0y_0) > 0$. Fix $T > 0$, and let $q = (x_0, y_0)$ lie on the hyperbola $xy = 1/T$. Then
 >
 > $$
 > \lim_{t \to T^-} x(t) = +\infty .
@@ -172,7 +187,7 @@ A much easier example than Example [[§69 Maximal Integral Curves and Flows#^ex-
 
 So a maximal integral curve is either injective or periodic and defined for all time. Lee's Problem 9-1 separates out the constant curves, which are periodic with every period.
 
-*Lecture 25. A recap of the flow domain, with the cartoon redrawn.* Given $\mathbf{X} \in \mathfrak{X}(M)$, every $p \in M$ has its maximal domain $(\alpha(p), \beta(p)) \ni 0$, which can be all of $\mathbb{R}$; when it is, things simplify. The flow domain and the flow (Definition [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]]) are
+*Lecture 25. A recap of the flow domain, with the cartoon redrawn.* Given $\mathbf{X} \in \mathfrak{X}(M)$, every $p \in M$ has its maximal domain $(\alpha(p), \beta(p)) \ni 0$, which can be all of $\mathbb{R}$; when it is, things simplify. The flow domain and the flow (Definitions [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]] and [[§69 Maximal Integral Curves and Flows#^def-69-3|§69.3]]) are
 
 $$
 \mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in (\alpha(p), \beta(p)) \}, \qquad \varphi : \mathcal{D} \to M, \quad (t, p) \longmapsto \varphi(t, p),
@@ -188,12 +203,12 @@ where, in words, $\varphi(t, p)$ is the integral curve starting at $p$, evaluate
 
 That $\mathcal{D}$ is open and $\varphi$ smooth (Theorem [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]](2)) was not proved in class; the proof, from Lee, is filled in after the theorem.
 
-> [!definition] Definition §69.3: Flow Box
-> Let $\mathbf{X} \in \mathfrak{X}(M)$ with flow $\varphi : \mathcal{D} \to M$ (Definition [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]]), and $p \in M$. A **flow box** (or **local domain**) at $p$ is a product $(-\varepsilon, \varepsilon) \times U \subseteq \mathcal{D}$, with $\varepsilon > 0$ and $U$ an open neighbourhood of $p$, on which $\varphi$ is smooth; together with the restriction $\varphi| : (-\varepsilon, \varepsilon) \times U \to M$.
+> [!definition] Definition §69.4: Flow Box
+> Let $\mathbf{X} \in \mathfrak{X}(M)$ with flow $\varphi : \mathcal{D} \to M$ (Definition [[§69 Maximal Integral Curves and Flows#^def-69-3|§69.3]]), and $p \in M$. A **flow box** (or **local domain**) at $p$ is a product $(-\varepsilon, \varepsilon) \times U \subseteq \mathcal{D}$, with $\varepsilon > 0$ and $U$ an open neighbourhood of $p$, on which $\varphi$ is smooth; together with the restriction $\varphi| : (-\varepsilon, \varepsilon) \times U \to M$.
 >
 > *Lee: Ch. 9, Flows*
 
-^def-69-3
+^def-69-4
 
 Both names are in use. Every point has such a box, by the next lemma.
 
@@ -217,7 +232,7 @@ Both names are in use. Every point has such a box, by the next lemma.
 > Let $M$ be a smooth manifold and $\mathbf{X} \in \mathfrak{X}(M)$.
 >
 > 1. For every $p \in M$ there is a unique *maximal* integral curve of $\mathbf{X}$ starting at $p$, maximal with respect to its domain. Write it $\varphi^p$ and its domain $(\alpha(p), \beta(p))$, where $\alpha(p) \in [-\infty, 0)$ and $\beta(p) \in (0, +\infty]$, so either may be infinite.
-> 2. The flow domain $\mathcal{D} \subseteq \mathbb{R} \times M$ of $\mathbf{X}$ is open in $\mathbb{R} \times M$, and the flow $\varphi : \mathcal{D} \to M$, $(t, p) \mapsto \varphi^p(t)$, is smooth (Definition [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]]).
+> 2. The flow domain $\mathcal{D} \subseteq \mathbb{R} \times M$ of $\mathbf{X}$ is open in $\mathbb{R} \times M$, and the flow $\varphi : \mathcal{D} \to M$, $(t, p) \mapsto \varphi^p(t)$, is smooth (Definitions [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]] and [[§69 Maximal Integral Curves and Flows#^def-69-3|§69.3]]).
 >
 > *Lee: Theorem 9.12*
 
@@ -315,6 +330,24 @@ The hypothesis that $s$, $t$ and $s + t$ lie in the domain is needed: with flows
 
 *(Not from lecture; animation added, vault only.)* The group law as an identity of maps. A disc of initial points under the spiral flow $\dot x = -0.12x - y$, $\dot y = x - 0.12y$ (chosen for the picture). Left, $\varphi_t \circ \varphi_s$: the disc flows for time $s = 1.7$ (red trail), then the clock is restarted and it flows for time $t = 1.9$ (green). Right, $\varphi_{t+s}$: one clock runs for $3.6$. Both end in the same place.
 
+> [!theorem] Lemma §69.7: $\varphi_t$ Is a Diffeomorphism from $M_t$ onto $M_{-t}$
+> Let $\mathbf{X} \in \mathfrak{X}(M)$ with flow $\varphi : \mathcal{D} \to M$ (Theorem [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]]). For $t \in \mathbb{R}$ let $M_t = \{ p \in M : (t, p) \in \mathcal{D} \}$. Then $M_t$ is open, and $\varphi_t$ maps $M_t$ diffeomorphically onto $M_{-t}$, with inverse $\varphi_{-t}$.
+>
+> *Lee: Theorem 9.12(c)*
+
+^lem-69-7
+
+> [!proof]+ Proof
+> *(Not from lecture; Lee's argument, for every time $t$. It is used in [[§72 Lie Derivatives|§72]], where Corollary [[§72 Lie Derivatives#^cor-72-2|§72.2]] is the case of a flow box, with $|t|$ small.)* *Open and smooth.* The map $j_t : M \to \mathbb{R} \times M$, $j_t(p) = (t, p)$, is smooth, its components being a constant and the identity (Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]]); in particular it is continuous, and $M_t = j_t^{-1}(\mathcal{D})$ is open because $\mathcal{D}$ is (Theorem [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]](2)); $\varphi_t = \varphi \circ j_t$ is smooth on $M_t$, a composite of smooth maps, $\varphi$ being smooth on $\mathcal{D}$ (Theorem [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]](2)).
+>
+> *$\varphi_t(M_t) \subseteq M_{-t}$.* Let $p \in M_t$, i.e. $t \in (\alpha(p), \beta(p))$, and $q = \varphi_t(p)$. By Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-5|§69.5]](1), $(\alpha(q), \beta(q)) = (\alpha(p) - t, \beta(p) - t)$, which contains $-t$ because $0 \in (\alpha(p), \beta(p))$. So $q \in M_{-t}$.
+>
+> *Inverse.* For $p \in M_t$, Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-5|§69.5]](2) with $s = t$ and time $-t$ (allowed, since $-t + t = 0 \in (\alpha(p), \beta(p))$) gives $\varphi_{-t}(\varphi_t(p)) = \varphi_0(p) = p$, the maximal integral curve starting at $p$ being at $p$ at time $0$. The same argument with $-t$ in place of $t$ shows that $\varphi_{-t}$ maps $M_{-t}$ into $M_t$ and $\varphi_t(\varphi_{-t}(q)) = q$ for $q \in M_{-t}$. So $\varphi_t : M_t \to M_{-t}$ and $\varphi_{-t} : M_{-t} \to M_t$ are smooth and inverse to each other.
+
+^pf-69-7
+
+*Uses:* [[§72 Lie Derivatives#^cor-72-2|§72.2]], [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]], [[§69 Maximal Integral Curves and Flows#^prop-69-5|§69.5]], [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]]
+
 > [!example] Example §69.3: A Flow Whose Domain Is Not a Product
 > Let $M = \{ (x, y) \in \mathbb{R}^2 : x > 0,\ y > 0 \}$ be the open first quadrant and $\mathbf{X} = y x^2\, \partial/\partial x$, the field of Example [[§69 Maximal Integral Curves and Flows#^ex-69-1|§69.1]].
 >
@@ -324,24 +357,19 @@ The hypothesis that $s$, $t$ and $s + t$ lie in the domain is needed: with flows
 > \varphi^p(t) = \Big( \frac{x_0}{1 - x_0 y_0\, t},\ y_0 \Big), \qquad t \in \big( \alpha(p), \beta(p) \big) = \Big( -\infty,\ \frac{1}{x_0 y_0} \Big) .
 > $$
 >
-> 2. The flow domain and the flow (Definition [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]]) are
+> 2. The flow domain and the flow (Definitions [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]] and [[§69 Maximal Integral Curves and Flows#^def-69-3|§69.3]]) are
 >
 > $$
 > \mathcal{D} = \big\{ \big(t, (x, y)\big) \in \mathbb{R} \times M : t\,x\,y < 1 \big\}, \qquad \varphi\big(t, (x, y)\big) = \Big( \frac{x}{1 - xy\, t},\ y \Big) .
 > $$
 >
 > $\mathcal{D}$ is open in $\mathbb{R} \times M$ and $\varphi$ is smooth, as Theorem [[§69 Maximal Integral Curves and Flows#^thm-69-4|§69.4]](2) asserts for every vector field. $\mathcal{D}$ is not a product $I \times M$: for $t > 0$ the map $\varphi_t$ is defined only on $\{ (x, y) \in M : xy < 1/t \}$.
->
 > 3. For $s < \beta(p)$, the escape time of $\varphi_s(p)$ is $\beta(\varphi_s(p)) = \beta(p) - s$.
 > 4. For $s < \beta(p)$ and $t + s < \beta(p)$, both sides of $\varphi_t(\varphi_s(p)) = \varphi_{t+s}(p)$ are defined, and they are equal.
 >
 > Parts (3) and (4) are Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-5|§69.5]] for this field, obtained by direct computation.
 
 ^ex-69-3
-
-> [!remark]- Connections
-> - The domain $M_t$ of the time-$t$ map of a flow: [[§72 Lie Derivatives#^lem-72-2|§72.2]]; the care needed with two incomplete fields: [[§72 Lie Derivatives#^rem-72-5|Remark: Commuting Flows of Incomplete Fields]].
-> - An integral curve that stops in finite time must leave every compact set: [[§70 Complete Vector Fields#^thm-70-4|§70.4]].
 
 > [!proof]+ Proof
 > *(Assignment 8, Problem 1: the submitted solution.)*
@@ -368,7 +396,7 @@ The hypothesis that $s$, $t$ and $s + t$ lie in the domain is needed: with flows
 >
 > *(1), the maximal interval.* Let $T = 1/(x_0 y_0) > 0$. The formula for $c_1$ is defined for $t \neq T$; the largest interval containing $0$ and avoiding $T$ is $(-\infty, T)$, and for $t < T$ we have $1 - x_0 y_0\, t > 0$, so $c_1(t) > 0$ and $c(t) \in M$. So the formula defines an integral curve $c : (-\infty, T) \to M$ starting at $p$. It is maximal: suppose $\tilde c : \tilde J \to M$ is an integral curve starting at $p$ on an interval $\tilde J \ni 0$ with $T \in \tilde J$. By uniqueness (Proposition [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]]), $\tilde c = c$ on $[0, T)$, so $\tilde c_1(t) = c_1(t) \to +\infty$ as $t \to T^-$, contradicting the continuity of $\tilde c$ at $T$. Hence $c = \varphi^p$, $\alpha(p) = -\infty$ and $\beta(p) = 1/(x_0 y_0)$ (Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]]).
 >
-> *(2), the flow.* By Definition [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]] and (1),
+> *(2), the flow.* By Definitions [[§69 Maximal Integral Curves and Flows#^def-69-2|§69.2]] and [[§69 Maximal Integral Curves and Flows#^def-69-3|§69.3]] and (1),
 >
 > $$
 > \mathcal{D} = \bigcup_{(x, y) \in M} \Big( -\infty,\ \frac{1}{xy} \Big) \times \{ (x, y) \} = \Big\{ \big(t, (x, y)\big) \in \mathbb{R} \times M : t < \frac{1}{xy} \Big\} ,
@@ -404,7 +432,11 @@ The hypothesis that $s$, $t$ and $s + t$ lie in the domain is needed: with flows
 
 ^pf-ex-69-3
 
-*Uses:* [[§67 Integral Curves#^prop-67-2|§67.2]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]], [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]], [[§69 Maximal Integral Curves and Flows#^def-69-2|Def. §69.2]]
+*Uses:* [[§67 Integral Curves#^prop-67-2|§67.2]], [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]], [[§69 Maximal Integral Curves and Flows#^prop-69-1|§69.1]], [[§69 Maximal Integral Curves and Flows#^def-69-2|Def. §69.2]], [[§69 Maximal Integral Curves and Flows#^def-69-3|Def. §69.3]]
+
+> [!remark]- Connections
+> - The domain $M_t$ of the time-$t$ map of a flow: [[§69 Maximal Integral Curves and Flows#^lem-69-7|§69.7]]; the care needed with two incomplete fields: [[§72 Lie Derivatives#^rem-72-5|Remark: Commuting Flows of Incomplete Fields]].
+> - An integral curve that stops in finite time must leave every compact set: [[§70 Complete Vector Fields#^thm-70-4|§70.4]].
 
 The assignment asks for (4) when $t$, $s$ and $t + s$ are all less than $\beta(p)$. The computation uses only $s < \beta(p)$ and $t + s < \beta(p)$, as in Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-5|§69.5]](2); $t$ itself may be larger than $\beta(p)$ when $s$ is negative.
 

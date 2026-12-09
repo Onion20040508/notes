@@ -83,7 +83,7 @@ The notation $\varphi_t$ is useful when $t$ is held fixed, and $\varphi^q$ when 
 
 ^ex-68-1
 
-The same system is the harmonic oscillator. It is the benign case: in Theorem [[§68 Local Existence and Uniqueness#^thm-68-1|§68.1]] one can take $U = \mathbb{R}^2$ and any $\varepsilon$, indeed $t \in \mathbb{R}$. Going back to the question about the image, $\varphi_t(U)$ is $U$ rotated about the origin, possibly far from $U$.
+Up to the sign of $y$ it is the harmonic oscillator: $\ddot x = -x$, with $y = -\dot x$ (Example [[§67 Integral Curves#^ex-67-2|§67.2]], whose field $\mathbf{Y}$ is $-\mathbf{X}$). It is the benign case: in Theorem [[§68 Local Existence and Uniqueness#^thm-68-1|§68.1]] one can take $U = \mathbb{R}^2$ and any $\varepsilon$, indeed $t \in \mathbb{R}$. Going back to the question about the image, $\varphi_t(U)$ is $U$ rotated about the origin, possibly far from $U$.
 
 ![[m591-67-2.svg]]
 
@@ -236,7 +236,7 @@ In words: two integral curves that agree at some time $t_0$ agree wherever both 
 $T$ need not be the smallest period. For the rotation field (Example [[§68 Local Existence and Uniqueness#^ex-68-1|§68.1]]), the integral curve $c(t) = (\cos t, \sin t)$ has $c(0) = c(4\pi)$, so $T = 4\pi$ is a period, while the smallest period is $2\pi$. A constant curve, at a zero of $\mathbf{X}$, is periodic with every $T > 0$. *(Filled in.)* The email states $c(t + T) = c(t)$ for all $t$. For a curve on a bounded interval the corollary only covers the $t$ with both $t$ and $t + T$ in $I$; for the maximal integral curve the domain is then all of $\mathbb{R}$, and the identity holds for every $t$ (Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-2|§69.2]]).
 
 > [!remark] Remark: Must an Integral Curve Be Injective?
-> The question came up in Lecture 24, after Example [[§67 Integral Curves#^ex-67-3|§67.3]]; it is related to Proposition [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]]. An integral curve need not be injective (Example [[§68 Local Existence and Uniqueness#^ex-68-3|§68.3]] below), and constant curves are not the only exception (Example [[§68 Local Existence and Uniqueness#^ex-68-4|§68.4]] below). The answer, sent by email after the lecture: if an integral curve is not injective, then it must be periodic (Corollary [[§68 Local Existence and Uniqueness#^cor-68-4|§68.4]]; for the maximal curve, Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-2|§69.2]]). Lee shows that a maximal integral curve is exactly one of: constant, injective, or periodic and nonconstant (Lee, Problem 9-1).
+> The question came up in Lecture 24, after Example [[§67 Integral Curves#^ex-67-3|§67.3]]; it is related to Proposition [[§68 Local Existence and Uniqueness#^prop-68-3|§68.3]]. An integral curve need not be injective (Example [[§68 Local Existence and Uniqueness#^ex-68-3|§68.3]] below), and constant curves are not the only exception (Example [[§68 Local Existence and Uniqueness#^ex-68-4|§68.4]] below). The answer, sent by email after the lecture: if an integral curve is not injective, then it must be periodic (Corollary [[§68 Local Existence and Uniqueness#^cor-68-4|§68.4]]; for the maximal curve, Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-2|§69.2]]). Lee's Problem 9-1(a) asks to show that a maximal integral curve is exactly one of: constant, injective, or periodic and nonconstant; in these notes this is Proposition [[§69 Maximal Integral Curves and Flows#^prop-69-2|§69.2]] with the sentence after it.
 
 ^rem-68-2
 

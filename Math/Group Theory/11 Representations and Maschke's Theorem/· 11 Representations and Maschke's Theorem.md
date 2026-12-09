@@ -18,7 +18,7 @@ The third step ([[§65 Simple Representations|§65]]) names the pieces. A repres
 What the simple representations are is the subject of the next chapter, [[· 12 Characters|Characters]].
 
 **Builds on:** [[· 4 Homomorphisms and Isomorphisms|4 Homomorphisms and Isomorphisms]] (1), [[· 5 Homomorphisms at Work꞉ Matrices, Signs, and Unit Groups|5 Homomorphisms at Work꞉ Matrices, Signs, and Unit Groups]] (3), [[· 6 Group Actions, Cosets, and Lagrange's Theorem|6 Group Actions, Cosets, and Lagrange's Theorem]] (2), [[· 8 Normal Subgroups and Quotient Groups|8 Normal Subgroups and Quotient Groups]] (1), [[· 9 Commutators, Solvable Groups and the Sylow Theorems|9 Commutators, Solvable Groups and the Sylow Theorems]] (1), [[· 12 Characters|12 Characters]] (2)
-**Used by:** [[· 12 Characters|12 Characters]] (117), [[· 13 The Regular Representation|13 The Regular Representation]] (18)
+**Used by:** [[· 12 Characters|12 Characters]] (123), [[· 13 The Regular Representation|13 The Regular Representation]] (18)
 **Builds on (other subjects):** [[Linear Algebra]] (8)
 
 ## Sections
@@ -33,7 +33,7 @@ What the simple representations are is the subject of the next chapter, [[· 12 
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|Proposition §63.5: G Preserves the Averaged Inner Product]]: 75 later results
-- [[§61 Representations and Subrepresentations#^prop-61-1|Proposition §61.1: Representations Are Homomorphisms to GL(V)]]: 73 later results
-- [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|Proposition §62.1: Bases of a Direct Sum]]: 71 later results
-- [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|Lemma §62.5: An Idempotent Fixes Its Image]]: 71 later results
+- [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|Proposition §63.5: G Preserves the Averaged Inner Product]]: 79 later results
+- [[§61 Representations and Subrepresentations#^prop-61-1|Proposition §61.1: Representations Are Homomorphisms to GL(V)]]: 77 later results
+- [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|Proposition §62.1: Bases of a Direct Sum]]: 75 later results
+- [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|Lemma §62.5: An Idempotent Fixes Its Image]]: 75 later results

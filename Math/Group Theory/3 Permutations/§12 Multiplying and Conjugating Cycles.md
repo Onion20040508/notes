@@ -5,7 +5,7 @@ chapter: 3
 section: 12
 tags: [group-theory, math493]
 ---
-← [[§11 Disjoint Cycle Decomposition]] · ↑ [[· 3 Permutations]] · [[§13 The Symmetric Group S₃]] →
+← [[§11 Disjoint Cycle Decomposition]] · ↑ [[· 3 Permutations]] · [[§13 Subgroups of S₃]] →
 
 *Reference: Pinter Ch. 8.*
 
@@ -21,6 +21,8 @@ tags: [group-theory, math493]
 > **Example with three factors.** $(1\,3)(2\,5\,4)(1\,2\,3\,5)$ in $S_5$: tracking gives $1 \to 2 \to 5 \to 5$, then $5 \to 1 \to 1 \to 3$, then $3 \to 5 \to 4 \to 4$, then $4 \to 4 \to 2 \to 2$, then $2 \to 3 \to 3 \to 1$. So the product is the single $5$-cycle $(1\,5\,3\,4\,2)$.
 >
 > **Checks.** Each number must appear at most once across the output cycles (the result is a bijection). The commonest error is reading a factor left to right; when a product looks wrong, recheck the direction first. Powers of a single cycle need no tracking: $c^m$ advances each entry $m$ steps along the loop, e.g. $(1\,2\,3\,4\,5)^2 = (1\,3\,5\,2\,4)$.
+>
+> *Source: board 9/2; the examples not from class; attribution uncertain*
 
 ^ex-12-1
 
@@ -30,6 +32,8 @@ tags: [group-theory, math493]
 > $$ \sigma\,(a_1\ a_2\ \cdots\ a_r)\,\sigma^{-1} = \big(\sigma(a_1)\ \sigma(a_2)\ \cdots\ \sigma(a_r)\big). $$
 >
 > Consequently, conjugation preserves the cycle type (the multiset of cycle lengths) of any permutation.
+>
+> *Source: WS 3.2; the general case not from class; attribution uncertain*
 
 ^prop-12-1
 
@@ -73,8 +77,11 @@ tags: [group-theory, math493]
 ^pf-12-2
 
 *Uses:* [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]]
+
 > [!remark] Remark: Cycles Need Not Be Disjoint
 > Uniqueness in the [[§11 Disjoint Cycle Decomposition#^thm-11-3|decomposition theorem]] depends on disjointness. With overlapping cycles the same permutation has many expressions (Example [[§12 Multiplying and Conjugating Cycles#^ex-12-2|§12.2]]), and factorizations into transpositions are far from unique; only the *parity* of the number of transpositions is an invariant of the permutation, as proved in [[§21 The Sign Homomorphism and the Alternating Group|§21]] (Parity of a Permutation).
+>
+> *Source: not from class*
 
 ^rem-12-1
 
@@ -85,16 +92,22 @@ tags: [group-theory, math493]
 > 2. $(1\,3)(1\,2) = (1\,2\,3)$: the case $r = 3$ of Proposition [[§12 Multiplying and Conjugating Cycles#^prop-12-2|§12.2]]; directly, $1 \mapsto 2 \mapsto 2$, $2 \mapsto 1 \mapsto 3$, $3 \mapsto 3 \mapsto 1$.
 >
 > So $(1\,2\,3)$ has two different factorizations into transpositions, neither of them disjoint; both use two transpositions, an even number, as the parity invariant requires.
+>
+> *Source: board 9/2; the second expression not from class; attribution uncertain*
 
 ^ex-12-2
 
 > [!remark] Remark: Finite Sets Only
-> The [[§11 Disjoint Cycle Decomposition#^thm-11-3|theorem]] is about $S_n$, i.e. finite sets. For an infinite set $X$, a bijection can have infinite orbits with no return (Example [[§12 Multiplying and Conjugating Cycles#^ex-12-3|§12.3]]), so finite cycle notation does not describe all of $S_X$. Throughout this course, $S_n$ is finite.
+> The Disjoint Cycle Decomposition (Theorem [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]]) is about $S_n$, i.e. finite sets. For an infinite set $X$, a bijection can have infinite orbits with no return (Example [[§12 Multiplying and Conjugating Cycles#^ex-12-3|§12.3]]), so finite cycle notation does not describe all of $S_X$. Throughout this course, $S_n$ is finite.
+>
+> *Source: not from class*
 
 ^rem-12-2
 
 > [!example] Example §12.3: The Shift on $\mathbb{Z}$: an Infinite Cycle
 > Let $s \colon \mathbb{Z} \to \mathbb{Z}$, $s(n) = n + 1$. It is a bijection, with inverse $n \mapsto n - 1$, so $s \in S_{\mathbb{Z}}$. Following the arrows from any $a \in \mathbb{Z}$ gives $a, a + 1, a + 2, \ldots$, and $s^m(a) = a + m \neq a$ for every $m \geq 1$: the orbit never returns, so $s$ is a single “infinite cycle”. It is not a product of finitely many cycles: each cycle moves only finitely many integers, so such a product fixes every integer moved by none of its factors — all but finitely many — whereas $s$ moves every integer.
+>
+> *Source: not from class*
 
 ^ex-12-3
 

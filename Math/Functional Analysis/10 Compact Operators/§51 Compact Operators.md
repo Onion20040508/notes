@@ -217,7 +217,7 @@ Left: criterion (3), a finite cover by balls of radius $\varepsilon$, for every 
 *Uses:* [[§51 Compact Operators#^prop-51-4|§51.4]], [[§51 Compact Operators#^lem-51-2|§51.2]], [[§51 Compact Operators#^prop-51-1|§51.1]]
 
 > [!remark]- Connections
-> - Operator norm and products: [[§30 Boundedness and Continuity#^prop-30-1|Prop. §30.1]], [[§46 The Transpose#^prop-46-9|Prop. §46.9]](1).
+> - Operator norm and products: [[§30 Boundedness and Continuity#^prop-30-1|Prop. §30.1]], [[§46 The Transpose#^prop-46-11|Prop. §46.11]](1).
 > - Consequence for the spectrum: a compact operator on an infinite-dimensional space is not invertible, so $0 \in \sigma(A)$ ([[§48 The Resolvent and the Spectrum#^def-48-3|Def. §48.3]]).
 
 > [!remark] Remark: A Closed Ideal
@@ -274,6 +274,42 @@ The margin of the notes asks whether $A(B(0,1))$ is precompact because its closu
 
 ^ex-51-2
 
+> [!theorem] Corollary §51.8: A Compact Operator on an Infinite-Dimensional Space Has No Bounded Inverse
+> Let $X$ be an infinite-dimensional Banach space and $K \in \mathcal{C}(X, X)$. Then there is no $B \in \mathcal{L}(X, X)$ with $BK = I$; in particular $K$ does not have a bounded inverse, and $K$ is not invertible. For $X$ over $\mathbb{C}$: $0 \in \sigma(K)$.
+>
+> *Source: HW13, Problem 1 · filled in*
+
+^cor-51-8
+
+> [!proof]+ Proof
+> Assume $B \in \mathcal{L}(X, X)$ and $BK = I$. By Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](4), the product of the compact $K$ with the bounded $B$ on the left is compact: $I = BK \in \mathcal{C}(X, X)$. This contradicts Example [[§51 Compact Operators#^ex-51-2|§51.2]], since $\dim X = \infty$. A bounded inverse $K^{-1}$ would be such a $B$. If $K$ were invertible (one-to-one and onto), its inverse would be bounded by Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]]; so $K$ is not invertible, and $0 \in \sigma(K)$ by Definition [[§48 The Resolvent and the Spectrum#^def-48-3|§48.3]], as $0 \cdot I - K = -K$.
+
+^pf-51-8
+
+*Uses:* [[§51 Compact Operators#^prop-51-5|§51.5]], [[§51 Compact Operators#^ex-51-2|Ex. §51.2]], [[§39 Solving Mx = y#^thm-39-2|§39.2]], [[§48 The Resolvent and the Spectrum#^def-48-3|Def. §48.3]]
+
+> [!theorem] Proposition §51.9: A Bounded Operator with Closed Infinite-Dimensional Range is Not Compact
+> Let $X, U$ be Banach spaces and $M \in \mathcal{L}(X, U)$. If $R(M)$ is closed and $\dim R(M) = \infty$, then $M$ is not compact.
+>
+> *Source: HW13, Problem 2 · filled in*
+
+^prop-51-9
+
+> [!proof]+ Proof
+> $R(M)$ is a closed linear subspace of the Banach space $U$, hence a Banach space $V$ (a Cauchy sequence in $V$ converges in $U$, and its limit lies in $V$). As a map $M : X \to V$, $M$ is bounded and onto, so by Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-1|§41.1]] there is $\delta > 0$ with
+>
+> $$
+> B_V(0, \delta) = \{ v \in V : \|v\| < \delta \} \subset M\bigl( B(0, 1) \bigr) .
+> $$
+>
+> Assume $M$ is compact. Then $M(B(0,1))$ is precompact in $U$ (Proposition [[§51 Compact Operators#^prop-51-4|§51.4]](2)), so its subset $B_V(0, \delta)$ is precompact, and the limits of its convergent subsequences lie in the closed set $V$. Scaling by $\frac1\delta$ preserves this: every sequence $\{v_n\}$ in the open unit ball of $V$ has $\{\delta v_n\} \subset B_V(0, \delta)$, so a subsequence $\delta v_{n_k}$ converges, and so does $v_{n_k}$. So the unit ball of the Banach space $V$ is precompact, and $\dim V < \infty$ by Example [[§51 Compact Operators#^ex-51-1|§51.1]], contrary to the hypothesis.
+
+^pf-51-9
+
+*Uses:* [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-1|§41.1]], [[§51 Compact Operators#^prop-51-4|§51.4]], [[§51 Compact Operators#^ex-51-1|Ex. §51.1]]
+
+So the range of a compact operator is either finite-dimensional or not closed. Example: the range of the diagonal operator of Example [[§51 Compact Operators#^ex-51-3|§51.3]] with $d_j = \frac1j$ is dense in $\ell^2$ (it contains every $e_j$) but not all of $\ell^2$ (it misses $(1, \frac12, \frac13, \ldots)$), so it is not closed.
+
 > [!example] Example §51.3: A Diagonal Operator on $\ell^2$
 > Let $d = (d_1, d_2, \ldots)$ be a bounded sequence of numbers and $D : \ell^2 \to \ell^2$, $D(a_1, a_2, \ldots) = (d_1 a_1, d_2 a_2, \ldots)$. Then $D \in \mathcal{L}(\ell^2, \ell^2)$ with $\|D\| = \sup_j |d_j|$ (the bound $\|Da\| \le \sup_j |d_j|\, \|a\|$ is clear, and $\|D e_j\| = |d_j|$), and:
 >
@@ -296,6 +332,22 @@ The margin of the notes asks whether $A(B(0,1))$ is precompact because its closu
 
 A compact operator flattens the unit ball. For the diagonal operator of Example [[§51 Compact Operators#^ex-51-3|§51.3]] the image is thin in all but finitely many directions, so finitely many small balls cover it; the unit ball itself, round in infinitely many directions, has no such cover. (Not from lecture; figure added.)
 
+> [!example] Example §51.4: A Strong Limit of Compact Operators Need Not be Compact
+> On $\ell^2$ let $P_n(x_1, x_2, \ldots) = (x_1, \ldots, x_n, 0, 0, \ldots)$. Then each $P_n$ is compact, $P_n \to I$ strongly, and $I$ is not compact. So $\mathcal{C}(\ell^2, \ell^2)$ is closed under limits in the operator norm (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](3)) but not under strong limits.
+>
+> *Source: HW13, Problem 4 · filled in*
+>
+> *Lax: §21.2, Exercise 8*
+
+^ex-51-4
+
+> [!proof]+ Proof
+> $P_n$ is linear with $\|P_n x\| \le \|x\|$, and $R(P_n) = \operatorname{span}\{e_1, \ldots, e_n\}$ has dimension $n$; so $P_n$ is of finite rank and compact (Proposition [[§51 Compact Operators#^prop-51-6|§51.6]]). For $x \in \ell^2$, $\|P_n x - x\|^2 = \sum_{j > n} |x_j|^2 \to 0$, the tail of a convergent series; so $P_n x \to x$ for every $x$, i.e. $P_n \to I$ strongly (Definition [[§45 Convergence of Operators#^def-45-2|§45.2]]). $I$ is not compact on the infinite-dimensional space $\ell^2$ (Example [[§51 Compact Operators#^ex-51-2|§51.2]]). The convergence is not uniform: $\|(I - P_n) e_{n+1}\| = 1$, so $\|I - P_n\| = 1$ for every $n$.
+
+^pf-ex-51-4
+
+*Uses:* [[§51 Compact Operators#^prop-51-6|§51.6]], [[§45 Convergence of Operators#^def-45-2|Def. §45.2]], [[§51 Compact Operators#^ex-51-2|Ex. §51.2]]
+
 ## An Integral Operator with Continuous Kernel
 
 > [!definition] Definition §51.4: Equicontinuous Sequence
@@ -311,7 +363,7 @@ A compact operator flattens the unit ball. For the diagonal operator of Example 
 
 A single continuous function on a compact set satisfies this condition with a $\delta$ of its own. For an equicontinuous sequence one $\delta$ serves all the functions: they are continuous in an equal way.
 
-> [!theorem] Theorem §51.8: Arzelà–Ascoli Theorem
+> [!theorem] Theorem §51.10: Arzelà–Ascoli Theorem
 > Let $\Omega$ be a compact subset of $\mathbb{R}^n$ and assume $\{g_n\}$ is a sequence in $C(\Omega)$ such that
 >
 > 1. (uniformly bounded) $\sup_n \|g_n\|_{C(\Omega)} < \infty$, where $\|g\|_{C(\Omega)} = \max_{x \in \Omega} |g(x)|$;
@@ -321,7 +373,7 @@ A single continuous function on a compact set satisfies this condition with a $\
 >
 > *Lax: §22.1, Thm 1 (for a compact Hausdorff space; no proof there either)*
 
-^thm-51-8
+^thm-51-10
 
 > [!remark]- Connections
 > - The proof uses the same diagonal process as [[Helly's Theorem]] ([[Functional Analysis Problem-Solving Techniques#^rem-t31|Technique 31]]).
@@ -330,7 +382,7 @@ A single continuous function on a compact set satisfies this condition with a $\
 > [!proof]+ Proof (not given in this course)
 > The theorem was quoted in the lecture. A proof takes a countable dense subset of $\Omega$, extracts by a diagonal process a subsequence that converges at each of its points, and uses equicontinuity to show that this subsequence is uniformly Cauchy; see a text on real analysis.
 
-^pf-51-8
+^pf-51-10
 
 In the language of this section the theorem says: a uniformly bounded, equicontinuous set of functions is precompact in $C(\Omega)$.
 
@@ -338,7 +390,7 @@ In the language of this section the theorem says: a uniformly bounded, equiconti
 
 Uniform boundedness alone is not enough. The functions $\sin(mx)$ on $[0, 2\pi]$ are bounded by $1$, but they oscillate faster and faster, no $\delta$ serves all of them, and no subsequence converges in $C[0, 2\pi]$: a uniform limit $g$ would also be the limit in $L^2$, hence equal to the weak limit $0$ (Example [[§43 Weak and Weak-Star Convergence#^ex-43-2|§43.2]]), while $\max |\sin(mx)| = 1$ for every $m$. (Not from lecture; figure added.)
 
-> [!example] Example §51.4: An Integral Operator with Continuous Kernel is Compact
+> [!example] Example §51.5: An Integral Operator with Continuous Kernel is Compact
 > Let $\Omega \subset \mathbb{R}^n$ be a compact subset and $K \in C(\Omega \times \Omega)$. Define
 >
 > $$
@@ -349,7 +401,7 @@ Uniform boundedness alone is not enough. The functions $\sin(mx)$ on $[0, 2\pi]$
 >
 > *Lax: §22.2, Thms 3 and 3$'$*
 
-^ex-51-4
+^ex-51-5
 
 > [!proof]+ Proof
 > Write $\|K\| = \max_{\Omega \times \Omega} |K|$, which exists because $K$ is continuous on the compact set $\Omega \times \Omega$, and $|\Omega| = \int_\Omega dy$ for the volume of $\Omega$, which is finite because $\Omega$ is bounded. Since $K$ is continuous on the compact set $\Omega \times \Omega \subset \mathbb{R}^n \times \mathbb{R}^n$, it is [[§19 Uniform Continuity|uniformly continuous]]: for every $\varepsilon > 0$ there is $\delta > 0$ such that
@@ -372,7 +424,7 @@ Uniform boundedness alone is not enough. The functions $\sin(mx)$ on $[0, 2\pi]$
 > M = \sup_n \|f_n\|_{C(\Omega)} = \sup_n \max_{x \in \Omega} |f_n(x)| < \infty .
 > $$
 >
-> *What has to be shown:* $\{A f_n\}$ has a convergent subsequence in $C(\Omega)$. By the Arzelà–Ascoli theorem (Theorem [[§51 Compact Operators#^thm-51-8|§51.8]]) it suffices to show that $\{A f_n\}$ is uniformly bounded and equicontinuous.
+> *What has to be shown:* $\{A f_n\}$ has a convergent subsequence in $C(\Omega)$. By the Arzelà–Ascoli theorem (Theorem [[§51 Compact Operators#^thm-51-10|§51.10]]) it suffices to show that $\{A f_n\}$ is uniformly bounded and equicontinuous.
 >
 > **Uniformly bounded.** Since $\max_{x \in \Omega} |f_n(x)| \le M$ for all $n$,
 >
@@ -402,9 +454,9 @@ Uniform boundedness alone is not enough. The functions $\sin(mx)$ on $[0, 2\pi]$
 >
 > **Conclusion.** $\{A f_n\}$ is equicontinuous and uniformly bounded in $C(\Omega)$, so by the Arzelà–Ascoli theorem there is a subsequence $\{A f_{n_k}\}$ which converges in $C(\Omega)$. By Definition [[§51 Compact Operators#^def-51-2|§51.2]], $A$ is compact.
 
-^pf-ex-51-4
+^pf-ex-51-5
 
-*Uses:* [[§51 Compact Operators#^thm-51-8|§51.8]], [[§51 Compact Operators#^def-51-2|Def. §51.2]]
+*Uses:* [[§51 Compact Operators#^thm-51-10|§51.10]], [[§51 Compact Operators#^def-51-2|Def. §51.2]]
 
 > [!remark]- Connections
 > - The same kind of operator on $L^2$, with square integrable kernel: [[Hilbert–Schmidt Operators Are Bounded]], [[§46 The Transpose#^def-46-2|Def. §46.2]].
@@ -417,10 +469,10 @@ Uniform boundedness alone is not enough. The functions $\sin(mx)$ on $[0, 2\pi]$
 
 ## Compact Operators and Weak Convergence
 
-> [!theorem] Lemma §51.9: Bounded Operators Preserve Weak Convergence
+> [!theorem] Lemma §51.11: Bounded Operators Preserve Weak Convergence
 > Let $X, Y$ be normed linear spaces, $A \in \mathcal{L}(X, Y)$, and $x_n \rightharpoonup x_0$ in $X$. Then $A x_n \rightharpoonup A x_0$ in $Y$.
 
-^lem-51-9
+^lem-51-11
 
 > [!proof]+ Proof
 > Let $\ell \in Y'$. *What has to be shown:* $\ell(A x_n) \to \ell(A x_0)$ in $\mathbb{F}$. With the transpose $A' \in \mathcal{L}(Y', X')$ (Definition [[§46 The Transpose#^def-46-1|§46.1]]),
@@ -435,67 +487,138 @@ Uniform boundedness alone is not enough. The functions $\sin(mx)$ on $[0, 2\pi]$
 > (A'\ell)(x_n) \to (A'\ell)(x_0) \quad \text{in } \mathbb{F} , \qquad \text{that is,} \qquad \ell(A x_n) \to \ell(A x_0) .
 > $$
 
-^pf-51-9
+^pf-51-11
 
 *Uses:* [[§46 The Transpose#^def-46-1|Def. §46.1]]
 
-> [!theorem] Proposition §51.10: Compact Operators Turn Weak Convergence into Strong Convergence
+> [!theorem] Proposition §51.12: Compact Operators Turn Weak Convergence into Strong Convergence
 > Let $X, Y$ be Banach spaces and $A \in \mathcal{C}(X, Y)$. Assume $\{x_n\}_{n=1}^\infty \subset X$ and $x_n \rightharpoonup x_0$. Then $A x_n \to A x_0$ in $Y$.
 >
 > *Lax: §21.2, Thm 9 (its proof is Exercise 10(i))*
 
-^prop-51-10
+^prop-51-12
 
 > [!proof]+ Proof
-> **Step 1: $A x_n \rightharpoonup A x_0$ in $Y$.** A compact operator is bounded (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](1)), so this is Lemma [[§51 Compact Operators#^lem-51-9|§51.9]].
+> **Step 1: $A x_n \rightharpoonup A x_0$ in $Y$.** A compact operator is bounded (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](1)), so this is Lemma [[§51 Compact Operators#^lem-51-11|§51.11]].
 >
 > **Step 2: strong convergence.** Since $x_n \rightharpoonup x_0$, $\{x_n\}$ is a bounded sequence in $X$ (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]). Hence $\{A x_n\}_{n=1}^\infty$ is precompact in $Y$ (Proposition [[§51 Compact Operators#^prop-51-4|§51.4]](3)), and so is every subsequence of it. So every subsequence of $\{A x_n\}$ has a subsequence that converges in $Y$, to $y$ say. Strong convergence implies weak convergence (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1)), so that subsequence converges weakly to $y$; by Step 1 it also converges weakly to $A x_0$; and weak limits are unique (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](2)). So $y = A x_0$: strong and weak limits are the same. Thus every subsequence of $\{A x_n\}$ has a subsequence that converges to $A x_0$.
 >
 > It follows that $A x_n \to A x_0$ as $n \to \infty$ in $Y$. Otherwise there would be $\eta > 0$ and a subsequence with $\|A x_{n_k} - A x_0\| \ge \eta$ for all $k$; this subsequence would have no subsequence converging to $A x_0$.
 
-^pf-51-10
+^pf-51-12
 
-*Uses:* [[§51 Compact Operators#^prop-51-5|§51.5]], [[§51 Compact Operators#^lem-51-9|§51.9]], [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]], [[§51 Compact Operators#^prop-51-4|§51.4]], [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]]
+*Uses:* [[§51 Compact Operators#^prop-51-5|§51.5]], [[§51 Compact Operators#^lem-51-11|§51.11]], [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]], [[§51 Compact Operators#^prop-51-4|§51.4]], [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]]
 
 > [!remark]- Connections
 > - Weakly convergent sequences are bounded: [[§43 Weak and Weak-Star Convergence#^thm-43-6|Thm. §43.6]]; weak limits are unique: [[§43 Weak and Weak-Star Convergence#^prop-43-1|Prop. §43.1]].
 > - Method: [[Functional Analysis Problem-Solving Techniques#^rem-t38|Technique 38]] (a subsequence of every subsequence).
 
-> [!theorem] Proposition §51.11: The Converse in a Reflexive Space
+> [!theorem] Proposition §51.13: The Converse in a Reflexive Space
 > Let $X$ be a reflexive Banach space, $Y$ a Banach space, and $A : X \to Y$ a linear operator such that $A x_n \to A x_0$ in $Y$ whenever $x_n \rightharpoonup x_0$ in $X$. Then $A$ is compact.
 >
 > *Source: not from lecture · filled in*
 >
 > *Lax: §21.2, Exercise 10(ii) (the question of the converse)*
 
-^prop-51-11
+^prop-51-13
 
 > [!proof]+ Proof
 > Let $\{x_n\}$ be a bounded sequence in $X$. Since $X$ is reflexive, a subsequence converges weakly, $x_{n_k} \rightharpoonup x_0$ for some $x_0 \in X$ (Theorem [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]]). By assumption $A x_{n_k} \to A x_0$ in $Y$. So $A$ is compact (Definition [[§51 Compact Operators#^def-51-2|§51.2]]).
 
-^pf-51-11
+^pf-51-13
 
 *Uses:* [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]], [[§51 Compact Operators#^def-51-2|Def. §51.2]]
 
 > [!remark]- Connections
 > - [[Eberlein's Theorem]]: bounded sequences in a reflexive space have weakly convergent subsequences.
 
-> [!example] Example §51.5: Weak to Strong: The Unit Vectors of $\ell^2$
+> [!theorem] Lemma §51.14: Orthonormal Sequences Converge Weakly to $0$
+> Let $H$ be a Hilbert space and $\{e_n\}_{n=1}^\infty$ an orthonormal sequence in $H$. Then $e_n \rightharpoonup 0$.
+>
+> *Source: not from lecture · filled in*
+
+^lem-51-14
+
+> [!proof]+ Proof
+> Let $\ell \in H'$. By the Riesz representation theorem (Theorem [[§31 Dual Spaces#^thm-31-2|§31.2]]) there is $a \in H$ with $\ell(x) = (x, a)$ for all $x$, so $\ell(e_n) = (e_n, a) = \overline{(a, e_n)}$. By Bessel's inequality (Theorem [[§27 Orthonormal Sets and Bases#^thm-27-5|§27.5]]), $\sum_n |(a, e_n)|^2 \le \|a\|^2 < \infty$, so the terms $(a, e_n)$ tend to $0$. Hence $\ell(e_n) \to 0 = \ell(0)$ for every $\ell \in H'$.
+
+^pf-51-14
+
+*Uses:* [[§31 Dual Spaces#^thm-31-2|§31.2]], [[§27 Orthonormal Sets and Bases#^thm-27-5|§27.5]]
+
+> [!theorem] Corollary §51.15: Diagonal Entries of a Compact Operator Tend to $0$
+> Let $H$ be a Hilbert space, $\{e_n\}_{n=1}^\infty$ an orthonormal sequence in $H$, and $K \in \mathcal{C}(H, H)$. Then
+>
+> $$
+> \lim_{n \to \infty} \|K e_n\| = 0 , \qquad \text{hence} \qquad \lim_{n \to \infty} (K e_n, e_n) = 0 .
+> $$
+>
+> *Source: HW13, Problem 5 · filled in*
+
+^cor-51-15
+
+> [!proof]+ Proof
+> By Lemma [[§51 Compact Operators#^lem-51-14|§51.14]], $e_n \rightharpoonup 0$, so $K e_n \to K0 = 0$ in norm by Proposition [[§51 Compact Operators#^prop-51-12|§51.12]]. By Cauchy–Schwarz (Theorem [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]]), $|(K e_n, e_n)| \le \|K e_n\|\, \|e_n\| = \|K e_n\| \to 0$.
+
+^pf-51-15
+
+*Uses:* [[§51 Compact Operators#^lem-51-14|§51.14]], [[§51 Compact Operators#^prop-51-12|§51.12]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]]
+
+The identity shows that compactness is needed: $(I e_n, e_n) = 1$ for every $n$.
+
+> [!example] Example §51.6: Weak to Strong: The Unit Vectors of $\ell^2$
 > In $\ell^2$ the unit vectors satisfy $e_n \rightharpoonup 0$ and $\|e_n\| = 1$ (Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]]).
 >
-> 1. For the diagonal operator $D$ with $d_j \to 0$ (Example [[§51 Compact Operators#^ex-51-3|§51.3]]), $D e_n = d_n e_n$ and $\|D e_n\| = |d_n| \to 0$: the compact operator $D$ maps the weakly convergent sequence $\{e_n\}$ to a strongly convergent one, as Proposition [[§51 Compact Operators#^prop-51-10|§51.10]] says.
-> 2. For the identity, $I e_n = e_n$ does not converge strongly. By Proposition [[§51 Compact Operators#^prop-51-10|§51.10]] this shows once more that the identity of $\ell^2$ is not compact (Example [[§51 Compact Operators#^ex-51-2|§51.2]]).
+> 1. For the diagonal operator $D$ with $d_j \to 0$ (Example [[§51 Compact Operators#^ex-51-3|§51.3]]), $D e_n = d_n e_n$ and $\|D e_n\| = |d_n| \to 0$: the compact operator $D$ maps the weakly convergent sequence $\{e_n\}$ to a strongly convergent one, as Proposition [[§51 Compact Operators#^prop-51-12|§51.12]] says.
+> 2. For the identity, $I e_n = e_n$ does not converge strongly. By Proposition [[§51 Compact Operators#^prop-51-12|§51.12]] this shows once more that the identity of $\ell^2$ is not compact (Example [[§51 Compact Operators#^ex-51-2|§51.2]]).
 > 3. For the right shift $S$ (Example [[§45 Convergence of Operators#^ex-45-2|§45.2]]), $S e_n = e_{n+1}$ does not converge strongly either, so $S$ is not compact; the same holds for the left shift, since $T e_{n+1} = e_n$.
 >
 > *Source: not from lecture · filled in*
 
-^ex-51-5
+^ex-51-6
 
 ![[m556-51-a1.gif|460]]
 
 *(Not from lecture; animation added, vault only.)* Parts (1) and (2) of the example for $d_j = \frac1j$ and $n = 1, \ldots, 18$. Top: $e_n$ (blue), a unit bar that moves out to the $n$-th place; its norm stays $1$, so it converges only weakly. Bottom: $D e_n = \frac1n e_n$ (red), the same bar scaled by $d_n$. Right: $\|e_n\| = 1$ and $\|D e_n\| = \frac1n \to 0$: the compact operator turns the weakly convergent sequence into one that converges in norm.
 
 > [!remark] Remark: A Test for Compactness
-> Proposition [[§51 Compact Operators#^prop-51-10|§51.10]] is the usual way to show that an operator is *not* compact: exhibit a weakly convergent sequence whose images do not converge in norm. On a reflexive space, in particular on a Hilbert space, the two properties are equivalent (Proposition [[§51 Compact Operators#^prop-51-11|§51.11]]). An operator that maps weakly convergent sequences to strongly convergent ones is called completely continuous; this was the older name for compact operators, which Lax records in the note at the end of his Chapter 21. Without reflexivity the converse can fail; the standard example is the identity of $\ell^1$, by a theorem of Schur that is not part of these notes.
+> Proposition [[§51 Compact Operators#^prop-51-12|§51.12]] is the usual way to show that an operator is *not* compact: exhibit a weakly convergent sequence whose images do not converge in norm. On a reflexive space, in particular on a Hilbert space, the two properties are equivalent (Proposition [[§51 Compact Operators#^prop-51-13|§51.13]]). An operator that maps weakly convergent sequences to strongly convergent ones is called completely continuous; this was the older name for compact operators, which Lax records in the note at the end of his Chapter 21. Without reflexivity the converse can fail; the standard example is the identity of $\ell^1$, by a theorem of Schur that is not part of these notes.
 
 ^rem-51-3
+
+## Compact Embeddings
+
+> [!theorem] Proposition §51.16: An Interpolation Inequality for a Compact Embedding
+> Let $X, Y, Z$ be Banach spaces with $X \subset Y \subset Z$ as linear subspaces, each with its own norm. Assume the inclusion $i : X \hookrightarrow Y$ is compact and the inclusion $j : Y \hookrightarrow Z$ is bounded. Then for every $\varepsilon > 0$ there is $c(\varepsilon) > 0$ such that
+>
+> $$
+> \|x\|_Y \le \varepsilon\, \|x\|_X + c(\varepsilon)\, \|x\|_Z \qquad \text{for all } x \in X .
+> $$
+>
+> *Source: HW13, Problem 3 · filled in*
+
+^prop-51-16
+
+> [!proof]+ Proof
+> Assume not. Then there is $\varepsilon_0 > 0$ such that no constant works: for every $n \in \mathbb{N}$ there is $x_n \in X$ with
+>
+> $$
+> \|x_n\|_Y > \varepsilon_0\, \|x_n\|_X + n\, \|x_n\|_Z .
+> $$
+>
+> Then $x_n \neq 0$, and both sides are homogeneous of degree $1$ in $x_n$, so dividing $x_n$ by $\|x_n\|_X$ we may assume $\|x_n\|_X = 1$.
+>
+> *Bounds.* $i$ is compact, hence bounded (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](1)): $\|x_n\|_Y = \|i x_n\|_Y \le \|i\|$. So $\varepsilon_0 < \|x_n\|_Y \le \|i\|$, and $n\, \|x_n\|_Z < \|x_n\|_Y \le \|i\|$ gives $\|x_n\|_Z < \frac{\|i\|}{n} \to 0$.
+>
+> *A limit in $Y$.* $\{x_n\}$ is bounded in $X$ and $i$ is compact, so a subsequence converges in $Y$: $x_{n_k} \to y$ in $Y$. Since $j$ is bounded, $\|x_{n_k} - y\|_Z = \|j(x_{n_k} - y)\|_Z \le \|j\|\, \|x_{n_k} - y\|_Y \to 0$: $x_{n_k} \to y$ in $Z$ as well. But $x_{n_k} \to 0$ in $Z$, and limits are unique, so $y = 0$ (as a vector of $Z$, hence of $Y \subset Z$).
+>
+> *Contradiction.* Then $\|x_{n_k}\|_Y = \|x_{n_k} - y\|_Y \to 0$, against $\|x_{n_k}\|_Y > \varepsilon_0$ for all $k$.
+
+^pf-51-16
+
+*Uses:* [[§51 Compact Operators#^prop-51-5|§51.5]]
+
+> [!remark] Remark: Where the Inequality is Used
+> The result is known as Ehrling's lemma. A typical triple is $X = C^1[0,1] \subset Y = C[0,1] \subset Z = L^1(0,1)$: the inclusion $C^1 \hookrightarrow C$ is compact by the Arzelà–Ascoli theorem (a bounded set in $C^1$ is uniformly bounded and, by the mean value theorem, equicontinuous), so $\max |x| \le \varepsilon \|x\|_{C^1} + c(\varepsilon) \int_0^1 |x|$. In partial differential equations the same lemma, for Sobolev spaces ([[§33 Sobolev Spaces and Weak Derivatives|§33]]), bounds lower-order norms by a small multiple of the highest-order norm plus a weak norm. The constant $c(\varepsilon)$ comes from a contradiction argument and is not explicit.
+
+^rem-51-4

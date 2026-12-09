@@ -19,7 +19,7 @@ tags: [differentiable-manifolds, hub]
 - [[§71 The Exponential Map#^prop-71-1|Proposition §71.1: One-Parameter Subgroups]]
 - [[§71 The Exponential Map#^lem-71-8|Lemma §71.8: Integral Curves of a Left-Invariant Field on a Lie Subgroup]]
 - [[§71 The Exponential Map#^cor-71-10|Corollary §71.10: Lie Group Morphisms Commute with the Exponential Map]]
-- [[§72 Lie Derivatives#^cor-72-13|Corollary §72.13: Commuting Flows Have Zero Bracket]]
+- [[§72 Lie Derivatives#^cor-72-12|Corollary §72.12: Commuting Flows Have Zero Bracket]]
 
 ## Connections
 - TODO

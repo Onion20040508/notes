@@ -21,7 +21,7 @@ tags: [differentiable-manifolds, hub]
 - [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-6|Lemma §29.6: Taylor–Hadamard]]
 - [[§34 The Cotangent Space from Germs#^prop-34-1|Proposition §34.1: Germs Vanishing to Second Order]]
 - [[§55 Morse Functions and the Zero Section#^prop-55-13|Proposition §55.13: Jets Are Taylor Polynomials]]
-- [[§98 Tangent Spaces at Boundary Points#^prop-98-1|Proposition §98.1: Bases at a Boundary Point]]
+- [[§100 Tangent Spaces at Boundary Points#^prop-100-1|Proposition §100.1: Bases at a Boundary Point]]
 
 ## Connections
 - **Used for.** Applied twice it gives Taylor–Hadamard ([[§29 Coordinate Derivations and the Basis Theorem#^lem-29-6|§29.6]]), hence every derivation on ℝⁿ is Σ D[rⁱ] ∂/∂rⁱ ([[§29 Coordinate Derivations and the Basis Theorem#^cor-29-7|§29.7]]), hence the [[Basis Theorem for Tangent Spaces]]. It also shows that I_p² consists of the germs vanishing to second order ([[§34 The Cotangent Space from Germs#^prop-34-1|§34.1]]), the key step of [[Cotangent Space from Germs]].

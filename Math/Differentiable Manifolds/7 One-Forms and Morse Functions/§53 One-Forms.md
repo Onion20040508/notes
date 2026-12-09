@@ -25,9 +25,10 @@ A one-form is a section of the cotangent bundle ([[§45 Fibrations#^def-45-3|Def
 > such that
 >
 > $$
-> \theta_p \in T_p^*M \qquad \text{for every } p \in M .
+> \theta(p) = (p, \theta_p) \quad \text{with} \quad \theta_p \in T_p^*M \qquad \text{for every } p \in M ;
 > $$
 >
+> the covector $\theta_p$ is the *value* of $\theta$ at $p$.
 > Equivalently, $\pi \circ \theta = \mathrm{id}_M$ for the projection $\pi : T^{\ast}M \to M$: a one-form is a section of the cotangent bundle ([[§45 Fibrations#^def-45-3|Definition §45.3]]).
 >
 > *Lee: Ch. 11, Covector Fields*
@@ -304,13 +305,97 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 
 ^def-53-6
 
+> [!theorem] Proposition §53.5: Closedness Is Checked in One Chart Around Each Point
+> Let $\omega$ be a one-form on $M$. If every point of $M$ lies in the domain of some chart in which the coefficients of $\omega$ satisfy the mixed-partials condition of Definition [[§53 One-Forms#^def-53-5|§53.5]], then $\omega$ is closed: the condition then holds in every chart of $M$.
+>
+> *Source: not from lecture · filled in*
+>
+> *Lee: Proposition 11.45, (a)$\Leftrightarrow$(b)*
+
+^prop-53-5
+
+> [!proof]+ Proof
+> *(Not from lecture; filled in.)* Let $(V, \psi = (y^1, \ldots, y^m))$ be any chart of $M$, and $\omega = \sum_j \tilde\omega_j\, dy^j$ on $V$ (Proposition [[§53 One-Forms#^prop-53-1|§53.1]]). What has to be shown is $\partial\tilde\omega_j/\partial y^i = \partial\tilde\omega_i/\partial y^j$ at every $p \in V$, for all $i, j$. Fix $p \in V$. By hypothesis there is a chart $(U, \varphi = (x^1, \ldots, x^m))$ at $p$ with $\omega = \sum_k \omega_k\, dx^k$ on $U$ and
+>
+> $$
+> \frac{\partial \omega_k}{\partial x^l} = \frac{\partial \omega_l}{\partial x^k} \quad \text{on } U \qquad \text{for all } k, l .
+> $$
+>
+> Work on the open set $W = U \cap V \ni p$. A partial derivative at a point is computed from the coordinate representation near that point (Definition [[§29 Coordinate Derivations and the Basis Theorem#^def-29-3|§29.3]]), so restricting functions to $W$ does not change their partial derivatives there. The coefficients $\omega_k$ and $\tilde\omega_j$ are smooth (Proposition [[§53 One-Forms#^prop-53-1|§53.1]](3)); the coordinate functions $x^k$ are smooth on $U$ (Lemma [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-2|§29.2]]), so the $\partial x^k/\partial y^j$ are smooth on $W$ (Lemma [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-3|§29.3]], applied to $x^k|_W$ in the chart $(W, \psi|_W)$).
+>
+> *1. The transformation law.* Let $q \in W$. By Corollary [[§30 The Differential in Coordinates#^cor-30-4|§30.4]](1), with the new coordinates $y^j$ and the old coordinates $x^k$, $\partial/\partial y^j|_q = \sum_k (\partial x^k/\partial y^j)(q)\, \partial/\partial x^k|_q$. The coefficient $\tilde\omega_j(q)$ is $\omega_q(\partial/\partial y^j|_q)$ (Proposition [[§53 One-Forms#^prop-53-1|§53.1]](1)), and $\omega_q$ is linear, so
+>
+> $$
+> \tilde\omega_j(q) = \sum_{k=1}^m \frac{\partial x^k}{\partial y^j}(q)\, \omega_q\Big(\frac{\partial}{\partial x^k}\Big|_q\Big) = \sum_{k=1}^m \omega_k(q)\, \frac{\partial x^k}{\partial y^j}(q), \qquad \text{that is,} \quad \tilde\omega_j = \sum_{k=1}^m \omega_k\, \frac{\partial x^k}{\partial y^j} \ \text{ on } W .
+> $$
+>
+> *2. Differentiating.* The coordinate derivation $\partial/\partial y^i|_q$ is a derivation at $q$, linear and with the Leibniz rule (Definition [[§28 Derivations and the Abstract Tangent Space#^def-28-1|§28.1]]). Applied to the last identity it gives
+>
+> $$
+> \frac{\partial \tilde\omega_j}{\partial y^i}(q) = \sum_{k=1}^m \Big( \frac{\partial \omega_k}{\partial y^i}(q)\, \frac{\partial x^k}{\partial y^j}(q) + \omega_k(q)\, \frac{\partial}{\partial y^i}\Big(\frac{\partial x^k}{\partial y^j}\Big)(q) \Big) .
+> $$
+>
+> Corollary [[§30 The Differential in Coordinates#^cor-30-4|§30.4]](1) once more, now applied to the germ of $\omega_k$ at $q$, gives
+>
+> $$
+> \frac{\partial \omega_k}{\partial y^i}(q) = \sum_{l=1}^m \frac{\partial x^l}{\partial y^i}(q)\, \frac{\partial \omega_k}{\partial x^l}(q) .
+> $$
+>
+> Substituting, and dropping the point $q$ from the notation,
+>
+> $$
+> \frac{\partial \tilde\omega_j}{\partial y^i} = \sum_{k,l=1}^m \frac{\partial \omega_k}{\partial x^l}\, \frac{\partial x^l}{\partial y^i}\, \frac{\partial x^k}{\partial y^j} + \sum_{k=1}^m \omega_k\, \frac{\partial}{\partial y^i}\Big(\frac{\partial x^k}{\partial y^j}\Big) \qquad \text{on } W. \tag{$\dagger$}
+> $$
+>
+> *3. The second derivatives of the transition map are symmetric.* By Lemma [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-3|§29.3]], $(\partial x^k/\partial y^j) \circ \psi^{-1} = \partial (x^k \circ \psi^{-1})/\partial r^j$ on $\psi(W)$, and then by Definition [[§29 Coordinate Derivations and the Basis Theorem#^def-29-3|§29.3]]
+>
+> $$
+> \frac{\partial}{\partial y^i}\Big(\frac{\partial x^k}{\partial y^j}\Big)(q) = \frac{\partial^2 (x^k \circ \psi^{-1})}{\partial r^i\, \partial r^j}\big(\psi(q)\big) .
+> $$
+>
+> The function $x^k \circ \psi^{-1}$ is smooth on the open set $\psi(W)$ (Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-1|§19.1]]); it is the $k$-th component of the transition map $\varphi \circ \psi^{-1}$. By equality of mixed partials (Clairaut's theorem) the right side is symmetric in $i$ and $j$.
+>
+> *4. Antisymmetrizing.* Exchange $i$ and $j$ in $(\dagger)$, and in the double sum rename the summation indices $k \leftrightarrow l$:
+>
+> $$
+> \frac{\partial \tilde\omega_i}{\partial y^j} = \sum_{k,l=1}^m \frac{\partial \omega_l}{\partial x^k}\, \frac{\partial x^l}{\partial y^i}\, \frac{\partial x^k}{\partial y^j} + \sum_{k=1}^m \omega_k\, \frac{\partial}{\partial y^j}\Big(\frac{\partial x^k}{\partial y^i}\Big) .
+> $$
+>
+> Subtracting this from $(\dagger)$,
+>
+> $$
+> \frac{\partial \tilde\omega_j}{\partial y^i} - \frac{\partial \tilde\omega_i}{\partial y^j} = \sum_{k,l=1}^m \Big( \frac{\partial \omega_k}{\partial x^l} - \frac{\partial \omega_l}{\partial x^k} \Big) \frac{\partial x^l}{\partial y^i}\, \frac{\partial x^k}{\partial y^j} + \sum_{k=1}^m \omega_k \Big( \frac{\partial}{\partial y^i}\Big(\frac{\partial x^k}{\partial y^j}\Big) - \frac{\partial}{\partial y^j}\Big(\frac{\partial x^k}{\partial y^i}\Big) \Big) = 0 ,
+> $$
+>
+> the first bracket vanishing by the hypothesis on the chart $(U, \varphi)$, the second by step 3. In particular this holds at $p$. As $p \in V$ and the chart $(V, \psi)$ were arbitrary, $\omega$ is closed (Definition [[§53 One-Forms#^def-53-5|§53.5]]).
+
+^pf-53-5
+
+*Uses:* [[§53 One-Forms#^prop-53-1|§53.1]], [[§29 Coordinate Derivations and the Basis Theorem#^def-29-3|Def. §29.3]], [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-2|§29.2]], [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-3|§29.3]], [[§30 The Differential in Coordinates#^cor-30-4|§30.4]], [[§28 Derivations and the Abstract Tangent Space#^def-28-1|Def. §28.1]], [[§19 Smooth Functions and Smooth Maps#^prop-19-1|§19.1]], [[§53 One-Forms#^def-53-5|Def. §53.5]]
+
+> [!theorem] Corollary §53.6: Exact One-Forms Are Closed
+> Every exact one-form on $M$ (Definition [[§53 One-Forms#^def-53-6|§53.6]]) is closed (Definition [[§53 One-Forms#^def-53-5|§53.5]]).
+>
+> *Source: not from lecture · filled in*
+>
+> *Lee: Proposition 11.44*
+
+^cor-53-6
+
+> [!proof]+ Proof
+> *(Not from lecture; filled in.)* Let $\omega = df$ with $f \in C^\infty(M)$, and let $(U, \varphi = (x^j))$ be any chart, with $\omega = \sum_j \omega_j\, dx^j$ on $U$. By Proposition [[§53 One-Forms#^prop-53-3|§53.3]], $df = \sum_j (\partial f/\partial x^j)\, dx^j$ on $U$, and the coefficients of a rough section in a chart are unique, $\omega_j(p) = \omega_p(\partial/\partial x^j|_p)$ (Proposition [[§53 One-Forms#^prop-53-1|§53.1]](1)); so $\omega_j = \partial f/\partial x^j$ on $U$. The restriction $f|_U \in C^\infty(U)$ has the same partial derivatives on $U$, both being computed from $f \circ \varphi^{-1}$ on $\varphi(U)$ (Definition [[§29 Coordinate Derivations and the Basis Theorem#^def-29-3|§29.3]]); so $\omega = \sum_j (\partial (f|_U)/\partial x^j)\, dx^j = d(f|_U)$ on the chart domain $U$ (Proposition [[§53 One-Forms#^prop-53-3|§53.3]] on the manifold $U$). Proposition [[§53 One-Forms#^prop-53-4|§53.4]], applied to $f|_U$, gives $\partial\omega_j/\partial x^k = \partial\omega_k/\partial x^j$ on $U$ for all $j, k$. As the chart was arbitrary, $\omega$ is closed. (For forms of every degree this is Lemma [[§82 De Rham Cohomology#^lem-82-1|§82.1]].)
+
+^pf-53-6
+
+*Uses:* [[§53 One-Forms#^prop-53-3|§53.3]], [[§53 One-Forms#^prop-53-1|§53.1]], [[§29 Coordinate Derivations and the Basis Theorem#^def-29-3|Def. §29.3]], [[§53 One-Forms#^prop-53-4|§53.4]], [[§82 De Rham Cohomology#^lem-82-1|§82.1]]
+
 > [!remark] Remark: The Condition Is Not Sufficient
-> The mixed-partials condition is necessary but not sufficient, and this is the beginning of de Rham theory: whether it suffices depends on the topology of the domain. In the words of Definitions [[§53 One-Forms#^def-53-5|§53.5]] and [[§53 One-Forms#^def-53-6|§53.6]]: an exact one-form is closed, but a closed one-form need not be exact. Example [[§53 One-Forms#^ex-53-3|§53.3]] below works out the standard example, the form $\omega = (x\,dy - y\,dx)/(x^2+y^2)$ on $\mathbb{R}^2 \setminus \{0\}$, and the role of the hole at the origin.
+> The mixed-partials condition is necessary but not sufficient, and this is the beginning of de Rham theory: whether it suffices depends on the topology of the domain. In the words of Definitions [[§53 One-Forms#^def-53-5|§53.5]] and [[§53 One-Forms#^def-53-6|§53.6]]: an exact one-form is closed (Corollary [[§53 One-Forms#^cor-53-6|§53.6]]), but a closed one-form need not be exact. Example [[§53 One-Forms#^ex-53-3|§53.3]] below works out the standard example, the form $\omega = (x\,dy - y\,dx)/(x^2+y^2)$ on $\mathbb{R}^2 \setminus \{0\}$, and the role of the hole at the origin.
 
 ^rem-53-1
 
 > [!example] Example §53.3: The Angle Form on the Punctured Plane
-> This is the standard example of the remark above (Lee, Example 11.36), written out. The form is $\omega = (x\,dy - y\,dx)/(x^2+y^2)$ on $\mathbb{R}^2 \setminus \{0\}$. The words *closed* and *exact* are those of Definitions [[§53 One-Forms#^def-53-5|§53.5]] and [[§53 One-Forms#^def-53-6|§53.6]]. Proposition [[§53 One-Forms#^prop-53-4|§53.4]] says exact $\Rightarrow$ closed. This example shows closed $\not\Rightarrow$ exact: both mixed partials of $\omega$ equal $(y^2 - x^2)/(x^2 + y^2)^2$ (step 3), while $\omega$ takes the value $1$ on the velocity of the unit circle ([[§31 Tangent Vectors as Velocities of Curves|§31]]) at every time (step 5), which a $df$ cannot do along a closed curve (step 6).
+> This is the standard example of the remark above (Lee, Example 11.36), written out. The form is $\omega = (x\,dy - y\,dx)/(x^2+y^2)$ on $\mathbb{R}^2 \setminus \{0\}$. The words *closed* and *exact* are those of Definitions [[§53 One-Forms#^def-53-5|§53.5]] and [[§53 One-Forms#^def-53-6|§53.6]]. Corollary [[§53 One-Forms#^cor-53-6|§53.6]] says exact $\Rightarrow$ closed. This example shows closed $\not\Rightarrow$ exact: both mixed partials of $\omega$ equal $(y^2 - x^2)/(x^2 + y^2)^2$ (step 3), while $\omega$ takes the value $1$ on the velocity of the unit circle ([[§31 Tangent Vectors as Velocities of Curves|§31]]) at every time (step 5), which a $df$ cannot do along a closed curve (step 6).
 >
 > 1. *The manifold.* $M = \mathbb{R}^2 \setminus \{0\}$, an open subset of $\mathbb{R}^2$, hence an open submanifold (Definition [[§37 Regular Submanifolds#^def-37-1|§37.1]]), with the single chart $\mathrm{id}_M$ and coordinates $x, y$. Its coordinate derivations $\partial_x, \partial_y$ are the ordinary partial derivatives.
 > 2. *The one-form.* $\omega = a\, dx + b\, dy$ with coefficient functions
@@ -329,7 +414,7 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 > \frac{\partial a}{\partial y} = -\frac{(x^2 + y^2) - y \cdot 2y}{(x^2 + y^2)^2} = \frac{y^2 - x^2}{(x^2 + y^2)^2} ,
 > $$
 >
-> so $\partial a/\partial y = \partial b/\partial x$ on $M$: the necessary condition of Proposition [[§53 One-Forms#^prop-53-4|§53.4]] holds. (Compare $\theta = \tfrac12(x\,dy - y\,dx)$ of Example [[§53 One-Forms#^ex-53-2|§53.2]], where the two sides are $\tfrac12$ and $-\tfrac12$.)
+> so $\partial a/\partial y = \partial b/\partial x$ on $M$: the condition of Definition [[§53 One-Forms#^def-53-5|§53.5]] holds in the chart $\mathrm{id}_M$, whose domain is all of $M$, so $\omega$ is closed by Proposition [[§53 One-Forms#^prop-53-5|§53.5]]. (Compare $\theta = \tfrac12(x\,dy - y\,dx)$ of Example [[§53 One-Forms#^ex-53-2|§53.2]], where the two sides are $\tfrac12$ and $-\tfrac12$.)
 >
 > 4. *The test curve.* $c : \mathbb{R} \to M$, $c(t) = (\cos t, \sin t)$, the unit circle run once around in time $2\pi$. It is smooth and lands in $M$ ($|c(t)| = 1$). Its velocity at time $t$ (Definition [[§31 Tangent Vectors as Velocities of Curves#^def-31-3|§31.3]]) is the tangent vector (Proposition [[§31 Tangent Vectors as Velocities of Curves#^prop-31-1|§31.1]], components $(x \circ c)'(t)$, $(y \circ c)'(t)$)
 >
@@ -363,7 +448,7 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 >
 > so $\omega = r^2\, d\vartheta / r^2 = d\vartheta$ on $U$: on the slit plane $\omega$ *is* exact, with $f = \vartheta$. The obstruction is global: going once around the hole, $\vartheta$ increases by $2\pi$ (step 6), so it cannot be continued continuously across the slit, where it jumps from near $\pi$ (just above) to near $-\pi$ (just below). Any $f$ with $df = \omega$ on all of $M$ would be such a continuation (two functions with the same differential on a connected open set differ by a constant: Proposition [[§30 The Differential in Coordinates#^prop-30-11|§30.11]], applied to their difference).
 >
-> 8. *Why the hole matters.* On $\mathbb{R}^2$ itself, or on any star-shaped open set (a disk, the slit plane $U$), a closed form is exact (Poincaré lemma; Lee, Theorem 11.49; in these notes Corollary [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9|§88.9]] for balls and Corollary [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-8|§88.8]] for contractible open sets, proved much later). $M$ is not star-shaped, and step 6 shows the lemma cannot extend to it: whether closed forms are exact depends on the topology of the domain, which is what de Rham cohomology measures.
+> 8. *Why the hole matters.* On $\mathbb{R}^2$ itself, or on any star-shaped open set (a disk, the slit plane $U$), a closed form is exact (Poincaré lemma; Lee, Theorem 11.49; in these notes Corollary [[§89 Homotopy Invariance of De Rham Cohomology#^cor-89-10|§89.10]] for balls and Corollary [[§89 Homotopy Invariance of De Rham Cohomology#^cor-89-9|§89.9]] for contractible open sets, proved much later). $M$ is not star-shaped, and step 6 shows the lemma cannot extend to it: whether closed forms are exact depends on the topology of the domain, which is what de Rham cohomology measures.
 >
 > *Source: not from lecture · added on request*
 
@@ -394,7 +479,7 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 > (F^*\theta)_p = F_p^*\big(\theta_{F(p)}\big), \qquad (F^*\theta)_p(v) = \theta_{F(p)}\big(F_{*p}v\big) .
 > $$
 >
-> It is smooth, hence a one-form, by [[§53 One-Forms#^prop-53-6|Proposition §53.6]] below.
+> It is smooth, hence a one-form, by [[§53 One-Forms#^prop-53-8|Proposition §53.8]] below.
 >
 > *Lee: Ch. 11, Pullbacks of Covector Fields*
 
@@ -403,15 +488,15 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 > [!remark]- Connections
 > - At each point $F_p^{\ast}$ is the dual map of $F_{\ast p}$: [[§12 Duality#^ladr-3-118|LADR 3.118]]. On open subsets of $\mathbb{R}^n$: [[§37 The Algebra of Differential Forms#^def-37-3|452 Def. §37.3]].
 
-> [!theorem] Corollary §53.5: Pullback Commutes with $d$
+> [!theorem] Corollary §53.7: Pullback Commutes with $d$
 > Let $F : M \to N$ be smooth and $f \in C^\infty(N)$. Then $F^{\ast}(df) = d(F^{\ast}f)$ as one-forms on $M$.
 >
 > *Lee: Proposition 11.25*
 
-^cor-53-5
+^cor-53-7
 
 > [!proof]+ Proof
-> *(Lecture 15 stated it in this form: the pullback map commutes with $d$.)* Both sides are sections of $T^{\ast}M$, and two sections are equal when their values agree at every point; so fix $p \in M$ and compute the two values.
+> *(Lecture 15 stated it in this form: the pullback map commutes with $d$.)* Both sides are rough sections of $T^{\ast}M$ (Definition [[§53 One-Forms#^def-53-8|§53.8]] and Proposition [[§53 One-Forms#^prop-53-3|§53.3]]), and two rough sections are equal when their values agree at every point; so fix $p \in M$ and compute the two values.
 >
 > *Left side.* By Proposition [[§53 One-Forms#^prop-53-3|§53.3]], $df$ is a one-form on $N$ whose value at $F(p)$ is $df_{F(p)}$. By Definition [[§53 One-Forms#^def-53-8|§53.8]] with $\theta = df$,
 >
@@ -421,13 +506,13 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 >
 > *Right side.* By Definition [[§53 One-Forms#^def-53-7|§53.7]], $F^{\ast}f = f \circ F$, which is smooth on $M$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]); so $d(F^{\ast}f)$ is a one-form on $M$ (Proposition [[§53 One-Forms#^prop-53-3|§53.3]]) with value $d(f \circ F)_p$ at $p$.
 >
-> *Comparison.* Proposition [[§34 The Cotangent Space from Germs#^prop-34-7|§34.7]], applied to this $F$, the point $p$, and $f$ (smooth on $N$, so in particular near $F(p)$), gives $F_p^{\ast}\big(df_{F(p)}\big) = d(f \circ F)_p$ in $T_p^{\ast}M$. So the two sides agree at $p$, and $p$ was arbitrary.
+> *Comparison.* Proposition [[§34 The Cotangent Space from Germs#^prop-34-7|§34.7]], applied to this $F$, the point $p$, and $f$ (smooth on $N$, so in particular near $F(p)$), gives $F_p^{\ast}\big(df_{F(p)}\big) = d(f \circ F)_p$ in $T_p^{\ast}M$. So the two sides agree at $p$, and $p$ was arbitrary. The right side $d(F^{\ast}f)$ is a one-form, so the left side is smooth as well, and the equality holds as one-forms; the smoothness of $F^{\ast}(df)$ is also a case of Proposition [[§53 One-Forms#^prop-53-8|§53.8]] below.
 
-^pf-53-5
+^pf-53-7
 
-*Uses:* [[§53 One-Forms#^def-53-7|Def. §53.7]], [[§53 One-Forms#^def-53-8|Def. §53.8]], [[§53 One-Forms#^prop-53-3|§53.3]], [[§34 The Cotangent Space from Germs#^prop-34-7|§34.7]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]
+*Uses:* [[§53 One-Forms#^def-53-7|Def. §53.7]], [[§53 One-Forms#^def-53-8|Def. §53.8]], [[§53 One-Forms#^prop-53-3|§53.3]], [[§34 The Cotangent Space from Germs#^prop-34-7|§34.7]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§53 One-Forms#^prop-53-8|§53.8]]
 
-> [!theorem] Proposition §53.6: Pullbacks in Coordinates
+> [!theorem] Proposition §53.8: Pullbacks in Coordinates
 > Let $F : M \to N$ be smooth and $\theta$ a one-form on $N$. In charts $(U, (x^i))$ on $M$ and $(V, (y^j))$ on $N$ with $F(U) \subseteq V$, with $F^j = y^j \circ F$ and $\theta = \sum_j \theta_j\, dy^j$ on $V$,
 >
 > $$
@@ -450,7 +535,7 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 >
 > In particular $F^{\ast}\theta$ is smooth whenever $\theta$ is.
 
-^prop-53-6
+^prop-53-8
 
 > [!proof]+ Proof
 > *(Not from lecture; filled in.)* Let $(U, \varphi = (x^i))$ and $(V, \psi = (y^j))$ be the charts, with $F(U) \subseteq V$ so that $F^j = y^j \circ F$ is defined on $U$ (otherwise replace $U$ by $U \cap F^{-1}(V)$, open since $F$ is continuous; the restriction of $\varphi$ to it is a smooth chart by Lemma [[§17 Differentiable Structures#^lem-17-7|§17.7]](1)). Write $\theta = \sum_j \theta_j\, dy^j$ on $V$, with $\theta_j(q) = \theta_q(\partial/\partial y^j|_q)$ (Proposition [[§53 One-Forms#^prop-53-1|§53.1]]), and let $c_i = \sum_j (\theta_j \circ F)\, \partial F^j/\partial x^i$ be the coefficients on the right. Two things are claimed: the identity on $U$, and the smoothness of $F^{\ast}\theta$.
@@ -469,7 +554,7 @@ This is familiar from multivariable calculus: not every vector field is a gradie
 >
 > *Smoothness.* Let $\theta$ be smooth. By Proposition [[§53 One-Forms#^prop-53-1|§53.1]] the $\theta_j$ are smooth on $V$, so $\theta_j \circ F$ is smooth on $U$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], with $F|_U : U \to V$). By Proposition [[§30 The Differential in Coordinates#^prop-30-1|§30.1]], $F^j \circ \varphi^{-1} = \tilde F^j$, a component of the coordinate representation $\tilde F = \psi \circ F \circ \varphi^{-1}$, which is smooth (Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-2|§19.2]]); so $F^j$ is smooth on $U$ (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-2|§19.2]]), and Lemma [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-3|§29.3]], applied to $F^j \in C^\infty(U)$, gives $\partial F^j/\partial x^i \in C^\infty(U)$, with $(\partial F^j/\partial x^i) \circ \varphi^{-1} = \partial \tilde F^j/\partial r^i$ on $\varphi(U)$. Sums and products of smooth functions are smooth, so each $c_i$ is smooth on $U$, and $F^{\ast}\theta$ is smooth on $U$ by Proposition [[§53 One-Forms#^prop-53-1|§53.1]](3). Every $p \in M$ lies in such a $U$: Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-3|§19.3]], applied to $F$ at $p$, gives smooth charts $(U, \varphi)$ at $p$ and $(V, \psi)$ at $F(p)$ with $F(U) \subseteq V$. So $F^{\ast}\theta$ is smooth on $M$.
 
-^pf-53-6
+^pf-53-8
 
 *Uses:* [[§17 Differentiable Structures#^lem-17-7|§17.7]], [[§53 One-Forms#^prop-53-1|§53.1]], [[§21 Linear Algebra Toolkit#^prop-21-1|§21.1]], [[§33 Covectors in Coordinates#^lem-33-1|§33.1]], [[§53 One-Forms#^def-53-8|Def. §53.8]], [[§30 The Differential in Coordinates#^thm-30-2|§30.2]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§30 The Differential in Coordinates#^prop-30-1|§30.1]], [[§19 Smooth Functions and Smooth Maps#^prop-19-2|§19.2]], [[§19 Smooth Functions and Smooth Maps#^def-19-2|Def. §19.2]], [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-3|§29.3]], [[§19 Smooth Functions and Smooth Maps#^lem-19-3|§19.3]]
 

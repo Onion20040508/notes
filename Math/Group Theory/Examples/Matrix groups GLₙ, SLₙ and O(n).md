@@ -28,17 +28,17 @@ The general linear group $GL_n(k)$ of invertible $n \times n$ matrices over a fi
 - Normal and non-normal subgroups of $GL_2(\mathbb{R})$ ([[§39 Sources of Normal Subgroups#^prop-39-9|§39]])
 - $GL_n(k)/SL_n(k) \cong k^\times$ ([[§41 The First and Second Isomorphism Theorems#^ex-41-2|§41]])
 - The projective special linear group $PSL_n(F) = SL_n(F)/Z$ ([[§43 Simple Groups#^def-43-2|§43]])
-- $PSL_n(F)$ is simple, with two exceptions ([[§43 Simple Groups#^thm-43-13|§43]])
+- $PSL_n(F)$ is simple, with two exceptions ([[§43 Simple Groups#^thm-43-12|§43]])
 - The exceptions: $PSL_2(\mathbb{F}_2) \cong S_3$ and $PSL_2(\mathbb{F}_3) \cong A_4$ ([[§43 Simple Groups#^ex-43-3|§43]])
 - Rotations by $\pm 90^\circ$ are conjugate in $GL_2(\mathbb{R})$ but not in $SL_2(\mathbb{R})$ ([[§44 Conjugacy in a Normal Subgroup#^ex-44-2|§44]])
 - $GL_2^+(\mathbb{R})/\{\text{scalars}\} \cong PSL_2(\mathbb{R})$ by the Second Isomorphism Theorem ([[§45 S₃, S₄, A₄ and A₅#^ex-45-3|§45]])
 - $\det$ is a character of $GL_n(k)$ ([[§46 Characters#^ex-46-1|§46]])
 - Characters are the representations into $GL_1(k) = k^\times$ ([[§46 Characters#^rem-46-4|§46]])
-- The unitriangular matrices are a Sylow $p$-subgroup of $GL_n(\mathbb{F}_p)$ ([[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]])
+- The unitriangular matrices are a Sylow $p$-subgroup of $GL_n(\mathbb{F}_p)$ ([[§54 p-Groups and Sylow Subgroups#^prop-54-6|§54.6]])
 
 ## Chapter by chapter
 
-Revisit parts for $GL_n$, chapter by chapter: [[§5 A Zoo of Subgroups#GLₙ, SLₙ and O(n)|Chapter 1]] · [[§19 S₃, ℤ∕nℤ and Uₙ#GLₙ, SLₙ and O(n)|Chapter 4]] · [[§23 S₃, Aₙ, Uₙ and GLₙ#GLₙ, SLₙ and O(n)|Chapter 5]] · [[§32 Linear Groups, the Cube, S₃ and A₄#GLₙ, SLₙ and O(n)|Chapter 6]] · [[§36 S₃, S₄ and GLₙ#GLₙ, SLₙ and O(n)|Chapter 7]] · [[§45 S₃, S₄, A₄ and A₅#GLₙ, SLₙ and O(n)|Chapter 8]] · [[§53 S₃, S₄, Aₙ and GLₙ#GLₙ, SLₙ and O(n)|Chapter 9]]; the Sylow part of Chapter 9 has one more item ([[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]]), after the revisit part.
+Revisit parts for $GL_n$, chapter by chapter: [[§5 A Zoo of Subgroups#GLₙ, SLₙ and O(n)|Chapter 1]] · [[§19 S₃, ℤ∕nℤ and Uₙ#GLₙ, SLₙ and O(n)|Chapter 4]] · [[§23 S₃, Aₙ, Uₙ and GLₙ#GLₙ, SLₙ and O(n)|Chapter 5]] · [[§32 Linear Groups, the Cube, S₃ and A₄#GLₙ, SLₙ and O(n)|Chapter 6]] · [[§36 S₃, S₄ and GLₙ#GLₙ, SLₙ and O(n)|Chapter 7]] · [[§45 S₃, S₄, A₄ and A₅#GLₙ, SLₙ and O(n)|Chapter 8]] · [[§53 S₃, S₄, Aₙ and GLₙ#GLₙ, SLₙ and O(n)|Chapter 9]]; the Sylow part of Chapter 9 has one more item ([[§54 p-Groups and Sylow Subgroups#^prop-54-6|§54.6]]), after the revisit part.
 
 ## $GL_n(k)$ is a group, non-abelian for $n \geq 2$
 ![[§3 Basic Examples of Groups#^def-3-6]]
@@ -111,7 +111,7 @@ Revisit parts for $GL_n$, chapter by chapter: [[§5 A Zoo of Subgroups#GLₙ, SL
 ![[§43 Simple Groups#^def-43-2]]
 
 ## $PSL_n(F)$ is simple, with two exceptions
-![[§43 Simple Groups#^thm-43-13]]
+![[§43 Simple Groups#^thm-43-12]]
 
 ## The exceptions: $PSL_2(\mathbb{F}_2) \cong S_3$ and $PSL_2(\mathbb{F}_3) \cong A_4$
 ![[§43 Simple Groups#^ex-43-3]]
@@ -129,4 +129,4 @@ Revisit parts for $GL_n$, chapter by chapter: [[§5 A Zoo of Subgroups#GLₙ, SL
 ![[§46 Characters#^rem-46-4]]
 
 ## The unitriangular matrices are a Sylow $p$-subgroup of $GL_n(\mathbb{F}_p)$
-![[§54 p-Groups and Sylow Subgroups#^prop-54-5]]
+![[§54 p-Groups and Sylow Subgroups#^prop-54-6]]

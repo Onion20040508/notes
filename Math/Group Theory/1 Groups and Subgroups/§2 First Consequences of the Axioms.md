@@ -64,10 +64,12 @@ tags: [group-theory, math493]
 *Conjugation relabels. The top row is $h_1 = (2\,3)$ (blue); the gray arrows are the relabeling $g = (1\,2)$. Carried along $g$, the swap $2 \leftrightarrow 3$ becomes the swap of $g(2) = 1$ and $g(3) = 3$, i.e. $h_2 = g h_1 g^{-1} = (1\,3)$ (red). Across-then-down equals down-then-across, which is $g h_1 = h_2 g$ — and still $h_1 \neq h_2$.*
 
 > [!remark]- Connections
-> - Revisited with cycle notation: [[§13 The Symmetric Group S₃#^ex-13-1|The Mixed Hypothesis of WS 1.1, Revisited]]; the general rule: [[§12 Multiplying and Conjugating Cycles#^prop-12-1|Conjugation Relabels a Cycle]].
+> - Revisited with cycle notation: [[§13 Subgroups of S₃#^ex-13-1|The Mixed Hypothesis of WS 1.1, Revisited]]; the general rule: [[§12 Multiplying and Conjugating Cycles#^prop-12-1|Conjugation Relabels a Cycle]].
 
 > [!remark] Remark: Left vs. Right; Conjugation
 > The moral of [[§2 First Consequences of the Axioms#^prop-2-1|part (2)]]: in a non-abelian group, “multiply both sides by $g^{-1}$” is only valid on the *same side* of both expressions; multiplying on opposite sides transports an element to its *conjugate* $g h g^{-1}$ instead of cancelling it. In an abelian group the mixed hypothesis *does* give $h_1 = h_2$. Conjugation — and the way conjugating a permutation “relabels” the objects it moves, as in [[§2 First Consequences of the Axioms#^ex-2-1|The Mixed Hypothesis Does Not Cancel]] — will become a central tool later ([[§38 Normal Subgroups#^def-38-1|normal subgroups]], [[§33 Conjugacy Classes#^def-33-1|conjugacy classes]]).
+>
+> *Source: WS 1.1*
 
 ^rem-2-1
 
@@ -115,6 +117,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: The Uniqueness Technique
 > [[§2 First Consequences of the Axioms#^prop-2-3|WS 1.3]] gives the standard technique for computing inverses: since the inverse of $x$ is *unique*, to prove $y = x^{-1}$ it suffices to verify that $y$ satisfies the defining property $x y = y x = e$. [[§2 First Consequences of the Axioms#^prop-2-4|WS 1.4]] and [[§4 Subgroups#^prop-4-5|1.5]] below, and the identity $(AB)^{-1} = B^{-1} A^{-1}$ for [[§10 Invertibility and Isomorphisms#^ladr-3-80|matrices]], are all proved this way. (Compare the [[§26 Algebra Prerequisites꞉ Groups#^prop-26-4|590 notes]], where the same pattern proves bijectivity via a two-sided inverse.)
+>
+> *Source: WS 1.3*
 
 ^rem-2-2
 
@@ -145,6 +149,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Corollary §2.5: Inverse of a Product of $n$ Elements
 > For $g_1, \ldots, g_n \in G$:  $(g_1 g_2 \cdots g_n)^{-1} = g_n^{-1} \cdots g_2^{-1} g_1^{-1}$.
+>
+> *Source: WS 1.4; the n-fold case not from class*
 
 ^cor-2-5
 
@@ -157,6 +163,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Socks and Shoes
 > The order reversal is forced in non-abelian groups: to undo “put on socks, then shoes,” remove shoes first.
+>
+> *Source: not from class*
 
 ^rem-2-3
 
@@ -177,8 +185,11 @@ tags: [group-theory, math493]
 ^pf-2-6
 
 *Uses:* [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]], [[§2 First Consequences of the Axioms#^prop-2-3|§2.3]]
+
 > [!remark] Remark: Why One-Sided Suffices Here but Not in General
 > In a group, checking $ab = e$ alone certifies $b = a^{-1}$; the other equation $ba = e$ comes free. This is special to groups (it uses that $a$ already *has* a two-sided inverse). In monoids — e.g. functions $X \to X$ under composition for infinite $X$ — a one-sided inverse need not be two-sided (Example [[§2 First Consequences of the Axioms#^ex-2-2|§2.2]]).
+>
+> *Source: not from class*
 
 ^rem-2-4
 
@@ -190,6 +201,8 @@ tags: [group-theory, math493]
 > **A left inverse.** Define $t \colon \mathbb{N} \to \mathbb{N}$ by $t(n_0) = n_0$ and $t(n) = n - 1$ for $n > n_0$ (then $n - 1 \geq n_0$, so $t(n) \in \mathbb{N}$). For every $n \in \mathbb{N}$, $s(n) = n + 1 > n_0$, hence $t(s(n)) = (n + 1) - 1 = n$. So $t \circ s = \operatorname{id}_{\mathbb{N}}$.
 >
 > **No right inverse.** Suppose $r \colon \mathbb{N} \to \mathbb{N}$ satisfied $s \circ r = \operatorname{id}_{\mathbb{N}}$. Then $n_0 = s(r(n_0)) = r(n_0) + 1 \geq n_0 + 1$, a contradiction. In particular the left inverse $t$ is not two-sided: $s(t(n_0)) = n_0 + 1 \neq n_0$, so $s \circ t \neq \operatorname{id}_{\mathbb{N}}$.
+>
+> *Source: not from class*
 
 ^ex-2-2
 
@@ -216,6 +229,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Corollary §2.8: Latin Square Property
 > In the multiplication table of a finite group, every element appears exactly once in each row and exactly once in each column; that is, the table is a *Latin square*.
+>
+> *Source: not from class; attribution uncertain*
 
 ^cor-2-8
 
@@ -225,6 +240,7 @@ tags: [group-theory, math493]
 ^pf-2-8
 
 *Uses:* [[§2 First Consequences of the Axioms#^prop-2-7|§2.7]]
+
 The Latin square property is visible in the $S_3$ table ([[§10 Cycle Notation and the Group S₃|§10]]). Its converse fails:
 
 > [!example] Example §2.3: A Latin Square That Is Not a Group Table
@@ -245,10 +261,12 @@ The Latin square property is visible in the $S_3$ table ([[§10 Cycle Notation a
 > $$
 >
 > (It has no identity element either: an identity $e$ would need row $e$ to read $0, 1, 2$, and no row does.) So no group has this table, although the table has the property of Corollary [[§2 First Consequences of the Axioms#^cor-2-8|§2.8]].
+>
+> *Source: not from class*
 
 ^ex-2-3
 
 *Uses:* [[§2 First Consequences of the Axioms#^prop-2-7|§2.7]]
 
 > [!remark]- Connections
-> - Multiplication tables are defined and computed in [[§14 Multiplication Tables#^def-14-1|Multiplication Table]]; the unit-group analogue (finiteness plus cancellation): [[§8 Invertibility and Unit Groups#^prop-8-2|Multiplication by a Nonzero Class Permutes the Nonzero Classes]].
+> - Multiplication tables are defined and computed in [[§14 Multiplication Tables#^def-14-1|Multiplication Table]]; the unit-group analogue (finiteness plus cancellation): [[§8 Invertibility and Unit Groups#^prop-8-4|Multiplication by a Nonzero Class Permutes the Nonzero Classes]].

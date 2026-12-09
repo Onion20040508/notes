@@ -63,7 +63,7 @@ $G$ is abelian (commutative) if $ab = ba$ for all $a, b \in G$; commutativity is
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§1 The Definition of a Group#^def-1-2|§1.2]]; commuting pairs, Definition [[§16 Isomorphisms#^def-16-2|§16.2]]; the $+$ convention, remark [[§1 The Definition of a Group#^rem-1-1|Notation]].
 > - Non-abelian: $S_n$ ($n \geq 3$), with $(1\,2)(2\,3) \neq (2\,3)(1\,2)$; $GL_n(k)$ ($n \geq 2$), with two elementary matrices, verification after Definition [[§3 Basic Examples of Groups#^def-3-6|§3.6]].
-> - Characterizations: Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|§18.4]], Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-5|§18.5]]; mixed hypothesis: Proposition [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]].
+> - Characterizations: Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|§18.4]], Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|§18.4]]; mixed hypothesis: Proposition [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]].
 
 #### The additive groups ℤ, ℚ, ℝ · P1
 
@@ -108,7 +108,7 @@ A field is a set $k$ with $+$ and $\cdot$ such that $(k, +)$ and $(k \setminus \
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§3 Basic Examples of Groups#^def-3-3|§3.3]]; Proposition [[§3 Basic Examples of Groups#^prop-3-1|§3.1]] ($a \cdot 0 = a(0+0)$, cancel in $(k, +)$).
-> - Proposition [[§8 Invertibility and Unit Groups#^prop-8-4|§8.4]]: $\mathbb{Z}/n\mathbb{Z}$ is a field iff $n$ is prime; in $\mathbb{Z}/6\mathbb{Z}$, $[2][3] = [0]$.
+> - Proposition [[§8 Invertibility and Unit Groups#^prop-8-5|§8.5]]: $\mathbb{Z}/n\mathbb{Z}$ is a field iff $n$ is prime; in $\mathbb{Z}/6\mathbb{Z}$, $[2][3] = [0]$.
 
 #### Multiplicative group of a field · P1
 
@@ -122,7 +122,7 @@ $k^\times = (k \setminus \{0\}, \cdot)$ is a group by condition (2) of the field
 - [ ] Q4 **[why]** Why is $(\mathbb{R}, \times)$ not a group, while $(\mathbb{R}_{>0}, \times)$ is?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§3 Basic Examples of Groups#^def-3-4|§3.4]]; $\mathbb{F}_p^\times = U_p$, Proposition [[§8 Invertibility and Unit Groups#^prop-8-4|§8.4]].
+> - Definition [[§3 Basic Examples of Groups#^def-3-4|§3.4]]; $\mathbb{F}_p^\times = U_p$, Proposition [[§8 Invertibility and Unit Groups#^prop-8-5|§8.5]].
 > - $\mathbb{R}^\times \cong \mathbb{R}_{>0} \times \mathbb{Z}/2\mathbb{Z}$ by $x \mapsto (|x|, \text{sign})$, Proposition [[§16 Isomorphisms#^prop-16-10|§16.10]] (WS 2.8).
 
 #### Symmetric groups · P1
@@ -298,7 +298,7 @@ $g$ has finite order if $g^N = e$ for some $N \geq 1$, and $\operatorname{ord}(g
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§4 Subgroups#^def-4-7|§4.7]]; Proposition [[§4 Subgroups#^prop-4-10|§4.10]] (pigeonhole).
-> - Kernel of $k \mapsto g^k$ is $\operatorname{ord}(g)\mathbb{Z}$: Proposition [[§17 Cyclic Groups#^prop-17-3|§17.3]](2); $\operatorname{ord}(g^k) = n/\gcd(n, k)$: Proposition [[§17 Cyclic Groups#^prop-17-5|§17.5]].
+> - Kernel of $k \mapsto g^k$ is $\operatorname{ord}(g)\mathbb{Z}$: Proposition [[§17 Cyclic Groups#^prop-17-4|§17.4]](2); $\operatorname{ord}(g^k) = n/\gcd(n, k)$: Proposition [[§17 Cyclic Groups#^prop-17-6|§17.6]].
 > - Disjoint cycles: order is the lcm, Proposition [[§11 Disjoint Cycle Decomposition#^prop-11-4|§11.4]].
 
 #### Cyclic group · P1
@@ -314,7 +314,7 @@ $G$ is cyclic if $G = \langle g \rangle$ for some $g$ (a generator); e.g. $\math
 - [ ] Q5 **[use]** How many generators does $\mathbb{Z}/12\mathbb{Z}$ have, and which?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§4 Subgroups#^def-4-8|§4.8]]; Theorem [[§17 Cyclic Groups#^thm-17-1|§17.1]], Corollary [[§17 Cyclic Groups#^cor-17-2|§17.2]], Corollary [[§17 Cyclic Groups#^cor-17-6|§17.6]].
+> - Definition [[§4 Subgroups#^def-4-8|§4.8]]; Theorem [[§17 Cyclic Groups#^thm-17-2|§17.2]], Corollary [[§17 Cyclic Groups#^cor-17-3|§17.3]], Corollary [[§17 Cyclic Groups#^cor-17-7|§17.7]].
 > - $U_7 = \langle 3 \rangle$, $U_8$ not cyclic: Proposition [[§16 Isomorphisms#^prop-16-8|§16.8]]; $U_{10} = \langle 3 \rangle$, $U_{15}$ not cyclic: Example [[§22 The Structure of Uₙ#^ex-22-1|§22.1]].
 
 ### Priority 3 · lectures and class exercises
@@ -371,7 +371,7 @@ If $gh_1 = gh_2$ (or $h_1g = h_2g$) then $h_1 = h_2$; if $gh_1 = h_2g$ then $h_2
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: multiply both sides on the same side by $g^{-1}$; G6 (conjugation) for part (2).
 > - $g^{-1}(gh_1) = (g^{-1}g)h_1 = eh_1 = h_1$.
-> - Example [[§2 First Consequences of the Axioms#^ex-2-1|§2.1]]: $g = (1\,2)$, $h_1 = (2\,3)$, $h_2 = (1\,3)$; Example [[§13 The Symmetric Group S₃#^ex-13-1|§13.1]] via Proposition [[§12 Multiplying and Conjugating Cycles#^prop-12-1|§12.1]].
+> - Example [[§2 First Consequences of the Axioms#^ex-2-1|§2.1]]: $g = (1\,2)$, $h_1 = (2\,3)$, $h_2 = (1\,3)$; Example [[§13 Subgroups of S₃#^ex-13-1|§13.1]] via Proposition [[§12 Multiplying and Conjugating Cycles#^prop-12-1|§12.1]].
 
 #### Uniqueness of the identity · P1
 
@@ -504,7 +504,7 @@ The subgroups of $(\mathbb{Z}, +)$ are exactly $n\mathbb{Z}$, $n = 0, 1, 2, \ldo
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: smallest positive element plus division algorithm (G14).
 > - $r = h - qn \in H$, $0 \leq r < n$, so $r = 0$ by minimality.
-> - Lemma [[§6 Divisibility and Congruence#^lem-6-1|§6.1]]; in $\mathbb{R}$ the infimum may be $0$: Proposition [[§5 A Zoo of Subgroups#^prop-5-3|§5.3]]. Remark [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^rem-9-2|The Division-Algorithm Pattern]].
+> - Lemma [[§6 Divisibility and Congruence#^lem-6-1|§6.1]]; in $\mathbb{R}$ the infimum may be $0$: Proposition [[§5 A Zoo of Subgroups#^prop-5-3|§5.3]]. Remark [[§9 Unique Factorization and the Chinese Remainder Theorem#^rem-9-2|The Division-Algorithm Pattern]].
 
 #### Subgroups of ℤ² · P1
 
@@ -575,7 +575,7 @@ For $a, b$ not both $0$ with $d = \gcd(a, b)$: $\langle a, b \rangle = a\mathbb{
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G14 (Bézout from the classification of subgroups of $\mathbb{Z}$).
 > - $a, b \in e\mathbb{Z}$ so $e$ is a common divisor; $e = ax + by$ so $d \mid e$.
-> - Remark [[§5 A Zoo of Subgroups#^rem-5-1|The Dependency of U_n on Bézout]] and remark [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^rem-9-1|The Dependency Chain]].
+> - Remark [[§5 A Zoo of Subgroups#^rem-5-1|The Dependency of U_n on Bézout]] and remark [[§9 Unique Factorization and the Chinese Remainder Theorem#^rem-9-1|The Dependency Chain]].
 
 ### Priority 3 · lectures and class exercises
 
@@ -634,7 +634,7 @@ In a field $a \cdot 0 = 0$, and $ab = 0$ implies $a = 0$ or $b = 0$, see Proposi
 > [!tip]- Hints: route of the proof in the notes
 > - $a \cdot 0 = a(0+0) = a \cdot 0 + a \cdot 0$; cancel in $(k, +)$.
 > - $b = (a^{-1}a)b = a^{-1}(ab) = a^{-1} \cdot 0 = 0$.
-> - Remark [[§3 Basic Examples of Groups#^rem-3-1|Consistency of the Field Axioms]]; $[2][3] = [0]$ in $\mathbb{Z}/6\mathbb{Z}$, Proposition [[§8 Invertibility and Unit Groups#^prop-8-4|§8.4]].
+> - Remark [[§3 Basic Examples of Groups#^rem-3-1|Consistency of the Field Axioms]]; $[2][3] = [0]$ in $\mathbb{Z}/6\mathbb{Z}$, Proposition [[§8 Invertibility and Unit Groups#^prop-8-5|§8.5]].
 
 #### A subset that is a group is a subgroup · P5
 
@@ -697,7 +697,7 @@ Every subgroup containing $g$ contains $\langle g \rangle$; and $\langle g \rang
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G1 plus induction.
 > - $g^n$ by closure; $g^{-n} = (g^{-1})^n$; $g^mg^n = g^{m+n} = g^ng^m$.
-> - Used in Theorem [[§17 Cyclic Groups#^thm-17-4|§17.4]] and Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-9|§21.9]].
+> - Used in Theorem [[§17 Cyclic Groups#^thm-17-5|§17.5]] and Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-9|§21.9]].
 
 #### Top-down characterization of ⟨g₁,…,g_k⟩ · P5
 
@@ -753,7 +753,7 @@ The residue class of $a$ is $[a] = a + n\mathbb{Z} = \{b : b \equiv a \pmod n\}$
 
 #### The cyclic group ℤ/nℤ · P1
 
-$\mathbb{Z}/n\mathbb{Z} = \{[a]\}$ with $[a] + [b] := [a + b]$ is an abelian group of order $n$, identity $[0]$, $-[a] = [-a]$, also written $C_n$, see Definition [[§7 The Group ℤ∕nℤ#^def-7-1|§7.1]]. *Source: WS 1 (examples); WS 2.*
+$\mathbb{Z}/n\mathbb{Z} = \{[a]\}$ with $[a] + [b] := [a + b]$ is an abelian group of order $n$, identity $[0]$, $-[a] = [-a]$, also written $C_n$, see Definition [[§7 The Group ℤ∕nℤ#^def-7-2|§7.2]]. *Source: WS 1 (examples); WS 2.*
 
 ^nd-def-7-1
 
@@ -764,13 +764,13 @@ $\mathbb{Z}/n\mathbb{Z} = \{[a]\}$ with $[a] + [b] := [a + b]$ is an abelian gro
 - [ ] Q5 **[use]** Of which homomorphism is $n\mathbb{Z}$ the kernel?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§7 The Group ℤ∕nℤ#^def-7-1|§7.1]]; Proposition [[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]].
+> - Definition [[§7 The Group ℤ∕nℤ#^def-7-2|§7.2]]; Proposition [[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]].
 > - $\langle [1] \rangle$; generators $[1], [5], [7], [11]$: Example [[§17 Cyclic Groups#^ex-17-4|§17.4]].
 > - $[0]$ has no inverse; restrict to $U_n$, Definition [[§8 Invertibility and Unit Groups#^def-8-4|§8.4]]. Reduction $x \mapsto [x]$: Example [[§15 Homomorphisms#^ex-15-1|§15.1]](2).
 
 #### Well-defined · P1
 
-A rule on equivalence classes computed from a representative is well defined if equivalent representatives give the same value; only then is it a function on classes, see Definition [[§7 The Group ℤ∕nℤ#^def-7-2|§7.2]]. *Source: notes; recurs from WS 2 on.*
+A rule on equivalence classes computed from a representative is well defined if equivalent representatives give the same value; only then is it a function on classes, see Definition [[§7 The Group ℤ∕nℤ#^def-7-1|§7.1]]. *Source: notes; recurs from WS 2 on.*
 
 ^nd-def-7-2
 
@@ -780,7 +780,7 @@ A rule on equivalence classes computed from a representative is well defined if 
 - [ ] Q4 **[use]** What is the general criterion for a homomorphism $\mathbb{Z} \to G$ to descend to $\mathbb{Z}/n\mathbb{Z}$?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§7 The Group ℤ∕nℤ#^def-7-2|§7.2]]; Proposition [[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]]; Proposition [[§8 Invertibility and Unit Groups#^prop-8-3|§8.3]].
+> - Definition [[§7 The Group ℤ∕nℤ#^def-7-1|§7.1]]; Proposition [[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]]; Proposition [[§8 Invertibility and Unit Groups#^prop-8-2|§8.2]].
 > - $2^4 \equiv 1 \pmod 5$ but $2^3 \not\equiv 1$; Lemma [[§7 The Group ℤ∕nℤ#^lem-7-2|§7.2]](2): need $\varphi(n) = e$.
 > - Strategy G2 (well-definedness on representatives).
 
@@ -814,7 +814,7 @@ $U_n = (\mathbb{Z}/n\mathbb{Z})^\times = \{[a] : \gcd(a, n) = 1\}$ with $[a][b] 
 - [ ] Q5 **[use]** To which product does $U_n$ decompose by the CRT?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§8 Invertibility and Unit Groups#^def-8-4|§8.4]]; Example [[§8 Invertibility and Unit Groups#^ex-8-5|§8.5]], Example [[§8 Invertibility and Unit Groups#^ex-8-2|§8.2]].
+> - Definition [[§8 Invertibility and Unit Groups#^def-8-4|§8.4]]; Example [[§8 Invertibility and Unit Groups#^ex-8-6|§8.6]], Example [[§8 Invertibility and Unit Groups#^ex-8-2|§8.2]].
 > - Proposition [[§16 Isomorphisms#^prop-16-7|§16.7]], Proposition [[§16 Isomorphisms#^prop-16-8|§16.8]], Example [[§22 The Structure of Uₙ#^ex-22-1|§22.1]].
 > - Invertibility criterion Proposition [[§8 Invertibility and Unit Groups#^prop-8-1|§8.1]]; Theorem [[§22 The Structure of Uₙ#^thm-22-2|§22.2]].
 
@@ -833,7 +833,7 @@ $\gcd(a, b)$ is the largest positive integer dividing both $a$ and $b$ (not both
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§8 Invertibility and Unit Groups#^def-8-1|§8.1]]; Corollary [[§5 A Zoo of Subgroups#^cor-5-2|§5.2]].
-> - Common divisors of $(a, n)$ and $(a + kn, n)$ coincide: membership in $U_n$ is well defined, Proposition [[§8 Invertibility and Unit Groups#^prop-8-3|§8.3]].
+> - Common divisors of $(a, n)$ and $(a + kn, n)$ coincide: membership in $U_n$ is well defined, Proposition [[§8 Invertibility and Unit Groups#^prop-8-2|§8.2]].
 
 ### Priority 3 · lectures and class exercises
 
@@ -881,8 +881,8 @@ $\varphi(n)$ is the number of $1 \leq a \leq n$ with $\gcd(a, n) = 1$, i.e. $|U_
 - [ ] Q4 **[why]** Why is $\varphi$ not monotone? How many generators does a cyclic group of order $n$ have?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§8 Invertibility and Unit Groups#^def-8-3|§8.3]]; Example [[§8 Invertibility and Unit Groups#^ex-8-5|§8.5]]; Corollary [[§22 The Structure of Uₙ#^cor-22-3|§22.3]].
-> - Generators: Corollary [[§17 Cyclic Groups#^cor-17-6|§17.6]](1).
+> - Definition [[§8 Invertibility and Unit Groups#^def-8-3|§8.3]]; Example [[§8 Invertibility and Unit Groups#^ex-8-6|§8.6]]; Corollary [[§22 The Structure of Uₙ#^cor-22-3|§22.3]].
+> - Generators: Corollary [[§17 Cyclic Groups#^cor-17-7|§17.7]](1).
 
 ## Proofs T2
 
@@ -908,7 +908,7 @@ $[a] + [b] := [a + b]$ is well defined, and $\mathbb{Z}/n\mathbb{Z}$ is an abeli
 
 #### ℤ/nℤ is a field iff n is prime · P1
 
-For $n \geq 2$, $\mathbb{Z}/n\mathbb{Z}$ is a field iff $n$ is prime; then it is $\mathbb{F}_p$ with $\mathbb{F}_p^\times = U_p$, see Proposition [[§8 Invertibility and Unit Groups#^prop-8-4|§8.4]]. *Source: notes; WS 1 (examples).*
+For $n \geq 2$, $\mathbb{Z}/n\mathbb{Z}$ is a field iff $n$ is prime; then it is $\mathbb{F}_p$ with $\mathbb{F}_p^\times = U_p$, see Proposition [[§8 Invertibility and Unit Groups#^prop-8-5|§8.5]]. *Source: notes; WS 1 (examples).*
 
 ^nd-prop-8-4
 
@@ -925,7 +925,7 @@ For $n \geq 2$, $\mathbb{Z}/n\mathbb{Z}$ is a field iff $n$ is prime; then it is
 
 #### Unique prime factorization · P1
 
-Every $n \geq 2$ is a product of primes, unique up to order, see Theorem [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|§9.2]]. *Source: cf. Pinter Ch. 22; MATH 412; used in WS 2.8 and §22.*
+Every $n \geq 2$ is a product of primes, unique up to order, see Theorem [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|§9.1]]. *Source: cf. Pinter Ch. 22; MATH 412; used in WS 2.8 and §22.*
 
 ^nd-thm-9-2
 
@@ -948,11 +948,11 @@ $[a]$ is invertible modulo $n$ iff $\gcd(a, n) = 1$, Proposition [[§8 Invertibi
 
 #### Uₙ is a group · P2
 
-$U_n$ with $[a][b] = [ab]$ is a well-defined abelian group, Proposition [[§8 Invertibility and Unit Groups#^prop-8-3|§8.3]] → drilled as [[Group Theory HW Drill#^ps1-6-2|PS1.6(2)]].
+$U_n$ with $[a][b] = [ab]$ is a well-defined abelian group, Proposition [[§8 Invertibility and Unit Groups#^prop-8-2|§8.2]] → drilled as [[Group Theory HW Drill#^ps1-6-2|PS1.6(2)]].
 
 #### Chinese remainder theorem · P2
 
-For $\gcd(m, n) = 1$, $[x]_{mn} \mapsto ([x]_m, [x]_n)$ is a well-defined bijective homomorphism $\mathbb{Z}/mn\mathbb{Z} \to \mathbb{Z}/m\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z}$; the same for pairwise coprime $m_1, \ldots, m_k$, see Theorem [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-3|§9.3]]. *Source: cf. Pinter Ch. 23; MATH 412; assumed on [[Group Theory HW Drill#^ps1-6|PS1.6]].*
+For $\gcd(m, n) = 1$, $[x]_{mn} \mapsto ([x]_m, [x]_n)$ is a well-defined bijective homomorphism $\mathbb{Z}/mn\mathbb{Z} \to \mathbb{Z}/m\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z}$; the same for pairwise coprime $m_1, \ldots, m_k$, see Theorem [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-2|§9.2]]. *Source: cf. Pinter Ch. 23; MATH 412; assumed on [[Group Theory HW Drill#^ps1-6|PS1.6]].*
 
 ^nd-thm-9-3
 
@@ -966,7 +966,7 @@ For $\gcd(m, n) = 1$, $[x]_{mn} \mapsto ([x]_m, [x]_n)$ is a well-defined biject
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G2 then G14.
 > - $x - y = mt$, $n \mid mt$, Euclid gives $n \mid t$.
-> - Example [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^ex-9-1|§9.1]] ($x = 8$). $\mathbb{Z}/4\mathbb{Z} \not\cong (\mathbb{Z}/2\mathbb{Z})^2$ by Proposition [[§16 Isomorphisms#^prop-16-3|§16.3]](2).
+> - Example [[§9 Unique Factorization and the Chinese Remainder Theorem#^ex-9-1|§9.1]] ($x = 8$). $\mathbb{Z}/4\mathbb{Z} \not\cong (\mathbb{Z}/2\mathbb{Z})^2$ by Proposition [[§16 Isomorphisms#^prop-16-3|§16.3]](2).
 > - Induction on $k$: $\gcd(m_1 \cdots m_{k-1}, m_k) = 1$ (Lemma [[§22 The Structure of Uₙ#^lem-22-1|§22.1]]).
 
 ### Priority 4 · filled in, using a technique the problem sets drill
@@ -988,7 +988,7 @@ A function $f : \mathbb{Z} \to X$ factors as $\bar f([k]) = f(k)$ iff $f(k) = f(
 > - Strategy: G2; G5 for the general form (maps out of $G/N$ when $N \subseteq \operatorname{Ker}$).
 > - $\bar f([k]) := f(k)$ is unambiguous since $k' = k + mn$.
 > - $\varphi(k + n) = \varphi(k)\varphi(n)$; kernels are subgroups.
-> - Remark [[§7 The Group ℤ∕nℤ#^rem-7-1|Where This Is Used]]: Proposition [[§16 Isomorphisms#^prop-16-7|§16.7]], Theorem [[§17 Cyclic Groups#^thm-17-1|§17.1]], Proposition [[§17 Cyclic Groups#^prop-17-3|§17.3]].
+> - Remark [[§7 The Group ℤ∕nℤ#^rem-7-1|Where This Is Used]]: Proposition [[§16 Isomorphisms#^prop-16-7|§16.7]], Theorem [[§17 Cyclic Groups#^thm-17-2|§17.2]], Proposition [[§17 Cyclic Groups#^prop-17-4|§17.4]].
 
 ### Priority 5 · notes only (Pinter, MATH 412, not from class)
 
@@ -1008,7 +1008,7 @@ For $n > 0$ and $m \in \mathbb{Z}$ there are unique $q, r$ with $m = qn + r$, $0
 > - Strategy: well-ordering (G14).
 > - $\{m - kn\} \cap \mathbb{Z}_{\geq 0}$, nonempty with $k = -|m|$; if $r \geq n$ then $r - n$ is smaller.
 > - $(q - q')n = r' - r$ with $|r' - r| < n$.
-> - Proposition [[§5 A Zoo of Subgroups#^prop-5-1|§5.1]], Theorem [[§17 Cyclic Groups#^thm-17-4|§17.4]], Proposition [[§17 Cyclic Groups#^prop-17-3|§17.3]](2); remark [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^rem-9-2|The Division-Algorithm Pattern]].
+> - Proposition [[§5 A Zoo of Subgroups#^prop-5-1|§5.1]], Theorem [[§17 Cyclic Groups#^thm-17-5|§17.5]], Proposition [[§17 Cyclic Groups#^prop-17-4|§17.4]](2); remark [[§9 Unique Factorization and the Chinese Remainder Theorem#^rem-9-2|The Division-Algorithm Pattern]].
 
 #### Congruence is an equivalence relation · P5
 
@@ -1028,7 +1028,7 @@ $a \equiv b \pmod n$ iff $a \bmod n = b \bmod n$; and congruence is reflexive, s
 
 #### Multiplication by a nonzero class permutes the nonzero classes mod p · P5
 
-For $p$ prime and $p \nmid a$, $[x] \mapsto [a][x]$ is a bijection of $\{[1], \ldots, [p-1]\}$; so $[a]$ is invertible, see Proposition [[§8 Invertibility and Unit Groups#^prop-8-2|§8.2]]. *Source: notes.*
+For $p$ prime and $p \nmid a$, $[x] \mapsto [a][x]$ is a bijection of $\{[1], \ldots, [p-1]\}$; so $[a]$ is invertible, see Proposition [[§8 Invertibility and Unit Groups#^prop-8-4|§8.4]]. *Source: notes.*
 
 ^nd-prop-8-2
 
@@ -1040,12 +1040,12 @@ For $p$ prime and $p \nmid a$, $[x] \mapsto [a][x]$ is a bijection of $\{[1], \l
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: pigeonhole with cancellation (G14).
-> - Euclid's lemma, Lemma [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^lem-9-1|§9.1]]: $p \mid a(i - j)$ gives $p \mid i - j$.
-> - $p - 1$ distinct values in a set of size $p - 1$. Remark [[§8 Invertibility and Unit Groups#^rem-8-2|Finiteness Plus Cancellation]]; compare Proposition [[§4 Subgroups#^prop-4-10|§4.10]].
+> - Euclid's lemma, Lemma [[§8 Invertibility and Unit Groups#^lem-8-3|§8.3]]: $p \mid a(i - j)$ gives $p \mid i - j$.
+> - $p - 1$ distinct values in a set of size $p - 1$. Remark [[§8 Invertibility and Unit Groups#^rem-8-3|Finiteness Plus Cancellation]]; compare Proposition [[§4 Subgroups#^prop-4-10|§4.10]].
 
 #### Euclid's lemma · P5
 
-If $\gcd(c, a) = 1$ and $c \mid ab$ then $c \mid b$; in particular a prime dividing $ab$ divides $a$ or $b$, see Lemma [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^lem-9-1|§9.1]]. *Source: cf. Pinter Ch. 22; used in §8, §17, §22.*
+If $\gcd(c, a) = 1$ and $c \mid ab$ then $c \mid b$; in particular a prime dividing $ab$ divides $a$ or $b$, see Lemma [[§8 Invertibility and Unit Groups#^lem-8-3|§8.3]]. *Source: cf. Pinter Ch. 22; used in §8, §17, §22.*
 
 ^nd-lem-9-1
 
@@ -1057,7 +1057,7 @@ If $\gcd(c, a) = 1$ and $c \mid ab$ then $c \mid b$; in particular a prime divid
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G14 (Bézout).
 > - $b = cbx + aby$.
-> - E.g. $6 \mid 4 \cdot 3$ but $6 \nmid 4$, $6 \nmid 3$. Used in Proposition [[§17 Cyclic Groups#^prop-17-5|§17.5]] and Theorem [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-3|§9.3]].
+> - E.g. $6 \mid 4 \cdot 3$ but $6 \nmid 4$, $6 \nmid 3$. Used in Proposition [[§17 Cyclic Groups#^prop-17-6|§17.6]] and Theorem [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-2|§9.2]].
 
 # T3. Permutations
 
@@ -1121,7 +1121,7 @@ Cycles are disjoint if no element appears in two of them, see Definition [[§11 
 
 #### Subgroups of S₃ · P1
 
-$S_3$ has exactly six subgroups: $\{e\}$, $\langle (1\,2) \rangle$, $\langle (1\,3) \rangle$, $\langle (2\,3) \rangle$, $\langle (1\,2\,3) \rangle$, $S_3$, of orders $1, 2, 2, 2, 3, 6$, see Proposition [[§13 The Symmetric Group S₃#^prop-13-1|§13.1]]. *Source: WS 1.7.*
+$S_3$ has exactly six subgroups: $\{e\}$, $\langle (1\,2) \rangle$, $\langle (1\,3) \rangle$, $\langle (2\,3) \rangle$, $\langle (1\,2\,3) \rangle$, $S_3$, of orders $1, 2, 2, 2, 3, 6$, see Proposition [[§13 Subgroups of S₃#^prop-13-1|§13.1]]. *Source: WS 1.7.*
 
 ^nd-prop-13-1
 
@@ -1136,7 +1136,7 @@ $S_3$ has exactly six subgroups: $\{e\}$, $\langle (1\,2) \rangle$, $\langle (1\
 > - Strategy: G10 (compute in $S_3$), closure and cancellation.
 > - $(x\,y)(x\,z) = (x\,z\,y)$.
 > - $\tau\sigma^i = \sigma^j$ would make $\tau$ a power of $\sigma$: fixed-point count.
-> - Remark [[§13 The Symmetric Group S₃#^rem-13-1|Preview of Lagrange]]; orders divide $6$ (G3).
+> - Remark [[§13 Subgroups of S₃#^rem-13-1|Preview of Lagrange]]; orders divide $6$ (G3).
 
 ### Priority 4 · filled in, using a technique the problem sets drill
 
@@ -1156,7 +1156,7 @@ $\sigma(a_1\,\cdots\,a_r)\sigma^{-1} = (\sigma(a_1)\,\cdots\,\sigma(a_r))$, so c
 > - Strategy: G6 (conjugation preserves structure).
 > - $(\sigma\tau\sigma^{-1})(\sigma(a_i)) = \sigma(a_{i+1})$; $\sigma^{-1}(y) \notin \{a_i\}$ is fixed by $\tau$.
 > - $c_\sigma$ is a homomorphism (Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]]); $\sigma$ injective.
-> - Example [[§13 The Symmetric Group S₃#^ex-13-1|§13.1]]: $(1\,3)$.
+> - Example [[§13 Subgroups of S₃#^ex-13-1|§13.1]]: $(1\,3)$.
 
 ### Priority 5 · notes only (Pinter, MATH 412, not from class)
 
@@ -1311,7 +1311,7 @@ $\operatorname{Ker}(\varphi) = \{g \in G : \varphi(g) = e_H\}$, see Definition [
 - [ ] Q5 **[use]** Why are kernels normal (preview)?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§15 Homomorphisms#^def-15-3|§15.3]]; Example [[§15 Homomorphisms#^ex-15-1|§15.1]]; $A_n = \operatorname{Ker}\operatorname{sgn}$, Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|§21.3]]; $N\mathbb{Z}$, Proposition [[§17 Cyclic Groups#^prop-17-3|§17.3]](2).
+> - Definition [[§15 Homomorphisms#^def-15-3|§15.3]]; Example [[§15 Homomorphisms#^ex-15-1|§15.1]]; $A_n = \operatorname{Ker}\operatorname{sgn}$, Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|§21.3]]; $N\mathbb{Z}$, Proposition [[§17 Cyclic Groups#^prop-17-4|§17.4]](2).
 > - Proposition [[§15 Homomorphisms#^prop-15-3|§15.3]]; remark [[§15 Homomorphisms#^rem-15-2|Kernel as the Measure of Non-Injectivity]].
 > - Example [[§15 Homomorphisms#^ex-15-2|§15.2]]: $3 \cdot 2 = 6$ (G5, first isomorphism theorem later).
 
@@ -1422,7 +1422,7 @@ $\operatorname{Hom}(G, H)$ is the set of all homomorphisms $G \to H$, see Defini
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§18 Conjugation, Products, and Pointwise Products#^def-18-5|§18.5]]; Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-2|§18.2]] ($H$ abelian).
-> - $k \mapsto g^k$: Proposition [[§17 Cyclic Groups#^prop-17-3|§17.3]](1); trivial homomorphism $g \mapsto e_H$.
+> - $k \mapsto g^k$: Proposition [[§17 Cyclic Groups#^prop-17-4|§17.4]](1); trivial homomorphism $g \mapsto e_H$.
 
 #### Pointwise product · P2
 
@@ -1471,7 +1471,7 @@ The addition table of $\mathbb{Z}/6\mathbb{Z}$: each row is the previous one shi
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G14 (arithmetic mod $6$).
-> - Generators $1, 5$ ($\varphi(6) = 2$), Corollary [[§17 Cyclic Groups#^cor-17-6|§17.6]].
+> - Generators $1, 5$ ($\varphi(6) = 2$), Corollary [[§17 Cyclic Groups#^cor-17-7|§17.7]].
 > - Symmetry of the table; Proposition [[§16 Isomorphisms#^prop-16-3|§16.3]](1).
 
 #### Table of U₇ · P1
@@ -1503,7 +1503,7 @@ The multiplication table of $U_8 = \{1, 3, 5, 7\}$ is symmetric with diagonal al
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G14; G10.
 > - Product of two distinct non-identity elements is the third: Klein four-group, Proposition [[§16 Isomorphisms#^prop-16-8|§16.8]](1).
-> - No element of order $4$, Corollary [[§17 Cyclic Groups#^cor-17-2|§17.2]].
+> - No element of order $4$, Corollary [[§17 Cyclic Groups#^cor-17-3|§17.3]].
 
 #### Table of S₃ · P1
 
@@ -1642,12 +1642,12 @@ $\mathbb{R}^\times \cong \mathbb{R}_{>0} \times \mathbb{Z}/2\mathbb{Z}$ and $\ma
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: split into "size" and "sign".
 > - "Negative times negative is positive" is $[1] + [1] = [0]$.
-> - Theorem [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|§9.2]], extended by clearing denominators.
+> - Theorem [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|§9.1]], extended by clearing denominators.
 > - A rational has finitely many prime factors. Remark [[§16 Isomorphisms#^rem-16-6|Interpretation]].
 
 #### Classification of cyclic groups · P1
 
-If $G = \langle g \rangle$ with $\operatorname{ord}(g) = n$, then $G = \{e, \ldots, g^{n-1}\}$ and $\mathbb{Z}/n\mathbb{Z} \to G$, $k \mapsto g^k$ is an isomorphism; if $g$ has infinite order, $\mathbb{Z} \to G$, $k \mapsto g^k$ is an isomorphism; cyclic groups are isomorphic iff they have the same order, see Theorem [[§17 Cyclic Groups#^thm-17-1|§17.1]]. *Source: cf. MATH 412; WS 3.1 is the worksheet form.*
+If $G = \langle g \rangle$ with $\operatorname{ord}(g) = n$, then $G = \{e, \ldots, g^{n-1}\}$ and $\mathbb{Z}/n\mathbb{Z} \to G$, $k \mapsto g^k$ is an isomorphism; if $g$ has infinite order, $\mathbb{Z} \to G$, $k \mapsto g^k$ is an isomorphism; cyclic groups are isomorphic iff they have the same order, see Theorem [[§17 Cyclic Groups#^thm-17-2|§17.2]]. *Source: cf. MATH 412; WS 3.1 is the worksheet form.*
 
 ^nd-thm-17-1
 
@@ -1666,7 +1666,7 @@ If $G = \langle g \rangle$ with $\operatorname{ord}(g) = n$, then $G = \{e, \ldo
 
 #### The homomorphism k ↦ gᵏ and ⟨g⟩ ≅ ℤ/Nℤ · P1
 
-$\varphi_g : \mathbb{Z} \to G$, $k \mapsto g^k$ is a homomorphism; if $\operatorname{ord}(g) = N$ then $\operatorname{Ker}\varphi_g = N\mathbb{Z}$ and $\langle g \rangle \cong \mathbb{Z}/N\mathbb{Z}$ via $[k] \mapsto g^k$; if $g$ has infinite order, $\operatorname{Ker}\varphi_g = \{0\}$ and $\langle g \rangle \cong \mathbb{Z}$, see Proposition [[§17 Cyclic Groups#^prop-17-3|§17.3]]. *Source: WS 3.1.*
+$\varphi_g : \mathbb{Z} \to G$, $k \mapsto g^k$ is a homomorphism; if $\operatorname{ord}(g) = N$ then $\operatorname{Ker}\varphi_g = N\mathbb{Z}$ and $\langle g \rangle \cong \mathbb{Z}/N\mathbb{Z}$ via $[k] \mapsto g^k$; if $g$ has infinite order, $\operatorname{Ker}\varphi_g = \{0\}$ and $\langle g \rangle \cong \mathbb{Z}$, see Proposition [[§17 Cyclic Groups#^prop-17-4|§17.4]]. *Source: WS 3.1.*
 
 ^nd-prop-17-3
 
@@ -1685,7 +1685,7 @@ $\varphi_g : \mathbb{Z} \to G$, $k \mapsto g^k$ is a homomorphism; if $\operator
 
 #### Characterizations of abelian groups, worksheet form · P1
 
-$G$ is abelian iff $g \mapsto g^{-1}$ is a homomorphism, iff $g \mapsto g^2$ is, iff $\mu(g, h) = gh$ is a homomorphism $G \times G \to G$, see Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-5|§18.5]]. *Source: WS 3.4 (same as [[Group Theory HW Drill#^ps1-4-3|PS1.4(3)]] for $\mu = \nabla$).*
+$G$ is abelian iff $g \mapsto g^{-1}$ is a homomorphism, iff $g \mapsto g^2$ is, iff $\mu(g, h) = gh$ is a homomorphism $G \times G \to G$, see Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|§18.4]]. *Source: WS 3.4 (same as [[Group Theory HW Drill#^ps1-4-3|PS1.4(3)]] for $\mu = \nabla$).*
 
 ^nd-prop-18-5
 
@@ -1763,7 +1763,7 @@ $\varphi(g^k) = \varphi(g)^k$; if $\operatorname{ord}(g) = n$ then $\operatornam
 
 #### Cyclic iff there is an element of order |G| · P4
 
-A group of finite order $n$ is cyclic iff it has an element of order $n$; those elements are exactly the generators, see Corollary [[§17 Cyclic Groups#^cor-17-2|§17.2]]. *Source: notes; cf. MATH 412.*
+A group of finite order $n$ is cyclic iff it has an element of order $n$; those elements are exactly the generators, see Corollary [[§17 Cyclic Groups#^cor-17-3|§17.3]]. *Source: notes; cf. MATH 412.*
 
 ^nd-cor-17-2
 
@@ -1774,12 +1774,12 @@ A group of finite order $n$ is cyclic iff it has an element of order $n$; those 
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G3 flavour (counting).
-> - $\operatorname{ord}(g) = |\langle g \rangle|$ (Theorem [[§17 Cyclic Groups#^thm-17-1|§17.1]]); a subset with $|G|$ elements is $G$.
+> - $\operatorname{ord}(g) = |\langle g \rangle|$ (Theorem [[§17 Cyclic Groups#^thm-17-2|§17.2]]); a subset with $|G|$ elements is $G$.
 > - $\mathbb{Q}$: $\langle a/b \rangle$ misses $a/(2b)$.
 
 #### Generators and subgroups of a finite cyclic group · P4
 
-In $G = \langle g \rangle$ of order $n$: $g^k$ generates iff $\gcd(k, n) = 1$ (so there are $\varphi(n)$ generators); for each $d \mid n$ there is exactly one subgroup of order $d$, $\langle g^{n/d} \rangle$, and no others, see Corollary [[§17 Cyclic Groups#^cor-17-6|§17.6]]. *Source: cf. Pinter Ch. 11.*
+In $G = \langle g \rangle$ of order $n$: $g^k$ generates iff $\gcd(k, n) = 1$ (so there are $\varphi(n)$ generators); for each $d \mid n$ there is exactly one subgroup of order $d$, $\langle g^{n/d} \rangle$, and no others, see Corollary [[§17 Cyclic Groups#^cor-17-7|§17.7]]. *Source: cf. Pinter Ch. 11.*
 
 ^nd-cor-17-6
 
@@ -1792,7 +1792,7 @@ In $G = \langle g \rangle$ of order $n$: $g^k$ generates iff $\gcd(k, n) = 1$ (s
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G14, G3 (Lagrange for "no other orders").
-> - Proposition [[§17 Cyclic Groups#^prop-17-5|§17.5]], Corollary [[§17 Cyclic Groups#^cor-17-2|§17.2]], Theorem [[§17 Cyclic Groups#^thm-17-4|§17.4]] ($g^n = e \in H$ gives $m \mid n$).
+> - Proposition [[§17 Cyclic Groups#^prop-17-6|§17.6]], Corollary [[§17 Cyclic Groups#^cor-17-3|§17.3]], Theorem [[§17 Cyclic Groups#^thm-17-5|§17.5]] ($g^n = e \in H$ gives $m \mid n$).
 > - Example [[§17 Cyclic Groups#^ex-17-4|§17.4]]; $U_8$ has three subgroups of order $2$.
 
 ### Priority 5 · notes only (Pinter, MATH 412, not from class)
@@ -1847,7 +1847,7 @@ Composites of homomorphisms (isomorphisms) are homomorphisms (isomorphisms), and
 
 #### Subgroups of cyclic groups are cyclic · P5
 
-If $G = \langle g \rangle$ and $H \leq G$, $H \neq \{e\}$, then $H = \langle g^m \rangle$ with $m$ the least positive exponent with $g^m \in H$, and every $t$ with $g^t \in H$ is a multiple of $m$, see Theorem [[§17 Cyclic Groups#^thm-17-4|§17.4]]. *Source: cf. Pinter Ch. 11; MATH 412.*
+If $G = \langle g \rangle$ and $H \leq G$, $H \neq \{e\}$, then $H = \langle g^m \rangle$ with $m$ the least positive exponent with $g^m \in H$, and every $t$ with $g^t \in H$ is a multiple of $m$, see Theorem [[§17 Cyclic Groups#^thm-17-5|§17.5]]. *Source: cf. Pinter Ch. 11; MATH 412.*
 
 ^nd-thm-17-4
 
@@ -1863,7 +1863,7 @@ If $G = \langle g \rangle$ and $H \leq G$, $H \neq \{e\}$, then $H = \langle g^m
 
 #### The order of a power · P5
 
-If $\operatorname{ord}(g) = n$ then $\operatorname{ord}(g^k) = n/\gcd(n, k)$, see Proposition [[§17 Cyclic Groups#^prop-17-5|§17.5]]. *Source: cf. Pinter Ch. 10, Ex. F.*
+If $\operatorname{ord}(g) = n$ then $\operatorname{ord}(g^k) = n/\gcd(n, k)$, see Proposition [[§17 Cyclic Groups#^prop-17-6|§17.6]]. *Source: cf. Pinter Ch. 10, Ex. F.*
 
 ^nd-prop-17-5
 
@@ -1875,7 +1875,7 @@ If $\operatorname{ord}(g) = n$ then $\operatorname{ord}(g^k) = n/\gcd(n, k)$, se
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G14.
-> - Exponents killing $g$ are $n\mathbb{Z}$ (Proposition [[§17 Cyclic Groups#^prop-17-3|§17.3]](2)); Euclid's lemma Lemma [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^lem-9-1|§9.1]].
+> - Exponents killing $g$ are $n\mathbb{Z}$ (Proposition [[§17 Cyclic Groups#^prop-17-4|§17.4]](2)); Euclid's lemma Lemma [[§8 Invertibility and Unit Groups#^lem-8-3|§8.3]].
 > - $12/\gcd(12, 8) = 3$; $6/\gcd(6, 4) = 3$; $6/2 = 3$.
 
 # T5. Signs, matrices and unit groups
@@ -2010,7 +2010,7 @@ A commutative ring is $(R, +, \cdot)$ with $(R, +)$ abelian and $\cdot$ associat
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-2|§20.2]]; Example [[§20 Polynomial Rings, Permutation Matrices, and Representations#^ex-20-1|§20.1]] ($x_1 g = 1$ impossible by degree).
-> - $\mathbb{Z}$, $k[x]$, $\mathbb{Z}/6\mathbb{Z}$ with units $U_6 = \{1, 5\}$ (Proposition [[§8 Invertibility and Unit Groups#^prop-8-4|§8.4]]).
+> - $\mathbb{Z}$, $k[x]$, $\mathbb{Z}/6\mathbb{Z}$ with units $U_6 = \{1, 5\}$ (Proposition [[§8 Invertibility and Unit Groups#^prop-8-5|§8.5]]).
 
 #### Symmetric polynomial · P5
 
@@ -2191,7 +2191,7 @@ If $\gcd(m, P) = \gcd(m, Q) = 1$ then $\gcd(m, PQ) = 1$; likewise for $P_1, \ldo
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G14 (Bézout).
 > - $1 = m(mxu + xQv + Pyu) + PQ(yv)$.
-> - Closure of $U_n$, Proposition [[§8 Invertibility and Unit Groups#^prop-8-3|§8.3]].
+> - Closure of $U_n$, Proposition [[§8 Invertibility and Unit Groups#^prop-8-2|§8.2]].
 
 #### Uₙ as a product of prime-power unit groups · P2
 
@@ -2400,7 +2400,7 @@ $\operatorname{Fix}(g) = \{x \in X : g \star x = x\} \subseteq X$; $g \in \opera
 
 > [!tip]- Hints: where it lives, examples
 > - Burnside, Theorem [[§30 Orbit–Stabilizer#^thm-30-7|§30.7]]; Examples [[§30 Orbit–Stabilizer#^ex-30-4|§30.4]].
-> - $p$-group fixed points: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-1|§54.1]].
+> - $p$-group fixed points: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-2|§54.2]].
 
 #### Orbit · P1
 
@@ -2526,7 +2526,7 @@ $f : X \to Y$ (function between sets), $x \mapsto y$ (an element sent to an elem
 
 #### Orbit space notation · P3
 
-$G \backslash X = \{Gx : x \in X\}$ for a left action and $X/G = \{xG : x \in X\}$ for a right action, "like a quotient", the group written on the side it acts from, see Definition [[§27 Orbits#^def-27-4|§27.4]]. *Source: lecture.*
+$G \backslash X = \{Gx : x \in X\}$ for a left action and $X/G = \{xG : x \in X\}$ for a right action, "like a quotient", the group written on the side it acts from, see Definition [[§27 Orbits#^def-27-2|§27.2]]. *Source: lecture.*
 
 ^nd-def-27-4
 
@@ -3059,7 +3059,7 @@ The partition $\lambda(\sigma) = (r_1 \geq \cdots \geq r_k)$ of $n$ given by the
 
 #### Central element · P1
 
-$z$ is central if $zg = gz$ for all $g \in G$, see Definition [[§35 The Center#^def-35-1|§35.1]]. *Source: WS 3.*
+$z$ is central if $zg = gz$ for all $g \in G$, see Definition [[§33 Conjugacy Classes#^def-33-4|§33.4]]. *Source: WS 3.*
 
 ^nd-def-35-1
 
@@ -3069,11 +3069,11 @@ $z$ is central if $zg = gz$ for all $g \in G$, see Definition [[§35 The Center#
 - [ ] Q4 **[why]** Why is $e$ always central, and why does that make the class equation start with $|Z(G)| \geq 1$?
 
 > [!tip]- Hints: where it lives, examples
-> - Proposition [[§35 The Center#^prop-35-1|§35.1]] (WS 3.5).
+> - Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]] (WS 3.5).
 
 #### Center · P1
 
-$Z(G)$ is the set of central elements, see Definition [[§35 The Center#^def-35-2|§35.2]]. *Source: WS 3.*
+$Z(G)$ is the set of central elements, see Definition [[§33 Conjugacy Classes#^def-33-5|§33.5]]. *Source: WS 3.*
 
 ^nd-def-35-2
 
@@ -3083,8 +3083,8 @@ $Z(G)$ is the set of central elements, see Definition [[§35 The Center#^def-35-
 - [ ] Q4 **[why]** For a $p$-group, why is $Z(G) \neq \{e\}$, and how does one central element $z \neq e$ start the classification of groups of order $p^2$?
 
 > [!tip]- Hints: where it lives, examples
-> - Kernel of $h \mapsto c_h$: Proposition [[§34 Conjugation as an Action and the Class Equation#^prop-34-1|§34.1]], Proposition [[§35 The Center#^prop-35-2|§35.2]].
-> - Theorem [[§35 The Center#^thm-35-3|§35.3]]; Theorem [[§54 p-Groups and Sylow Subgroups#^thm-54-7|§54.7]].
+> - Kernel of $h \mapsto c_h$: Proposition [[§34 Conjugation as an Action and the Class Equation#^prop-34-1|§34.1]], Proposition [[§35 The Center#^prop-35-1|§35.1]].
+> - Theorem [[§35 The Center#^thm-35-2|§35.2]]; Theorem [[§54 p-Groups and Sylow Subgroups#^thm-54-8|§54.8]].
 
 ### Priority 2 · problem sets (about a quarter)
 
@@ -3105,7 +3105,7 @@ $C_G(g) = \{h \in G : hg = gh\}$ (PS 3 writes $Z(g)$, PS 5 writes $Z_G(g)$), see
 
 #### $p$-group · P2
 
-A group of order $p^k$ for a prime $p$ and some $k \geq 0$, see Definition [[§35 The Center#^def-35-3|§35.3]]. *Source: notes ([[Group Theory HW Drill#^ps3-5|PS3.5]]).*
+A group of order $p^k$ for a prime $p$ and some $k \geq 0$, see Definition [[§35 The Center#^def-35-1|§35.1]]. *Source: notes ([[Group Theory HW Drill#^ps3-5|PS3.5]]).*
 
 ^nd-def-35-3
 
@@ -3115,8 +3115,8 @@ A group of order $p^k$ for a prime $p$ and some $k \geq 0$, see Definition [[§3
 - [ ] Q4 **[why]** Is the trivial group a $p$-group? Why does the center theorem need $k \geq 1$?
 
 > [!tip]- Hints: where it lives, examples
-> - Theorem [[§35 The Center#^thm-35-3|§35.3]], Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-1|§54.1]].
-> - Unitriangular: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]].
+> - Theorem [[§35 The Center#^thm-35-2|§35.2]], Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-2|§54.2]].
+> - Unitriangular: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-6|§54.6]].
 
 ### Priority 3 · lectures and class exercises
 
@@ -3227,7 +3227,7 @@ Every group of order $4$ is abelian, see Proposition [[§34 Conjugation as an Ac
 
 #### Central iff singleton conjugacy class · P1
 
-$z$ is central iff $\operatorname{Conj}(z) = \{z\}$, see Proposition [[§35 The Center#^prop-35-1|§35.1]]. *Source: WS 3.5.*
+$z$ is central iff $\operatorname{Conj}(z) = \{z\}$, see Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]]. *Source: WS 3.5.*
 
 ^nd-prop-35-1
 
@@ -3242,7 +3242,7 @@ $z$ is central iff $\operatorname{Conj}(z) = \{z\}$, see Proposition [[§35 The 
 
 #### The center is a subgroup · P1
 
-$Z(G)$ is an abelian subgroup of $G$, and $Z(G) = G$ iff $G$ is abelian, see Proposition [[§35 The Center#^prop-35-2|§35.2]]. *Source: WS 3.6.*
+$Z(G)$ is an abelian subgroup of $G$, and $Z(G) = G$ iff $G$ is abelian, see Proposition [[§35 The Center#^prop-35-1|§35.1]]. *Source: WS 3.6.*
 
 ^nd-prop-35-2
 
@@ -3255,7 +3255,7 @@ $Z(G)$ is an abelian subgroup of $G$, and $Z(G) = G$ iff $G$ is abelian, see Pro
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G1, or G5 (kernel of $h \mapsto c_h$).
 > - Multiply $zg = gz$ by $z^{-1}$ on both sides.
-> - Proposition [[§35 The Center#^prop-35-2|§35.2]]: kernels are normal.
+> - Proposition [[§35 The Center#^prop-35-1|§35.1]]: kernels are normal.
 
 ### Priority 2 · problem sets (about a quarter)
 
@@ -3299,7 +3299,7 @@ $|G| = |Z(G)| + \sum_{i=1}^r [G : C_G(g_i)]$ over representatives of the non-sin
 
 #### $p$ divides the order of the center · P4
 
-If $|G| = p^k$, $k \geq 1$, then $p \mid |Z(G)|$, so $|Z(G)| \geq p$, see Corollary [[§35 The Center#^cor-35-4|§35.4]]. *Source: notes.*
+If $|G| = p^k$, $k \geq 1$, then $p \mid |Z(G)|$, so $|Z(G)| \geq p$, see Corollary [[§35 The Center#^cor-35-3|§35.3]]. *Source: notes.*
 
 ^nd-cor-35-4
 
@@ -3312,7 +3312,7 @@ If $|G| = p^k$, $k \geq 1$, then $p \mid |Z(G)|$, so $|Z(G)| \geq p$, see Coroll
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G12 (prime-power counting) via G4.
 > - Theorem [[§34 Conjugation as an Action and the Class Equation#^thm-34-4|§34.4]]; divisors of $p^k$ are powers of $p$.
-> - Theorem [[§54 p-Groups and Sylow Subgroups#^thm-54-7|§54.7]] ([[Group Theory HW Drill#^ps6-3|PS6.3]]) uses Theorem [[§35 The Center#^thm-35-3|§35.3]] (one central $z \neq e$), not this corollary.
+> - Theorem [[§54 p-Groups and Sylow Subgroups#^thm-54-8|§54.8]] ([[Group Theory HW Drill#^ps6-3|PS6.3]]) uses Theorem [[§35 The Center#^thm-35-2|§35.2]] (one central $z \neq e$), not this corollary.
 
 ### Priority 5 · notes only (Pinter, MATH 412, not from class)
 
@@ -3326,7 +3326,7 @@ Proposition [[§34 Conjugation as an Action and the Class Equation#^prop-34-5|§
 
 #### Groups of prime-power order have nontrivial center · P5
 
-Theorem [[§35 The Center#^thm-35-3|§35.3]] → drilled as [[493 Problem Set 3#^hw-3-5|PS3.5]].
+Theorem [[§35 The Center#^thm-35-2|§35.2]] → drilled as [[493 Problem Set 3#^hw-3-5|PS3.5]].
 
 # T8. Normal subgroups, quotients, isomorphism theorems, simple groups
 
@@ -3362,7 +3362,7 @@ $G$ is simple if it has exactly two normal subgroups, $\{e\}$ and $G$ (so $G \ne
 - [ ] Q4 **[why]** Why does a non-normal proper subgroup not count against simplicity? Why are simple groups "building blocks"?
 
 > [!tip]- Hints: where it lives, examples
-> - Theorem [[§43 Simple Groups#^thm-43-1|§43.1]], Proposition [[§43 Simple Groups#^prop-43-6|§43.6]], Theorem [[§43 Simple Groups#^thm-43-9|§43.9]], Corollary [[§43 Simple Groups#^cor-43-11|§43.11]].
+> - Theorem [[§43 Simple Groups#^thm-43-1|§43.1]], Proposition [[§43 Simple Groups#^prop-43-6|§43.6]], Theorem [[§43 Simple Groups#^thm-43-9|§43.9]], Corollary [[§43 Simple Groups#^cor-43-10|§43.10]].
 > - Homomorphisms out: Proposition [[§43 Simple Groups#^prop-43-3|§43.3]].
 
 #### Projective special linear group · P1
@@ -3395,7 +3395,7 @@ $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\} \subseteq S_4$, see Definit
 
 > [!tip]- Hints: where it lives, examples
 > - Proposition [[§39 Sources of Normal Subgroups#^prop-39-8|§39.8]]; Example [[§39 Sources of Normal Subgroups#^ex-39-3|§39.3]] ($1 + 3 = 4$).
-> - Kernel of $S_4 \to S_3$: Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]; remark [[§43 Simple Groups#^rem-43-7|§43]] (why $n \geq 5$).
+> - Kernel of $S_4 \to S_3$: Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]; remark [[§43 Simple Groups#^rem-43-7|§43]] (why $n \geq 5$).
 
 #### Quotient group · P3
 
@@ -3409,7 +3409,7 @@ For $N \trianglelefteq G$, $G/N = \{gN\}$ with $(g_1N)(g_2N) = (g_1g_2)N$, and c
 - [ ] Q4 **[why]** Why must $N$ be normal for the operation to make sense? What fails for $\{e, (1\,2)\} \leq S_3$?
 
 > [!tip]- Hints: where it lives, examples
-> - Examples [[§40 Quotient Groups#^ex-40-1|§40.1]], [[§41 The First and Second Isomorphism Theorems#^ex-41-2|§41.2]]; $S_4/K \cong S_3$: Proposition [[§43 Simple Groups#^prop-43-10|§43.10]].
+> - Examples [[§40 Quotient Groups#^ex-40-1|§40.1]], [[§41 The First and Second Isomorphism Theorems#^ex-41-2|§41.2]]; $S_4/K \cong S_3$: Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]].
 > - Well-definedness: Proposition [[§37 Multiplying Cosets#^prop-37-1|§37.1]].
 
 #### Set of representatives · P3
@@ -3438,7 +3438,7 @@ $HN = \{hn : h \in H, n \in N\}$ for subgroups $H, N$, see Definition [[§41 The
 - [ ] Q4 **[why]** Compute $SL_2(\mathbb{R})Z$ for $Z$ the scalar matrices.
 
 > [!tip]- Hints: where it lives, examples
-> - Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]], Example [[§41 The First and Second Isomorphism Theorems#^ex-41-3|§41.3]], Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-6|§41.6]], Lemma [[§55 The Sylow Theorems#^lem-55-8|§55.8]].
+> - Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]], Example [[§41 The First and Second Isomorphism Theorems#^ex-41-3|§41.3]], Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-7|§41.7]], Proposition [[§30 Orbit–Stabilizer#^prop-30-6|§30.6]].
 > - $GL_2^+(\mathbb{R})$: Example [[§45 S₃, S₄, A₄ and A₅#^ex-45-3|§45.3]].
 
 ## Proofs T8
@@ -3563,7 +3563,7 @@ Diagonal and upper triangular invertible matrices are not normal; $SL_2(\mathbb{
 
 #### Second Isomorphism Theorem · P1
 
-For $N \trianglelefteq G$, $H \leq G$: $H \cap N \trianglelefteq H$, $N \trianglelefteq HN$, $\pi(H) = \pi(HN)$ and $H/(H \cap N) \cong HN/N$, see Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]]. *Source: lecture 10/2, 10/5; WS 8.2.*
+For $N \trianglelefteq G$, $H \leq G$: $H \cap N \trianglelefteq H$, $N \trianglelefteq HN$, $\pi(H) = \pi(HN)$ and $H/(H \cap N) \cong HN/N$, see Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]]. *Source: lecture 10/2, 10/5; WS 8.2.*
 
 ^nd-thm-41-5
 
@@ -3576,12 +3576,12 @@ For $N \trianglelefteq G$, $H \leq G$: $H \cap N \trianglelefteq H$, $N \triangl
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G5 twice, G9.
-> - $\pi(hn) = \pi(h)$ since $n \in \operatorname{Ker}\pi$; kernels $H \cap N$ and $HN \cap N = N$ (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]).
+> - $\pi(hn) = \pi(h)$ since $n \in \operatorname{Ker}\pi$; kernels $H \cap N$ and $HN \cap N = N$ (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]]).
 > - Examples [[§45 S₃, S₄, A₄ and A₅#^ex-45-1|§45.1]], [[§45 S₃, S₄, A₄ and A₅#^ex-45-3|§45.3]]; remark [[§41 The First and Second Isomorphism Theorems#^rem-41-5|§41]].
 
 #### The order of $SN$ · P1
 
-For $N \trianglelefteq G$, $S \leq G$ finite, $|SN| = |S||N|/|S \cap N|$, see Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-6|§41.6]]. *Source: WS 8.3. Proof pending in the notes.*
+For $N \trianglelefteq G$, $S \leq G$ finite, $|SN| = |S||N|/|S \cap N|$, see Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-7|§41.7]]. *Source: WS 8.3. Proof pending in the notes.*
 
 ^nd-cor-41-6
 
@@ -3593,7 +3593,7 @@ For $N \trianglelefteq G$, $S \leq G$ finite, $|SN| = |S||N|/|S \cap N|$, see Co
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G3 with G5.
 > - $|SN|/|N| = |SN/N| = |S/(S \cap N)| = |S|/|S \cap N|$.
-> - Lemma [[§55 The Sylow Theorems#^lem-55-8|§55.8]] is the counting version for any two subgroups; remark [[§41 The First and Second Isomorphism Theorems#^rem-41-5|§41]].
+> - Proposition [[§30 Orbit–Stabilizer#^prop-30-6|§30.6]] is the counting version for any two subgroups; remark [[§41 The First and Second Isomorphism Theorems#^rem-41-5|§41]].
 
 #### Images of subgroups containing $N$ · P1
 
@@ -3729,12 +3729,12 @@ For $n \geq 5$ and $\{e\} \neq N \trianglelefteq A_n$: pick $g \in N \setminus \
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G13 and G7 (generators: $3$-cycles generate $A_n$).
 > - Step 1: $j, k \notin \{i, g(i)\}$; step 2: $h = g \cdot [(i\,j\,k)g^{-1}(i\,j\,k)^{-1}]$, the bracket a conjugate of $g^{-1}$.
-> - Step 4: $(a\,b)(c\,d)(a\,b)(d\,x) = (c\,d\,x)$; $5$-cycle gives $(a\,d\,b)$; $3+3$ gives a $5$-cycle (or directly $(f\,e\,d)$, remark [[§43 Simple Groups#^rem-43-5|§43]]).
+> - Step 4: $(a\,b)(c\,d)(a\,b)(d\,x) = (c\,d\,x)$; $5$-cycle gives $(a\,d\,b)$; $3+3$ gives a $5$-cycle (or directly $(f\,e\,d)$, remark [[§43 Simple Groups#^rem-43-6|§43]]).
 > - Step 5: Lemma [[§43 Simple Groups#^lem-43-8|§43.8]]; remark [[§43 Simple Groups#^rem-43-7|§43]].
 
 #### $PSL_n(F)$ is simple · P1
 
-$PSL_n(F)$ is simple for $n \geq 2$ except $PSL_2(\mathbb{F}_2) \cong S_3$ and $PSL_2(\mathbb{F}_3) \cong A_4$, see Theorem [[§43 Simple Groups#^thm-43-13|§43.13]] and Example [[§43 Simple Groups#^ex-43-3|§43.3]]. *Source: WS 7; lecture 9/28. Proof pending (too long for a worksheet).*
+$PSL_n(F)$ is simple for $n \geq 2$ except $PSL_2(\mathbb{F}_2) \cong S_3$ and $PSL_2(\mathbb{F}_3) \cong A_4$, see Theorem [[§43 Simple Groups#^thm-43-12|§43.12]] and Example [[§43 Simple Groups#^ex-43-3|§43.3]]. *Source: WS 7; lecture 9/28. Proof pending (too long for a worksheet).*
 
 ^nd-thm-43-13
 
@@ -3745,7 +3745,7 @@ $PSL_n(F)$ is simple for $n \geq 2$ except $PSL_2(\mathbb{F}_2) \cong S_3$ and $
 
 > [!tip]- Hints: route of the proof in the notes
 > - $A_3 \trianglelefteq S_3$, $K \trianglelefteq A_4$.
-> - $\mathbb{Z}/p\mathbb{Z}$, $A_n$ ($n \geq 5$), $PSL_n(F)$ (remark [[§43 Simple Groups#^rem-43-9|§43]]); centralizer view in remark [[§43 Simple Groups#^rem-43-5|§43]].
+> - $\mathbb{Z}/p\mathbb{Z}$, $A_n$ ($n \geq 5$), $PSL_n(F)$ (remark [[§43 Simple Groups#^rem-43-9|§43]]); centralizer view in remark [[§43 Simple Groups#^rem-43-6|§43]].
 
 ### Priority 3 · lectures and class exercises
 
@@ -3888,7 +3888,7 @@ If $S$ is a set of representatives and $s_1s_2 = s_3n$ ($s_3 \in S$, $n \in N$, 
 
 #### Representatives forming a subgroup · P3
 
-If a set of representatives $S$ for $G/N$ is a subgroup, then $S \cap N = \{e\}$ and $s \mapsto sN$ is an isomorphism $S \cong G/N$, see Proposition [[§40 Quotient Groups#^prop-40-5|§40.5]] and Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-7|§41.7]]. *Source: lecture 10/2.*
+If a set of representatives $S$ for $G/N$ is a subgroup, then $S \cap N = \{e\}$ and $s \mapsto sN$ is an isomorphism $S \cong G/N$, see Proposition [[§40 Quotient Groups#^prop-40-5|§40.5]] and Proposition [[§40 Quotient Groups#^prop-40-5|§40.5]]. *Source: lecture 10/2.*
 
 ^nd-prop-40-4
 
@@ -3939,7 +3939,7 @@ For finite $G$ and a homomorphism $\alpha$, $|G| = |\operatorname{Ker}\alpha| \c
 
 #### Restricting a homomorphism · P3
 
-The restriction $f|_{X'}$ of a homomorphism to a subgroup is a homomorphism with kernel $\operatorname{Ker}f \cap X'$, see Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]. *Source: lecture 10/5.*
+The restriction $f|_{X'}$ of a homomorphism to a subgroup is a homomorphism with kernel $\operatorname{Ker}f \cap X'$, see Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]]. *Source: lecture 10/5.*
 
 ^nd-lem-41-4
 
@@ -3950,7 +3950,7 @@ The restriction $f|_{X'}$ of a homomorphism to a subgroup is a homomorphism with
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G5.
-> - Remark [[§41 The First and Second Isomorphism Theorems#^rem-41-4|§41]]; Proposition [[§43 Simple Groups#^prop-43-10|§43.10]].
+> - Remark [[§41 The First and Second Isomorphism Theorems#^rem-41-4|§41]]; Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]].
 
 #### 3-cycles are conjugate in $A_n$ for $n \geq 5$ · P3
 
@@ -3971,7 +3971,7 @@ For $n \geq 5$ any two $3$-cycles are conjugate by an element of $A_n$, see Lemm
 
 #### The pair-partition homomorphism $S_4 \to S_3$ · P3
 
-$S_4$ acting on the three pair-partitions of $\{1, 2, 3, 4\}$ gives a surjection $\alpha : S_4 \to S_3$ with kernel $K$; so $S_4/K \cong S_3$ and $A_4/K \cong \mathbb{Z}/3\mathbb{Z}$, see Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]. *Source: lecture 9/30 ("you can check all the transpositions").* **[class exercise, 9/30]**
+$S_4$ acting on the three pair-partitions of $\{1, 2, 3, 4\}$ gives a surjection $\alpha : S_4 \to S_3$ with kernel $K$; so $S_4/K \cong S_3$ and $A_4/K \cong \mathbb{Z}/3\mathbb{Z}$, see Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]. *Source: lecture 9/30 ("you can check all the transpositions").* **[class exercise, 9/30]**
 
 ^nd-prop-43-10
 
@@ -3985,7 +3985,7 @@ $S_4$ acting on the three pair-partitions of $\{1, 2, 3, 4\}$ gives a surjection
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G11 and G5.
 > - $(3\,4)$ fixes $\{\{1,2\},\{3,4\}\}$ and swaps the other two; transpositions generate $S_3$.
-> - $24/6 = 4$; restrict to $A_4$ (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]); $12/4 = 3$.
+> - $24/6 = 4$; restrict to $A_4$ (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]]); $12/4 = 3$.
 > - Example [[§45 S₃, S₄, A₄ and A₅#^ex-45-1|§45.1]](2).
 
 #### In $A_4$, $(1\,2\,3)$ and $(1\,3\,2)$ are not conjugate · P3
@@ -4006,7 +4006,7 @@ $\alpha|_{A_4} : A_4 \to A_3$ is a character separating $(1\,2\,3)$ and $(1\,3\,
 
 #### The field $\mathbb{F}_9$; classification of finite fields · P3
 
-$\mathbb{F}_9 = \{a + bi : a, b \in \mathbb{F}_3\}$, $i^2 = -1$, is a field with $9$ elements, unlike $\mathbb{Z}/9\mathbb{Z}$; every finite field has $p^m$ elements and there is exactly one of each prime-power order, see Example [[§43 Simple Groups#^ex-43-2|§43.2]] and Theorem [[§43 Simple Groups#^thm-43-12|§43.12]]. *Source: lecture 9/30 (classification stated for culture, not proved).*
+$\mathbb{F}_9 = \{a + bi : a, b \in \mathbb{F}_3\}$, $i^2 = -1$, is a field with $9$ elements, unlike $\mathbb{Z}/9\mathbb{Z}$; every finite field has $p^m$ elements and there is exactly one of each prime-power order, see Example [[§43 Simple Groups#^ex-43-2|§43.2]] and Theorem [[§43 Simple Groups#^thm-43-11|§43.11]]. *Source: lecture 9/30 (classification stated for culture, not proved).*
 
 ^nd-ex-43-2
 
@@ -4064,7 +4064,7 @@ Example [[§39 Sources of Normal Subgroups#^ex-39-4|§39.4]] → drilled as [[49
 
 #### $HN$ is a subgroup when $N$ is normal · P5
 
-Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]] and Example [[§41 The First and Second Isomorphism Theorems#^ex-41-3|§41.3]] → drilled as [[493 Problem Set 4#^hw-4-1|PS4.1]]. (Lecture 10/2: "This is going [to be] homework"; also WS 8.1.)
+Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]] and Example [[§41 The First and Second Isomorphism Theorems#^ex-41-3|§41.3]] → drilled as [[493 Problem Set 4#^hw-4-1|PS4.1]]. (Lecture 10/2: "This is going [to be] homework"; also WS 8.1.)
 
 #### $S_n$ is not simple for $n \geq 3$ · P5
 
@@ -4083,7 +4083,7 @@ $A_n$ is a proper nontrivial normal subgroup of $S_n$ for $n \geq 3$, see Coroll
 
 #### Which $A_n$ are simple · P5
 
-$A_n$ is simple iff $n = 3$ or $n \geq 5$, see Corollary [[§43 Simple Groups#^cor-43-11|§43.11]]. *Source: notes.*
+$A_n$ is simple iff $n = 3$ or $n \geq 5$, see Corollary [[§43 Simple Groups#^cor-43-10|§43.10]]. *Source: notes.*
 
 ^nd-cor-43-11
 
@@ -4229,7 +4229,7 @@ The chains $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$ and $\{e\} \trianglel
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G9 and G10.
-> - Index $2$ (Proposition [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]]); pair-partition map (Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]); order $4$ is abelian (Proposition [[§34 Conjugation as an Action and the Class Equation#^prop-34-6|§34.6]]).
+> - Index $2$ (Proposition [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]]); pair-partition map (Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]); order $4$ is abelian (Proposition [[§34 Conjugation as an Action and the Class Equation#^prop-34-6|§34.6]]).
 > - $A_4$ is not abelian.
 
 #### Subgroups of solvable groups are solvable · P1
@@ -4246,7 +4246,7 @@ If $G$ is solvable with chain $(G_j)$ and $S \leq G$, then $(S \cap G_j)$ is a c
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G9 (move properties along subgroups) and G8.
-> - Kernel $(S \cap G_j) \cap G_{j-1}$ by Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]; image a subgroup of an abelian group.
+> - Kernel $(S \cap G_j) \cap G_{j-1}$ by Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]]; image a subgroup of an abelian group.
 > - Second proof: Proposition [[§47 Commutators#^prop-47-13|§47.13]].
 
 #### Quotients of solvable groups are solvable · P1
@@ -4359,7 +4359,7 @@ Proposition [[§47 Commutators#^prop-47-6|§47.6]] → drilled as [[493 Problem 
 
 #### Normal subgroups with trivial intersection commute · P5
 
-Proposition [[§47 Commutators#^prop-47-8|§47.8]] → drilled as [[493 Problem Set 4#^hw-4-2|PS4.2]].
+Proposition [[§47 Commutators#^prop-47-9|§47.9]] → drilled as [[493 Problem Set 4#^hw-4-2|PS4.2]].
 
 #### Characters of $A_n$ are trivial for $n \geq 5$ · P5
 
@@ -4387,8 +4387,8 @@ A subgroup of $G$ which is a $p$-group (order $p^j$), see Definition [[§54 p-Gr
 - [ ] Q4 **[why]** Why is every $p$-subgroup contained in a Sylow $p$-subgroup?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§35 The Center#^def-35-3|§35.3]]; Example [[§54 p-Groups and Sylow Subgroups#^ex-54-1|§54.1]].
-> - Fixed points: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-1|§54.1]]; containment: Proposition [[§55 The Sylow Theorems#^prop-55-5|§55.5]](1).
+> - Definition [[§35 The Center#^def-35-1|§35.1]]; Example [[§54 p-Groups and Sylow Subgroups#^ex-54-1|§54.1]].
+> - Fixed points: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-2|§54.2]]; containment: Proposition [[§55 The Sylow Theorems#^prop-55-6|§55.6]](1).
 
 #### Sylow $p$-subgroup · P1
 
@@ -4404,7 +4404,7 @@ For $|G| = p^km$ with $p \nmid m$, a subgroup of order $p^k$, see Definition [[�
 
 > [!tip]- Hints: where it lives, examples
 > - Example [[§54 p-Groups and Sylow Subgroups#^ex-54-1|§54.1]] ($3, 1$ and $3, 4$), Example [[§55 The Sylow Theorems#^ex-55-2|§55.2]] ($n_5 = 6$), Example [[§54 p-Groups and Sylow Subgroups#^ex-54-2|§54.2]].
-> - Theorems [[§55 The Sylow Theorems#^thm-55-4|§55.4]], [[§55 The Sylow Theorems#^thm-55-6|§55.6]], [[§55 The Sylow Theorems#^thm-55-9|§55.9]]; order: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-4|§54.4]].
+> - Theorems [[§55 The Sylow Theorems#^thm-55-4|§55.4]], [[§55 The Sylow Theorems#^thm-55-7|§55.7]], [[§55 The Sylow Theorems#^thm-55-11|§55.11]]; order: Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]].
 
 ## Proofs T10
 
@@ -4412,7 +4412,7 @@ For $|G| = p^km$ with $p \nmid m$, a subgroup of order $p^k$, see Definition [[�
 
 #### Fixed points of a $p$-group action · P1
 
-If a $p$-group $P$ acts on a finite set $X$ with $|X| \not\equiv 0 \pmod p$, then $P$ fixes a point of $X$, see Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-1|§54.1]]. *Source: WS 10.1. Proof pending in the notes.*
+If a $p$-group $P$ acts on a finite set $X$ with $|X| \not\equiv 0 \pmod p$, then $P$ fixes a point of $X$, see Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-2|§54.2]]. *Source: WS 10.1. Proof pending in the notes.*
 
 ^nd-prop-51-1
 
@@ -4424,12 +4424,12 @@ If a $p$-group $P$ acts on a finite set $X$ with $|X| \not\equiv 0 \pmod p$, the
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G4 and G12 (fixed points mod $p$).
-> - Orbit sizes divide $|P| = p^k$; the counting argument appears written out inside the proof of Theorem [[§55 The Sylow Theorems#^thm-55-9|§55.9]].
+> - Orbit sizes divide $|P| = p^k$; the counting argument appears written out inside the proof of Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]].
 > - Used in Lemma [[§55 The Sylow Theorems#^lem-55-1|§55.1]].
 
 #### The unitriangular matrices are a Sylow $p$-subgroup of $GL_n(\mathbb{F}_p)$ · P1
 
-The upper unitriangular matrices form a Sylow $p$-subgroup $P$ of $GL_n(\mathbb{F}_p)$, see Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]]. *Source: WS 10.2. Proof pending in the notes.*
+The upper unitriangular matrices form a Sylow $p$-subgroup $P$ of $GL_n(\mathbb{F}_p)$, see Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-6|§54.6]]. *Source: WS 10.2. Proof pending in the notes.*
 
 ^nd-prop-51-5
 
@@ -4442,7 +4442,7 @@ The upper unitriangular matrices form a Sylow $p$-subgroup $P$ of $GL_n(\mathbb{
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G10 and G12.
 > - $\binom{n}{2}$ entries above the diagonal; diagonal of a product is the product of diagonals.
-> - Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-4|§54.4]]; Example [[§54 p-Groups and Sylow Subgroups#^ex-54-2|§54.2]]; Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]].
+> - Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]]; Example [[§54 p-Groups and Sylow Subgroups#^ex-54-2|§54.2]]; Theorem [[§55 The Sylow Theorems#^thm-55-4|§55.4]].
 
 #### Sylow subgroups of a subgroup · P1
 
@@ -4476,12 +4476,12 @@ Every finite group has a Sylow $p$-subgroup, see Theorem [[§55 The Sylow Theore
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G11 (embeddings into $GL_n$) and G12.
-> - Corollary [[§25 Actions#^cor-25-6|§25.6]]; Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]]; Proposition [[§55 The Sylow Theorems#^prop-55-3|§55.3]].
+> - Corollary [[§25 Actions#^cor-25-6|§25.6]]; Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-6|§54.6]]; Proposition [[§55 The Sylow Theorems#^prop-55-3|§55.3]].
 > - A Sylow subgroup of order $p^k$, $k \geq 1$, contains an element of order $p$ (take a power of any non-identity element).
 
 #### $p$-subgroups and conjugates of a Sylow subgroup · P1
 
-For a Sylow $p$-subgroup $P$ ($|P| = p^k$): every $p$-subgroup $Q$ lies in some $gPg^{-1}$; every subgroup $H$ with $p^k \mid |H|$ contains some $gPg^{-1}$, see Proposition [[§55 The Sylow Theorems#^prop-55-5|§55.5]]. *Source: WS 10.5; board 10/14.*
+For a Sylow $p$-subgroup $P$ ($|P| = p^k$): every $p$-subgroup $Q$ lies in some $gPg^{-1}$; every subgroup $H$ with $p^k \mid |H|$ contains some $gPg^{-1}$, see Proposition [[§55 The Sylow Theorems#^prop-55-6|§55.6]]. *Source: WS 10.5; board 10/14.*
 
 ^nd-prop-52-5
 
@@ -4497,7 +4497,7 @@ For a Sylow $p$-subgroup $P$ ($|P| = p^k$): every $p$-subgroup $Q$ lies in some 
 
 #### The Second Sylow Theorem · P1
 
-Any two Sylow $p$-subgroups are conjugate: $P_2 = gP_1g^{-1}$, see Theorem [[§55 The Sylow Theorems#^thm-55-6|§55.6]]. *Source: WS 10.6; lecture 10/16 ("by 10.3").*
+Any two Sylow $p$-subgroups are conjugate: $P_2 = gP_1g^{-1}$, see Theorem [[§55 The Sylow Theorems#^thm-55-7|§55.7]]. *Source: WS 10.6; lecture 10/16 ("by 10.3").*
 
 ^nd-thm-52-6
 
@@ -4510,11 +4510,11 @@ Any two Sylow $p$-subgroups are conjugate: $P_2 = gP_1g^{-1}$, see Theorem [[§5
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G12 and G6.
 > - Proposition [[§55 The Sylow Theorems#^prop-55-3|§55.3]] with $P_2$; $|gP_1g^{-1}| = |P_1| = |P_2|$.
-> - Alternative: Proposition [[§55 The Sylow Theorems#^prop-55-5|§55.5]](1) with $Q = P_2$.
+> - Alternative: Proposition [[§55 The Sylow Theorems#^prop-55-6|§55.6]](1) with $Q = P_2$.
 
 #### The Third Sylow Theorem · P1
 
-The number $n_p$ of Sylow $p$-subgroups is $\equiv 1 \pmod p$, see Theorem [[§55 The Sylow Theorems#^thm-55-9|§55.9]]. *Source: stated on WS 10; lecture 10/16.*
+The number $n_p$ of Sylow $p$-subgroups is $\equiv 1 \pmod p$, see Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]]. *Source: stated on WS 10; lecture 10/16.*
 
 ^nd-thm-52-9
 
@@ -4528,14 +4528,14 @@ The number $n_p$ of Sylow $p$-subgroups is $\equiv 1 \pmod p$, see Theorem [[§5
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G12 and G4.
 > - $P$-orbit sizes divide $p^k$; singletons are fixed points.
-> - $(x_1q_1)(x_2q_2) = (x_1x_2)(x_2^{-1}q_1x_2)q_2$; Lemma [[§55 The Sylow Theorems#^lem-55-8|§55.8]]; $p^{2k-j}$ does not divide $|G|$ (Lagrange).
+> - $(x_1q_1)(x_2q_2) = (x_1x_2)(x_2^{-1}q_1x_2)q_2$; Proposition [[§30 Orbit–Stabilizer#^prop-30-6|§30.6]]; $p^{2k-j}$ does not divide $|G|$ (Lagrange).
 > - Sylow II only makes the $G$-action transitive; the count uses only $P$.
 
 ### Priority 2 · problem sets (about a quarter)
 
 #### Internal direct products · P2
 
-If $H, L \leq G$ commute elementwise, $H \cap L = \{e\}$ and $|H||L| = |G|$, then $(h, l) \mapsto hl$ is an isomorphism $H \times L \to G$; elementwise commuting holds if $H$ is central, or if $H, L$ are both normal with trivial intersection, see Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-6|§54.6]]. *Source: from [[Group Theory HW Drill#^ps6-3-5|PS6.3(5)]] (central case, drilled as [[493 Problem Set 6#^hw-6-3|PS6.3]]); the normal case is used for order $pq$.*
+If $H, L \leq G$ commute elementwise, $H \cap L = \{e\}$ and $|H||L| = |G|$, then $(h, l) \mapsto hl$ is an isomorphism $H \times L \to G$; elementwise commuting holds if $H$ is central, or if $H, L$ are both normal with trivial intersection, see Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-7|§54.7]]. *Source: from [[Group Theory HW Drill#^ps6-3-5|PS6.3(5)]] (central case, drilled as [[493 Problem Set 6#^hw-6-3|PS6.3]]); the normal case is used for order $pq$.*
 
 ^nd-lem-51-6
 
@@ -4548,7 +4548,7 @@ If $H, L \leq G$ commute elementwise, $H \cap L = \{e\}$ and $|H||L| = |G|$, the
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G5 and G12.
 > - $hh'll' = hlh'l'$; $hl = e$ gives $h = l^{-1} \in H \cap L$.
-> - Same computation as [[Group Theory HW Drill#^ps4-2|PS4.2]] (Proposition [[§47 Commutators#^prop-47-8|§47.8]]). Counterexample: $A_3$ and $\langle (1\,2) \rangle$.
+> - Same computation as [[Group Theory HW Drill#^ps4-2|PS4.2]] (Proposition [[§47 Commutators#^prop-47-9|§47.9]]). Counterexample: $A_3$ and $\langle (1\,2) \rangle$.
 
 ### Priority 3 · lectures and class exercises
 
@@ -4583,7 +4583,7 @@ $|GL_2(\mathbb{F}_5)| = 480 = 2^5 \cdot 3 \cdot 5$, and $\langle u \rangle$, $u 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G10.
 > - $(25 - 1)(25 - 5) = 480$; $u^j = \begin{pmatrix} 1 & j \\ 0 & 1 \end{pmatrix}$.
-> - Conjugate by $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ (Sylow II, Theorem [[§55 The Sylow Theorems#^thm-55-6|§55.6]]).
+> - Conjugate by $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ (Sylow II, Theorem [[§55 The Sylow Theorems#^thm-55-7|§55.7]]).
 
 #### $p$-subgroups lie in a conjugate of a Sylow subgroup · P3
 
@@ -4599,7 +4599,7 @@ If $\Pi$ is a Sylow $p$-subgroup of $\Gamma$ and $P \leq \Gamma$ a $p$-subgroup,
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G4, G11, G12.
-> - $X = \Gamma/\Pi$, $|X| = m$; Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-1|§54.1]].
+> - $X = \Gamma/\Pi$, $|X| = m$; Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-2|§54.2]].
 > - $\operatorname{Stab}(\gamma\Pi) = \gamma\Pi\gamma^{-1}$ (Proposition [[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]](3)).
 
 #### $p$-subgroups of $GL_n(\mathbb{F}_p)$ are conjugate into unitriangular matrices · P3
@@ -4614,12 +4614,12 @@ Every $p$-subgroup $Q \leq GL_n(\mathbb{F}_p)$ satisfies $\gamma^{-1}Q\gamma \su
 - [ ] Q4 **[why]** Interpret it as a change of basis: why is it surprising (a subgroup of order $16$ of $GL_{10^6}(\mathbb{F}_2)$)?
 
 > [!tip]- Hints: route of the proof in the notes
-> - Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]] and Lemma [[§55 The Sylow Theorems#^lem-55-1|§55.1]].
+> - Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-6|§54.6]] and Lemma [[§55 The Sylow Theorems#^lem-55-1|§55.1]].
 > - Remark [[§55 The Sylow Theorems#^rem-55-2|§55]].
 
 #### A normal Sylow subgroup is the only one · P3
 
-A Sylow $p$-subgroup $P$ is normal iff it is the only Sylow $p$-subgroup ($n_p = 1$), see Corollary [[§55 The Sylow Theorems#^cor-55-7|§55.7]]. *Source: lecture 10/16 for (1); (2) not stated in lecture, used for order $15$.*
+A Sylow $p$-subgroup $P$ is normal iff it is the only Sylow $p$-subgroup ($n_p = 1$), see Corollary [[§55 The Sylow Theorems#^cor-55-8|§55.8]]. *Source: lecture 10/16 for (1); (2) not stated in lecture, used for order $15$.*
 
 ^nd-cor-52-7
 
@@ -4635,7 +4635,7 @@ A Sylow $p$-subgroup $P$ is normal iff it is the only Sylow $p$-subgroup ($n_p =
 
 #### The order of a product of subgroups · P3
 
-For finite $H, K \leq G$, $|HK| = |H||K|/|H \cap K|$, see Lemma [[§55 The Sylow Theorems#^lem-55-8|§55.8]]. *Source: not from lecture, filled in (the lecture uses it in Sylow III).*
+For finite $H, K \leq G$, $|HK| = |H||K|/|H \cap K|$, see Proposition [[§30 Orbit–Stabilizer#^prop-30-6|§30.6]]. *Source: not from lecture, filled in (the lecture uses it in Sylow III).*
 
 ^nd-lem-52-8
 
@@ -4652,7 +4652,7 @@ For finite $H, K \leq G$, $|HK| = |H||K|/|H \cap K|$, see Lemma [[§55 The Sylow
 
 #### The number of Sylow subgroups divides $|G|$ · P3
 
-$n_p$ divides $|G|$, in fact $n_p \mid m$ where $|G| = p^km$; with Sylow III, $n_p \mid m$ and $n_p \equiv 1 \pmod p$, see Corollary [[§55 The Sylow Theorems#^cor-55-10|§55.10]]. *Source: lecture 10/16 ($n_p \mid |G|$); $n_p \mid m$ not from lecture.*
+$n_p$ divides $|G|$, in fact $n_p \mid m$ where $|G| = p^km$; with Sylow III, $n_p \mid m$ and $n_p \equiv 1 \pmod p$, see Corollary [[§55 The Sylow Theorems#^cor-55-12|§55.12]]. *Source: lecture 10/16 ($n_p \mid |G|$); $n_p \mid m$ not from lecture.*
 
 ^nd-cor-52-10
 
@@ -4699,12 +4699,12 @@ Every group of order $15$ is cyclic, see Example [[§55 The Sylow Theorems#^ex-5
 
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G12, then G14 (CRT).
-> - Corollaries [[§55 The Sylow Theorems#^cor-55-10|§55.10]], [[§55 The Sylow Theorems#^cor-55-7|§55.7]]; Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-6|§54.6]].
+> - Corollaries [[§55 The Sylow Theorems#^cor-55-12|§55.12]], [[§55 The Sylow Theorems#^cor-55-8|§55.8]]; Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-7|§54.7]].
 > - Order $6$: $n_2 = 3$ is allowed (Example [[§55 The Sylow Theorems#^ex-55-4|§55.4]]).
 
 #### Groups of order $pq$ · P3
 
-For primes $p < q$ with $q \not\equiv 1 \pmod p$, every group of order $pq$ is cyclic, see Proposition [[§55 The Sylow Theorems#^prop-55-11|§55.11]]. *Source: lecture 10/16 ("same for $|G| = pq$"); filled in.* **[class exercise, 10/16]**
+For primes $p < q$ with $q \not\equiv 1 \pmod p$, every group of order $pq$ is cyclic, see Proposition [[§55 The Sylow Theorems#^prop-55-13|§55.13]]. *Source: lecture 10/16 ("same for $|G| = pq$"); filled in.* **[class exercise, 10/16]**
 
 ^nd-prop-52-11
 
@@ -4717,14 +4717,14 @@ For primes $p < q$ with $q \not\equiv 1 \pmod p$, every group of order $pq$ is c
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: G12, G14.
 > - Divisors of $pq$ are $1, p, q, pq$; mod $q$: $p \not\equiv 1$ since $1 < p < q$.
-> - Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-6|§54.6]]; Example [[§55 The Sylow Theorems#^ex-55-4|§55.4]].
+> - Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-7|§54.7]]; Example [[§55 The Sylow Theorems#^ex-55-4|§55.4]].
 
 ### Priority 5 · notes only (Pinter, MATH 412, not from class)
 
 #### The order of $GL_n(\mathbb{F}_p)$ · P5
 
-Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-3|§54.3]] and Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-4|§54.4]] (with Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-2|§54.2]]) → drilled as [[493 Problem Set 6#^hw-6-4|PS6.4]].
+Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-4|§54.4]] and Proposition [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]] (with Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-3|§54.3]]) → drilled as [[493 Problem Set 6#^hw-6-4|PS6.4]].
 
 #### Groups of order $p^2$ · P5
 
-Theorem [[§54 p-Groups and Sylow Subgroups#^thm-54-7|§54.7]] and Corollary [[§54 p-Groups and Sylow Subgroups#^cor-54-8|§54.8]] → drilled as [[493 Problem Set 6#^hw-6-3|PS6.3]].
+Theorem [[§54 p-Groups and Sylow Subgroups#^thm-54-8|§54.8]] and Corollary [[§54 p-Groups and Sylow Subgroups#^cor-54-9|§54.9]] → drilled as [[493 Problem Set 6#^hw-6-3|PS6.3]].

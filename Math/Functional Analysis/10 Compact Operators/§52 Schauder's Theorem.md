@@ -15,7 +15,7 @@ For a matrix $A$, the transpose $A^T$ has the same rank, so the two are of finit
 
 ## Two Tools
 
-The proof of Step 1 below applies the Arzelà–Ascoli theorem on a compact subset of a Banach space, not of $\mathbb{R}^n$ as in Theorem [[§51 Compact Operators#^thm-51-8|§51.8]].
+The proof of Step 1 below applies the Arzelà–Ascoli theorem on a compact subset of a Banach space, not of $\mathbb{R}^n$ as in Theorem [[§51 Compact Operators#^thm-51-10|§51.10]].
 
 > [!theorem] Theorem §52.1: Arzelà–Ascoli Theorem on a Compact Metric Space
 > Let $(K, d)$ be a compact metric space and $\{g_n\}$ a sequence of continuous functions $g_n : K \to \mathbb{F}$ such that
@@ -32,15 +32,15 @@ The proof of Step 1 below applies the Arzelà–Ascoli theorem on a compact subs
 ^thm-52-1
 
 > [!remark]- Connections
-> - The version for a compact subset of $\mathbb{R}^n$: [[§51 Compact Operators#^thm-51-8|Thm. §51.8]], [[Arzelà–Ascoli Theorem]].
+> - The version for a compact subset of $\mathbb{R}^n$: [[§51 Compact Operators#^thm-51-10|Thm. §51.10]], [[Arzelà–Ascoli Theorem]].
 > - Finite nets in a compact metric space: [[§51 Compact Operators#^prop-51-1|Prop. §51.1]].
 
 > [!proof]+ Proof (not given in this course)
-> The proof sketched for Theorem [[§51 Compact Operators#^thm-51-8|§51.8]] uses of $\Omega \subset \mathbb{R}^n$ only that it is a compact metric space with a countable dense subset. A compact metric space has one: by Proposition [[§51 Compact Operators#^prop-51-1|§51.1]], (2) $\Rightarrow$ (3), for each $k$ it is covered by finitely many balls of radius $\frac1k$, and the centres of all these balls, $k = 1, 2, \ldots$, form a countable dense set.
+> The proof sketched for Theorem [[§51 Compact Operators#^thm-51-10|§51.10]] uses of $\Omega \subset \mathbb{R}^n$ only that it is a compact metric space with a countable dense subset. A compact metric space has one: by Proposition [[§51 Compact Operators#^prop-51-1|§51.1]], (2) $\Rightarrow$ (3), for each $k$ it is covered by finitely many balls of radius $\frac1k$, and the centres of all these balls, $k = 1, 2, \ldots$, form a countable dense set.
 
 ^pf-52-1
 
-*Uses:* [[§51 Compact Operators#^thm-51-8|§51.8]], [[§51 Compact Operators#^prop-51-1|§51.1]]
+*Uses:* [[§51 Compact Operators#^thm-51-10|§51.10]], [[§51 Compact Operators#^prop-51-1|§51.1]]
 
 > [!theorem] Lemma §52.2: The Canonical Image of a Banach Space is Closed
 > Let $X$ be a Banach space and $i : X \to X''$ the isometric embedding of Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]. Then $i(X)$ is a closed linear subspace of $X''$, and it is a Banach space with the norm of $X''$.
@@ -145,7 +145,7 @@ Left: Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]] as a commuting s
 ^thm-52-5
 
 > [!proof]+ Proof
-> $X'$ and $Y'$ are Banach spaces (Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]), so Definition [[§51 Compact Operators#^def-51-2|§51.2]] applies to $A' \in \mathcal{L}(Y', X')$ (Proposition [[§46 The Transpose#^prop-46-4|§46.4]](1)).
+> $X'$ and $Y'$ are Banach spaces (Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]), so Definition [[§51 Compact Operators#^def-51-2|§51.2]] applies to $A' \in \mathcal{L}(Y', X')$ (Proposition [[§46 The Transpose#^prop-46-5|§46.5]](1)).
 >
 > **Step 1: $A \in \mathcal{C}(X, Y) \Rightarrow A' \in \mathcal{C}(Y', X')$.**
 >
@@ -195,7 +195,7 @@ Left: Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]] as a commuting s
 
 ^pf-52-5
 
-*Uses:* [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§51 Compact Operators#^def-51-2|Def. §51.2]], [[§46 The Transpose#^prop-46-4|§46.4]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§46 The Transpose#^def-46-1|Def. §46.1]], [[§51 Compact Operators#^prop-51-4|§51.4]], [[§51 Compact Operators#^prop-51-1|§51.1]], [[§51 Compact Operators#^lem-51-2|§51.2]], [[§52 Schauder's Theorem#^thm-52-1|§52.1]], [[§52 Schauder's Theorem#^lem-52-2|§52.2]], [[§52 Schauder's Theorem#^lem-52-4|§52.4]], [[§52 Schauder's Theorem#^prop-52-3|§52.3]]
+*Uses:* [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§51 Compact Operators#^def-51-2|Def. §51.2]], [[§46 The Transpose#^prop-46-5|§46.5]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§46 The Transpose#^def-46-1|Def. §46.1]], [[§51 Compact Operators#^prop-51-4|§51.4]], [[§51 Compact Operators#^prop-51-1|§51.1]], [[§51 Compact Operators#^lem-51-2|§51.2]], [[§52 Schauder's Theorem#^thm-52-1|§52.1]], [[§52 Schauder's Theorem#^lem-52-2|§52.2]], [[§52 Schauder's Theorem#^lem-52-4|§52.4]], [[§52 Schauder's Theorem#^prop-52-3|§52.3]]
 
 > [!remark]- Connections
 > - Methods: [[Functional Analysis Problem-Solving Techniques#^rem-t40|Technique 40]] (Step 1), [[Functional Analysis Problem-Solving Techniques#^rem-t41|Technique 41]] (Step 2).

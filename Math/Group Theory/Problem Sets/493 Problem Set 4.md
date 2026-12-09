@@ -18,14 +18,14 @@ tags: [group-theory, math493]
 
 ^hw-4-1
 
-*Treated in [[§41 The First and Second Isomorphism Theorems#The Second Isomorphism Theorem|§41]] ($HN$ Is a Subgroup When $N$ Is Normal, [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]]; $AB$ Need Not Be a Subgroup, [[§41 The First and Second Isomorphism Theorems#^ex-41-3|Ex. §41.3]]).*
+*Treated in [[§41 The First and Second Isomorphism Theorems#The Second Isomorphism Theorem|§41]] ($HN$ Is a Subgroup When $N$ Is Normal, [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]; $AB$ Need Not Be a Subgroup, [[§41 The First and Second Isomorphism Theorems#^ex-41-3|Ex. §41.3]]).*
 
 > [!question] Problem 4.2: Normal Subgroups with Trivial Intersection
 > Let $M$ and $N$ be [[§38 Normal Subgroups#^def-38-1|normal subgroups]] of $G$ with $M \cap N = \{e\}$. Show that $mn = nm$ for all $m \in M$, $n \in N$. Hint: write the conclusion as $mnm^{-1}n^{-1} = 1$.
 
 ^hw-4-2
 
-*Treated in [[§47 Commutators|§47]] ([[§47 Commutators#^prop-47-8|§47.8]]).*
+*Treated in [[§47 Commutators|§47]] ([[§47 Commutators#^prop-47-9|§47.9]]).*
 
 > [!question] Problem 4.3: A Normal Subgroup Inside a Finite-Index Subgroup
 > Let $H$ be a subgroup of $G$ with $[G : H] = n$ ([[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]]). Show that there is a [[§38 Normal Subgroups#^def-38-1|normal subgroup]] $N$ of $G$ with $N \subseteq H \subseteq G$ and $[G : N] \leq n!$. (The same problem as [[493 Problem Set 3#^hw-3-2|PS 3.2]].)

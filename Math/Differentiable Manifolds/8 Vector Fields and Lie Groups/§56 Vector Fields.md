@@ -23,9 +23,10 @@ tags: [differentiable-manifolds, math591]
 > such that
 >
 > $$
-> \mathbf{X}(p) \in T_pM \qquad \text{for every } p \in M .
+> \mathbf{X}(p) = (p, \mathbf{X}_p) \quad \text{with} \quad \mathbf{X}_p \in T_pM \qquad \text{for every } p \in M ;
 > $$
 >
+> the tangent vector $\mathbf{X}_p$ is the *value* of $\mathbf{X}$ at $p$.
 > Equivalently, $\pi \circ \mathbf{X} = \mathrm{id}_M$ for the projection $\pi : TM \to M$: a vector field is a section of the tangent bundle ([[§45 Fibrations#^def-45-3|Definition §45.3]]).
 >
 > *Lee: Ch. 8, Vector Fields*
@@ -34,10 +35,10 @@ tags: [differentiable-manifolds, math591]
 
 In words: a vector field chooses one tangent vector at every point of $M$, and the choice varies smoothly.
 
-A vector field is a section of $TM \to M$, so it is smooth. Without smoothness what is left is a rough section of $TM \to M$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]), which Lee calls a *rough vector field*: a tangent vector $\mathbf{X}_p \in T_pM$ at every point $p$, and nothing more. The smoothness criteria of this section (Proposition [[§56 Vector Fields#^prop-56-1|§56.1]] and Lemma [[§56 Vector Fields#^lem-56-11|§56.11]]) are stated for rough sections, with the same letter $\mathbf{X}$, because they are the tests that decide whether a rough section is a vector field.
+A vector field is a section of $TM \to M$, so it is smooth. Without smoothness what is left is a rough section of $TM \to M$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]), which Lee calls a *rough vector field*: a tangent vector $\mathbf{X}_p \in T_pM$ at every point $p$, and nothing more. The smoothness criteria of this section (Proposition [[§56 Vector Fields#^prop-56-1|§56.1]] and Lemma [[§56 Vector Fields#^lem-56-14|§56.14]]) are stated for rough sections, with the same letter $\mathbf{X}$, because they are the tests that decide whether a rough section is a vector field.
 
 ![[m591-44-2.svg]]
-*A vector field in two pictures, on the circle $M = S^1$ with $\mathbf{X} = c(\theta)\,\partial/\partial\theta$, $c(\theta) = 0.55 + 0.35\sin\theta$. Left: the usual picture, an arrow $\mathbf{X}(p)$ at each point $p$. Right: the tangent bundle $TS^1$, with $S^1$ cut open at $(1,0)$; each fibre $T_pM$ is a vertical line over $p$, and the height of a point on it measures the vector $c\,\partial/\partial\theta$ (above the dashed zero section: counterclockwise). The vector field is the curve $\mathbf{X}(M)$, which meets every fibre exactly once — that is the condition $\mathbf{X}(p) \in T_pM$ — and $\pi \circ \mathbf{X} = \mathrm{id}_M$ says that the point of the curve above $p$ projects back to $p$. The points $p_1, p_2, p_3$ carry the same colour in both pictures.*
+*A vector field in two pictures, on the circle $M = S^1$ with $\mathbf{X} = c(\theta)\,\partial/\partial\theta$, $c(\theta) = 0.55 + 0.35\sin\theta$. Left: the usual picture, an arrow $\mathbf{X}_p$ at each point $p$. Right: the tangent bundle $TS^1$, with $S^1$ cut open at $(1,0)$; each fibre $T_pM$ is a vertical line over $p$, and the height of a point on it measures the vector $c\,\partial/\partial\theta$ (above the dashed zero section: counterclockwise). The vector field is the curve $\mathbf{X}(M)$, which meets every fibre exactly once — that is the condition that $\mathbf{X}(p)$ lies in the fibre over $p$ — and $\pi \circ \mathbf{X} = \mathrm{id}_M$ says that the point of the curve above $p$ projects back to $p$. The points $p_1, p_2, p_3$ carry the same colour in both pictures.*
 
 ![[m591-44-a1.gif|460]]
 
@@ -62,24 +63,26 @@ A vector field is a section of $TM \to M$, so it is smooth. Without smoothness w
 > \mathfrak{X}(M) \qquad \big(\text{LaTeX: } \mathtt{\backslash mathfrak\{X\}}\big).
 > $$
 >
-> For $\mathbf{X}, \mathbf{Y} \in \mathfrak{X}(M)$ and $c \in \mathbb{R}$, the sum and the scalar multiple are defined pointwise, in the vector space $T_pM$:
+> For rough sections $\mathbf{X}, \mathbf{Y}$ of $TM \to M$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]), in particular for $\mathbf{X}, \mathbf{Y} \in \mathfrak{X}(M)$, and $c \in \mathbb{R}$, the sum and the scalar multiple are defined pointwise, in the vector space $T_pM$:
 >
 > $$
 > (\mathbf{X} + \mathbf{Y})_p = \mathbf{X}_p + \mathbf{Y}_p, \qquad (c\mathbf{X})_p = c\, \mathbf{X}_p, \qquad p \in M .
 > $$
 >
-> Proposition [[§56 Vector Fields#^prop-56-2|§56.2]] shows that these are again vector fields and that $\mathfrak{X}(M)$ is a real vector space. Multiplying by a function rather than a constant is the next definition.
+> Since $\mathbf{X}_p + \mathbf{Y}_p$ and $c\,\mathbf{X}_p$ lie in $T_pM$, these are again rough sections of $TM$; the same formulas are used for rough sections over an open subset $U \subseteq M$, at the points $p \in U$. Proposition [[§56 Vector Fields#^prop-56-2|§56.2]] shows that for $\mathbf{X}, \mathbf{Y} \in \mathfrak{X}(M)$ these are again vector fields and that $\mathfrak{X}(M)$ is a real vector space. Multiplying by a function rather than a constant is the next definition.
 >
 > *Lee: Ch. 8, Vector Fields on Manifolds*
 
 ^def-56-2
 
 > [!definition] Definition §56.3: Product of a Function and a Vector Field
-> For $f \in C^\infty(M)$ and $\mathbf{X} \in \mathfrak{X}(M)$, the product $f\mathbf{X}$ is defined pointwise:
+> Let $f : M \to \mathbb{R}$ be a function, not assumed smooth, and $\mathbf{X}$ a rough section of $TM \to M$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]). The product $f\mathbf{X}$ is defined pointwise:
 >
 > $$
 > (f\mathbf{X})_p = f(p)\, \mathbf{X}_p \qquad \text{for every } p \in M .
 > $$
+>
+> Since $f(p)\,\mathbf{X}_p \in T_pM$, the product is again a rough section of $TM$. The same formula is used for a function on, and a rough section over, an open subset $U \subseteq M$, at the points $p \in U$; this is the meaning of the terms $\mathbf{X}^j\, \partial/\partial x^j$ in Proposition [[§56 Vector Fields#^prop-56-1|§56.1]]. For $f \in C^\infty(M)$ and $\mathbf{X} \in \mathfrak{X}(M)$ the product is a vector field (Proposition [[§56 Vector Fields#^prop-56-2|§56.2]](4)).
 >
 > *Lee: Ch. 8, Vector Fields on Manifolds*
 
@@ -166,7 +169,7 @@ A vector field is a section of $TM \to M$, so it is smooth. Without smoothness w
 
 *Uses:* [[§56 Vector Fields#^def-56-1|Def. §56.1]], [[§56 Vector Fields#^def-56-2|Def. §56.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-2|Def. §28.2]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§45 Fibrations#^def-45-5|Def. §45.5]]
 
-By (4), $\mathfrak{X}(M)$ is moreover a module over the ring $C^\infty(M)$ — the same pointwise check gives $(fg)\mathbf{X} = f(g\mathbf{X})$, $(f + g)\mathbf{X} = f\mathbf{X} + g\mathbf{X}$ and $f(\mathbf{X} + \mathbf{Y}) = f\mathbf{X} + f\mathbf{Y}$ — which is the sense in which Lecture 17 calls it an algebra over the smooth functions. It is infinite-dimensional as a real vector space (for $\dim M \ge 1$), but over $C^\infty(U)$ the fields on a chart domain $U$ have the basis $\partial/\partial x^1, \ldots, \partial/\partial x^m$ ([[§56 Vector Fields#^prop-56-1|Proposition §56.1]]).
+By (4), $\mathfrak{X}(M)$ is moreover a module over the ring $C^\infty(M)$ — the same pointwise check gives $(fg)\mathbf{X} = f(g\mathbf{X})$, $(f + g)\mathbf{X} = f\mathbf{X} + g\mathbf{X}$ and $f(\mathbf{X} + \mathbf{Y}) = f\mathbf{X} + f\mathbf{Y}$ — which is the sense in which Lecture 17 calls it an algebra over the smooth functions. It is infinite-dimensional as a real vector space when $\dim M \ge 1$ (Corollary [[§56 Vector Fields#^cor-56-11|§56.11]] below, by bump functions), but over $C^\infty(U)$ the fields on a chart domain $U$ have the basis $\partial/\partial x^1, \ldots, \partial/\partial x^m$ ([[§56 Vector Fields#^prop-56-1|Proposition §56.1]]).
 
 > [!remark] Remark: Vector Fields and One-Forms Side by Side
 > | Field | A section of | In a chart | Picture |
@@ -308,7 +311,7 @@ Examples of linear operators: $f \mapsto D_\mathbf{X}f$ for a vector field $\mat
 
 *(Not from lecture; animation added, vault only.)* The field of the figure acting on $f = y$, the height: as $p$ goes once around, the arrow $\mathbf{X}_p$ (blue) and its vertical part (red), the rate of change of $f$ along it. Right: the function $\mathbf{X}f = df(\mathbf{X}) = c(\theta)\cos\theta$, traced. The operator $f \mapsto \mathbf{X}f$ is the derivation of the lemma.
 
-The goal of this section is the converse of the lemma: every derivation of $C^\infty(M)$ comes from a vector field ([[§56 Vector Fields#^prop-56-10|Proposition §56.10]], at the end). Tangent vectors act on germs, which only see a neighbourhood of a point, while a derivation of $C^\infty(M)$ acts on functions on all of $M$. The bridge is locality ([[§56 Vector Fields#^lem-56-9|Lemma §56.9]]), and its proof needs bump functions, so these come first.
+The goal of this section is the converse of the lemma: every derivation of $C^\infty(M)$ comes from a vector field ([[§56 Vector Fields#^prop-56-13|Proposition §56.13]], at the end). Tangent vectors act on germs, which only see a neighbourhood of a point, while a derivation of $C^\infty(M)$ acts on functions on all of $M$. The bridge is locality ([[§56 Vector Fields#^lem-56-12|Lemma §56.12]]), and its proof needs bump functions, so these come first.
 
 > [!definition] Definition §56.9: Local Operator
 > An [[§56 Vector Fields#^def-56-4|operator]] $D : C^\infty(M) \to C^\infty(M)$ ([[§56 Vector Fields#^def-56-4|Definition §56.4]]) is **local** if for every open $U \subseteq M$ and all $f, g \in C^\infty(M)$,
@@ -320,6 +323,8 @@ The goal of this section is the converse of the lemma: every derivation of $C^\i
 ^def-56-9
 
 Although a local operator $D$ is a priori defined on functions on all of $M$, it is given by local data: knowing $f$ on $U$ determines $Df$ on $U$.
+
+## Bump Functions
 
 > [!definition] Definition §56.10: Support
 > The **support** of a function $\chi : M \to \mathbb{R}$ is the *[[§8 Interior and Closure#^def-8-2|closure]]* of the set where it is nonzero,
@@ -346,7 +351,7 @@ Although a local operator $D$ is a priori defined on functions on all of $M$, it
 
 ^def-56-12
 
-*Bump function* is a technical term: the graph is a plateau, equal to $1$ near $p$ and dying off to $0$ outside a compact set — smooth, but not analytic, since an analytic function equal to $1$ on an open set would equal $1$ on the whole connected domain.
+*Bump function* is a technical term: the graph is a plateau, equal to $1$ near $p$ and dying off to $0$ outside a compact set — smooth; and unless it is identically $1$ on the connected component of $p$ (possible only when that component is compact, as it then lies in the compact support), it is not analytic, since an analytic function equal to $1$ on an open set equals $1$ on the whole connected component.
 
 ![[m591-44-3.svg]]
 *A bump function at $p$, after the board sketch, with the front quarter cut away. $M$ is a plane, and the graph of $\chi$ is a surface over it: $\chi \equiv 1$ on a disc around $p$ (the blue plateau, at height $1$); from its edge the graph falls smoothly to $0$ (orange); and $\chi = 0$ outside the compact set $\operatorname{supp}\chi$, whose boundary is the dashed circle on $M$. The two cut faces show the profile of $\chi$ along two rays from $p$, and $p$ lies on $M$ at their inner corner, directly below the plateau, where $\chi(p) = 1$. The cross-section below shows the same profile along a whole line through $p$.*
@@ -368,7 +373,7 @@ The construction below gives slightly more than the existence of bump functions 
 ^lem-56-5
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in, following Lee, Lemmas 2.20–2.22, as is Lemma [[§56 Vector Fields#^lem-56-6|§56.6]].)* By induction, for $t > 0$, $h^{(k)}(t) = P_k(1/t)\, e^{-1/t}$ with $P_k$ a polynomial, since $\frac{d}{dt}\big(P(1/t) e^{-1/t}\big) = \big(-P'(1/t)/t^2 + P(1/t)/t^2\big) e^{-1/t}$. As $s^j e^{-s} \to 0$ for $s = 1/t \to \infty$, every $h^{(k)}(t) \to 0$ as $t \to 0^+$, and the right difference quotient $\big(h^{(k)}(t) - 0\big)/t = (1/t)\, P_k(1/t)\, e^{-1/t} \to 0$ as well. So by induction every $h^{(k)}$ exists at $0$ and equals $0$, and $h$ is smooth on $\mathbb{R}$, with $h > 0$ exactly on $(0, \infty)$.
+> *(Not from lecture; filled in, following Lee, Lemmas 2.20–2.22, as is Lemma [[§56 Vector Fields#^lem-56-6|§56.6]].)* By induction, for $t > 0$, $h^{(k)}(t) = P_k(1/t)\, e^{-1/t}$ with $P_k$ a polynomial, since $\frac{d}{dt}\big(P(1/t) e^{-1/t}\big) = \big(-P'(1/t)/t^2 + P(1/t)/t^2\big) e^{-1/t}$. As $s^j e^{-s} \to 0$ for $s = 1/t \to \infty$, every $h^{(k)}(t) \to 0$ as $t \to 0^+$. Now suppose that $h^{(k)}(0)$ exists and equals $0$ (for $k = 0$, $h(0) = 0$ by definition). The right difference quotient of $h^{(k)}$ at $0$ is $\big(h^{(k)}(t) - h^{(k)}(0)\big)/t = (1/t)\, P_k(1/t)\, e^{-1/t} \to 0$ as $t \to 0^+$, again because $s^{j} e^{-s} \to 0$; the left one is $0$, because $h \equiv 0$ on the open set $(-\infty, 0)$, so $h^{(k)} \equiv 0$ there as well. So $h^{(k+1)}(0)$ exists and equals $0$. By induction every $h^{(k)}$ exists at $0$ and equals $0$, and $h$ is smooth on $\mathbb{R}$, with $h > 0$ exactly on $(0, \infty)$.
 
 ^pf-56-5
 
@@ -420,7 +425,7 @@ The construction below gives slightly more than the existence of bump functions 
 
 *Terminology (Lecture 16).* A function $\chi$ with $\operatorname{supp}\chi \subseteq U$ is said to be *subordinate to $U$*; the condition shows up several times.
 
-*Lecture 16: the consequence of Corollary [[§56 Vector Fields#^cor-56-7|§56.7]] (bump functions exist) that the proof of [[§56 Vector Fields#^prop-56-10|Proposition §56.10]] uses.*
+*Lecture 16: the consequence of Corollary [[§56 Vector Fields#^cor-56-7|§56.7]] (bump functions exist) that the proof of [[§56 Vector Fields#^prop-56-13|Proposition §56.13]] uses.*
 
 > [!theorem] Corollary §56.8: Every Germ Has a Global Representative
 > Let $p \in M$ and $\gamma \in C^\infty_p(M)$, represented by $f \in C^\infty(U)$ with $U \ni p$ open. If $\chi$ is a [[§56 Vector Fields#^def-56-12|bump function]] at $p$ subordinate to $U$, then
@@ -461,10 +466,78 @@ The construction below gives slightly more than the existence of bump functions 
 ![[m591-47-1.svg]]
 *The extension of a germ. Above: $f$ is defined only on $U$ (its ends are open), and $\chi$ (dashed) is a bump function at $p$ subordinate to $U$. Below: $\tilde f = \chi f$, extended by $0$. On $V$, where $\chi \equiv 1$, it agrees with $f$ (dotted), so it has the same germ at $p$; it dies off inside $U$ and is $0$ outside $\operatorname{supp}\chi$, so it is smooth on all of $M$.*
 
-> [!theorem] Lemma §56.9: Derivations Are Local
-> Every [[§56 Vector Fields#^def-56-7|derivation]] of $C^\infty(M)$ is a [[§56 Vector Fields#^def-56-9|local operator]].
+> [!theorem] Lemma §56.9: Cut-Off Vector Fields
+> Let $(U, \varphi = (x^1, \ldots, x^m))$ be a chart, $a^1, \ldots, a^m \in C^\infty(U)$, and $\chi \in C^\infty(M)$ with $\operatorname{supp}\chi \subseteq U$ (Definition [[§56 Vector Fields#^def-56-10|§56.10]]). Let $\mathbf{V}$ be the rough section of $TM$ with
+>
+> $$
+> \mathbf{V}_q = \chi(q) \sum_{i=1}^m a^i(q)\, \frac{\partial}{\partial x^i}\Big|_q \quad (q \in U), \qquad \mathbf{V}_q = 0_q \quad (q \notin U).
+> $$
+>
+> Then $\mathbf{V} \in \mathfrak{X}(M)$, and $\mathbf{V}_q = 0_q$ for every $q \notin \operatorname{supp}\chi$.
+>
+> *Source: not from lecture · filled in*
 
 ^lem-56-9
+
+> [!proof]+ Proof
+> *(Not from lecture; filled in. The argument is that of Corollary [[§56 Vector Fields#^cor-56-8|§56.8]], for vector fields.)* Each $\mathbf{V}_q$ lies in $T_qM$, so $\mathbf{V}$ is a rough section of $TM$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]). Smoothness of a map is a condition near each point (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-3|§19.3]]), so it suffices to cover $M$ by open sets on each of which $\mathbf{V}$ is smooth. Take $U$ and $M \setminus \operatorname{supp}\chi$. The second is open because $\operatorname{supp}\chi$ is closed, being a closure (Definition [[§56 Vector Fields#^def-56-10|§56.10]]); they cover $M$ because $\operatorname{supp}\chi \subseteq U$.
+> - *On $U$.* By Proposition [[§56 Vector Fields#^prop-56-1|§56.1]] the $j$-th coefficient of $\mathbf{V}$ in the chart is $\mathbf{V}^j(q) = dx^j|_q(\mathbf{V}_q)$, and $dx^j|_q(\partial/\partial x^i|_q) = \delta^j_i$ (Lemma [[§33 Covectors in Coordinates#^lem-33-1|§33.1]]); so $\mathbf{V}^j = \chi|_U\, a^j$ on $U$, a product of smooth functions, hence smooth. By Proposition [[§56 Vector Fields#^prop-56-1|§56.1]], $\mathbf{V}$ is smooth on $U$.
+> - *On $M \setminus \operatorname{supp}\chi$.* Let $q \notin \operatorname{supp}\chi$. Then $\chi(q) = 0$, since every point where $\chi \neq 0$ lies in $\operatorname{supp}\chi$; so $\mathbf{V}_q = 0_q$, whether $q \in U$ (the factor $\chi(q) = 0$) or $q \notin U$ (by definition). There $\mathbf{V}$ agrees with the zero field $\mathbf{0}$, which is smooth (Proposition [[§56 Vector Fields#^prop-56-2|§56.2]](2)).
+>
+> So $\mathbf{V}$ is smooth on $M$, $\mathbf{V} \in \mathfrak{X}(M)$, and the second item is the last claim.
+
+^pf-56-9
+
+*Uses:* [[§56 Vector Fields#^cor-56-8|§56.8]], [[§45 Fibrations#^def-45-5|Def. §45.5]], [[§19 Smooth Functions and Smooth Maps#^def-19-3|Def. §19.3]], [[§56 Vector Fields#^def-56-10|Def. §56.10]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§33 Covectors in Coordinates#^lem-33-1|§33.1]], [[§56 Vector Fields#^prop-56-2|§56.2]]
+
+> [!theorem] Lemma §56.10: Every Tangent Vector Extends to a Vector Field
+> Let $p \in M$ and $v \in T_pM$. There is a vector field $\mathbf{V} \in \mathfrak{X}(M)$ with $\mathbf{V}_p = v$.
+>
+> *Source: not from lecture · filled in*
+>
+> *Lee: Proposition 8.7*
+
+^lem-56-10
+
+> [!proof]+ Proof
+> *(Not from lecture; filled in.)* Let $(U, \varphi = (x^1, \ldots, x^m))$ be a chart at $p$. By the universal formula of Theorem [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], $v = \sum_i v^i\, \partial/\partial x^i|_p$ with the numbers $v^i = v[x^i]$. By Corollary [[§56 Vector Fields#^cor-56-7|§56.7]] there is a bump function $\chi$ at $p$ with $\operatorname{supp}\chi \subseteq U$; it equals $1$ near $p$ (Definition [[§56 Vector Fields#^def-56-12|§56.12]]), so $\chi(p) = 1$. Lemma [[§56 Vector Fields#^lem-56-9|§56.9]], with the constant functions $a^i = v^i$ on $U$ (smooth), gives a vector field $\mathbf{V} \in \mathfrak{X}(M)$ with
+>
+> $$
+> \mathbf{V}_p = \chi(p) \sum_{i=1}^m v^i\, \frac{\partial}{\partial x^i}\Big|_p = 1 \cdot v = v .
+> $$
+
+^pf-56-10
+
+*Uses:* [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], [[§56 Vector Fields#^cor-56-7|§56.7]], [[§56 Vector Fields#^def-56-12|Def. §56.12]], [[§56 Vector Fields#^lem-56-9|§56.9]]
+
+> [!theorem] Corollary §56.11: The Space of Vector Fields Is Infinite-Dimensional
+> If $\dim M = m \ge 1$, then $\mathfrak{X}(M)$ is an infinite-dimensional real vector space.
+>
+> *Source: not from lecture · filled in*
+
+^cor-56-11
+
+> [!proof]+ Proof
+> *(Not from lecture; filled in.)* It suffices to find vector fields $\mathbf{V}_0, \mathbf{V}_1, \mathbf{V}_2, \ldots$ any finitely many of which are linearly independent. Fix $p \in M$ and a chart $(U, \varphi = (x^1, \ldots, x^m))$ at $p$; the coordinate function $x^1$ is smooth on $U$ (Lemma [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-2|§29.2]]). By Corollary [[§56 Vector Fields#^cor-56-7|§56.7]] there is a bump function $\chi$ at $p$ with $\operatorname{supp}\chi \subseteq U$, equal to $1$ on an open set $W \ni p$ (Definition [[§56 Vector Fields#^def-56-12|§56.12]]); then $W \subseteq \operatorname{supp}\chi \subseteq U$. For $n \ge 0$ let $\mathbf{V}_n \in \mathfrak{X}(M)$ be the vector field of Lemma [[§56 Vector Fields#^lem-56-9|§56.9]] with $a^1 = (x^1)^n$ and $a^i = 0$ for $i \ge 2$.
+>
+> Suppose $\sum_{n=0}^N c_n \mathbf{V}_n = \mathbf{0}$ with $c_n \in \mathbb{R}$, and let $P(t) = \sum_{n=0}^N c_n t^n$. At $q \in W$, where $\chi(q) = 1$, the pointwise operations (Definition [[§56 Vector Fields#^def-56-2|§56.2]]) give
+>
+> $$
+> 0_q = \sum_{n=0}^N c_n\, (\mathbf{V}_n)_q = \sum_{n=0}^N c_n\, x^1(q)^n\, \frac{\partial}{\partial x^1}\Big|_q = P\big(x^1(q)\big)\, \frac{\partial}{\partial x^1}\Big|_q .
+> $$
+>
+> The vector $\partial/\partial x^1|_q$ is a member of a basis of $T_qM$ (Theorem [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]]), so it is nonzero, and $P(x^1(q)) = 0$ for every $q \in W$. The set $\varphi(W)$ is open in $\mathbb{R}^m$, as $\varphi$ is a homeomorphism of $U$ onto the open set $\varphi(U)$; so it contains the points $\varphi(p) + t e_1$ for all $|t| < \varepsilon$, for some $\varepsilon > 0$, and the first coordinates $x^1(p) + t$ of these points are values of $x^1$ on $W$. So the polynomial $P$ vanishes on the whole interval $\big(x^1(p) - \varepsilon,\ x^1(p) + \varepsilon\big)$. A nonzero polynomial of degree at most $N$ has at most $N$ roots, so $P = 0$, that is, $c_0 = \cdots = c_N = 0$. Hence $\mathbf{V}_0, \ldots, \mathbf{V}_N$ are linearly independent for every $N$, and $\mathfrak{X}(M)$ is not finite-dimensional.
+
+^pf-56-11
+
+*Uses:* [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-2|§29.2]], [[§56 Vector Fields#^cor-56-7|§56.7]], [[§56 Vector Fields#^def-56-12|Def. §56.12]], [[§56 Vector Fields#^lem-56-9|§56.9]], [[§56 Vector Fields#^def-56-2|Def. §56.2]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]]
+
+## Derivations Are Vector Fields*
+
+> [!theorem] Lemma §56.12: Derivations Are Local
+> Every [[§56 Vector Fields#^def-56-7|derivation]] of $C^\infty(M)$ is a [[§56 Vector Fields#^def-56-9|local operator]].
+
+^lem-56-12
 
 > [!proof]+ Proof
 > *(Lecture 16, in full.)* Let $D$ be a derivation of $C^\infty(M)$, $U \subseteq M$ open, and $f, g \in C^\infty(M)$ with $f|_U = g|_U$; we must show $(Df)|_U = (Dg)|_U$.
@@ -485,7 +558,7 @@ The construction below gives slightly more than the existence of bump functions 
 >
 > As $p \in U$ was arbitrary, $(Dh)|_U = 0$, and therefore $(Df)|_U = (Dg)|_U$.
 
-^pf-56-9
+^pf-56-12
 
 *Uses:* [[§56 Vector Fields#^def-56-7|Def. §56.7]], [[§56 Vector Fields#^def-56-9|Def. §56.9]], [[§56 Vector Fields#^def-56-12|Def. §56.12]], [[§56 Vector Fields#^def-56-10|Def. §56.10]], [[§56 Vector Fields#^cor-56-7|§56.7]]
 
@@ -494,16 +567,16 @@ Derivations are local, thanks to the product rule and the existence of bump func
 > [!remark]- Connections
 > - The pointwise version, a derivation of $C^\infty(M)$ at $p$ only sees a function near $p$ (Lee, Proposition 3.8), in the proof of [[§28 Derivations and the Abstract Tangent Space#^prop-28-3|Germ Derivations and Global Derivations, §28.3]].
 
-*Lecture 15, after stating the lemma (proved above in Lecture 16), made an observation.* The observation was the ring of differential operators, generated by the operators $D_\mathbf{X}$ and the multiplications by functions, all of whose elements are local; it is collected, with what follows from it, in the next section, [[§57 Differential Operators|§57]].
+*(Lecture 15 stated this lemma; Lecture 16 proved it.)* Differential operators — the ring generated by the operators $D_\mathbf{X}$ and the multiplications by functions — are local as well (Lemma [[§57 Differential Operators#^lem-57-8|§57.8]]); they are collected, with what follows from them, in the next section, [[§57 Differential Operators|§57]].
 
-*Lecture 16 proved the converse of [[§56 Vector Fields#^lem-56-4|Lemma §56.4]]. This is not immediate: tangent vectors are defined in terms of germs, local objects near a point, whereas a derivation of $C^\infty(M)$ a priori acts on functions on all of $M$. Locality ([[§56 Vector Fields#^lem-56-9|Lemma §56.9]]) is half the bridge; the other half is that germs can be globalized ([[§56 Vector Fields#^cor-56-8|Corollary §56.8]]).*
+*Lecture 16 proved the converse of [[§56 Vector Fields#^lem-56-4|Lemma §56.4]]. This is not immediate: tangent vectors are defined in terms of germs, local objects near a point, whereas a derivation of $C^\infty(M)$ a priori acts on functions on all of $M$. Locality ([[§56 Vector Fields#^lem-56-12|Lemma §56.12]]) is half the bridge; the other half is that germs can be globalized ([[§56 Vector Fields#^cor-56-8|Corollary §56.8]]).*
 
-> [!theorem] Proposition §56.10: Derivations Are Vector Fields
+> [!theorem] Proposition §56.13: Derivations Are Vector Fields
 > Conversely, every [[§56 Vector Fields#^def-56-7|derivation]] $D$ of $C^\infty(M)$ is of the form $D = D_\mathbf{X}$ ([[§56 Vector Fields#^lem-56-4|Lemma §56.4]]) for a unique $\mathbf{X} \in \mathfrak{X}(M)$.
 >
 > *Lee: Proposition 8.15*
 
-^prop-56-10
+^prop-56-13
 
 > [!proof]+ Proof
 > *(Lecture 16, in the lecture's steps. The lecture skipped some details of smoothness; they are completed below, as are two steps the lecture did not state: that each $\mathbf{X}_p$ is a derivation at $p$, and uniqueness.)* Let $D$ be a derivation of $C^\infty(M)$. We must produce $\mathbf{X} \in \mathfrak{X}(M)$, i.e. a smooth section of $TM$, with $D_\mathbf{X} = D$, and show that it is the only one.
@@ -516,7 +589,7 @@ Derivations are local, thanks to the product rule and the existence of bump func
 >
 > which exists by Corollary [[§56 Vector Fields#^cor-56-8|§56.8]] (with a bump function supplied by Corollary [[§56 Vector Fields#^cor-56-7|§56.7]]).
 >
-> *2. It is well defined.* Let $f, f' \in C^\infty(M)$ both represent $\gamma$. Then $(f, M) \sim (f', M)$, so there is an open $W \ni p$ with $f|_W = f'|_W$ (Definition [[§27 Germs#^def-27-1|§27.1]]). By Lemma [[§56 Vector Fields#^lem-56-9|§56.9]], applied with the open set $W$, $(Df)|_W = (Df')|_W$; since $p \in W$, $(Df)(p) = (Df')(p)$. So $\mathbf{X}_p(\gamma)$ does not depend on the choice of $f$.
+> *2. It is well defined.* Let $f, f' \in C^\infty(M)$ both represent $\gamma$. Then $(f, M) \sim (f', M)$, so there is an open $W \ni p$ with $f|_W = f'|_W$ (Definition [[§27 Germs#^def-27-1|§27.1]]). By Lemma [[§56 Vector Fields#^lem-56-12|§56.12]], applied with the open set $W$, $(Df)|_W = (Df')|_W$; since $p \in W$, $(Df)(p) = (Df')(p)$. So $\mathbf{X}_p(\gamma)$ does not depend on the choice of $f$.
 >
 > *3. Each $\mathbf{X}_p$ is a derivation at $p$.* *(Completion.)* Let $\gamma, \delta \in C^\infty_p(M)$ with global representatives $f, g$, and $a, b \in \mathbb{R}$. Germ operations are computed on representatives (Proposition [[§27 Germs#^prop-27-2|§27.2]]), here on the common domain $M$, so $af + bg$ is a global representative of $a\gamma + b\delta$, and $fg$ one of $\gamma\delta$. By step 1 and the linearity of $D$,
 >
@@ -556,23 +629,23 @@ Derivations are local, thanks to the product rule and the existence of bump func
 >
 > So $\mathbf{X}_p$ and $\mathbf{Y}_p$ agree on every germ, $\mathbf{X}_p = \mathbf{Y}_p$, for every $p$; that is, $\mathbf{X} = \mathbf{Y}$.
 
-^pf-56-10
+^pf-56-13
 
-*Uses:* [[§56 Vector Fields#^cor-56-8|§56.8]], [[§56 Vector Fields#^cor-56-7|§56.7]], [[§27 Germs#^def-27-1|Def. §27.1]], [[§56 Vector Fields#^lem-56-9|§56.9]], [[§27 Germs#^prop-27-2|§27.2]], [[§27 Germs#^def-27-3|Def. §27.3]], [[§28 Derivations and the Abstract Tangent Space#^def-28-1|Def. §28.1]], [[§28 Derivations and the Abstract Tangent Space#^def-28-2|Def. §28.2]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], [[§19 Smooth Functions and Smooth Maps#^def-19-3|Def. §19.3]], [[§17 Differentiable Structures#^lem-17-7|§17.7]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§56 Vector Fields#^def-56-8|Def. §56.8]], [[§45 Fibrations#^def-45-5|Def. §45.5]]
+*Uses:* [[§56 Vector Fields#^cor-56-8|§56.8]], [[§56 Vector Fields#^cor-56-7|§56.7]], [[§27 Germs#^def-27-1|Def. §27.1]], [[§56 Vector Fields#^lem-56-12|§56.12]], [[§27 Germs#^prop-27-2|§27.2]], [[§27 Germs#^def-27-3|Def. §27.3]], [[§28 Derivations and the Abstract Tangent Space#^def-28-1|Def. §28.1]], [[§28 Derivations and the Abstract Tangent Space#^def-28-2|Def. §28.2]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], [[§19 Smooth Functions and Smooth Maps#^def-19-3|Def. §19.3]], [[§17 Differentiable Structures#^lem-17-7|§17.7]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§56 Vector Fields#^def-56-8|Def. §56.8]], [[§45 Fibrations#^def-45-5|Def. §45.5]]
 
 So $\mathbf{X} \mapsto D_\mathbf{X}$ is a bijection from $\mathfrak{X}(M)$ onto the derivations of $C^\infty(M)$. *Notation (Lecture 16).* From now on $D_\mathbf{X}$ is written $\mathbf{X}$: writing $\mathbf{X}(f)$ signals that $\mathbf{X}$ is being thought of as an operator.
 
 **Transcription note.** Page 43 of the handwritten notes asks “is $\mathbf{X}_p$ $C^\infty$?”; the question is whether the field $\mathbf{X}$ is smooth, $\mathbf{X}_p$ being a single tangent vector. The same line writes the coordinates as $(x^1, \ldots, x^n)$ and then sums to $m$; the dimension is $m$ throughout.
 
-> [!theorem] Lemma §56.11: A Smoothness Criterion for Vector Fields
+> [!theorem] Lemma §56.14: A Smoothness Criterion for Vector Fields
 > Let $\mathbf{X}$ be a rough section of $TM$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]), and for $f \in C^\infty(M)$ let $\mathbf{X}f$ be the function $p \mapsto \mathbf{X}_p[f]$. Then $\mathbf{X}$ is smooth if and only if $\mathbf{X}f$ is smooth for every $f \in C^\infty(M)$.
 >
 > *Lee: Proposition 8.14*
 
-^lem-56-11
+^lem-56-14
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in, for use in Lecture 17's theorem on Lie algebras. The argument is step 4 of the proof of Proposition [[§56 Vector Fields#^prop-56-10|§56.10]].)* Two implications.
+> *(Not from lecture; filled in, for use in Lecture 17's theorem on Lie algebras. The argument is step 4 of the proof of Proposition [[§56 Vector Fields#^prop-56-13|§56.13]].)* Two implications.
 >
 > *$\mathbf{X}$ smooth $\Rightarrow$ every $\mathbf{X}f$ smooth.* If $\mathbf{X}$ is smooth, then $\mathbf{X} \in \mathfrak{X}(M)$ and $\mathbf{X}f$ is the function $D_\mathbf{X}f$, which is smooth by Lemma [[§56 Vector Fields#^lem-56-4|§56.4]].
 >
@@ -584,6 +657,6 @@ So $\mathbf{X} \mapsto D_\mathbf{X}$ is a bijection from $\mathfrak{X}(M)$ onto 
 >
 > and $\mathbf{X}\tilde x^j$ is smooth on $M$ by hypothesis, since $\tilde x^j \in C^\infty(M)$; so each $\mathbf{X}^j$ is smooth on $V$. So $\mathbf{X}$ is smooth on $V$, by Proposition [[§56 Vector Fields#^prop-56-1|§56.1]]; $p$ was arbitrary.
 
-^pf-56-11
+^pf-56-14
 
-*Uses:* [[§56 Vector Fields#^prop-56-10|§56.10]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§19 Smooth Functions and Smooth Maps#^def-19-3|Def. §19.3]], [[§56 Vector Fields#^cor-56-7|§56.7]], [[§56 Vector Fields#^cor-56-8|§56.8]], [[§27 Germs#^def-27-1|Def. §27.1]], [[§17 Differentiable Structures#^lem-17-7|§17.7]], [[§56 Vector Fields#^prop-56-1|§56.1]]
+*Uses:* [[§56 Vector Fields#^prop-56-13|§56.13]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§19 Smooth Functions and Smooth Maps#^def-19-3|Def. §19.3]], [[§56 Vector Fields#^cor-56-7|§56.7]], [[§56 Vector Fields#^cor-56-8|§56.8]], [[§27 Germs#^def-27-1|Def. §27.1]], [[§17 Differentiable Structures#^lem-17-7|§17.7]], [[§56 Vector Fields#^prop-56-1|§56.1]]

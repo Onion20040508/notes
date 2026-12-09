@@ -11,6 +11,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §18.1: Automorphisms; $\operatorname{Aut}(G)$
 > An **automorphism** of a group $G$ is an isomorphism $G \to G$. The set of all automorphisms is written $\operatorname{Aut}(G)$; it is a group under composition (compositions and inverses of isomorphisms are isomorphisms, and $\operatorname{id}_G$ is the identity), a subgroup of $S_G$.
+>
+> *Source: WS 11.4*
 
 ^def-18-1
 
@@ -18,11 +20,15 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §18.2: Conjugation
 > Let $G$ be a group and $a \in G$. **Conjugation by $a$** is the map $c_a: G \to G$, $c_a(g) = aga^{-1}$.
+>
+> *Source: PS 1.2*
 
 ^def-18-2
 
 > [!definition] Definition §18.3: Conjugate Elements
 > Elements $g, g' \in G$ are **conjugate** if $g' = aga^{-1}$ for some $a \in G$.
+>
+> *Source: WS 3*
 
 ^def-18-3
 
@@ -31,6 +37,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §18.4: Inner Automorphism
 > The maps $c_a$ are automorphisms of $G$ ([[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|Conjugation Is an Automorphism]], next); they are called the **inner automorphisms** of $G$.
+>
+> *Source: PS 1.2; attribution uncertain*
 
 ^def-18-4
 
@@ -61,23 +69,29 @@ tags: [group-theory, math493]
 
 ^pf-18-1
 
-*Uses:* [[§18 Conjugation, Products, and Pointwise Products#^def-18-2|Def. §18.2]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]], [[§18 Conjugation, Products, and Pointwise Products#^def-18-1|Def. §18.1]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]]
+*Uses:* [[§18 Conjugation, Products, and Pointwise Products#^def-18-2|Def. §18.2]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]], and Pointwise Products#^def-18-1|Def. §18.1]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]]
 
 > [!remark]- Connections
 > - Conjugation as an action of $G$ on itself: [[§34 Conjugation as an Action and the Class Equation#^prop-34-1|The Conjugation Action]] (§34.1).
 
 > [!remark] Remark: Earlier Occurrences of Conjugation
 > Conjugation is the operation behind the mixed hypothesis of [[§2 First Consequences of the Axioms#^prop-2-1|WS 1.1]] ($g h_1 = h_2 g$ says $h_2 = c_g(h_1)$) and behind the [[§12 Multiplying and Conjugating Cycles#^prop-12-1|relabeling of cycles]] in $S_n$ ($\sigma\,(a_1 \cdots a_r)\,\sigma^{-1} = (\sigma(a_1) \cdots \sigma(a_r))$, which is $c_\sigma$ applied to a cycle). In an abelian group every $c_a$ is the identity; the extent to which $c_a \neq \operatorname{id}$ measures non-commutativity.
+>
+> *Source: PS 1.2; WS 1.1; attribution uncertain*
 
 ^rem-18-1
 
 > [!definition] Definition §18.5: $\operatorname{Hom}(G, H)$
 > For groups $G$ and $H$, let $\operatorname{Hom}(G, H)$ denote the set of all group homomorphisms $G \to H$.
+>
+> *Source: PS 1.3; attribution uncertain*
 
 ^def-18-5
 
 > [!definition] Definition §18.6: Pointwise Product
 > For $\alpha, \beta \in \operatorname{Hom}(G, H)$, the **pointwise product** $\alpha\beta: G \to H$ is defined by $(\alpha\beta)(g) = \alpha(g)\,\beta(g)$, the product taken in $H$.
+>
+> *Source: PS 1.3*
 
 ^def-18-6
 
@@ -108,10 +122,12 @@ tags: [group-theory, math493]
 
 ^pf-18-2
 
-*Uses:* [[§18 Conjugation, Products, and Pointwise Products#^def-18-5|Def. §18.5]], [[§18 Conjugation, Products, and Pointwise Products#^def-18-6|Def. §18.6]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]], [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]], [[§14 Multiplication Tables#^ex-14-5|Ex. §14.5]]
+*Uses:* [[§18 Conjugation, Products, and Pointwise Products#^def-18-5|Def. §18.5]], and Pointwise Products#^def-18-6|Def. §18.6]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]], [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]], [[§14 Multiplication Tables#^ex-14-5|Ex. §14.5]]
 
 > [!definition] Definition §18.7: Structure Maps of a Product
 > For groups $G$ and $H$, the **projections** $\pi_1: G \times H \to G$, $\pi_1(g, h) = g$, and $\pi_2: G \times H \to H$, $\pi_2(g, h) = h$; the **inclusions** $\iota_1: G \to G \times H$, $\iota_1(g) = (g, e_H)$, and $\iota_2: H \to G \times H$, $\iota_2(h) = (e_G, h)$; and, for a single group $G$, the **diagonal** $\Delta: G \to G \times G$, $\Delta(g) = (g, g)$, and the **multiplication map** $\nabla: G \times G \to G$, $\nabla(g, h) = gh$.
+>
+> *Source: PS 1.4*
 
 ^def-18-7
 
@@ -119,7 +135,7 @@ tags: [group-theory, math493]
 > Let $G$, $H$, $K$ be groups.
 > 1. $G \times H$ with componentwise operation is a group ([[§3 Basic Examples of Groups#^def-3-2|Definition in §3]]); its identity is $(e_G, e_H)$ and $(g, h)^{-1} = (g^{-1}, h^{-1})$. It is abelian if and only if both $G$ and $H$ are.
 > 2. $\pi_1$ and $\pi_2$ are surjective homomorphisms; $\iota_1$ and $\iota_2$ are injective homomorphisms.
-> 3. A map $\varphi: K \to G \times H$ is a homomorphism if and only if both components $\pi_1 \circ \varphi: K \to G$ and $\pi_2 \circ \varphi: K \to H$ are homomorphisms.
+> 3. A map $\varphi: K \to G \times H$ is a homomorphism if and only if both components $\pi_1 \circ \varphi: K \to G$ and $\pi_2 \circ \varphi: K \to H$ are homomorphisms. Consequently (*universal property*), for homomorphisms $\varphi_1: K \to G$ and $\varphi_2: K \to H$ there is exactly one homomorphism $\varphi: K \to G \times H$ with $\pi_1 \circ \varphi = \varphi_1$ and $\pi_2 \circ \varphi = \varphi_2$, namely $k \mapsto (\varphi_1(k), \varphi_2(k))$.
 > 4. The diagonal $\Delta: G \to G \times G$ is an injective homomorphism; its image $\{(g, g) : g \in G\}$ is a subgroup of $G \times G$ isomorphic to $G$.
 >
 > *Source: PS 1.4(1)–(2)*
@@ -133,7 +149,7 @@ tags: [group-theory, math493]
 >
 > **(2)** $\pi_1((g_1,h_1)(g_2,h_2)) = \pi_1(g_1g_2, h_1h_2) = g_1g_2 = \pi_1(g_1,h_1)\pi_1(g_2,h_2)$; surjective since $\pi_1(g, e_H) = g$. Similarly for $\pi_2$. $\iota_1(g_1g_2) = (g_1g_2, e_H) = (g_1,e_H)(g_2,e_H) = \iota_1(g_1)\iota_1(g_2)$; injective since $\iota_1(g) = \iota_1(g')$ forces $g = g'$. Similarly for $\iota_2$.
 >
-> **(3)** Write $\varphi(k) = (\varphi_1(k), \varphi_2(k))$, so $\varphi_i = \pi_i \circ \varphi$. Then $\varphi(k k') = (\varphi_1(kk'), \varphi_2(kk'))$ and $\varphi(k)\varphi(k') = (\varphi_1(k)\varphi_1(k'), \varphi_2(k)\varphi_2(k'))$. Two pairs are equal iff both components agree, so $\varphi(kk') = \varphi(k)\varphi(k')$ for all $k, k'$ iff $\varphi_1(kk') = \varphi_1(k)\varphi_1(k')$ and $\varphi_2(kk') = \varphi_2(k)\varphi_2(k')$ for all $k, k'$.
+> **(3)** Write $\varphi(k) = (\varphi_1(k), \varphi_2(k))$, so $\varphi_i = \pi_i \circ \varphi$. Then $\varphi(k k') = (\varphi_1(kk'), \varphi_2(kk'))$ and $\varphi(k)\varphi(k') = (\varphi_1(k)\varphi_1(k'), \varphi_2(k)\varphi_2(k'))$. Two pairs are equal iff both components agree, so $\varphi(kk') = \varphi(k)\varphi(k')$ for all $k, k'$ iff $\varphi_1(kk') = \varphi_1(k)\varphi_1(k')$ and $\varphi_2(kk') = \varphi_2(k)\varphi_2(k')$ for all $k, k'$. For the universal property: a map into $G \times H$ is determined by its two components, so $k \mapsto (\varphi_1(k), \varphi_2(k))$ is the only candidate, and it is a homomorphism by what was just shown.
 >
 > **(4)** $\Delta = (\operatorname{id}_G, \operatorname{id}_G)$ has both components homomorphisms, so $\Delta$ is a homomorphism by (3); directly, $\Delta(gh) = (gh, gh) = (g,g)(h,h) = \Delta(g)\Delta(h)$. It is injective since $\pi_1 \circ \Delta = \operatorname{id}_G$. Its image is a subgroup ([[§15 Homomorphisms#^prop-15-2|WS 2.10(1)]], or directly: closed under products and inverses, contains $(e_G, e_G)$), and $\Delta$ restricted to its image is a bijective homomorphism $G \to \operatorname{Im}(\Delta)$.
 
@@ -156,7 +172,7 @@ tags: [group-theory, math493]
 > 3. the inversion map $G \to G$, $g \mapsto g^{-1}$, is a homomorphism;
 > 4. the squaring map $G \to G$, $g \mapsto g^2$, is a homomorphism.
 >
-> *Source: PS 1.4(3)*
+> *Source: PS 1.4(3); WS 3.4*
 
 ^prop-18-4
 
@@ -181,34 +197,29 @@ tags: [group-theory, math493]
 
 ^pf-18-4
 
-*Uses:* [[§18 Conjugation, Products, and Pointwise Products#^def-18-7|Def. §18.7]], [[§18 Conjugation, Products, and Pointwise Products#^prop-18-3|§18.3]], [[§18 Conjugation, Products, and Pointwise Products#^prop-18-2|§18.2]], [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]], [[§14 Multiplication Tables#^ex-14-5|Ex. §14.5]]
+> [!proof]+ Second proof of (1) $\Leftrightarrow$ (2) (WS 3.4)
+> *Idea:* Evaluate the homomorphism condition at pairs with one entry $e$.
+>
+> For all $(g, h), (g', h') \in G \times G$,
+>
+> $$
+> \nabla\big((g,h)(g',h')\big) = \nabla(gg', hh') = gg'hh', \qquad \nabla(g,h)\,\nabla(g',h') = ghg'h'.
+> $$
+>
+> If $\nabla$ is a homomorphism, these agree for all $g, h, g', h'$; taking $g = e$ and $h' = e$ gives $g'h = hg'$, so $G$ is abelian. Conversely, if $G$ is abelian, then $g'h = hg'$, so $gg'hh' = ghg'h'$ and $\nabla$ is a homomorphism. (WS 3.4 lists (3), (4), (2) in this order, as its (1)–(3), and writes $\mu$ for $\nabla$.)
+
+^pf-18-4-2
+
+*Uses:* [[§18 Conjugation, Products, and Pointwise Products#^def-18-7|Def. §18.7]], and Pointwise Products#^prop-18-3|§18.3]], and Pointwise Products#^prop-18-2|§18.2]], [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]], [[§14 Multiplication Tables#^ex-14-5|Ex. §14.5]]
 
 > [!remark]- Connections
-> - Worksheet form: [[§18 Conjugation, Products, and Pointwise Products#^prop-18-5|Characterizations of Abelian Groups, Worksheet Form (WS 3.4)]] (§18.5).
+> - Worksheet form (WS 3.4): the [[§18 Conjugation, Products, and Pointwise Products#^pf-18-4-2|second proof]] above.
 
 > [!remark] Remark: Relation between PS 1.3(2) and PS 1.4(3)
 > Since $\nabla = \pi_1 \cdot \pi_2$, the failure of $\nabla$ to be a homomorphism for non-abelian $G$ is a special case of the failure of pointwise products in [[§18 Conjugation, Products, and Pointwise Products#^prop-18-2|PS 1.3(2)]]; and evaluating $\nabla$ at the pairs $(g,h), (g,h)$ reduces it to the condition $(gh)^2 = g^2 h^2$, which is the squaring map of [[§18 Conjugation, Products, and Pointwise Products#^prop-18-2|PS 1.3(2)]]. Both problems reduce to the same computation: $ghgh = gghh$ if and only if $gh = hg$.
+>
+> *Source: PS 1.3(2); PS 1.4(3)*
 
 ^rem-18-2
 
-Worksheet 3 restates the definition of an abelian group ($g_1 * g_2 = g_2 * g_1$ for all $g_1, g_2$; the definition in [[§1 The Definition of a Group#^def-1-2|Def. §1.2]]) together with the convention that $+$ and $0$ are used only for abelian groups ([[§1 The Definition of a Group#^rem-1-1|§1, Notation]]). Its WS 3.4 is the characterization already proved in [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|§18.4]] from the problem set:
-
-> [!theorem] Proposition §18.5: Characterizations of Abelian Groups, Worksheet Form
-> Let $G$ be a group. Then $G$ is abelian if and only if each of the following holds (and each is equivalent to abelian-ness on its own):
-> 1. the map $g \mapsto g^{-1}$ is a group homomorphism;
-> 2. the map $g \mapsto g^2$ is a group homomorphism;
-> 3. the map $\mu: G \times G \to G$, $\mu(g, h) = g * h$, is a group homomorphism.
->
-> *Source: WS 3.4*
-
-^prop-18-5
-
-> [!proof]+ Proof
-> This is the proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|Characterizations of Abelian Groups]] in §18 (with $\mu = \nabla$), proved there. In brief: (1) inversion is a homomorphism iff $(gh)^{-1} = g^{-1}h^{-1}$, i.e. $h^{-1}g^{-1} = g^{-1}h^{-1}$ for all $g, h$, which is commutativity; (2) squaring is a homomorphism iff $ghgh = gghh$, which after cancellation is $hg = gh$; (3) $\mu$ is a homomorphism iff $\mu((g,h)(g',h')) = gg'hh'$ equals $\mu(g,h)\mu(g',h') = ghg'h'$ for all $g, h, g', h'$; taking $g = e, h' = e$ gives $g'h = hg'$, and conversely commutativity gives the equality directly.
-
-^pf-18-5
-
-*Uses:* [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|§18.4]], [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]]
-
-> [!remark]- Connections
-> - Problem-set form, with the full proof: [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|Characterizations of Abelian Groups (PS 1.4(3))]] (§18.4).
+Worksheet 3 restates the definition of an abelian group ($g_1 \ast g_2 = g_2 \ast g_1$ for all $g_1, g_2$; the definition in [[§1 The Definition of a Group|§1]]) together with the convention that $+$ and $0$ are used only for abelian groups ([[§1 The Definition of a Group|§1]], Notation). Its WS 3.4 is Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-4|§18.4]] above.

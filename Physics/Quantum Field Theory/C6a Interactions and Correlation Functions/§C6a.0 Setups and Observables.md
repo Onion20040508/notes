@@ -202,7 +202,7 @@ A situation that combines the second and the third row: a time-independent exter
 >
 > **Step 6** ($\hat H$ on the free vacuum). $\hat H_0|0\rangle = 0$ and $\hat H_{\rm int} = \frac{\lambda}{4!}\int d^3x\,\hat\phi_S(\mathbf x)^4$ ([[§C6a.1 From Free to Interacting Fields#^thm-c6a-1-5|Theorem §C6a.1.5]]), so $\hat H|0\rangle = \hat H_{\rm int}|0\rangle$.
 >
-> **Step 7** (the four-particle component). $\hat\phi_S(\mathbf x) = \hat\phi_I(0, \mathbf x) = \hat\phi^+ + \hat\phi^-$ ([[§C6a.2 The Interaction Picture#^def-c6a-2-1|Def. §C6a.2.1]], [[§C2b.1 Heisenberg Fields#^thm-c2b-1-5|Theorem §C2b.1.5]]). Each $\hat\phi^-$ adds one particle and each $\hat\phi^+$ removes one, so of the $2^4$ terms of $(\hat\phi^+ + \hat\phi^-)^4$ only $(\hat\phi^-)^4$ takes $|0\rangle$ to four particles; by [[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]] (relativistic form, its derivation Step 1) at $x = (0, \mathbf x)$,
+> **Step 7** (the four-particle component). $\hat\phi_S(\mathbf x) = \hat\phi_I(0, \mathbf x) = \hat\phi^+ + \hat\phi^-$ ([[§C6a.2 The Interaction Picture#^def-c6a-2-1|Def. §C6a.2.1]], [[§C2b.1 Heisenberg Fields#^thm-c2b-1-5|Theorem §C2b.1.5]]). Each $\hat\phi^-$ adds one particle and each $\hat\phi^+$ removes one, so of the $2^4$ terms of $(\hat\phi^+ + \hat\phi^-)^4$ only $(\hat\phi^-)^4$ takes $|0\rangle$ to four particles. Each $\hat\phi^-(0, \mathbf x)$ is $\int\frac{d^3q}{(2\pi)^3}\frac{1}{\sqrt{2E_{\mathbf q}}}\hat a^\dagger_{\mathbf q}e^{-i\mathbf q\cdot\mathbf x}$ ([[§C2b.1 Heisenberg Fields#^thm-c2b-1-5|Theorem §C2b.1.5]]); moving the annihilation operators of $\langle\mathbf p_1\cdots\mathbf p_4|$ to the right with $[\hat a_{\mathbf p}, \hat a^\dagger_{\mathbf q}] = (2\pi)^3\delta^3(\mathbf p - \mathbf q)$ ([[§C2a.2 Mode Expansion and the Mode Algebra#^thm-c2a-2-6|Theorem §C2a.2.6]]) pairs each particle with one of the four fields, and the relativistic normalization $\sqrt{2E_{\mathbf p}}$ ([[§C2a.4 Particles and Relativistic Normalization#^def-c2a-4-1|Def. §C2a.4.1]]) cancels the $1/\sqrt{2E}$: each pairing gives $e^{-i\mathbf p_i\cdot\mathbf x}$. (The same count for any number of fields and particles is proved in §C6c.2, Lecture 16, as Lemma §C6c.2.1, from the same mode expansion and commutators.) At $x = (0, \mathbf x)$,
 >
 > $$
 > \langle\mathbf p_1\mathbf p_2\mathbf p_3\mathbf p_4|\,\hat\phi_S(\mathbf x)^4\,|0\rangle = \langle\mathbf p_1\cdots\mathbf p_4|\,\bigl(\hat\phi^-(0, \mathbf x)\bigr)^4|0\rangle = \sum_{\sigma\in S_4}\prod_{i=1}^4e^{-i\mathbf p_i\cdot\mathbf x} = 4!\,e^{-i(\mathbf p_1 + \mathbf p_2 + \mathbf p_3 + \mathbf p_4)\cdot\mathbf x} .
@@ -224,62 +224,22 @@ A situation that combines the second and the third row: a time-independent exter
 
 ^der-c6a-0-4
 
-*Uses:* [[§C6a.2 The Interaction Picture#^def-c6a-2-1|Def. §C6a.2.1]], [[§C6a.2 The Interaction Picture#^def-c6a-2-3|Def. §C6a.2.3]], [[§C6a.3 The Time-Evolution Operator and Time Ordering#^def-c6a-3-1|Def. §C6a.3.1]], [[§C6a.4 The Time-Evolution Operator Between Two Times#^thm-c6a-4-1|Theorem §C6a.4.1]], [[§C6a.1 From Free to Interacting Fields#^thm-c6a-1-5|Theorem §C6a.1.5]], [[§C2b.1 Heisenberg Fields#^thm-c2b-1-5|Theorem §C2b.1.5]], [[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-5|Theorem §C6c.7.5]], [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^thm-c6a-5-1|Theorem §C6a.5.1]], [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^thm-c6a-5-4|Theorem §C6a.5.4]], [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-3|Theorem §CA.4.3]]
+*Uses:* [[§C6a.2 The Interaction Picture#^def-c6a-2-1|Def. §C6a.2.1]], [[§C6a.2 The Interaction Picture#^def-c6a-2-3|Def. §C6a.2.3]], [[§C6a.3 The Time-Evolution Operator and Time Ordering#^def-c6a-3-1|Def. §C6a.3.1]], [[§C6a.4 The Time-Evolution Operator Between Two Times#^thm-c6a-4-1|Theorem §C6a.4.1]], [[§C6a.1 From Free to Interacting Fields#^thm-c6a-1-5|Theorem §C6a.1.5]], [[§C2b.1 Heisenberg Fields#^thm-c2b-1-5|Theorem §C2b.1.5]], [[§C2a.2 Mode Expansion and the Mode Algebra#^thm-c2a-2-6|Theorem §C2a.2.6]], [[§C2a.4 Particles and Relativistic Normalization#^def-c2a-4-1|Def. §C2a.4.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-5|Theorem §C6c.7.5]], [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^thm-c6a-5-1|Theorem §C6a.5.1]], [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^thm-c6a-5-4|Theorem §C6a.5.4]], [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-3|Theorem §CA.4.3]]
 
 ## Which diagrams carry which physics
 
-> [!theorem] Theorem §C6a.0.5: The Connected Diagrams of a Switched Source Are Two Trees
-> In [[§C6a.0 Setups and Observables#^mod-c6a-0-1|Model §C6a.0.1]], with the source vertex of [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^def-c6c-7-1|Def. §C6c.7.1]] and outgoing particles $\langle\mathbf k_1\cdots\mathbf k_n|$ (in state $|0\rangle$), the connected diagrams are exactly
->
-> $$
-> \times\!\!-\!\!\times\ : \ L = \int d^4x\,d^4y\,\bigl(ij(x)\bigr)\bigl(ij(y)\bigr)D_F(x - y) , \qquad \times\!\!-\!\!\mathbf k\ : \ \frac{i\tilde j(k)}{\sqrt{2E_{\mathbf k}}}\Big|_{k^0 = E_{\mathbf k}} ,
-> $$
->
-> neither has a closed loop, and the exact amplitudes are $\mathcal A(\mathbf k_1, \dots, \mathbf k_n) = \prod_i\frac{i\tilde j(k_i)}{\sqrt{2E_{\mathbf k_i}}}\,e^{L/2}$ ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]]).
->
-> *Model:* [[§C6a.0 Setups and Observables#^mod-c6a-0-1|Model §C6a.0.1]], states $\hat a^\dagger\cdots|0\rangle$ (not relativistically normalized); *applies:* exactly, all orders in $j$.
->
-> *Source: Coleman p. 89 ("Model 1 Solved": the two connected diagrams $D_1$, $D_2$, $S(D_2) = 2$) · PHY 513, Problem Set 8, Problem 3(c)–(e) (the user's solution)*
-
-^thm-c6a-0-5
-
-> [!derivation]- Derivation
-> **Step 1** (what can end a line). A line is a contraction ([[§C6a.6 Normal Ordering and Contractions#^def-c6a-6-1|Def. §C6a.6.1]]) of two fields, each at a source vertex, or of a field with an outgoing particle ([[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]]). Two outgoing particles are never joined: with in state $|0\rangle$ there is no incoming particle to pair with, and $\langle\mathbf k|$ contracts only with a field.
->
-> **Step 2** (counting ends). In a connected diagram let $V$ be the number of source vertices, $n_{\rm ext}$ the number of outgoing particles, $I$ the number of lines. Every source vertex has one leg and every outgoing particle one line, and every line has two ends:
->
-> $$
-> 2I = V + n_{\rm ext} .
-> $$
->
-> **Step 3** (connectedness). A connected graph on $N = V + n_{\rm ext}$ nodes has at least $N - 1$ edges:
->
-> $$
-> \frac{V + n_{\rm ext}}{2} = I \ge V + n_{\rm ext} - 1 \quad\Longrightarrow\quad V + n_{\rm ext} \le 2 .
-> $$
->
-> With at least one line, $V + n_{\rm ext} = 2$: $(V, n_{\rm ext}) = (2, 0)$, the line $L$ between two sources, or $(1, 1)$, a source joined to $\langle\mathbf k|$, whose factor $\int d^4x\,ij(x)\,e^{ik\cdot x}/\sqrt{2E_{\mathbf k}} = i\tilde j(k)/\sqrt{2E_{\mathbf k}}$ is Lemma §C6c.2.1 with [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|Def. §CA.4.1]]; $(0, 2)$ is excluded by Step 1.
->
-> **Step 4** (no loops). The number of independent closed loops of a connected graph is $I - N + 1 = 1 - 2 + 1 = 0$ for both.
->
-> **Step 5** (the amplitudes). Every diagram is a product of connected ones; the vacuum part exponentiates, $\sum_m\frac{L^m}{2^mm!} = e^{L/2}$ ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]], by [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]]), and each outgoing particle carries one source line, which is [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]].
->
-> **What the derivation shows.** A source with one leg cannot build a loop, nor scatter a particle ("Mesons don't scatter off nailed down nucleons", Coleman p. 93): Model 1 is classical field theory plus the Poisson counting of its coherent state ([[§C2b.9 Particle Production by a Classical Source#^thm-c2b-9-3|Theorem §C2b.9.3]]).
-
-^der-c6a-0-5
-
-*Uses:* [[§C6a.6 Normal Ordering and Contractions#^def-c6a-6-1|Def. §C6a.6.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^def-c6c-7-1|Def. §C6c.7.1]], [[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]], [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]], [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|Def. §CA.4.1]]
+Recalled from §C6c.7, where it is proved with the source vertex and the contraction rules of Lecture 16: in Model §C6a.0.1 the connected diagrams are exactly two trees, the line $L$ between two sources and a source joined to an outgoing particle, so the exact amplitudes are $\prod_i\frac{i\tilde j(k_i)}{\sqrt{2E_{\mathbf k_i}}}\,e^{L/2}$ — [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-8|Theorem §C6c.7.8]].
 
 > [!remark] Remark: Classical, semi-classical, quantum (Schwartz's triad)
 > Schwartz sorts diagrams by the physics they need (§7.1, pp. 83–84, eq. (7.26)). For a connected diagram with $I$ internal lines and $V$ vertices, the number of closed loops is $I - V + 1$.
 >
 > | diagrams | physics | in C6a–C6d |
 > |---|---|---|
-> | trees whose external points are all sources | classical field theory: the iterated classical solution with sources ("calculated entirely with classical field theory") | Model 1, all of it ([[§C6a.0 Setups and Observables#^thm-c6a-0-5\|Theorem §C6a.0.5]]; the classical retarded field, [[§C2b.9 Particle Production by a Classical Source#^thm-c2b-9-2\|Theorem §C2b.9.2]]) |
-> | one quantized line through an external field, no closed loop | semi-classical: "a single field is quantized … and does not get classical-source blobs on the end of its lines" | needs a two-legged external vertex, e.g. $\bar\psi\gamma^\mu\psi A^{\rm ext}_\mu$; none in C6a–C6d (Model 1 has one-legged vertices) |
+> | trees whose external points are all sources | classical field theory: the iterated classical solution with sources ("calculated entirely with classical field theory") | Model 1, all of it ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-8\|Theorem §C6c.7.8]]; the classical retarded field, [[§C2b.9 Particle Production by a Classical Source#^thm-c2b-9-2\|Theorem §C2b.9.2]]) |
+> | one quantized line through an external field, no closed loop | semi-classical: "a single field is quantized … and does not get classical-source blobs on the end of its lines" | needs a two-legged external vertex, e.g. $\bar\psi\gamma^\mu\psi A^{\rm ext}_\mu$: the fixed target of [[§C6b.10 Scattering off a Fixed Target꞉ the Cross Section in an External Potential#^mod-c6b-10-1|Model §C6b.10.1]] and the Coulomb field of [[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^mod-c8a-10-1|Model §C8a.10.1]] (Model 1 has one-legged vertices) |
 > | at least one closed loop | quantum field theory proper: virtual particles created and destroyed, from the contact terms of the Schwinger–Dyson equation (p. 81) | the tadpole $D_F(0)$ ([[§C6a.11 Feynman Rules in Momentum Space#^thm-c6a-11-3\|Theorem §C6a.11.3]]); vacuum bubbles and $E_0$ ([[§C6a.13 Exponentiation of the Vacuum Bubbles and the Vacuum Energy Density#^thm-c6a-13-2\|Theorem §C6a.13.2]]); external-leg loops, the origin of $\sqrt Z$ |
 >
-> The lowest-order amplitudes of Model 3 asked for in Problem Set 8 (Problems 2 and 4; $i\mathcal M = -i\lambda$, [[§C6c.1 Amplitudes from Correlation Functions#^ex-c6c-1-1|Example §C6c.1.1]]) are trees; the loops are where the free states stop being enough.
+> The lowest-order amplitudes of Model 3 asked for in Problem Set 8 (Problems 2 and 4; e.g. $i\mathcal M = -2i\mu$ for $\Phi \to \phi\phi$, [[§C6b.6 Decay Kinematics#^ex-c6b-6-1|Example §C6b.6.1]]) are trees; the loops are where the free states stop being enough.
 >
 > *Source: Schwartz §7.1, pp. 81, 83–84 · Coleman p. 93*
 
@@ -293,49 +253,16 @@ A situation that combines the second and the third row: a time-independent exter
 > | meaning | the object | formula | in the vault |
 > |---|---|---|---|
 > | 1. internal subdiagram | a part of a larger diagram, plugged in with its off-shell momenta and integrated | lines $\tilde D_F$, $\int\frac{d^4k}{(2\pi)^4}$ per loop | [[§C6a.11 Feynman Rules in Momentum Space#^thm-c6a-11-2\|Theorem §C6a.11.2]] |
-> | 2. coefficient in $\langle0\lvert\hat S\rvert0\rangle_j$ | the vacuum-persistence amplitude in a source, $Z[j]$ | $Z[j] = \sum_n\frac{i^n}{n!}\int d^4x_1\cdots d^4x_n\,j(x_1)\cdots j(x_n)\,G^{(n)}(x_1, \dots, x_n)$ | Model 1: [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3\|Theorem §C6c.7.3]], [[§C6a.0 Setups and Observables#^ex-c6a-0-1\|Example §C6a.0.1]] |
+> | 2. coefficient in $\langle0\lvert\hat S\rvert0\rangle_j$ | the vacuum-persistence amplitude in a source, $Z[j]$ | $Z[j] = \sum_n\frac{i^n}{n!}\int d^4x_1\cdots d^4x_n\,j(x_1)\cdots j(x_n)\,G^{(n)}(x_1, \dots, x_n)$ | Model 1: [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3\|Theorem §C6c.7.3]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^ex-c6c-7-1\|Example §C6c.7.1]] |
 > | 3. Fourier transform of a Heisenberg correlator | the time-ordered vacuum value of Heisenberg fields | $G^{(n)}(x_1, \dots, x_n) = \langle\Omega\rvert T\{\hat\phi_H(x_1)\cdots\hat\phi_H(x_n)\}\lvert\Omega\rangle$ | [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^def-c6a-5-2\|Def. §C6a.5.2]], [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^thm-c6a-5-7\|Theorem §C6a.5.7]] |
 >
-> Meanings 2 and 3 agree because the source can be treated as the interaction and $\hat H_0 + \hat H_{\rm int}$ as the "free" part, so that the Dyson series in $j$ has Heisenberg fields in it (p. 153–154; with interactions, Coleman's $|0\rangle$ there is the physical vacuum, pp. 155, 158): $Z[j] = \langle\Omega|T\{\exp[i\int d^4x\,j\hat\phi_H]\}|\Omega\rangle$. "Ex nihil omnes: All physical information (all Green's functions, and hence all S matrix elements) about the system is coded in the vacuum persistence amplitude in the presence of an external source" (p. 152). The bridge from meaning 3 to the $S$-matrix is amputation on the mass shell ([[§C6c.1 Amplitudes from Correlation Functions#^thm-c6c-1-1|Theorem §C6c.1.1]]). In Model 1 all three are elementary, because $\hat\phi_H = \hat\phi_I$ apart from the source; in Model 3 meaning 2 is the generating functional of the path integral (later).
+> Meanings 2 and 3 agree because the source can be treated as the interaction and $\hat H_0 + \hat H_{\rm int}$ as the "free" part, so that the Dyson series in $j$ has Heisenberg fields in it (p. 153–154; with interactions, Coleman's $|0\rangle$ there is the physical vacuum, pp. 155, 158): $Z[j] = \langle\Omega|T\{\exp[i\int d^4x\,j\hat\phi_H]\}|\Omega\rangle$. "Ex nihil omnes: All physical information (all Green's functions, and hence all S matrix elements) about the system is coded in the vacuum persistence amplitude in the presence of an external source" (p. 152). The bridge from meaning 3 to the $S$-matrix is amputation on the mass shell ([[§C6c.1 Amplitudes from Correlation Functions#^thm-c6c-1-1|Theorem §C6c.1.1]]). In Model 1 all three are elementary, because $\hat\phi_H = \hat\phi_I$ apart from the source; in Model 3 meaning 2 is the generating functional of the path integral ([[§C11.6 The Generating Functional and Wick's Theorem#^def-c11-6-2|Def. §C11.6.2]]).
 >
 > *Source: Coleman pp. 140–141 (Answer 1), 144, 151–152 (Answer 2, eq. (14.4), $Z[\rho] \equiv \langle0|S|0\rangle_\rho$), 153–154 (Answer 3, eq. (14.5), the summary)*
 
 ^rem-c6a-0-2
 
-> [!example] Example §C6a.0.1: Meanings 2 and 3 for a Switched Source
-> ![[ph-qft-c6a-0-2.svg]]
->
-> In [[§C6a.0 Setups and Observables#^mod-c6a-0-1|Model §C6a.0.1]] the correlators of meaning 3 are free, and meaning 2 reproduces the vacuum-persistence amplitude of [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]]:
->
-> $$
-> Z[j] = \sum_{n\ge0}\frac{i^n}{n!}\int\prod_{l=1}^nd^4x_l\,j(x_l)\;\langle0|T\{\hat\phi_I(x_1)\cdots\hat\phi_I(x_n)\}|0\rangle = \exp\Bigl[-\frac12\int d^4x\,d^4y\,j(x)\,D_F(x - y)\,j(y)\Bigr] = e^{\mathcal A_2} .
-> $$
->
-> **Step 1** (meaning 2 = meaning 3 here). With no other interaction, $\hat\phi_H = \hat\phi_I$ and $|\Omega\rangle = |0\rangle$; the series is the Taylor series of $\langle0|T\{\exp[i\int j\hat\phi_I]\}|0\rangle = \mathcal A(0)$ ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-1|Theorem §C6c.7.1]]) term by term ([[§C6a.3 The Time-Evolution Operator and Time Ordering#^def-c6a-3-1|Def. §C6a.3.1]]).
->
-> **Step 2** (the free correlators). By [[§C6a.7 Wick's Theorem#^thm-c6a-7-3|Theorem §C6a.7.3]], $G^{(n)} = 0$ for $n$ odd and, for $n = 2m$, $G^{(2m)} = \sum_P\prod_{\{a,b\}\in P}D_F(x_a - x_b)$, a sum over the $\frac{(2m)!}{2^mm!}$ pairings ([[§CA.8 Pairings, Diagrams and Symmetry Factors#^thm-ca-8-1|Theorem §CA.8.1]]). For $m = 1, 2$:
->
-> $$
-> G^{(2)} = D_F(x_1 - x_2) , \qquad G^{(4)} = D_F(x_1 - x_2)D_F(x_3 - x_4) + D_F(x_1 - x_3)D_F(x_2 - x_4) + D_F(x_1 - x_4)D_F(x_2 - x_3) .
-> $$
->
-> **Step 3** (each pairing gives the same integral). The $j$'s are integrated symmetrically, so renaming the variables turns every pairing into the first one:
->
-> $$
-> \int\prod_{l=1}^{2m}d^4x_l\,j(x_l)\prod_{\{a,b\}\in P}D_F(x_a - x_b) = \Bigl(\int d^4x\,d^4y\,j(x)D_F(x - y)j(y)\Bigr)^m \equiv J^m .
-> $$
->
-> **Step 4** (the sum). With $i^{2m} = (-1)^m$:
->
-> $$
-> Z[j] = \sum_{m\ge0}\frac{(-1)^m}{(2m)!}\cdot\frac{(2m)!}{2^mm!}\,J^m = \sum_{m\ge0}\frac1{m!}\Bigl(-\frac J2\Bigr)^m = e^{-J/2} ,
-> $$
->
-> and $\mathcal A_2 = \frac{1}{2!}\int d^4x\,d^4y\,(ij(x))(ij(y))D_F(x - y) = -\frac J2 = \frac L2$ ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^def-c6c-7-1|Def. §C6c.7.1]]).
->
-> *Source: Coleman pp. 151–154 · PHY 513, Problem Set 8, Problem 3(c)*
-
-^ex-c6a-0-1
+Recalled from §C6c.7: in Model §C6a.0.1 meanings 2 and 3 agree, and the generating series of the free correlators sums to the vacuum-persistence amplitude, $Z[j] = \exp\bigl[-\frac12\int d^4x\,d^4y\,j(x)D_F(x - y)j(y)\bigr] = e^{\mathcal A_2}$ — [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^ex-c6c-7-1|Example §C6c.7.1]].
 
 ## From the question to the object
 
@@ -345,7 +272,7 @@ Read a row left to right: the words of the problem, the setup they imply, the st
 |---|---|---|---|---|---|---|
 | "the probability that the source creates no particles at all" (PS8 P3(a)–(c)) | [[§C6a.0 Setups and Observables#^mod-c6a-0-1\|Model §C6a.0.1]] | in $\lvert0\rangle$, out $\lvert0\rangle$, exactly | $P(0) = \lvert\langle0\vert\hat S\vert0\rangle\rvert^2$, $\hat S = T\{e^{i\int j\hat\phi_I}\}$ | [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-1\|Theorem §C6c.7.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-2\|Theorem §C6c.7.2]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3\|Theorem §C6c.7.3]] | $\lvert0\rangle$, not $\lvert\Omega\rangle$, and no denominator ([[§C6a.0 Setups and Observables#^thm-c6a-0-4\|Theorem §C6a.0.4]]); only $\operatorname{Re}\mathcal A_2$ enters $P(0)$, and it comes from the $i\varepsilon$ of $D_F$: $2\operatorname{Re}\mathcal A_2 = -\lambda$ (here $\lambda = \int\frac{d^3k}{(2\pi)^3}\frac{\lvert\tilde j(k)\rvert^2}{2E_{\mathbf k}}$ is the mean particle number $\bar N$ of [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-7\|Theorem §C6c.7.7]], not the $\phi^4$ coupling) | [[§C6c.13 From the Question to the Formula#^ex-c6c-13-1\|Example §C6c.13.1]] |
 | "the probability that the source creates exactly one particle, with momentum $\mathbf k$" (PS8 P3(d)) | Model §C6a.0.1 | in $\lvert0\rangle$; out $\langle\mathbf k\vert = \langle0\vert\hat a_{\mathbf k}$ | $dP(1) = \frac{d^3k}{(2\pi)^3}\lvert\langle\mathbf k\vert\hat S\vert0\rangle\rvert^2$, a density in $\mathbf k$ | [[§C6c.2 Contractions with External Particles#^lem-c6c-2-1\|Lemma §C6c.2.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-4\|Theorem §C6c.7.4]] | normalization: with $\hat a^\dagger\vert0\rangle$ the measure is $\frac{d^3k}{(2\pi)^3}$ and $\langle\mathbf k\vert\hat\phi_I\vert0\rangle = \frac{e^{ik\cdot x}}{\sqrt{2E}}$; with $\sqrt{2E}\,\hat a^\dagger\vert0\rangle$ it is $\frac{d^3k}{(2\pi)^32E}$; never mix ([[§C6c.2 Contractions with External Particles#^cau-c6c-2-1\|§C6c.2, Caution: Two normalizations]]) | [[§C6c.13 From the Question to the Formula#^ex-c6c-13-1\|Example §C6c.13.1]] |
-| "the probability of producing $n$ particles" (PS8 P3(e)) | Model §C6a.0.1 | in $\lvert0\rangle$; out $\hat a^\dagger_{\mathbf k_1}\cdots\hat a^\dagger_{\mathbf k_n}\vert0\rangle$ | $P(n) = \frac{1}{n!}\int\prod_i\frac{d^3k_i}{(2\pi)^3}\lvert\mathcal A(\mathbf k_1, \dots, \mathbf k_n)\rvert^2$ | [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-5\|Theorem §C6c.7.5]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6\|Theorem §C6c.7.6]], [[§C6a.0 Setups and Observables#^thm-c6a-0-5\|Theorem §C6a.0.5]] | the $\frac{1}{n!}$ of the measure: integrating each momentum freely counts each state $n!$ times | [[§C6c.13 From the Question to the Formula#^ex-c6c-13-1\|Example §C6c.13.1]] |
+| "the probability of producing $n$ particles" (PS8 P3(e)) | Model §C6a.0.1 | in $\lvert0\rangle$; out $\hat a^\dagger_{\mathbf k_1}\cdots\hat a^\dagger_{\mathbf k_n}\vert0\rangle$ | $P(n) = \frac{1}{n!}\int\prod_i\frac{d^3k_i}{(2\pi)^3}\lvert\mathcal A(\mathbf k_1, \dots, \mathbf k_n)\rvert^2$ | [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-5\|Theorem §C6c.7.5]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6\|Theorem §C6c.7.6]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-8\|Theorem §C6c.7.8]] | the $\frac{1}{n!}$ of the measure: integrating each momentum freely counts each state $n!$ times | [[§C6c.13 From the Question to the Formula#^ex-c6c-13-1\|Example §C6c.13.1]] |
 | "verify $\sum P(n) = 1$, $\bar N = \lambda$; the fluctuation $\langle(N - \bar N)^2\rangle$" (PS8 P3(f)); the radiated energy | Model §C6a.0.1 | in $\lvert0\rangle$; the late-time state $\hat S\lvert0\rangle$, a coherent state | $\sum_n n^kP(n)$; $\Delta E = \langle0\vert\hat S^\dagger\hat H_0\hat S\vert0\rangle$ | [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-7\|Theorem §C6c.7.7]], [[§C2b.9 Particle Production by a Classical Source#^thm-c2b-9-3\|Theorem §C2b.9.3]], [[§C2b.9 Particle Production by a Classical Source#^thm-c2b-9-4\|Theorem §C2b.9.4]] | $\sum_nP(n) = 1$ is unitarity, a check, not an input; in the Heisenberg route the state stays $\lvert0\rangle$ and the operators $\hat b_{\mathbf p}$ change | [[§C6c.13 From the Question to the Formula#^ex-c6c-13-1\|Example §C6c.13.1]] |
 | "the ground-state energy of two static sources; the force between them" | ★ [[§C6a.0 Setups and Observables#^mod-c6a-0-2\|Model §C6a.0.2]] | $\lvert0\rangle$ in and out only through adiabatic switching; the ground state is $\lvert\Omega\rangle \ne \lvert0\rangle$ | $E_0$, from $\langle0\vert\hat S\vert0\rangle = e^{-iE_0\tilde T}$ or by completing the square | Model §C6a.0.2 (Coleman pp. 92–97) | the phase diverges with $\tilde T$; $\hat S = \mathbb 1$, so the physics is in $E_0$, not in scattering | — |
 | "the two-point correlator at order $\lambda$" ($\phi^4$) | [[§C6a.0 Setups and Observables#^mod-c6a-0-3\|Model §C6a.0.3]] | vacuum $\lvert\Omega\rangle$; no particle states | $\langle\Omega\vert T\{\hat\phi_H(x)\hat\phi_H(y)\}\vert\Omega\rangle$ = ratio of free vacuum values | [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^thm-c6a-5-6\|Theorem §C6a.5.6]], [[§C6a.12 The iε Limit and Vacuum Bubbles#^thm-c6a-12-5\|Theorem §C6a.12.5]], [[§C6a.12 The iε Limit and Vacuum Bubbles#^ex-c6a-12-4\|Example §C6a.12.4]] | not an observable ([[§C6b.1 The S-Matrix and the Invariant Amplitude#^rem-c6b-1-2\|§C6b.1, Remark: The fundamental observable?]]); the denominator (bubbles) must be kept or cancelled; $T \to \infty(1 - i\varepsilon)$, not real $T$ | [[§C6c.13 From the Question to the Formula#^ex-c6c-13-4\|Example §C6c.13.4]] |
@@ -380,10 +307,8 @@ Read a row left to right: the words of the problem, the setup they imply, the st
 > [!abstract]- Mathematical background
 > Proved in CA; each line says what the physics above relies on.
 >
-> - [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|Def. §CA.4.1]] — the Fourier convention that fixes $\tilde j(k) = \int d^4x\,e^{ik\cdot x}j(x)$ in the conventions, in Model §C6a.0.2 and in the source line $i\tilde j(k)/\sqrt{2E_{\mathbf k}}$ of Theorem §C6a.0.5.
+> - [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|Def. §CA.4.1]] — the Fourier convention that fixes $\tilde j(k) = \int d^4x\,e^{ik\cdot x}j(x)$ in the conventions and in Model §C6a.0.2.
 > - [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-3|Theorem §CA.4.3]] — the space integral of a plane wave is $(2\pi)^3\delta^3$, an identity of distributions in the momenta; it gives the momentum delta of $\langle\mathbf p_1\cdots\mathbf p_4|\hat H|0\rangle$ (Theorem §C6a.0.4, part 2).
-> - [[§CA.8 Pairings, Diagrams and Symmetry Factors#^thm-ca-8-1|Theorem §CA.8.1]] — a set of $2m$ points has $\frac{(2m)!}{2^mm!}$ pairings, the count that turns the series of Example §C6a.0.1 into $e^{-J/2}$.
-> - [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]] — the sum over all products of connected pieces is the exponential of the sum over connected ones: $e^{L/2}$ in Theorem §C6a.0.5.
 
 > [!remark]- Connections
 > - The models are the setups behind every *Model:* and *applies:* line of C6a–C6d: Model §C6a.0.1 behind [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route|§C6c.7]] and [[§C2b.9 Particle Production by a Classical Source|§C2b.9]]; Model §C6a.0.3 behind §C6a.1–§C6a.14 and the experiment models [[§C6b.2 Transition Probabilities in a Box#^mod-c6b-2-1|Model §C6b.2.1]], [[§C6b.3 The Cross Section#^mod-c6b-3-1|Model §C6b.3.1]], [[§C6b.8 Wave Packets and the Cross Section#^mod-c6b-8-1|Model §C6b.8.1]], [[§C6b.5 Decay Widths#^mod-c6b-5-1|Model §C6b.5.1]].

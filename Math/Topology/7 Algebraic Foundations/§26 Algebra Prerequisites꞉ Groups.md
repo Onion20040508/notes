@@ -106,7 +106,7 @@ tags: [topology, math590]
 *Uses:* [[§26 Algebra Prerequisites꞉ Groups#^def-26-2|Def. §26.2]], [[§27 Free Groups and Presentations#^def-27-2|Def. §27.2]], [[Division Algorithm|493 §6.1]]
 
 > [!remark]- Connections
-> - Proved in 493: (2) is [[§17 Cyclic Groups#^thm-17-4|493 Thm. §17.4]] ([[Subgroups of Cyclic Groups Are Cyclic]]) and (3), stated here without proof, is [[§29 The Index and Lagrange's Theorem#^thm-29-2|493 Thm. §29.2]] ([[Lagrange's Theorem]]).
+> - Proved in 493: (2) is [[§17 Cyclic Groups#^thm-17-5|493 Thm. §17.5]] ([[Subgroups of Cyclic Groups Are Cyclic]]) and (3), stated here without proof, is [[§29 The Index and Lagrange's Theorem#^thm-29-2|493 Thm. §29.2]] ([[Lagrange's Theorem]]).
 
 > [!theorem] Proposition §26.2: Contrapositive: Detecting Non-Abelian Groups
 > If $G$ contains a non-abelian subgroup $H$, then $G$ is non-abelian.

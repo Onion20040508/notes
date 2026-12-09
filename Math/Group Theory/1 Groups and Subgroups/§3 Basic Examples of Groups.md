@@ -9,10 +9,12 @@ tags: [group-theory, math493]
 
 *Reference: Pinter Ch. 3 (examples of groups), Ch. 7 (groups of permutations), Ch. 4, Ex. G (direct products).*
 
-In each example, associativity is inherited from a known associative operation (arithmetic, function composition); the nontrivial points are *well-definedness* (for $\mathbb{Z}/n\mathbb{Z}$ ([[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]]) and $U_n$ ([[§8 Invertibility and Unit Groups#^prop-8-3|§8.3]])) and *closure* (for $U_n$, $S_X$, $GL_n$).
+In each example, associativity is inherited from a known associative operation (arithmetic, function composition); the nontrivial point is *closure* (for $S_X$ and $GL_n$); for $\mathbb{Z}/n\mathbb{Z}$ and $S_X$ and $GL_n$); for $\mathbb{Z}/n\mathbb{Z}$ and $U_n$, built in Chapter [[· 2 Arithmetic Modulo n|Chapter 2]], it is also *well-definedness*.
 
 > [!definition] Definition §3.1: The Additive Groups $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$
 > Each of $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ is a group under addition: the operation is $(a, b) \mapsto a + b$ (which lands in the same set, so closure holds); the identity is $0$; the inverse of $a$ is $-a$. Associativity is a basic property of arithmetic. All three are abelian. *(Note: none of them is a group under multiplication — $0$ has no inverse, and in $\mathbb{Z}$ even $2$ has no inverse.)*
+>
+> *Source: WS 1*
 
 ^def-3-1
 
@@ -22,6 +24,8 @@ In each example, associativity is inherited from a known associative operation (
 > $$ (g_1, h_1) * (g_2, h_2) = (g_1 g_2, h_1 h_2). $$
 >
 > This is a group: identity $(e_G, e_H)$, inverse $(g, h)^{-1} = (g^{-1}, h^{-1})$, and each axiom holds componentwise because it holds in $G$ and in $H$. Iterating gives $G_1 \times \cdots \times G_n$; in particular $\mathbb{Z}^n$, $\mathbb{Q}^n$, $\mathbb{R}^n$ (componentwise addition, identity $(0, \ldots, 0)$) and mixed products like $\mathbb{Z} \times \mathbb{R}$.
+>
+> *Source: WS 1; PS 1.4(1)*
 
 ^def-3-2
 
@@ -33,9 +37,11 @@ In each example, associativity is inherited from a known associative operation (
 > A **field** is a set $k$ with two operations $+$ and $\cdot$ such that:
 > 1. $(k, +)$ is an abelian group, with identity written $0$;
 > 2. $(k \setminus \{0\}, \cdot)$ is an abelian group, with identity written $1$;
-> 3. multiplication distributes over addition: $a(b + c) = ab + ac$ for all $a, b, c \in k$.
+> 3. multiplication is a commutative operation on all of $k$ that is a commutative operation on all of $k$ that distributes over addition: $ab = ba$ and $ab = ba$ and $a(b + c) = ab + ac$ for all $a, b, c \in k$.
 >
-> Examples: $\mathbb{Q}$, $\mathbb{R}$, $\mathbb{C}$; also $\mathbb{Z}/p\mathbb{Z}$ for $p$ prime (see [[§8 Invertibility and Unit Groups#^prop-8-4|the unit-group discussion below]]). Non-examples: $\mathbb{Z}$ (no multiplicative inverses). Fields will be treated properly later in the course; this definition suffices for now.
+> Examples: $\mathbb{Q}$, $\mathbb{R}$, $\mathbb{C}$; also $\mathbb{Z}/p\mathbb{Z}$ for $p$ prime (see [[§8 Invertibility and Unit Groups#^prop-8-5|the unit-group discussion below]]). Non-examples: $\mathbb{Z}$ (no multiplicative inverses). Fields will be treated properly later in the course; this definition suffices for now.
+>
+> *Source: WS 1 (the term); definition not from class*
 
 ^def-3-3
 
@@ -45,11 +51,15 @@ In each example, associativity is inherited from a known associative operation (
 
 > [!definition] Definition §3.4: Multiplicative Group of a Field: $k^\times$
 > For a field $k$, set $k^\times = (k \setminus \{0\}, \cdot)$; this is a group directly by condition (2) of the [[§3 Basic Examples of Groups#^def-3-3|field definition]], e.g. $\mathbb{Q}^\times$, $\mathbb{R}^\times$, $\mathbb{C}^\times$.
+>
+> *Source: WS 1*
 
 ^def-3-4
 
 > [!theorem] Proposition §3.1: No Zero Divisors in a Field
 > Let $k$ be a field. Then $a \cdot 0 = 0$ for every $a \in k$, and if $ab = 0$ then $a = 0$ or $b = 0$. In particular the product of two nonzero elements is nonzero.
+>
+> *Source: not from class*
 
 ^prop-3-1
 
@@ -61,12 +71,16 @@ In each example, associativity is inherited from a known associative operation (
 *Uses:* [[§3 Basic Examples of Groups#^def-3-3|Def. §3.3]], [[§2 First Consequences of the Axioms#^prop-2-1|§2.1]]
 
 > [!remark] Remark: Consistency of the Field Axioms
-> With the [[§3 Basic Examples of Groups#^def-3-3|definition of a field]] above, closure of $k \setminus \{0\}$ under multiplication is built into condition (2) ($\cdot$ is a binary operation *on* $k \setminus \{0\}$); [[§3 Basic Examples of Groups#^prop-3-1|the proposition]] shows this is consistent with the remaining axioms rather than an extra assumption in disguise.
+> With the [[§3 Basic Examples of Groups#^def-3-3|definition of a field]] above, closure of $k \setminus \{0\}$ under multiplication is built into condition (2) ($\cdot$ is a binary operation *on* $k \setminus \{0\}$); so the second half of so the second (no zero divisors) only makes explicit what condition (2) assumes; its real content is $a \cdot 0 = 0$, which comes from distributivity.
+>
+> *Source: not from class*
 
 ^rem-3-1
 
 > [!definition] Definition §3.5: Symmetric Groups $S_X$ and $S_n$
 > For any set $X$, let $S_X$ be the set of bijections $\sigma: X \to X$, with operation composition: $(\sigma \tau)(x) = \sigma(\tau(x))$ (**convention:** apply the right factor first). Then $S_X$ is a group with identity $\operatorname{id}_X$ and inverse the inverse function $\sigma^{-1}$. If $X = \{1, 2, \ldots, n\}$, we call this group the **symmetric group** and denote it $S_n$; it has $n!$ elements and is non-abelian for $n \geq 3$.
+>
+> *Source: WS 1; board 9/2*
 
 ^def-3-5
 
@@ -96,6 +110,8 @@ In each example, associativity is inherited from a known associative operation (
 > $$ GL_n(k) = \{ A \in \operatorname{Mat}_{n \times n}(k) : A \text{ is invertible} \}, $$
 >
 > with operation matrix multiplication. Then $GL_n(k)$ is a group with identity the identity matrix $I_n$ and inverse the matrix inverse $A^{-1}$, called the **general linear group**. It is non-abelian for $n \geq 2$.
+>
+> *Source: WS 1*
 
 ^def-3-6
 
@@ -106,10 +122,10 @@ In each example, associativity is inherited from a known associative operation (
 >
 > **Identity and inverses:** $I_n A = A I_n = A$, and $A^{-1} \in GL_n(k)$ since $A^{-1}$ has the two-sided inverse $A$.
 >
-> **Non-abelian for $n \geq 2$:**
+> **Non-abelian for $n \geq 2$:** for $n = 2$ see the two products below; for $n > 2$ use the block matrices $\begin{pmatrix} A & 0 \\ 0 & I_{n-2} \end{pmatrix}$ with $A$ each of the two $2 \times 2$ matrices below, which multiply blockwise, so their two products differ in the upper-left block. for $n = 2$ see the two products below; for $n > 2$ use the block matrices $\begin{pmatrix} A & 0 \\ 0 & I_{n-2} \end{pmatrix}$ with $A$ each of the two $2 \times 2$ matrices below, which multiply blockwise, so their two products differ in the upper-left block.
 > $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix} = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ but
 > $\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$
-> (in any field where $2 \neq 0$ these differ in the $(1,1)$ entry; over $\mathbb{F}_2$ they still differ in the off-diagonal entries).
+> (the $(1,1)$ entries are $2$ and $1$, which differ in every field since $1 \neq 0$).
 
 ^pf-def-3-6
 
@@ -131,6 +147,8 @@ In each example, associativity is inherited from a known associative operation (
 
 > [!definition] Definition §3.7: Special Linear Group
 > For a field $k$ and $n \geq 1$, the **special linear group** is $SL_n(k) = \{A \in GL_n(k) : \det A = 1\}$.
+>
+> *Source: WS 7; WS 1.7*
 
 ^def-3-7
 
@@ -139,6 +157,8 @@ In each example, associativity is inherited from a known associative operation (
 
 > [!definition] Definition §3.8: Orthogonal Group
 > For $n \geq 1$, the **orthogonal group** is $O(n) = O_n(\mathbb{R}) = \{A \in GL_n(\mathbb{R}) : A^{\mathsf{T}}A = I_n\}$.
+>
+> *Source: WS 4.8; attribution uncertain*
 
 ^def-3-8
 
@@ -150,6 +170,8 @@ In each example, associativity is inherited from a known associative operation (
 
 > [!definition] Definition §3.9: Special Orthogonal Group
 > The **special orthogonal group** is $SO(n) = O(n) \cap SL_n(\mathbb{R})$.
+>
+> *Source: not from class; attribution uncertain*
 
 ^def-3-9
 
@@ -177,5 +199,7 @@ Each of $SL_n(k)$, $O(n)$ and $SO(n)$ is a subgroup of the corresponding general
 
 > [!remark] Remark: $S_n$ and $GL_n(k)$
 > $S_n$ and $GL_n(k)$ are the two fundamental families of non-abelian groups. $S_n$ acts by permuting a finite set; $GL_n(k)$ acts linearly on a vector space. [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-7|Representation theory]] (second half of the course) is precisely the study of homomorphisms $G \to GL_n(k)$, i.e. of realizing abstract groups inside the second family.
+>
+> *Source: not from class*
 
 ^rem-3-2

@@ -13,16 +13,22 @@ tags: [group-theory, math493]
 > Fix a group $G$ and a subgroup $H \subseteq G$. For $g_1, g_2 \in G$:
 > 1. $g_1$ is **left congruent** to $g_2$ modulo $H$, written $g_1 \equiv_\ell g_2 \pmod H$, if $g_1^{-1} g_2 \in H$;
 > 2. $g_1$ is **right congruent** to $g_2$ modulo $H$, written $g_1 \equiv_r g_2 \pmod H$, if $g_1 g_2^{-1} \in H$.
+>
+> *Source: lecture 9/11*
 
 ^def-28-1
 
 > [!remark] Remark: Why Two Definitions, and When They Agree
 > Since $H$ is a subgroup, $g_1 g_2^{-1} \in H \iff g_2 g_1^{-1} \in H$ (closure under inverses), so the right relation is symmetric in the two elements as expected. In an abelian group the two relations coincide (Lemma [[§28 Left and Right Cosets#^lem-28-1|§28.1]]); in general they differ. For $\mathbb{Z}$ and $n\mathbb{Z}$ both are ordinary congruence (Example [[§28 Left and Right Cosets#^ex-28-1|§28.1]]).
+>
+> *Source: lecture 9/11*
 
 ^rem-28-1
 
 > [!theorem] Lemma §28.1: Left and Right Congruence Agree in Abelian Groups
 > Let $G$ be abelian and $H \leq G$. Then for $g_1, g_2 \in G$: $g_1 \equiv_\ell g_2 \pmod H$ if and only if $g_1 \equiv_r g_2 \pmod H$.
+>
+> *Source: lecture 9/11*
 
 ^lem-28-1
 
@@ -35,6 +41,8 @@ tags: [group-theory, math493]
 
 > [!example] Example §28.1: Congruence Modulo $n\mathbb{Z}$
 > Let $G = (\mathbb{Z}, +)$ and $H = n\mathbb{Z}$. In additive notation $g_1^{-1}g_2$ is $-g_1 + g_2$ and $g_1g_2^{-1}$ is $g_1 - g_2$. So $g_1 \equiv_\ell g_2 \pmod{n\mathbb{Z}}$ means $-g_1 + g_2 \in n\mathbb{Z}$, i.e. $n \mid g_2 - g_1$, i.e. $g_1 \equiv g_2 \pmod n$; and $g_1 \equiv_r g_2 \pmod{n\mathbb{Z}}$ means $n \mid g_1 - g_2$, the same condition (as Lemma [[§28 Left and Right Cosets#^lem-28-1|§28.1]] predicts, $\mathbb{Z}$ being abelian). Both relations are ordinary congruence modulo $n$.
+>
+> *Source: lecture 9/11*
 
 ^ex-28-1
 
@@ -47,6 +55,10 @@ tags: [group-theory, math493]
 > $$
 > gH := \{ gh : h \in H \}, \qquad Hg := \{ hg : h \in H \}.
 > $$
+>
+> The set of left cosets is written $G/H$, and the set of right cosets $H \backslash G$.
+>
+> *Source: lecture 9/11*
 
 ^def-28-2
 
@@ -58,11 +70,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Proposition §28.2: Cosets Are Orbits
 > Let $H$ be a subgroup of $G$.
-> 1. $H$ acts on $G$ on the right by multiplication, $g \star h := gh$; its orbits are the left cosets $gH$, so $G/H$ is the orbit space of this right action — consistent with the notation $X/G$ above ([[§27 Orbits#^def-27-4|Def. §27.4]]).
+> 1. $H$ acts on $G$ on the right by multiplication, $g \star h := gh$; its orbits are the left cosets $gH$, so $G/H$ is the orbit space of this right action — consistent with the notation $X/G$ above ([[§27 Orbits#^def-27-2|Def. §27.2]]).
 > 2. $H$ acts on $G$ on the left by $h \star g := hg$; its orbits are the right cosets $Hg$, and the orbit space is $H \backslash G$.
-> 3. Consequently $[G : H] = |G/H|$, and [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]] reads $|G| = |H| \cdot |G/H| = |H| \cdot [G : H]$.
->
-> More generally, if $H$ acts on any set $X$ on the left, $H \backslash X = \{Hx : x \in X\}$.
 >
 > *Source: lecture*
 
@@ -71,11 +80,11 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* The orbit of $g$ under right multiplication by $H$ is $\{gh : h \in H\} = gH$.
 >
-> (1) The right-action axioms are $g(h_1h_2) = (gh_1)h_2$ (associativity) and $ge = g$. The orbit of $g$ is $\{gh : h \in H\} = gH$. (2) Likewise with $(h_1h_2)g = h_1(h_2g)$, and orbit $Hg$. (3) The index counts left cosets, i.e. orbits in (1); Lagrange is [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]].
+> (1) The right-action axioms are $g(h_1h_2) = (gh_1)h_2$ (associativity) and $ge = g$. The orbit of $g$ is $\{gh : h \in H\} = gH$. (2) Likewise with $(h_1h_2)g = h_1(h_2g)$, and orbit $Hg$.
 
 ^pf-28-2
 
-*Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§25 Actions#^def-25-2|Def. §25.2]], [[§27 Orbits#^def-27-1|Def. §27.1]], [[§27 Orbits#^def-27-2|Def. §27.2]], [[§27 Orbits#^def-27-4|Def. §27.4]], [[§28 Left and Right Cosets#^def-28-2|Def. §28.2]], [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]
+*Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§25 Actions#^def-25-2|Def. §25.2]], [[§27 Orbits#^def-27-1|Def. §27.1]], [[§27 Orbits#^def-27-2|Def. §27.2]], [[§27 Orbits#^def-27-2|Def. §27.2]], [[§28 Left and Right Cosets#^def-28-2|Def. §28.2]], [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]
 
 > [!remark]- Connections
 > - The other side of this picture, $G$ acting on the orbit space $G/H$: [[§31 G Acting on Coset Spaces#^prop-31-1|The Action of G on G∕H, §31.1]].
@@ -87,6 +96,8 @@ tags: [group-theory, math493]
 > 2. $\equiv_r \pmod H$ is an equivalence relation on $G$, and its equivalence classes are exactly the right cosets $Hg$, $g \in G$.
 >
 > In particular $G$ is the disjoint union of the distinct left cosets, and also of the distinct right cosets.
+>
+> *Source: lecture 9/11*
 
 ^prop-28-3
 
@@ -121,6 +132,8 @@ tags: [group-theory, math493]
 > $$
 >
 > These are different sets, though both contain $(1\,3)$ and both have two elements.
+>
+> *Source: lecture 9/11*
 
 ^ex-28-2
 
@@ -133,6 +146,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Normal Subgroups
 > In many important cases the two decompositions coincide, i.e. $gH = Hg$ for every $g$; such a subgroup is called *[[§38 Normal Subgroups#^def-38-1|normal]]*, and these are exactly the subgroups for which the set of cosets inherits a group structure. See [[· 8 Normal Subgroups and Quotient Groups|Chapter 8]]; the example [[§28 Left and Right Cosets#^ex-28-2|Left and Right Cosets Differ in S₃]] is the standard non-normal one.
+>
+> *Source: lecture 9/11*
 
 ^rem-28-2
 
@@ -170,12 +185,16 @@ tags: [group-theory, math493]
 > - Why the inverse is forced, seen on the point stabilizer in $S_n$: [[§30 Orbit–Stabilizer#^rem-30-3|Why the Bijection Uses g⁻¹]].
 
 > [!remark] Remark: This Is WS 4.1
-> By [[§28 Left and Right Cosets#^prop-28-2|Cosets Are Orbits]], $G/H$ is the orbit space of the right action of $H$ on $G$ by multiplication, and $H\backslash G$ that of the left action. WS 4.1 ([[§25 Actions#^prop-25-1|§25.1]]) converts a right action into a left one by $g \mapsto g^{-1}$; applied here it sends the right-$H$-orbit $gH$ to the left-$H$-orbit $Hg^{-1}$. The bijection above is exactly that conversion, which is why the inverse is unavoidable.
+> By [[§28 Left and Right Cosets#^prop-28-2|Cosets Are Orbits]], $G/H$ is the orbit space of the right action of $H$ on $G$ by multiplication, and $H\backslash G$ that of the left action. The inversion map $\iota: G \to G$, $\iota(x) = x^{-1}$, satisfies $\iota(gh) = h^{-1}\iota(g)$: it turns right multiplication by $h$ into left multiplication by $h^{-1}$, which is the right action that WS 4.1 ([[§25 Actions#^prop-25-1|§25.1]]) makes from the left action of $H$ by multiplication. That conversion inverts the acting element and does not change the orbits, which are still the right cosets $Hx$. So $\iota$ carries the right-$H$-orbit $gH$ onto the left-$H$-orbit $\iota(gH) = Hg^{-1}$, and the bijection above is the map $\iota$ induces on orbits, which is why the inverse is unavoidable.
+>
+> *Source: WS 4.1; lecture 9/11*
 
 ^rem-28-3
 
 > [!example] Example §28.3: The Map $gH \mapsto Hg$ Is Not Well Defined
 > The obvious-looking assignment $gH \mapsto Hg$ is *not* well defined: in [[§28 Left and Right Cosets#^ex-28-2|Left and Right Cosets Differ in S₃]], $(1\,3)H = \{(1\,3), (1\,2\,3)\}$ equals $(1\,2\,3)H$ (both contain $(1\,2\,3)$, and [[§28 Left and Right Cosets#^prop-28-3|cosets are equal or disjoint]]), but $H(1\,3) = \{(1\,3), (1\,3\,2)\}$ and $H(1\,2\,3) = \{(1\,2\,3), (2\,3)\}$ are different. Passing to the inverse is what repairs this.
+>
+> *Source: lecture 9/11*
 
 ^ex-28-3
 

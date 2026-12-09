@@ -418,7 +418,7 @@ pairings, and an odd number of fields has none ([[§CA.8 Pairings, Diagrams and 
 >
 > and the same with earlier $c$-number factors riding along (Step 7 there).
 >
-> **Step 2** (start). $n = 1$: $\hat\phi_1 = \,:\!\hat\phi_1\!:$. $n = 2$: Step 1 with $n = 2$, $\hat\phi_1\hat\phi_2 = \,:\!\hat\phi_1\hat\phi_2\!:\, + D_W(x_1 - x_2)$ ([[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-6|Theorem §C2b.7.6]]).
+> **Step 2** (start). $n = 1$: $\hat\phi_1 = \,:\!\hat\phi_1\!:$. $n = 2$: Step 1 with $n = 2$, $\hat\phi_1\hat\phi_2 = \,:\!\hat\phi_1\hat\phi_2\!:\, + D_W(x_1 - x_2)$ ([[§C6a.6 Normal Ordering and Contractions#^thm-c6a-6-2|Theorem §C6a.6.2]]; §C6a.6, "Two fields").
 >
 > **Step 3** (induction). Assume the statement for $n - 1$ fields and multiply by $\hat\phi_n$ on the right:
 >
@@ -460,7 +460,7 @@ pairings, and an odd number of fields has none ([[§CA.8 Pairings, Diagrams and 
 > - [[§CA.8 Pairings, Diagrams and Symmetry Factors#^def-ca-8-1|Def. §CA.8.1]], [[§CA.8 Pairings, Diagrams and Symmetry Factors#^thm-ca-8-1|Theorem §CA.8.1]] — the pairings and their number, the two pieces of mathematics used (Theorem §C6a.7.2, its by-product count, Theorem §C6a.7.3, Examples §C6a.7.1–§C6a.7.2).
 
 > [!remark]- Connections
-> - The vacuum value of Wick's theorem has the form of the moment formula of a Gaussian: free fields are Gaussian, with covariance $D_F$, and in the path integral this is literal — [[§CA.8 Pairings, Diagrams and Symmetry Factors#^rem-ca-8-1|§CA.8, ★ Remark: The same sum is the moment formula of a Gaussian]], [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^rem-c2b-7-4|§C2b.7, Remark: The propagator as a Gaussian covariance (preview)]].
+> - The vacuum value of Wick's theorem has the form of the moment formula of a Gaussian: free fields are Gaussian, with covariance $D_F$, and in the path integral this is literal — [[§CA.8 Pairings, Diagrams and Symmetry Factors#^rem-ca-8-1|§CA.8, Remark: The same sum is the moment formula of a Gaussian]], [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^rem-c2b-7-4|§C2b.7, Remark: The propagator as a Gaussian covariance (preview)]].
 > - At coincident points the two-field case produced the zero-point energy; at a vertex of $\phi^4$ theory the same coincident contractions produce the first loops — [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-8|Theorem §C2b.7.8]], [[§C6a.8 Feynman Diagrams for Correlation Functions#^thm-c6a-8-1|Theorem §C6a.8.1]].
 > - The inputs of the theorem in perturbation theory are the terms of the Dyson series, products of free fields with four at each interaction point — [[§C6a.4 The Time-Evolution Operator Between Two Times#^ex-c6a-4-1|Example §C6a.4.1]], [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^thm-c6a-5-7|Theorem §C6a.5.7]].
 > - In the non-relativistic many-body problem the same theorem, for ladder operators, organizes perturbation theory around a Fermi sea or a condensate — [[§C12.2★ Second Quantization|QM §C12.2★]].

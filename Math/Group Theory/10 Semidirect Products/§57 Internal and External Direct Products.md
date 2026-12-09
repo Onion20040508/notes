@@ -47,7 +47,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* the two factors commute, so multiplying out is a homomorphism; trivial intersection makes it injective, and $G = N_1N_2$ makes it onto.
 >
-> *(Done on the boards 10/26; written out here.)* The elements commute by Normal Subgroups with Trivial Intersection Commute (Proposition [[§47 Commutators#^prop-47-8|§47.8]], PS 4.2).
+> *(Done on the boards 10/26; written out here.)* The elements commute by Normal Subgroups with Trivial Intersection Commute (Proposition [[§47 Commutators#^prop-47-9|§47.9]], PS 4.2).
 >
 > *Homomorphism.* Using $n_2 n_1' = n_1' n_2$ and the componentwise product of $N_1 \times N_2$ (Definition [[§3 Basic Examples of Groups#^def-3-2|§3.2]]),
 >
@@ -61,7 +61,9 @@ tags: [group-theory, math493]
 
 ^pf-57-1
 
-*Uses:* [[§47 Commutators#^prop-47-8|§47.8]], [[§3 Basic Examples of Groups#^def-3-2|Def. §3.2]], [[§15 Homomorphisms#^prop-15-3|§15.3]]
+*Uses:* [[§47 Commutators#^prop-47-9|§47.9]], [[§3 Basic Examples of Groups#^def-3-2|Def. §3.2]], [[§15 Homomorphisms#^prop-15-3|§15.3]]
+
+For finite $G$ the theorem is also Internal Direct Products (Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-7|§54.7]]) with $H = N_1$ and $L = N_2$, whose condition (1) holds for normal subgroups with trivial intersection: since $N_1 \cap N_2 = \{e\}$, $|N_1N_2| = |N_1|\,|N_2|$ by The Product Formula (Proposition [[§30 Orbit–Stabilizer#^prop-30-6|§30.6]]), so $G = N_1N_2$ is equivalent to $|N_1|\,|N_2| = |G|$ (the remark Two Forms of the Criterion, below).
 
 > [!theorem] Corollary §57.2: The Quotient by $N_1 \cap N_2$ Is a Direct Product
 > Let $G$ be a finite group and $N_1 \neq N_2$ normal subgroups such that $G/N_1$ and $G/N_2$ are both simple, as in Two Normal Subgroups with Simple Quotients (Lemma [[§50 Composition Series#^lem-50-4|§50.4]]). Then
@@ -70,7 +72,7 @@ tags: [group-theory, math493]
 > G/(N_1 \cap N_2) \cong N_1/(N_1 \cap N_2) \times N_2/(N_1 \cap N_2).
 > $$
 >
-> *Source: not from class*
+> *Source: PS 7.4, closing remark (stated); proof not from class*
 
 ^cor-57-2
 
@@ -90,7 +92,7 @@ tags: [group-theory, math493]
 *Uses:* [[§39 Sources of Normal Subgroups#^prop-39-4|§39.4]], [[§50 Composition Series#^lem-50-4|§50.4]], [[§57 Internal and External Direct Products#^thm-57-1|§57.1]]
 
 > [!remark] Remark: Two Forms of the Criterion
-> Internal Direct Products (Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-6|§54.6]], from PS 6.3(5)) is the finite version: commuting subgroups $H, L$ with $H \cap L = \{e\}$ and $|H|\,|L| = |G|$. For finite $G$ and normal $N_1, N_2$ with $N_1 \cap N_2 = \{e\}$, its counting condition is equivalent to $G = N_1N_2$ (Lemma [[§57 Internal and External Direct Products#^lem-57-3|§57.3]]). The theorem above needs no finiteness.
+> Internal Direct Products (Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-7|§54.7]], from PS 6.3(5)) is the finite version: commuting subgroups $H, L$ with $H \cap L = \{e\}$ and $|H|\,|L| = |G|$. For finite $G$ and normal $N_1, N_2$ with $N_1 \cap N_2 = \{e\}$, its counting condition is equivalent to $G = N_1N_2$ (Lemma [[§57 Internal and External Direct Products#^lem-57-3|§57.3]]). The theorem above needs no finiteness.
 >
 > *Source: not from class*
 
@@ -106,14 +108,14 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* $|N_1N_2| = |N_1|\,|N_2|$ when the intersection is trivial.
 >
-> By The Order of a Product of Subgroups (Lemma [[§55 The Sylow Theorems#^lem-55-8|§55.8]]), $|N_1N_2| = |N_1|\,|N_2|/|N_1 \cap N_2| = |N_1|\,|N_2|$. If $G = N_1N_2$, then $|G| = |N_1|\,|N_2|$. Conversely, if $|N_1|\,|N_2| = |G|$, then $N_1N_2 \subseteq G$ has $|G|$ elements, so $N_1N_2 = G$, as $G$ is finite.
+> By The Product Formula (Proposition [[§30 Orbit–Stabilizer#^prop-30-6|§30.6]]), $|N_1N_2| = |N_1|\,|N_2|/|N_1 \cap N_2| = |N_1|\,|N_2|$. If $G = N_1N_2$, then $|G| = |N_1|\,|N_2|$. Conversely, if $|N_1|\,|N_2| = |G|$, then $N_1N_2 \subseteq G$ has $|G|$ elements, so $N_1N_2 = G$, as $G$ is finite.
 
 ^pf-57-3
 
-*Uses:* [[§55 The Sylow Theorems#^lem-55-8|§55.8]]
+*Uses:* [[§30 Orbit–Stabilizer#^prop-30-6|§30.6]]
 
 > [!example] Example §57.1: $\mathbb{Z}/15\mathbb{Z}$
-> In $\mathbb{Z}/15\mathbb{Z}$ (written additively), $N_1 = 3\mathbb{Z}/15\mathbb{Z}$ has $5$ elements and $N_2 = 5\mathbb{Z}/15\mathbb{Z}$ has $3$ elements. Both are normal, as the group is abelian. $N_1 \cap N_2$ is a subgroup of both, so its order divides $\gcd(5, 3) = 1$ (Lagrange, Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]). And $N_1 + N_2$ is a subgroup containing $N_1$ and $N_2$ (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]]), so its order is divisible by $5$ and $3$, hence is $15$. So $\mathbb{Z}/15\mathbb{Z}$ is the internal direct product of $3\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/5\mathbb{Z}$ and $5\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/3\mathbb{Z}$, and $\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/5\mathbb{Z} \times \mathbb{Z}/3\mathbb{Z}$ (Theorem [[§57 Internal and External Direct Products#^thm-57-1|§57.1]]).
+> In $\mathbb{Z}/15\mathbb{Z}$ (written additively), $N_1 = 3\mathbb{Z}/15\mathbb{Z}$ has $5$ elements and $N_2 = 5\mathbb{Z}/15\mathbb{Z}$ has $3$ elements. Both are normal, as the group is abelian. $N_1 \cap N_2$ is a subgroup of both, so its order divides $\gcd(5, 3) = 1$ (Lagrange, Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]). And $N_1 + N_2$ is a subgroup containing $N_1$ and $N_2$ (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]), so its order is divisible by $5$ and $3$, hence is $15$. So $\mathbb{Z}/15\mathbb{Z}$ is the internal direct product of $3\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/5\mathbb{Z}$ and $5\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/3\mathbb{Z}$, and $\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/5\mathbb{Z} \times \mathbb{Z}/3\mathbb{Z}$ (Theorem [[§57 Internal and External Direct Products#^thm-57-1|§57.1]]).
 >
 > *Source: WS 11*
 

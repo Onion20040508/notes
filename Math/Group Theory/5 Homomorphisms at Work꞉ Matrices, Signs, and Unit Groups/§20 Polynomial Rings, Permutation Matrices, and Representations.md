@@ -17,6 +17,8 @@ tags: [group-theory, math493]
 > $$
 >
 > The set of all such polynomials is written $k[x_1, \ldots, x_n]$, the **polynomial ring** in $n$ variables over $k$. Two polynomials are equal iff all their coefficients agree. Addition is coefficientwise, and multiplication is by expanding products of monomials ($x^{a} x^{b} = x^{a+b}$ exponentwise) and collecting like terms.
+>
+> *Source: PS 1.5*
 
 ^def-20-1
 
@@ -24,7 +26,9 @@ tags: [group-theory, math493]
 > - The one-variable polynomials of linear algebra: [[§4 Span and Linear Independence#^ladr-2-10|LADR 2.10]].
 
 > [!definition] Definition §20.2: Commutative Ring (provisional)
-> A **commutative ring** is a set $R$ with two operations $+$ and $\cdot$ such that $(R, +)$ is an abelian group with identity $0$, and multiplication is associative, commutative, has an identity $1$, and distributes over addition. Thus a commutative ring satisfies all the [[§3 Basic Examples of Groups#^def-3-3|field axioms]] except that nonzero elements need not have multiplicative inverses. Rings are treated properly later in the course.
+> A **commutative ring** is a set $R$ with two operations $+$ and $\cdot$ such that $(R, +)$ is an abelian group with identity $0$, and multiplication is associative, commutative, has an identity $1$, and distributes over addition. Thus a commutative ring satisfies all the [[§3 Basic Examples of Groups#^def-3-3|field axioms]] except that nonzero elements need not have multiplicative inverses. Rings are not developed further in these notes.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^def-20-2
 
@@ -34,16 +38,22 @@ tags: [group-theory, math493]
 > **Commutative ring.** Addition is coefficientwise, so $(k[x_1, \ldots, x_n], +)$ is an abelian group, as $(k, +)$ is, with identity the zero polynomial. Multiplication is defined on monomials by adding exponent vectors and extended by distributivity, so it distributes over addition by construction, and it is associative and commutative with identity the monomial $1$, because addition of exponent vectors is associative and commutative with identity $(0, \ldots, 0)$ and multiplication in $k$ is associative and commutative.
 >
 > **Not a field.** Suppose $x_1 g = 1$. If $g = 0$, then $x_1 g = 0 \neq 1$. Otherwise, multiplying by $x_1$ sends each monomial of $g$ to a monomial with the exponent of $x_1$ raised by one, and distinct monomials stay distinct, so every monomial of $x_1 g$ with nonzero coefficient has degree $\geq 1$; the product would have degree $\geq 1$, whereas $1$ has degree $0$. So no polynomial $g$ satisfies $x_1 g = 1$, and $x_1 \neq 0$ has no inverse.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^ex-20-1
 
 > [!example] Example §20.2: $\mathbb{Z}$ Is a Commutative Ring but Not a Field
 > $(\mathbb{Z}, +)$ is an abelian group with identity $0$ (Definition [[§3 Basic Examples of Groups#^def-3-1|§3.1]]), and integer multiplication is associative, commutative, has identity $1$, and distributes over addition; so $\mathbb{Z}$ is a commutative ring. It is not a field: $2 \neq 0$ has no multiplicative inverse in $\mathbb{Z}$, since $2x$ is even for every $x \in \mathbb{Z}$ while $1$ is odd.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^ex-20-2
 
 > [!remark] Remark: Polynomials as Formal Expressions
 > Polynomials are treated here as *formal expressions* determined by their coefficients, not as functions; over an infinite field the two viewpoints agree, but the formal one is what the algebra uses.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^rem-20-1
 
@@ -55,11 +65,15 @@ tags: [group-theory, math493]
 > $$
 >
 > Concretely, $\sigma$ renames the variables according to the permutation.
+>
+> *Source: PS 1.5*
 
 ^def-20-3
 
 > [!definition] Definition §20.4: Symmetric Polynomial
 > A polynomial $f$ is **symmetric** if $\sigma \cdot f = f$ for every $\sigma \in S_n$.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^def-20-4
 
@@ -69,8 +83,10 @@ tags: [group-theory, math493]
 > [!example] Example §20.3: Permuting Variables
 > Let $n = 3$ and $\sigma = (1\,2\,3)$, so $x_1 \mapsto x_2$, $x_2 \mapsto x_3$, $x_3 \mapsto x_1$.
 > - $f = x_1 + 2x_2 + 3x_3$: $\ \sigma \cdot f = x_2 + 2x_3 + 3x_1$. Not symmetric.
-> - $f = x_1 x_2 + x_2 x_3 + x_1 x_3$: $\ \sigma \cdot f = x_2 x_3 + x_3 x_1 + x_2 x_1 = f$. Checking the transposition $(1\,2)$ as well gives $x_2 x_1 + x_1 x_3 + x_2 x_3 = f$; since $(1\,2)$ and $(1\,2\,3)$ generate $S_3$ ([[§13 The Symmetric Group S₃#^prop-13-1|§13.1]]), $f$ is symmetric. It is the second **elementary symmetric polynomial** $e_2$; the others are $e_1 = x_1 + x_2 + x_3$ and $e_3 = x_1 x_2 x_3$.
+> - $f = x_1 x_2 + x_2 x_3 + x_1 x_3$: $\ \sigma \cdot f = x_2 x_3 + x_3 x_1 + x_2 x_1 = f$. Checking the transposition $(1\,2)$ as well gives $x_2 x_1 + x_1 x_3 + x_2 x_3 = f$; since $(1\,2)$ and $(1\,2\,3)$ generate $S_3$ (they give $(1\,3) = (1\,2\,3)(1\,2)$, and the $(1\,j)$ generate, Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-7|§21.7]]) ([[§13 Subgroups of S₃#^prop-13-1|§13.1]]), $f$ is symmetric. It is the second **elementary symmetric polynomial** $e_2$; the others are $e_1 = x_1 + x_2 + x_3$ and $e_3 = x_1 x_2 x_3$.
 > - $\Delta = \prod_{1 \leq i < j \leq n}(x_i - x_j)$ is the polynomial of [[493 Problem Set 1#^hw-1-5|PS 1.5]]. For $n = 2$, $\Delta = x_1 - x_2$, and $(1\,2) \cdot \Delta = x_2 - x_1 = -\Delta$: not symmetric, but changed only by a sign. The behavior of $\Delta$ under general $\sigma$ is the content of that problem ([[§21 The Sign Homomorphism and the Alternating Group#^thm-21-2|Three Formulas for the Sign]]).
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^ex-20-3
 
@@ -82,6 +98,8 @@ tags: [group-theory, math493]
 > $$
 >
 > Moreover each map $f \mapsto \sigma \cdot f$ respects sums and products: $\sigma \cdot (f + g) = \sigma \cdot f + \sigma \cdot g$ and $\sigma \cdot (fg) = (\sigma \cdot f)(\sigma \cdot g)$.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^prop-20-1
 
@@ -90,7 +108,7 @@ tags: [group-theory, math493]
 
 ^pf-20-1
 
-*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-3|Def. §20.3]], [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-1|Def. §20.1]]
+*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-3|Def. §20.3]], and Representations#^def-20-1|Def. §20.1]]
 
 > [!remark]- Connections
 > - These are the action axioms: [[§25 Actions#^ex-25-2|Ex. §25.2]] (4), [[§25 Actions#^def-25-1|Def. §25.1]].
@@ -103,6 +121,8 @@ tags: [group-theory, math493]
 > $$
 >
 > Every $v \in k^n$ is uniquely $v = v_1 e_1 + \cdots + v_n e_n$; the $v_i$ are its **coordinates**. The set $\{e_1, \ldots, e_n\}$ is the **standard basis**: it [[§4 Span and Linear Independence#^ladr-2-7|spans]] $k^n$ and is [[§4 Span and Linear Independence#^ladr-2-15|linearly independent]]. In the context of $S_n$, the index set $\{1, \ldots, n\}$ on which permutations act is identified with the standard basis by $i \leftrightarrow e_i$.
+>
+> *Source: PS 1.5; lecture 9/9; attribution uncertain*
 
 ^def-20-5
 
@@ -118,6 +138,8 @@ tags: [group-theory, math493]
 > $$
 >
 > In particular, two linear maps that agree on a basis are equal. When $V = W = k^n$ with the standard basis, the [[§9 Matrices#^ladr-3-31|matrix]] of $T$ has $T(e_i) = w_i$ as its $i$-th column.
+>
+> *Source: PS 1.5; lecture 9/9; attribution uncertain*
 
 ^thm-20-2
 
@@ -140,6 +162,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Corollary §20.3: Permutations of the Basis Give Invertible Linear Maps
 > Let $\sigma \in S_n$. There is a unique linear map $T_\sigma: k^n \to k^n$ with $T_\sigma(e_i) = e_{\sigma(i)}$ for all $i$. It is [[§10 Invertibility and Isomorphisms#^ladr-3-59|invertible]], with inverse $T_{\sigma^{-1}}$, and $T_\sigma \circ T_\tau = T_{\sigma\tau}$. Its matrix is the permutation matrix $M(\sigma)$ defined below ([[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-6|Def. §20.6]]).
+>
+> *Source: PS 1.5; lecture 9/9; attribution uncertain*
 
 ^cor-20-3
 
@@ -148,13 +172,15 @@ tags: [group-theory, math493]
 
 ^pf-20-3
 
-*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^thm-20-2|§20.2]], [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-5|Def. §20.5]], [[§3 Basic Examples of Groups#^def-3-5|Def. §3.5]], [[§7 Vector Space of Linear Maps#^ladr-3-4|LADR 3.4]], [[§10 Invertibility and Isomorphisms#^ladr-3-59|LADR 3.59]]
+*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^thm-20-2|§20.2]], and Representations#^def-20-5|Def. §20.5]], [[§3 Basic Examples of Groups#^def-3-5|Def. §3.5]], [[§7 Vector Space of Linear Maps#^ladr-3-4|LADR 3.4]], [[§10 Invertibility and Isomorphisms#^ladr-3-59|LADR 3.59]]
 
 > [!remark]- Connections
 > - Linear-algebra home: [[Linear map lemma]] ([[§7 Vector Space of Linear Maps#^ladr-3-4|LADR 3.4]]) for existence/uniqueness; [[§10 Invertibility and Isomorphisms#^ladr-3-59|LADR 3.59]] for invertibility.
 
 > [!theorem] Proposition §20.4: Permutation Representation of $S_X$
 > Let $X$ be a finite set and $k^X$ the $k$-vector space with basis $\{e_x : x \in X\}$ indexed by $X$. Every bijection $\sigma: X \to X$ extends uniquely to a linear map $T_\sigma: k^X \to k^X$ with $T_\sigma(e_x) = e_{\sigma(x)}$, and $\sigma \mapsto T_\sigma$ is an injective homomorphism $S_X \to GL(k^X)$.
+>
+> *Source: lecture 9/9; attribution uncertain*
 
 ^prop-20-4
 
@@ -163,13 +189,15 @@ tags: [group-theory, math493]
 
 ^pf-20-4
 
-*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^thm-20-2|§20.2]], [[§20 Polynomial Rings, Permutation Matrices, and Representations#^cor-20-3|§20.3]], [[§3 Basic Examples of Groups#^def-3-5|Def. §3.5]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§7 Vector Space of Linear Maps#^ladr-3-4|LADR 3.4]]
+*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^thm-20-2|§20.2]], and Representations#^cor-20-3|§20.3]], [[§3 Basic Examples of Groups#^def-3-5|Def. §3.5]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§7 Vector Space of Linear Maps#^ladr-3-4|LADR 3.4]]
 
 > [!remark]- Connections
 > - Composed with Cayley's embedding $G \to S_G$ this gives [[§25 Actions#^cor-25-6|Every Finite Group Is a Matrix Group]].
 
 > [!remark] Remark: From a Set to a Vector Space
 > The corollary [[§20 Polynomial Rings, Permutation Matrices, and Representations#^cor-20-3|Permutations of the Basis Give Invertible Linear Maps]] is the mechanism by which a permutation of *symbols* becomes a *linear map*: $\sigma$ is only defined on the $n$ basis vectors, and linear extension does the rest. Nothing about $\sigma$ is used except that it is a bijection of the index set, which is why the same construction works for any finite set $X$.
+>
+> *Source: lecture 9/9; attribution uncertain*
 
 ^rem-20-2
 
@@ -181,6 +209,8 @@ tags: [group-theory, math493]
 > $$
 >
 > Multiplying a column vector by $M(\sigma)$ moves its $i$-th entry to position $\sigma(i)$.
+>
+> *Source: PS 1.5; lecture 9/9*
 
 ^def-20-6
 
@@ -204,6 +234,8 @@ tags: [group-theory, math493]
 > $$
 >
 > To read $\sigma$ off a matrix, locate the $1$ in each column: column $i$ has its $1$ in row $\sigma(i)$. Row $j$ has its $1$ in column $\sigma^{-1}(j)$. Any matrix with exactly one $1$ in each row and column, zeros elsewhere, is $M(\sigma)$ for a unique $\sigma$.
+>
+> *Source: lecture 9/9; attribution uncertain*
 
 ^ex-20-4
 
@@ -216,6 +248,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Proposition §20.5: $\sigma \mapsto M(\sigma)$ Is an Injective Homomorphism $S_n \to GL_n(k)$
 > For all $\sigma, \tau \in S_n$: $M(\sigma\tau) = M(\sigma) M(\tau)$, $M(e) = I_n$, and $M(\sigma)$ is invertible with $M(\sigma)^{-1} = M(\sigma^{-1}) = M(\sigma)^{\mathsf{T}}$. The map $\sigma \mapsto M(\sigma)$ is injective.
+>
+> *Source: lecture 9/9; PS 1.5*
 
 ^prop-20-5
 
@@ -224,7 +258,7 @@ tags: [group-theory, math493]
 
 ^pf-20-5
 
-*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-6|Def. §20.6]], [[§20 Polynomial Rings, Permutation Matrices, and Representations#^thm-20-2|§20.2]], [[§3 Basic Examples of Groups#^def-3-8|Def. §3.8]], [[§9 Matrices#^ladr-3-43|LADR 3.43]], [[§9 Matrices#^ladr-3-54|LADR 3.54]], [[§10 Invertibility and Isomorphisms#^ladr-3-80|LADR 3.80]]
+*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-6|Def. §20.6]], and Representations#^thm-20-2|§20.2]], [[§3 Basic Examples of Groups#^def-3-8|Def. §3.8]], [[§9 Matrices#^ladr-3-43|LADR 3.43]], [[§9 Matrices#^ladr-3-54|LADR 3.54]], [[§10 Invertibility and Isomorphisms#^ladr-3-80|LADR 3.80]]
 
 > [!remark]- Connections
 > - Linear-algebra home: matrix of a product is the product of the matrices, [[§9 Matrices#^ladr-3-43|LADR 3.43]]; orthogonal (real unitary) matrices, [[§26 Isometries, Unitary Operators, and Matrix Factorization#^ladr-7-57|LADR 7.57]].
@@ -233,6 +267,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Row vs. Column Convention
 > Some sources define the permutation matrix by rows, “row $i$ is $e_{\sigma(i)}$,” which produces the [[§9 Matrices#^ladr-3-54|transpose]] of ours, i.e. $M(\sigma^{-1})$; under that convention $M(\sigma)M(\tau) = M(\tau\sigma)$, reversed. The column convention above is the one compatible with right-to-left composition, $(f \circ g)(j) = f(g(j))$, as used in this course ([[§10 Cycle Notation and the Group S₃#^rem-10-1|Convention Warning]]). Since $\det M(\sigma^{-1}) = (\det M(\sigma))^{-1}$ ([[§37 Determinants#^ladr-9-49|LADR 9.49]]) and the determinant of a permutation matrix is $\pm 1$, the choice does not affect the determinant.
+>
+> *Source: PS 1.5*
 
 ^rem-20-3
 
@@ -241,6 +277,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §20.7: Representation
 > A **representation** of a group $G$ is a homomorphism $G \to GL_n(k)$ for some field $k$ and some $n \geq 1$ (more generally $G \to GL(V)$ for a $k$-vector space $V$). Representations in general are the subject of the second half of the course.
+>
+> *Source: lecture 9/9; attribution uncertain*
 
 ^def-20-7
 
@@ -253,6 +291,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §20.8: Permutation Representation
 > The homomorphism $\sigma \mapsto M(\sigma)$, $S_n \to GL_n(k)$, of [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-5|the proposition just proved]] is the **permutation representation** of $S_n$: it realizes $S_n$ as a group of matrices, with composition of permutations becoming matrix multiplication, and its image is the subgroup of permutation matrices listed among the subgroups of $GL_n(\mathbb{R})$ in [[§5 A Zoo of Subgroups#^ex-5-5|WS 1.7]].
+>
+> *Source: lecture 9/9; attribution uncertain*
 
 ^def-20-8
 
@@ -260,6 +300,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Group Actions
 > The three ways $S_n$ has appeared — on $\{1, \ldots, n\}$, on $k^n$ via $M(\sigma)$, and on $k[x_1, \ldots, x_n]$ — are instances of a single notion, that of a *group action*, developed in [[· 6 Group Actions, Cosets, and Lagrange's Theorem|Chapter 6]]; the compatibility statements proved above are exactly the [[§25 Actions#^def-25-1|action axioms]].
+>
+> *Source: lecture 9/9; attribution uncertain*
 
 ^rem-20-4
 

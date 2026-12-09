@@ -23,6 +23,7 @@ tags: [differentiable-manifolds, hub]
 - [[§51 The Tangent Bundle#^prop-51-4|Proposition §51.4: The Topology and Smooth Structure of TM]]
 - [[§52 The Cotangent Bundle#^prop-52-1|Proposition §52.1: The Transition Maps of T^(ast)M]]
 - [[§56 Vector Fields#^prop-56-1|Proposition §56.1: Vector Fields in Coordinates]]
+- [[§92 Orientation Forms#^lem-92-5|Lemma §92.5: The Jacobians of the Transition Maps of TM and T^(ast)M]]
 
 ## Connections
 - **Used for.** TM is a manifold of dimension 2m fibring over M with fibre ℝᵐ, with the zero section a submanifold ([[§51 The Tangent Bundle#^cor-51-5|§51.5]]); vector fields are its sections ([[§56 Vector Fields#^def-56-1|Def. §56.1]]). The same charts with dual bases make T*M a vector bundle ([[§52 The Cotangent Bundle#^prop-52-1|§52.1]]).

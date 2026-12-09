@@ -76,7 +76,7 @@ The course has used the analogy that simple groups are atoms and other groups ar
 > [!proof]+ Proof
 > *Idea:* the factors of a composition series of an abelian group are finite, so the group would be finite.
 >
-> *(Answering a student's question.)* Suppose $\{0\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = \mathbb{Z}$ were a composition series. Every quotient $G_j/G_{j-1}$ is a quotient of a subgroup of an abelian group, hence abelian, and simple, hence $\cong \mathbb{Z}/p\mathbb{Z}$ for a prime $p$ (Theorem [[§43 Simple Groups#^thm-43-1|§43.1]]). Then $|G_j| = |G_{j-1}| \cdot |G_j/G_{j-1}|$ (Lagrange, Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]) shows by induction that every $G_j$ is finite, including $G_N = \mathbb{Z}$, a contradiction.
+> Suppose $\{0\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = \mathbb{Z}$ were a composition series. Every quotient $G_j/G_{j-1}$ is a quotient of a subgroup of an abelian group, hence abelian, and simple, hence $\cong \mathbb{Z}/p\mathbb{Z}$ for a prime $p$ (Theorem [[§43 Simple Groups#^thm-43-1|§43.1]]). Then $|G_j| = |G_{j-1}| \cdot |G_j/G_{j-1}|$ (Lagrange, Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]) shows by induction that every $G_j$ is finite, including $G_N = \mathbb{Z}$, a contradiction.
 
 ^pf-50-2
 
@@ -98,7 +98,7 @@ The course has used the analogy that simple groups are atoms and other groups ar
 > \{e\} = N_0 \trianglelefteq N_1 \trianglelefteq \cdots \trianglelefteq N_a = N, \qquad \{e\} = Q_0 \trianglelefteq Q_1 \trianglelefteq \cdots \trianglelefteq Q_b = G/N.
 > $$
 >
-> Let $\pi: G \to G/N$ be the projection. The lecture's image: $N$ is an island in the middle of the stream, where the pylons of the bridge from $\{e\}$ to $G$ can be planted. Stitch the two series together:
+> Let $\pi: G \to G/N$ be the projection. Stitch the two series together:
 >
 > $$
 > \{e\} = N_0 \trianglelefteq \cdots \trianglelefteq N_a = N = \pi^{-1}(Q_0) \trianglelefteq \pi^{-1}(Q_1) \trianglelefteq \cdots \trianglelefteq \pi^{-1}(Q_b) = G.
@@ -199,5 +199,7 @@ The course has used the analogy that simple groups are atoms and other groups ar
 
 > [!remark] Remark: The Quotient by $N_1 \cap N_2$
 > In this situation one can further show that $G/(N_1 \cap N_2) \cong N_1/(N_1 \cap N_2) \times N_2/(N_1 \cap N_2)$. This needs Internal Direct Products Are Direct Products (Theorem [[§57 Internal and External Direct Products#^thm-57-1|§57.1]], in Chapter 10), and is proved there as Corollary [[§57 Internal and External Direct Products#^cor-57-2|§57.2]].
+>
+> *Source: PS 7.4, closing remark*
 
 ^rem-50-3

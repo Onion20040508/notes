@@ -9,7 +9,7 @@ tags: [differentiable-manifolds, math591]
 
 *Stage: symmetry — Groups that are manifolds, and the vector fields that respect the group: the start of Lie theory.*
 
-*Lecture 16. References: Lee Ch. 7 and Ch. 8. Lie algebras and Lie groups are related, and in one direction the relationship is very nice: every Lie group has a Lie algebra associated to it.*
+*Lecture 16. References: Lee Ch. 7 and Ch. 8. Lie algebras and Lie groups are related: every Lie group has a Lie algebra associated to it.*
 
 > [!definition] Definition §60.1: Lie Group
 > A **Lie group** is a [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|topological group]] $G$ ([[§11 Topological Groups and Classical Matrix Groups#^def-11-1|Definition §11.1]]) together with a [[§17 Differentiable Structures#^def-17-11|smooth structure]], such that multiplication $G \times G \to G$, $(g, h) \mapsto gh$, and inversion $G \to G$, $g \mapsto g^{-1}$, are [[§19 Smooth Functions and Smooth Maps#^def-19-3|smooth maps]].
@@ -33,7 +33,7 @@ For a topological group the two maps had to be continuous; now they are required
 > [!proof]+ Proof
 > *(Stated in Lecture 16 for all the matrix groups seen so far; filled in.)* By Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]], for each group $G$ of the list it has to be shown that multiplication $G \times G \to G$ and inversion $G \to G$ are smooth; they are then continuous, so $G$ is also a topological group (Definition [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|§11.1]]).
 >
-> *The setting.* Each group $G$ is an open subset or a submanifold of a space of matrices $\operatorname{Mat}$, which is $\operatorname{Mat}(n,\mathbb{R}) = \mathbb{R}^{n^2}$ or $\operatorname{Mat}(n,\mathbb{C}) \cong \mathbb{R}^{2n^2}$ (real and imaginary parts of the entries) (Theorem [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]]; for $\mathrm{SU}(2)$, Proposition [[§43 The Unit Quaternions and SU(2)#^prop-43-5|§43.5]]). The inclusion $\iota : G \hookrightarrow \operatorname{Mat}$ is smooth (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]]). And a smooth map into $\operatorname{Mat}$ that lands in $G$ is smooth into $G$: by Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](2) for a submanifold; for an open subset because its chart is the restriction of the linear chart of $\operatorname{Mat}$ (proof of Theorem [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]]), so the map has the same coordinate representations as a map into $G$ and as a map into $\operatorname{Mat}$.
+> *The setting.* Each group $G$ is an open subset or a submanifold of a space of matrices $\operatorname{Mat}$, which is $\operatorname{Mat}(n,\mathbb{R}) = \mathbb{R}^{n^2}$ or $\operatorname{Mat}(n,\mathbb{C}) \cong \mathbb{R}^{2n^2}$ (real and imaginary parts of the entries) (Theorem [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]]; for $\mathrm{SU}(2)$, Proposition [[§43 The Unit Quaternions and SU(2)#^prop-43-5|§43.5]]). $\mathrm{SO}(n)$, which the theorem presents as open in $\mathrm{O}(n)$, is a regular submanifold of $\operatorname{Mat}(n,\mathbb{R})$ as well: it is a regular submanifold of $\mathrm{O}(n)$ of codimension $0$ with the same smooth structure (Proposition [[§37 Regular Submanifolds#^prop-37-4|§37.4]](1)), hence a regular submanifold of $\operatorname{Mat}(n,\mathbb{R})$ with the same induced structure (Corollary [[§41 Embeddings#^cor-41-8|§41.8]]). The inclusion $\iota : G \hookrightarrow \operatorname{Mat}$ is smooth (Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]]). And a smooth map into $\operatorname{Mat}$ that lands in $G$ is smooth into $G$: by Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](2) for a submanifold; for an open subset because its chart is the restriction of the linear chart of $\operatorname{Mat}$ (proof of Theorem [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]]), so the map has the same coordinate representations as a map into $G$ and as a map into $\operatorname{Mat}$.
 >
 > *Multiplication* is the composite of $\iota \times \iota : G \times G \to \operatorname{Mat} \times \operatorname{Mat}$, $(g, h) \mapsto (g, h)$, with matrix multiplication $\operatorname{Mat} \times \operatorname{Mat} \to \operatorname{Mat}$.
 > - $\iota \times \iota$ is smooth since its components are: they are $\iota \circ \pi_1$ and $\iota \circ \pi_2$, smooth by Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]] and Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], and a map into the Euclidean space $\operatorname{Mat} \times \operatorname{Mat}$ is smooth when its components are.
@@ -45,7 +45,7 @@ For a topological group the two maps had to be continuous; now they are required
 
 ^pf-60-1
 
-*Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Def. §60.1]], [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]], [[§43 The Unit Quaternions and SU(2)#^prop-43-5|§43.5]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§19 Smooth Functions and Smooth Maps#^prop-19-11|§19.11]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§27 Cramer’s Rule, Volume, and Linear Transformations#^thm-27-2|235 Thm. §27.2]], [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|Def. §11.1]], [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]]
+*Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Def. §60.1]], [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]], [[§43 The Unit Quaternions and SU(2)#^prop-43-5|§43.5]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§19 Smooth Functions and Smooth Maps#^prop-19-11|§19.11]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§27 Cramer’s Rule, Volume, and Linear Transformations#^thm-27-2|235 Thm. §27.2]], [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|Def. §11.1]], [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], [[§37 Regular Submanifolds#^prop-37-4|§37.4]], [[§41 Embeddings#^cor-41-8|§41.8]]
 
 The classical groups through the course: defined in [[§11 Topological Groups and Classical Matrix Groups|Topological Groups and Classical Matrix Groups]], with the examples of [[§16 The Classical Groups|The Classical Groups]]; topological manifolds as level sets in [[§12 The Classical Groups Are Topological Manifolds#^thm-12-6|Classical Groups Are Manifolds]]; $\mathrm{SO}(2)$ and $\mathrm{SO}(3)$ acting on $\mathbb{R}^2$ and $\mathbb{R}^3$ in [[§13 Group Actions and Orbit Spaces#^ex-13-6|the rotations of the plane]] and [[§13 Group Actions and Orbit Spaces#^ex-13-7|the rotations of space]], and $\mathrm{SO}(3)$ on $S^2$ in [[§14 Homogeneous Spaces#^ex-14-2|the isotropy of the north pole]] and [[§14 Homogeneous Spaces#^ex-14-5|the sphere as a homogeneous space]]; $\mathrm{O}(n)$ acting on the Grassmannians in [[§15 The Topology of G∕H and Real Grassmannians#^cor-15-8|Grassmannians as Homogeneous Spaces]]; smooth manifolds in [[§23 The Orthogonal and Unitary Groups as Smooth Manifolds#^ex-23-1|the orthogonal group]] and [[§23 The Orthogonal and Unitary Groups as Smooth Manifolds#^ex-23-3|the unitary group]]; their tangent spaces at the identity in [[§25 The Geometric Tangent Space#^thm-25-5|The Classical Groups]], with [[§25 The Geometric Tangent Space#^ex-25-4|the infinitesimal rotations]]; the double cover $\mathrm{SU}(2) \to \mathrm{SO}(3)$ in [[§44 SU(2) → SO(3)꞉ The Double Cover#^thm-44-5|The Double Cover]]; the Lie algebra $\mathfrak{so}(3)$ and the cross product in [[§58 Lie Bracket and Lie Algebra#^ex-58-3|Ex. §58.3]]; Lie groups in [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]]; and $\mathrm{SL}(2, \mathbb{R})$ factored as $\mathrm{SO}(2) \cdot A \cdot N$, hence diffeomorphic to $S^1 \times \mathbb{R}^2$, in [[§71 The Exponential Map#^prop-71-15|§71.15]].
 
@@ -184,7 +184,7 @@ For a matrix group both are first-order expansions: $(I + tA)(I + tB) = I + t(A 
 > [!proof]+ Proof
 > *(Filled in, as for topological groups in Lemma [[§13 Group Actions and Orbit Spaces#^lem-13-2|§13.2]].)* By Definition [[§19 Smooth Functions and Smooth Maps#^def-19-4|§19.4]], it has to be shown that $L_g$ is a smooth bijection with smooth inverse, and that the inverse is $L_{g^{-1}}$.
 >
-> *Smooth.* $L_g$ is smooth as the composite of $h \mapsto (g, h)$ with multiplication: $L_g(h) = gh = \mu\big(\iota^{g}(h)\big)$, where $\iota^{g} : G \to G \times G$, $h \mapsto (g, h)$, is the slice inclusion of Definition [[§19 Smooth Functions and Smooth Maps#^def-19-9|§19.9]] (with $M_1 = M_2 = G$ and $p_1 = g$), smooth by Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], and $\mu : G \times G \to G$ is multiplication, smooth by Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]]. So $L_g = \mu \circ \iota^{g}$ is smooth (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]). The same holds for every element of $G$, in particular for $g^{-1}$: $L_{g^{-1}}$ is smooth.
+> *Smooth.* $L_g$ is smooth as the composite of $h \mapsto (g, h)$ with multiplication: $L_g(h) = gh = \mu\big(\iota_2^{g}(h)\big)$, where $\iota_2^{g} : G \to G \times G$, $h \mapsto (g, h)$, is the slice inclusion of Definition [[§19 Smooth Functions and Smooth Maps#^def-19-9|§19.9]] (with $M_1 = M_2 = G$ and $p_1 = g$; the subscript $2$ marks the factor that varies, since with $M_1 = M_2$ the superscript alone does not distinguish it from $k \mapsto (k, g)$), smooth by Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], and $\mu : G \times G \to G$ is multiplication, smooth by Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]]. So $L_g = \mu \circ \iota_2^{g}$ is smooth (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]). The same holds for every element of $G$, in particular for $g^{-1}$: $L_{g^{-1}}$ is smooth.
 >
 > *Inverse.* For $h \in G$, by associativity of the group product,
 >
@@ -205,7 +205,7 @@ For a matrix group both are first-order expansions: $(I + tA)(I + tB) = I + t(A 
 > (L_g)_{\ast h}\, \mathbf{X}_h = \mathbf{X}_{gh} .
 > $$
 >
-> *Lee: Ch. 8, Lie Algebras*
+> *Lee: Ch. 8, The Lie Algebra of a Lie Group*
 
 ^def-60-3
 
@@ -255,15 +255,15 @@ Left invariance in one line: pushing vectors of the field forward by left transl
 Compare [[§25 The Geometric Tangent Space#^thm-25-5|Theorem §25.5]], where $T^{\mathrm{geo}}_g G = g \cdot T^{\mathrm{geo}}_I G$ for the classical groups: a left-invariant field moves the tangent space at the identity around the group by left multiplication. Later in this section, $\mathbf{X}^A$ is the left-invariant extension of $A \in T_IG$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]]): by the differential of $L_g$ computed in the proof above, $(L_g)_{\ast I}(A) = gA = \mathbf{X}^A_g$.
 
 > [!definition] Definition §60.4: The Lie Algebra of a Lie Group
-> The **Lie algebra** of a [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Lie group]] $G$ is
+> The **Lie algebra** of a Lie group $G$ is
 >
 > $$
 > \mathfrak{g} = \{\, \mathbf{X} \in \mathfrak{X}(G) \mid \mathbf{X} \text{ is left-invariant} \,\},
 > $$
 >
-> with the [[§58 Lie Bracket and Lie Algebra#^def-58-1|Lie bracket of vector fields]].
+> with the bracket of vector fields, under which it is a Lie algebra by Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]] below.
 >
-> *Lee: Ch. 8, Lie Algebras*
+> *Lee: Ch. 8, The Lie Algebra of a Lie Group*
 
 ^def-60-4
 
@@ -289,7 +289,7 @@ Compare [[§25 The Geometric Tangent Space#^thm-25-5|Theorem §25.5]], where $T^
 *Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-3|Def. §60.3]], [[§59 Related Vector Fields#^def-59-2|Def. §59.2]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-2|Def. §60.2]]
 
 > [!remark] Remark: Why Left?
-> Lecture 17 abbreviates “left-invariant” to l.i. Nothing is wrong with right: a choice has to be made, and left is the universal choice. Right-invariant fields, $R_g$-related to themselves for $R_g(h) = hg$, give an equivalent theory; the one place the choice shows is the sign of the bracket, at the end of this subsection ([[§60 Lie Groups and Left-Invariant Vector Fields#^rem-60-2|Remark: Left or Right]]). Right-invariant fields are worked out in [[§60 Lie Groups and Left-Invariant Vector Fields#Right-Invariant Vector Fields|§60, Right-Invariant Vector Fields]].
+> Nothing is wrong with right: a choice has to be made, and Lee and these notes use left. Right-invariant fields, $R_g$-related to themselves for $R_g(h) = hg$, give an equivalent theory; the one place the choice shows is the sign of the bracket, at the end of this subsection ([[§60 Lie Groups and Left-Invariant Vector Fields#^rem-60-2|Remark: Left or Right]]). Right-invariant fields are worked out in [[§60 Lie Groups and Left-Invariant Vector Fields#Right-Invariant Vector Fields|§60, Right-Invariant Vector Fields]].
 
 ^rem-60-1
 
@@ -378,9 +378,9 @@ As with vector fields on a vector space (Proposition [[§30 The Differential in 
 ^prop-60-8
 
 > [!proof]+ Proof
-> *(Lecture 18, completing the proof of Lecture 17.)* Lecture 17 stopped here: what was missing is that $\mathbf{X}^v$ is $C^\infty$, an important technical point for which the tools were not yet available. Lecture 18 finished it with the partial derivative construction (Definition [[§31 Tangent Vectors as Velocities of Curves#^def-31-4|§31.4]]). So far $\mathbf{X}^v$ is a left-invariant *rough* field (Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](1) and (2)), a rough section of $TG$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]), not yet known to be smooth; the piece of the construction not yet justified is its smoothness.
+> *(Lecture 18, completing the proof of Lecture 17.)* Lecture 17 left the smoothness of $\mathbf{X}^v$ open; Lecture 18 supplied it with the partial derivative construction (Definition [[§31 Tangent Vectors as Velocities of Curves#^def-31-4|§31.4]]). So far $\mathbf{X}^v$ is a left-invariant *rough* field (Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](1) and (2)), a rough section of $TG$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]), not yet known to be smooth; the piece of the construction not yet justified is its smoothness.
 >
-> *The claim.* It suffices to show that for every $f \in C^\infty(G)$ the function $\mathbf{X}^v f : g \mapsto \mathbf{X}^v_g[f]$ is smooth. This function is well defined whether or not $\mathbf{X}^v$ is smooth, because there is a vector at every point, and it can act on any function. The lecture's proof of the claim: in local coordinates $(x^1, \ldots, x^m)$, $m = \dim G$, there is still a pointwise expansion $\mathbf{X}^v = \sum_j a^j\, \partial/\partial x^j$, and $\mathbf{X}^v$ is smooth exactly when the $a^j$ are (Proposition [[§56 Vector Fields#^prop-56-1|§56.1]]); and $a^j$ is precisely the action of $\mathbf{X}^v$ on the coordinate $x^j$. This is Lemma [[§56 Vector Fields#^lem-56-11|§56.11]], whose proof also handles the point that $x^j$ is defined only on the chart, by extending it with a bump function.
+> *The claim.* It suffices to show that for every $f \in C^\infty(G)$ the function $\mathbf{X}^v f : g \mapsto \mathbf{X}^v_g[f]$ is smooth. This function is well defined whether or not $\mathbf{X}^v$ is smooth, because there is a vector at every point, and it can act on any function. The lecture's proof of the claim: in local coordinates $(x^1, \ldots, x^m)$, $m = \dim G$, there is still a pointwise expansion $\mathbf{X}^v = \sum_j a^j\, \partial/\partial x^j$, and $\mathbf{X}^v$ is smooth exactly when the $a^j$ are (Proposition [[§56 Vector Fields#^prop-56-1|§56.1]]); and $a^j$ is precisely the action of $\mathbf{X}^v$ on the coordinate $x^j$. This is Lemma [[§56 Vector Fields#^lem-56-14|§56.14]], whose proof also handles the point that $x^j$ is defined only on the chart, by extending it with a bump function.
 >
 > *The construction.* Let $f \in C^\infty(G)$ and $g \in G$. By the definition of $\mathbf{X}^v$ and of the pushforward (Definition [[§28 Derivations and the Abstract Tangent Space#^def-28-6|§28.6]]),
 >
@@ -400,11 +400,11 @@ As with vector fields on a vector space (Proposition [[§30 The Differential in 
 > (\mathbf{X}^v f)(g) = v\big[\varphi(g, \cdot)\big] = \partial_v\varphi(g) .
 > $$
 >
-> Here $v$ acts on the second variable, and so the result is smooth: $\partial_v\varphi \in C^\infty(G)$ by Proposition [[§31 Tangent Vectors as Velocities of Curves#^prop-31-10|§31.10]](3). By the claim, $\mathbf{X}^v$ is smooth. It is left-invariant (Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](2)), so $\mathbf{X}^v \in \mathfrak{g}$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-4|§60.4]]), and $\mathbf{X}^v_e = v$ (Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](1)).
+> Here $v$ acts on the second variable, and so the result is smooth: $\partial_v\varphi \in C^\infty(G)$ by Proposition [[§31 Tangent Vectors as Velocities of Curves#^prop-31-10|§31.10]](3) in the second variable (the last sentence of that proposition, with $M = N = G$, $q = e$ and $w = v$). By the claim, $\mathbf{X}^v$ is smooth. It is left-invariant (Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](2)), so $\mathbf{X}^v \in \mathfrak{g}$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-4|§60.4]]), and $\mathbf{X}^v_e = v$ (Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](1)).
 
 ^pf-60-8
 
-*Uses:* [[§31 Tangent Vectors as Velocities of Curves#^def-31-4|Def. §31.4]], [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§56 Vector Fields#^lem-56-11|§56.11]], [[§28 Derivations and the Abstract Tangent Space#^def-28-6|Def. §28.6]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Def. §60.1]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§31 Tangent Vectors as Velocities of Curves#^prop-31-10|§31.10]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-4|Def. §60.4]], [[§45 Fibrations#^def-45-5|Def. §45.5]]
+*Uses:* [[§31 Tangent Vectors as Velocities of Curves#^def-31-4|Def. §31.4]], [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§56 Vector Fields#^lem-56-14|§56.14]], [[§28 Derivations and the Abstract Tangent Space#^def-28-6|Def. §28.6]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Def. §60.1]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§31 Tangent Vectors as Velocities of Curves#^prop-31-10|§31.10]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-4|Def. §60.4]], [[§45 Fibrations#^def-45-5|Def. §45.5]]
 
 > [!theorem] Theorem §60.9: The Lie Algebra Is the Tangent Space at the Identity
 > Let $G$ be a [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Lie group]] with identity $e$. The evaluation map
@@ -438,7 +438,7 @@ As with vector fields on a vector space (Proposition [[§30 The Differential in 
 > \mathbf{X}^v_g = d(L_g)_e(v), \qquad g \in G .
 > $$
 >
-> By Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](1) and (2), which are Lecture 17's steps, $\mathbf{X}^v$ is a rough vector field, a tangent vector at every point, with $\mathbf{X}^v_e = v$ and satisfying the left-invariance identity. *Smooth.* This is where Lecture 17 stopped; Lecture 18 finished it, and by Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]] $\mathbf{X}^v$ is smooth, through $\mathbf{X}^v f = \partial_v\varphi$ for $\varphi(g, x) = f(gx)$. So $\mathbf{X}^v \in \mathfrak{g}$ and $\mathrm{ev}(\mathbf{X}^v) = v$.
+> By Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](1) and (2), which are Lecture 17's steps, $\mathbf{X}^v$ is a rough vector field, a tangent vector at every point, with $\mathbf{X}^v_e = v$ and satisfying the left-invariance identity. *Smooth.* By Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]], $\mathbf{X}^v$ is smooth, through $\mathbf{X}^v f = \partial_v\varphi$ for $\varphi(g, x) = f(gx)$. So $\mathbf{X}^v \in \mathfrak{g}$ and $\mathrm{ev}(\mathbf{X}^v) = v$.
 >
 > Finally, a linear isomorphism preserves dimension, so $\dim \mathfrak{g} = \dim T_eG = \dim G$ (Theorem [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-10|§29.10]]).
 
@@ -491,7 +491,13 @@ As with vector fields on a vector space (Proposition [[§30 The Differential in 
 
 ^def-60-6
 
-By construction $\mathrm{ev}$ is then an isomorphism of [[§58 Lie Bracket and Lie Algebra#^def-58-2|Lie algebras]] (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-4|§58.4]]): $T_eG$ inherits the bracket that makes it one. The question is what this bracket is.
+Then $\mathrm{ev}$ is an isomorphism of [[§58 Lie Bracket and Lie Algebra#^def-58-2|Lie algebras]] (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-4|§58.4]]): $T_eG$ inherits the bracket that makes it one. *(Filled in.)* For $\mathbf{X}, \mathbf{Y} \in \mathfrak{g}$, Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-7|§60.7]](3) gives $\mathbf{X} = \mathbf{X}^{\mathbf{X}_e}$ and $\mathbf{Y} = \mathbf{X}^{\mathbf{Y}_e}$, so by the definition
+
+$$
+\big[\mathrm{ev}(\mathbf{X}), \mathrm{ev}(\mathbf{Y})\big] = [\mathbf{X}_e, \mathbf{Y}_e] = \big[\mathbf{X}^{\mathbf{X}_e}, \mathbf{X}^{\mathbf{Y}_e}\big]_e = [\mathbf{X}, \mathbf{Y}]_e = \mathrm{ev}\big([\mathbf{X}, \mathbf{Y}]\big) :
+$$
+
+$\mathrm{ev}$ preserves brackets. Equivalently, $[v, w] = \mathrm{ev}\big([\mathrm{ev}^{-1}(v), \mathrm{ev}^{-1}(w)]\big)$ for $v, w \in T_eG$: the bracket of $\mathfrak{g}$ carried to $T_eG$ by the linear bijection $\mathrm{ev}$ (Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-9|§60.9]]). The bracket of $\mathfrak{g}$ is bilinear, antisymmetric and satisfies the Jacobi identity (Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]]), and since $\mathrm{ev}$ and $\mathrm{ev}^{-1}$ are linear, each of these identities holds for $[\ ,\ ]$ on $T_eG$ as well; so it is a Lie bracket (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-2|§58.2]]). The question is what this bracket is.
 
 > [!theorem] Theorem §60.10: The Lie Algebra of $\mathrm{GL}(d,\mathbb{R})$
 > Let $G = \mathrm{GL}(d, \mathbb{R})$, the $d \times d$ invertible matrices, an open subset of $\operatorname{Mat}(d, \mathbb{R}) \cong \mathbb{R}^{d^2}$, so that $T_IG = \operatorname{Mat}(d,\mathbb{R})$. The Lie bracket on $T_IG$ ([[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|Definition §60.6]]) is the matrix commutator
@@ -505,7 +511,7 @@ By construction $\mathrm{ev}$ is then an isomorphism of [[§58 Lie Bracket and L
 > [!proof]+ Proof
 > *(Lecture 19: here diagram chasing no longer suffices, and something has to be computed. The lecture's computation, with the index bookkeeping written out. Lecture 19 proved this together with Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]], which reduces every linear group in $\mathrm{GL}(d, \mathbb{R})$ to this case; the linear groups in $\mathrm{GL}(d, \mathbb{C})$ are reduced to it through Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]].)*
 >
-> *Coordinates.* Write $A = (a^i_j)$, with $i$ the row index and $j$ the column index, and call a general group element $X = (x^i_j) \in \mathrm{GL}(d, \mathbb{R})$ rather than $g$, to think of it as a variable. Written out,
+> *Coordinates.* Write $A = (a^i_j)$, with $i$ the row index and $j$ the column index, and call a general group element $X = (x^i_j) \in \mathrm{GL}(d, \mathbb{R})$ rather than $g$, to think of it as a variable ($X$, not bold, is a point of the group, a matrix; the bold $\mathbf{X}^A$ below is a vector field). Written out,
 >
 > $$
 > A = \begin{pmatrix} a^1_1 & \cdots & a^1_d \\ \vdots & \ddots & \vdots \\ a^d_1 & \cdots & a^d_d \end{pmatrix},
@@ -552,7 +558,7 @@ By construction $\mathrm{ev}$ is then an isomorphism of [[§58 Lie Bracket and L
 
 ^pf-60-10
 
-*Uses:* [[§30 The Differential in Coordinates#^cor-30-6|§30.6]], [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|Ex. §60.1]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|Def. §60.6]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]]
+*Uses:* [[§30 The Differential in Coordinates#^cor-30-6|§30.6]], [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|Ex. §60.1]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|Def. §60.6]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]], [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]]
 
 Coordinate-free, the computation says: a field $X \mapsto XC$ on an open subset of $\operatorname{Mat}(d,\mathbb{R})$ is linear in $X$, and the bracket of the linear fields $X \mapsto XA$ and $X \mapsto XB$ is the linear field $X \mapsto X(AB - BA)$.
 
@@ -561,7 +567,7 @@ Coordinate-free, the computation says: a field $X \mapsto XC$ on an open subset 
 > - For matrix Lie groups the physics notes prove the answer: the bracket of left-invariant fields becomes $XY - YX$ ([[§CB.1 Matrix Lie Groups, the Exponential Map and Lie Algebras#^thm-cb-1-16|QFT Theorem §CB.1.16]], part 3), and $\mathfrak g$ is closed under it ([[§CB.1 Matrix Lie Groups, the Exponential Map and Lie Algebras#^thm-cb-1-12|QFT Theorem §CB.1.12]]).
 
 > [!remark] Remark: Left or Right: The Sign of the Bracket
-> The formula $[A, B] = AB - BA$ holds because left-invariant fields are used; with right-invariant fields the bracket would be minus that. Why left, then? Many things would work better if functions were written to the right of their arguments, $(x)f$ instead of $f(x)$: in that notation, composites read in the order the maps are applied. *(Proved in the subsection [[§60 Lie Groups and Left-Invariant Vector Fields#Right-Invariant Vector Fields|Right-Invariant Vector Fields]] below: Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-19|§60.19]], Assignment 6, Problem 2(b).)*
+> The formula $[A, B] = AB - BA$ holds because left-invariant fields are used; with right-invariant fields the bracket would be minus that. The lecture tied the choice to the convention of writing functions to the left of their arguments: written to the right, $(x)f$ instead of $f(x)$, composites read in the order the maps are applied (the remark *Left and Right Actions*, at the end of [[§61 Lie Group Morphisms and Linear Groups|§61]]). *(Proved in the subsection [[§60 Lie Groups and Left-Invariant Vector Fields#Right-Invariant Vector Fields|Right-Invariant Vector Fields]] below: Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-19|§60.19]], Assignment 6, Problem 2(b).)*
 
 ^rem-60-2
 
@@ -590,7 +596,7 @@ Coordinate-free, the computation says: a field $X \mapsto XC$ on an open subset 
 > [!proof]+ Proof
 > *(1)* *(The submitted solution.)* For $k \in G$, $(R_g \circ R_h)(k) = R_g(kh) = khg = R_{hg}(k)$, so $R_g \circ R_h = R_{hg}$. Also $R_e(k) = ke = k$, so $R_e = \mathrm{id}_G$.
 >
-> *(Filled in.)* *(2)* As in Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-4|§60.4]]: $R_g = \mu \circ \iota^{g}$, where $\iota^{g} : G \to G \times G$, $k \mapsto (k, g)$, is the slice inclusion (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-9|§19.9]], with $p_2 = g$), smooth by Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], and $\mu$ is the multiplication, smooth by Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]]; so $R_g$ is smooth (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]), and so is $R_{g^{-1}}$. By (1), $R_g \circ R_{g^{-1}} = R_{g^{-1}g} = R_e = \mathrm{id}_G$ and $R_{g^{-1}} \circ R_g = R_{gg^{-1}} = \mathrm{id}_G$. So $R_g$ is a smooth bijection with smooth inverse $R_{g^{-1}}$, a diffeomorphism (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-4|§19.4]]).
+> *(Filled in.)* *(2)* As in Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-4|§60.4]]: $R_g = \mu \circ \iota_1^{g}$, where $\iota_1^{g} : G \to G \times G$, $k \mapsto (k, g)$, is the slice inclusion (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-9|§19.9]], with $p_2 = g$; the subscript $1$ marks the factor that varies, as $\iota_2^{g}$ in Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-4|§60.4]]), smooth by Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], and $\mu$ is the multiplication, smooth by Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]]; so $R_g$ is smooth (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]), and so is $R_{g^{-1}}$. By (1), $R_g \circ R_{g^{-1}} = R_{g^{-1}g} = R_e = \mathrm{id}_G$ and $R_{g^{-1}} \circ R_g = R_{gg^{-1}} = \mathrm{id}_G$. So $R_g$ is a smooth bijection with smooth inverse $R_{g^{-1}}$, a diffeomorphism (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-4|§19.4]]).
 >
 > *(3)* For $k \in G$, by associativity, $L_g(R_h(k)) = g(kh) = (gk)h = R_h(L_g(k))$.
 
@@ -680,7 +686,7 @@ For a matrix group, where $d(L_g)$ and $d(R_g)$ are multiplication by $g$ on the
 > d(R_g)_h\, \mathbf{Y}_h = \mathbf{Y}_{R_g(h)} = \mathbf{Y}_{hg} .
 > $$
 >
-> The same identity defines a right-invariant *rough* field, a tangent vector at every point not yet known to be smooth (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]]).
+> The same identity defines a right-invariant *rough* field: a rough section of $TG$ (Definition [[§45 Fibrations#^def-45-5|§45.5]]), a tangent vector at every point not yet known to be smooth.
 
 ^def-60-8
 
@@ -808,7 +814,25 @@ So the right-invariant vector fields are exactly the $\mathbf{Y}^A$, $A \in T_eG
 > \mathbf{Y}^{[aA + a'A', B]^R} = \big[a\mathbf{Y}^A + a'\mathbf{Y}^{A'}, \mathbf{Y}^B\big] = a\,\mathbf{Y}^{[A,B]^R} + a'\,\mathbf{Y}^{[A',B]^R} = \mathbf{Y}^{a[A,B]^R + a'[A',B]^R},
 > $$
 >
-> and injectivity gives $[aA + a'A', B]^R = a[A,B]^R + a'[A',B]^R$; antisymmetry and Jacobi are the same three steps.
+> and injectivity gives $[aA + a'A', B]^R = a[A,B]^R + a'[A',B]^R$. *Antisymmetry.* By the antisymmetry of the bracket of vector fields and the linearity of $A \mapsto \mathbf{Y}^A$,
+>
+> $$
+> \mathbf{Y}^{[B,A]^R} = [\mathbf{Y}^B, \mathbf{Y}^A] = -[\mathbf{Y}^A, \mathbf{Y}^B] = -\mathbf{Y}^{[A,B]^R} = \mathbf{Y}^{-[A,B]^R},
+> $$
+>
+> and injectivity gives $[B, A]^R = -[A, B]^R$. Linearity in the second slot follows from that in the first and antisymmetry: $[A, bB + b'B']^R = -[bB + b'B', A]^R = -b[B,A]^R - b'[B',A]^R = b[A,B]^R + b'[A,B']^R$. *Jacobi.* Applying $[\mathbf{Y}^A, \mathbf{Y}^B] = \mathbf{Y}^{[A,B]^R}$ twice, first to $B, C$ and then to $A, [B,C]^R$,
+>
+> $$
+> \mathbf{Y}^{[A,[B,C]^R]^R} = \big[\mathbf{Y}^A, \mathbf{Y}^{[B,C]^R}\big] = \big[\mathbf{Y}^A, [\mathbf{Y}^B, \mathbf{Y}^C]\big],
+> $$
+>
+> and the same with $(A, B, C)$ replaced by $(B, C, A)$ and by $(C, A, B)$. Adding the three, by the linearity of $A \mapsto \mathbf{Y}^A$ and the Jacobi identity for vector fields,
+>
+> $$
+> \mathbf{Y}^{[A,[B,C]^R]^R + [B,[C,A]^R]^R + [C,[A,B]^R]^R} = \big[\mathbf{Y}^A, [\mathbf{Y}^B, \mathbf{Y}^C]\big] + \big[\mathbf{Y}^B, [\mathbf{Y}^C, \mathbf{Y}^A]\big] + \big[\mathbf{Y}^C, [\mathbf{Y}^A, \mathbf{Y}^B]\big] = 0 = \mathbf{Y}^{0},
+> $$
+>
+> and injectivity gives $[A,[B,C]^R]^R + [B,[C,A]^R]^R + [C,[A,B]^R]^R = 0$.
 
 ^pf-60-18
 
@@ -891,10 +915,57 @@ So the right-invariant vector fields are exactly the $\mathbf{Y}^A$, $A \in T_eG
 
 This agrees with Example [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-2|§60.2]], where the bracket of the additive group of a vector space was computed to vanish.
 
+> [!theorem] Lemma §60.21: Products of Lie Groups
+> Let $G_1$ and $G_2$ be Lie groups. The product manifold $G_1 \times G_2$ (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-8|§19.8]]) with the componentwise product $(g_1, g_2)(h_1, h_2) = (g_1h_1, g_2h_2)$ is a Lie group, with identity $(e_1, e_2)$ and inverse $(g_1, g_2)^{-1} = (g_1^{-1}, g_2^{-1})$. If $G_1$ and $G_2$ are abelian, so is $G_1 \times G_2$.
+>
+> *Source: not from lecture · filled in*
+
+^lem-60-21
+
+> [!proof]+ Proof
+> By Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]], it has to be shown that $G_1 \times G_2$ is a group and that its multiplication and inversion are smooth; they are then continuous, so $G_1 \times G_2$ is also a topological group (Definition [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|§11.1]]). Write $\mu_i$ and $j_i$ for the multiplication and the inversion of $G_i$, smooth by Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]], and $\pi_1, \pi_2$ for the projections of $G_1 \times G_2$.
+>
+> *A group.* The group axioms hold in each component, so they hold componentwise:
+>
+> $$
+> \big((g_1, g_2)(h_1, h_2)\big)(k_1, k_2) = \big((g_1h_1)k_1, (g_2h_2)k_2\big) = \big(g_1(h_1k_1), g_2(h_2k_2)\big) = (g_1, g_2)\big((h_1, h_2)(k_1, k_2)\big),
+> $$
+>
+> $(e_1, e_2)(g_1, g_2) = (g_1, g_2) = (g_1, g_2)(e_1, e_2)$, and $(g_1, g_2)(g_1^{-1}, g_2^{-1}) = (e_1, e_2) = (g_1^{-1}, g_2^{-1})(g_1, g_2)$.
+>
+> *Maps into a product.* A map into a product manifold is smooth when its components are, because in a product chart (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-7|§19.7]]) its coordinate representation is the pair of the coordinate representations of its components.
+>
+> *Multiplication.* Let $P_1, P_2 : (G_1 \times G_2) \times (G_1 \times G_2) \to G_1 \times G_2$ be the two projections. Since $\pi_i\big((g_1, g_2)(h_1, h_2)\big) = g_ih_i = \mu_i(g_i, h_i)$, the multiplication $\mu$ of $G_1 \times G_2$ has the components
+>
+> $$
+> \pi_i \circ \mu = \mu_i \circ (\pi_i \circ P_1,\ \pi_i \circ P_2), \qquad i = 1, 2 .
+> $$
+>
+> The maps $\pi_i \circ P_1$ and $\pi_i \circ P_2$ are smooth (Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]), so the map $(\pi_i \circ P_1, \pi_i \circ P_2)$ into $G_i \times G_i$ is smooth by the previous step, and so is its composite with $\mu_i$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]). Both components of $\mu$ are smooth, so $\mu$ is smooth by the previous step.
+>
+> *Inversion.* The inversion $(g_1, g_2) \mapsto (g_1^{-1}, g_2^{-1})$ has the components $j_1 \circ \pi_1$ and $j_2 \circ \pi_2$, smooth by Proposition [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]] and Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]; so it is smooth by the same step.
+>
+> *Abelian.* If $G_1$ and $G_2$ are abelian, then
+>
+> $$
+> (g_1, g_2)(h_1, h_2) = (g_1h_1, g_2h_2) = (h_1g_1, h_2g_2) = (h_1, h_2)(g_1, g_2) .
+> $$
+
+^pf-60-21
+
+*Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Def. §60.1]], [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|Def. §11.1]], [[§19 Smooth Functions and Smooth Maps#^def-19-7|Def. §19.7]], [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]
+
 > [!example] Example §60.3: The Torus
 > Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-20|§60.20]] applies as well to the torus $S^1 \times \cdots \times S^1$, a product of the abelian Lie group $S^1 = \mathrm{U}(1)$: its Lie bracket is identically zero.
 
 ^ex-60-3
+
+> [!proof]+ Proof
+> *(Filled in.)* $S^1 = \mathrm{U}(1)$ (Example [[§11 Topological Groups and Classical Matrix Groups#^ex-11-3|§11.3]]) is a Lie group by Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]] with $n = 1$, and abelian because multiplication of complex numbers is commutative. By Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-21|§60.21]], applied $n - 1$ times to $(S^1 \times \cdots \times S^1) \times S^1$, the torus $T^n = S^1 \times \cdots \times S^1$ ($n$ factors) is an abelian Lie group. By Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-20|§60.20]], its Lie bracket on $T_eT^n$ is identically zero.
+
+^pf-ex-60-3
+
+*Uses:* [[§11 Topological Groups and Classical Matrix Groups#^ex-11-3|Ex. §11.3]], [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]], [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-21|§60.21]], [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-20|§60.20]]
 
 > [!example] Example §60.4: $\mathrm{O}(2)$: Zero Bracket but Not Abelian
 > The converse of Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-20|§60.20]] needs connectedness: $\mathrm{O}(2)$ is not abelian, but its tangent space at $I$ is that of $\mathrm{SO}(2) \cong S^1$, one-dimensional, so its bracket vanishes by antisymmetry.
@@ -918,7 +989,7 @@ This agrees with Example [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-
 
 *Uses:* [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|Def. §60.6]], [[§58 Lie Bracket and Lie Algebra#^cor-58-5|§58.5]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-9|§60.9]]
 
-For connected groups the converse holds, a fact that needs the exponential map (Lee, Ch. 20).
+For connected groups the converse holds; its proof uses the exponential map (Definition [[§71 The Exponential Map#^def-71-1|§71.1]], later) and is not given in these notes (Lee, Problem 20-7).
 
 > [!example] Example §60.5: Right-Invariant Fields on $\mathrm{GL}({n,\mathbb{R}})$
 > On $G = \mathrm{GL}(n,\mathbb{R})$, with $T_gG = \operatorname{Mat}(n,\mathbb{R})$ as in Example [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|§60.1]], the right-invariant extension of $A \in \operatorname{Mat}(n,\mathbb{R}) = T_IG$ is
@@ -927,7 +998,7 @@ For connected groups the converse holds, a fact that needs the exponential map (
 > \mathbf{Y}^A_g = Ag ,
 > $$
 >
-> and the left- and right-invariant extensions are related by the adjoint action (Proposition [[§25 The Geometric Tangent Space#^prop-25-6|§25.6]]): $\mathbf{X}^A_g = gA = (gAg^{-1})\,g = \mathbf{Y}^{gAg^{-1}}_g$. The right bracket is $[A, B]^R = BA - AB$.
+> and the left- and right-invariant extensions are related by conjugation $A \mapsto gAg^{-1}$ (the adjoint action of Proposition [[§25 The Geometric Tangent Space#^prop-25-6|§25.6]] for the classical subgroups; for $\mathrm{GL}(n,\mathbb{R})$ the identity is checked directly in the proof): $\mathbf{X}^A_g = gA = (gAg^{-1})\,g = \mathbf{Y}^{gAg^{-1}}_g$. The right bracket is $[A, B]^R = BA - AB$.
 
 ^ex-60-5
 

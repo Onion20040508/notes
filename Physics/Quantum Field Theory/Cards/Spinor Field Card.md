@@ -218,6 +218,43 @@ Microcausality:
 | spin sum of the line (any velocity) | $\gamma^0\slashed p\gamma^0 = \slashed{\tilde p}$, $\tilde p = (p^0, -\mathbf p)$; $\frac12\sum_{s, s'}\lvert\bar u^{s'}(p')\gamma^0u^s(p)\rvert^2 = \frac12\operatorname{tr}[(\slashed p' + m)(\slashed{\tilde p} + m)] = 4E^2\bigl(1 - \beta^2\sin^2\frac\theta2\bigr)$ | [[§C8a.11 Mott's Formula꞉ the Relativistic Electron in a Coulomb Field#^thm-c8a-11-2\|Theorem §C8a.11.2]], [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-3\|Theorem §C9.4.3]] |
 | Mott | $\frac{d\sigma}{d\Omega} = \frac{Z^2\alpha^2}{4\lvert\mathbf p\rvert^2\beta^2\sin^4(\theta/2)}\bigl(1 - \beta^2\sin^2\frac\theta2\bigr)$, $\beta = \lvert\mathbf p\rvert/E$ | [[§C8a.11 Mott's Formula꞉ the Relativistic Electron in a Coulomb Field#^thm-c8a-11-3\|Theorem §C8a.11.3]] |
 | ★ exact product, $E' = E$ | $\bar u^{s'}(p')\gamma^0u^s(p) = \xi^{s'\dagger}\bigl[(E + m) + \frac{\mathbf p'\cdot\mathbf p + i\boldsymbol\sigma\cdot(\mathbf p'\times\mathbf p)}{E + m}\bigr]\xi^s$; $= 2m\,\delta^{ss'} + O(\mathbf p^2)$ | [[§C8a.11 Mott's Formula꞉ the Relativistic Electron in a Coulomb Field#^thm-c8a-11-4\|★ Theorem §C8a.11.4]] |
+## 9f. Helicity (Lecture 20)
+
+| | formula | home |
+| --- | --- | --- |
+| selection rule, $m = 0$ | the QED vertex joins two lines of the same projection; $e^-e^+$ annihilate only as $e^-_Re^+_L$ ($J_z = +1$ along the beam) or $e^-_Le^+_R$ ($J_z = -1$); the pairs with $J_z = 0$ do not couple | [[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-4\|Theorem §C8b.6.4]], [[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-5\|Theorem §C8b.6.5]] |
+| polarized $e^+e^- \to \mu^+\mu^-$, $m = 0$ | $\frac{d\sigma}{d\Omega}(e^-_Re^+_L \to \mu^-_R\mu^+_L) = \frac{\alpha^2}{4E_{\rm cm}^2}(1 + \cos\theta)^2$, $\frac{d\sigma}{d\Omega}(e^-_Re^+_L \to \mu^-_L\mu^+_R) = \frac{\alpha^2}{4E_{\rm cm}^2}(1 - \cos\theta)^2$; for $e^-_Le^+_R$ the same with all helicities reversed; the other twelve configurations vanish | [[§C8b.7 Polarized Cross Sections for Muon Pair Production#^thm-c8b-7-6\|Theorem §C8b.7.6]] |
+| zeros from $J_z$ | spin flip along the beam is forbidden: $(1 - \cos\theta)^2$ vanishes at $\theta = 0$, $(1 + \cos\theta)^2$ at $\theta = \pi$ | [[§C8b.7 Polarized Cross Sections for Muon Pair Production#^thm-c8b-7-8\|Theorem §C8b.7.8]] |
+
+## 9g. Crossing and electron–muon scattering (Lecture 21)
+
+| | formula | home |
+| --- | --- | --- |
+| crossing substitution | $p \to p_1$, $p' \to -p_1'$, $k \to p_2'$, $k' \to -p_2$ turns $e^-e^+ \to \mu^-\mu^+$ into $e^-\mu^- \to e^-\mu^-$; a crossed fermion turns $\sum u\bar u = \slashed p + m$ into $-\sum v\bar v$: one factor $-1$ in $\frac14\sum\lvert\mathcal M\rvert^2$ per crossed fermion, none for two | [[§C8a.12 Electron–Muon Scattering and the Crossing Substitution#^thm-c8a-12-3\|Theorem §C8a.12.3]], [[§C8a.14 Crossing Symmetry and Mandelstam Variables#^thm-c8a-14-3\|Theorem §C8a.14.3]] |
+| $e^-\mu^- \to e^-\mu^-$, $m_e = 0$ | $\frac14\sum\lvert\mathcal M\rvert^2 = \frac{8e^4}{q^4}\bigl[(p_1\cdot p_2')(p_1'\cdot p_2) + (p_1\cdot p_2)(p_1'\cdot p_2') - m_\mu^2\,p_1\cdot p_1'\bigr]$, $q = p_1 - p_1'$ | [[§C8a.12 Electron–Muon Scattering and the Crossing Substitution#^thm-c8a-12-4\|Theorem §C8a.12.4]] |
+| ultrarelativistic | $\frac{d\sigma}{d\Omega} = \frac{\alpha^2}{2E_{\rm cm}^2}\,\frac{4 + (1 + \cos\theta)^2}{(1 - \cos\theta)^2}$ | [[§C8a.13 The Cross Section for Electron–Muon Scattering#^thm-c8a-13-5\|Theorem §C8a.13.5]] |
+| Mandelstam forms, all masses $0$ | $F(a, b, c) \equiv \frac{2e^4}{a^2}(b^2 + c^2)$: $e^-e^+ \to \mu^-\mu^+$ is $F(s, t, u)$, $e^-\mu^- \to e^-\mu^-$ is $F(t, s, u)$; crossing exchanges $s$ and $t$ | [[§C8a.14 Crossing Symmetry and Mandelstam Variables#^thm-c8a-14-4\|Theorem §C8a.14.4]], [[§C8a.14 Crossing Symmetry and Mandelstam Variables#^thm-c8a-14-6\|Theorem §C8a.14.6]] |
+
+## 9h. Compton scattering and the Ward identity (Lecture 22)
+
+| | formula | home |
+| --- | --- | --- |
+| amplitude, $\gamma(k)e^-(p) \to \gamma(k')e^-(p')$ | $i\mathcal M = -ie^2\,\epsilon^\ast_\mu(k')\,\epsilon_\nu(k)\,\bar u(p')\Gamma^{\mu\nu}u(p)$, $\Gamma^{\mu\nu} = \frac{\gamma^\mu(\slashed p + \slashed k + m)\gamma^\nu}{(p + k)^2 - m^2} + \frac{\gamma^\nu(\slashed p - \slashed k' + m)\gamma^\mu}{(p - k')^2 - m^2}$: two diagrams, same sign | [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-1\|Theorem §C8a.16.1]] |
+| Ward identity; polarization sum | $k_\mu\mathcal M^\mu(k) = 0$; then $\sum_{\rm pol}\epsilon^\ast_\mu(k)\epsilon_\nu(k) \to -g_{\mu\nu}$, one photon at a time (a replacement, not a tensor identity) | [[§C8a.17 The Ward Identity and the Sum over Photon Polarizations#^thm-c8a-17-2\|Theorem §C8a.17.2]], [[§C8a.17 The Ward Identity and the Sum over Photon Polarizations#^thm-c8a-17-3\|Theorem §C8a.17.3]] |
+| spin and polarization average | $\frac14\sum\lvert\mathcal M\rvert^2 = 2e^4\bigl[\frac{p\cdot k'}{p\cdot k} + \frac{p\cdot k}{p\cdot k'} + 2m^2\bigl(\frac{1}{p\cdot k} - \frac{1}{p\cdot k'}\bigr) + m^4\bigl(\frac{1}{p\cdot k} - \frac{1}{p\cdot k'}\bigr)^2\bigr]$ | [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-7\|Theorem §C8a.16.7]] |
+| Klein–Nishina (electron at rest) | $\frac{d\sigma}{d\cos\theta} = \frac{\pi\alpha^2}{m^2}\bigl(\frac{\omega'}{\omega}\bigr)^2\bigl[\frac{\omega'}{\omega} + \frac{\omega}{\omega'} - \sin^2\theta\bigr]$, $\frac{\omega'}{\omega} = \frac{1}{1 + \frac\omega m(1 - \cos\theta)}$ | [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-4\|Theorem §C8a.18.4]] |
+| high energy | $\sigma_{\rm tot} \simeq \frac{2\pi\alpha^2}{s}\log\frac{s}{m^2}$: the electron mass keeps it finite | [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-8\|Theorem §C8a.18.8]] |
+
+## 9i. Problem Sets 11–13
+
+| | formula | home |
+| --- | --- | --- |
+| Yukawa helicity amplitudes (Problem Set 11, Problem 1) | high energy: six of the sixteen may be nonzero; $\mathcal M_{RR;LL} = 2g^2$, $\mathcal M_{LR;LR} = -g^2$; $\overline{\lvert\mathcal M\rvert^2} = 3g^4$ by explicit averaging | [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-1\|Theorem §C8b.11.1]], [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-8\|Theorem §C8b.11.8]], [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-10\|Theorem §C8b.11.10]] |
+| Bhabha, $e^-(p)e^+(k) \to e^-(p')e^+(k')$ (Problem Set 12, Problem 2) | $i\mathcal M = ie^2\bigl[\frac{\bar u(p')\gamma^\mu v(k')\,\bar v(k)\gamma_\mu u(p)}{s} - \frac{\bar u(p')\gamma^\mu u(p)\,\bar v(k)\gamma_\mu v(k')}{t}\bigr]$; $m = 0$: $\frac{d\sigma}{d\Omega} = \frac{\alpha^2}{4s}\bigl(\frac{3 + \cos^2\theta}{1 - \cos\theta}\bigr)^2$ | [[§C8a.19 Bhabha Scattering꞉ the Two Diagrams and Their Relative Sign#^thm-c8a-19-5\|Theorem §C8a.19.5]], [[§C8a.20 Bhabha Scattering꞉ the Spin Average#^thm-c8a-20-7\|Theorem §C8a.20.7]], [[§C8a.21 Bhabha Scattering꞉ the Cross Section#^thm-c8a-21-4\|Corollary §C8a.21.4]] |
+| $e^-(p)\mu^-(k) \to e^-(p')\mu^-(k')$, both masses (Problem Set 13, Problem 2) | $\frac14\sum\lvert\mathcal M\rvert^2 = \frac{8e^4}{q^4}\bigl[(p\cdot k)(p'\cdot k') + (p\cdot k')(p'\cdot k) - m_\mu^2\,p\cdot p' - m_e^2\,k\cdot k' + 2m_e^2m_\mu^2\bigr]$, $q = p - p'$ | [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-2\|Theorem §C8a.24.2]] |
+| Mott as the heavy-muon limit | $m_\mu \to \infty$ at fixed $E$, $\theta$: $\frac{d\sigma}{d\Omega} = \frac{e^4E^2}{64\pi^2\lvert\vec p\rvert^4\sin^4\frac\theta2}\bigl(1 - \beta^2\sin^2\frac\theta2\bigr)$, Mott's formula at $Z = 1$ | [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-8\|Theorem §C8a.24.8]] |
+| $e^-(p)e^+(k) \to \gamma(p')\gamma(k')$ (Problem Set 13, Problem 3) | $i\mathcal M = -ie^2\,\epsilon^\ast_\mu(p')\,\epsilon^\ast_\nu(k')\,\bar v(k)\bigl[\frac{\gamma^\nu(\slashed p - \slashed p' + m)\gamma^\mu}{t - m^2} + \frac{\gamma^\mu(\slashed p - \slashed k' + m)\gamma^\nu}{u - m^2}\bigr]u(p)$, relative sign $+$; $m = 0$: $\frac14\sum\lvert\mathcal M\rvert^2 = 2e^4\bigl(\frac ut + \frac tu\bigr)$, $\frac{d\sigma}{d\Omega} = \frac{\alpha^2}{s}\,\frac{1 + \cos^2\theta}{\sin^2\theta}$, total over half the solid angle | [[§C8a.25 Pair Annihilation into Two Photons꞉ the Amplitude#^thm-c8a-25-6\|Theorem §C8a.25.6]], [[§C8a.26 Pair Annihilation into Two Photons꞉ Crossing from Compton Scattering and the Cross Section#^thm-c8a-26-5\|Theorem §C8a.26.5]], [[§C8a.26 Pair Annihilation into Two Photons꞉ Crossing from Compton Scattering and the Cross Section#^thm-c8a-26-9\|Theorem §C8a.26.9]], [[§C8a.26 Pair Annihilation into Two Photons꞉ Crossing from Compton Scattering and the Cross Section#^thm-c8a-26-10\|Theorem §C8a.26.10]] |
+| crossing with a photon | Compton scattering to $e^+e^- \to \gamma\gamma$: one crossed fermion, one factor $-1$; a crossed photon, none | [[§C8a.26 Pair Annihilation into Two Photons꞉ Crossing from Compton Scattering and the Cross Section#^thm-c8a-26-4\|Theorem §C8a.26.4]] |
 
 ## 10. Parity
 
@@ -273,6 +310,8 @@ Microcausality:
 **[[P3 Noether's Procedure]]**: U(1) current — [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-3|Theorem §C5a.9.3]]; chiral rotation $e^{i\alpha\gamma^5}$ fails the test at step 3 for $m \ne 0$ (Problem Set 6, Problem 5) — [[P3 Noether's Procedure#^p3-3|P3, step 3]], [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^ex-c5a-9-1|Example §C5a.9.1]]
 
 **[[P8 Unpolarized Cross Section from Diagrams]]**: diagrams → $i\mathcal M$ → square, spin average and traces → frame → cross section; first instance $e^+e^- \to \mu^+\mu^-$ — [[§C8a.6 Electron–Positron Annihilation꞉ the Amplitude and the Virtual Photon#^thm-c8a-6-2|Theorem §C8a.6.2]], [[§C8a.7 The Spin-Averaged Squared Amplitude#^thm-c8a-7-6|Theorem §C8a.7.6]], [[§C8a.8 The Unpolarized Cross Section for Muon Pair Production#^thm-c8a-8-4|Theorem §C8a.8.4]]
+
+**[[P9 Helicity Amplitudes]]**: project each spinor ($P_R$, $P_L$) or insert explicit helicity spinors → square with traces containing $\gamma^5$ → frame → polarized cross sections → check against the unpolarized average; first instance $e^+e^- \to \mu^+\mu^-$ — [[§C8b.7 Polarized Cross Sections for Muon Pair Production#^thm-c8b-7-6|Theorem §C8b.7.6]], [[§C8b.7 Polarized Cross Sections for Muon Pair Production#^thm-c8b-7-7|Theorem §C8b.7.7]]
 
 ## 13. Pitfalls
 

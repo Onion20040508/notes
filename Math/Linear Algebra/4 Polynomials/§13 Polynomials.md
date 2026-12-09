@@ -278,6 +278,6 @@ tags: [linear-algebra]
 
 > [!remark]- Connections
 > - Used in [[§15 The Minimal Polynomial#^ladr-5-34|Operators on odd-dimensional vector spaces have eigenvalues]] to find an irreducible quadratic factor of a real minimal polynomial.
-> - Integer analogue: [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|493 Thm. §9.2]] (unique prime factorization), with linear factors and irreducible quadratics in the role of primes.
+> - Integer analogue: [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|493 Thm. §9.1]] (unique prime factorization), with linear factors and irreducible quadratics in the role of primes.
 > - Computational version: [[§54 Integration of Rational Functions by Partial Fractions#^thm-54-2|Calc Thm. §54.2]], the factorization used for partial fractions (with worked examples).
 > - Worked example: [[§11 Examples (Roots of Complex Numbers)#^ex-11-5|342 Ex. §11.5]] (z⁴ + 4 factored into two real quadratics by pairing conjugate zeros).

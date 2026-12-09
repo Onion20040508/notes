@@ -17,7 +17,7 @@ tags: [functional-analysis, hub]
 - [[§42 Uniform Boundedness and Approximation#^thm-42-7|Theorem §42.7: Banach–Steinhaus]]
 - [[§42 Uniform Boundedness and Approximation#^thm-42-9|Theorem §42.9: Lax Equivalence Theorem]]
 - [[§43 Weak and Weak-Star Convergence#^thm-43-13|Theorem §43.13: The Norm of a Weak-ast Limit]]
-- [[§45 Convergence of Operators#^thm-45-2|Theorem §45.2: Weakly Convergent Sequences of Operators are Bounded]]
+- [[§45 Convergence of Operators#^thm-45-3|Theorem §45.3: Weakly Convergent Sequences of Operators are Bounded]]
 - [[§47 Weak and Strong Analyticity#^thm-47-3|Theorem §47.3: Dunford's Theorem]]
 
 ## Connections

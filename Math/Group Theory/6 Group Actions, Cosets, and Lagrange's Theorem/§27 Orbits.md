@@ -27,14 +27,20 @@ tags: [group-theory, math493]
 > - With topologies: orbits as in [[§13 Group Actions and Orbit Spaces#^def-13-3|591 Def. §13.3]].
 
 > [!definition] Definition §27.2: Orbit Space
-> The set of all [[§27 Orbits#^def-27-1|orbits]] is written $G \backslash X$ (for a right action, $X/G$).
+> For a left action of $G$ on $X$, the set of all [[§27 Orbits#^def-27-1|orbits]], the **orbit space**, is written
 >
-> *Source: WS 4*
+> $$
+> G \backslash X := \{ Gx : x \in X \};
+> $$
+>
+> for a right action, whose orbits are the sets $xG := \{ x \star g : g \in G \}$, it is written $X / G := \{ xG : x \in X \}$, like a quotient. The group is written on the side from which it acts. Example: the orbits of $O_3(\mathbb{R})$ on $\mathbb{R}^3$ are the spheres about the origin, including $\{0\}$ (WS 4.8, Proposition [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-2|§32.2]] below), so $O_3 \backslash \mathbb{R}^3 \leftrightarrow \mathbb{R}_{\geq 0}$ via the radius.
+>
+> *Source: WS 4; lecture*
 
 ^def-27-2
 
 > [!remark]- Connections
-> - The orbit-space notation is restated from lecture in [[§27 Orbits#^def-27-4|Orbit Space Notation, Def. §27.4]].
+> - The orbit-space notation is restated from lecture in [[§27 Orbits#^def-27-2|Orbit Space Notation, Def. §27.2]].
 > - With topologies: the orbit space X/G with the quotient topology, [[§13 Group Actions and Orbit Spaces#^def-13-5|591 Def. §13.5]] (e.g. complex projective space as an orbit space, [[§13 Group Actions and Orbit Spaces#^ex-13-5|591 Ex. §13.5]]).
 
 > [!definition] Definition §27.3: Transitive Action
@@ -72,6 +78,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Proposition §27.2: The Orbit Relation
 > The relation “$x \sim y$ iff $y = g \star x$ for some $g \in G$” is an [[§24 Equivalence Relations and Partitions#^def-24-1|equivalence relation]] on $X$, and its equivalence classes are the orbits.
+>
+> *Source: PS 3.3*
 
 ^prop-27-2
 
@@ -86,24 +94,4 @@ tags: [group-theory, math493]
 > - The orbit space is the [[§22 Partitions and Equivalence Relations#^def-22-6|quotient set]] (250 Def. §22.6) of this relation; with a topology it is a quotient space in MATH 590: [[§13 Quotient Topology#^def-13-3|Quotient Space]] (590 Def. §13.3).
 > - Same relation in 591, [[§13 Group Actions and Orbit Spaces#^def-13-4|591 Def. §13.4]] and [[§13 Group Actions and Orbit Spaces#^prop-13-1|591 Prop. §13.1]]; for a continuous action it is an open equivalence relation, [[§13 Group Actions and Orbit Spaces#^lem-13-3|591 Lemma §13.3]].
 
-The left cosets of $H \leq G$ are the special case of $H$ acting on $G$ by right multiplication, discussed [[§28 Left and Right Cosets#^prop-28-2|below]].
-
-> [!definition] Definition §27.4: Orbit Space Notation
-> For a left action of $G$ on $X$, the set of orbits is written
->
-> $$
-> G \backslash X := \{ Gx : x \in X \};
-> $$
->
-> for a right action, $X / G := \{ xG : x \in X \}$, written like a quotient. The group is written on the side from which it acts. Example: the orbits of $O_3(\mathbb{R})$ on $\mathbb{R}^3$ are the spheres about the origin ([[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-2|WS 4.8]] below), so $O_3 \backslash \mathbb{R}^3 \leftrightarrow \mathbb{R}_{\geq 0}$ via the radius.
->
-> *Source: lecture*
-
-^def-27-4
-
-![[m493-25-2.svg]]
-*The orbits of $O_3(\mathbb{R})$ on $\mathbb{R}^3$ are the spheres about the origin, the origin itself being a one-point orbit; the orbit of $x$ (red) is the sphere of radius $|x|$. The ray $\mathbb{R}_{\geq 0}$ (blue) meets each orbit exactly once, which is the bijection $O_3 \backslash \mathbb{R}^3 \leftrightarrow \mathbb{R}_{\geq 0}$.*
-
-> [!remark]- Connections
-> - Same notion as the orbit space of [[§27 Orbits#^def-27-2|Def. §27.2]] (worksheet form).
-> - “Like a quotient”: the quotient-set notation $X/{\sim}$ of MATH 590, [[§13 Quotient Topology#^def-13-3|Quotient Space]] (590 Def. §13.3); the coset spaces $G/H$ of [[§28 Left and Right Cosets#^def-28-2|Def. §28.2]] and quotient groups [[§40 Quotient Groups#^def-40-1|Def. §40.1]].
+The left cosets of $H \leq G$ are the special case of $H$ acting on $G$ by right multiplication, discussed below.

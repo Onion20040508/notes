@@ -153,4 +153,4 @@ Concretely, $a\,\partial/\partial r|_c$ is the derivation $h \mapsto a\,h'(c)$: 
 
 ^pf-32-3
 
-*Uses:* [[§32 The Cotangent Space#^prop-32-2|§32.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-1|Def. §28.1]], [[§27 Germs#^prop-27-2|§27.2]], [[§21 Linear Algebra Toolkit#^def-21-1|Def. §21.1]], [[§28 Derivations and the Abstract Tangent Space#^def-28-6|Def. §28.6]], [[§32 The Cotangent Space#^def-32-4|Def. §32.4]], [[§32 The Cotangent Space#^def-32-5|Def. §32.5]], [[§32 The Cotangent Space#^def-32-2|Def. §32.2]]
+*Uses:* [[§32 The Cotangent Space#^prop-32-2|§32.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-1|Def. §28.1]], [[§27 Germs#^prop-27-2|§27.2]], [[§21 Linear Algebra Toolkit#^def-21-1|Def. §21.1]], [[§28 Derivations and the Abstract Tangent Space#^def-28-6|Def. §28.6]], [[§32 The Cotangent Space#^def-32-4|Def. §32.4]], [[§32 The Cotangent Space#^def-32-5|Def. §32.5]], [[§32 The Cotangent Space#^def-32-2|Def. §32.2]], [[§27 Germs#^def-27-2|Def. §27.2]]

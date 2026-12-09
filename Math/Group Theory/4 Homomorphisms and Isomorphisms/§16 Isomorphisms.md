@@ -11,6 +11,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §16.1: Isomorphism; Isomorphic Groups
 > A bijective group homomorphism is called an **isomorphism**, and two groups are called **isomorphic** if there is an isomorphism between them. We write $G \cong H$ if $G$ and $H$ are isomorphic.
+>
+> *Source: WS 2; lecture 9/2*
 
 ^def-16-1
 
@@ -21,6 +23,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Proposition §16.1: The Inverse of an Isomorphism Is an Isomorphism
 > Let $\varphi: G \to H$ be a bijective group homomorphism. Then the inverse map $\varphi^{-1}: H \to G$ is also a group homomorphism (hence an isomorphism). Consequently the definition of isomorphism need not require anything of $\varphi^{-1}$.
+>
+> *Source: lecture 9/2*
 
 ^prop-16-1
 
@@ -33,6 +37,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Contrast with Topology
 > This is a genuinely algebraic phenomenon. “Preserves the operation” is an *equation* between elements, and a bijection transports equations in both directions. Continuity is not an equation, and a continuous bijection need not have a continuous inverse (Example [[§16 Isomorphisms#^ex-16-1|§16.1]]). That is why a homeomorphism must be *defined* as a continuous bijection with continuous inverse, whereas a group isomorphism is simply a bijective homomorphism.
+>
+> *Source: lecture 9/2; attribution uncertain*
 
 ^rem-16-1
 
@@ -55,6 +61,8 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §16.2: Composition; $\cong$ Is an Equivalence Relation
 > 1. If $\varphi: G \to H$ and $\psi: H \to K$ are homomorphisms, then $\psi \circ \varphi: G \to K$ is a homomorphism. If both are isomorphisms, so is $\psi \circ \varphi$.
 > 2. Isomorphism of groups is an [[§24 Equivalence Relations and Partitions#^def-24-1|equivalence relation]]: $G \cong G$; $G \cong H$ implies $H \cong G$; and $G \cong H$, $H \cong K$ imply $G \cong K$.
+>
+> *Source: WS 2; attribution uncertain*
 
 ^prop-16-2
 
@@ -67,11 +75,15 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: What Isomorphic Means
 > An isomorphism $\varphi: G \to H$ is a relabeling of the elements of $G$ by elements of $H$ under which the multiplication table of $G$ becomes the multiplication table of $H$: if $g_1 g_2 = g_3$ in $G$, then $\varphi(g_1)\varphi(g_2) = \varphi(g_3)$ in $H$. Isomorphic groups are the same group with different names for the elements; any property expressible purely in terms of the group operation (being abelian, the number of elements $x$ with $x^2 = e$, the existence of an element of a given order, …) is shared by isomorphic groups. Such properties are therefore the tools for *proving* two groups are *not* isomorphic.
+>
+> *Source: WS 2; attribution uncertain*
 
 ^rem-16-2
 
 > [!definition] Definition §16.2: Commuting Elements
-> For $g_1, g_2 \in G$, we say $g_1$ and $g_2$ **commute** if $g_1 g_2 = g_2 g_1$. A group is **commutative** (abelian) if all pairs of its elements commute. E.g. $\mathbb{Z}/6\mathbb{Z}$ is commutative; $S_3$ is not, since $(1\,2)(2\,3) = (1\,2\,3) \neq (1\,3\,2) = (2\,3)(1\,2)$.
+> For $g_1, g_2 \in G$, we say $g_1$ and $g_2$ **commute** if $g_1 g_2 = g_2 g_1$. Thus a group is abelian (Definition [[§1 The Definition of a Group#^def-1-2|§1.2]]), also called commutative, iff all pairs of its elements commute. E.g. $\mathbb{Z}/6\mathbb{Z}$ is commutative; $S_3$ is not, since $(1\,2)(2\,3) = (1\,2\,3) \neq (1\,3\,2) = (2\,3)(1\,2)$.
+>
+> *Source: WS 2.6; WS 3*
 
 ^def-16-2
 
@@ -115,6 +127,8 @@ tags: [group-theory, math493]
 > 1. $\varphi(g^k) = \varphi(g)^k$ for all $k \in \mathbb{Z}$.
 > 2. If $g$ has finite order $n$, then $\varphi(g)^n = e_H$; hence $\varphi(g)$ has finite order, and its order divides $n$.
 > 3. If $\varphi$ is injective (in particular, an isomorphism), then $\varphi(g)$ has the same order as $g$ (finite or infinite).
+>
+> *Source: lecture 9/4; attribution uncertain*
 
 ^prop-16-4
 
@@ -138,6 +152,8 @@ tags: [group-theory, math493]
 > 3. for each $n \geq 1$, $\varphi$ restricts to a bijection $\{g \in G : g^n = e_G\} \to \{h \in H : h^n = e_H\}$; in particular these sets have the same size;
 > 4. for each $n$, $G$ and $H$ have the same number of elements of order $n$;
 > 5. $G$ is cyclic iff $H$ is cyclic; more precisely, for $g \in G$, $G = \langle g \rangle$ iff $H = \langle \varphi(g) \rangle$.
+>
+> *Source: lecture 9/4; attribution uncertain*
 
 ^prop-16-5
 
@@ -155,12 +171,14 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Using Invariants
 > To prove $G \not\cong H$, exhibit one of these quantities on which they differ. [[§16 Isomorphisms#^prop-16-3|WS 2.6]] used (2) and (3) with $n = 2$; [[§16 Isomorphisms#^prop-16-8|WS 2.7(1)]] used (3) with $n = 2$, or equivalently (5). Any property expressible purely in terms of the group operation is preserved in this way, by the same mechanism: transport the property through $\varphi$ or $\varphi^{-1}$ using the homomorphism identity. Conversely, matching invariants never *prove* isomorphism; for that one must construct the map, as in [[§16 Isomorphisms#^prop-16-7|WS 2.5]], [[§16 Isomorphisms#^prop-16-8|2.7(2)]], [[§16 Isomorphisms#^prop-16-10|2.8]].
+>
+> *Source: WS 2.5; WS 2.6*
 
 ^rem-16-3
 
 > [!theorem] Proposition §16.6: Further Isomorphism Invariants
 > Let $\varphi: G \to H$ be an isomorphism.
-> 1. If $z$ is central in $G$, then $\varphi(z)$ is central in $H$; consequently $\varphi(Z(G)) = Z(H)$ and $|Z(G)| = |Z(H)|$.
+> 1. If $z$ is central in $G$ (i.e. $zg = gz$ for all $g \in G$; the central elements form the center $Z(G)$, Definition [[§33 Conjugacy Classes#^def-33-5|§33.5]]), then $\varphi(z)$ is central in $H$; consequently $\varphi(Z(G)) = Z(H)$ and $|Z(G)| = |Z(H)|$.
 > 2. If $G$ has a subgroup $G'$ with $G' \neq \{e_G\}$ and $G' \neq G$, then $H$ has a subgroup $H'$ with $H' \neq \{e_H\}$ and $H' \neq H$. More generally $G' \mapsto \varphi(G')$ is a bijection between the subgroups of $G$ and the subgroups of $H$, preserving inclusions and orders.
 >
 > *Source: PS 2.2*
@@ -178,11 +196,12 @@ tags: [group-theory, math493]
 >
 > using the homomorphism property twice and centrality of $z$. So $\varphi(z) \in Z(H)$, i.e. $\varphi(Z(G)) \subseteq Z(H)$; applying the same to $\varphi^{-1}$ (an isomorphism, [[§16 Isomorphisms#^prop-16-1|§16.1]]) gives $\varphi^{-1}(Z(H)) \subseteq Z(G)$, whence equality.
 >
-> **(2)** Put $H' = \varphi(G')$, a subgroup of $H$ by [[§15 Homomorphisms#^prop-15-4|Images and Preimages of Subgroups]] (§15.4). If $g' \in G'$ with $g' \neq e_G$, then $\varphi(g') \neq \varphi(e_G) = e_H$ by injectivity, so $H' \neq \{e_H\}$. If $g \in G \setminus G'$, then $\varphi(g) \notin H'$: otherwise $\varphi(g) = \varphi(g')$ for some $g' \in G'$, and injectivity would give $g = g' \in G'$. So $H' \neq H$. The general statement follows from part (3) of [[§15 Homomorphisms#^prop-15-4|Images and Preimages of Subgroups]] (§15.4) applied to $\varphi$ and $\varphi^{-1}$; orders are preserved since $\varphi$ is a bijection, and inclusions since $\varphi$ is a map of sets.
+> **(2)** Put $H' = \varphi(G')$, a subgroup of $H$ by [[§15 Homomorphisms#^prop-15-4|Images and Preimages of Subgroups]] (§15.4). If $g' \in G'$ with $g' \neq e_G$, then $\varphi(g') \neq \varphi(e_G) = e_H$ by injectivity, so $H' \neq \{e_H\}$. If $g \in G \setminus G'$, then $\varphi(g) \notin H'$: otherwise $\varphi(g) = \varphi(g')$ for some $g' \in G'$, and injectivity would give $g = g' \in G'$. So $H' \neq H$. The general statement follows from part (3) of [[§15 Homomorphisms#^prop-15-4|Images and Preimages of Subgroups]] (§15.4) applied to $\varphi$ and $\varphi^{-1}$; orders are preserved since $\varphi$ is a bijection, and inclusions in both directions since $\varphi$ is a bijection ($G_1 \subseteq G_2 \iff \varphi(G_1) \subseteq \varphi(G_2)$).
 
 ^pf-16-6
 
 *Uses:* [[§16 Isomorphisms#^prop-16-1|§16.1]], [[§15 Homomorphisms#^prop-15-4|§15.4]]
+
 Both parts of the proposition give non-isomorphism tests.
 
 > [!example] Example §16.2: $\mathbb{Z}/6\mathbb{Z} \not\cong S_3$ via Centers
@@ -197,6 +216,8 @@ Both parts of the proposition give non-isomorphism tests.
 > $$
 >
 > the first pair settling both $(1\,2)$ and $(2\,3)$. As $6 \neq 1$, this re-proves $\mathbb{Z}/6\mathbb{Z} \not\cong S_3$ without invoking commutativity directly.
+>
+> *Source: PS 2.2(1); WS 2.6(1)*
 
 ^ex-16-2
 
@@ -208,10 +229,12 @@ Both parts of the proposition give non-isomorphism tests.
 > 3. $\mathbb{Z}/5\mathbb{Z}$, of prime order, has none ([[§29 The Index and Lagrange's Theorem|§29]]). Directly: if $H \leq \mathbb{Z}/5\mathbb{Z}$ contains $[a] \neq [0]$, then $\gcd(a, 5) = 1$, so by the Invertibility Criterion there is $x \in \{1, \ldots, 4\}$ with $ax \equiv 1 \pmod 5$; then $[1] = [a] + \cdots + [a]$ ($x$ terms) lies in $H$, hence so does every $[m] = [1] + \cdots + [1]$, and $H = \mathbb{Z}/5\mathbb{Z}$.
 >
 > So $\mathbb{Z}/5\mathbb{Z}$ is isomorphic to neither $\mathbb{Z}/4\mathbb{Z}$ nor $U_8$ (which here also follows from $|\mathbb{Z}/5\mathbb{Z}| = 5 \neq 4$).
+>
+> *Source: PS 2.2(2); attribution uncertain*
 
 ^ex-16-3
 
-*Uses:* [[§35 The Center#^def-35-1|Def. §35.1]], [[§35 The Center#^def-35-2|Def. §35.2]], [[§16 Isomorphisms#^prop-16-1|§16.1]], [[§15 Homomorphisms#^prop-15-1|§15.1]], [[§15 Homomorphisms#^prop-15-4|§15.4]]
+*Uses:* [[§33 Conjugacy Classes#^def-33-4|Def. §33.4]], [[§33 Conjugacy Classes#^def-33-5|Def. §33.5]], [[§16 Isomorphisms#^prop-16-1|§16.1]], [[§15 Homomorphisms#^prop-15-1|§15.1]], [[§15 Homomorphisms#^prop-15-4|§15.4]]
 
 > [!theorem] Proposition §16.7: $\mathbb{Z}/4\mathbb{Z} \cong U_5$
 > The map $\varphi: \mathbb{Z}/4\mathbb{Z} \to (\mathbb{Z}/5\mathbb{Z})^\times$, $\ k \mapsto 2^k$, is an isomorphism. Explicitly,
@@ -237,13 +260,15 @@ Both parts of the proposition give non-isomorphism tests.
 
 ^pf-16-7
 
-*Uses:* [[§7 The Group ℤ∕nℤ#^def-7-2|Def. §7.2]], [[§8 Invertibility and Unit Groups#^def-8-4|Def. §8.4]], [[§4 Subgroups#^lem-4-4|§4.4]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]]
+*Uses:* [[§7 The Group ℤ∕nℤ#^def-7-1|Def. §7.1]], [[§8 Invertibility and Unit Groups#^def-8-4|Def. §8.4]], [[§4 Subgroups#^lem-4-4|§4.4]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]]
 
 > [!remark]- Connections
-> - An instance of the [[§17 Cyclic Groups#^thm-17-1|Classification of Cyclic Groups]] (§17.1): see [[§17 Cyclic Groups#^ex-17-1|Ex. §17.1]].
+> - An instance of the [[§17 Cyclic Groups#^thm-17-2|Classification of Cyclic Groups]] (§17.2): see [[§17 Cyclic Groups#^ex-17-1|Ex. §17.1]].
 
 > [!remark] Remark: Reading the Isomorphism off the Tables
 > Relabel the $\mathbb{Z}/4\mathbb{Z}$ table by $0 \to 1$, $1 \to 2$, $2 \to 4$, $3 \to 3$ and reorder rows and columns to $1, 2, 3, 4$; the result is the $U_5$ table. One spot check: $1 + 3 = 0$ in $\mathbb{Z}/4\mathbb{Z}$ corresponds to $2 \cdot 3 = 6 \equiv 1$ in $U_5$. The isomorphism turns multiplication modulo $5$ into addition of exponents modulo $4$ — a finite version of the logarithm, and the reason $U_5$ “looks like” a cyclic group: it is generated by $2$.
+>
+> *Source: WS 2.5; lecture 9/2*
 
 ^rem-16-4
 
@@ -269,7 +294,11 @@ Both parts of the proposition give non-isomorphism tests.
 > **(2)** The powers of $3$ modulo $7$ are
 >
 > $$
-> 3^0 = 1, \quad 3^1 = 3, \quad 3^2 = 9 \equiv 2, \quad 3^3 = 6, \quad 3^4 = 18 \equiv 4, \quad 3^5 = 12 \equiv 5, \quad 3^6 = 15 \equiv 1,
+> 3^0 = 1, \quad 3^1 = 3, \quad 3^2 = 9 \equiv 2, \quad 3^3 \equiv 3 \cdot 2 = 6,
+> $$
+>
+> $$
+> 3^4 \equiv 3 \cdot 6 = 18 \equiv 4, \quad 3^5 \equiv 3 \cdot 4 = 12 \equiv 5, \quad 3^6 \equiv 3 \cdot 5 = 15 \equiv 1,
 > $$
 >
 > which exhaust $U_7 = \{1, \ldots, 6\}$. So $U_7 = \langle 3 \rangle$ is cyclic of order $6$. The map $\varphi: \mathbb{Z}/6\mathbb{Z} \to U_7$, $k \mapsto 3^k$, is well-defined since $3^6 \equiv 1$ (if $k' = k + 6m$ then $3^{k'} = 3^k (3^6)^m \equiv 3^k$), is a homomorphism since $3^{k+l} = 3^k 3^l$, and is a bijection by the list above. Exactly as in [[§16 Isomorphisms#^prop-16-7|WS 2.5]] with $2$ replaced by $3$ and $5$ by $7$.
@@ -277,13 +306,18 @@ Both parts of the proposition give non-isomorphism tests.
 ^pf-16-8
 
 *Uses:* [[§14 Multiplication Tables#^ex-14-4|Ex. §14.4]], [[§16 Isomorphisms#^prop-16-3|§16.3]], [[§16 Isomorphisms#^prop-16-2|§16.2]], [[§16 Isomorphisms#^prop-16-7|§16.7]]
+
 > [!remark] Remark: Reading Cyclicity off a Table
-> Both questions reduce to: does the unit group have a generator? In the $U_7$ table ([[§14 Multiplication Tables#^ex-14-3|WS 2.2]]), the row of $3$ read as successive powers cycles through all six elements; in the $U_8$ table, every row returns to $1$ after two steps, so no element generates. A group of order $4$ in which every element squares to the identity cannot be cyclic (Lemma [[§16 Isomorphisms#^lem-16-9|§16.9]]); a group of order $n$ with an element whose powers exhaust it is $\cong \mathbb{Z}/n\mathbb{Z}$ by the argument of (2), which is made general in the [[§17 Cyclic Groups#^thm-17-1|Classification of Cyclic Groups]] ([[§17 Cyclic Groups|§17]]).
+> Both parts of WS 2.7 reduce to: does the unit group have a generator? In the $U_7$ table ([[§14 Multiplication Tables#^ex-14-3|WS 2.2]]), the row of $3$ read as successive powers cycles through all six elements; in the $U_8$ table, every row returns to $1$ after two steps, so no element generates. A group of order $4$ in which every element squares to the identity cannot be cyclic (Lemma [[§16 Isomorphisms#^lem-16-9|§16.9]]); a group of order $n$ with an element whose powers exhaust it is $\cong \mathbb{Z}/n\mathbb{Z}$ by the argument of (2), which is made general in the [[§17 Cyclic Groups#^thm-17-2|Classification of Cyclic Groups]] ([[§17 Cyclic Groups|§17]]).
+>
+> *Source: WS 2.7*
 
 ^rem-16-5
 
 > [!theorem] Lemma §16.9: A Group of Order $4$ in Which Every Element Squares to $e$ Is Not Cyclic
 > Let $G$ be a group of order $4$ with $g^2 = e$ for every $g \in G$. Then $G$ is not cyclic. In particular $U_8$ is not cyclic.
+>
+> *Source: WS 2.7(1)*
 
 ^lem-16-9
 
@@ -299,7 +333,7 @@ Both parts of the proposition give non-isomorphism tests.
 *Uses:* [[§14 Multiplication Tables#^ex-14-4|Ex. §14.4]], [[§3 Basic Examples of Groups#^def-3-2|Def. §3.2]], [[§16 Isomorphisms#^prop-16-3|§16.3]], [[§16 Isomorphisms#^prop-16-2|§16.2]], [[§16 Isomorphisms#^prop-16-7|§16.7]], [[§4 Subgroups#^lem-4-4|§4.4]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]]
 
 > [!remark]- Connections
-> - Part (2) as an instance of the [[§17 Cyclic Groups#^thm-17-1|Classification of Cyclic Groups]] (§17.1), and why $U_8$ is not cyclic: [[§17 Cyclic Groups#^ex-17-1|Ex. §17.1]].
+> - Part (2) as an instance of the [[§17 Cyclic Groups#^thm-17-2|Classification of Cyclic Groups]] (§17.2), and why $U_8$ is not cyclic: [[§17 Cyclic Groups#^ex-17-1|Ex. §17.1]].
 
 ![[m493-16-1.svg]]
 *Colour-coded tables. Listing $U_5$ in the order $2^0, 2^1, 2^2, 2^3$ reproduces the colour pattern of $\mathbb{Z}/4\mathbb{Z}$ ([[§16 Isomorphisms#^prop-16-7|WS 2.5]]: $\mathbb{Z}/4\mathbb{Z} \cong U_5$). No ordering of $U_8$ can: its diagonal (outlined in red) is constantly the identity, so every element squares to $1$ ([[§16 Isomorphisms#^prop-16-8|WS 2.7]]).*
@@ -317,7 +351,7 @@ Both parts of the proposition give non-isomorphism tests.
 >
 > **(1)** Define $\varphi(x) = (|x|, s(x))$, where $s(x) = [0]$ if $x > 0$ and $s(x) = [1]$ if $x < 0$. Homomorphism: $|xy| = |x||y|$, and the sign of a product is the product of signs, which in $\mathbb{Z}/2\mathbb{Z}$ reads $s(xy) = s(x) + s(y)$ (negative times negative is positive: $[1] + [1] = [0]$). Bijective: the inverse map is $(r, [0]) \mapsto r$, $(r, [1]) \mapsto -r$, which is well-defined since $r > 0$ and $-r < 0$ are distinct and every nonzero real is exactly one of these.
 >
-> **(2)** Let $p_1 = 2, p_2 = 3, p_3 = 5, \ldots$ be the primes. By [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|unique factorization]] (extended to negative exponents by clearing denominators), every $q \in \mathbb{Q}^\times$ has a unique expression
+> **(2)** Let $p_1 = 2, p_2 = 3, p_3 = 5, \ldots$ be the primes. By [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|unique factorization]] (extended to negative exponents by clearing denominators), every $q \in \mathbb{Q}^\times$ has a unique expression
 >
 > $$
 > q = \pm\, p_1^{a_1} p_2^{a_2} p_3^{a_3} \cdots, \qquad a_i \in \mathbb{Z}, \text{ almost all } 0.
@@ -327,10 +361,10 @@ Both parts of the proposition give non-isomorphism tests.
 
 ^pf-16-10
 
-*Uses:* [[§3 Basic Examples of Groups#^def-3-2|Def. §3.2]], [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|§9.2]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]]
+*Uses:* [[§3 Basic Examples of Groups#^def-3-2|Def. §3.2]], [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|§9.1]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]]
 
 > [!proof]+ Second proof of (2) (valuations, with well-definedness)
-> *(Not from lecture; from the student's worksheet solutions.)* Let $p_1 = 2, p_2 = 3, p_3 = 5, \ldots$ be the primes in increasing order. By [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|Unique Prime Factorization]], every positive integer $m$ is uniquely $m = \prod_{i \geq 1} p_i^{v_i(m)}$ with $v_i(m) \in \mathbb{Z}_{\geq 0}$, almost all $0$. Multiplying the factorizations of positive integers $m, m'$ gives a factorization of $mm'$, so by uniqueness $v_i(mm') = v_i(m) + v_i(m')$ for all $i$.
+> *(Not from lecture; from the student's worksheet solutions.)* Let $p_1 = 2, p_2 = 3, p_3 = 5, \ldots$ be the primes in increasing order. By [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|Unique Prime Factorization]], every positive integer $m$ is uniquely $m = \prod_{i \geq 1} p_i^{v_i(m)}$ with $v_i(m) \in \mathbb{Z}_{\geq 0}$, almost all $0$. Multiplying the factorizations of positive integers $m, m'$ gives a factorization of $mm'$, so by uniqueness $v_i(mm') = v_i(m) + v_i(m')$ for all $i$.
 >
 > *Definition of $\alpha$.* For $q \in \mathbb{Q}^\times$, write $|q| = m/n$ with $m, n$ positive integers, and set $a_i(q) = v_i(m) - v_i(n) \in \mathbb{Z}$. This does not depend on the choice of $m, n$: if $m/n = m'/n'$, then $mn' = m'n$, so $v_i(m) + v_i(n') = v_i(m') + v_i(n)$, that is, $v_i(m) - v_i(n) = v_i(m') - v_i(n')$. Only finitely many primes divide $m$ or $n$, so $(a_i(q))_{i \geq 1} \in \mathbb{Z}^{\oplus\infty}$. Define $\alpha(q) = \big((a_i(q))_{i \geq 1},\, s(q)\big)$, with $s$ the sign class of (1).
 >
@@ -340,9 +374,11 @@ Both parts of the proposition give non-isomorphism tests.
 
 ^pf-16-10-2
 
-*Uses:* [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|§9.2]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]]
+*Uses:* [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|§9.1]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]]
 
 > [!remark] Remark: Interpretation
-> Both isomorphisms split a multiplicative group into “size” and “sign.” In (2), the size part says that, as a group, the positive rationals are freely generated by the primes: $\mathbb{Q}_{>0} \cong \mathbb{Z}^{\oplus\infty}$ is the group-theoretic content of the [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|Fundamental Theorem of Arithmetic]].
+> Both isomorphisms split a multiplicative group into “size” and “sign.” In (2), the size part says that, as a group, the positive rationals are freely generated by the primes: $\mathbb{Q}_{>0} \cong \mathbb{Z}^{\oplus\infty}$ is the group-theoretic content of the [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|Fundamental Theorem of Arithmetic]].
+>
+> *Source: WS 2.8*
 
 ^rem-16-6

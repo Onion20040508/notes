@@ -20,8 +20,8 @@ tags: [group-theory, hub]
 
 ## Used in (Group Theory)
 - [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-6|Corollary §63.6: Maschke's Theorem over ℝ]]
-- [[§65 Simple Representations#^prop-65-1|Proposition §65.1: Simple Equals Irreducible]]
-- [[§65 Simple Representations#^cor-65-3|Corollary §65.3: Every Representation Is a Direct Sum of Simples, over Any Field with ∣G∣ ≠ 0]]
+- [[§65 Simple Representations#^prop-65-2|Proposition §65.2: Simple Equals Irreducible]]
+- [[§65 Simple Representations#^cor-65-4|Corollary §65.4: Every Representation Is a Direct Sum of Simples, over Any Field with ∣G∣ ≠ 0]]
 - [[§67 Characters of Representations#^prop-67-6|Proposition §67.6: Matrices of Finite Order]]
 - [[§68 Homomorphisms Between Representations#^cor-68-3|Corollary §68.3: Maschke's Averaged Map Is an Average in Hom(V, W)]]
 - [[§70 Schur's Lemma and Multiplicities#^lem-70-12|Lemma §70.12: A Simplicity Test]]

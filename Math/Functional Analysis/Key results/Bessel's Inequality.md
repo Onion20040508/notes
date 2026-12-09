@@ -19,6 +19,7 @@ tags: [functional-analysis, hub]
 ## Used in (Functional Analysis)
 - [[§27 Orthonormal Sets and Bases#^prop-27-6|Proposition §27.6: The Orthonormal Expansion Converges]]
 - [[§43 Weak and Weak-Star Convergence#^prop-43-3|Proposition §43.3: Orthonormal Sequences Converge Weakly to 0]]
+- [[§51 Compact Operators#^lem-51-14|Lemma §51.14: Orthonormal Sequences Converge Weakly to 0]]
 - [[§56 The Completeness Relation#^cor-56-4|Corollary §56.4: Inserting a Complete Set of States]]
 - [[§58 Bound States Need Not Be Complete꞉ Hydrogen#^cor-58-2|Corollary §58.2: Bound States are Not Complete]]
 

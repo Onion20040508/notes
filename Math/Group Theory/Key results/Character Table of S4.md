@@ -13,7 +13,7 @@ tags: [group-theory, hub]
 ## Its proof uses
 - [[§61 Representations and Subrepresentations#^lem-61-6|Lemma §61.6: Properties of Homomorphisms and Isomorphisms of Representations]]
 - [[§67 Characters of Representations#^lem-67-5|Lemma §67.5: Isomorphic Representations Have the Same Character]]
-- [[§71 The Character Table#^cor-71-8|Corollary §71.8: At Most as Many Simple Representations as Conjugacy Classes]]
+- [[§71 The Character Table#^cor-71-9|Corollary §71.9: At Most as Many Simple Representations as Conjugacy Classes]]
 - [[§73 The Character Table of S₄#^ex-73-1|Example §73.1: Conjugacy Classes of S_4 and Their Sizes]]
 - [[§73 The Character Table of S₄#^ex-73-2|Example §73.2: The Rows of the Trivial and the Sign Representation]]
 - [[§73 The Character Table of S₄#^prop-73-3|Proposition §73.3: V_2 Is Simple]]

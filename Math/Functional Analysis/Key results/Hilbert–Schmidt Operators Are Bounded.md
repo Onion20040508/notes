@@ -2,13 +2,13 @@
 subject: math
 type: theorem
 source: "[[Functional Analysis]]"
-aliases: ["MATH 556 46.2", "Hilbert-Schmidt operator"]
+aliases: ["MATH 556 46.3", "Hilbert-Schmidt operator"]
 tags: [functional-analysis, hub]
 ---
-![[§46 The Transpose#^prop-46-2]]
+![[§46 The Transpose#^prop-46-3]]
 
 ## Treated in
-- [[§46 The Transpose#^prop-46-2|Proposition §46.2: Hilbert–Schmidt Operators are Bounded]], in [[§46 The Transpose]]
+- [[§46 The Transpose#^prop-46-3|Proposition §46.3: Hilbert–Schmidt Operators are Bounded]], in [[§46 The Transpose]]
 
 ## Its proof uses
 - [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|Theorem §23.1: Cauchy–Schwarz]]
@@ -20,10 +20,10 @@ tags: [functional-analysis, hub]
 - [[Tonelli's Theorem]] (Measure Theory)
 
 ## Used in (Functional Analysis)
-- [[§46 The Transpose#^prop-46-3|Proposition §46.3: The Transpose of a Hilbert–Schmidt Operator]]
+- [[§46 The Transpose#^prop-46-4|Proposition §46.4: The Transpose of a Hilbert–Schmidt Operator]]
 
 ## Connections
 - **What it says.** An integral operator $Tf(x) = \int K(x, y) f(y)\, d\mu(y)$ with a square-integrable kernel maps $L^2$ to $L^2$ with $\|T\| \le \|K\|_{L^2(\mu \times \mu)}$.
 - **How.** Cauchy–Schwarz in $y$ for each fixed $x$, then integrate in $x$ ([[Tonelli's Theorem]]).
-- **The kernel as a matrix.** The kernel plays the role of the matrix entries, $K(x, y) \leftrightarrow a_{ij}$; the transpose exchanges the variables ([[§46 The Transpose#^prop-46-3|§46.3]]) and the adjoint also conjugates ([[§46 The Transpose#^ex-46-1|Ex. §46.1]]). For a matrix the bound is $\|A\| \le (\sum_{i,j} |a_{ij}|^2)^{1/2}$, the Frobenius norm.
+- **The kernel as a matrix.** The kernel plays the role of the matrix entries, $K(x, y) \leftrightarrow a_{ij}$; the transpose exchanges the variables ([[§46 The Transpose#^prop-46-4|§46.4]]) and the adjoint also conjugates ([[§46 The Transpose#^ex-46-2|Ex. §46.2]]). For a matrix the bound is $\|A\| \le (\sum_{i,j} |a_{ij}|^2)^{1/2}$, the Frobenius norm.
 - **In Lax.** Not in Lax's Chapter 15.

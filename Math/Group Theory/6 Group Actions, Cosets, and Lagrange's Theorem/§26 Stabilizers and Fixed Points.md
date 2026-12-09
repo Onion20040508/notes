@@ -100,6 +100,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Corollary §26.3: Stabilizers Along an Orbit Are Conjugate
 > If $y = g \star x$ for some $g \in G$ (i.e. $y$ lies in the orbit of $x$, [[§27 Orbits#^def-27-1|Def. §27.1]]), then $\operatorname{Stab}(y) = g \operatorname{Stab}(x) g^{-1}$, and conjugation $c_g$ restricts to an isomorphism $\operatorname{Stab}(x) \to \operatorname{Stab}(y)$. In particular all stabilizers of points in one orbit are isomorphic and have the same order.
+>
+> *Source: WS 4.5*
 
 ^cor-26-3
 
@@ -109,6 +111,7 @@ tags: [group-theory, math493]
 ^pf-26-3
 
 *Uses:* [[§26 Stabilizers and Fixed Points#^prop-26-2|§26.2]], [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]]
+
 In words: moving the point by $g$ conjugates its stabilizer by $g$.
 
 > [!example] Example §26.1: Point Stabilizers in $S_n$ Are Conjugate
@@ -119,6 +122,8 @@ In words: moving the point by $g$ conjugates its stabilizer by $g$.
 > $$
 >
 > This is Proposition [[§26 Stabilizers and Fixed Points#^prop-26-2|§26.2]] with $x = n$ and $g = \sigma$, since $\sigma \star n = \sigma(n)$. Directly: for $\tau \in S_n$, $\tau(\sigma(n)) = \sigma(n)$ holds if and only if $(\sigma^{-1}\tau\sigma)(n) = n$ (apply $\sigma^{-1}$, resp. $\sigma$, to both sides), i.e. if and only if $\sigma^{-1}\tau\sigma \in H$, i.e. if and only if $\tau = \sigma(\sigma^{-1}\tau\sigma)\sigma^{-1} \in \sigma H \sigma^{-1}$.
+>
+> *Source: WS 4.5; PS 2.1; attribution uncertain*
 
 ^ex-26-1
 

@@ -11,7 +11,7 @@ tags: [group-theory, math493]
 
 Conjugate elements have the same character value in every representation (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). Problem 11.3 proves the converse over $\mathbb{C}$: if two elements have the same character value in every representation, they are conjugate. The lecture of 11/30 described this as essentially the first of the two missing facts (the remark [[§75 The Regular Representation and Its Decomposition#^rem-75-3|The Two Facts Still Missing]] in [[§75 The Regular Representation and Its Decomposition|§75]]); that fact is deduced from it at the end of this section (Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]).
 
-Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of order $m$, and $\zeta = e^{2\pi i/m}$. As in the problem set, the letter $e$ is used in two ways: for the identity of $G$, and for an exponent of $g_1$; and $\phi$, $\phi_r$ denote functions $G \to \mathbb{C}$, not the maps $\phi_V$ of [[§76 The Peter–Weyl Theorem|§76]].
+Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of order $m$, and $\zeta = e^{2\pi i/m}$. As in the problem set, the letter $e$ is used in two ways: for the identity of $G$, and for an exponent of $g_1$; and $\phi$, $\phi_r$ denote functions $G \to \mathbb{C}$, not the maps $\phi_V$ of [[§76 The Peter–Weyl Theorem|§76]]; in [[§78 Characters Separate Conjugacy Classes|§78]]–[[§78 Characters Separate Conjugacy Classes|§78]] the letter $r$ indexes cosets, and only in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]] is it the number of simple representations.
 
 ## The Representations $V_j$
 
@@ -273,7 +273,7 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 > \chi_{V_j} = \big(2,\ 0,\ \omega^{-j} + \omega^{-2j}\big) = \begin{cases} (2, 0, 2) & j = 0, \\ (2, 0, -1) & j = 1, 2. \end{cases}
 > $$
 >
-> 3. *Which representations.* $(2, 0, 2) = (1, 1, 1) + (1, -1, 1)$, so $V_0$ is isomorphic to the sum of the trivial and the sign representation, and $(2, 0, -1) = \chi_U$, so $V_1$ and $V_2$ are both isomorphic to $U$ (Example [[§67 Characters of Representations#^ex-67-1|§67.1]], Corollary [[§71 The Character Table#^cor-71-11|§71.11]]).
+> 3. *Which representations.* $(2, 0, 2) = (1, 1, 1) + (1, -1, 1)$, so $V_0$ is isomorphic to the sum of the trivial and the sign representation, and $(2, 0, -1) = \chi_U$, so $V_1$ and $V_2$ are both isomorphic to $U$ (Example [[§67 Characters of Representations#^ex-67-1|§67.1]], Corollary [[§71 The Character Table#^cor-71-12|§71.12]]).
 > 4. *The sum.* $\chi_{V_0} + \chi_{V_1} + \chi_{V_2} = (6, 0, 0)$, the character of the regular representation (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]]): the trivial and the sign representation once, and $U$ twice, as on the hexagon (Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]).
 >
 > *$S_3$ thread:* previous Example [[§77 Frobenius's Group Determinant#^ex-77-2|§77.2]]; next Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-1|§79.1]].
@@ -341,11 +341,11 @@ Only the $m$ representations $V_0, \ldots, V_{m-1}$ are used in the proof, not a
 ^cor-78-7
 
 > [!proof]+ Proof
-> If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). The converse for all $V$ is Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]. Finally, every character is a sum of characters of simple representations (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1), with Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
+> If $g_1$ and $g_2$ are conjugate, all characters agree on them (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). The converse for all $V$ is Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]. Finally, every character is a sum of characters of simple representations (Proposition [[§71 The Character Table#^prop-71-11|§71.11]](1), with Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]); so if the characters of the simple representations agree on $g_1$ and $g_2$, all characters do.
 
 ^pf-78-7
 
-*Uses:* [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]
+*Uses:* [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], [[§71 The Character Table#^prop-71-11|§71.11]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]
 
 The proof of the next theorem multiplies characters. That a product of two characters is a character is Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]], which replaces the tensor product, which these notes have only in outline.
 
@@ -364,7 +364,7 @@ The proof of the next theorem multiplies characters. That a product of two chara
 >
 > *(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The proof of (2) given in class, through the Peter–Weyl theorem, is Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4).)* Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
 >
-> *Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.* Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-7|§71.7]]).
+> *Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.* Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition [[§71 The Character Table#^prop-71-11|§71.11]](1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-8|§71.8]]).
 >
 > *Step 2: $A$ contains the constant function $1$ and is closed under products.* The constant $1$ is the character of the trivial representation. The product of two characters is a character (Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]]), and a product of two linear combinations of characters is a linear combination of products of characters.
 >
@@ -380,9 +380,9 @@ The proof of the next theorem multiplies characters. That a product of two chara
 
 ^pf-78-8
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§71 The Character Table#^prop-71-7|§71.7]], [[§73 The Character Table of S₄#^lem-73-5|§73.5]], [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], [[§71 The Character Table#^prop-71-1|§71.1]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§71 The Character Table#^prop-71-11|§71.11]], [[§71 The Character Table#^prop-71-8|§71.8]], [[§73 The Character Table of S₄#^lem-73-5|§73.5]], [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], [[§71 The Character Table#^prop-71-1|§71.1]]
 
-So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor-71-8|§71.8]] is always an equality, and the character table is a square table. The class proved $r = c$ in a second way, by computing the dimension of the invariants of the diagonal subgroup of $G \times G$ in $\mathbb{C}G$ on both sides of the Peter–Weyl isomorphism (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)); that proof needs the Peter–Weyl theorem and not Problem 11.3.
+So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor-71-9|§71.9]] is always an equality, and the character table is a square table. The class proved $r = c$ in a second way, by computing the dimension of the invariants of the diagonal subgroup of $G \times G$ in $\mathbb{C}G$ on both sides of the Peter–Weyl isomorphism (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)); that proof needs the Peter–Weyl theorem and not Problem 11.3.
 
 > [!example] Example §78.2: Over $\mathbb{R}$ the Character Table Need Not Be Square
 > $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes, but up to isomorphism only three simple real representations: the trivial one, the sign-like one $j \mapsto (-1)^j$, and the rotation representation on $\mathbb{R}^2$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). So Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]] fails over $\mathbb{R}$. Its proof uses $\mathbb{C}$ through Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], where the $m$-th roots of unity are needed.

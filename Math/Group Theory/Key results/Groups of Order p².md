@@ -2,25 +2,25 @@
 subject: math
 type: theorem
 source: "[[Group Theory]]"
-aliases: ["MATH 493 54.7", "classification of groups of order p^2", "groups of order p squared"]
+aliases: ["MATH 493 54.8", "classification of groups of order p^2", "groups of order p squared"]
 tags: [group-theory, hub]
 ---
-![[§54 p-Groups and Sylow Subgroups#^thm-54-7]]
+![[§54 p-Groups and Sylow Subgroups#^thm-54-8]]
 
 ## Treated in
-- [[§54 p-Groups and Sylow Subgroups#^thm-54-7|Theorem §54.7: Groups of Order p²]], in [[§54 p-Groups and Sylow Subgroups]]
+- [[§54 p-Groups and Sylow Subgroups#^thm-54-8|Theorem §54.8: Groups of Order p²]], in [[§54 p-Groups and Sylow Subgroups]]
 
 ## Its proof uses
-- [[§17 Cyclic Groups#^prop-17-3|Proposition §17.3: The Homomorphism k ↦ g^k and ⟨g⟩ ≅ ℤ/Nℤ]]
+- [[§17 Cyclic Groups#^prop-17-4|Proposition §17.4: The Homomorphism k ↦ g^k and ⟨g⟩ ≅ ℤ/Nℤ]]
 - [[§29 The Index and Lagrange's Theorem#^thm-29-2|Theorem §29.2: Lagrange]]
 - [[§29 The Index and Lagrange's Theorem#^thm-29-7|Theorem §29.7: Groups of Prime Order]]
-- [[§35 The Center#^thm-35-3|Theorem §35.3: Groups of Prime-Power Order Have Nontrivial Center]]
+- [[§35 The Center#^thm-35-2|Theorem §35.2: Groups of Prime-Power Order Have Nontrivial Center]]
 - [[§38 Normal Subgroups#^def-38-1|Definition §38.1: Normal Subgroup]]
 - [[§40 Quotient Groups#^def-40-1|Definition §40.1: Quotient Group]]
-- [[§54 p-Groups and Sylow Subgroups#^lem-54-6|Lemma §54.6: Internal Direct Products]]
+- [[§54 p-Groups and Sylow Subgroups#^lem-54-7|Lemma §54.7: Internal Direct Products]]
 
 ## Used in (Group Theory)
-- [[§54 p-Groups and Sylow Subgroups#^cor-54-8|Corollary §54.8: Groups of Order p² Are Abelian]]
+- [[§54 p-Groups and Sylow Subgroups#^cor-54-9|Corollary §54.9: Groups of Order p² Are Abelian]]
 
 ## Connections
 - TODO

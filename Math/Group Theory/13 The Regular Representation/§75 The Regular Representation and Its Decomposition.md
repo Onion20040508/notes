@@ -14,17 +14,17 @@ The lecture opened with a summary of what is known about representations of a fi
 > [!remark] Remark: What Is Known So Far
 > Let $G$ be a finite group and $k$ a field containing $\mathbb{Q}$; representations are finite-dimensional.
 >
-> 1. Every representation is a direct sum of simple representations (Corollary [[§65 Simple Representations#^cor-65-3|§65.3]]), and with multiplicities, $W \cong \bigoplus_i S_i^{\oplus a_i}$: $a_1$ copies of $S_1$, then $a_2$ copies of $S_2$, and so on (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]).
+> 1. Every representation is a direct sum of simple representations (Corollary [[§65 Simple Representations#^cor-65-4|§65.4]]), and with multiplicities, $W \cong \bigoplus_i S_i^{\oplus a_i}$: $a_1$ copies of $S_1$, then $a_2$ copies of $S_2$, and so on (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]).
 > 2. The character $\chi_V(g) = \operatorname{Tr}\rho_V(g)$ is constant on conjugacy classes (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]]) and adds over direct sums (Proposition [[§67 Characters of Representations#^prop-67-4|§67.4]]). Further, $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]) and $\chi_{V^\vee}(g) = \chi_V(g^{-1})$ (Proposition [[§69 Dual Representations#^prop-69-5|§69.5]]).
-> 3. $\dim\operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_g \chi_V(g^{-1})\,\chi_W(g)$ (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). For non-isomorphic simple representations $S_i$, $S_j$, $\operatorname{Hom}_G(S_i, S_j) = 0$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-7|§70.7]]); the lecture calls this row orthogonality (Proposition [[§71 The Character Table#^prop-71-6|§71.6]]).
-> 4. Over $\mathbb{C}$, there are at most as many simple representations, up to isomorphism, as conjugacy classes (Corollary [[§71 The Character Table#^cor-71-8|§71.8]]), and $\dim\operatorname{Hom}_G(S, S) = 1$ for a simple $S$ (Schur's Lemma over $\mathbb{C}$, Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]).
+> 3. $\dim\operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_g \chi_V(g^{-1})\,\chi_W(g)$ (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). For non-isomorphic simple representations $S_i$, $S_j$, $\operatorname{Hom}_G(S_i, S_j) = 0$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-7|§70.7]]); the lecture calls this row orthogonality (Proposition [[§71 The Character Table#^prop-71-7|§71.7]]).
+> 4. Over $\mathbb{C}$, there are at most as many simple representations, up to isomorphism, as conjugacy classes (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]), and $\dim\operatorname{Hom}_G(S, S) = 1$ for a simple $S$ (Schur's Lemma over $\mathbb{C}$, Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]).
 > 5. Over $\mathbb{C}$, if $S_1, S_2, \ldots$ are pairwise non-isomorphic simple representations and $W \cong \bigoplus_i S_i^{\oplus a_i}$, then
 >
 > $$
 > a_i = \dim\operatorname{Hom}_G(S_i, W) = \frac{1}{|G|}\sum_{g \in G} \chi_{S_i}(g^{-1})\,\chi_W(g)
 > $$
 >
-> (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]] and Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]; for any field containing $\mathbb{Q}$, Proposition [[§71 The Character Table#^prop-71-10|§71.10]]).
+> (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]] and Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]; for any field containing $\mathbb{Q}$, Proposition [[§71 The Character Table#^prop-71-11|§71.11]]).
 >
 > *Source: lecture 11/30*
 
@@ -38,12 +38,12 @@ The lecture opened with a summary of what is known about representations of a fi
 ^rem-75-2
 
 > [!remark] Remark: The Two Facts Still Missing
-> Over $\mathbb{C}$, two basic facts about the representations of a finite group are not yet proved, and the lecture called them the last two that one should know:
+> Over $\mathbb{C}$, two basic facts about the representations of a finite group had not yet been proved at this point, and the lecture called them the last two that one should know:
 >
 > 1. the number of simple representations, up to isomorphism, *equals* the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§71 The Character Table#^ex-71-1|§71.1]], Theorem [[§73 The Character Table of S₄#^thm-73-9|§73.9]]);
 > 2. the columns of the character table are orthogonal.
 >
-> This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]): the first was proved in this way in class on 12/7 (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)), and the second is the subject of WS 20.2–20.3 (Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|§79.7]]). The main tool is the regular representation.
+> This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]): the first was proved in this way in class on 12/7 (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)), and the second is the subject of WS 20.2–20.3 (Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|§79.7]], which also has a proof independent of Worksheet 20). The main tool is the regular representation.
 >
 > *Source: lecture 11/30*
 
@@ -57,7 +57,7 @@ $$
 
 This is confusing at first, because $G$ plays two roles: the group that acts and the set that is acted on.
 
-Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots, S_r$ is the list of finite-dimensional simple representations of $G$ (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) with each isomorphism class listed once, as on Worksheet 19. The list is finite: $r$ is at most the number of conjugacy classes (Corollary [[§71 The Character Table#^cor-71-8|§71.8]]).
+Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots, S_r$ is the list of finite-dimensional simple representations of $G$ (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) with each isomorphism class listed once, as on Worksheet 19. The list is finite: $r$ is at most the number of conjugacy classes (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]).
 
 ## The Character and the Decomposition
 
@@ -144,7 +144,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 > [!proof]+ Proof
 > *Idea:* decompose $\mathbb{C}G$ into simple representations; the multiplicity of $S_i$ is then the number $\dim\operatorname{Hom}_G(S_i, \mathbb{C}G)$, which is $\dim S_i$.
 >
-> *(The bookkeeping is filled in.)* *A decomposition.* $|G| \neq 0$ in $\mathbb{C}$, so by Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]] $\mathbb{C}G$ is isomorphic to a direct sum of simple representations. Each summand is isomorphic to exactly one $S_i$, because the list contains each isomorphism class once; replacing every summand by that $S_i$, coordinate by coordinate as in the proof of Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], gives
+> *(The bookkeeping is filled in.)* *A decomposition.* $|G| \neq 0$ in $\mathbb{C}$, so by Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]] $\mathbb{C}G$ is isomorphic to a direct sum of simple representations. Each summand is isomorphic to exactly one $S_i$, because the list contains each isomorphism class once; replacing every summand by that $S_i$ (Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-2|§70.2]]) and listing the summands in the order $S_1, \ldots, S_r$ gives
 >
 > $$
 > \mathbb{C}G \cong \bigoplus_{i=1}^r S_i^{\oplus a_i} \qquad \text{for integers } a_i \geq 0.
@@ -160,7 +160,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 
 ^pf-75-4
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]], [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]], [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]], [[§70 Schur's Lemma and Multiplicities#^lem-70-2|§70.2]]
 
 The lecture of 12/2 named the use of this result: simple representations are defined abstractly, and the regular representation is one concrete place in which all of them are found. If a simple representation of $G$ exists, it occurs inside $\mathbb{C}G$.
 
@@ -168,6 +168,7 @@ The lecture of 12/2 named the use of this result: simple representations are def
 > Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Then
 >
 > $$
+>
 > |G| = \sum_{i=1}^r (\dim S_i)^2 = \sum_{i=1}^r \dim\operatorname{Hom}(S_i, S_i).
 > $$
 >
@@ -191,7 +192,7 @@ The lecture of 12/2 named the use of this result: simple representations are def
 >
 > The formula also checks a table: had the computation for $S_4$ missed the two-dimensional row, the squares would add up to $20 < 24$. Conversely, it shows at once that a group of order $6$ cannot have a simple representation of dimension $3$, since $3^2 > 6$.
 > *$S_3$ thread:* previous Example [[§71 The Character Table#^ex-71-1|§71.1]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]].
-> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]; next Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]].
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-4|§75.4]].
 >
 > *Source: board 11/30 (for $S_3$); not from class*
 
@@ -250,7 +251,7 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 > $S_3$ is the symmetry group of an equilateral triangle: the rotations by $0^\circ$, $120^\circ$, $240^\circ$ and three reflections. Numbering the vertices $1$, $2$, $3$ turns the action on the vertices into $S_3$ acting on $\{1, 2, 3\}$, the source of the representation $k\{1, 2, 3\}$ (Example [[§61 Representations and Subrepresentations#^ex-61-3|§61.3]]). For the regular representation the lecture uses instead a hexagon whose edges are alternately short and long (“a Superman hexagon”). It has the same six symmetries, rotations by multiples of $120^\circ$ and three reflections, so $S_3$ acts on its six vertices. Now the stabilizer of a vertex is trivial: a symmetry that fixes a vertex $P$ maps the short edge at $P$ to the short edge at $P$, so it also fixes the other end of that edge, and likewise the other end of the long edge at $P$; an isometry of the plane that fixes three points not on a line is the identity. By Lemma [[§75 The Regular Representation and Its Decomposition#^lem-75-6|§75.6]], $\mathbb{C}^{\text{vertices}}$ is the regular representation $\mathbb{C}S_3$. A vector in it is a complex number written at each vertex, and a symmetry moves the numbers along with the vertices. The board shows four subrepresentations.
 >
 > 1. *All six numbers equal.* Every symmetry fixes such a vector: this is the trivial representation.
-> 2. *$1$ and $-1$ alternately around the hexagon.* A rotation by $120^\circ$ moves each vertex two places on, so it preserves the vector. A reflection exchanges the two ends of a short edge, which carry opposite numbers, so it negates the vector: this is the sign representation.
+> 2. *$1$ and $-1$ alternately around the hexagon.* A rotation by $120^\circ$ moves each vertex two places on, so it preserves the vector. A reflection exchanges the two ends of a short edge, the two ends of the opposite long edge, and the two remaining vertices, which are opposite; each pair lies an odd number of places apart and so carries opposite numbers, and the reflection negates the vector: this is the sign representation.
 > 3. *Equal numbers at the two ends of each short edge*, say $a$, $b$, $c$ on the three short edges, with $a + b + c = 0$. A symmetry maps short edges to short edges, so it permutes $a$, $b$, $c$; and the six symmetries give the six permutations of the three short edges. So this is the two-dimensional simple representation $U$ of $S_3$, the vectors with coordinate sum $0$ in $k\{1, 2, 3\}$ (Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]]).
 > 4. *Equal numbers at the two ends of each long edge*, say $x$, $y$, $z$, with $x + y + z = 0$. This is a different subspace, but, by the same argument with long edges, another copy of $U$.
 >
@@ -294,3 +295,162 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 ![[m493-74-2.svg]]
 
 *(Not from lecture; figure added.)* Lemma [[§75 The Regular Representation and Its Decomposition#^lem-75-6|§75.6]] for the hexagon of Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]. Let $r$ be the rotation by $120^\circ$ and $s$ the reflection in the vertical axis; on the triangle they are a $3$-cycle and a transposition. Choose the upper left vertex as $x_0$ and write $g$ at the vertex $g \star x_0$. Then the six vertices carry the six elements $e, r, r^2, s, rs, r^2s$, and the symmetry $h$ moves the vertex labelled $g$ to the vertex labelled $hg$: left multiplication by $r$ (left) and by $s$ (right). No vertex is fixed by $h \neq e$, which is Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-1|§75.1]] for $S_3$: every $h \neq e$ has trace $0$ on $\mathbb{C}S_3$.
+
+## The Regular Representation over Other Fields
+
+*Source: Problem Set 12, Problem 12.2 (submitted). In the submitted proofs, (12.2.1)–(12.2.3) are the numbered equations of the submission.*
+
+Over $\mathbb{C}$ every simple representation $S$ occurs in the regular representation $\dim S$ times (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]]). Over another field containing $\mathbb{Q}$ the multiplicity is divided by $\dim\operatorname{Hom}_G(S, S)$, which over $\mathbb{R}$ can be larger than $1$: it is $2$ for the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]).
+
+> [!theorem] Proposition §75.8: The Regular Representation over a Field Containing $\mathbb{Q}$
+> Let $G$ be a finite group, $k$ a field with $\mathbb{Q} \subseteq k$, and $kG$ the regular representation (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]; $G$ acting by left multiplication). Then
+>
+> $$
+> kG \cong \bigoplus_S S^{\oplus(\dim S / \dim\operatorname{Hom}_G(S, S))},
+> $$
+>
+> where $S$ runs over the simple representations of $G$ over $k$, one from each isomorphism class. In particular every simple representation occurs in $kG$, and $\dim\operatorname{Hom}_G(S, S)$ divides $\dim S$.
+>
+> *Source: PS 12.2(1)*
+
+^prop-75-8
+
+> [!proof]+ Proof
+> \setlength{\emergencystretch}{2em}*Idea:* as over $\mathbb{C}$, $\dim\operatorname{Hom}_G(S, kG) = \dim S$; but a summand $S^{\oplus a}$ contributes $a\dim\operatorname{Hom}_G(S, S)$, not $a$.
+>
+> *(As submitted.)* **Decomposing $kG$.** Since $k \supseteq \mathbb{Q}$, $|G| = 1 + \dots + 1 \neq 0$ in $k$, and $kG$ is finite-dimensional. By Maschke's theorem and its corollary on decomposition into simple representations (lecture of 11/16), there are simple representations $S_1, \dots, S_r$ of $G$ over $k$, with $S_i \not\cong S_j$ for $i \neq j$, and integers $a_1, \dots, a_r \geq 1$ such that
+>
+> $$
+> kG \cong S_1^{\oplus a_1} \oplus \dots \oplus S_r^{\oplus a_r} . \tag{12.2.1}
+> $$
+>
+> For each $i$ let $d_i = \dim \operatorname{Hom}_G(S_i, S_i)$. Since $\mathrm{Id}_{S_i} \in \operatorname{Hom}_G(S_i, S_i)$ and $S_i \neq \{0\}$, $d_i \geq 1$.
+>
+> **Two facts on characters.** (i) If $\beta \colon V \to V'$ is an isomorphism of representations, then $\rho_{V'}(g) = \beta\, \rho_V(g)\, \beta^{-1}$ for all $g \in G$, and conjugate linear maps have the same trace, so $\chi_{V'} = \chi_V$. (ii) $kG$ is the permutation representation of $G$ acting on itself by left multiplication, so $\chi_{kG}(g)$ is the number of $h \in G$ with $gh = h$ (WS 19.1). Since $gh = h$ if and only if $g = e$,
+>
+> $$
+> \chi_{kG}(e) = |G| , \qquad \chi_{kG}(g) = 0 \quad (g \neq e) .
+> $$
+>
+> **$\dim \operatorname{Hom}_G(S, kG) = \dim S$.** Let $S$ be any finite-dimensional representation of $G$ over $k$. By the dimension formula (Worksheet 16, theorem), valid since $k \supseteq \mathbb{Q}$, and by (ii), only the term $g = e$ survives:
+>
+> $$
+> \dim \operatorname{Hom}_G(S, kG) = \frac{1}{|G|} \sum_{g \in G} \chi_S(g^{-1})\, \chi_{kG}(g) = \frac{1}{|G|}\, \chi_S(e)\, |G| = \dim S , \tag{12.2.2}
+> $$
+>
+> since $\rho_S(e) = \mathrm{Id}_S$ has trace $\dim S$. This is the computation of WS 19.2, carried out over $k$.
+>
+> **The same dimension from the decomposition.** The dimension formula shows that $\dim \operatorname{Hom}_G(S, W)$ depends only on the characters of $S$ and $W$; by (i) and (12.2.1), $kG$ and $\bigoplus_j S_j^{\oplus a_j}$ have the same character. Fix $i$, and write $S_i = \bigoplus_j S_j^{\oplus b_j}$ with $b_i = 1$ and $b_j = 0$ for $j \neq i$. Then WS 17.3 gives
+>
+> $$
+> \dim \operatorname{Hom}_G(S_i, kG) = \dim \operatorname{Hom}_G\Big(S_i, \bigoplus_{j=1}^r S_j^{\oplus a_j}\Big) = \sum_{j=1}^r b_j\, a_j\, d_j = a_i\, d_i . \tag{12.2.3}
+> $$
+>
+> **The multiplicities.** By (12.2.2) with $S = S_i$ and by (12.2.3), $a_i d_i = \dim S_i$. Since $d_i \geq 1$,
+>
+> $$
+> a_i = \frac{\dim S_i}{d_i} = \frac{\dim S_i}{\dim \operatorname{Hom}_G(S_i, S_i)} .
+> $$
+>
+> **Every simple representation occurs.** Let $S$ be a simple representation of $G$ over $k$, and suppose $S \not\cong S_i$ for all $i$. Then $S, S_1, \dots, S_r$ are pairwise non-isomorphic simple representations. Writing $S = S^{\oplus 1} \oplus \bigoplus_j S_j^{\oplus 0}$ and $\bigoplus_j S_j^{\oplus a_j} = S^{\oplus 0} \oplus \bigoplus_j S_j^{\oplus a_j}$, the dimension formula, (i), and WS 17.3 give
+>
+> $$
+> \dim \operatorname{Hom}_G(S, kG) = \dim \operatorname{Hom}_G\Big(S, \bigoplus_{j=1}^r S_j^{\oplus a_j}\Big) = 1 \cdot 0 \cdot \dim \operatorname{Hom}_G(S, S) + \sum_{j=1}^r 0 \cdot a_j\, d_j = 0 .
+> $$
+>
+> But by (12.2.2), $\dim \operatorname{Hom}_G(S, kG) = \dim S \geq 1$, since a simple representation is nonzero. This contradiction shows that every simple representation is isomorphic to some $S_i$. As the $S_i$ are pairwise non-isomorphic, $S_1, \dots, S_r$ lists each isomorphism class of simple representations exactly once.
+>
+> **Conclusion.** By (12.2.1) and the two preceding paragraphs, as $G$-representations,
+>
+> $$
+> kG \cong \bigoplus_S S^{\oplus (\dim S / \dim \operatorname{Hom}_G(S, S))} ,
+> $$
+>
+> where $S$ runs over the isomorphism classes of simple representations, each listed once.
+
+^pf-75-8
+
+The divisibility is the equation $a_id_i = \dim S_i$ of the proof. Over $\mathbb{C}$, $\dim\operatorname{Hom}_G(S, S) = 1$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]) and the proposition is Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]].
+
+> [!example] Example §75.4: $\mathbb{R}[\mathbb{Z}/4\mathbb{Z}]$, Explicitly
+> Let $G = \mathbb{Z}/4\mathbb{Z}$ and $\mathbb{R}G$ the real regular representation, with basis $e_0, e_1, e_2, e_3$ and $h \cdot e_j = e_{h+j}$. Then
+>
+> $$
+> \mathbb{R}G = U_+ \oplus U_- \oplus W, \quad U_\pm = \mathbb{R}(e_0 \pm e_1 + e_2 \pm e_3), \quad W = \operatorname{span}(e_0 - e_2,\ e_1 - e_3),
+> $$
+>
+> with $G$ acting trivially on $U_+$, by $j \mapsto (-1)^j$ on $U_-$, and with $1$ acting on $W$ by the rotation by $\pi/2$ in the basis $(e_0 - e_2, e_1 - e_3)$; all three are simple.
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]]; next Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]].
+>
+> *Source: PS 12.2(2)*
+
+^ex-75-4
+
+> [!proof]+ Proof
+> *(As submitted.)* **The representation $\mathbb{R} G$.** Write $G = \mathbb{Z}/4\mathbb{Z} = \{0, 1, 2, 3\}$. Then $\mathbb{R} G$ is the real vector space with basis $e_0, e_1, e_2, e_3$, and $h \in G$ acts by $\rho(h) e_j = e_{h + j}$, indices taken mod $4$. Let $P = \rho(1)$. Then
+>
+> $$
+> P e_0 = e_1 , \quad P e_1 = e_2 , \quad P e_2 = e_3 , \quad P e_3 = e_0 ,
+> $$
+>
+> so in the basis $(e_0, e_1, e_2, e_3)$,
+>
+> $$
+> P = \begin{pmatrix} 0 & 0 & 0 & 1 \\ 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \end{pmatrix} .
+> $$
+>
+> Since $\rho$ is a homomorphism and $h = 1 + \dots + 1$ ($h$ times) in $\mathbb{Z}/4\mathbb{Z}$,
+>
+> $$
+> \rho(h) = \rho(1)^h = P^h \qquad (h = 0, 1, 2, 3) .
+> $$
+>
+> **Subrepresentations.** A subspace $U \subseteq \mathbb{R} G$ is a subrepresentation if and only if $PU \subseteq U$. Indeed, if $U$ is a subrepresentation, then $PU = \rho(1) U \subseteq U$. Conversely, if $PU \subseteq U$, then by induction $P^h U \subseteq U$ for all $h \geq 0$, so $\rho(h) U = P^h U \subseteq U$ for every $h \in G$.
+>
+> **The one-dimensional subrepresentations.** By the criterion above, a line $\mathbb{R} v$ ($v \neq 0$) is a subrepresentation if and only if $Pv = \lambda v$ for some $\lambda \in \mathbb{R}$. In that case $v = P^4 v = \lambda^4 v$, so $\lambda^4 = 1$ and $\lambda = \pm 1$. For $v = c_0 e_0 + c_1 e_1 + c_2 e_2 + c_3 e_3$,
+>
+> $$
+> Pv = c_3 e_0 + c_0 e_1 + c_1 e_2 + c_2 e_3 .
+> $$
+>
+> If $Pv = v$, comparing coefficients gives $c_3 = c_0$, $c_0 = c_1$, $c_1 = c_2$, $c_2 = c_3$, so all $c_j$ are equal and $v$ is a multiple of
+>
+> $$
+> v_+ = e_0 + e_1 + e_2 + e_3 .
+> $$
+>
+> If $Pv = -v$, comparing coefficients gives $c_3 = -c_0$, $c_0 = -c_1$, $c_1 = -c_2$, $c_2 = -c_3$; hence $c_1 = -c_0$, $c_2 = -c_1 = c_0$, $c_3 = -c_2 = -c_0$, and $v$ is a multiple of
+>
+> $$
+> v_- = e_0 - e_1 + e_2 - e_3 .
+> $$
+>
+> Conversely $P v_+ = v_+$ and $P v_- = -v_-$. Let $U_+ = \mathbb{R} v_+$ and $U_- = \mathbb{R} v_-$. These are subrepresentations, simple since they are one-dimensional, on which $h \in G$ acts by $1$ and by $(-1)^h$ respectively. They are not isomorphic, since $\rho(1)$ acts on them by the different scalars $1$ and $-1$. Moreover, every nonzero $v \in \mathbb{R} G$ with $Pv = \lambda v$ for some $\lambda \in \mathbb{R}$ lies in $U_+ \cup U_-$.
+>
+> **The two-dimensional subrepresentation.** Let
+>
+> $$
+> w_1 = e_0 - e_2 , \qquad w_2 = e_1 - e_3 , \qquad W = \operatorname{span}(w_1, w_2) .
+> $$
+>
+> Then
+>
+> $$
+> P w_1 = e_1 - e_3 = w_2 , \qquad P w_2 = e_2 - e_0 = -w_1 ,
+> $$
+>
+> so $PW \subseteq W$ and $W$ is a subrepresentation; in the basis $(w_1, w_2)$, $\rho(1)$ acts on $W$ by the rotation $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$.
+>
+> **$W$ is simple.** With respect to the standard inner product on $\mathbb{R} G = \mathbb{R}^4$, the vectors $v_+, v_-, w_1, w_2$ are nonzero and pairwise orthogonal. Hence $W \cap U_+ = W \cap U_- = \{0\}$. Since $\dim W = 2$, a nonzero proper subrepresentation of $W$ would be a line $\mathbb{R} v \subseteq W$ with $v \neq 0$ and $Pv = \lambda v$, $\lambda \in \mathbb{R}$; by the previous paragraph $v \in U_+ \cup U_-$, so $v \in W \cap (U_+ \cup U_-) = \{0\}$, a contradiction. Hence $W$ is simple. It is not isomorphic to $U_+$ or $U_-$, having a different dimension.
+>
+> **The decomposition.** The four pairwise orthogonal nonzero vectors $v_+, v_-, w_1, w_2$ are linearly independent, hence a basis of $\mathbb{R} G$. Therefore
+>
+> $$
+> \mathbb{R} G = U_+ \oplus U_- \oplus W ,
+> $$
+>
+> where $U_+ = \mathbb{R}(e_0 + e_1 + e_2 + e_3)$ is the trivial representation, $U_- = \mathbb{R}(e_0 - e_1 + e_2 - e_3)$ is the one-dimensional representation on which $1 \in \mathbb{Z}/4\mathbb{Z}$ acts by $-1$, and $W = \operatorname{span}(e_0 - e_2, e_1 - e_3)$ is the two-dimensional simple representation on which $1$ acts by rotation by $\pi/2$.
+
+^pf-ex-75-4
+
+These are the three simple real representations of $\mathbb{Z}/4\mathbb{Z}$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]), each once. That matches Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-8|§75.8]]: the rotation representation $W$ has $\dim\operatorname{Hom}_G(W, W) = 2$ (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]), so its multiplicity is $2/2 = 1$, while the one-dimensional ones have $1/1 = 1$.

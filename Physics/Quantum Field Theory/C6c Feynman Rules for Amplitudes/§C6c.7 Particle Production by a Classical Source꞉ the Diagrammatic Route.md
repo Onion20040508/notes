@@ -354,12 +354,94 @@ The contraction of fields with outgoing particles, in both normalizations, is [[
 
 ^rem-c6c-7-1
 
+## The two connected diagrams and the generating series
+
+Two results that [[§C6a.0 Setups and Observables|§C6a.0]] uses to sort setups and the meanings of a blob, and recalls there in one line each; they are proved here because their derivations use the source vertex ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^def-c6c-7-1|Def. §C6c.7.1]]), the contractions with outgoing particles ([[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]]) and the theorems above.
+
+> [!theorem] Theorem §C6c.7.8: The Connected Diagrams of a Switched Source Are Two Trees
+> In [[§C6a.0 Setups and Observables#^mod-c6a-0-1|Model §C6a.0.1]], with the source vertex of [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^def-c6c-7-1|Def. §C6c.7.1]] and outgoing particles $\langle\mathbf k_1\cdots\mathbf k_n|$ (in state $|0\rangle$), the connected diagrams are exactly
+>
+> $$
+> \times\!\!-\!\!\times\ : \ L = \int d^4x\,d^4y\,\bigl(ij(x)\bigr)\bigl(ij(y)\bigr)D_F(x - y) , \qquad \times\!\!-\!\!\mathbf k\ : \ \frac{i\tilde j(k)}{\sqrt{2E_{\mathbf k}}}\Big|_{k^0 = E_{\mathbf k}} ,
+> $$
+>
+> neither has a closed loop, and the exact amplitudes are $\mathcal A(\mathbf k_1, \dots, \mathbf k_n) = \prod_i\frac{i\tilde j(k_i)}{\sqrt{2E_{\mathbf k_i}}}\,e^{L/2}$ ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]]).
+>
+> *Model:* [[§C6a.0 Setups and Observables#^mod-c6a-0-1|Model §C6a.0.1]], states $\hat a^\dagger\cdots|0\rangle$ (not relativistically normalized); *applies:* exactly, all orders in $j$.
+>
+> *Source: Coleman p. 89 ("Model 1 Solved": the two connected diagrams $D_1$, $D_2$, $S(D_2) = 2$) · PHY 513, Problem Set 8, Problem 3(c)–(e) (the user's solution)*
+
+^thm-c6c-7-8
+
+> [!derivation]- Derivation
+> **Step 1** (what can end a line). A line is a contraction ([[§C6a.6 Normal Ordering and Contractions#^def-c6a-6-1|Def. §C6a.6.1]]) of two fields, each at a source vertex, or of a field with an outgoing particle ([[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]]). Two outgoing particles are never joined: with in state $|0\rangle$ there is no incoming particle to pair with, and $\langle\mathbf k|$ contracts only with a field.
+>
+> **Step 2** (counting ends). In a connected diagram let $V$ be the number of source vertices, $n_{\rm ext}$ the number of outgoing particles, $I$ the number of lines. Every source vertex has one leg and every outgoing particle one line, and every line has two ends:
+>
+> $$
+> 2I = V + n_{\rm ext} .
+> $$
+>
+> **Step 3** (connectedness). A connected graph on $N = V + n_{\rm ext}$ nodes has at least $N - 1$ edges:
+>
+> $$
+> \frac{V + n_{\rm ext}}{2} = I \ge V + n_{\rm ext} - 1 \quad\Longrightarrow\quad V + n_{\rm ext} \le 2 .
+> $$
+>
+> With at least one line, $V + n_{\rm ext} = 2$: $(V, n_{\rm ext}) = (2, 0)$, the line $L$ between two sources, or $(1, 1)$, a source joined to $\langle\mathbf k|$, whose factor $\int d^4x\,ij(x)\,e^{ik\cdot x}/\sqrt{2E_{\mathbf k}} = i\tilde j(k)/\sqrt{2E_{\mathbf k}}$ is Lemma §C6c.2.1 with [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|Def. §CA.4.1]]; $(0, 2)$ is excluded by Step 1.
+>
+> **Step 4** (no loops). The number of independent closed loops of a connected graph is $I - N + 1 = 1 - 2 + 1 = 0$ for both.
+>
+> **Step 5** (the amplitudes). Every diagram is a product of connected ones; the vacuum part exponentiates, $\sum_m\frac{L^m}{2^mm!} = e^{L/2}$ ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]], by [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]]), and each outgoing particle carries one source line, which is [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]].
+>
+> **What the derivation shows.** A source with one leg cannot build a loop, nor scatter a particle ("Mesons don't scatter off nailed down nucleons", Coleman p. 93): Model 1 is classical field theory plus the Poisson counting of its coherent state ([[§C2b.9 Particle Production by a Classical Source#^thm-c2b-9-3|Theorem §C2b.9.3]]).
+
+^der-c6c-7-8
+
+*Uses:* [[§C6a.6 Normal Ordering and Contractions#^def-c6a-6-1|Def. §C6a.6.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^def-c6c-7-1|Def. §C6c.7.1]], [[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]], [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]], [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|Def. §CA.4.1]]
+
+> [!example] Example §C6c.7.1: Meanings 2 and 3 for a Switched Source
+> ![[ph-qft-c6a-0-2.svg]]
+>
+> In [[§C6a.0 Setups and Observables#^mod-c6a-0-1|Model §C6a.0.1]] the correlators of meaning 3 are free, and meaning 2 reproduces the vacuum-persistence amplitude of [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]]:
+>
+> $$
+> Z[j] = \sum_{n\ge0}\frac{i^n}{n!}\int\prod_{l=1}^nd^4x_l\,j(x_l)\;\langle0|T\{\hat\phi_I(x_1)\cdots\hat\phi_I(x_n)\}|0\rangle = \exp\Bigl[-\frac12\int d^4x\,d^4y\,j(x)\,D_F(x - y)\,j(y)\Bigr] = e^{\mathcal A_2} .
+> $$
+>
+> **Step 1** (meaning 2 = meaning 3 here). With no other interaction, $\hat\phi_H = \hat\phi_I$ and $|\Omega\rangle = |0\rangle$; the series is the Taylor series of $\langle0|T\{\exp[i\int j\hat\phi_I]\}|0\rangle = \mathcal A(0)$ ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-1|Theorem §C6c.7.1]]) term by term ([[§C6a.3 The Time-Evolution Operator and Time Ordering#^def-c6a-3-1|Def. §C6a.3.1]]).
+>
+> **Step 2** (the free correlators). By [[§C6a.7 Wick's Theorem#^thm-c6a-7-3|Theorem §C6a.7.3]], $G^{(n)} = 0$ for $n$ odd and, for $n = 2m$, $G^{(2m)} = \sum_P\prod_{\{a,b\}\in P}D_F(x_a - x_b)$, a sum over the $\frac{(2m)!}{2^mm!}$ pairings ([[§CA.8 Pairings, Diagrams and Symmetry Factors#^thm-ca-8-1|Theorem §CA.8.1]]). For $m = 1, 2$:
+>
+> $$
+> G^{(2)} = D_F(x_1 - x_2) , \qquad G^{(4)} = D_F(x_1 - x_2)D_F(x_3 - x_4) + D_F(x_1 - x_3)D_F(x_2 - x_4) + D_F(x_1 - x_4)D_F(x_2 - x_3) .
+> $$
+>
+> **Step 3** (each pairing gives the same integral). The $j$'s are integrated symmetrically, so renaming the variables turns every pairing into the first one:
+>
+> $$
+> \int\prod_{l=1}^{2m}d^4x_l\,j(x_l)\prod_{\{a,b\}\in P}D_F(x_a - x_b) = \Bigl(\int d^4x\,d^4y\,j(x)D_F(x - y)j(y)\Bigr)^m \equiv J^m .
+> $$
+>
+> **Step 4** (the sum). With $i^{2m} = (-1)^m$:
+>
+> $$
+> Z[j] = \sum_{m\ge0}\frac{(-1)^m}{(2m)!}\cdot\frac{(2m)!}{2^mm!}\,J^m = \sum_{m\ge0}\frac1{m!}\Bigl(-\frac J2\Bigr)^m = e^{-J/2} ,
+> $$
+>
+> and $\mathcal A_2 = \frac{1}{2!}\int d^4x\,d^4y\,(ij(x))(ij(y))D_F(x - y) = -\frac J2 = \frac L2$ ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^def-c6c-7-1|Def. §C6c.7.1]]).
+>
+> *Source: Coleman pp. 151–154 · PHY 513, Problem Set 8, Problem 3(c)*
+
+^ex-c6c-7-1
+
 > [!abstract]- Mathematical background
 > Proved in CA; each line says what the physics above relies on.
 >
-> - [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]] — a vacuum sum over diagrams weighted by $1/S$ is the exponential of its connected part.
+> - [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]] — a vacuum sum over diagrams weighted by $1/S$ is the exponential of its connected part; $e^{L/2}$ in Theorem §C6c.7.8.
+> - [[§CA.8 Pairings, Diagrams and Symmetry Factors#^thm-ca-8-1|Theorem §CA.8.1]] — a set of $2m$ points has $\frac{(2m)!}{2^mm!}$ pairings, the count that turns the series of Example §C6c.7.1 into $e^{-J/2}$.
 > - [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-4|Theorem §CA.9.4]] — the counting of [[§CA.8 Pairings, Diagrams and Symmetry Factors|§CA.8]] holds for vertices with one leg, $|G_n| = n!$ (parts 1 and 4).
-> - [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|Def. §CA.4.1]] — the Fourier convention of $\tilde j(k)$.
+> - [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|Def. §CA.4.1]] — the Fourier convention of $\tilde j(k)$, also in the source line $i\tilde j(k)/\sqrt{2E_{\mathbf k}}$ of Theorem §C6c.7.8.
 > - [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-4|Theorem §CA.4.4]] — $\tilde j(-p) = \tilde j(p)^{\ast}$ for a real source.
 > - [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-6|Theorem §CA.4.6]] — the relabelling $\mathbf p \to -\mathbf p$ under $\int d^3p$.
 > - [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-6|Theorem §CA.7.6]], [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-2|Theorem §CA.7.2]] — the $i\varepsilon$ limit of the propagator denominator has the part $-i\pi\delta(p^2 - m^2)$ (Sokhotski–Plemelj), the real part of $\mathcal A_2$.
@@ -370,4 +452,4 @@ The contraction of fields with outgoing particles, in both normalizations, is [[
 > - $P(0) = e^{-\lambda}$ is the vacuum-persistence probability; at order $j^2$, $1 - P(0) = \lambda = P(1)$: the probability lost from the vacuum is the probability of emitting one particle, carried by the $\delta(p^2 - m^2)$ part of $D_F$ — [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-6|Theorem §CA.7.6]] (the $\delta(p^2 - m^2)$ part of $D_F$).
 > - The contraction of a field with an outgoing particle is the external-line rule of amplitudes: in relativistic normalization each external scalar line gives $e^{ip\cdot x}$, i.e. factor 1 after the vertex integral, as in the decay $\Phi \to \phi\phi$ — [[§C6b.6 Decay Kinematics#^ex-c6b-6-1|Example §C6b.6.1]], [[§C6c.1 Amplitudes from Correlation Functions#^thm-c6c-1-1|Theorem §C6c.1.1]].
 > - The $n!$ of the $n$-particle measure and the identical-particle factor $S_{\rm id}$ are one fact, the symmetry of bosonic states — [[§C6b.9 Evaluating the Cross Section#^thm-c6b-9-4|Theorem §C6b.9.4]], [[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-2|Theorem §C2a.4.2]].
-> - The same computation with $j$ a classical current and $\hat\phi$ the photon field gives the Poisson distribution of soft photons emitted by a classical charge (PS Problem 4.1's remark; bremsstrahlung, QFT C8a, planned) — [[§C2b.9 Particle Production by a Classical Source|§C2b.9]], Connections.
+> - The same computation with $j$ a classical current and $\hat\phi$ the photon field gives the Poisson distribution of soft photons emitted by a classical charge (PS Problem 4.1's remark; soft bremsstrahlung, PS §6.1, beyond the course; not in [[· C8a Quantum Electrodynamics|C8a]]) — [[§C2b.9 Particle Production by a Classical Source|§C2b.9]], Connections.

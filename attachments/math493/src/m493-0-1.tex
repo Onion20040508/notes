@@ -6,14 +6,15 @@
     num/.style={box, draw=teal!70!black, fill=teal!7, text width=4.0cm},
     sym/.style={box, draw=violet!70!black, fill=violet!6, text width=4.0cm},
     act/.style={box, draw=orange!80!black, fill=orange!8, text width=6.4cm},
+    rep/.style={box, draw=blue!60!black, fill=blue!5, text width=7.4cm},
     small/.style={text width=2.7cm},
     link/.style={-{Stealth[length=2mm]}, draw=black!40, thick},
     bridge/.style={font=\scriptsize, text=black!55, fill=white, inner sep=1pt},
   ]
-  \foreach \y/\t in {0/{Ch.\,1}, -1.5/{Ch.\,2,\,3}, -3.0/{Ch.\,4}, -4.5/{Ch.\,5}, -6.0/{Ch.\,6}, -7.5/{Ch.\,7,\,8}, -9.0/{Ch.\,8,\,9}, -10.75/{Ch.\,9}, -13.0/{Ch.\,10}}
+  \foreach \y/\t in {0/{Ch.\,1}, -1.5/{Ch.\,2,\,3}, -3.0/{Ch.\,4}, -4.5/{Ch.\,5}, -6.0/{Ch.\,6}, -7.5/{Ch.\,7,\,8}, -9.0/{Ch.\,8,\,9}, -10.75/{Ch.\,9,\,10}, -13.0/{Ch.\,9}, -14.5/{Ch.\,11}, -16.0/{Ch.\,12}, -17.5/{Ch.\,13}}
     \node[rotate=90, font=\scriptsize\bfseries, text=black!55] at (-7.3,\y) {\t};
-  \foreach \y in {-0.75,-2.25,-3.75,-5.25,-6.75,-8.25,-9.75,-12.1}
-    \draw[black!18, dashed] (-7.0,\y) -- (7.25,\y);
+  \foreach \y in {-0.75,-2.25,-3.75,-5.25,-6.75,-8.25,-9.75,-12.1,-13.75,-15.25,-16.75}
+    \draw[black!18, dashed] (-7.0,\y) -- (8.0,\y);
 
   \node[shared] (found) at (0,0) {\textbf{Foundations} \S1--\S5\\ groups, subgroups, order};
   \node[num] (num) at (-4.3,-1.5) {\textbf{Numbers} \S6--\S9\\ $\mathbb{Z}/n\mathbb{Z}$, $U_n$, CRT};
@@ -27,8 +28,12 @@
   \node[shared] (norm) at (4.3,-7.5) {\textbf{Normal} \S37--\S39\\ index two, kernels,\\ unions of classes};
   \node[shared] (quot) at (4.3,-9.0) {\textbf{Quotients} \S40--\S43\\ $G/\operatorname{Ker} \cong \operatorname{Im}$, simple groups};
   \node[shared] (char) at (-2.2,-9.0) {\textbf{Characters} \S46--\S47\\ homomorphisms to abelian groups};
-  \node[shared] (solv) at (4.3,-10.5) {\textbf{Solvable} \S48--\S50\\ abelian pieces, derived series};
-  \node[box, draw=orange!80!black, fill=orange!4, text width=4.6cm] (syl) at (-4.3,-13.0) {\textbf{Sylow} \S51--\S52\\ $p$-groups, Sylow's theorems};
+  \node[shared] (solv) at (0.7,-10.65) {\textbf{Solvable} \S48--\S53\\ abelian pieces, derived series};
+  \node[box, draw=orange!80!black, fill=orange!4, text width=4.6cm] (syl) at (-4.3,-13.0) {\textbf{Sylow} \S54--\S55\\ $p$-groups, Sylow's theorems};
+  \node[shared, text width=3.4cm] (semi) at (5.25,-10.65) {\textbf{Semidirect} \S57--\S60\\ direct products,\\ groups of order $pq$};
+  \node[rep] (reps) at (0,-14.5) {\textbf{Representations} \S61--\S65\\ subrepresentations, Maschke, simple pieces};
+  \node[rep] (rchar) at (0,-16.0) {\textbf{Characters of representations} \S66--\S74\\ invariant vectors, Schur, character tables};
+  \node[rep] (reg) at (0,-17.5) {\textbf{Regular representation} \S75--\S79\\ $\mathbb{C}G$, Peter--Weyl, group determinant};
 
   \draw[link] (found) -- node[bridge]{subgroups of $\mathbb{Z}$ are $n\mathbb{Z}$} (num);
   \draw[link] (found) -- node[bridge]{$S_X$} (sym);
@@ -44,8 +49,12 @@
   \draw[link] (norm) -- node[bridge]{$G/N$ is a group} (quot);
   \draw[link] (quot) -- node[bridge]{$G/[G,G]$} (char);
   \draw[link] (conj) -- node[bridge]{constant on classes} (char);
-  \draw[link, draw=violet!70!black] (sgn.east) -- (7.1,-4.5) -- (7.1,-11.55) -- node[bridge, text=violet!70!black]{$\operatorname{sgn}$ is a character} (-2.2,-11.55) -- (char.south);
-  \draw[link] (quot) -- node[bridge, pos=0.7]{abelian quotients} (solv);
+  \draw[link, draw=violet!70!black] (sgn.east) -- (7.3,-4.5) -- (7.3,-11.8) -- node[bridge, text=violet!70!black]{$\operatorname{sgn}$ is a character} (-2.2,-11.8) -- (char.south);
+  \draw[link] (quot) -- node[bridge, pos=0.5]{abelian quotients} (solv);
+  \draw[link] ($(quot.south)+(0.95,0)$) -- node[bridge]{$N \rtimes_\varphi S$} (semi.north);
   \draw[link] (char) -- node[bridge, pos=0.62]{$D_k(G)$} (solv);
   \draw[link, draw=orange!80!black] ($(conj.south)+(-1.9,0)$) -- node[bridge, text=orange!70!black, pos=0.62]{$p$-groups act} ($(syl.north)+(-1.9,0)$);
+  \draw[link, draw=blue!60!black] ($(mat.north east)+(-0.3,0)$) -- ++(0,0.27) -| (7.75,-14.5) -- node[bridge, text=blue!60!black]{$G \to GL(V)$} (reps.east);
+  \draw[link] (reps) -- node[bridge]{$\chi_V(g) = \operatorname{Tr}\rho_V(g)$} (rchar);
+  \draw[link] (rchar) -- node[bridge]{$\chi_{\mathbb{C}G}(g) = |G|\,\delta_{g,e}$} (reg);
 \end{tikzpicture}

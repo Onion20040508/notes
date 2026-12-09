@@ -11,9 +11,9 @@ The symmetric group $S_3$ of all permutations of $\{1, 2, 3\}$: six elements, na
 - Products of powers of the generators in a fixed order do not give $\langle g_1, g_2 \rangle$ ([[§4 Subgroups#^ex-4-3|§4]])
 - $S_3$ is the smallest group in which the fixed-order products fail ([[§4 Subgroups#^rem-4-2|§4]])
 - Elements in two-line and cycle notation, non-commutativity, and the multiplication table ([[§10 Cycle Notation and the Group S₃#^ex-10-1|§10]])
-- $S_3$ has exactly six subgroups ([[§13 The Symmetric Group S₃#^prop-13-1|§13]])
-- The subgroup lattice: orders $1, 2, 3, 6$ all divide $6$ ([[§13 The Symmetric Group S₃#^rem-13-1|§13]])
-- The mixed hypothesis revisited: conjugation relabels a transposition ([[§13 The Symmetric Group S₃#^ex-13-1|§13]])
+- $S_3$ has exactly six subgroups ([[§13 Subgroups of S₃#^prop-13-1|§13]])
+- The subgroup lattice: orders $1, 2, 3, 6$ all divide $6$ ([[§13 Subgroups of S₃#^rem-13-1|§13]])
+- The mixed hypothesis revisited: conjugation relabels a transposition ([[§13 Subgroups of S₃#^ex-13-1|§13]])
 - The multiplication table as a worksheet problem (WS 2.4) ([[§14 Multiplication Tables#^ex-14-5|§14]])
 - $S_3 \not\cong \mathbb{Z}/6\mathbb{Z}$, since one is abelian and the other is not ([[§16 Isomorphisms#^prop-16-3|§16]])
 - The trivial center re-proves $S_3 \not\cong \mathbb{Z}/6\mathbb{Z}$ ([[§16 Isomorphisms#^ex-16-2|Ex. §16.2]])
@@ -36,7 +36,7 @@ The symmetric group $S_3$ of all permutations of $\{1, 2, 3\}$: six elements, na
 - $S_3/A_3$ computed with the representatives $\{e, (2\,3)\}$ ([[§40 Quotient Groups#^ex-40-3|§40]])
 - The representatives $\{e, (2\,3)\}$ form a subgroup, so $S_3/A_3 \cong \langle (2\,3) \rangle$ ([[§40 Quotient Groups#^ex-40-4|Ex. §40.4]])
 - $AB$ need not be a subgroup: $A = \langle (1\,2) \rangle$, $B = \langle (1\,3) \rangle$ ([[§41 The First and Second Isomorphism Theorems#^ex-41-3|§41]])
-- $S_3$ as the quotient $S_4/K$ ([[§43 Simple Groups#^prop-43-10|§43]])
+- $S_3$ as the quotient $S_4/K$ ([[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41]])
 - $PSL_2(\mathbb{F}_2) \cong S_3$, which is not simple ([[§43 Simple Groups#^ex-43-3|§43]])
 - $\langle (1\,2) \rangle \cong S_3/A_3$, and $S_4/K \cong S_3$, by the Second Isomorphism Theorem ([[§45 S₃, S₄, A₄ and A₅#^ex-45-1|§45]])
 - The identity $S_3 \to S_3$ is not constant on conjugacy classes, so characters need an abelian target ([[§46 Characters#^ex-46-2|§46]])
@@ -45,7 +45,7 @@ The symmetric group $S_3$ of all permutations of $\{1, 2, 3\}$: six elements, na
 
 ## Chapter by chapter
 
-Revisit parts for $S_3$, chapter by chapter: [[§5 A Zoo of Subgroups#The Symmetric Group S₃|Chapter 1]] · [[§13 The Symmetric Group S₃#S₃ Earlier in This Chapter|Chapter 3]] · [[§19 S₃, ℤ∕nℤ and Uₙ#The Symmetric Group S₃|Chapter 4]] · [[§23 S₃, Aₙ, Uₙ and GLₙ#The Symmetric Group S₃|Chapter 5]] · [[§32 Linear Groups, the Cube, S₃ and A₄#The Symmetric Group S₃|Chapter 6]] · [[§36 S₃, S₄ and GLₙ#The Symmetric Group S₃|Chapter 7]] · [[§45 S₃, S₄, A₄ and A₅#The Symmetric Group S₃|Chapter 8]] · [[§53 S₃, S₄, Aₙ and GLₙ#The Symmetric Group S₃|Chapter 9]].
+Revisit parts for $S_3$, chapter by chapter: [[§5 A Zoo of Subgroups#The Symmetric Group S₃|Chapter 1]] · [[§13 Subgroups of S₃#S₃ Earlier in This Chapter|Chapter 3]] · [[§19 S₃, ℤ∕nℤ and Uₙ#The Symmetric Group S₃|Chapter 4]] · [[§23 S₃, Aₙ, Uₙ and GLₙ#The Symmetric Group S₃|Chapter 5]] · [[§32 Linear Groups, the Cube, S₃ and A₄#The Symmetric Group S₃|Chapter 6]] · [[§36 S₃, S₄ and GLₙ#The Symmetric Group S₃|Chapter 7]] · [[§45 S₃, S₄, A₄ and A₅#The Symmetric Group S₃|Chapter 8]] · [[§53 S₃, S₄, Aₙ and GLₙ#The Symmetric Group S₃|Chapter 9]].
 
 ## The mixed hypothesis $gh_1 = h_2g$ does not cancel
 ![[§2 First Consequences of the Axioms#^ex-2-1]]
@@ -63,13 +63,13 @@ Revisit parts for $S_3$, chapter by chapter: [[§5 A Zoo of Subgroups#The Symmet
 ![[§10 Cycle Notation and the Group S₃#^ex-10-1]]
 
 ## $S_3$ has exactly six subgroups
-![[§13 The Symmetric Group S₃#^prop-13-1]]
+![[§13 Subgroups of S₃#^prop-13-1]]
 
 ## The subgroup lattice: orders $1, 2, 3, 6$ all divide $6$
-![[§13 The Symmetric Group S₃#^rem-13-1]]
+![[§13 Subgroups of S₃#^rem-13-1]]
 
 ## The mixed hypothesis revisited: conjugation relabels a transposition
-![[§13 The Symmetric Group S₃#^ex-13-1]]
+![[§13 Subgroups of S₃#^ex-13-1]]
 
 ## The multiplication table as a worksheet problem (WS 2.4)
 ![[§14 Multiplication Tables#^ex-14-5]]
@@ -138,7 +138,7 @@ Revisit parts for $S_3$, chapter by chapter: [[§5 A Zoo of Subgroups#The Symmet
 ![[§41 The First and Second Isomorphism Theorems#^ex-41-3]]
 
 ## $S_3$ as the quotient $S_4/K$
-![[§43 Simple Groups#^prop-43-10]]
+![[§41 The First and Second Isomorphism Theorems#^prop-41-3]]
 
 ## $PSL_2(\mathbb{F}_2) \cong S_3$, which is not simple
 ![[§43 Simple Groups#^ex-43-3]]

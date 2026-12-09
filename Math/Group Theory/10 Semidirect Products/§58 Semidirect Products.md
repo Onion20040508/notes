@@ -17,7 +17,7 @@ tags: [group-theory, math493]
 ^def-58-1
 
 > [!example] Example §58.1: $S_3$ and $S_n$
-> $G = S_3$, $N = A_3 = \langle (1\,2\,3) \rangle$ (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|§21.3]]) and $S = \langle (1\,2) \rangle$. Here $A_3 \trianglelefteq S_3$, having index $2$ (Proposition [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]]); $A_3 \cap S = \{e\}$, since $(1\,2)$ is odd (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|§21.2]]); and $A_3S = S_3$, since $A_3S$ is a subgroup (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]]) containing subgroups of orders $3$ and $2$, so its order is divisible by $6$ ([[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]]). So $S_3$ is the semidirect product of $A_3$ and $\langle (1\,2) \rangle$. It is not a direct product: $S$ is not normal, as $(1\,3)(1\,2)(1\,3) = (2\,3) \notin S$. The same argument shows that $S_n$ ($n \geq 2$) is the semidirect product of $A_n$ and $\langle (1\,2) \rangle$ (not from class).
+> $G = S_3$, $N = A_3 = \langle (1\,2\,3) \rangle$ (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|§21.3]]) and $S = \langle (1\,2) \rangle$. Here $A_3 \trianglelefteq S_3$, having index $2$ (Proposition [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]]); $A_3 \cap S = \{e\}$, since $(1\,2)$ is odd (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|§21.2]]); and $A_3S = S_3$, since $A_3S$ is a subgroup (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]) containing subgroups of orders $3$ and $2$, so its order is divisible by $6$ ([[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]]). So $S_3$ is the semidirect product of $A_3$ and $\langle (1\,2) \rangle$. It is not a direct product: $S$ is not normal, as $(1\,3)(1\,2)(1\,3) = (2\,3) \notin S$. Likewise $S_n$ ($n \geq 2$) is the semidirect product of $A_n$ and $\langle (1\,2) \rangle$ (not from class): $A_n \cap \langle (1\,2) \rangle = \{e\}$ as before, and $A_n\langle (1\,2) \rangle$ is a subgroup properly containing $A_n$, which has index $2$, so it is all of $S_n$.
 >
 > *Source: lecture 10/26*
 
@@ -32,7 +32,7 @@ tags: [group-theory, math493]
 
 > [!example] Example §58.2: $\mathbb{Z}/6\mathbb{Z}$ and $S_3$: Same $N$ and $S$, Different Groups
 > $\mathbb{Z}/3\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z} \cong \mathbb{Z}/6\mathbb{Z}$ and $S_3$ are both semidirect products of a normal subgroup of order $3$ and a subgroup of order $2$, but they are not isomorphic.
-> - *$\mathbb{Z}/6\mathbb{Z}$.* Take $N = \{0, 2, 4\}$ of order $3$ and $S = \{0, 3\}$ of order $2$. $N$ is normal since the group is abelian; $N \cap S = \{0\}$; and $N + S$ is a subgroup (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]]) whose order is divisible by $3$ and $2$ (Lagrange), hence is $6$. (Here $S$ is normal too, and $\mathbb{Z}/6\mathbb{Z} \cong \mathbb{Z}/3\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ by Theorem [[§57 Internal and External Direct Products#^thm-57-1|§57.1]].)
+> - *$\mathbb{Z}/6\mathbb{Z}$.* Take $N = \{0, 2, 4\}$ of order $3$ and $S = \{0, 3\}$ of order $2$. $N$ is normal since the group is abelian; $N \cap S = \{0\}$; and $N + S$ is a subgroup (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]) whose order is divisible by $3$ and $2$ (Lagrange), hence is $6$. (Here $S$ is normal too, and $\mathbb{Z}/6\mathbb{Z} \cong \mathbb{Z}/3\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ by Theorem [[§57 Internal and External Direct Products#^thm-57-1|§57.1]].)
 > - *$S_3$.* $N = A_3$ and $S = \langle (1\,2) \rangle$, by Example [[§58 Semidirect Products#^ex-58-1|§58.1]].
 > - *Not isomorphic.* $\mathbb{Z}/6\mathbb{Z}$ is abelian and $S_3$ is not: $(1\,2)(2\,3) = (1\,2\,3) \neq (1\,3\,2) = (2\,3)(1\,2)$.
 >
@@ -52,11 +52,11 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* this is the Second Isomorphism Theorem.
 >
-> By the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]]), $G/N = SN/N \cong S/(S \cap N) = S/\{e\} \cong S$ (here $SN = NS$, as $N$ is normal). Explicitly, $s \mapsto sN$ is an isomorphism $S \to G/N$.
+> By the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]]), $G/N = SN/N \cong S/(S \cap N) = S/\{e\} \cong S$ (here $SN = NS$, as $N$ is normal). Explicitly, $s \mapsto sN$ is an isomorphism $S \to G/N$.
 
 ^pf-58-1
 
-*Uses:* [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]]
+*Uses:* [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]]
 
 > [!theorem] Proposition §58.2: Unique Factorization $g = ns$
 > In an internal semidirect product, every $g \in G$ can be written in exactly one way as $g = ns$ with $n \in N$ and $s \in S$.
@@ -236,11 +236,11 @@ tags: [group-theory, math493]
 > gSg^{-1} = n\,(sSs^{-1})\,n^{-1} = nSn^{-1} = S,
 > $$
 >
-> and $S$ is normal. Conversely, if $S$ is normal, then $N$ and $S$ are normal subgroups with $N \cap S = \{e\}$, and Normal Subgroups with Trivial Intersection Commute (Proposition [[§47 Commutators#^prop-47-8|§47.8]]) shows that they commute.
+> and $S$ is normal. Conversely, if $S$ is normal, then $N$ and $S$ are normal subgroups with $N \cap S = \{e\}$, and Normal Subgroups with Trivial Intersection Commute (Proposition [[§47 Commutators#^prop-47-9|§47.9]]) shows that they commute.
 
 ^pf-58-7
 
-*Uses:* [[§58 Semidirect Products#^def-58-2|Def. §58.2]], [[§3 Basic Examples of Groups#^def-3-2|Def. §3.2]], [[§47 Commutators#^prop-47-8|§47.8]]
+*Uses:* [[§58 Semidirect Products#^def-58-2|Def. §58.2]], [[§3 Basic Examples of Groups#^def-3-2|Def. §3.2]], [[§47 Commutators#^prop-47-9|§47.9]]
 
 Together with Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]](1), this recovers Theorem [[§57 Internal and External Direct Products#^thm-57-1|§57.1]] (WS 11.1).
 
@@ -284,3 +284,17 @@ Together with Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]](1), this rec
 > *Source: lecture 10/26*
 
 ^rem-58-3
+
+> [!theorem] Corollary §58.8: Semidirect Products of Solvable Groups Are Solvable
+> Let $\varphi: S \to \operatorname{Aut}(N)$ be a homomorphism. Then $N \rtimes_\varphi S$ is solvable if and only if $N$ and $S$ are solvable.
+>
+> *Source: not from class*
+
+^cor-58-8
+
+> [!proof]+ Proof
+> By Internal and External Semidirect Products Agree (Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]](2)), $N \rtimes_\varphi S$ is the internal semidirect product of its subgroups $\tilde N \cong N$ and $\tilde S \cong S$, with $\tilde N$ normal. By The Quotient by $N$ (Proposition [[§58 Semidirect Products#^prop-58-1|§58.1]]), $(N \rtimes_\varphi S)/\tilde N \cong \tilde S \cong S$. Being solvable is preserved by isomorphisms, since an isomorphism carries a chain with abelian quotients to one. So by Corollary [[§48 Solvable Groups#^cor-48-8|§48.8]], $N \rtimes_\varphi S$ is solvable if and only if $\tilde N \cong N$ and $S$ are solvable.
+
+^pf-58-8
+
+*Uses:* [[§58 Semidirect Products#^thm-58-6|§58.6]], [[§58 Semidirect Products#^prop-58-1|§58.1]], [[§48 Solvable Groups#^cor-48-8|§48.8]]

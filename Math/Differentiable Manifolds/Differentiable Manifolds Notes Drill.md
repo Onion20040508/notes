@@ -4336,7 +4336,7 @@ $(F^\ast\theta)_p(v) = \theta_{F(p)}(F_{\ast p}v)$, see Definition [[§53 One-Fo
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§53 One-Forms#^def-53-7|§53.7]], Definition [[§53 One-Forms#^def-53-8|§53.8]]; the remark *Vector Fields Do Not Push Forward* in [[§59 Related Vector Fields|§59]].
-> - Q2: Proposition [[§53 One-Forms#^prop-53-6|§53.6]]. Q3: Corollary [[§53 One-Forms#^cor-53-5|§53.5]]. Q4: $dt$.
+> - Q2: Proposition [[§53 One-Forms#^prop-53-8|§53.8]]. Q3: Corollary [[§53 One-Forms#^cor-53-7|§53.7]]. Q4: $dt$.
 
 ## Proofs T10
 
@@ -4549,7 +4549,7 @@ If $\theta=\sum_j\theta_j\,dx^j=df$ on a chart domain, then $\partial\theta_j/\p
 
 #### Pullback commutes with $d$ · P2
 
-For $F:M\to N$ smooth and $f\in C^\infty(N)$, $F^\ast(df)=d(F^\ast f)$, where $(F^\ast\theta)_p(v)=\theta_{F(p)}(F_{\ast p}v)$ and $F^\ast f=f\circ F$, see Corollary [[§53 One-Forms#^cor-53-5|§53.5]]. *Source: Lecture 15 ("the pullback map commutes with $d$").*
+For $F:M\to N$ smooth and $f\in C^\infty(N)$, $F^\ast(df)=d(F^\ast f)$, where $(F^\ast\theta)_p(v)=\theta_{F(p)}(F_{\ast p}v)$ and $F^\ast f=f\circ F$, see Corollary [[§53 One-Forms#^cor-53-7|§53.7]]. *Source: Lecture 15 ("the pullback map commutes with $d$").*
 
 ^nd-cor-51-4
 
@@ -4569,7 +4569,7 @@ For $F:M\to N$ smooth and $f\in C^\infty(N)$, $F^\ast(df)=d(F^\ast f)$, where $(
 
 #### Pullbacks in coordinates · P3
 
-In charts $(x^i)$ on $M$ and $(y^j)$ on $N$ with $F^j=y^j\circ F$: $F^\ast(\sum_j\theta_j\,dy^j)=\sum_i(\sum_j(\theta_j\circ F)\,\partial F^j/\partial x^i)\,dx^i$; in particular $F^\ast\theta$ is smooth, see Proposition [[§53 One-Forms#^prop-53-6|§53.6]]. *Source: filled in.*
+In charts $(x^i)$ on $M$ and $(y^j)$ on $N$ with $F^j=y^j\circ F$: $F^\ast(\sum_j\theta_j\,dy^j)=\sum_i(\sum_j(\theta_j\circ F)\,\partial F^j/\partial x^i)\,dx^i$; in particular $F^\ast\theta$ is smooth, see Proposition [[§53 One-Forms#^prop-53-8|§53.8]]. *Source: filled in.*
 
 ^nd-prop-51-5
 
@@ -4645,8 +4645,8 @@ A smooth map $\mathbf{X} : M \to TM$ with $\mathbf{X}(p) \in T_pM$ for every $p$
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§56 Vector Fields#^def-56-1|§56.1]]; Q2: Proposition [[§56 Vector Fields#^prop-56-1|§56.1]].
-> - Q3: $p \mapsto \mathbf{1}_{p > 0}\,\partial/\partial r|_p$ (not in the notes); Lemma [[§56 Vector Fields#^lem-56-11|§56.11]] ($\mathbf{X}f$ smooth for every $f$).
-> - Q4: Lemma [[§56 Vector Fields#^lem-56-4|§56.4]], Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]. Q5: the trivialization frame, the remark *Trivializations and Frames* in [[§51 The Tangent Bundle|§51]].
+> - Q3: $p \mapsto \mathbf{1}_{p > 0}\,\partial/\partial r|_p$ (not in the notes); Lemma [[§56 Vector Fields#^lem-56-14|§56.14]] ($\mathbf{X}f$ smooth for every $f$).
+> - Q4: Lemma [[§56 Vector Fields#^lem-56-4|§56.4]], Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]. Q5: the trivialization frame, the remark *Trivializations and Frames* in [[§51 The Tangent Bundle|§51]].
 
 #### Derivation of $C^\infty(M)$ · P2
 
@@ -4660,8 +4660,8 @@ An $\mathbb{R}$-linear $D : C^\infty(M) \to C^\infty(M)$ with $D(fg) = f\,Dg + g
 - [ ] Q4 **[why]** Is the composite $\mathbf{X} \circ \mathbf{Y}$ of two derivations a derivation? What is the correction term?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§56 Vector Fields#^def-56-4|§56.4]], Definition [[§56 Vector Fields#^def-56-7|§56.7]], Definition [[§56 Vector Fields#^def-56-9|§56.9]]; Q2: Lemma [[§56 Vector Fields#^lem-56-9|§56.9]] (a bump function, Definition [[§56 Vector Fields#^def-56-12|§56.12]]).
-> - Q3: Proposition [[§56 Vector Fields#^prop-56-10|§56.10]] ($\mathbf{X}_p[f] = (D\tilde f)(p)$ with $\tilde f$ a global representative, Corollary [[§56 Vector Fields#^cor-56-8|§56.8]]).
+> - Definition [[§56 Vector Fields#^def-56-4|§56.4]], Definition [[§56 Vector Fields#^def-56-7|§56.7]], Definition [[§56 Vector Fields#^def-56-9|§56.9]]; Q2: Lemma [[§56 Vector Fields#^lem-56-12|§56.12]] (a bump function, Definition [[§56 Vector Fields#^def-56-12|§56.12]]).
+> - Q3: Proposition [[§56 Vector Fields#^prop-56-13|§56.13]] ($\mathbf{X}_p[f] = (D\tilde f)(p)$ with $\tilde f$ a global representative, Corollary [[§56 Vector Fields#^cor-56-8|§56.8]]).
 > - Q4: no; $\mathbf{X}\mathbf{Y}(fg)$ has the extra terms $(\mathbf{X}f)(\mathbf{Y}g) + (\mathbf{Y}f)(\mathbf{X}g)$, which cancel in the bracket, Lemma [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]].
 
 #### Bump function · P2
@@ -4677,7 +4677,7 @@ A compactly supported smooth $\chi$ with $\chi \equiv 1$ near $p$, see Definitio
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§56 Vector Fields#^def-56-10|§56.10]], Definition [[§56 Vector Fields#^def-56-11|§56.11]], Definition [[§56 Vector Fields#^def-56-12|§56.12]]; existence: Corollary [[§56 Vector Fields#^cor-56-7|§56.7]] (quoted; Uribe: lower priority).
-> - Q2: smoothness of the extension at points of $\partial U$ needs $\chi = 0$ on a neighbourhood of them. Q3: Corollary [[§56 Vector Fields#^cor-56-8|§56.8]], Lemma [[§56 Vector Fields#^lem-56-9|§56.9]], Proposition [[§28 Derivations and the Abstract Tangent Space#^prop-28-3|§28.3]].
+> - Q2: smoothness of the extension at points of $\partial U$ needs $\chi = 0$ on a neighbourhood of them. Q3: Corollary [[§56 Vector Fields#^cor-56-8|§56.8]], Lemma [[§56 Vector Fields#^lem-56-12|§56.12]], Proposition [[§28 Derivations and the Abstract Tangent Space#^prop-28-3|§28.3]].
 > - Q4: $\chi(x) = \dfrac{h(2 - |x|)}{h(2 - |x|) + h(|x| - 1)}$, equal to $1$ on $[-1, 1]$ (not in the notes; check it).
 
 #### Lie bracket of vector fields · P2
@@ -4764,7 +4764,7 @@ For a section $\mathbf X$ of $TM$ (not assumed smooth) and a chart $(U,(x^j))$: 
 > - Universal formula (Theorem [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]]) and Proposition [[§32 The Cotangent Space#^prop-32-2|§32.2]].
 > - $\tilde\varphi\circ\mathbf X\circ\varphi^{-1}(r)=(r,\mathbf X^1(\varphi^{-1}(r)),\dots,\mathbf X^m(\varphi^{-1}(r)))$.
 > - Continuity: $\mathbf X=\tilde\varphi^{-1}\circ(\tilde\varphi\circ\mathbf X\circ\varphi^{-1})\circ\varphi$ (Proposition [[§51 The Tangent Bundle#^prop-51-4|§51.4]]).
-> - Q5: Proposition [[§56 Vector Fields#^prop-56-10|§56.10]] step 4 and Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]] build a section first and prove smoothness after.
+> - Q5: Proposition [[§56 Vector Fields#^prop-56-13|§56.13]] step 4 and Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]] build a section first and prove smoothness after.
 
 #### A vector field is a derivation · P2
 
@@ -4783,7 +4783,7 @@ For $\mathbf X\in\mathfrak X(M)$, $D_{\mathbf X}f:p\mapsto\mathbf X_p[f]$ is smo
 > - $\mathbf X_p=\sum_j\mathbf X^j(p)\,\partial/\partial x^j|_p$ applied to $[f]$.
 > - $\mathbf X^j$ smooth by Proposition [[§56 Vector Fields#^prop-56-1|§56.1]]; $f_\varphi$ smooth.
 > - The germ of $fg$ is $[f][g]$ (Proposition [[§27 Germs#^prop-27-2|§27.2]]); Leibniz rule of $\mathbf X_p$ (Definition [[§28 Derivations and the Abstract Tangent Space#^def-28-1|§28.1]]).
-> - Q5: smoothness of $D_{\mathbf X}f$ (an operator on $C^\infty(M)$ must land in $C^\infty(M)$); compare Lemma [[§56 Vector Fields#^lem-56-11|§56.11]].
+> - Q5: smoothness of $D_{\mathbf X}f$ (an operator on $C^\infty(M)$ must land in $C^\infty(M)$); compare Lemma [[§56 Vector Fields#^lem-56-14|§56.14]].
 
 #### Every germ has a global representative · P2
 
@@ -4804,7 +4804,7 @@ If $f\in C^\infty(U)$ represents a germ at $p$ and $\chi$ is a bump function at 
 
 #### Derivations are local · P2
 
-Every derivation $D$ of $C^\infty(M)$ is local: if $f|_U=g|_U$ for an open $U$, then $(Df)|_U=(Dg)|_U$, see Lemma [[§56 Vector Fields#^lem-56-9|§56.9]]. *Source: Lecture 16, in full ("you'll see how incredibly powerful the product rule is").*
+Every derivation $D$ of $C^\infty(M)$ is local: if $f|_U=g|_U$ for an open $U$, then $(Df)|_U=(Dg)|_U$, see Lemma [[§56 Vector Fields#^lem-56-12|§56.12]]. *Source: Lecture 16, in full ("you'll see how incredibly powerful the product rule is").*
 
 ^nd-lem-53-6
 
@@ -4822,7 +4822,7 @@ Every derivation $D$ of $C^\infty(M)$ is local: if $f|_U=g|_U$ for an open $U$, 
 
 #### Derivations are vector fields · P2
 
-Every derivation $D$ of $C^\infty(M)$ is $D_{\mathbf X}$ for a unique $\mathbf X\in\mathfrak X(M)$, see Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]. *Source: Lecture 16, in the lecture's steps; the smoothness details ("I'm going to skip a little bit the details"), the derivation property of $\mathbf X_p$ and uniqueness are filled in.* **[class exercise, Lecture 16]**
+Every derivation $D$ of $C^\infty(M)$ is $D_{\mathbf X}$ for a unique $\mathbf X\in\mathfrak X(M)$, see Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]. *Source: Lecture 16, in the lecture's steps; the smoothness details ("I'm going to skip a little bit the details"), the derivation property of $\mathbf X_p$ and uniqueness are filled in.* **[class exercise, Lecture 16]**
 
 ^nd-prop-53-7
 
@@ -4837,14 +4837,14 @@ Every derivation $D$ of $C^\infty(M)$ is $D_{\mathbf X}$ for a unique $\mathbf X
 > [!tip]- Hints: route of the proof in the notes
 > - Strategy: S11, S9.
 > - $\mathbf X_p(\gamma)=(Df)(p)$ with $[f]=\gamma$, $f\in C^\infty(M)$ (Corollary [[§56 Vector Fields#^cor-56-8|§56.8]]).
-> - Two representatives agree on an open $W\ni p$; Lemma [[§56 Vector Fields#^lem-56-9|§56.9]].
+> - Two representatives agree on an open $W\ni p$; Lemma [[§56 Vector Fields#^lem-56-12|§56.12]].
 > - Linearity and Leibniz of $D$ evaluated at $p$.
 > - Smoothness: $\mathbf X^j(q)=\mathbf X_q(x^j)=D(\tilde x^j)(q)$ for $q\in V$, a smooth function; Proposition [[§56 Vector Fields#^prop-56-1|§56.1]].
 > - Tangent vectors act on germs (local), $D$ acts on global functions.
 
 #### A smoothness criterion for vector fields · P2
 
-A section $\mathbf X$ of $TM$ is smooth iff $\mathbf Xf:p\mapsto\mathbf X_p[f]$ is smooth for every $f\in C^\infty(M)$, see Lemma [[§56 Vector Fields#^lem-56-11|§56.11]]. *Source: filled in, for Lecture 17's theorem on Lie algebras (the argument is step 4 of Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]; Lecture 18 used it).*
+A section $\mathbf X$ of $TM$ is smooth iff $\mathbf Xf:p\mapsto\mathbf X_p[f]$ is smooth for every $f\in C^\infty(M)$, see Lemma [[§56 Vector Fields#^lem-56-14|§56.14]]. *Source: filled in, for Lecture 17's theorem on Lie algebras (the argument is step 4 of Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]; Lecture 18 used it).*
 
 ^nd-lem-53-8
 
@@ -4895,7 +4895,7 @@ For $\mathbf X,\mathbf Y\in\mathfrak X(M)$, $[\mathbf X,\mathbf Y]f=\mathbf X(\m
 > - Strategy: algebra with the product rule; S9.
 > - $\mathbf Yf$ is smooth (Lemma [[§56 Vector Fields#^lem-56-4|§56.4]]), so $\mathbf X(\mathbf Yf)$ is.
 > - Cross terms $\mathbf Xf\,\mathbf Yg$ and $\mathbf Xg\,\mathbf Yf$ appear in both expansions and cancel.
-> - Proposition [[§56 Vector Fields#^prop-56-10|§56.10]].
+> - Proposition [[§56 Vector Fields#^prop-56-13|§56.13]].
 > - Q6: $\mathbf X\mathbf Y(fg)$ contains $\mathbf Xf\,\mathbf Yg+\mathbf Xg\,\mathbf Yf$; it is second order.
 
 #### A bracket in the plane · P2
@@ -4911,7 +4911,7 @@ For $\mathbf X=a\,\partial_x$, $\mathbf Y=b\,\partial_y$ on $\mathbb{R}^2$: $[\m
 - [ ] Q5 **[why]** Compute $[\partial_x,x\,\partial_y]$ and $[\partial_x,\partial_y]$. Is the bracket of two fields with constant coefficients always zero? Is the bracket $C^\infty(M)$-bilinear?
 
 > [!tip]- Hints: route of the proof in the notes
-> - A field is determined by its operator (uniqueness in Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]).
+> - A field is determined by its operator (uniqueness in Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]).
 > - $\mathbf X\mathbf Yf=a\,b_x f_y+ab\,f_{yx}$, $\mathbf Y\mathbf Xf=b\,a_y f_x+ba\,f_{xy}$.
 > - Clairaut.
 > - Q5: $[\partial_x,x\partial_y]=\partial_y$; $[\mathbf X,g\mathbf Y]=g[\mathbf X,\mathbf Y]+(\mathbf Xg)\mathbf Y$, so not $C^\infty$-bilinear.
@@ -4965,7 +4965,7 @@ $(\mathfrak X(M),[\cdot,\cdot])$ is a Lie algebra, see Corollary [[§58 Lie Brac
 
 > [!tip]- Hints: route of the proof in the notes
 > - Proposition [[§58 Lie Bracket and Lie Algebra#^prop-58-4|§58.4]] for the operators.
-> - Injective: uniqueness in Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]; closure under brackets: Lemma [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]].
+> - Injective: uniqueness in Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]; closure under brackets: Lemma [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]].
 > - An identity between fields holds once it holds between their operators.
 
 #### Related fields as operators · P2
@@ -5035,7 +5035,7 @@ For a diffeomorphism $F$, $F_\ast\mathbf X$ (with $(F_\ast\mathbf X)_q=dF_{F^{-1
 
 > [!tip]- Hints: route of the proof in the notes
 > - $(F_\ast\mathbf X)_q[g]=\mathbf X_p[g\circ F]$, $p=F^{-1}(q)$.
-> - Smoothness: Lemma [[§56 Vector Fields#^lem-56-11|§56.11]], since $F^{-1}$ is smooth.
+> - Smoothness: Lemma [[§56 Vector Fields#^lem-56-14|§56.14]], since $F^{-1}$ is smooth.
 > - Uniqueness: $F$ is onto, so every $q$ is some $F(p)$.
 
 #### Diffeomorphisms preserve brackets · P4
@@ -5071,7 +5071,7 @@ A topological group with a smooth structure in which multiplication and inversio
 - [ ] Q5 **[use]** Why does every Lie group have $T_gG = (L_g)_{\ast e}(T_eG)$, so that it is parallelizable?
 
 > [!tip]- Hints: where it lives, examples
-> - Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]], Definition [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|§11.1]]; Q2: Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]] (restriction of smooth maps to a regular submanifold, Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]]); Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]].
+> - Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]], Definition [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|§11.1]]; Q2: Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]] (restriction of smooth maps to a regular submanifold, Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]]); Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-4|§61.4]].
 > - Q3: Lemma [[§60 Lie Groups and Left-Invariant Vector Fields#^lem-60-4|§60.4]] (inverse $L_{g^{-1}}$). Q4: no, the remark *Nonlinear Groups* in [[§60 Lie Groups and Left-Invariant Vector Fields|§60]].
 > - Q5: left-invariant extension, Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]], Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]].
 
@@ -5107,7 +5107,7 @@ $\mathfrak{g}$, the left-invariant vector fields with the bracket of vector fiel
 
 > [!tip]- Hints: where it lives, examples
 > - Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-4|§60.4]], Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|§60.6]]; Q2: Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-9|§60.9]]. Q3: Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]].
-> - Q4: Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]]. Q5: Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]], Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]], Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]], Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]].
+> - Q4: Corollary [[§60 Lie Groups and Left-Invariant Vector Fields#^cor-60-6|§60.6]]. Q5: Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]], Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]], Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]], Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]].
 
 #### The classical groups are Lie groups
 
@@ -5209,7 +5209,7 @@ For $v\in T_eG$ and $f\in C^\infty(G)$, with $\varphi(g,x)=f(gx)$: $\mathbf X^vf
 - [ ] Q5 **[why]** Why is "$\mathbf X^vf$ is a well-defined function" true even before smoothness of $\mathbf X^v$ is known, and why is smoothness of $\varphi$ in *both* variables essential?
 
 > [!tip]- Hints: route of the proof in the notes
-> - Strategy: S11, smoothness criterion Lemma [[§56 Vector Fields#^lem-56-11|§56.11]].
+> - Strategy: S11, smoothness criterion Lemma [[§56 Vector Fields#^lem-56-14|§56.14]].
 > - $d(L_g)_e(v)[f]=v[f\circ L_g]$ (Definition [[§28 Derivations and the Abstract Tangent Space#^def-28-6|§28.6]]).
 > - $\varphi=f\circ\mu$; Definition [[§31 Tangent Vectors as Velocities of Curves#^def-31-3|§31.3]] and Proposition [[§31 Tangent Vectors as Velocities of Curves#^prop-31-10|§31.10]](3).
 > - A partial derivative of a function smooth in $(g,x)$ is smooth in $g$; smoothness of $f\circ L_g$ for each fixed $g$ would not be enough.
@@ -5274,7 +5274,7 @@ For a Lie group morphism $F:H\to G$ and $A\in T_eH$, the left-invariant extensio
 
 ^nd-lem-57-9
 
-- [ ] Q1 **[state]** State the lemma. **[def]** Define a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]).
+- [ ] Q1 **[state]** State the lemma. **[def]** Define a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]).
 - [ ] Q2 Why is $F(e)=e$?
 - [ ] Q3 Why does $F\circ L_h=L_{F(h)}\circ F$ hold, and what does the chain rule give at $e$?
 - [ ] Q4 Chase $A$ along the two routes of the square of differentials.

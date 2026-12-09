@@ -318,3 +318,109 @@ The proof of Dunford's theorem at a glance, with $q_h$ the difference quotient a
 > [!remark]- Connections
 > - The scalar theorems that carry over once a function is known to be analytic: [[Cauchy–Goursat Theorem]], [[Liouville's Theorem]] (Complex Variables).
 
+## Integrals of Vector-Valued Functions
+
+In the proof of Dunford's theorem every contour integral was the integral of a scalar function $\ell(f(\zeta))$. The integral of $f$ itself, with values in $X$, is defined by Riemann sums, as for scalar functions; completeness of $X$ makes the sums converge.
+
+> [!definition] Definition §47.3: Riemann Integral of a Continuous Vector-Valued Function
+> Let $X$ be a Banach space and $g : [a, b] \to X$ continuous. A **tagged partition** $P$ of $[a, b]$ is $a = t_0 < t_1 < \cdots < t_N = b$ together with points $\xi_k \in [t_{k-1}, t_k]$; its mesh is $|P| = \max_k (t_k - t_{k-1})$, and its Riemann sum is
+>
+> $$
+> S(g, P) = \sum_{k=1}^N g(\xi_k)\, (t_k - t_{k-1}) \in X .
+> $$
+>
+> The **integral** $\int_a^b g(t)\, dt$ is the vector $w \in X$ such that $S(g, P_n) \to w$ for every sequence of tagged partitions $P_n$ with $|P_n| \to 0$.
+>
+> *Source: not from lecture · filled in*
+
+^def-47-3
+
+> [!theorem] Lemma §47.4: The Integral Exists and Commutes with Functionals
+> Let $X$ be a Banach space and $g : [a, b] \to X$ continuous. Then $\int_a^b g(t)\, dt$ exists, and
+>
+> 1. $\ell\bigl( \int_a^b g(t)\, dt \bigr) = \int_a^b \ell(g(t))\, dt$ for every $\ell \in X'$;
+> 2. $\bigl\| \int_a^b g(t)\, dt \bigr\| \le (b - a) \max_{t \in [a, b]} \|g(t)\|$.
+>
+> *Source: not from lecture · filled in*
+
+^lem-47-4
+
+> [!proof]+ Proof
+> **Step 1: $g$ is uniformly continuous.** Let $\varepsilon > 0$. If no $\delta > 0$ gave $\|g(s) - g(t)\| < \varepsilon$ for all $|s - t| < \delta$, there would be $s_n, t_n$ with $|s_n - t_n| < \frac1n$ and $\|g(s_n) - g(t_n)\| \ge \varepsilon$. By Bolzano–Weierstrass a subsequence $s_{n_k}$ converges to some $s \in [a, b]$, and then $t_{n_k} \to s$ as well; by continuity of $g$ at $s$, $\|g(s_{n_k}) - g(t_{n_k})\| \le \|g(s_{n_k}) - g(s)\| + \|g(s) - g(t_{n_k})\| \to 0$, a contradiction.
+>
+> **Step 2: refining changes little.** Let $\delta$ be as in Step 1, $P$ a tagged partition with $|P| < \delta$, and $P''$ any tagged partition whose points include those of $P$. Each interval $I_k = [t_{k-1}, t_k]$ of $P$ is the union of intervals $J$ of $P''$, with tags $\eta_J \in J \subset I_k$, so $|\xi_k - \eta_J| \le |I_k| < \delta$, and $\sum_{J \subset I_k} |J| = |I_k|$. Hence
+>
+> $$
+> \| S(g, P) - S(g, P'') \| = \Bigl\| \sum_k \sum_{J \subset I_k} \bigl( g(\xi_k) - g(\eta_J) \bigr) |J| \Bigr\| \le \sum_k \sum_{J \subset I_k} \varepsilon\, |J| = \varepsilon\, (b - a) .
+> $$
+>
+> **Step 3: two fine partitions.** If $|P| < \delta$ and $|P'| < \delta$, let $P''$ have the points of both (with any tags). By Step 2 applied twice, $\|S(g, P) - S(g, P')\| \le 2 \varepsilon (b - a)$.
+>
+> **Step 4: the limit.** Let $|P_n| \to 0$. By Step 3, $\{S(g, P_n)\}$ is Cauchy in $X$, so it converges, to $w$ say, since $X$ is complete. If also $|P_n'| \to 0$, the interleaved sequence $P_1, P_1', P_2, P_2', \ldots$ has mesh tending to $0$, so its sums converge; their subsequences $S(g, P_n) \to w$ and $S(g, P_n') \to w'$ have the same limit, $w' = w$. So $\int_a^b g(t)\, dt = w$ exists.
+>
+> (1) $\ell$ is linear, so $\ell(S(g, P)) = \sum_k \ell(g(\xi_k))(t_k - t_{k-1}) = S(\ell \circ g, P)$, the Riemann sum of the continuous scalar function $\ell \circ g$. Along $|P_n| \to 0$ the left side tends to $\ell(w)$ ($\ell$ is continuous) and the right side to $\int_a^b \ell(g(t))\, dt$.
+>
+> (2) $t \mapsto \|g(t)\|$ is continuous on $[a, b]$, so it has a maximum $m$; $\|S(g, P)\| \le \sum_k \|g(\xi_k)\| (t_k - t_{k-1}) \le m (b - a)$, and the bound passes to the limit (continuity of the norm).
+
+^pf-47-4
+
+> [!definition] Definition §47.4: Contour Integral of a Vector-Valued Function
+> Let $X$ be a Banach space over $\mathbb{C}$, $C$ a piecewise $C^1$ curve in $\mathbb{C}$, parametrized by a continuous $\gamma : [a, b] \to \mathbb{C}$ that is continuously differentiable on each $[s_{j-1}, s_j]$ for some $a = s_0 < \cdots < s_m = b$, and $f$ continuous on $C$ with values in $X$. Then
+>
+> $$
+> \int_C f(z)\, dz = \sum_{j=1}^m \int_{s_{j-1}}^{s_j} f(\gamma(t))\, \gamma'(t)\, dt ,
+> $$
+>
+> each integral being that of Definition [[§47 Weak and Strong Analyticity#^def-47-3|§47.3]] (its integrand is continuous). For a closed curve one writes $\oint_C$. By Lemma [[§47 Weak and Strong Analyticity#^lem-47-4|§47.4]](1), applied on each piece,
+>
+> $$
+> \ell\Bigl( \int_C f(z)\, dz \Bigr) = \int_C \ell(f(z))\, dz \qquad \text{for every } \ell \in X' .
+> $$
+>
+> *Source: not from lecture · filled in*
+
+^def-47-4
+
+> [!theorem] Proposition §47.5: Cauchy's Theorem for Vector-Valued Analytic Functions
+> Let $D \subset \mathbb{C}$ be open, $X$ a Banach space over $\mathbb{C}$, $f : D \to X$ analytic (Definition [[§47 Weak and Strong Analyticity#^def-47-1|§47.1]]), and $C$ a closed piecewise $C^1$ curve in $D$ such that $\oint_C \varphi(z)\, dz = 0$ for every analytic $\varphi : D \to \mathbb{C}$ (by Cauchy's theorem of complex analysis this holds for every such $C$ when $D$ is simply connected, e.g. a disk). Then
+>
+> $$
+> \oint_C f(z)\, dz = 0 .
+> $$
+>
+> *Source: HW12, Problem 4 · filled in*
+
+^prop-47-5
+
+> [!proof]+ Proof
+> *$f$ is continuous*, so that the integral is defined: for $z_0 \in D$ and small $h \neq 0$, $f(z_0 + h) - f(z_0) = h\, q_h$ with $q_h = \frac{f(z_0 + h) - f(z_0)}{h} \to f'(z_0)$, so $\|q_h\|$ stays bounded as $h \to 0$ and $\|f(z_0 + h) - f(z_0)\| = |h|\, \|q_h\| \to 0$.
+>
+> Let $w = \oint_C f(z)\, dz$ and $\ell \in X'$. By Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], $\ell \circ f$ is analytic on $D$, so by the hypothesis on $C$ and Definition [[§47 Weak and Strong Analyticity#^def-47-4|§47.4]],
+>
+> $$
+> \ell(w) = \oint_C \ell(f(z))\, dz = 0 .
+> $$
+>
+> As this holds for every $\ell \in X'$, $w = 0$ (Corollary [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]]).
+
+^pf-47-5
+
+*Uses:* [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], [[§47 Weak and Strong Analyticity#^def-47-4|Def. §47.4]], [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]]
+
+The homework's hint, the equivalence of strong and weak analyticity, is used only in the direction strong $\Rightarrow$ weak (Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]); Dunford's theorem is not needed. The homework states the result for any closed curve in a domain $D$; for a domain that is not simply connected this is false, already for $X = \mathbb{C}$, and the hypothesis on $C$ in the proposition is what the proof uses.
+
+> [!example] Example §47.2: A Closed Curve Around a Hole
+> Let $X$ be a Banach space over $\mathbb{C}$, $x_0 \in X$, $x_0 \neq 0$, $D = \mathbb{C} \setminus \{0\}$ and $f(z) = \frac{x_0}{z}$. Then $f$ is analytic on $D$, and for the unit circle $C$, $\gamma(t) = e^{it}$, $t \in [0, 2\pi]$,
+>
+> $$
+> \oint_C f(z)\, dz = 2\pi i\, x_0 \neq 0 .
+> $$
+>
+> *Source: not from lecture · filled in*
+
+^ex-47-2
+
+> [!proof]+ Proof
+> $\frac{f(z + h) - f(z)}{h} = \frac{x_0}{h} \bigl( \frac{1}{z + h} - \frac1z \bigr) = -\frac{x_0}{z(z + h)} \to -\frac{x_0}{z^2}$ in $X$ as $h \to 0$, so $f$ is analytic on $D$. The integrand is $f(\gamma(t))\gamma'(t) = x_0\, e^{-it}\, i e^{it} = i x_0$, a constant vector, whose Riemann sums are all $i x_0 \cdot 2\pi$. So $\oint_C f(z)\, dz = 2\pi i\, x_0$.
+
+^pf-ex-47-2

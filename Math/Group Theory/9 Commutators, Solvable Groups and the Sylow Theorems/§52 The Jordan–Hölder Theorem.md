@@ -68,7 +68,7 @@ tags: [group-theory, math493]
 ^rem-52-2
 
 > [!example] Example §52.1: The Order of the Factors Is Not Arbitrary
-> A student asked whether every ordering of the composition factors is realized by some composition series. On 10/30 the lecture gave a group in which every ordering occurs, $(\mathbb{Z}/p\mathbb{Z})^n$ (Example [[§52 The Jordan–Hölder Theorem#^ex-52-2|§52.2]]). In general the answer is no (not from class). $S_3$ has the composition series $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$, with factors $\mathbb{Z}/3, \mathbb{Z}/2$ in that order, and no composition series with the factors in the order $\mathbb{Z}/2, \mathbb{Z}/3$.
+> Is every ordering of the composition factors realized by some composition series? In $(\mathbb{Z}/p\mathbb{Z})^n$ every matching between two composition series occurs (Example [[§52 The Jordan–Hölder Theorem#^ex-52-2|§52.2]], lecture 10/30), but there all factors are the same. When the factors differ, the answer is no in general (not from class). $S_3$ has the composition series $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$, with factors $\mathbb{Z}/3, \mathbb{Z}/2$ in that order, and no composition series with the factors in the order $\mathbb{Z}/2, \mathbb{Z}/3$.
 >
 > *Source: class 10/28; lecture 10/30*
 
@@ -124,7 +124,7 @@ tags: [group-theory, math493]
 
 > [!example] Example §52.3: A Composition Series of $S_4$
 > The chain $\{e\} \trianglelefteq \langle (1\,2)(3\,4) \rangle \trianglelefteq K \trianglelefteq A_4 \trianglelefteq S_4$, with $K$ the Klein four-group (Definition [[§39 Sources of Normal Subgroups#^def-39-1|§39.1]]), is a composition series with factors $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/3, \mathbb{Z}/2$.
-> - *Normality.* $\langle (1\,2)(3\,4) \rangle = \{e, (1\,2)(3\,4)\}$ has index $2$ in $K$, and $A_4$ has index $2$ in $S_4$, so both are normal (Subgroups of Index $2$ Are Normal, Proposition [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]]); $K \trianglelefteq A_4$ by The Pair-Partition Homomorphism (Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]).
+> - *Normality.* $\langle (1\,2)(3\,4) \rangle = \{e, (1\,2)(3\,4)\}$ has index $2$ in $K$, and $A_4$ has index $2$ in $S_4$, so both are normal (Subgroups of Index $2$ Are Normal, Proposition [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]]); $K \trianglelefteq A_4$ by The Pair-Partition Homomorphism (Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]).
 > - *Quotients.* By Lagrange (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]) the quotients have orders $2$, $4/2 = 2$, $12/4 = 3$ and $24/12 = 2$, all prime, so each is cyclic of prime order (Groups of Prime Order, Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-7|§29.7]]), hence simple (Theorem [[§43 Simple Groups#^thm-43-1|§43.1]]).
 >
 > By Proposition [[§52 The Jordan–Hölder Theorem#^prop-52-2|§52.2]](1) this shows again that $S_4$ is solvable, and by the Jordan–Hölder theorem every composition series of $S_4$ has these factors.
@@ -141,8 +141,8 @@ tags: [group-theory, math493]
 ^ex-52-4
 
 > [!remark]- Connections
-> - The permutation relating two complete flags is their relative position in the Bruhat decomposition: [[§55 The Sylow Theorems#^rem-55-3|the remark Flags and Relative Position]] and Proposition [[§55 The Sylow Theorems#^prop-55-13|§55.13]] (§55, office hours 11/4).
+> - The permutation relating two complete flags is their relative position in the Bruhat decomposition: [[§55 The Sylow Theorems#^rem-55-3|the remark Flags and Relative Position]] and Proposition [[§55 The Sylow Theorems#^prop-55-15|§55.15]] (§55, office hours 11/4).
 
 ![[m493-50-4.svg]]
 
-*(Figure after the board's cube, with the grid added.)* The lecture's three-dimensional picture, $n = 3$ and $\sigma = (2\,3)$: the line $X_1 = Y_1 = \langle e_1 \rangle$ lies in two different planes, $X_2 = \langle e_1, e_2 \rangle$ and $Y_2 = \langle e_1, e_3 \rangle$. In the grid (right; $X$-series on the top row, $Y$-series on the right column) equalities appear inside the grid even though none occur along its edges: for instance $Z_{22} = X_2 \cap Y_2 = \langle e_1 \rangle = Z_{11}$. The column changeovers are at rows $\tau(1) = 1$, $\tau(2) = 3$, $\tau(3) = 2$, which is $\sigma^{-1} = (2\,3)$.
+*(Figure after the board's cube, with the grid added.)* The lecture's three-dimensional picture, $n = 3$ and $\sigma = (2\,3)$: the line $X_1 = Y_1 = \langle e_1 \rangle$ lies in two different planes, $X_2 = \langle e_1, e_2 \rangle$ and $Y_2 = \langle e_1, e_3 \rangle$. In the grid (right; $X$-series on the top row, $Y$-series on the right column) equalities appear inside the grid even though none occur along the top row or the right column (the two series): for instance $Z_{22} = X_2 \cap Y_2 = \langle e_1 \rangle = Z_{11}$. The column changeovers are at rows $\tau(1) = 1$, $\tau(2) = 3$, $\tau(3) = 2$, which is $\sigma^{-1} = (2\,3)$.

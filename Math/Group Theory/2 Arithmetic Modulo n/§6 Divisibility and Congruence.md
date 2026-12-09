@@ -11,6 +11,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §6.1: Divisibility
 > For integers $n, m$, we write $n \mid m$ and say **$n$ divides $m$** (or $m$ is a **multiple** of $n$) if $m = kn$ for some $k \in \mathbb{Z}$. Thus $3 \mid 12$ and $5 \mid -20$, while $4 \nmid 6$. Note that $n \mid m$ is a *statement* (true or false), not a number — not to be confused with the fraction $n/m$ or the absolute value $|x|$ — and the divisor is written on the left.
+>
+> *Source: not from class; attribution uncertain*
 
 ^def-6-1
 
@@ -42,6 +44,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §6.2: Quotient and Remainder; “$a \bmod n$”
 > For $n \geq 1$ and $a \in \mathbb{Z}$, write $a = qn + r$ with $0 \leq r < n$ as in the [[§6 Divisibility and Congruence#^lem-6-1|Division Algorithm]]. The integer $q$ is the **quotient** and $r$ the **remainder** of $a$ on division by $n$; the remainder is also called the **remainder of $a$ modulo $n$** and written $a \bmod n$. For example, $14 \bmod 12 = 2$, $\ 8 \bmod 5 = 3$, $\ 25 \bmod 8 = 1$, $\ -7 \bmod 5 = 3$ (since $-7 = (-2)\cdot 5 + 3$). Note that $n \mid a$ if and only if $a \bmod n = 0$.
+>
+> *Source: not from class; attribution uncertain*
 
 ^def-6-2
 
@@ -54,6 +58,8 @@ tags: [group-theory, math493]
 > $$ a \equiv b \pmod n, $$
 >
 > if $n \mid a - b$, i.e. $a$ and $b$ differ by a multiple of $n$. The integer $n$ is called the **modulus**. For example, $14 \equiv 2 \pmod{12}$, $\ 6 \equiv 1 \pmod 5$, $\ 9 \equiv 1 \pmod 8$, $\ -1 \equiv 4 \pmod 5$.
+>
+> *Source: PS 1.6; lecture 9/11; attribution uncertain*
 
 ^def-6-3
 
@@ -64,6 +70,8 @@ tags: [group-theory, math493]
 > Fix $n \geq 1$.
 > 1. $a \equiv b \pmod n$ if and only if $a \bmod n = b \bmod n$.
 > 2. Congruence modulo $n$ is an equivalence relation on $\mathbb{Z}$: it is reflexive, symmetric, and transitive.
+>
+> *Source: lecture 9/11; part (1) not from class; attribution uncertain*
 
 ^prop-6-2
 
@@ -87,6 +95,8 @@ tags: [group-theory, math493]
 > $$ [a] = a + n\mathbb{Z} = \{a + kn : k \in \mathbb{Z}\} = \{ b \in \mathbb{Z} : b \equiv a \pmod n \}. $$
 >
 > Any element of $[a]$ is called a **representative** of the class. By [[§6 Divisibility and Congruence#^prop-6-2|Congruence Is an Equivalence Relation with Remainder Classes]], $[a] = [b]$ iff $a \equiv b \pmod n$, and there are exactly $n$ distinct classes, $[0], [1], \ldots, [n-1]$, one for each possible remainder. For example, modulo $5$: $[3] = \{\ldots, -7, -2, 3, 8, 13, \ldots\}$, and $[8] = [3] = [-2]$.
+>
+> *Source: WS 1; board 9/2*
 
 ^def-6-4
 
@@ -97,6 +107,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: The Clock Picture
 > On a $12$-hour clock, $9$ o'clock plus $5$ hours is $2$ o'clock: compute $9 + 5 = 14$, then reduce, $14 \bmod 12 = 2$. Arithmetic modulo $n$ is exactly this “wrap-around” arithmetic: the infinite line $\mathbb{Z}$ is rolled up into a circle with $n$ points, and integers that land on the same point are identified. The residue classes are the points of the circle.
+>
+> *Source: not from class*
 
 ^rem-6-1
 

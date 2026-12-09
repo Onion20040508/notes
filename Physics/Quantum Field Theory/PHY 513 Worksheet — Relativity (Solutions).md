@@ -235,13 +235,13 @@ Solutions to [[PHY 513 Worksheet — Relativity]], folded so that you can try fi
 ![[PHY 513 Worksheet — Relativity#^wr-5-a]]
 
 > [!success]- Solution
-> **Answer.** $\varepsilon^{3012} = -1$, $\varepsilon^{3210} = +1$, $\varepsilon^{0213} = -1$, $\varepsilon_{0123} = -1$, $\varepsilon_{1032} = -1$. All five flip in Peskin–Schroeder's convention ($+1$, $-1$, $+1$, $+1$, $+1$).
+> **Answer.** $\varepsilon^{3012} = -1$, $\varepsilon^{3210} = +1$, $\varepsilon^{0213} = -1$, $\varepsilon_{0123} = -1$, $\varepsilon_{1032} = -1$. Peskin–Schroeder use the same convention (p. xx); all five flip in the opposite convention $\varepsilon^{0123} = -1$ of Bjorken–Drell ($+1$, $-1$, $+1$, $+1$, $+1$).
 >
 > **Step 1** (count inversions). $(3012)$: the pairs $(3,0)$, $(3,1)$, $(3,2)$ are out of order, three inversions, odd: $-1$. $(3210)$: all $\binom42 = 6$ pairs inverted, even: $+1$. $(0213)$: one inversion $(2,1)$: $-1$.
 >
 > **Step 2** (lower indices). Lowering all four indices of a nonzero component multiplies it by $g_{00}g_{11}g_{22}g_{33} = -1$: $\varepsilon_{0123} = -\varepsilon^{0123} = -1$; $\varepsilon^{1032}$ has two inversions, $(1,0)$ and $(3,2)$, so $+1$, and $\varepsilon_{1032} = -1$.
 >
-> **Step 3** (Peskin–Schroeder). Their $\varepsilon^{0123} = -1$ is the negative of the course's symbol, so every component flips.
+> **Step 3** (the opposite convention). Peskin–Schroeder fix $\varepsilon^{0123} = +1$ as the course does (p. xx); a symbol with $\varepsilon^{0123} = -1$ (Bjorken–Drell) is the negative of the course's, so every component flips.
 >
 > *Checked against:* [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³]] ("lowering all four indices always costs $\det g = -1$"; one $\varepsilon$ flips between the conventions), [[§C1a.5 Vectors, Tensors and Index Notation#^ex-c1a-5-1|Example §C1a.5.1]] (the course's $\varepsilon^{1230} = -1$ by three transpositions); numerical check of all five.
 
@@ -563,7 +563,7 @@ Solutions to [[PHY 513 Worksheet — Relativity]], folded so that you can try fi
 ![[PHY 513 Worksheet — Relativity#^wr-11-a]]
 
 > [!success]- Solution
-> **Answer.** $F_{\mu\nu}F^{\mu\nu} = 2(\mathbf B^2 - \mathbf E^2)$; $\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma} = -8\,\mathbf E\cdot\mathbf B$; in Peskin–Schroeder's convention $+8\,\mathbf E\cdot\mathbf B$.
+> **Answer.** $F_{\mu\nu}F^{\mu\nu} = 2(\mathbf B^2 - \mathbf E^2)$; $\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma} = -8\,\mathbf E\cdot\mathbf B$; with $\varepsilon^{0123} = -1$ (Bjorken–Drell; not Peskin–Schroeder, who use $+1$) $+8\,\mathbf E\cdot\mathbf B$.
 >
 > **Step 1** (lower components). $F_{0i} = g_{00}g_{ii}F^{0i} = -F^{0i} = E^i$ and $F_{ij} = g_{ii}g_{jj}F^{ij} = F^{ij} = -\varepsilon_{ijk}B^k$.
 >
@@ -571,9 +571,9 @@ Solutions to [[PHY 513 Worksheet — Relativity]], folded so that you can try fi
 >
 > **Step 3** (pseudoscalar). A term is nonzero only if exactly one of the four indices is $0$. With $0$ in the first pair: $\varepsilon^{0ijk}F_{0i}F_{jk} + \varepsilon^{i0jk}F_{i0}F_{jk} = 2\varepsilon^{0ijk}F_{0i}F_{jk}$. With $0$ in the second pair: $\varepsilon^{jk0i} = \varepsilon^{0ijk}$ (moving $0$ and then $i$ to the front costs two transpositions each), so again $2\varepsilon^{0ijk}F_{0i}F_{jk}$. Total $4\varepsilon^{0ijk}F_{0i}F_{jk}$, with $\varepsilon^{0ijk} = \varepsilon_{ijk}$: $4\varepsilon_{ijk}E^i(-\varepsilon_{jkl}B^l) = -4\cdot2\delta_{il}E^iB^l = -8\,\mathbf E\cdot\mathbf B$.
 >
-> **Step 4** (Peskin–Schroeder). One $\varepsilon$: the sign flips, $+8\,\mathbf E\cdot\mathbf B$; the scalar has no $\varepsilon$ and does not change.
+> **Step 4** (the opposite convention $\varepsilon^{0123} = -1$). One $\varepsilon$: the sign flips, $+8\,\mathbf E\cdot\mathbf B$; the scalar has no $\varepsilon$ and does not change.
 >
-> *Checked against:* [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|Theorem §C1a.8.3]], 2 (both invariants and the Peskin–Schroeder sign); [[§C1a.8 Relativistic Electrodynamics in Index Form#^def-c1a-8-2|Def. §C1a.8.2]] ($F_{0i} = E^i$, $F_{ij} = -\varepsilon_{ijk}B^k$); numerical check with random $\mathbf E$, $\mathbf B$.
+> *Checked against:* [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|Theorem §C1a.8.3]], 2 (both invariants and the sign with $\varepsilon^{0123} = -1$); [[§C1a.8 Relativistic Electrodynamics in Index Form#^def-c1a-8-2|Def. §C1a.8.2]] ($F_{0i} = E^i$, $F_{ij} = -\varepsilon_{ijk}B^k$); numerical check with random $\mathbf E$, $\mathbf B$.
 
 ^sol-wr-11-a
 

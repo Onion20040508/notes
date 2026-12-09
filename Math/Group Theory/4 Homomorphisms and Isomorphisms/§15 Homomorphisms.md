@@ -17,6 +17,8 @@ tags: [group-theory, math493]
 > $$
 >
 > where the $*$ on the left is the operation of $G$ and the $*$ on the right is the operation of $H$.
+>
+> *Source: WS 2; lecture 9/2*
 
 ^def-15-1
 
@@ -50,6 +52,8 @@ tags: [group-theory, math493]
 > $$
 > \operatorname{Im}(\varphi) := \{ \varphi(g) : g \in G \} \subseteq H.
 > $$
+>
+> *Source: WS 2.10*
 
 ^def-15-2
 
@@ -64,6 +68,8 @@ tags: [group-theory, math493]
 > $$
 > \operatorname{Ker}(\varphi) := \{ g \in G : \varphi(g) = e_H \} \subseteq G.
 > $$
+>
+> *Source: WS 2.10*
 
 ^def-15-3
 
@@ -75,7 +81,7 @@ tags: [group-theory, math493]
 
 > [!example] Example §15.1: Homomorphisms and Their Kernels
 > 1. $\det: GL_n(\mathbb{R}) \to \mathbb{R}^\times$ is a homomorphism, since $\det(AB) = \det A \det B$ ([[§37 Determinants#^ladr-9-49|LADR 9.49]]). Kernel: $SL_n(\mathbb{R}) = \{A : \det A = 1\}$. Image: all of $\mathbb{R}^\times$ (use $\operatorname{diag}(\lambda, 1, \ldots, 1)$).
-> 2. Reduction $\mathbb{Z} \to \mathbb{Z}/n\mathbb{Z}$, $x \mapsto [x]$, is a homomorphism: $[x + y] = [x] + [y]$ is the definition of addition on classes ([[§7 The Group ℤ∕nℤ#^def-7-1|Def. §7.1]]). Kernel: $n\mathbb{Z}$. Image: everything.
+> 2. Reduction $\mathbb{Z} \to \mathbb{Z}/n\mathbb{Z}$, $x \mapsto [x]$, is a homomorphism: $[x + y] = [x] + [y]$ is the definition of addition on classes ([[§7 The Group ℤ∕nℤ#^def-7-2|Def. §7.2]]). Kernel: $n\mathbb{Z}$. Image: everything.
 > 3. $\mathbb{R}^\times \to \mathbb{R}_{>0}$, $x \mapsto |x|$, is a homomorphism since $|xy| = |x||y|$. Kernel: $\{\pm 1\}$.
 > 4. $(\mathbb{R}, +) \to \mathbb{R}^\times$, $x \mapsto 10^x$, is a homomorphism since $10^{x+y} = 10^x 10^y$: it converts addition into multiplication. Kernel: $\{0\}$. Image: $\mathbb{R}_{>0}$.
 > 5. $\mathbb{Z}/4\mathbb{Z} \to U_5$, $k \mapsto 2^k$ ([[§16 Isomorphisms#^prop-16-7|WS 2.5]]), has kernel $\{[0]\}$ and image all of $U_5$.
@@ -86,7 +92,7 @@ tags: [group-theory, math493]
 
 ^ex-15-1
 
-*Uses:* [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§15 Homomorphisms#^def-15-2|Def. §15.2]], [[§15 Homomorphisms#^def-15-3|Def. §15.3]], [[§37 Determinants#^ladr-9-49|LADR 9.49]], [[§7 The Group ℤ∕nℤ#^def-7-1|Def. §7.1]]
+*Uses:* [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§15 Homomorphisms#^def-15-2|Def. §15.2]], [[§15 Homomorphisms#^def-15-3|Def. §15.3]], [[§37 Determinants#^ladr-9-49|LADR 9.49]], [[§7 The Group ℤ∕nℤ#^def-7-2|Def. §7.2]]
 
 > [!theorem] Proposition §15.2: Image and Kernel Are Subgroups
 > Let $\varphi: G \to H$ be a group homomorphism. Then $\operatorname{Im}(\varphi)$ is a subgroup of $H$, and $\operatorname{Ker}(\varphi)$ is a subgroup of $G$.
@@ -116,7 +122,9 @@ tags: [group-theory, math493]
 > Let $\varphi: G \to H$ be a homomorphism.
 > 1. $\varphi$ is surjective if and only if $\operatorname{Im}(\varphi) = H$.
 > 2. $\varphi$ is injective if and only if $\operatorname{Ker}(\varphi) = \{e_G\}$.
-> 3. Hence $\varphi$ is an isomorphism if and only if $\operatorname{Im}(\varphi) = H$ and $\operatorname{Ker}(\varphi) = \{e_G\}$.
+> 3. Hence $\varphi$ is an isomorphism (a bijective homomorphism, [[§16 Isomorphisms|§16]]) if and only if $\operatorname{Im}(\varphi) = H$ and $\operatorname{Ker}(\varphi) = \{e_G\}$.
+>
+> *Source: lecture 9/4; attribution uncertain*
 
 ^prop-15-3
 
@@ -141,7 +149,9 @@ tags: [group-theory, math493]
 > \operatorname{Im}(\varphi) = \{1, 2, 4\}, \qquad \operatorname{Ker}(\varphi) = \{0, 3\}.
 > $$
 >
-> Neither injective nor surjective, though the source and target both have order $6$. Contrast $k \mapsto 3^k$ ([[§16 Isomorphisms#^prop-16-8|WS 2.7]]), which is an isomorphism: the difference is that $3$ generates $U_7$ while $2$ generates only the subgroup $\{1, 2, 4\}$ of order $3$. Note also that the image has order $3$ and the kernel order $2$, with $3 \cdot 2 = 6 = |\mathbb{Z}/6\mathbb{Z}|$; this is not a coincidence.
+> Neither injective nor surjective, though the source and target both have order $6$. Contrast $k \mapsto 3^k$ ([[§16 Isomorphisms#^prop-16-8|WS 2.7]]), which is an isomorphism ([[§16 Isomorphisms|§16]]): the difference is that $3$ generates $U_7$ while $2$ generates only the subgroup $\{1, 2, 4\}$ of order $3$. Note also that the image has order $3$ and the kernel order $2$, with $3 \cdot 2 = 6 = |\mathbb{Z}/6\mathbb{Z}|$; this is not a coincidence: $|G| = |\operatorname{Ker}\varphi| \cdot |\operatorname{Im}\varphi|$ for every homomorphism $\varphi$ out of a finite group $G$ (Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-2|§41.2]], [[§41 The First and Second Isomorphism Theorems|§41]]).
+>
+> *Source: WS 2.7(2); attribution uncertain*
 
 ^ex-15-2
 
@@ -159,7 +169,9 @@ tags: [group-theory, math493]
 > Let $\varphi: G \to H$ be a group homomorphism.
 > 1. If $G' \leq G$, then $\varphi(G') = \{\varphi(g') : g' \in G'\}$ is a subgroup of $H$. (Taking $G' = G$ recovers $\operatorname{Im}\varphi \leq H$.)
 > 2. If $H' \leq H$, then $\varphi^{-1}(H') = \{g \in G : \varphi(g) \in H'\}$ is a subgroup of $G$. (Taking $H' = \{e_H\}$ recovers $\operatorname{Ker}\varphi \leq G$.)
-> 3. If $\varphi$ is injective, then for every $G' \leq G$, $\varphi$ restricts to an isomorphism $G' \to \varphi(G')$, and $G' \mapsto \varphi(G')$ is injective on subgroups.
+> 3. If $\varphi$ is injective, then for every $G' \leq G$, $\varphi$ restricts to an isomorphism $G' \to \varphi(G')$ (a bijective homomorphism, [[§16 Isomorphisms|§16]]), and $G' \mapsto \varphi(G')$ is injective on subgroups.
+>
+> *Source: PS 2.2(2); attribution uncertain*
 
 ^prop-15-4
 
@@ -179,10 +191,14 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Kernels Are Normal: A Preview
 > Kernels are not merely subgroups but *normal* subgroups: $\varphi(ghg^{-1}) = \varphi(g)\varphi(h)\varphi(g)^{-1} = e$ whenever $\varphi(h) = e$ ([[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). Images need not be normal.
+>
+> *Source: WS 6.4; lecture 9/21*
 
 ^rem-15-1
 
 > [!remark] Remark: Kernel as the Measure of Non-Injectivity
 > The criterion “injective iff trivial kernel” is the standard way to prove a homomorphism is injective: instead of comparing arbitrary pairs $\varphi(g_1) = \varphi(g_2)$, one checks only which elements map to the identity. It has no analogue for arbitrary functions between sets; it works for homomorphisms because $\varphi(g_1) = \varphi(g_2)$ can be rewritten as $\varphi(g_1 g_2^{-1}) = e_H$.
+>
+> *Source: lecture 9/4; attribution uncertain*
 
 ^rem-15-2

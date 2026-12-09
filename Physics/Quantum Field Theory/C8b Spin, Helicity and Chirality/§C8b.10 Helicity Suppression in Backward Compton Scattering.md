@@ -11,18 +11,18 @@ tags: [quantum-field-theory, level-c]
 
 *Sources: PHY 513 Lecture 22 (Larsen, 23 Nov 2026, "Compton Scattering"), slides 28–31 (end of Part C), and transcript · the user's PHY 513 notes, Lecture 22 update, §22.3, subsection "Helicity suppression" (Derivation "Exactly backward, the helicity-conserving amplitude vanishes", paragraph "The way out", Principle "Inverse Compton scattering"), Caution "Slips in the slides" (items 5–7), paragraph "Correspondence with Yu" · Peskin & Schroeder, An Introduction to Quantum Field Theory, §5.5, pp. 165–167, eqs. (5.97)–(5.104), Figure 5.6 (page images checked) · Yu Zhao-Huan, 量子场论讲义, §8.6.3, eqs. (8.412)–(8.415), (8.439)–(8.457) (page images of the current build checked).*
 
-Why is the backward peak of Compton scattering not even larger? At high energy the cross section is dominated by photons scattered straight back, because the virtual electron of the $u$-channel diagram is nearly on shell ([[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]], [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^rem-c8a-17-2|§C8a.17, Remark: The physical origin of the backward peak]]). The propagator is of order $1/(1 + \cos\theta)$ in the amplitude, so its square suggests $1/(1 + \cos\theta)^2$ in the cross section; the result has a single power. A single power of $1 + \cos\theta$ is the mark of helicity structure (compare the $(1 \pm \cos\theta)^2$ of [[§C8b.7 Polarized Cross Sections for Muon Pair Production#^thm-c8b-7-6|Theorem §C8b.7.6]]). The nearly on-shell particle is an electron, whose propagator has a numerator: the denominator is small, and the numerator turns out to be small as well. Exactly backward, conservation of angular momentum forbids the helicity-conserving amplitude ([[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-3|Theorem §C8b.10.3]]); what survives near the backward direction is suppressed by the angle or by the mass ([[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-4|Theorem §C8b.10.4]]). The section belongs to this chapter because it uses its tools: the helicity spinors ([[§C8b.5 Helicity Spinors and the Massless Limit|§C8b.5]]), helicity conservation at the vertex ([[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-4|Theorem §C8b.6.4]]) and the photon helicity vectors ([[§C8b.9 Photon Helicity#^thm-c8b-9-10|Theorem §C8b.9.10]]).
+Why is the backward peak of Compton scattering not even larger? At high energy the cross section is dominated by photons scattered straight back, because the virtual electron of the $u$-channel diagram is nearly on shell ([[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]], [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^rem-c8a-18-2|§C8a.18, Remark: The physical origin of the backward peak]]). The propagator is of order $1/(1 + \cos\theta)$ in the amplitude, so its square suggests $1/(1 + \cos\theta)^2$ in the cross section; the result has a single power. A single power of $1 + \cos\theta$ is the mark of helicity structure (compare the $(1 \pm \cos\theta)^2$ of [[§C8b.7 Polarized Cross Sections for Muon Pair Production#^thm-c8b-7-6|Theorem §C8b.7.6]]). The nearly on-shell particle is an electron, whose propagator has a numerator: the denominator is small, and the numerator turns out to be small as well. Exactly backward, conservation of angular momentum forbids the helicity-conserving amplitude ([[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-3|Theorem §C8b.10.3]]); what survives near the backward direction is suppressed by the angle or by the mass ([[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-4|Theorem §C8b.10.4]]). The section belongs to this chapter because it uses its tools: the helicity spinors ([[§C8b.5 Helicity Spinors and the Massless Limit|§C8b.5]]), helicity conservation at the vertex ([[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-4|Theorem §C8b.6.4]]) and the photon helicity vectors ([[§C8b.9 Photon Helicity#^thm-c8b-9-10|Theorem §C8b.9.10]]).
 
 **The mathematical picture.** At high energy a Dirac spinor of definite helicity lives in one Weyl half ([[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-4|Theorem §C8b.5.4]]), and each $\gamma^\mu$ maps one half into the other, with $\sigma^\mu$ or $\bar\sigma^\mu$ as its block. A chain of three $\gamma$'s between two right-handed spinors is therefore a product of three $2\times2$ matrices between two-spinors ([[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-2|Theorem §C8b.10.2]]). Along the collision axis the remaining symmetry is the group of rotations about $\hat{\mathbf z}$, and each factor has a definite effect on $s_z$: the photon factors $\sigma^1 \pm i\sigma^2$ raise or lower it by one unit, the spin of the photon, and a diagonal matrix leaves it unchanged. The selection rule is the conservation of $J_z$.
 
-**Setup.** [[§C8a.1 The QED Lagrangian and the Covariant Derivative#^mod-c8a-1-1|Model §C8a.1.1]] at order $e^2$, in the centre-of-mass frame of [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-6|Theorem §C8a.17.6]] at high energy, $E, \omega \gg m$: the photon comes in along $+\hat{\mathbf z}$, the electron along $-\hat{\mathbf z}$. The external states have definite helicities; spinors in the chiral basis, in their high-energy form ([[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-4|Theorem §C8b.5.4]], 2: corrections of relative size $m/2E$).
+**Setup.** [[§C8a.1 The QED Lagrangian and the Covariant Derivative#^mod-c8a-1-1|Model §C8a.1.1]] at order $e^2$, in the centre-of-mass frame of [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-6|Theorem §C8a.18.6]] at high energy, $E, \omega \gg m$: the photon comes in along $+\hat{\mathbf z}$, the electron along $-\hat{\mathbf z}$. The external states have definite helicities; spinors in the chiral basis, in their high-energy form ([[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-4|Theorem §C8b.5.4]], 2: corrections of relative size $m/2E$).
 
-*Conventions* ([[Larsen PHY 513]]): momenta and indices as in [[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square|§C8a.15]] ($\nu$ for the incoming photon, $\mu$ for the outgoing one; slide 29 uses the opposite letters). $\chi \equiv \pi - \theta$ is the angle away from the backward direction. R and L denote helicity $+\frac12$, $-\frac12$ for the electron and $+1$, $-1$ for a photon; $h$, $h'$ are the helicities of the incoming and the outgoing photon. $\sigma^\mu = (\mathbb 1, \boldsymbol\sigma)$, $\bar\sigma^\mu = (\mathbb 1, -\boldsymbol\sigma)$; for a four-vector $v$, $\sigma\cdot v \equiv \sigma^\mu v_\mu$ and $\bar\sigma\cdot v \equiv \bar\sigma^\mu v_\mu$; $\sigma_\pm \equiv \frac12(\sigma^1 \pm i\sigma^2)$ are the raising and lowering matrices of $s_z$. Amplitudes are given up to phases that depend on the conventions for the spinors and polarization vectors.
+*Conventions* ([[Larsen PHY 513]]): momenta and indices as in [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square|§C8a.16]] ($\nu$ for the incoming photon, $\mu$ for the outgoing one; slide 29 uses the opposite letters). $\chi \equiv \pi - \theta$ is the angle away from the backward direction. R and L denote helicity $+\frac12$, $-\frac12$ for the electron and $+1$, $-1$ for a photon; $h$, $h'$ are the helicities of the incoming and the outgoing photon. $\sigma^\mu = (\mathbb 1, \boldsymbol\sigma)$, $\bar\sigma^\mu = (\mathbb 1, -\boldsymbol\sigma)$; for a four-vector $v$, $\sigma\cdot v \equiv \sigma^\mu v_\mu$ and $\bar\sigma\cdot v \equiv \bar\sigma^\mu v_\mu$; $\sigma_\pm \equiv \frac12(\sigma^1 \pm i\sigma^2)$ are the raising and lowering matrices of $s_z$. Amplitudes are given up to phases that depend on the conventions for the spinors and polarization vectors.
 
 ## The denominator near the backward direction
 
 > [!theorem] Theorem §C8b.10.1: The Backward Denominator
-> In the centre-of-mass frame, with $\chi = \pi - \theta$, the denominator of the $u$-channel propagator ([[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-3|Theorem §C8a.15.3]]) is
+> In the centre-of-mass frame, with $\chi = \pi - \theta$, the denominator of the $u$-channel propagator ([[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-3|Theorem §C8a.16.3]]) is
 >
 > $$
 > (p - k')^2 - m^2 = -2\,p\cdot k' = -2\omega\,(E + \omega\cos\theta) \simeq -(\omega^2\chi^2 + m^2) \qquad (m \ll \omega,\ \chi \ll 1) .
@@ -30,7 +30,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 >
 > 1. It is small compared with $s \simeq 4\omega^2$ over a whole range of angles, not only at one point.
 > 2. For $m/\omega \ll \chi \ll 1$ the propagator contributes $1/\omega^2\chi^2$ to the amplitude; by itself this would give $|\mathcal M|^2 \sim 1/\chi^4$.
-> 3. The spin-averaged result is $\frac14\sum|\mathcal M|^2 \simeq \frac{4e^4}{1 + \cos\theta} \simeq \frac{8e^4}{\chi^2}$ ([[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]]): one power of $\chi^2$ less. The numerator of the propagator, $\slashed p - \slashed k' + m$, must supply a compensating factor of order $\chi$ in the amplitude.
+> 3. The spin-averaged result is $\frac14\sum|\mathcal M|^2 \simeq \frac{4e^4}{1 + \cos\theta} \simeq \frac{8e^4}{\chi^2}$ ([[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]]): one power of $\chi^2$ less. The numerator of the propagator, $\slashed p - \slashed k' + m$, must supply a compensating factor of order $\chi$ in the amplitude.
 >
 > *Model:* kinematics; *applies:* $\gamma e \to \gamma e$ in the centre-of-mass frame; the last form for $m \ll \omega$ and $\chi \ll 1$.
 >
@@ -39,7 +39,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 ^thm-c8b-10-1
 
 > [!derivation]- Derivation
-> **Step 1** (exact). $(p - k')^2 - m^2 = -2p\cdot k'$ ([[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-3|Theorem §C8a.15.3]]) and $p\cdot k' = \omega(E + \omega\cos\theta)$ ([[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-6|Theorem §C8a.17.6]]). With $\cos\theta = -\cos\chi$: $E + \omega\cos\theta = E - \omega\cos\chi$.
+> **Step 1** (exact). $(p - k')^2 - m^2 = -2p\cdot k'$ ([[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-3|Theorem §C8a.16.3]]) and $p\cdot k' = \omega(E + \omega\cos\theta)$ ([[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-6|Theorem §C8a.18.6]]). With $\cos\theta = -\cos\chi$: $E + \omega\cos\theta = E - \omega\cos\chi$.
 >
 > **Step 2** (expand). $E = \sqrt{\omega^2 + m^2} \simeq \omega + \frac{m^2}{2\omega}$ and $\cos\chi \simeq 1 - \frac{\chi^2}{2}$:
 >
@@ -50,11 +50,11 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 > **Step 3** (item 3). $1 + \cos\theta = 1 - \cos\chi \simeq \chi^2/2$.
 >
 > **What the derivation shows.**
-> - The two small quantities, the angle and the mass, enter the denominator on the same footing, as $\omega^2\chi^2 + m^2$; the regulator $2m^2/s$ of [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-8|Theorem §C8a.17.8]] is the $m^2$ here.
+> - The two small quantities, the angle and the mass, enter the denominator on the same footing, as $\omega^2\chi^2 + m^2$; the regulator $2m^2/s$ of [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-8|Theorem §C8a.18.8]] is the $m^2$ here.
 
 ^der-c8b-10-1
 
-*Uses:* [[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-3|Theorem §C8a.15.3]], [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-6|Theorem §C8a.17.6]], [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]]
+*Uses:* [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-3|Theorem §C8a.16.3]], [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-6|Theorem §C8a.18.6]], [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]]
 
 > [!caution] Caution: Two expressions on slide 28
 > Slide 28 writes "$(p - k')^2 - m^2 = -2p'\cdot k = \omega(E + \omega\cos\theta) \simeq -(\omega^2\chi^2 + m^2)$". The middle expression lacks a factor $-2$: it is $-2\omega(E + \omega\cos\theta)$ (and $p'\cdot k = p\cdot k'$ by momentum conservation). The approximate form at the end is correct. The same slide says "High energy propagator $\sim \omega^2\chi^2$": this is the size of the denominator; the propagator is of order $1/\omega^2\chi^2$.
@@ -66,7 +66,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 ## The numerator between helicity states
 
 > [!theorem] Theorem §C8b.10.2: The u-Channel Numerator as a Product of 2×2 Matrices
-> Let the incoming electron be right-handed at high energy, $u_R(p) = \sqrt{2E}\,(0, \xi_{\rm in})^{\mathsf T}$ with $\xi_{\rm in} = \xi_+(\hat{\mathbf p})$ ([[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-4|Theorem §C8b.5.4]]), and write the outgoing spinor in halves, $u(p') = (u'_L, u'_R)^{\mathsf T}$. The spinor string of diagram (b) of [[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-1|Theorem §C8a.15.1]] splits into two parts:
+> Let the incoming electron be right-handed at high energy, $u_R(p) = \sqrt{2E}\,(0, \xi_{\rm in})^{\mathsf T}$ with $\xi_{\rm in} = \xi_+(\hat{\mathbf p})$ ([[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-4|Theorem §C8b.5.4]]), and write the outgoing spinor in halves, $u(p') = (u'_L, u'_R)^{\mathsf T}$. The spinor string of diagram (b) of [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-1|Theorem §C8a.16.1]] splits into two parts:
 > 1. **the part with $\slashed p - \slashed k'$** reaches only the right-handed half of the outgoing electron,
 >
 > $$
@@ -110,7 +110,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 
 ^der-c8b-10-2
 
-*Uses:* [[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-1|Theorem §C8a.15.1]], [[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-4|Theorem §C8b.5.4]], [[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-3|Theorem §C8b.6.3]], [[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-4|Theorem §C8b.6.4]]
+*Uses:* [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-1|Theorem §C8a.16.1]], [[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-4|Theorem §C8b.5.4]], [[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-3|Theorem §C8b.6.3]], [[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-4|Theorem §C8b.6.4]]
 
 *Procedure:* [[P9 Helicity Amplitudes#^p9-7|P9, step 7]]
 
@@ -196,7 +196,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 > \frac14\sum|\mathcal M|^2 \simeq \frac{8e^4\,\bigl[(\omega\chi)^2 + m^2\bigr]\,\omega^2}{(\omega^2\chi^2 + m^2)^2} = \frac{8e^4\,\omega^2}{\omega^2\chi^2 + m^2} , \qquad \frac{d\sigma}{d\cos\theta} \simeq \frac{4\pi\alpha^2}{s\,(\chi^2 + 4m^2/s)} ,
 > $$
 >
-> which is the unpolarized result of [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]] with the regulator of [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-8|Theorem §C8a.17.8]].
+> which is the unpolarized result of [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]] with the regulator of [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-8|Theorem §C8a.18.8]].
 >
 > Backward scattering is enhanced by the nearly on-shell virtual electron and forbidden by the conservation of angular momentum. The enhancement wins, but by less than the propagator suggests: for $m/\omega \ll \chi \ll 1$, $|\mathcal M|^2 \sim 1/\chi^2$ in place of $1/\chi^4$.
 >
@@ -223,7 +223,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 >
 > since $\sigma_+(0, 1)^{\mathsf T} = (1, 0)^{\mathsf T}$, $\sigma^1(1, 0)^{\mathsf T} = (0, 1)^{\mathsf T}$ and again $\sigma_+(0, 1)^{\mathsf T} = (1, 0)^{\mathsf T}$. The diagonal parts of Step 1 contribute only together with a correction of relative order $\chi$ to an outer factor: terms of order $\chi\,m^2/\omega$ and $\omega\chi^3$, dropped against $\omega\chi$.
 >
-> **Step 3** (the amplitude of item 1). The string of [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-2|Theorem §C8b.10.2]], 1, is $2E\cdot(-2\omega\chi)$. In $i\mathcal M = -ie^2\,\epsilon^\ast_\mu\epsilon_\nu\,\bar u(p')\,\frac{\gamma^\nu(\slashed p - \slashed k' + m)\gamma^\mu}{(p - k')^2 - m^2}\,u(p)$ ([[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-1|Theorem §C8a.15.1]]) with the denominator of [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-1|Theorem §C8b.10.1]]:
+> **Step 3** (the amplitude of item 1). The string of [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-2|Theorem §C8b.10.2]], 1, is $2E\cdot(-2\omega\chi)$. In $i\mathcal M = -ie^2\,\epsilon^\ast_\mu\epsilon_\nu\,\bar u(p')\,\frac{\gamma^\nu(\slashed p - \slashed k' + m)\gamma^\mu}{(p - k')^2 - m^2}\,u(p)$ ([[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-1|Theorem §C8a.16.1]]) with the denominator of [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-1|Theorem §C8b.10.1]]:
 >
 > $$
 > \mathcal M \simeq -e^2\,\frac{-4E\omega\chi}{-(\omega^2\chi^2 + m^2)} = -\frac{4e^2\,E\omega\chi}{\omega^2\chi^2 + m^2} , \qquad E \simeq \omega .
@@ -247,16 +247,16 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 > \frac14\cdot2\cdot\frac{16e^4\omega^2\,(\omega^2\chi^2 + m^2)}{(\omega^2\chi^2 + m^2)^2} = \frac{8e^4\,\omega^2}{\omega^2\chi^2 + m^2} .
 > $$
 >
-> Compare [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]]: $2e^4\,\frac{p\cdot k}{p\cdot k'}$ with $p\cdot k \simeq 2\omega^2$ and $p\cdot k' \simeq \frac12(\omega^2\chi^2 + m^2)$ is the same. With $\frac{d\sigma}{d\cos\theta} = \frac{2\pi}{64\pi^2s}\cdot\frac14\sum|\mathcal M|^2$, $e^4 = 16\pi^2\alpha^2$ and $s \simeq 4\omega^2$: $\frac{d\sigma}{d\cos\theta} \simeq \frac{4\pi\alpha^2\omega^2}{s(\omega^2\chi^2 + m^2)} = \frac{4\pi\alpha^2}{s(\chi^2 + 4m^2/s)}$ (PS (5.103)).
+> Compare [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]]: $2e^4\,\frac{p\cdot k}{p\cdot k'}$ with $p\cdot k \simeq 2\omega^2$ and $p\cdot k' \simeq \frac12(\omega^2\chi^2 + m^2)$ is the same. With $\frac{d\sigma}{d\cos\theta} = \frac{2\pi}{64\pi^2s}\cdot\frac14\sum|\mathcal M|^2$, $e^4 = 16\pi^2\alpha^2$ and $s \simeq 4\omega^2$: $\frac{d\sigma}{d\cos\theta} \simeq \frac{4\pi\alpha^2\omega^2}{s(\omega^2\chi^2 + m^2)} = \frac{4\pi\alpha^2}{s(\chi^2 + 4m^2/s)}$ (PS (5.103)).
 >
 > **What the derivation shows.**
 > - ⚑ By-product: the factor $\chi$ in the numerator is the amplitude for converting one unit of spin into orbital angular momentum; it is what turns $1/\chi^4$ into $1/\chi^2$.
 > - ⚑ By-product: at the kinematic endpoint $\chi = 0$ only the helicity-flip process is left, with the photon helicity reversed → [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^ex-c8b-10-1|Example §C8b.10.1]].
-> - The unpolarized formula of [[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-7|Theorem §C8a.15.7]] is recovered from two helicity amplitudes; the trace computation hides which configurations carry the peak.
+> - The unpolarized formula of [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-7|Theorem §C8a.16.7]] is recovered from two helicity amplitudes; the trace computation hides which configurations carry the peak.
 
 ^der-c8b-10-4
 
-*Uses:* [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-1|Theorem §C8b.10.1]], [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-2|Theorem §C8b.10.2]], [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-3|Theorem §C8b.10.3]], [[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-1|Theorem §C8a.15.1]], [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]], [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-8|Theorem §C8a.17.8]]
+*Uses:* [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-1|Theorem §C8b.10.1]], [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-2|Theorem §C8b.10.2]], [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-3|Theorem §C8b.10.3]], [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-1|Theorem §C8a.16.1]], [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]], [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-8|Theorem §C8a.18.8]]
 
 *Procedure:* [[P9 Helicity Amplitudes#^p9-7|P9, step 7]], [[P9 Helicity Amplitudes#^p9-6|P9, step 6]]
 
@@ -271,7 +271,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 > 2. electron and photon helicities opposite, each conserved: $\mathcal M_u(\pm, \mp, \pm, \mp) \simeq -2e^2\cos\frac\theta2$, with no $s$-channel contribution;
 > 3. the other twelve amplitudes vanish in this limit;
 > 4. the singularity at $\theta = \pi$ comes from the $u$-channel amplitude with all helicities equal. Its spinor string contains a factor $\cos\frac\theta2$, which weakens the $\cos^{-2}\frac\theta2$ of the propagator to $\cos^{-1}\frac\theta2$: the helicity suppression of [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-4|Theorem §C8b.10.4]], since $\cos\frac\theta2 = \sin\frac\chi2 \simeq \frac\chi2$;
-> 5. the squares add up to the unpolarized result: $\frac14\sum|\mathcal M|^2 = \frac14\Bigl[2\cdot\frac{4e^4}{\cos^2\frac\theta2} + 2\cdot4e^4\cos^2\frac\theta2\Bigr] = 2e^4\Bigl[\frac{2}{1 + \cos\theta} + \frac{1 + \cos\theta}{2}\Bigr]$ ([[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]], 2).
+> 5. the squares add up to the unpolarized result: $\frac14\sum|\mathcal M|^2 = \frac14\Bigl[2\cdot\frac{4e^4}{\cos^2\frac\theta2} + 2\cdot4e^4\cos^2\frac\theta2\Bigr] = 2e^4\Bigl[\frac{2}{1 + \cos\theta} + \frac{1 + \cos\theta}{2}\Bigr]$ ([[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]], 2).
 >
 > *Proof:* Yu §8.6.3, by explicit spinors and polarization vectors; not reproduced. The signs are those of Yu's phase conventions. The magnitudes of items 1–2, the zeros of item 3 and the sum of item 5 were checked numerically.
 >
@@ -287,7 +287,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 > *Question.* A beam of low-energy photons, an intense laser beam, is shone against a beam of high-energy electrons. What photons come out, and with what polarization?
 >
 > *Answer.* In the centre-of-mass frame this is Compton scattering at high energy, provided $s \gg m^2$.
-> 1. **Energy.** The strongest scattering is backward in the centre-of-mass frame ([[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]]). In the frame of the experiment such photons carry nearly all of the electron's energy:
+> 1. **Energy.** The strongest scattering is backward in the centre-of-mass frame ([[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]]). In the frame of the experiment such photons carry nearly all of the electron's energy:
 >
 > $$
 > \omega'_{\rm lab} \simeq \Bigl(1 - \frac{\chi^2}{4}\Bigr)E_{\rm lab} ,
@@ -324,9 +324,9 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 > **What the derivation shows.**
 > - The photon energy in the experiment is fixed by the centre-of-mass angle: the endpoint of the spectrum is the backward direction, where the helicity structure changes.
 
-^der-c8b-10-6
+^der-ex-c8b-10-1
 
-*Uses:* [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-4|Theorem §C8b.10.4]], [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-6|Theorem §C8a.17.6]], [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]]
+*Uses:* [[§C8b.10 Helicity Suppression in Backward Compton Scattering#^thm-c8b-10-4|Theorem §C8b.10.4]], [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-6|Theorem §C8a.18.6]], [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]]
 
 > [!caution] Caution: Which E and which χ on slide 31
 > In "$\omega' = (1 - \frac14\chi^2)E$" on slide 31, $E$ is the energy of the electron in the frame of the experiment and $\omega'$ the energy of the scattered photon in that frame, while $\chi$ is the backward angle in the centre-of-mass frame. On the preceding slides $E$ and $\omega$ are centre-of-mass energies, where the photon energy does not change at all, $\omega' = \omega$.
@@ -336,7 +336,7 @@ Why is the backward peak of Compton scattering not even larger? At high energy t
 ^cau-c8b-10-3
 
 > [!remark]- Connections
-> - The puzzle and the unpolarized formulas that this section explains — [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-7|Theorem §C8a.17.7]], [[§C8a.17 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-17-8|Theorem §C8a.17.8]]; the amplitude and its two diagrams — [[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-1|Theorem §C8a.15.1]].
+> - The puzzle and the unpolarized formulas that this section explains — [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-7|Theorem §C8a.18.7]], [[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy#^thm-c8a-18-8|Theorem §C8a.18.8]]; the amplitude and its two diagrams — [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-1|Theorem §C8a.16.1]].
 > - The same angular-momentum argument fixed the zeros of the polarized cross sections of $e^+e^- \to \mu^+\mu^-$ — [[§C8b.7 Polarized Cross Sections for Muon Pair Production#^thm-c8b-7-8|Theorem §C8b.7.8]]; there both initial particles were fermions and the allowed $J_z$ was $\pm1$, here a photon and an electron give $J_z = \pm\frac12, \pm\frac32$.
 > - Helicity conservation at the QED vertex, exact for projections and a statement about helicities at $m = 0$ — [[§C8b.6 Helicity Conservation at the QED Vertex#^thm-c8b-6-4|Theorem §C8b.6.4]], [[§C8b.6 Helicity Conservation at the QED Vertex#^rem-c8b-6-3|§C8b.6, Remark: Frame and mass]]; the suppressed amplitudes of $e^+e^- \to \mu^+\mu^-$ with masses — [[§C8b.8★ Polarized Amplitudes with Masses|§C8b.8★]].
 > - The photon factors $\sigma^1 \pm i\sigma^2$ are the helicity vectors contracted with $\sigma^\mu$; in Lecture 20 the same circular vector appeared as the current of an $e^-_Re^+_L$ pair — [[§C8b.7 Polarized Cross Sections for Muon Pair Production#^thm-c8b-7-10|Theorem §C8b.7.10]], [[§C8b.9 Photon Helicity#^ex-c8b-9-1|Example §C8b.9.1]].

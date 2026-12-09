@@ -8,7 +8,7 @@ tags: [chapter, differentiable-manifolds]
 ↑ [[Differentiable Manifolds]]
 
 **Builds on:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (57), [[· 2 Topological Groups and Homogeneous Spaces|2 Topological Groups and Homogeneous Spaces]] (12), [[· 3 Smooth Structures|3 Smooth Structures]] (136), [[· 4 Tangent and Cotangent Spaces|4 Tangent and Cotangent Spaces]] (155)
-**Used by:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (1), [[· 3 Smooth Structures|3 Smooth Structures]] (1), [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (53), [[· 7 One-Forms and Morse Functions|7 One-Forms and Morse Functions]] (28), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (22), [[· 9 Sard's Theorem|9 Sard's Theorem]] (34), [[· 10 Integral Curves and Flows|10 Integral Curves and Flows]] (16), [[· 11 Multilinear Algebra and the Wedge Product|11 Multilinear Algebra and the Wedge Product]] (1), [[· 12 Differential Forms and De Rham Cohomology|12 Differential Forms and De Rham Cohomology]] (5), [[· 13 Orientation and Integration|13 Orientation and Integration]] (1)
+**Used by:** [[· 1 Topological Manifolds|1 Topological Manifolds]] (1), [[· 3 Smooth Structures|3 Smooth Structures]] (1), [[· 6 Fibrations and Bundles|6 Fibrations and Bundles]] (53), [[· 7 One-Forms and Morse Functions|7 One-Forms and Morse Functions]] (28), [[· 8 Vector Fields and Lie Groups|8 Vector Fields and Lie Groups]] (24), [[· 9 Sard's Theorem|9 Sard's Theorem]] (35), [[· 10 Integral Curves and Flows|10 Integral Curves and Flows]] (16), [[· 11 Multilinear Algebra and the Wedge Product|11 Multilinear Algebra and the Wedge Product]] (1), [[· 12 Differential Forms and De Rham Cohomology|12 Differential Forms and De Rham Cohomology]] (5), [[· 13 Orientation and Integration|13 Orientation and Integration]] (7), [[· 14 Manifolds with Boundary|14 Manifolds with Boundary]] (1)
 **Builds on (other subjects):** [[Linear Algebra]] (12), [[Topology]] (38), [[Multivariable Analysis]] (4)
 
 ## Sections
@@ -35,7 +35,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§35 Local Diffeomorphisms#^thm-35-1|Theorem §35.1: Inverse Function Theorem]]: 527 later results
-- [[§37 Regular Submanifolds#^prop-37-1|Proposition §37.1: Open Subsets of a Product]]: 523 later results
-- [[Local Diffeomorphism Criterion|Theorem §35.2: Local Diffeomorphisms Are Detected by the Differential]]: 137 later results
-- [[§37 Regular Submanifolds#^prop-37-3|Proposition §37.3: The Induced Smooth Structure]]: 130 later results
+- [[§35 Local Diffeomorphisms#^thm-35-1|Theorem §35.1: Inverse Function Theorem]]: 553 later results
+- [[§37 Regular Submanifolds#^prop-37-1|Proposition §37.1: Open Subsets of a Product]]: 549 later results
+- [[Local Diffeomorphism Criterion|Theorem §35.2: Local Diffeomorphisms Are Detected by the Differential]]: 144 later results
+- [[§37 Regular Submanifolds#^prop-37-3|Proposition §37.3: The Induced Smooth Structure]]: 140 later results

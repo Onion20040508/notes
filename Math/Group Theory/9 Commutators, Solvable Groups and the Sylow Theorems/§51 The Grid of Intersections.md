@@ -101,7 +101,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 > 2. The image of $H_{i(j-1)}$ is normal in $H_{ij}$.
 > 3. Each $H_{ij}$ is trivial or isomorphic to $S_i$. More precisely, in each column $i$ there is $j_0$ with $H_{ij}$ trivial for $j < j_0$ and $H_{ij} \cong S_i$ for $j \geq j_0$.
 >
-> Similarly, each $V_{ij}$ is trivial or isomorphic to $T_j$.
+> Similarly, with the roles of $X$ and $Y$ exchanged: $V_{(i-1)j}$ injects into $V_{ij}$ as a normal subgroup, and in each row $j$ there is $i_0$ with $V_{ij}$ trivial for $i < i_0$ and $V_{ij} \cong T_j$ for $i \geq i_0$.
 >
 > *Source: WS 12.3; board 10/28*
 
@@ -110,7 +110,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 > [!proof]+ Proof
 > *Idea:* restricting $Z_{ij} \to H_{ij}$ to $Z_{i(j-1)}$ has kernel $Z_{(i-1)(j-1)}$; so the column $H_{i0} \hookrightarrow \cdots \hookrightarrow H_{in} = S_i$ is a chain of [[§38 Normal Subgroups#^def-38-1|normal subgroups]] ending in a [[§43 Simple Groups#^def-43-1|simple group]].
 >
-> **(1), (2).** Let $\pi: Z_{ij} \to H_{ij} = Z_{ij}/Z_{(i-1)j}$ be the projection, and restrict it to $Z_{i(j-1)}$. By Restricting a Homomorphism (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]), the restriction has kernel
+> **(1), (2).** Let $\pi: Z_{ij} \to H_{ij} = Z_{ij}/Z_{(i-1)j}$ be the projection, and restrict it to $Z_{i(j-1)}$. By Restricting a Homomorphism (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]]), the restriction has kernel
 >
 > $$
 > Z_{(i-1)j} \cap Z_{i(j-1)} = Z_{(i-1)(j-1)}
@@ -136,7 +136,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 
 ^pf-51-4
 
-*Uses:* [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]], [[§51 The Grid of Intersections#^lem-51-1|§51.1]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§51 The Grid of Intersections#^prop-51-2|§51.2]], [[§39 Sources of Normal Subgroups#^prop-39-4|§39.4]], [[§48 Solvable Groups#^prop-48-5|§48.5]], [[§38 Normal Subgroups#^def-38-1|Def. §38.1]], [[§43 Simple Groups#^def-43-1|Def. §43.1]]
+*Uses:* [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]], [[§51 The Grid of Intersections#^lem-51-1|§51.1]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§51 The Grid of Intersections#^prop-51-2|§51.2]], [[§39 Sources of Normal Subgroups#^prop-39-4|§39.4]], [[§48 Solvable Groups#^prop-48-5|§48.5]], [[§38 Normal Subgroups#^def-38-1|Def. §38.1]], [[§43 Simple Groups#^def-43-1|Def. §43.1]]
 
 > [!remark] Remark: The Possible Squares
 > Consider one square of the grid. To keep the subscripts out of the way, the lecture names its corners
@@ -149,7 +149,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 > - bottom $B/A = H_{i(j-1)}$ and top $D/C = H_{ij}$: each is “$=$” or $S_i$;
 > - left $C/A = V_{(i-1)j}$ and right $D/B = V_{ij}$: each is “$=$” or $T_j$.
 >
-> By Proposition [[§51 The Grid of Intersections#^prop-51-4|§51.4]], a nontrivial bottom edge forces a nontrivial top edge, and a nontrivial left edge forces a nontrivial right edge. So (bottom, top) is $(=, =)$, $(=, S_i)$ or $(S_i, S_i)$, and (left, right) is $(=, =)$, $(=, T_j)$ or $(T_j, T_j)$: before any thinking, there are $3 \times 3 = 9$ kinds of square, drawn below.
+> By Proposition [[§51 The Grid of Intersections#^prop-51-4|§51.4]], a nontrivial bottom edge forces a nontrivial top edge, and a nontrivial left edge forces a nontrivial right edge. So (bottom, top) is $(=, =)$, $(=, S_i)$ or $(S_i, S_i)$, and (left, right) is $(=, =)$, $(=, T_j)$ or $(T_j, T_j)$: a priori there are $3 \times 3 = 9$ kinds of square, drawn below.
 >
 > *Source: WS 12.4–12.5; lecture 10/30*
 
@@ -201,13 +201,13 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 *(Not from lecture; figure added.)* Case (a) of the proof. Left: the square. Right: the subgroups between $A$ and $D$, with the quotients on the edges. Since $B = A$, the whole quotient $D/A$ is the simple group $T_j$. But $C$ lies strictly between $A$ and $D$ (both $C/A$ and $D/C$ are nontrivial), so $C/A$ would be a normal subgroup of $D/A$ that is neither trivial nor everything.
 
 > [!remark] Remark: The Same Argument by Counting
-> For finite $G$, case (a) is also a count of indices, as a student suggested on the board. By [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange's theorem]] along the two paths from $A$ to $D$,
+> For finite $G$, case (a) is also a count of indices. By [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange's theorem]] along the two paths from $A$ to $D$,
 >
 > $$
 > [D : A] = [D : C]\,[C : A] = |S_i| \cdot |T_j|, \qquad [D : A] = [D : B]\,[B : A] = |T_j| \cdot 1,
 > $$
 >
-> so $|S_i| = 1$, impossible for a simple group. The quotient argument above works for infinite groups too. Another student proposed comparing $(D/A)/(B/A) \cong D/B$ and $(D/A)/(C/A) \cong D/C$ (Third Isomorphism Theorem, Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|§42.6]]), which is the same argument in other words. In the crossing square the count gives only $|S_i| = |T_j|$: this suggests the isomorphism of the next proposition, but does not prove it.
+> so $|S_i| = 1$, impossible for a simple group. The quotient argument above works for infinite groups too. One can also compare $(D/A)/(B/A) \cong D/B$ and $(D/A)/(C/A) \cong D/C$ (Third Isomorphism Theorem, Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|§42.6]]), which is the same argument in other words. In the crossing square the count gives only $|S_i| = |T_j|$: this suggests the isomorphism of the next proposition, but does not prove it.
 >
 > *Source: lecture 10/30*
 

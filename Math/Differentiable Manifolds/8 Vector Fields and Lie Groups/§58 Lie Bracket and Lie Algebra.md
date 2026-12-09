@@ -25,7 +25,7 @@ tags: [differentiable-manifolds, math591]
 Each composite $\mathbf{X} \circ \mathbf{Y}$ is a second-order operator, in $\mathrm{Diff}_2(M)$ ([[§57 Differential Operators#^def-57-3|Definition §57.3]]), with second derivatives in local coordinates; but the commutator is much better behaved.
 
 > [!theorem] Lemma §58.1: The Bracket of Vector Fields Is a Vector Field
-> $[\mathbf{X}, \mathbf{Y}]$ is a [[§56 Vector Fields#^def-56-7|derivation]] of $C^\infty(M)$; hence, by [[§56 Vector Fields#^prop-56-10|Proposition §56.10]], it is a [[§56 Vector Fields#^def-56-1|vector field]].
+> $[\mathbf{X}, \mathbf{Y}]$ is a [[§56 Vector Fields#^def-56-7|derivation]] of $C^\infty(M)$; hence, by [[§56 Vector Fields#^prop-56-13|Proposition §56.13]], it is a [[§56 Vector Fields#^def-56-1|vector field]].
 >
 > *Lee: Lemma 8.25*
 
@@ -72,11 +72,11 @@ Each composite $\mathbf{X} \circ \mathbf{Y}$ is a second-order operator, in $\ma
 > [\mathbf{X}, \mathbf{Y}](fg) = f\,\big(\mathbf{X}\mathbf{Y}g - \mathbf{Y}\mathbf{X}g\big) + g\,\big(\mathbf{X}\mathbf{Y}f - \mathbf{Y}\mathbf{X}f\big) = f\, [\mathbf{X}, \mathbf{Y}](g) + g\, [\mathbf{X}, \mathbf{Y}](f).
 > $$
 >
-> So $[\mathbf{X}, \mathbf{Y}]$ is a derivation of $C^\infty(M)$. By Proposition [[§56 Vector Fields#^prop-56-10|§56.10]] it is the operator $D_\mathbf{Z}$ of a unique vector field $\mathbf{Z}$, and this field is again written $[\mathbf{X}, \mathbf{Y}]$.
+> So $[\mathbf{X}, \mathbf{Y}]$ is a derivation of $C^\infty(M)$. By Proposition [[§56 Vector Fields#^prop-56-13|§56.13]] it is the operator $D_\mathbf{Z}$ of a unique vector field $\mathbf{Z}$, and this field is again written $[\mathbf{X}, \mathbf{Y}]$.
 
 ^pf-58-1
 
-*Uses:* [[§58 Lie Bracket and Lie Algebra#^def-58-1|Def. §58.1]], [[§56 Vector Fields#^def-56-7|Def. §56.7]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§56 Vector Fields#^prop-56-10|§56.10]]
+*Uses:* [[§58 Lie Bracket and Lie Algebra#^def-58-1|Def. §58.1]], [[§56 Vector Fields#^def-56-7|Def. §56.7]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§56 Vector Fields#^prop-56-13|§56.13]]
 
 > [!example] Example §58.1: A Bracket in the Plane
 > On $\mathbb{R}^2$ with coordinates $(x, y)$, let $\mathbf{X} = a\, \partial_x$ and $\mathbf{Y} = b\, \partial_y$ with $a, b \in C^\infty(\mathbb{R}^2)$. Then
@@ -88,7 +88,7 @@ Each composite $\mathbf{X} \circ \mathbf{Y}$ is a second-order operator, in $\ma
 ^ex-58-1
 
 > [!proof]+ Proof
-> *(Lecture 16: an exercise in multivariable calculus.)* Both sides are vector fields: the left side by Lemma [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], the right side by Proposition [[§56 Vector Fields#^prop-56-1|§56.1]], since its coefficients are products of smooth functions. A vector field is determined by its operator (the uniqueness in Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]), so it suffices that both sides give the same function when applied to any $f \in C^\infty(\mathbb{R}^2)$. In the standard chart, Lemma [[§56 Vector Fields#^lem-56-4|§56.4]] gives $\mathbf{X}h = a\, \partial h/\partial x$ and $\mathbf{Y}h = b\, \partial h/\partial y$ for every smooth $h$.
+> *(Lecture 16: an exercise in multivariable calculus.)* Both sides are vector fields: the left side by Lemma [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], the right side by Proposition [[§56 Vector Fields#^prop-56-1|§56.1]], since its coefficients are products of smooth functions. A vector field is determined by its operator (the uniqueness in Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]), so it suffices that both sides give the same function when applied to any $f \in C^\infty(\mathbb{R}^2)$. In the standard chart, Lemma [[§56 Vector Fields#^lem-56-4|§56.4]] gives $\mathbf{X}h = a\, \partial h/\partial x$ and $\mathbf{Y}h = b\, \partial h/\partial y$ for every smooth $h$.
 >
 > Apply both composites to $f$ and use the product rule for the partial derivatives $\partial/\partial x$ and $\partial/\partial y$:
 >
@@ -107,7 +107,7 @@ Each composite $\mathbf{X} \circ \mathbf{Y}$ is a second-order operator, in $\ma
 
 ^pf-ex-58-1
 
-*Uses:* [[§58 Lie Bracket and Lie Algebra#^def-58-1|Def. §58.1]], [[Schwarz–Clairaut Theorem|452 §6.1]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§56 Vector Fields#^prop-56-10|§56.10]], [[§56 Vector Fields#^lem-56-4|§56.4]]
+*Uses:* [[§58 Lie Bracket and Lie Algebra#^def-58-1|Def. §58.1]], [[Schwarz–Clairaut Theorem|452 §6.1]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§56 Vector Fields#^prop-56-13|§56.13]], [[§56 Vector Fields#^lem-56-4|§56.4]]
 
 ![[m591-57-a1.gif|480]]
 
@@ -177,13 +177,13 @@ Each composite $\mathbf{X} \circ \mathbf{Y}$ is a second-order operator, in $\ma
 *Uses:* [[§58 Lie Bracket and Lie Algebra#^def-58-1|Def. §58.1]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§58 Lie Bracket and Lie Algebra#^ex-58-1|Ex. §58.1]], [[§56 Vector Fields#^cor-56-7|§56.7]], [[§56 Vector Fields#^cor-56-8|§56.8]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], [[§29 Coordinate Derivations and the Basis Theorem#^def-29-3|Def. §29.3]]
 
 > [!theorem] Proposition §58.3: The Hessian at a Critical Point via Vector Fields
-> Let $p$ be a critical point of $f \in C^\infty(M)$, and $v, w \in T_pM$. For every vector field $\mathbf{W}$ with $\mathbf{W}_p = w$,
+> Let $p$ be a critical point of $f \in C^\infty(M)$, and $v, w \in T_pM$. For every vector field $\mathbf{W}$ with $\mathbf{W}_p = w$ (such fields exist, Lemma [[§56 Vector Fields#^lem-56-10|§56.10]]),
 >
 > $$
 > \mathrm{Hess}_p f(v, w) = v\big[\mathbf{W} f\big]
 > $$
 >
-> (Definition [[§54 Critical Points and the Hessian#^def-54-2|§54.2]]). In particular the right side does not depend on the choice of $\mathbf{W}$; and, with $\mathbf{V}$ a vector field with $\mathbf{V}_p = v$, the symmetry of the Hessian is the vanishing of $df_p$ on a bracket:
+> (Definition [[§54 Critical Points and the Hessian#^def-54-2|§54.2]]). In particular the right side does not depend on the choice of $\mathbf{W}$; and, with $\mathbf{V}$ a vector field with $\mathbf{V}_p = v$ (Lemma [[§56 Vector Fields#^lem-56-10|§56.10]]), the symmetry of the Hessian is the vanishing of $df_p$ on a bracket:
 >
 > $$
 > \mathrm{Hess}_p f(v, w) - \mathrm{Hess}_p f(w, v) = \big([\mathbf{V}, \mathbf{W}]f\big)(p) = df_p\big([\mathbf{V}, \mathbf{W}]_p\big) = 0 .
@@ -318,7 +318,7 @@ The three terms come from one by permuting $X, Y, Z$ cyclically: $Y$ moves to th
 > \big(D_{a\mathbf{X} + b\mathbf{Y}} f\big)(p) = \big(a\,\mathbf{X}_p + b\,\mathbf{Y}_p\big)[f] = a\,\mathbf{X}_p[f] + b\,\mathbf{Y}_p[f] = \big((a\,D_\mathbf{X} + b\,D_\mathbf{Y}) f\big)(p) .
 > $$
 >
-> It is injective, by the uniqueness in Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]. So an identity between fields holds as soon as the corresponding identity between their operators holds. Using $D_{[\mathbf{X}, \mathbf{Y}]} = [D_\mathbf{X}, D_\mathbf{Y}]$ and the linearity of $\mathbf{X} \mapsto D_\mathbf{X}$:
+> It is injective, by the uniqueness in Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]. So an identity between fields holds as soon as the corresponding identity between their operators holds. Using $D_{[\mathbf{X}, \mathbf{Y}]} = [D_\mathbf{X}, D_\mathbf{Y}]$ and the linearity of $\mathbf{X} \mapsto D_\mathbf{X}$:
 > - *bilinearity:* $D_{[a\mathbf{X} + b\mathbf{X}', \mathbf{Y}]} = [a\,D_\mathbf{X} + b\,D_{\mathbf{X}'}, D_\mathbf{Y}] = a\,[D_\mathbf{X}, D_\mathbf{Y}] + b\,[D_{\mathbf{X}'}, D_\mathbf{Y}] = D_{a[\mathbf{X}, \mathbf{Y}] + b[\mathbf{X}', \mathbf{Y}]}$, and in the second argument $D_{[\mathbf{X}, a\mathbf{Y} + b\mathbf{Y}']} = [D_\mathbf{X}, a\,D_\mathbf{Y} + b\,D_{\mathbf{Y}'}] = a\,[D_\mathbf{X}, D_\mathbf{Y}] + b\,[D_\mathbf{X}, D_{\mathbf{Y}'}] = D_{a[\mathbf{X}, \mathbf{Y}] + b[\mathbf{X}, \mathbf{Y}']}$;
 > - *skew-symmetry:* $D_{[\mathbf{Y}, \mathbf{X}]} = [D_\mathbf{Y}, D_\mathbf{X}] = -[D_\mathbf{X}, D_\mathbf{Y}] = D_{-[\mathbf{X}, \mathbf{Y}]}$;
 > - *Jacobi:* applying the identity twice, $D_{[\mathbf{X}, [\mathbf{Y}, \mathbf{Z}]{]}} = [D_\mathbf{X}, D_{[\mathbf{Y}, \mathbf{Z}]}] = [D_\mathbf{X}, [D_\mathbf{Y}, D_\mathbf{Z}]{]}$, and the same with $\mathbf{X}, \mathbf{Y}, \mathbf{Z}$ renamed cyclically; adding the three,
@@ -331,9 +331,9 @@ The three terms come from one by permuting $X, Y, Z$ cyclically: $Y$ moves to th
 
 ^pf-58-5
 
-*Uses:* [[§58 Lie Bracket and Lie Algebra#^def-58-1|Def. §58.1]], [[§58 Lie Bracket and Lie Algebra#^def-58-2|Def. §58.2]], [[§58 Lie Bracket and Lie Algebra#^prop-58-4|§58.4]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§56 Vector Fields#^prop-56-10|§56.10]], [[§56 Vector Fields#^prop-56-2|§56.2]], [[§56 Vector Fields#^def-56-4|Def. §56.4]], [[§56 Vector Fields#^def-56-2|Def. §56.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-2|Def. §28.2]], [[§56 Vector Fields#^def-56-8|Def. §56.8]], [[§56 Vector Fields#^def-56-5|Def. §56.5]], [[§56 Vector Fields#^lem-56-3|§56.3]]
+*Uses:* [[§58 Lie Bracket and Lie Algebra#^def-58-1|Def. §58.1]], [[§58 Lie Bracket and Lie Algebra#^def-58-2|Def. §58.2]], [[§58 Lie Bracket and Lie Algebra#^prop-58-4|§58.4]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§56 Vector Fields#^prop-56-13|§56.13]], [[§56 Vector Fields#^prop-56-2|§56.2]], [[§56 Vector Fields#^def-56-4|Def. §56.4]], [[§56 Vector Fields#^def-56-2|Def. §56.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-2|Def. §28.2]], [[§56 Vector Fields#^def-56-8|Def. §56.8]], [[§56 Vector Fields#^def-56-5|Def. §56.5]], [[§56 Vector Fields#^lem-56-3|§56.3]]
 
-Checking the Jacobi identity for vector fields directly by hand is a big computation. The Lie algebra $\mathfrak{X}(M)$ is infinite-dimensional (for $\dim M \ge 1$). The finite-dimensional Lie algebras of [[§60 Lie Groups and Left-Invariant Vector Fields|§60]] sit inside it.
+Checking the Jacobi identity for vector fields directly by hand is a big computation. The Lie algebra $\mathfrak{X}(M)$ is infinite-dimensional when $\dim M \ge 1$ (Corollary [[§56 Vector Fields#^cor-56-11|§56.11]]). The finite-dimensional Lie algebra of a Lie group $G$ ([[§60 Lie Groups and Left-Invariant Vector Fields|§60]]) sits inside $\mathfrak{X}(G)$, as the left-invariant vector fields (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-4|§60.4]]).
 
 The bracket of two vector fields is one instance of a general fact about the ring of differential operators ([[§57 Differential Operators|§57]]): a commutator is always of lower order than the composites it is made from.
 
@@ -343,7 +343,7 @@ The bracket of two vector fields is one instance of a general fact about the rin
 > 2. $[D_\mathbf{X}, m_g] = m_{\mathbf{X}g}$;
 > 3. $[D_\mathbf{X}, D_\mathbf{Y}] = D_{[\mathbf{X}, \mathbf{Y}]}$.
 >
-> Consequently, if $P \in \mathrm{Diff}_k(M)$ and $Q \in \mathrm{Diff}_l(M)$, then $[P, Q] \in \mathrm{Diff}_{k+l-1}(M)$ ([[§57 Differential Operators#^def-57-3|Definition §57.3]]).
+> Consequently, if $k, l \ge 0$, $P \in \mathrm{Diff}_k(M)$ and $Q \in \mathrm{Diff}_l(M)$, then $[P, Q] \in \mathrm{Diff}_{k+l-1}(M)$ ([[§57 Differential Operators#^def-57-3|Definition §57.3]]).
 
 ^prop-58-6
 

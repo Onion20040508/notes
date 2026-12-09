@@ -14,7 +14,7 @@ tags: [subject, group-theory]
 MATH 493, *Honors Algebra I* (Fall 2026, David Speyer), taught about two-thirds inquiry-based: worksheets on Mondays and Wednesdays, a catch-up lecture and a quiz on Fridays. Classical group theory up to fall break, the representation theory of finite groups after it. Reference text: Pinter, *A Book of Abstract Algebra*. Section numbers §1–§79 are the notes' own; the notes are in logical order, and [[Group Theory Course Log]] records the order in which things were taught. Provenance tags on items: *WS k.m* = worksheet problem, *PS k.m* = problem set, *lecture*; items marked *not from class*, *cf. Pinter* or *cf. MATH 412* are supplementary. LaTeX source (still being extended during the term): `tex/math493_algebra_notes.tex`. **Pace (from Oct 5):** about one IBL worksheet per week; the switch to representation theory may come around fall break but is no longer a fixed deadline. Next topic: the Sylow theorems. **Schedule (from Oct 14):** Sylow II and III on Fri Oct 16, then fall break. No problem set over the break or in the week after it, because of the midterm; the topic list for the exam is on Canvas. After the break: representation theory or more finite group theory (undecided as of Oct 14).
 
 ## Roadmap
-These notes follow the course, and the course studies groups through two families of examples and one organizing idea. Along the *numbers* thread live $\mathbb{Z}$, $\mathbb{Z}/n\mathbb{Z}$ and the unit groups $U_n$: abelian, mostly cyclic, and governed by the [[Division Algorithm|division algorithm]]. Along the *symmetries* thread live $S_n$ and $GL_n(k)$: non-abelian, and computed with cycles and matrices. Chapters 1–3 set up both families; Chapters 4–5 compare them through *homomorphisms*, which [[Classification of Cyclic Groups|classify the cyclic groups]] and produce [[The Sign Homomorphism|the sign]] and the [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-5|permutation matrices]]. The organizing idea is the *group action* (Chapter 6): an action of $G$ on a set is the same thing as a homomorphism $G \to S_X$ ([[Actions Are Homomorphisms to S_X|§25.3]]). Cosets are the orbits of a subgroup acting by multiplication, which gives [[Lagrange's Theorem]]; conjugation is $G$ acting on itself, which gives conjugacy classes, the [[Class Equation|class equation]] and the [[§35 The Center#^def-35-2|center]] (Chapter 7); and the subgroups whose cosets can be multiplied are the normal ones, which gives [[Quotient Groups|quotient groups]] and the [[First Isomorphism Theorem for Groups|First Isomorphism Theorem]] (Chapter 8). The two threads meet again in the [[§46 Characters#^def-46-1|characters]] of Chapter 9: homomorphisms to abelian groups, of which the sign is the first example.
+These notes follow the course, and the course studies groups through two families of examples and one organizing idea. Along the *numbers* thread live $\mathbb{Z}$, $\mathbb{Z}/n\mathbb{Z}$ and the unit groups $U_n$: abelian, mostly cyclic, and governed by the [[Division Algorithm|division algorithm]]. Along the *symmetries* thread live $S_n$ and $GL_n(k)$: non-abelian, and computed with cycles and matrices. Chapters 1–3 set up both families; Chapters 4–5 compare them through *homomorphisms*, which [[Classification of Cyclic Groups|classify the cyclic groups]] and produce [[The Sign Homomorphism|the sign]] and the [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-5|permutation matrices]]. The organizing idea is the *group action* (Chapter 6): an action of $G$ on a set is the same thing as a homomorphism $G \to S_X$ ([[Actions Are Homomorphisms to S_X|§25.3]]). Cosets are the orbits of a subgroup acting by multiplication, which gives [[Lagrange's Theorem]]; conjugation is $G$ acting on itself, which gives conjugacy classes, the [[Class Equation|class equation]] and the [[§33 Conjugacy Classes#^def-33-5|center]] (Chapter 7); and the subgroups whose cosets can be multiplied are the normal ones, which gives [[Quotient Groups|quotient groups]] and the [[First Isomorphism Theorem for Groups|First Isomorphism Theorem]] (Chapter 8). The two threads meet again in the [[§46 Characters#^def-46-1|characters]] of Chapter 9: homomorphisms to abelian groups, of which the sign is the first example.
 
 ![[m493-0-1.svg]]
 *The roadmap: the numbers thread (teal), the symmetries thread (violet), and actions (orange); arrow labels are the bridges.*
@@ -63,16 +63,19 @@ graph TD
   C7 -.->|on credit| C3
   C7 -.->|on credit| C4
   C7 -.->|on credit| C6
+  C8 -.->|on credit| C4
   C8 -.->|on credit| C6
   C9 -.->|on credit| C5
+  C9 -.->|on credit| C6
   C9 -.->|on credit| C8
   C10 -.->|on credit| C9
+  C12 -.->|on credit| C6
   C12 -.->|on credit| C11
   C13 -.->|on credit| C12
   X1 -.->|3| C1
   X1 -.->|17| C5
   X1 -.->|7| C6
-  X1 -.->|5| C7
+  X1 -.->|2| C7
   X1 -.->|2| C9
   X1 -.->|8| C11
   X1 -.->|16| C12
@@ -98,7 +101,7 @@ graph TD
 - [[· 13 The Regular Representation]]
 
 ## Planned topics (syllabus)
-First half (before fall break): groups and group actions ✓; the orbit–stabilizer theorem ✓; normal subgroups and quotient groups ✓; the isomorphism theorems (first ✓, second ✓, third stated); the Sylow theorems ✓ (§54–§55); solvable groups ✓ (§48–§49); composition series and the Jordan–Hölder theorem ✓ (§50–§52); simplicity of alternating groups ✓ and of $PSL_n(F)$ (stated); classification of small simple groups ✓ (orders ≤ 100, §56; orders 30, 56, 90 and 60 on Problem Sets 7 and 8); solvable and nilpotent groups; direct and semidirect products ✓ (§57–§60); central and abelian extensions, ideally culminating in the Schur–Zassenhaus theorem. Second half: the representation theory of finite groups (begun: §61–§79; Maschke's theorem ✓, Schur's Lemma ✓, characters and the character table ✓; the character tables of the cyclic groups ✓, of $S_4$ ✓ and of $A_4$ ✓; the regular representation ✓, the Peter–Weyl theorem ✓; as many simple complex representations as conjugacy classes ✓; Frobenius's group determinant ✓; the character table is square, proved in class from the invariants of the diagonal subgroup (Worksheet 20.1) ✓; column orthogonality (Worksheet 20.2–20.3: statements; not reached in class)).
+First half (before fall break): groups and group actions ✓; the orbit–stabilizer theorem ✓; normal subgroups and quotient groups ✓; the isomorphism theorems (first ✓, second ✓, third stated); the Sylow theorems ✓ (§54–§55); solvable groups ✓ (§48–§49); composition series and the Jordan–Hölder theorem ✓ (§50–§52); simplicity of alternating groups ✓ and of $PSL_n(F)$ (stated); classification of small simple groups ✓ (orders ≤ 100, §56; orders 30, 56, 90 and 60 on Problem Sets 7 and 8); solvable and nilpotent groups; direct and semidirect products ✓ (§57–§60); central and abelian extensions, ideally culminating in the Schur–Zassenhaus theorem. Second half: the representation theory of finite groups (begun: §61–§79; Maschke's theorem ✓, Schur's Lemma ✓, characters and the character table ✓; the character tables of the cyclic groups ✓, of $S_4$ ✓ and of $A_4$ ✓; the regular representation ✓, the Peter–Weyl theorem ✓; as many simple complex representations as conjugacy classes ✓; Frobenius's group determinant ✓; the character table is square, proved in class from the invariants of the diagonal subgroup (Worksheet 20.1) ✓; column orthogonality ✓ (Worksheet 20.2–20.3, not done in class; proofs written out)).
 
 ## Central results
 - [[Cancellation Laws in Groups]] (§2.1)
@@ -108,14 +111,14 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Bézout's Identity]] (§5.2)
 - [[Division Algorithm]] (§6.1)
 - [[Descent Lemma]] (§7.2)
-- [[Euclid's Lemma]] (§9.1)
-- [[Unique Prime Factorization]] (§9.2)
-- [[Chinese Remainder Theorem]] (§9.3)
+- [[Euclid's Lemma]] (§8.3)
+- [[Unique Prime Factorization]] (§9.1)
+- [[Chinese Remainder Theorem]] (§9.2)
 - [[Disjoint Cycle Decomposition]] (§11.3)
 - [[Conjugation Relabels a Cycle]] (§12.1)
 - [[Injective iff Trivial Kernel]] (§15.3)
-- [[Classification of Cyclic Groups]] (§17.1)
-- [[Subgroups of Cyclic Groups Are Cyclic]] (§17.4)
+- [[Classification of Cyclic Groups]] (§17.2)
+- [[Subgroups of Cyclic Groups Are Cyclic]] (§17.5)
 - [[The Sign Homomorphism]] (§21.3)
 - [[Actions Are Homomorphisms to S_X]] (§25.3)
 - [[Cayley's Theorem]] (§25.5)
@@ -126,27 +129,27 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Burnside's Lemma]] (§30.7)
 - [[Conjugacy Classes of Sₙ Are Cycle Types]] (§33.3)
 - [[Class Equation]] (§34.4)
-- [[p-Groups Have Nontrivial Center]] (§35.3)
+- [[p-Groups Have Nontrivial Center]] (§35.2)
 - [[Characterizations of Normality]] (§38.2)
 - [[Kernels Are Normal]] (§39.2)
 - [[Quotient Groups]] (§40.1)
 - [[First Isomorphism Theorem for Groups]] (§41.1)
-- [[Second Isomorphism Theorem for Groups]] (§41.5)
+- [[Second Isomorphism Theorem for Groups]] (§41.6)
 - [[Correspondence Theorem for Groups]] (§42.3)
 - [[Third Isomorphism Theorem for Groups]] (§42.6)
 - [[Aₙ Is Simple for n ≥ 5]] (§43.9)
 - [[Extensions of Solvable Groups Are Solvable]] (§48.7)
 - [[Jordan–Hölder Theorem]] (§52.1)
-- [[Groups of Order p²]] (§54.7)
+- [[Groups of Order p²]] (§54.8)
 - [[First Sylow Theorem]] (§55.4)
-- [[Second Sylow Theorem]] (§55.6)
-- [[Third Sylow Theorem]] (§55.9)
-- [[Groups of Order pq]] (§55.11)
-- [[Groups of Order 2 mod 4 Are Not Simple]] (§56.10)
-- [[Simple Groups of Order 60 Are A₅]] (§56.20)
+- [[Second Sylow Theorem]] (§55.7)
+- [[Third Sylow Theorem]] (§55.11)
+- [[Groups of Order pq]] (§55.13)
+- [[Groups of Order 2 mod 4 Are Not Simple]] (§56.7)
+- [[Simple Groups of Order 60 Are A₅]] (§56.17)
 - [[Internal Direct Product Theorem]] (§57.1)
 - [[Internal and External Semidirect Products Agree]] (§58.6)
-- [[Classification of Groups of Order pq]] (§60.4)
+- [[Classification of Groups of Order pq]] (§60.5)
 - [[Maschke's Theorem]] (§62.10)
 - [[Dimension of the Invariants]] (§66.13)
 - [[Dimension of Hom_G(V, W)]] (§68.6)
@@ -167,15 +170,15 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Group Theory Toolkit]]: how to show $H \le G$, well-definedness, (non-)isomorphism, normality; standard examples; exam traps.
 - [[Group Theory Course Log]]: what was taught when, and where it is in these notes.
 - [[Group Theory Midterm Review]]: midterm plan and checklist (definitions, core proofs, strategies, the example library), with [[Group Theory HW Drill]] (every problem-set problem broken into small questions) and [[Group Theory Notes Drill]] (definitions, worksheet problems and core proofs as questions, by priority).
-- Problem sets: [[493 Problem Set 1|PS 1]], [[493 Problem Set 2|PS 2]], [[493 Problem Set 3|PS 3]], [[493 Problem Set 4|PS 4]], [[493 Problem Set 5|PS 5]], [[493 Problem Set 6|PS 6]], [[493 Problem Set 7|PS 7]], [[493 Problem Set 8|PS 8]], [[493 Problem Set 9|PS 9]], [[493 Problem Set 10|PS 10]], [[493 Problem Set 11|PS 11]].
+- Problem sets: [[493 Problem Set 1|PS 1]], [[493 Problem Set 2|PS 2]], [[493 Problem Set 3|PS 3]], [[493 Problem Set 4|PS 4]], [[493 Problem Set 5|PS 5]], [[493 Problem Set 6|PS 6]], [[493 Problem Set 7|PS 7]], [[493 Problem Set 8|PS 8]], [[493 Problem Set 9|PS 9]], [[493 Problem Set 10|PS 10]], [[493 Problem Set 11|PS 11]], [[493 Problem Set 12|PS 12]].
 
 ## Prerequisites from other subjects
 The results from other subjects that this course's proofs and definitions cite most, with the number of citing items. Each chapter note gives per-chapter counts; each hub note lists its own cross-subject dependencies. The group theory summarized in [[§26 Algebra Prerequisites꞉ Groups|Topology §26]] is developed here in full.
 
 **[[Linear Algebra]]**
 - [[§37 Determinants#^ladr-9-49|Theorem 9.49: Determinant is multiplicative]] (4)
-- [[§37 Determinants#^ladr-9-50|Theorem 9.50: Invertible ⟺ nonzero determinant]] (4)
 - [[§7 Vector Space of Linear Maps#^ladr-3-4|Lemma 3.4: Linear map lemma]] (4)
+- [[§37 Determinants#^ladr-9-50|Theorem 9.50: Invertible ⟺ nonzero determinant]] (3)
 - [[§37 Determinants#^ladr-9-57|Theorem 9.57: Helpful results in evaluating determinants]] (3)
 - [[§9 Matrices#^ladr-3-43|Theorem 3.43: Matrix of product of linear maps]] (2)
 - [[Gram–Schmidt procedure]] (2)

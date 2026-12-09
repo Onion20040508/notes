@@ -38,7 +38,7 @@ Amputation ([[§C6c.5 Second Order꞉ Loops, Amputation and Symmetry Factors#^de
 > [!theorem] Theorem §C6c.6.1: The Line Factors Come from the Free Fields; the Interaction Fixes Only the Vertex
 > In the Feynman rules for $\langle f|i\hat T|i\rangle$ of a polynomial interaction without derivatives ([[§C6a.14 Feynman Rules for Polynomial Interactions#^def-c6a-14-1|Def. §C6a.14.1]]):
 > 1. an **external line** is the contraction of a free field with a free particle, $e^{-ip\cdot x}$ incoming and $e^{+ip\cdot x}$ outgoing ([[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]], [[§C6c.2 Contractions with External Particles#^lem-c6c-2-2|Lemma §C6c.2.2]], [[§C6c.2 Contractions with External Particles#^thm-c6c-2-5|Theorem §C6c.2.5]]); in momentum space it is $1$, because the plane wave is used up in the vertex delta;
-> 2. an **internal line** is the contraction of two free fields, $D_F^{(m_j)}(x - y)$, in momentum space $\frac{i}{q^2 - m_j^2 + i\varepsilon}$ ([[§C6a.14 Feynman Rules for Polynomial Interactions#^lem-c6a-14-1|Lemma §C6a.14.1]], [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-10|Theorem §C2b.7.10]]); its momentum is in general off shell ([[§C8a.6 Electron–Positron Annihilation꞉ the Amplitude and the Virtual Photon#^def-c8a-6-2|Def. §C8a.6.2]]);
+> 2. an **internal line** is the contraction of two free fields, $D_F^{(m_j)}(x - y)$, in momentum space $\frac{i}{q^2 - m_j^2 + i\varepsilon}$ ([[§C6a.14 Feynman Rules for Polynomial Interactions#^lem-c6a-14-1|Lemma §C6a.14.1]], [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-10|Theorem §C2b.7.10]]); its momentum is in general off shell, $q^2 \ne m_j^2$ (the name: [[§C8a.6 Electron–Positron Annihilation꞉ the Amplitude and the Virtual Photon#^def-c8a-6-2|Def. §C8a.6.2]], Lecture 19);
 > 3. momentum conservation at the vertices, the loop integrals and the $\frac1S$ do not depend on $\mathcal L_{\rm int}$ either;
 > 4. only the **vertex** depends on $\mathcal L_{\rm int}$: strip the fields from a term $-g\prod_k\phi_k^{m_k}$, multiply by $i$ and by $\prod_km_k!$, giving $-ig\prod_km_k!$ ([[§C6a.14 Feynman Rules for Polynomial Interactions#^thm-c6a-14-2|Theorem §C6a.14.2]], [[§C6c.4 First Order꞉ Enumerate, then Filter#^thm-c6c-4-4|Theorem §C6c.4.4]]).
 >
@@ -124,7 +124,7 @@ Amputation ([[§C6c.5 Second Order꞉ Loops, Amputation and Symmetry Factors#^de
 > i\mathcal M\,(2\pi)^4\delta^4\Bigl(p_A + p_B - \sum_fp_f\Bigr) = \Bigl(\text{sum of all connected, amputated diagrams with } p_A, p_B \text{ incoming, } p_f \text{ outgoing}\Bigr) ,
 > $$
 >
-> connected meaning fully connected and amputated as in [[§C6c.5 Second Order꞉ Loops, Amputation and Symmetry Factors#^def-c6c-5-1|Def. §C6c.5.1]] (the terms that remain by [[§C6c.4 First Order꞉ Enumerate, then Filter#^thm-c6c-4-6|Theorem §C6c.4.6]] and [[§C6c.5 Second Order꞉ Loops, Amputation and Symmetry Factors#^thm-c6c-5-3|Theorem §C6c.5.3]]), each diagram the product of
+> connected meaning fully connected ([[§C6c.1 Amplitudes from Correlation Functions#^cau-c6c-1-1|§C6c.1, Caution: "Connected" here means fully connected]]), and amputated as in [[§C6c.5 Second Order꞉ Loops, Amputation and Symmetry Factors#^def-c6c-5-1|Def. §C6c.5.1]] (the terms that remain by [[§C6c.4 First Order꞉ Enumerate, then Filter#^thm-c6c-4-6|Theorem §C6c.4.6]] and [[§C6c.5 Second Order꞉ Loops, Amputation and Symmetry Factors#^thm-c6c-5-3|Theorem §C6c.5.3]]), each diagram the product of
 >
 > | element | position space | momentum space |
 > |---|---|---|

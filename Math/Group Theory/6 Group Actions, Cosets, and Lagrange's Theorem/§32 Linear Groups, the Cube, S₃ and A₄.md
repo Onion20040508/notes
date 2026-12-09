@@ -31,6 +31,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: $GL_3$ versus $O_3$
 > Both stabilizers are “matrices with first column $e_1$,” but in $O_3$ orthonormality of the columns additionally forces the first *row* to be $(1,0,0)$, killing the block $b$ and restricting $B$ to $O_2$. Correspondingly the $GL_3$-orbit of $e_1$ is all nonzero vectors, while the $O_3$-orbit is only the unit sphere: a smaller group has smaller orbits and, by [[§30 Orbit–Stabilizer#^thm-30-3|orbit–stabilizer]], the two effects are linked through $|G| = |Gx|\cdot|\operatorname{Stab}(x)|$ (here in the infinite form $G/\operatorname{Stab}(x) \leftrightarrow Gx$).
+>
+> *Source: WS 4.7; WS 4.8*
 
 ^rem-32-1
 
@@ -135,6 +137,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Choosing the Set $X$
 > The first three rows are orbits of the action on the cube itself, $X = C$; the fourth is not, since no point of $C$ “is” a colour — the colour row uses a different set, $X = \{\text{the three colours}\}$. A group does not come with one set attached: the same $G$ acts on many sets, and each choice exposes different structure. Different orbits of a single action also behave differently, which is why the worksheet asks about three separate points rather than about “the orbit of the cube”.
+>
+> *Source: WS 4.9; lecture 9/18; attribution uncertain*
 
 ^rem-32-2
 
@@ -154,6 +158,8 @@ tags: [group-theory, math493]
 
 > [!example] Example §32.1: A Non-Faithful Action: Colours
 > The action on the three colours (pairs of opposite faces) is not faithful: every $180^\circ$ rotation about a face axis carries each pair of opposite faces to itself, so these non-identity rotations lie in the kernel of $G \to S_3$.
+>
+> *Source: lecture 9/18; attribution uncertain*
 
 ^ex-32-1
 
@@ -164,20 +170,38 @@ tags: [group-theory, math493]
 
 ^thm-32-5
 
-> [!proof]- Proof
-> *[To be proved.]*
+> [!proof]+ Proof
+> *Idea:* Example [[§73 The Character Table of S₄#^ex-73-3|§73.3]] gives an isomorphism $\psi: S_4 \to G$ under which $\psi(\sigma)$ moves the diagonals as $\sigma$ moves $1, 2, 3, 4$; the diagonal action is its inverse.
+>
+> *(Not from class.)* This is proved in Example [[§73 The Character Table of S₄#^ex-73-3|§73.3]](4) below (Chapter [[· 12 Characters|Chapter 12]]), with the vertices $\pm q_1, \ldots, \pm q_4$ of the cube, where $q_1 = (1,1,1)$, $q_2 = (1,-1,-1)$, $q_3 = (-1,1,-1)$, $q_4 = (-1,-1,1)$. There $\sigma \in S_4$ acts on $V_3 \cong \mathbb{R}^3$ by $\operatorname{sgn}(\sigma)$ times the linear map sending $q_i$ to $q_{\sigma(i)}$, and the $24$ elements of $S_4$ act by $24$ distinct rotations of the cube, hence by all of them (Proposition [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]](1)). Since $V_3$ is a representation, this is a bijective homomorphism $\psi: S_4 \to G$. Number the diagonals so that the $i$th passes through $\pm q_i$. Then $\psi(\sigma)$ sends $q_i$ to $\pm q_{\sigma(i)}$, so it carries the $i$th diagonal to the $\sigma(i)$th, and the homomorphism $\varphi: G \to S_4$ given by the action on the diagonals satisfies $\varphi \circ \psi = \operatorname{id}_{S_4}$, so $\varphi = \psi^{-1}$ is an isomorphism.
 
 ^pf-32-5
 
-![[m493-30-3.svg]]
-*The four body diagonals of $C = [-1,1]^3$, numbered $1$–$4$ at their upper ends; each joins a vertex to the opposite vertex through the centre. Every rotation of the cube permutes these four lines, which is the homomorphism $G \to S_4$ of §32.5.*
+*Uses:* [[§73 The Character Table of S₄#^ex-73-3|Ex. §73.3]], [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]]
 
-![[m493-30-a1.gif|440]]
+> [!proof]+ Second proof (direct)
+> *Idea:* A rotation fixing every diagonal sends each $q_i$ to $\pm q_i$; as $q_1 + q_2 + q_3 + q_4 = 0$ and $q_1, q_2, q_3$ is a basis, all four signs agree, and $\det = 1$ forces the sign $+$.
+>
+> *(Not from class.)* Let $q_1 = (1,1,1)$, $q_2 = (1,-1,-1)$, $q_3 = (-1,1,-1)$, $q_4 = (-1,-1,1)$. The eight vertices of $C$ are $\pm q_1, \ldots, \pm q_4$, and the four body diagonals are the lines $D_i = \mathbb{R}q_i$. Every $A \in G$ permutes the vertices (they form one orbit, Proposition [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]](2)), and $A(-q_i) = -Aq_i$ by linearity, so $A$ carries $\{\pm q_i\}$ onto some $\{\pm q_j\}$, i.e. $D_i$ onto $D_j$. Thus $G$ acts on $\{D_1, D_2, D_3, D_4\}$, which gives a homomorphism $\varphi: G \to S_4$ (Actions Are Homomorphisms to $S_X$, Theorem [[§25 Actions#^thm-25-3|§25.3]]).
+>
+> *The action is faithful.* Let $A$ fix every $D_i$. Then $Aq_i$ is a vertex on $D_i$, so $Aq_i = \varepsilon_i q_i$ with $\varepsilon_i \in \{1, -1\}$. Now $q_1 + q_2 + q_3 + q_4 = 0$, and $q_1, q_2, q_3$ is a basis of $\mathbb{R}^3$, since
+>
+> $$
+> \det\begin{pmatrix} 1 & 1 & 1 \\ 1 & -1 & -1 \\ -1 & 1 & -1 \end{pmatrix} = 4 \neq 0.
+> $$
+>
+> Applying $A$ to $q_4 = -(q_1 + q_2 + q_3)$ gives $\varepsilon_4 q_4 = -(\varepsilon_1 q_1 + \varepsilon_2 q_2 + \varepsilon_3 q_3)$, while also $\varepsilon_4 q_4 = -(\varepsilon_4 q_1 + \varepsilon_4 q_2 + \varepsilon_4 q_3)$. Comparing coefficients in the basis $q_1, q_2, q_3$ gives $\varepsilon_1 = \varepsilon_2 = \varepsilon_3 = \varepsilon_4 =: \varepsilon$. So $A$ agrees with $\varepsilon I$ on a basis, $A = \varepsilon I$, and $1 = \det A = \varepsilon^3 = \varepsilon$. Hence $A = I$.
+>
+> *Conclusion.* By Faithful Actions Embed $G$ in $S_X$ (Proposition [[§25 Actions#^prop-25-4|§25.4]]), $\varphi$ is injective. Since $|G| = 24 = 4! = |S_4|$ (Proposition [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]](1)), the injective map $\varphi$ between finite sets of the same size is also surjective, so $\varphi$ is an isomorphism.
 
-*(Not from lecture; animation added, vault only.)* One rotation of each kind, with the four body diagonals coloured and numbered: the identity; $90^\circ$ about a face axis, $(1\,2\,3\,4)$; $180^\circ$ about a face axis, $(1\,2)(3\,4)$; $120^\circ$ about a vertex axis, $(2\,4\,3)$; $180^\circ$ about an edge axis, $(1\,3)$. Each rotation permutes the diagonals, and the five kinds ($1 + 6 + 3 + 8 + 6 = 24$ rotations) are the five cycle types of $S_4$.
+^pf-32-5-2
+
+*Uses:* [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]], [[§25 Actions#^thm-25-3|§25.3]], [[§25 Actions#^prop-25-4|§25.4]]
 
 > [!remark] Remark: The Cleanest Description
-> Since $|G| = 24 = |S_4|$, it is enough to show that the homomorphism $G \to S_4$ is injective, i.e. that the action on the diagonals is faithful. This identification is the cleanest description of the rotation group. In the other direction, the representation $V_3$ of $S_4$ lets $S_4$ act by the $24$ rotations of the cube, by explicit matrices (Example [[§73 The Character Table of S₄#^ex-73-3|§73.3]]).
+> The identification $G \cong S_4$ is the cleanest description of the rotation group. In the other direction, the representation $V_3$ of $S_4$ lets $S_4$ act by the $24$ rotations of the cube, by explicit matrices (Example [[§73 The Character Table of S₄#^ex-73-3|§73.3]]).
+>
+> *Source: not from class*
 
 ^rem-32-3
 
@@ -211,7 +235,7 @@ $A_4$ refutes the converse of Lagrange: $6$ divides $|A_4| = 12$, but $A_4$ has 
 
 The two groups of order $4$ are named in [[§29 The Index and Lagrange's Theorem#^rem-29-3|A Classification, for Once]] (in the ℤ/nℤ part); [[§32 Linear Groups, the Cube, S₃ and A₄#^thm-32-5|The Rotation Group of the Cube Is S₄]] and [[§32 Linear Groups, the Cube, S₃ and A₄#^rem-32-3|The Cleanest Description]] are above in this section.
 
-*$S_4$, $A_4$ and $K$ elsewhere:* first appearance · [[§36 S₃, S₄ and GLₙ#S₄, A₄ and the Klein Four-Group K|Chapter 7]] → · [[S₄, A₄ and the Klein four-group|all appearances]]
+*$S_4$, $A_4$ and $K$ elsewhere:* first part on these groups ($K$ appeared earlier as $U_8$, Proposition [[§16 Isomorphisms#^prop-16-8|§16.8]]) · [[§36 S₃, S₄ and GLₙ#S₄, A₄ and the Klein Four-Group K|Chapter 7]] → · [[S₄, A₄ and the Klein four-group|all appearances]]
 
 ## ℤ∕nℤ and Uₙ
 Lagrange's theorem pays off for the cyclic groups: Fermat's little theorem is Lagrange in $U_p$, and every group of prime order $p$ is $\mathbb{Z}/p\mathbb{Z}$, the chapter's one complete classification. $\mathbb{Z}/3\mathbb{Z}$ and $\mathbb{Z}/4\mathbb{Z}$ also serve as small groups acting on sets.

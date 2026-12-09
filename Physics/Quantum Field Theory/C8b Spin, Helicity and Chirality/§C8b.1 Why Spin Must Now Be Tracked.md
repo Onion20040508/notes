@@ -7,7 +7,7 @@ section: C8b.1
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
 ---
-← [[§C8a.26★ Derivative Couplings and Scalar QED|§C8a.26★]] · ↑ [[· C8b Spin, Helicity and Chirality]] · [[§C8b.2 Particle States and the Little Group|§C8b.2]] →
+← [[§C8a.27★ Derivative Couplings and Scalar QED|§C8a.27★]] · ↑ [[· C8b Spin, Helicity and Chirality]] · [[§C8b.2 Particle States and the Little Group|§C8b.2]] →
 
 *Sources: PHY 513 Lecture 20 (Larsen, 16 Nov 2026), slides 9, 11 and 24, and transcript · the user's PHY 513 notes, Lecture 20 update (chapter opening, §20.1); Ch. 7 §7.7 (Supplement "Particles as representations (Wigner's classification)") · Peskin & Schroeder, An Introduction to Quantum Field Theory, §5.2, p. 141 · Yu Zhao-Huan, 量子场论讲义, §3.3 and §8.2.4–§8.3 (as the sources of the sections listed below) · PHY 513, Problem Set 5, Problem 6.*
 
@@ -31,6 +31,7 @@ Until this chapter no process in these notes followed a spin from the initial st
 > | an electron in a Coulomb field: Rutherford, Mott | [[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula\|§C8a.10]], [[§C8a.11 Mott's Formula꞉ the Relativistic Electron in a Coulomb Field\|§C8a.11]] ([[§C8a.11 Mott's Formula꞉ the Relativistic Electron in a Coulomb Field#^thm-c8a-11-2\|Theorem §C8a.11.2]]) | Rutherford: nonrelativistic limit, the spin does not flip; Mott: sum over the final spin and average over the initial one |
 > | $e^-\mu^- \to e^-\mu^-$ | [[§C8a.12 Electron–Muon Scattering and the Crossing Substitution\|§C8a.12]] ([[§C8a.12 Electron–Muon Scattering and the Crossing Substitution#^thm-c8a-12-2\|Theorem §C8a.12.2]], [[§C8a.12 Electron–Muon Scattering and the Crossing Substitution#^thm-c8a-12-4\|Theorem §C8a.12.4]]), [[§C8a.13 The Cross Section for Electron–Muon Scattering\|§C8a.13]] | spin average, obtained from the annihilation result by crossing |
 > | helicity two-spinors (Problem Set 5, Problem 6) | [[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-1\|Theorem §C8b.5.1]] | a choice of basis for the two-spinors $\xi$, computed once and not followed through a process |
+> | Compton scattering, Bhabha scattering | [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square\|§C8a.16]]–[[§C8a.18 Compton Scattering꞉ the Compton Formula, Klein–Nishina and High Energy\|§C8a.18]], [[§C8a.19 Bhabha Scattering꞉ the Two Diagrams and Their Relative Sign\|§C8a.19]] | summed and averaged over electron spins and photon polarizations (the photon sum by the Ward identity) |
 >
 > In every row the result either does not involve spin at all, or is a sum over a complete set of spin states, which does not depend on the basis chosen for them ([[§C6b.3 The Cross Section#^def-c6b-3-5|Def. §C6b.3.5]], [[§C6b.3 The Cross Section#^thm-c6b-3-10|Theorem §C6b.3.10]]). None of these results needed to say which way a spin points.
 
@@ -62,7 +63,10 @@ All three statements of the remark rest on one construction, due to Wigner. A Lo
 6. [[§C8b.6 Helicity Conservation at the QED Vertex|§C8b.6]] Helicity Conservation at the QED Vertex: the projectors select helicities of fast particles, and both fermions at a QED vertex carry the same projection. *Status:* Lecture 20; PS §5.2; Yu §8.3.
 7. [[§C8b.7 Polarized Cross Sections for Muon Pair Production|§C8b.7]] Polarized Cross Sections for Muon Pair Production: $e^+e^- \to \mu^+\mu^-$ helicity by helicity. *Status:* Lecture 20; PS §5.2.
 8. [[§C8b.8★ Polarized Amplitudes with Masses|§C8b.8★]] Polarized Amplitudes with Masses: the sixteen helicity amplitudes with both masses kept. *Status:* ★ beyond the lecture: Yu §8.2.4.
-9. [[§C8b.9 Photon Helicity|§C8b.9]] Photon Helicity: the two helicities of the photon and the helicity of massive vector quanta; last, because the fermion story does not need it. *Status:* written ahead of the lectures from Yu §4.3–§4.4 and completed with C4's canonical route on 2026-12-07 (no longer a draft), its photon part in the course's notation since then; photon helicity was touched in Lectures 18, 20 and 22, not in Lecture 25, and the helicity operators and the photon's Noether spin were not lectured in PHY 513; its Proca and Noether-spin boxes are ★.
+9. [[§C8b.9 Photon Helicity|§C8b.9]] Photon Helicity: the two helicities of the photon and the helicity of massive vector quanta; after the fermions, because the fermion story does not need it. *Status:* written ahead of the lectures from Yu §4.3–§4.4 and completed with C4's canonical route on 2026-12-07 (no longer a draft), its photon part in the course's notation since then; photon helicity was touched in Lectures 18, 20 and 22, not in Lecture 25, and the helicity operators and the photon's Noether spin were not lectured in PHY 513; its Proca and Noether-spin boxes are ★.
+10. [[§C8b.10 Helicity Suppression in Backward Compton Scattering|§C8b.10]] Helicity Suppression in Backward Compton Scattering: the helicities of an electron and of photons together; angular momentum forbids the helicity-conserving amplitude exactly backward. *Status:* Lecture 22, slides 28–31; PS §5.5, pp. 165–167; its ★ theorem quotes Yu §8.6.3.
+11. [[§C8b.11 Helicity Amplitudes in Yukawa Theory|§C8b.11]] Helicity Amplitudes in Yukawa Theory: the sixteen helicity amplitudes of fermion–fermion scattering through a scalar, six of them nonzero, and their average. *Status:* Problem Set 11, Problem 1, the user's solution.
+12. [[§C8b.12 Helicity Amplitudes for Electron–Electron Scattering|§C8b.12]] Helicity Amplitudes for Electron–Electron Scattering: the same with a photon; which amplitudes dominate forward and backward. *Status:* Problem Set 11, Problem 2, the user's solution.
 
 > [!abstract]- Mathematical background
 > Proved in CB; nothing in this section relies on it directly. The sections that follow use:

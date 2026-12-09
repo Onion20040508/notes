@@ -56,7 +56,7 @@ Recall from [[§21 Congruence Classes and the Arithmetic of Remainders#^cor-21-9
 
 > [!remark]- Connections
 > - Developed further in: [[§29 The Index and Lagrange's Theorem#^cor-29-4|493 Cor. §29.4]] (Fermat's little theorem as $g^{\abs{G}} = e$ in the group $U_p$ of order $p - 1$, via [[Lagrange's Theorem|Lagrange's theorem]]).
-> - The bijection $[x] \mapsto [a][x]$ of the nonzero classes is [[§8 Invertibility and Unit Groups#^prop-8-2|493 Prop. §8.2]].
+> - The bijection $[x] \mapsto [a][x]$ of the nonzero classes is [[§8 Invertibility and Unit Groups#^prop-8-4|493 Prop. §8.4]].
 
 > [!theorem] Corollary §24.2: $a^p \equiv a$ for Every Integer
 > If $p$ is prime, then $a^p \equiv a \pmod p$ for all integers $a$.

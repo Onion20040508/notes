@@ -320,7 +320,7 @@ How does an electron scatter off the Coulomb field of a nucleus? In [[§C8a.5 Th
 > $$
 >
 > **What the derivation shows.**
-> - Without the cutoff the radial integrals $\int_0^\infty dr\,e^{\mp i|\mathbf q|r}$ oscillate and have no limit; with it they converge absolutely. The need for a cutoff is the infinite range of the Coulomb field, the same fact that makes the total cross section infinite ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-10|Theorem §C8a.10.10]]).
+> - Without the cutoff the radial integrals $\int_0^\infty dr\,e^{\mp i|\mathbf q|r}$ oscillate and have no limit; with it they converge absolutely. The need for a cutoff is the infinite range of the Coulomb field, the same fact that makes the total cross section infinite ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-10|★ Theorem §C8a.10.10]]).
 > - ⚑ By-product: at finite $\varepsilon$ the transform is the Yukawa form $1/(|\mathbf q|^2 + \varepsilon^2)$ → part 3 of the statement.
 > - The lecture reached the Coulomb potential without this integral, as the Yukawa result at zero mass ([[§C8a.5 The Coulomb Potential, and Why Like Charges Repel#^thm-c8a-5-3|Theorem §C8a.5.3]]); here the transform is done directly, from position to momentum space.
 
@@ -436,7 +436,7 @@ How does an electron scatter off the Coulomb field of a nucleus? In [[§C8a.5 Th
 > **What the derivation shows.**
 > - Three factors make the formula: $\frac{1}{16\pi^2}$ from the fixed-target cross section, $Z^2e^4/|\mathbf q|^4$ from the square of the transform of the Coulomb potential, and $(2m)^2$ from the normalization of the spinors at rest.
 > - ⚑ By-product: the only place where the nonrelativistic limit is essential is the spinor factor → [[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^cau-c8a-10-3|Caution: Where the nonrelativistic step enters, and what replaces it]].
-> - ⚑ By-product: $1/\sin^4(\theta/2) = 16|\mathbf p|^4/|\mathbf q|^4$ is the square of the transform $1/|\mathbf q|^2$; it is not integrable at $\theta \to 0$ → [[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-10|Theorem §C8a.10.10]].
+> - ⚑ By-product: $1/\sin^4(\theta/2) = 16|\mathbf p|^4/|\mathbf q|^4$ is the square of the transform $1/|\mathbf q|^2$; it is not integrable at $\theta \to 0$ → [[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-10|★ Theorem §C8a.10.10]].
 
 ^der-c8a-10-8
 
@@ -463,7 +463,7 @@ How does an electron scatter off the Coulomb field of a nucleus? In [[§C8a.5 Th
 
 ^thm-c8a-10-9
 
-> [!theorem] Theorem §C8a.10.10: The Total Rutherford Cross Section Is Infinite (ADDED)
+> [!theorem] ★ Theorem §C8a.10.10: The Total Rutherford Cross Section Is Infinite
 > The cross section of [[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-8|Theorem §C8a.10.8]] for scattering by more than an angle $\theta_0$ is
 >
 > $$
@@ -533,4 +533,4 @@ How does an electron scatter off the Coulomb field of a nucleus? In [[§C8a.5 Th
 > - Rutherford's formula in classical mechanics, with the impact parameter, and in quantum mechanics from the Born approximation; level A derives it as Tipler does — [[§B4.2 Scattering Cross-Sections and Rutherford Scattering#^thm-b4-2-5|CM Theorem §B4.2.5]], [[§C10.1 The Lippmann–Schwinger Equation and the Born Approximation#^ex-c10-1-1|QM Example §C10.1.1]], [[§A2.1 Atomic Spectra and the Nuclear Atom#^thm-a2-1-6|QM Theorem §A2.1.6]].
 > - The transform of the screened Coulomb potential as a momentum-space matrix element in quantum mechanics — [[§C2.3 Wave Functions in Position and Momentum Space#^ex-c2-3-3|QM Example §C2.3.3]].
 > - The relativistic electron in the same field, by a spin sum and a trace — [[§C8a.11 Mott's Formula꞉ the Relativistic Electron in a Coulomb Field|§C8a.11]].
-> - The fixed classical source as a limit: a Dirac particle of charge $e$ whose mass is sent to infinity acts on the electron as its static Coulomb field (Problem Set 13, Problem 2) — [[§C8a.23 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-23-9|Theorem §C8a.23.9]], [[§C8a.23 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-23-8|Theorem §C8a.23.8]].
+> - The fixed classical source as a limit: a Dirac particle of charge $e$ whose mass is sent to infinity acts on the electron as its static Coulomb field (Problem Set 13, Problem 2) — [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-9|Theorem §C8a.24.9]], [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-8|Theorem §C8a.24.8]].

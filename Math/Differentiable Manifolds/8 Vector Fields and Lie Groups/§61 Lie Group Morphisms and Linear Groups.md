@@ -24,35 +24,14 @@ tags: [differentiable-manifolds, math591]
 
 ^rem-61-1
 
-> [!definition] Definition §61.1: Linear Group
-> A **linear group**, or **matrix group**, is a Lie group $G$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]]) that is a subgroup of $\mathrm{GL}(n,\mathbb{R})$ or $\mathrm{GL}(n,\mathbb{C})$ for some $n$, with matrix multiplication as its group product — for instance each classical group of Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]].
+The question of Lecture 17, restated: for a matrix group (a linear group, Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-4|§61.4]] below), can the bracket be identified directly on the tangent space at the identity? The answer is the matrix commutator (Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]] below; its base cases are $\mathrm{GL}(d, \mathbb{R})$, Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]], and $\mathrm{GL}(d, \mathbb{C})$, Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]]); to get there, the course uses the general idea below, Lie group morphisms.
 
-^def-61-1
-
-> [!example] Example §61.1: The Universal Cover of $\mathrm{SL}({2,\mathbb{R}})$
-> The universal cover $\widetilde G$ of $\mathrm{SL}(2,\mathbb{R})$ is a Lie group isomorphic to no group of matrices: it admits no injective Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]] below) into any $\mathrm{GL}(n,\mathbb{C})$, hence none into $\mathrm{GL}(n,\mathbb{R}) \subseteq \mathrm{GL}(n,\mathbb{C})$. So not every Lie group is a linear group (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]).
->
-> *Justification (a sketch: covering spaces and the passage from Lie algebra morphisms to Lie group morphisms are beyond these notes).* An isomorphism of $\widetilde G$ onto a linear group, followed by the inclusion, would be an injective Lie group morphism into some $\mathrm{GL}(n,\mathbb{C})$; so it suffices to show that every Lie group morphism $\rho : \widetilde G \to \mathrm{GL}(n,\mathbb{C})$ fails to be injective.
->
-> 1. *The group.* By the polar decomposition, $\mathrm{SL}(2,\mathbb{R})$ is homeomorphic to $\mathrm{SO}(2) \times P$, where $P$, the positive definite symmetric $2 \times 2$ matrices of determinant $1$, is homeomorphic to $\mathbb{R}^2$; so $\pi_1(\mathrm{SL}(2,\mathbb{R})) \cong \pi_1(S^1) \cong \mathbb{Z}$. The universal covering map $p : \widetilde G \to \mathrm{SL}(2,\mathbb{R})$ of the connected Lie group $\mathrm{SL}(2,\mathbb{R})$ makes $\widetilde G$ a connected Lie group and $p$ a Lie group morphism, with $\ker p \cong \pi_1(\mathrm{SL}(2,\mathbb{R})) \cong \mathbb{Z}$, a nontrivial subgroup.
-> 2. *Every $\rho$ factors through $p$.* The differential of $\rho$ at the identity is a Lie algebra morphism (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]]) $\mathfrak{sl}(2,\mathbb{R}) \to \mathfrak{gl}(n,\mathbb{C})$; it extends complex-linearly to a Lie algebra morphism on $\mathfrak{sl}(2,\mathbb{C}) = \mathfrak{sl}(2,\mathbb{R}) \oplus i\,\mathfrak{sl}(2,\mathbb{R})$. Since $\mathrm{SL}(2,\mathbb{C})$ is simply connected, this extension is the differential of a Lie group morphism $\sigma : \mathrm{SL}(2,\mathbb{C}) \to \mathrm{GL}(n,\mathbb{C})$. With $\iota : \mathrm{SL}(2,\mathbb{R}) \hookrightarrow \mathrm{SL}(2,\mathbb{C})$ the inclusion, $\rho$ and $\sigma \circ \iota \circ p$ are Lie group morphisms with the same differential at the identity, on the connected group $\widetilde G$; so they are equal.
-> 3. *Conclusion.* Hence $\rho = \sigma \circ \iota \circ p$ is trivial on $\ker p \neq \{e\}$, and $\rho$ is not injective.
->
-> *Source: not from lecture · filled in*
-
-^ex-61-1
-
-> [!remark] Remark: Nonlinear Groups
-> Matrix groups are also called linear groups (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]). Not every Lie group is isomorphic to a matrix group: nonlinear groups arise naturally as covers of matrix groups, as Example [[§61 Lie Group Morphisms and Linear Groups#^ex-61-1|§61.1]] shows. The question of Lecture 17, restated: for a matrix group, can the bracket be identified directly on the tangent space at the identity? The answer is the matrix commutator (Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]] below; its base cases are $\mathrm{GL}(d, \mathbb{R})$, Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]], and $\mathrm{GL}(d, \mathbb{C})$, Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]]); to get there, the course uses the general idea below.
-
-^rem-61-2
-
-> [!definition] Definition §61.2: Lie Group Morphism
+> [!definition] Definition §61.1: Lie Group Morphism
 > Let $H$ and $G$ be [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Lie groups]]. A **Lie group morphism** (homomorphism) $F : H \to G$ is a map that is both [[§19 Smooth Functions and Smooth Maps#^def-19-3|smooth]] and a [[§15 Homomorphisms#^def-15-1|group morphism]]: $F(gh) = F(g)F(h)$ for all $g, h \in H$.
 >
 > *Lee: Ch. 7, Lie Group Homomorphisms*
 
-^def-61-2
+^def-61-1
 
 A Lie group is a manifold and a group whose group operations are smooth, so a morphism preserves both structures. In particular it preserves the identity:
 
@@ -79,7 +58,7 @@ a linear map between the Lie algebras, and the natural question is whether this 
 A linear map between Lie algebras that preserves brackets is a Lie algebra morphism (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]]); so the question is whether $dF_e$ is one.
 
 > [!theorem] Lemma §61.2: Left-Invariant Fields Related by a Morphism
-> Let $F : H \to G$ be a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]) and $A \in T_eH$, and put $\tilde A = dF_e(A) \in T_eG$. Let $\mathbf{X}^A \in \mathfrak{X}(H)$ and $\mathbf{Y}^{\tilde A} \in \mathfrak{X}(G)$ be the left-invariant extensions of $A$ and of $\tilde A$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]]; smooth by Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]]). Here the letter $\mathbf{Y}$ only marks a field on $G$: $\mathbf{Y}^{\tilde A}$ is the left-invariant extension of $\tilde A$, not its right-invariant extension of Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-9|§60.9]]. Then $\mathbf{X}^A$ and $\mathbf{Y}^{\tilde A}$ are $F$-related (Definition [[§59 Related Vector Fields#^def-59-2|§59.2]]):
+> Let $F : H \to G$ be a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]) and $A \in T_eH$, and put $\tilde A = dF_e(A) \in T_eG$. Let $\mathbf{X}^A \in \mathfrak{X}(H)$ and $\mathbf{Y}^{\tilde A} \in \mathfrak{X}(G)$ be the left-invariant extensions of $A$ and of $\tilde A$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]]; smooth by Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]]). Here the letter $\mathbf{Y}$ only marks a field on $G$: $\mathbf{Y}^{\tilde A}$ is the left-invariant extension of $\tilde A$, not its right-invariant extension of Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-9|§60.9]]. Then $\mathbf{X}^A$ and $\mathbf{Y}^{\tilde A}$ are $F$-related (Definition [[§59 Related Vector Fields#^def-59-2|§59.2]]):
 >
 > $$
 > dF_h\big(\mathbf{X}^A_h\big) = \mathbf{Y}^{\tilde A}_{F(h)} \in T_{F(h)}G \qquad \text{for every } h \in H .
@@ -128,7 +107,7 @@ A linear map between Lie algebras that preserves brackets is a Lie algebra morph
 *Top left: the group square, which commutes because $F$ is a morphism. Top right: its differential at $e$, which commutes by the chain rule. Below: where $A$ goes. Both routes end at the same vector, which is the statement that $\mathbf{X}^A$ and $\mathbf{Y}^{\tilde A}$ are $F$-related.*
 
 > [!theorem] Proposition §61.3: Lie Group Morphisms Preserve Brackets
-> Let $F : H \to G$ be a [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|Lie group morphism]]. For all $A, B \in T_eH$,
+> Let $F : H \to G$ be a [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|Lie group morphism]]. For all $A, B \in T_eH$,
 >
 > $$
 > dF_e\big([A, B]\big) = \big[dF_e(A), dF_e(B)\big] \in T_eG ,
@@ -141,17 +120,13 @@ A linear map between Lie algebras that preserves brackets is a Lie algebra morph
 ^prop-61-3
 
 > [!proof]+ Proof
-> *(Lecture 18, a soft proof.)* Since the bracket is defined in terms of vector fields, the proof has to pass to vector fields. For $A \in T_eH$ let $\mathbf{X}^A \in \mathfrak{X}(H)$ be the left-invariant extension of $A$, the left-invariant field with $\mathbf{X}^A_e = A$; put $\tilde A = dF_e(A) \in T_eG$, and let $\mathbf{Y}^{\tilde A} \in \mathfrak{X}(G)$ be the left-invariant extension of $\tilde A$, with $\mathbf{Y}^{\tilde A}_e = \tilde A$ (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]] and Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]], applied to $H$ and to $G$).
->
-> *Claim.* $\mathbf{X}^A$ and $\mathbf{Y}^{\tilde A}$ are $F$-related (Definition [[§59 Related Vector Fields#^def-59-2|§59.2]]).
->
-> *The proposition follows from the claim.* Let also $B \in T_eH$ and $\tilde B = dF_e(B)$. By the claim, $\mathbf{X}^A$ is $F$-related to $\mathbf{Y}^{\tilde A}$ and $\mathbf{X}^B$ to $\mathbf{Y}^{\tilde B}$, so by Proposition [[§59 Related Vector Fields#^prop-59-3|§59.3]], $[\mathbf{X}^A, \mathbf{X}^B]$ is $F$-related to $[\mathbf{Y}^{\tilde A}, \mathbf{Y}^{\tilde B}]$. Evaluate at $e \in H$, using $F(e) = e$:
+> *(Lecture 18, a soft proof.)* Since the bracket is defined in terms of vector fields, the proof passes to vector fields. Let $A, B \in T_eH$, put $\tilde A = dF_e(A)$ and $\tilde B = dF_e(B)$ in $T_eG$, and let $\mathbf{X}^A, \mathbf{X}^B \in \mathfrak{X}(H)$ and $\mathbf{Y}^{\tilde A}, \mathbf{Y}^{\tilde B} \in \mathfrak{X}(G)$ be the left-invariant extensions (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-5|§60.5]] and Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-8|§60.8]], applied to $H$ and to $G$). By Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]], applied to $A$ and to $B$, $\mathbf{X}^A$ is $F$-related to $\mathbf{Y}^{\tilde A}$ and $\mathbf{X}^B$ to $\mathbf{Y}^{\tilde B}$ (Definition [[§59 Related Vector Fields#^def-59-2|§59.2]]), so by Proposition [[§59 Related Vector Fields#^prop-59-3|§59.3]], $[\mathbf{X}^A, \mathbf{X}^B]$ is $F$-related to $[\mathbf{Y}^{\tilde A}, \mathbf{Y}^{\tilde B}]$. Evaluate at $e \in H$, using $F(e) = e$:
 >
 > $$
 > dF_e\big([\mathbf{X}^A, \mathbf{X}^B]_e\big) = [\mathbf{Y}^{\tilde A}, \mathbf{Y}^{\tilde B}]_{F(e)} = [\mathbf{Y}^{\tilde A}, \mathbf{Y}^{\tilde B}]_e .
 > $$
 >
-> By Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|§60.6]] the left side is $dF_e([A, B])$ and the right side is $[\tilde A, \tilde B] = [dF_e(A), dF_e(B)]$: that is exactly the proposition. So the work lies in the claim: it is Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|§61.2]], applied to $F$ and $A$, whose proof is the diagram chase above.
+> By Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|§60.6]] the left side is $dF_e([A, B])$ and the right side is $[\tilde A, \tilde B] = [dF_e(A), dF_e(B)]$: that is exactly the proposition.
 
 ^pf-61-3
 
@@ -166,7 +141,7 @@ The commutator for the general linear group $\mathrm{GL}(d, \mathbb{R})$ is Theo
 *(Not from lecture. Lie subgroups are used in the lectures without a separate definition (Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]], Lemma [[§71 The Exponential Map#^lem-71-8|§71.8]]). The definition below is Lee's, as quoted in the submitted solution of Assignment 8, Problem 2; Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]] is the general form of the argument of Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]], which that solution carries out by hand for the Heisenberg group and for two subgroups of $\mathrm{SL}(2, \mathbb{R})$.)*
 
 > [!theorem] Corollary §61.4: A Lie Group Morphism Has Constant Rank
-> Let $F : H \to G$ be a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]). For every $h \in H$,
+> Let $F : H \to G$ be a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]). For every $h \in H$,
 >
 > $$
 > dF_h = d\big(L_{F(h)}\big)_e \circ dF_e \circ \big( d(L_h)_e \big)^{-1} ,
@@ -193,24 +168,24 @@ The commutator for the general linear group $\mathrm{GL}(d, \mathbb{R})$ is Theo
 
 For groups of matrices this formula is Lemma [[§44 SU(2) → SO(3)꞉ The Double Cover#^lem-44-4|§44.4]].
 
-> [!definition] Definition §61.3: Lie Subgroup
+> [!definition] Definition §61.2: Lie Subgroup
 > Let $G$ be a Lie group. A **Lie subgroup** of $G$ is a subgroup $H \subseteq G$ endowed with a topology and a smooth structure that make $H$ a Lie group (Definition [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|§60.1]]) and the inclusion $\iota : H \hookrightarrow G$ an immersion (Definition [[§36 Submersions#^def-36-2|§36.2]]). The inclusion is a group morphism, so by Corollary [[§61 Lie Group Morphisms and Linear Groups#^cor-61-4|§61.4]] it is the same to require that $H$ be a Lie group, $\iota$ be smooth, and $d\iota_e$ be injective. The topology of $H$ is part of the data; it need not be the subspace topology of $G$.
 >
 > *Lee: Ch. 7, Lie Subgroups*
 
-^def-61-3
+^def-61-2
 
 > [!remark]- Connections
 > - The physicists' matrix Lie groups, closed subgroups of $\mathrm{GL}(n,\mathbb{C})$: [[§CB.1 Matrix Lie Groups, the Exponential Map and Lie Algebras#^def-cb-1-3|QFT Def. §CB.1.3]].
 > - Subgroups of $GL_2(\mathbb{R})$ and $GL_3(\mathbb{R})$ as abstract groups: [[§5 A Zoo of Subgroups#^ex-5-5|493 Ex. §5.5]].
 > - Where the hypothesis is used: [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]], [[§71 The Exponential Map#^lem-71-8|§71.8]], [[§71 The Exponential Map#^thm-71-12|§71.12]]; examples: [[§71 The Exponential Map#^ex-71-3|Ex. §71.3]], [[§71 The Exponential Map#^ex-71-5|Ex. §71.5]].
 
-> [!definition] Definition §61.4: Embedded Lie Subgroup
-> A Lie subgroup $H$ of a Lie group $G$ (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|§61.3]]) is **embedded** if the inclusion $\iota : H \hookrightarrow G$ is an embedding (Definition [[§41 Embeddings#^def-41-1|§41.1]]). By Theorem [[§41 Embeddings#^thm-41-5|§41.5]] this means that $H$ is a regular submanifold of $G$ and carries its subspace topology and induced smooth structure.
+> [!definition] Definition §61.3: Embedded Lie Subgroup
+> A Lie subgroup $H$ of a Lie group $G$ (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]) is **embedded** if the inclusion $\iota : H \hookrightarrow G$ is an embedding (Definition [[§41 Embeddings#^def-41-1|§41.1]]). By Theorem [[§41 Embeddings#^thm-41-5|§41.5]] this means that $H$ is a regular submanifold of $G$ and carries its subspace topology and induced smooth structure.
 >
 > *Lee: Ch. 7, Lie Subgroups*
 
-^def-61-4
+^def-61-3
 
 > [!theorem] Proposition §61.5: A Subgroup That Is a Regular Submanifold Is an Embedded Lie Subgroup
 > Let $G$ be a Lie group and $H \subseteq G$ a subgroup that is also a regular submanifold of $G$. Then $H$, with its subspace topology and induced smooth structure, is a Lie group, and an embedded Lie subgroup of $G$.
@@ -226,13 +201,42 @@ For groups of matrices this formula is Lemma [[§44 SU(2) → SO(3)꞉ The Doubl
 >
 > *Inversion.* The map $j \circ \iota : H \to G$, $h \mapsto h^{-1}$, is smooth and has values in $H$; so it is smooth as a map into $H$.
 >
-> *Conclusion.* Smooth maps are continuous, so $H$ is a topological group (Definition [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|§11.1]]) with smooth operations, a Lie group. The inclusion is an embedding (Corollary [[§37 Regular Submanifolds#^cor-37-10|§37.10]]), in particular an immersion; so $H$ is a Lie subgroup of $G$ (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|§61.3]]), and embedded (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-4|§61.4]]).
+> *Conclusion.* Smooth maps are continuous, so $H$ is a topological group (Definition [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|§11.1]]) with smooth operations, a Lie group. The inclusion is an embedding (Corollary [[§37 Regular Submanifolds#^cor-37-10|§37.10]]), in particular an immersion; so $H$ is a Lie subgroup of $G$ (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]), and embedded (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|§61.3]]).
 
 ^pf-61-5
 
-*Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Def. §60.1]], [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§19 Smooth Functions and Smooth Maps#^def-19-7|Def. §19.7]], [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|Def. §11.1]], [[§37 Regular Submanifolds#^cor-37-10|§37.10]], [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|Def. §61.3]], [[§61 Lie Group Morphisms and Linear Groups#^def-61-4|Def. §61.4]]
+*Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Def. §60.1]], [[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§19 Smooth Functions and Smooth Maps#^def-19-7|Def. §19.7]], [[§11 Topological Groups and Classical Matrix Groups#^def-11-1|Def. §11.1]], [[§37 Regular Submanifolds#^cor-37-10|§37.10]], [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|Def. §61.2]], [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|Def. §61.3]]
 
-For $G = \mathrm{GL}(n, \mathbb{R})$, an open subset of $\operatorname{Mat}(n, \mathbb{R})$: a subgroup of $\mathrm{GL}(n, \mathbb{R})$ that is a regular submanifold of $\operatorname{Mat}(n, \mathbb{R})$ is also a regular submanifold of $\mathrm{GL}(n, \mathbb{R})$, with the same structure (Corollary [[§41 Embeddings#^cor-41-8|§41.8]], with Proposition [[§37 Regular Submanifolds#^prop-37-4|§37.4]]), hence a linear group (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]) and an embedded Lie subgroup of $\mathrm{GL}(n, \mathbb{R})$. This is how the hypotheses of Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]] and Theorem [[§71 The Exponential Map#^thm-71-12|§71.12]] are met in the examples: for the classical groups, and for the Heisenberg group and the subgroups $A$ and $N$ of $\mathrm{SL}(2, \mathbb{R})$ (Example [[§71 The Exponential Map#^ex-71-3|§71.3]], Example [[§71 The Exponential Map#^ex-71-5|§71.5]]). A Lie subgroup that is not embedded is the irrational line on the torus: the image of the injective immersion $\gamma$ of Proposition [[§41 Embeddings#^prop-41-18|§41.18]], a group morphism $\mathbb{R} \to S^1 \times S^1$, with the topology and smooth structure carried over from $\mathbb{R}$ by $\gamma$.
+For $G = \mathrm{GL}(n, \mathbb{R})$, an open subset of $\operatorname{Mat}(n, \mathbb{R})$: a subgroup of $\mathrm{GL}(n, \mathbb{R})$ that is a regular submanifold of $\operatorname{Mat}(n, \mathbb{R})$ is also a regular submanifold of $\mathrm{GL}(n, \mathbb{R})$, with the same structure (Corollary [[§41 Embeddings#^cor-41-8|§41.8]], with Proposition [[§37 Regular Submanifolds#^prop-37-4|§37.4]]), hence an embedded Lie subgroup of $\mathrm{GL}(n, \mathbb{R})$ by Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]. The same holds with $\mathbb{C}$ in place of $\mathbb{R}$.
+
+> [!definition] Definition §61.4: Linear Group
+> A **linear group**, or **matrix group**, is a Lie subgroup (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]) of $\mathrm{GL}(n,\mathbb{R})$ or of $\mathrm{GL}(n,\mathbb{C})$ for some $n$: a subgroup $G$ with a topology and a smooth structure that make $G$ a Lie group and its inclusion into $\mathrm{GL}(n,\mathbb{R})$, resp. $\mathrm{GL}(n,\mathbb{C})$, an immersion. Its group product is matrix multiplication.
+>
+> *Source: the Lie-subgroup condition filled in (Lee, Ch. 7)*
+>
+> *Lee: Ch. 7, Representations (before Example 7.36)*
+
+^def-61-4
+
+So every subgroup of $\mathrm{GL}(n, \mathbb{R})$ or $\mathrm{GL}(n, \mathbb{C})$ that is a regular submanifold of $\operatorname{Mat}(n, \mathbb{R})$, resp. $\operatorname{Mat}(n, \mathbb{C})$, is a linear group. This is how the hypotheses of Theorem [[§61 Lie Group Morphisms and Linear Groups#^thm-61-8|§61.8]] and Theorem [[§71 The Exponential Map#^thm-71-12|§71.12]] are met in the examples: for the classical groups, and for the Heisenberg group and the subgroups $A$ and $N$ of $\mathrm{SL}(2, \mathbb{R})$ (Example [[§71 The Exponential Map#^ex-71-3|§71.3]], Example [[§71 The Exponential Map#^ex-71-5|§71.5]]). A Lie subgroup that is not embedded is the irrational line on the torus: the image of the injective immersion $\gamma$ of Proposition [[§41 Embeddings#^prop-41-18|§41.18]], a group morphism $\mathbb{R} \to S^1 \times S^1$, with the topology and smooth structure carried over from $\mathbb{R}$ by $\gamma$.
+
+> [!example] Example §61.1: The Universal Cover of $\mathrm{SL}({2,\mathbb{R}})$
+> The universal cover $\widetilde G$ of $\mathrm{SL}(2,\mathbb{R})$ is a Lie group isomorphic to no group of matrices: it admits no injective Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]) into any $\mathrm{GL}(n,\mathbb{C})$, hence none into $\mathrm{GL}(n,\mathbb{R}) \subseteq \mathrm{GL}(n,\mathbb{C})$. So not every Lie group is a linear group (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-4|§61.4]]).
+>
+> *Justification (a sketch: covering spaces and the passage from Lie algebra morphisms to Lie group morphisms are beyond these notes).* Let $G'$ be a linear group in $\mathrm{GL}(n,\mathbb{C})$ and $\Psi : \widetilde G \to G'$ an isomorphism of Lie groups (a bijective Lie group morphism whose inverse is a Lie group morphism). The inclusion $G' \hookrightarrow \mathrm{GL}(n,\mathbb{C})$ is smooth, being an immersion (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]), and a group morphism; so $\Psi$ followed by it is an injective Lie group morphism $\widetilde G \to \mathrm{GL}(n,\mathbb{C})$. For $G' \subseteq \mathrm{GL}(n,\mathbb{R})$, follow it further by the inclusion $\mathrm{GL}(n,\mathbb{R}) \hookrightarrow \mathrm{GL}(n,\mathbb{C})$, smooth as the restriction of the linear inclusion $\operatorname{Mat}(n,\mathbb{R}) \hookrightarrow \operatorname{Mat}(n,\mathbb{C})$. So it suffices to show that every Lie group morphism $\Phi : \widetilde G \to \mathrm{GL}(n,\mathbb{C})$ fails to be injective.
+>
+> 1. *The group.* By the polar decomposition, $\mathrm{SL}(2,\mathbb{R})$ is homeomorphic to $\mathrm{SO}(2) \times P$, where $P$, the positive definite symmetric $2 \times 2$ matrices of determinant $1$, is homeomorphic to $\mathbb{R}^2$; so $\pi_1(\mathrm{SL}(2,\mathbb{R})) \cong \pi_1(S^1) \cong \mathbb{Z}$. The universal covering map $p : \widetilde G \to \mathrm{SL}(2,\mathbb{R})$ of the connected Lie group $\mathrm{SL}(2,\mathbb{R})$ makes $\widetilde G$ a connected Lie group and $p$ a Lie group morphism, with $\ker p \cong \pi_1(\mathrm{SL}(2,\mathbb{R})) \cong \mathbb{Z}$, a nontrivial subgroup.
+> 2. *Every $\Phi$ factors through $p$.* The covering map $p$ is a local diffeomorphism, so $dp_e : T_e\widetilde G \to \mathfrak{sl}(2,\mathbb{R})$ is a linear bijection; by Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]] it is a Lie algebra morphism, so it identifies $T_e\widetilde G$ with $\mathfrak{sl}(2,\mathbb{R})$ as Lie algebras. By the same proposition $d\Phi_e$ is a Lie algebra morphism (Definition [[§58 Lie Bracket and Lie Algebra#^def-58-3|§58.3]]), and so is $d\Phi_e \circ (dp_e)^{-1} : \mathfrak{sl}(2,\mathbb{R}) \to \mathfrak{gl}(n,\mathbb{C})$; it extends complex-linearly to a Lie algebra morphism on $\mathfrak{sl}(2,\mathbb{C}) = \mathfrak{sl}(2,\mathbb{R}) \oplus i\,\mathfrak{sl}(2,\mathbb{R})$. Since $\mathrm{SL}(2,\mathbb{C})$ is simply connected, this extension is the differential of a Lie group morphism $\sigma : \mathrm{SL}(2,\mathbb{C}) \to \mathrm{GL}(n,\mathbb{C})$. With $\iota : \mathrm{SL}(2,\mathbb{R}) \hookrightarrow \mathrm{SL}(2,\mathbb{C})$ the inclusion, $\Phi$ and $\sigma \circ \iota \circ p$ are Lie group morphisms with the same differential $d\Phi_e$ at the identity, on the connected group $\widetilde G$; so they are equal.
+> 3. *Conclusion.* Hence $\Phi = \sigma \circ \iota \circ p$ is trivial on $\ker p \neq \{e\}$, and $\Phi$ is not injective.
+>
+> *Source: not from lecture · filled in*
+
+^ex-61-1
+
+> [!remark] Remark: Nonlinear Groups
+> Matrix groups are also called linear groups (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-4|§61.4]]). Not every Lie group is isomorphic to a matrix group: nonlinear groups arise naturally as covers of matrix groups, as Example [[§61 Lie Group Morphisms and Linear Groups#^ex-61-1|§61.1]] shows.
+
+^rem-61-2
 
 ## The Bracket of a Matrix Group
 
@@ -243,7 +247,7 @@ For $G = \mathrm{GL}(n, \mathbb{R})$, an open subset of $\operatorname{Mat}(n, \
 
 ^rem-61-3
 
-*(Not from lecture; filled in: Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-5|§61.5]], Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-6|§61.6]] and Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]]. Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]] allows subgroups of $\mathrm{GL}(n,\mathbb{C})$, while Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]] computes the bracket of $\mathrm{GL}(d,\mathbb{R})$ only. The complex general linear group is brought back to the real one by writing a complex matrix as a real matrix of twice the size; no second index computation is needed.)*
+*(Not from lecture; filled in: Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-5|§61.5]], Lemma [[§61 Lie Group Morphisms and Linear Groups#^lem-61-6|§61.6]] and Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]]. Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-4|§61.4]] allows subgroups of $\mathrm{GL}(n,\mathbb{C})$, while Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]] computes the bracket of $\mathrm{GL}(d,\mathbb{R})$ only. The complex general linear group is brought back to the real one by writing a complex matrix as a real matrix of twice the size; no second index computation is needed.)*
 
 > [!definition] Definition §61.5: Realification of a Complex Matrix
 > Write $Z \in \operatorname{Mat}(n,\mathbb{C})$ as $Z = A + iB$, with $A, B \in \operatorname{Mat}(n,\mathbb{R})$ the matrices of the real parts and of the imaginary parts of the entries of $Z$. The **realification** of $Z$ is the real $2n \times 2n$ block matrix
@@ -261,7 +265,7 @@ The realification is the matrix of $z \mapsto Zz$ on $\mathbb{C}^n$ in real coor
 >
 > 1. $\rho$ is $\mathbb{R}$-linear and injective.
 > 2. $\rho(ZW) = \rho(Z)\,\rho(W)$ for all $Z, W \in \operatorname{Mat}(n,\mathbb{C})$, and $\rho(I_n) = I_{2n}$.
-> 3. $\rho$ maps $\mathrm{GL}(n,\mathbb{C})$ into $\mathrm{GL}(2n,\mathbb{R})$, and its restriction $F : \mathrm{GL}(n,\mathbb{C}) \to \mathrm{GL}(2n,\mathbb{R})$, $F(Z) = \rho(Z)$, is an injective Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]).
+> 3. $\rho$ maps $\mathrm{GL}(n,\mathbb{C})$ into $\mathrm{GL}(2n,\mathbb{R})$, and its restriction $F : \mathrm{GL}(n,\mathbb{C}) \to \mathrm{GL}(2n,\mathbb{R})$, $F(Z) = \rho(Z)$, is an injective Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]).
 > 4. Under the identifications $T_I\mathrm{GL}(n,\mathbb{C}) = \operatorname{Mat}(n,\mathbb{C})$ and $T_I\mathrm{GL}(2n,\mathbb{R}) = \operatorname{Mat}(2n,\mathbb{R})$ (Lemma [[§28 Derivations and the Abstract Tangent Space#^lem-28-8|§28.8]] and Corollary [[§30 The Differential in Coordinates#^cor-30-6|§30.6]]), the differential of $F$ at the identity is $\rho$ itself: $dF_I(V) = \rho(V)$ for every $V \in \operatorname{Mat}(n,\mathbb{C})$. In particular $dF_I$ is injective.
 
 ^lem-61-6
@@ -293,13 +297,13 @@ The realification is the matrix of $z \mapsto Zz$ on $\mathbb{C}^n$ in real coor
 >
 > *(3)* Let $Z \in \mathrm{GL}(n,\mathbb{C})$. By (2), $\rho(Z)\,\rho(Z^{-1}) = \rho(ZZ^{-1}) = \rho(I_n) = I_{2n}$ and $\rho(Z^{-1})\,\rho(Z) = \rho(Z^{-1}Z) = I_{2n}$, so $\rho(Z)$ is invertible, with inverse $\rho(Z^{-1})$: $\rho(Z) \in \mathrm{GL}(2n,\mathbb{R})$. So $F$ is defined; it is a group morphism by (2) and injective by (1). It remains to see that $F$ is smooth. In the linear coordinates of $\operatorname{Mat}(n,\mathbb{C})$, the real and imaginary parts of the entries (Definition [[§11 Topological Groups and Classical Matrix Groups#^def-11-9|§11.9]]), and of $\operatorname{Mat}(2n,\mathbb{R})$, the entries, each entry of $\rho(Z)$ is an entry of $A$ or of $B$ or the negative of one, that is, plus or minus one of the coordinates of $Z$; so the coordinate representation of $\rho$ is a linear map $\mathbb{R}^{2n^2} \to \mathbb{R}^{4n^2}$, and $\rho$ is smooth. The inclusion $\iota : \mathrm{GL}(n,\mathbb{C}) \hookrightarrow \operatorname{Mat}(n,\mathbb{C})$ is smooth, so $\rho \circ \iota$ is smooth into $\operatorname{Mat}(2n,\mathbb{R})$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]); it lands in the open subset $\mathrm{GL}(2n,\mathbb{R})$, so it is smooth as a map into $\mathrm{GL}(2n,\mathbb{R})$, whose chart is the restriction of the linear chart of $\operatorname{Mat}(2n,\mathbb{R})$ (both facts as in the setting of the proof of Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]]). This map is $F$.
 >
-> *(4)* This is the argument for $L_g$ in the proof of Example [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|§60.1]]. Let $\iota : \mathrm{GL}(n,\mathbb{C}) \hookrightarrow \operatorname{Mat}(n,\mathbb{C})$ and $j : \mathrm{GL}(2n,\mathbb{R}) \hookrightarrow \operatorname{Mat}(2n,\mathbb{R})$ be the inclusions of the open subsets. Then $j \circ F = \rho \circ \iota$, so by the chain rule (Theorem [[§28 Derivations and the Abstract Tangent Space#^thm-28-6|§28.6]]), at the point $I = I_n$ with $F(I_n) = I_{2n}$,
+> *(4)* This is the argument for $L_g$ in the proof of Example [[§60 Lie Groups and Left-Invariant Vector Fields#^ex-60-1|§60.1]]. Let $\iota : \mathrm{GL}(n,\mathbb{C}) \hookrightarrow \operatorname{Mat}(n,\mathbb{C})$ and $\iota' : \mathrm{GL}(2n,\mathbb{R}) \hookrightarrow \operatorname{Mat}(2n,\mathbb{R})$ be the inclusions of the open subsets. Then $\iota' \circ F = \rho \circ \iota$, so by the chain rule (Theorem [[§28 Derivations and the Abstract Tangent Space#^thm-28-6|§28.6]]), at the point $I = I_n$ with $F(I_n) = I_{2n}$,
 >
 > $$
-> j_{\ast I_{2n}} \circ dF_{I_n} = \rho_{\ast I_n} \circ \iota_{\ast I_n} .
+> \iota'_{\ast I_{2n}} \circ dF_{I_n} = \rho_{\ast I_n} \circ \iota_{\ast I_n} .
 > $$
 >
-> Here $\iota_{\ast I_n}$ and $j_{\ast I_{2n}}$ are the identifications of Lemma [[§28 Derivations and the Abstract Tangent Space#^lem-28-8|§28.8]], and by Corollary [[§30 The Differential in Coordinates#^cor-30-6|§30.6]] for the linear map $\rho$, $\rho_{\ast I_n}(D_V|_{I_n}) = D_{\rho(V)}|_{\rho(I_n)} = D_{\rho(V)}|_{I_{2n}}$. So under the identifications $V \leftrightarrow D_V|_{I_n}$ and $\rho(V) \leftrightarrow D_{\rho(V)}|_{I_{2n}}$ of Corollary [[§30 The Differential in Coordinates#^cor-30-6|§30.6]], $dF_I(V) = \rho(V)$. It is injective by (1).
+> Here $\iota_{\ast I_n}$ and $\iota'_{\ast I_{2n}}$ are the identifications of Lemma [[§28 Derivations and the Abstract Tangent Space#^lem-28-8|§28.8]], and by Corollary [[§30 The Differential in Coordinates#^cor-30-6|§30.6]] for the linear map $\rho$, $\rho_{\ast I_n}(D_V|_{I_n}) = D_{\rho(V)}|_{\rho(I_n)} = D_{\rho(V)}|_{I_{2n}}$. So under the identifications $V \leftrightarrow D_V|_{I_n}$ and $\rho(V) \leftrightarrow D_{\rho(V)}|_{I_{2n}}$ of Corollary [[§30 The Differential in Coordinates#^cor-30-6|§30.6]], $dF_I(V) = \rho(V)$. It is injective by (1).
 
 ^pf-61-6
 
@@ -334,7 +338,7 @@ The realification is the matrix of $z \mapsto Zz$ on $\mathbb{C}^n$ in real coor
 *Uses:* [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]], [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-6|Def. §60.6]], [[§61 Lie Group Morphisms and Linear Groups#^lem-61-6|§61.6]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]]
 
 > [!theorem] Theorem §61.8: The Bracket of a Linear Group
-> Let $\mathbb{K}$ be $\mathbb{R}$ or $\mathbb{C}$, and let $G \subseteq \mathrm{GL}(d, \mathbb{K})$ be a linear group (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]) that is a Lie subgroup of $\mathrm{GL}(d, \mathbb{K})$ (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-3|§61.3]]): the inclusion $i : G \hookrightarrow \mathrm{GL}(d, \mathbb{K})$ is smooth and $di_I$ is injective — for instance, $G$ a regular submanifold of $\operatorname{Mat}(d, \mathbb{K})$ (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]), as are the classical groups (Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]]). Identify $T_IG$ with its image $di_I(T_IG) \subseteq \mathfrak{gl}(d,\mathbb{K}) = \operatorname{Mat}(d,\mathbb{K})$. Then the Lie bracket on $T_IG$ is
+> Let $\mathbb{K}$ be $\mathbb{R}$ or $\mathbb{C}$, and let $G \subseteq \mathrm{GL}(d, \mathbb{K})$ be a linear group (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-4|§61.4]]), that is, a Lie subgroup of $\mathrm{GL}(d, \mathbb{K})$ (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]): the inclusion $i : G \hookrightarrow \mathrm{GL}(d, \mathbb{K})$ is smooth and $di_I$ is injective — for instance, $G$ a regular submanifold of $\operatorname{Mat}(d, \mathbb{K})$ (Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-5|§61.5]]), as are the classical groups (Proposition [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-1|§60.1]]). Identify $T_IG$ with its image $di_I(T_IG) \subseteq \mathfrak{gl}(d,\mathbb{K}) = \operatorname{Mat}(d,\mathbb{K})$. Then the Lie bracket on $T_IG$ is
 >
 > $$
 > [A, B] = AB - BA ,
@@ -347,17 +351,17 @@ The realification is the matrix of $z \mapsto Zz$ on $\mathbb{C}^n$ in real coor
 ^thm-61-8
 
 > [!proof]+ Proof
-> *(Lecture 19, for $\mathrm{GL}(d, \mathbb{R})$; the case of $\mathrm{GL}(d, \mathbb{C})$ is the same argument with Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]] as the base case, filled in.)* By assumption, $G$ is included in some general linear group as a Lie subgroup, and the differential of the inclusion map at the identity is the inclusion $di_I : T_IG \hookrightarrow \mathfrak{gl}(d, \mathbb{K})$. The inclusion is a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|§61.2]]): smooth by hypothesis, and a group morphism because the product on $G$ is matrix multiplication. So by Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]], for $A, B \in T_IG$,
+> *(Lecture 19, for $\mathrm{GL}(d, \mathbb{R})$; the case of $\mathrm{GL}(d, \mathbb{C})$ is the same argument with Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]] as the base case, filled in.)* By assumption, $G$ is included in some general linear group as a Lie subgroup, and the differential of the inclusion map at the identity is the inclusion $di_I : T_IG \hookrightarrow \mathfrak{gl}(d, \mathbb{K})$. The inclusion is a Lie group morphism (Definition [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|§61.1]]): smooth by hypothesis, and a group morphism because the product on $G$ is matrix multiplication. So by Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]], for $A, B \in T_IG$,
 >
 > $$
 > di_I\big([A, B]_G\big) = \big[di_I(A), di_I(B)\big]_{\mathrm{GL}(d,\mathbb{K})} = di_I(A)\, di_I(B) - di_I(B)\, di_I(A),
 > $$
 >
-> the last step by Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]] for $\mathbb{K} = \mathbb{R}$ and by Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]] for $\mathbb{K} = \mathbb{C}$. Under the identification of $T_IG$ with its image, which $di_I$ injective makes legitimate, this is $[A, B] = AB - BA$. So once the bracket of the general linear group is known to be the commutator, the bracket of every linear group that is a Lie subgroup of $\mathrm{GL}(d, \mathbb{K})$ is the commutator too, by algebra alone. *(Filled in: a regular submanifold qualifies, since $i$ is smooth by Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](1), with coordinate representation $r \mapsto (r, \vec 0)$ in an adapted chart, whose differential is injective.)*
+> the last step by Theorem [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]] for $\mathbb{K} = \mathbb{R}$ and by Proposition [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]] for $\mathbb{K} = \mathbb{C}$. Under the identification of $T_IG$ with its image, which $di_I$ injective makes legitimate, this is $[A, B] = AB - BA$. So once the bracket of the general linear group is known to be the commutator, the bracket of every linear group in $\mathrm{GL}(d, \mathbb{K})$ is the commutator too, by algebra alone. *(Filled in: a regular submanifold qualifies, since $i$ is smooth by Lemma [[§37 Regular Submanifolds#^lem-37-5|§37.5]](1), with coordinate representation $r \mapsto (r, \vec 0)$ in an adapted chart, whose differential is injective.)*
 
 ^pf-61-8
 
-*Uses:* [[§61 Lie Group Morphisms and Linear Groups#^def-61-2|Def. §61.2]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]]
+*Uses:* [[§61 Lie Group Morphisms and Linear Groups#^def-61-1|Def. §61.1]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-3|§61.3]], [[§60 Lie Groups and Left-Invariant Vector Fields#^thm-60-10|§60.10]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§61 Lie Group Morphisms and Linear Groups#^prop-61-7|§61.7]]
 
 In particular $di_I(T_IG)$ is closed under the matrix commutator, as the image of a bracket. Lecture 19 checked this directly in one case.
 

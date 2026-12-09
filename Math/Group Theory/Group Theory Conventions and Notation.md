@@ -18,21 +18,21 @@ tags: [group-theory, math493]
 | $(a_1\ a_2\ \cdots\ a_r)$ | Cycle notation. | [[§10 Cycle Notation and the Group S₃#^def-10-2\|Def. §10.2]] |
 | $\operatorname{sgn}$, $A_n$ | Sign of a permutation and its kernel. The problem sets write $\varepsilon$. | [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2\|Def. §21.2]], [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3\|Def. §21.3]] |
 | $GL_n(k)$, $SL_n(k)$, $O(n)$, $SO(n)$ | Linear groups; $M(\sigma)$ is the permutation matrix. | [[§3 Basic Examples of Groups#^def-3-6\|Def. §3.6]], [[§3 Basic Examples of Groups#^def-3-7\|Def. §3.7]], [[§3 Basic Examples of Groups#^def-3-8\|Def. §3.8]], [[§3 Basic Examples of Groups#^def-3-9\|Def. §3.9]]; [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-6\|Def. §20.6]] |
-| $\mathbb{Z}/n\mathbb{Z}$, $U_n$ | Integers modulo $n$; unit group $(\mathbb{Z}/n\mathbb{Z})^\times$. | [[§7 The Group ℤ∕nℤ#^def-7-1\|Def. §7.1]], [[§8 Invertibility and Unit Groups#^def-8-4\|Def. §8.4]] |
+| $\mathbb{Z}/n\mathbb{Z}$, $U_n$ | Integers modulo $n$; unit group $(\mathbb{Z}/n\mathbb{Z})^\times$. | [[§7 The Group ℤ∕nℤ#^def-7-2\|Def. §7.2]], [[§8 Invertibility and Unit Groups#^def-8-4\|Def. §8.4]] |
 | $\varphi(n)$ | Euler's totient $\vert U_n \vert$. (Elsewhere $\varphi$ usually denotes a homomorphism; context decides.) | [[§8 Invertibility and Unit Groups#^def-8-3\|Def. §8.3]] |
 | $\operatorname{Ker}\varphi$, $\operatorname{Im}\varphi$, $\cong$ | Kernel, image, isomorphism. | [[§15 Homomorphisms#^def-15-3\|Def. §15.3]], [[§15 Homomorphisms#^def-15-2\|Def. §15.2]], [[§16 Isomorphisms#^def-16-1\|Def. §16.1]] |
 | $c_a$, $\operatorname{Aut}(G)$ | Conjugation by $a$; automorphism group. | [[§18 Conjugation, Products, and Pointwise Products#^def-18-2\|Def. §18.2]], [[§18 Conjugation, Products, and Pointwise Products#^def-18-1\|Def. §18.1]] |
-| $\operatorname{Conj}(g)$, $C_G(g)$, $Z(G)$ | Conjugacy class; centralizer (PS 3 writes $Z(g)$); center. | [[§33 Conjugacy Classes#^def-33-1\|Def. §33.1]], [[§34 Conjugation as an Action and the Class Equation#^def-34-1\|Def. §34.1]] ([[§34 Conjugation as an Action and the Class Equation#^rem-34-1\|notation]]), [[§35 The Center#^def-35-2\|Def. §35.2]] |
+| $\operatorname{Conj}(g)$, $C_G(g)$, $Z(G)$ | Conjugacy class; centralizer (PS 3 writes $Z(g)$); center. | [[§33 Conjugacy Classes#^def-33-1\|Def. §33.1]], [[§34 Conjugation as an Action and the Class Equation#^def-34-1\|Def. §34.1]] ([[§34 Conjugation as an Action and the Class Equation#^rem-34-1\|notation]]), [[§33 Conjugacy Classes#^def-33-5\|Def. §33.5]] |
 | $g \star x$, $G \curvearrowright X$, $X \curvearrowleft G$ | Action; left action; right action. | [[§25 Actions#^def-25-1\|Def. §25.1]], [[§25 Actions#^def-25-2\|Def. §25.2]], [[§25 Actions#^def-25-3\|Def. §25.3]] |
 | $\operatorname{Stab}(x)$, $\operatorname{Fix}(g)$, $Gx$ | Stabilizer, fixed points, orbit. | [[§26 Stabilizers and Fixed Points#^def-26-1\|Def. §26.1]], [[§26 Stabilizers and Fixed Points#^def-26-2\|Def. §26.2]], [[§27 Orbits#^def-27-1\|Def. §27.1]] |
-| $G\backslash X$, $X/G$ | Orbit spaces of a left and a right action. | [[§27 Orbits#^def-27-2\|Def. §27.2]], [[§27 Orbits#^def-27-4\|Def. §27.4]] |
+| $G\backslash X$, $X/G$ | Orbit spaces of a left and a right action. | [[§27 Orbits#^def-27-2\|Def. §27.2]], [[§27 Orbits#^def-27-2\|Def. §27.2]] |
 | $H \trianglelefteq G$, $[G, G]$ | Normal subgroup; commutator subgroup, also written $D(G)$. | [[§38 Normal Subgroups#^def-38-1\|Def. §38.1]]; [[§47 Commutators#^def-47-2\|Def. §47.2]] |
 | $D_k(G)$ | The $k$-th term of the derived series, $D_0(G) = G$, $D_{k+1}(G) = D(D_k(G))$. | [[§49 The Derived Series#^def-49-1\|Def. §49.1]] |
 | $\#(G)$ | Worksheet 10's notation for $\vert G\vert$. | [[§54 p-Groups and Sylow Subgroups\|§54]] |
 | $G^{\mathrm{ab}}$ | Abelianization $G/[G,G]$. | [[§47 Commutators#^def-47-3\|Def. §47.3]] |
 | $G/N$, $\pi$ | Quotient group by a normal subgroup; canonical projection $g \mapsto gN$. | [[§40 Quotient Groups#^def-40-1\|Def. §40.1]] |
 | $PSL_n(F)$ | Projective special linear group $SL_n(F)/Z$. | [[§43 Simple Groups#^def-43-2\|Def. §43.2]] |
-| $n_p$, $N_G(H)$ | Number of Sylow $p$-subgroups; normalizer of $H$. | [[§56 Simple Groups of Small Order#^rem-56-2\|§56]], [[§56 Simple Groups of Small Order#^def-56-1\|Def. §56.1]] |
+| $n_p$, $N_G(H)$ | Number of Sylow $p$-subgroups; normalizer of $H$. | [[§56 Simple Groups of Small Order#^rem-56-2\|§56]], [[§55 The Sylow Theorems#^def-55-1\|Def. §55.1]] |
 | $N \rtimes_\varphi S$, $S \ltimes_\varphi N$ | Semidirect product: $N$ normal, $S$ acting on $N$ via $\varphi: S \to \operatorname{Aut}(N)$. | [[§58 Semidirect Products#^def-58-2\|Def. §58.2]] |
 | $\sigma_{(g, \lambda)}$, $\operatorname{Aff}(V)$ | The affine map $x \mapsto gx + \lambda$; the group of all affine maps of $V$, $\cong V \rtimes GL(V)$. | [[§59 Groups of Affine Maps#^prop-59-1\|Prop. §59.1]], [[§59 Groups of Affine Maps#^ex-59-1\|Ex. §59.1]] |
 | $HN$ | Product set $\{hn : h \in H,\ n \in N\}$. | [[§41 The First and Second Isomorphism Theorems#^def-41-1\|Def. §41.1]] |

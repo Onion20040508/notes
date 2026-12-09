@@ -34,7 +34,7 @@ $$
 Many things in representation theory can be computed from characters, starting with this one.
 
 > [!remark] Remark: Two Meanings of “Character”
-> In [[§46 Characters|§46]] a character was a homomorphism from $G$ to an abelian group, most often $k^\times$ (Definition [[§46 Characters#^def-46-1|§46.1]]). That is the special case of a one-dimensional representation (One-Dimensional Representations and Characters, Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]): for $V = k$, $\rho_V(g)$ is the $1 \times 1$ matrix $[\chi(g)]$, whose trace is $\chi(g)$, so $\chi_V = \chi$. In general $\chi_V$ is not a homomorphism (Example [[§67 Characters of Representations#^ex-67-2|§67.2]]).
+> In [[§46 Characters|§46]] a character was a homomorphism from $G$ to an abelian group, most often $k^\times$ (Definition [[§46 Characters#^def-46-1|§46.1]]). A character with values in $k^\times$ is the special case of a one-dimensional representation (One-Dimensional Representations and Characters, Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]): for $V = k$, $\rho_V(g)$ is the $1 \times 1$ matrix $[\chi(g)]$, whose trace is $\chi(g)$, so $\chi_V = \chi$. In general $\chi_V$ is not a homomorphism (Example [[§67 Characters of Representations#^ex-67-2|§67.2]]).
 >
 > *Source: lecture 11/9*
 
@@ -51,7 +51,7 @@ Many things in representation theory can be computed from characters, starting w
 ^prop-67-1
 
 > [!proof]+ Proof
-> *(Part (2) is also WS 18.1; part (1) not from class.)* **(1)** *(Not from class; filled in.)* $e$ acts as the identity (action axiom), whose matrix in any basis is the identity matrix, of trace $(\dim V) \cdot 1_k$.
+> *(Part (2) is also WS 18.1.)* **(1)** *(Not from class; filled in.)* $e$ acts as the identity (action axiom), whose matrix in any basis is the identity matrix, of trace $(\dim V) \cdot 1_k$.
 >
 > **(2)** *(Board 11/9.)* Since $\rho_V$ is a homomorphism (Representations Are Homomorphisms to $GL(V)$, Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]),
 >
@@ -107,7 +107,7 @@ So a character is determined by one value per conjugacy class, which is much les
 ^prop-67-4
 
 > [!proof]+ Proof
-> *(WS 18.2 repeats it, with the block matrix on the board 11/18.)* For $\rho_W(g) = \rho_U(g) \oplus \rho_V(g)$, since $g(u + v) = gu + gv$ with $gu \in U$ and $gv \in V$ (WS 14.2, Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]). Taking traces, by Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]], gives $\chi_W(g) = \chi_U(g) + \chi_V(g)$.
+> *(WS 18.2 repeats it, with the block matrix on the board 11/18.)* Here $\rho_W(g) = \rho_U(g) \oplus \rho_V(g)$, since $g(u + v) = gu + gv$ with $gu \in U$ and $gv \in V$ (WS 14.2, Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]). Taking traces, by Lemma [[§67 Characters of Representations#^lem-67-3|§67.3]], gives $\chi_W(g) = \chi_U(g) + \chi_V(g)$.
 
 ^pf-67-4
 
@@ -134,11 +134,9 @@ So a character is determined by one value per conjugacy class, which is much les
 > [!definition] Definition §67.2: Character Table
 > The **character table** of $G$ has one column for each [[§33 Conjugacy Classes#^def-33-1|conjugacy class]] of $G$, headed by a representative of the class, and one row for each simple representation (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) of $G$, up to [[§61 Representations and Subrepresentations#^def-61-5|isomorphism]]. The entry is the value of the character $\chi_S$ on the class. Characters of other representations are sometimes listed in further rows below a line, as in Example [[§67 Characters of Representations#^ex-67-1|§67.1]].
 >
-> *Source: lecture 11/9; WS 18*
+> *Source: lecture 11/9; WS 18, which fixes that only simple representations are listed, each isomorphism class once*
 
 ^def-67-2
-
-*Source note.* Lecture 11/9; WS 18, which fixes that only simple representations are listed, each isomorphism class once.
 
 > [!example] Example §67.1: Characters of $S_3$ over $\mathbb{R}$
 > The conjugacy classes of $S_3$ are the cycle types (Conjugacy Classes in $S_n$ Are Cycle Types, Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]), with representatives $e$, $(1\,2)$, $(1\,2\,3)$ and sizes $1$, $3$, $2$.
@@ -155,6 +153,7 @@ So a character is determined by one value per conjugacy class, which is much les
 > - *$U$:* by additivity (Proposition [[§67 Characters of Representations#^prop-67-4|§67.4]]), $\chi_U = \chi_{\mathbb{R}^3} - \chi_{\mathrm{triv}} = (2, 0, -1)$, matching the traces of the matrices $\rho_{U_2}(g)$ in Example [[§61 Representations and Subrepresentations#^ex-61-3|§61.3]], where $U$ is called $U_2$.
 > - *Sign:* $\rho(g) = [\operatorname{sgn} g]$, so the values are those of $\operatorname{sgn}$: $1$, $-1$, and $1$ for the even permutation $(1\,2\,3)$.
 >
+> The three rows above the line are simple: the first two are one-dimensional, and $U$ is simple by Example [[§65 Simple Representations#^ex-65-1|§65.1]]. That they are all the simple representations of $S_3$ is shown later (Example [[§71 The Character Table#^ex-71-1|§71.1]]).
 > *(Not from class.)* Checking WS 15.6 against the table, with class sizes $1, 3, 2$: $\frac{1}{6}(3 + 3 \cdot 1 + 2 \cdot 0) = 1 = \dim (\mathbb{R}^3)^{S_3}$, the line $\mathbb{R}(1,1,1)$; $\frac{1}{6}(2 + 0 - 2) = 0$ for $U$; and $\frac16(1 - 3 + 2) = 0$ for the sign representation, as in Examples [[§66 Invariant Vectors#^ex-66-3|§66.3]] and [[§66 Invariant Vectors#^ex-66-4|§66.4]].
 > *$S_3$ thread:* previous Example [[§66 Invariant Vectors#^ex-66-4|§66.4]]; next Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]].
 >
@@ -236,11 +235,11 @@ Over $\mathbb{R}$ and $\mathbb{C}$ the value of a character at $g^{-1}$ is deter
 *Uses:* [[§29 The Index and Lagrange's Theorem#^cor-29-3|§29.3]], [[§67 Characters of Representations#^prop-67-6|§67.6]]
 
 > [!proof]+ Second proof (unitary matrices; outline)
-> *(The route Worksheet 16 mentions for readers who know sesquilinear forms. It rests on the statement in the remark *Why Not Bilinear, and Unitary Matrices* in [[§64 Sesquilinear and Hermitian Forms|§64]], proved as Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-5|§64.5]].)* A finite group acting on a finite-dimensional complex vector space preserves a positive definite Hermitian form, and in a basis that is orthonormal for it (Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]]) every $M = \rho_V(g)$ is unitary, $M^\dagger M = I$ (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-4|§64.4]]). As in the proof of Proposition [[§67 Characters of Representations#^prop-67-8|§67.8]], $\rho_V(g^{-1}) = M^{-1} = M^\dagger$. The diagonal entries of $M^\dagger = \bar M^T$ are the conjugates of those of $M$, so $\chi_V(g^{-1}) = \operatorname{Tr}(M^\dagger) = \overline{\operatorname{Tr}(M)} = \overline{\chi_V(g)}$.
+> *(The route Worksheet 16 mentions for readers who know sesquilinear forms. It rests on the statement in the remark *Why Not Bilinear, and Unitary Matrices* in [[§64 Sesquilinear and Hermitian Forms|§64]], proved as Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-5|§64.5]].)* A finite group acting on a finite-dimensional complex vector space preserves a positive definite Hermitian form, and in a basis that is orthonormal for it (Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]]) every $M = \rho_V(g)$ is unitary, $M^\dagger M = I$ (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-4|§64.4]]). Since $\rho_V$ is a homomorphism (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]), $\rho_V(g^{-1}) = M^{-1} = M^\dagger$. The diagonal entries of $M^\dagger = \bar M^T$ are the conjugates of those of $M$, so $\chi_V(g^{-1}) = \operatorname{Tr}(M^\dagger) = \overline{\operatorname{Tr}(M)} = \overline{\chi_V(g)}$.
 
 ^pf-67-7-2
 
-*Uses:* [[§64 Sesquilinear and Hermitian Forms#^prop-64-5|§64.5]], [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]], [[§64 Sesquilinear and Hermitian Forms#^def-64-4|Def. §64.4]], [[§67 Characters of Representations#^prop-67-8|§67.8]]
+*Uses:* [[§64 Sesquilinear and Hermitian Forms#^prop-64-5|§64.5]], [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]], [[§64 Sesquilinear and Hermitian Forms#^def-64-4|Def. §64.4]], [[§67 Characters of Representations#^prop-67-8|§67.8]], [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]
 
 > [!theorem] Proposition §67.8: Real Characters Are Invariant under Inversion
 > Let $G$ be a finite group and $V$ a finite-dimensional representation of $G$ over $\mathbb{R}$. Choose a basis of $V$ in which $G$ acts by orthogonal matrices (Corollary [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-7|§63.7]]). In this basis, for every $g \in G$,
@@ -260,7 +259,7 @@ Over $\mathbb{R}$ and $\mathbb{C}$ the value of a character at $g^{-1}$ is deter
 >
 > *The two equalities.* Since $\rho_V$ is a homomorphism (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]), $\rho_V(g^{-1})\rho_V(g) = \rho_V(e) = I$, so $\rho_V(g^{-1}) = \rho_V(g)^{-1}$. Write $M = \rho_V(g)$. It is orthogonal, $M^TM = I$, so $M^{-1} = M^T$.
 >
-> *The characters.* A matrix and its transpose have the same diagonal entries, so $\operatorname{Tr}(M^T) = \operatorname{Tr}(M)$ (Definition [[§66 Invariant Vectors#^def-66-1|§66.1]]). The trace of a linear map does not depend on the basis (Corollary [[§66 Invariant Vectors#^cor-66-2|§66.2]]), so it may be computed in this basis:
+> *The characters.* A matrix and its transpose have the same diagonal entries, so $\operatorname{Tr}(M^T) = \operatorname{Tr}(M)$ (Definition [[§66 Invariant Vectors#^def-66-1|§66.1]]). The trace of a linear map does not depend on the basis (Lemma [[§66 Invariant Vectors#^lem-66-4|§66.4]](1)), so it may be computed in this basis:
 >
 > $$
 > \chi_V(g^{-1}) = \operatorname{Tr}\rho_V(g^{-1}) = \operatorname{Tr}(M^T) = \operatorname{Tr}(M) = \chi_V(g).
@@ -268,7 +267,7 @@ Over $\mathbb{R}$ and $\mathbb{C}$ the value of a character at $g^{-1}$ is deter
 
 ^pf-67-8
 
-*Uses:* [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-7|§63.7]], [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]], [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]], [[§66 Invariant Vectors#^def-66-1|Def. §66.1]], [[§66 Invariant Vectors#^cor-66-2|§66.2]]
+*Uses:* [[§63 Invariant Inner Products and Maschke over ℝ#^cor-63-7|§63.7]], [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]], [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]], [[§66 Invariant Vectors#^def-66-1|Def. §66.1]], [[§66 Invariant Vectors#^cor-66-2|§66.2]], [[§66 Invariant Vectors#^lem-66-4|§66.4]]
 
 > [!proof]+ Second proof of the equality of characters (from the complex case)
 > *(Not from class. It uses WS 16.5, Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]].)* Choose any basis of $V$, and let $M_h$ be the real matrix of $\rho_V(h)$ for $h \in G$. A real invertible matrix is also a complex invertible matrix, so $h \mapsto M_h$ is a homomorphism $G \to GL_n(\mathbb{C})$, a complex representation of $G$ on $\mathbb{C}^n$ with the same traces: its character is $\chi_V$. By Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]], $\chi_V(g^{-1}) = \overline{\chi_V(g)}$. The number $\chi_V(g) = \operatorname{Tr}M_g$ is real, so $\overline{\chi_V(g)} = \chi_V(g)$. This proves $\chi_V(g^{-1}) = \chi_V(g)$, without the statement about orthogonal matrices.
@@ -284,7 +283,7 @@ Over $\mathbb{R}$ and $\mathbb{C}$ the value of a character at $g^{-1}$ is deter
 > 2. $\rho_V(g)$ is diagonalizable, and its eigenvalues are $N$-th roots of unity. In particular they are complex numbers of norm $1$.
 > 3. In a basis of eigenvectors of $\rho_V(g)$, the matrix of $\rho_V(g^{-1})$ is the complex conjugate of the matrix of $\rho_V(g)$. Consequently $\chi_V(g^{-1}) = \overline{\chi_V(g)}$.
 >
-> *Source: PS 10.1; WS 16.4–16.5*
+> *Source: PS 10.1; WS 16.4–16.5; review 12/9*
 
 ^prop-67-9
 

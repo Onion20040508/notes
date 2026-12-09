@@ -21,4 +21,4 @@ tags: [logic-and-proofs, hub]
 - [[§21 Congruence Classes and the Arithmetic of Remainders#^cor-21-9|Corollary §21.9: Invertible If and Only If Coprime]]
 
 ## Connections
-- The same solvability criterion in group theory: [[§8 Invertibility and Unit Groups#^ex-8-4|493 Ex. §8.4]] (solving linear congruences); several congruences to different coprime moduli at once: [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-3|493 Thm. §9.3]] (Chinese remainder theorem).
+- The same solvability criterion in group theory: [[§8 Invertibility and Unit Groups#^ex-8-4|493 Ex. §8.4]] (solving linear congruences); several congruences to different coprime moduli at once: [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-2|493 Thm. §9.2]] (Chinese remainder theorem).

@@ -79,4 +79,4 @@ tags: [group-theory, math493]
 
 ^hw-1-6
 
-*(1)–(2) treated in [[§8 Invertibility and Unit Groups|§8]] ([[§8 Invertibility and Unit Groups#^prop-8-1|Invertibility Criterion]]; $U_n$ Is a Group, [[§8 Invertibility and Unit Groups#^prop-8-3|§8.3]]); (3) in [[§22 The Structure of Uₙ|§22]] (The Structure of $U_n$: [[§22 The Structure of Uₙ#^thm-22-2|§22.2]]).*
+*(1)–(2) treated in [[§8 Invertibility and Unit Groups|§8]] ([[§8 Invertibility and Unit Groups#^prop-8-1|Invertibility Criterion]]; $U_n$ Is a Group, [[§8 Invertibility and Unit Groups#^prop-8-2|§8.2]]); (3) in [[§22 The Structure of Uₙ|§22]] (The Structure of $U_n$: [[§22 The Structure of Uₙ#^thm-22-2|§22.2]]).*

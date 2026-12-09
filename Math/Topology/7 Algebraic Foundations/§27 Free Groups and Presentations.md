@@ -38,7 +38,7 @@ tags: [topology, math590]
 
 > [!remark]- Connections
 > - Linear-algebra analogue of “map the generator anywhere”: [[Linear map lemma]].
-> - Developed in full in Group Theory: integer powers [[§4 Subgroups#^def-4-2|493 Def. §4.2]] with the [[Exponent Laws]], cyclic groups [[§4 Subgroups#^def-4-8|493 Def. §4.8]]; the classification in the remark is proved as [[Classification of Cyclic Groups]] ([[§17 Cyclic Groups#^thm-17-1|493 Thm. §17.1]]), and mapping a generator anywhere is [[§17 Cyclic Groups#^prop-17-3|493 Prop. §17.3]].
+> - Developed in full in Group Theory: integer powers [[§4 Subgroups#^def-4-2|493 Def. §4.2]] with the [[Exponent Laws]], cyclic groups [[§4 Subgroups#^def-4-8|493 Def. §4.8]]; the classification in the remark is proved as [[Classification of Cyclic Groups]] ([[§17 Cyclic Groups#^thm-17-2|493 Thm. §17.2]]), and mapping a generator anywhere is [[§17 Cyclic Groups#^prop-17-4|493 Prop. §17.4]].
 
 > [!definition] Definition §27.3: Free Group
 > The **free group** $F_n$ on generators $\{a_1, \ldots, a_n\}$ consists of all **reduced words** in the symbols $a_i$ and $a_i^{-1}$. A **word** is a finite sequence like $a_1^2 a_3^{-1} a_2 a_1^{-1}$. A word is **reduced** if no adjacent pair cancels (no $a_i a_i^{-1}$ or $a_i^{-1} a_i$ appears). The group operation is concatenation followed by reduction, the identity is the empty word $\varepsilon$, and the inverse of $s_1 \cdots s_k$ is $s_k^{-1} \cdots s_1^{-1}$.
@@ -322,7 +322,7 @@ The notation $\langle a, b \mid r \rangle$ means “force $r = e$.” But what d
 ^ex-27-5
 
 > [!remark]- Connections
-> - 493 counterpart: [[§7 The Group ℤ∕nℤ#^def-7-1|493 Def. §7.1]], and ℤ/nℤ as a quotient group in [[§40 Quotient Groups#^ex-40-1|493 Ex. §40.1]].
+> - 493 counterpart: [[§7 The Group ℤ∕nℤ#^def-7-2|493 Def. §7.2]], and ℤ/nℤ as a quotient group in [[§40 Quotient Groups#^ex-40-1|493 Ex. §40.1]].
 
 > [!example] Example §27.6: Forcing Commutativity
 > Start with $F_2 = \langle a, b \rangle$ (all words in $a, b$, no simplification). Force $aba^{-1}b^{-1} = e$, i.e., $ab = ba$. Now every word reduces to $a^m b^n$: for instance, $bab^{-1} = a$, $a^2ba^{-1} = ab$, $baba = a^2b^2$. Result: $\mathbb{Z} \times \mathbb{Z}$.

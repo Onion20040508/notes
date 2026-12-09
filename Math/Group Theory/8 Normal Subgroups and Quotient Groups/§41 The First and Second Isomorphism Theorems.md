@@ -86,6 +86,8 @@ tags: [group-theory, math493]
 > 3. $\mathbb{Z}/6\mathbb{Z} \to U_7$, $k \mapsto 2^k$ has kernel $\{[0], [3]\}$ and image $\{1, 2, 4\}$ ([[§15 Homomorphisms#^ex-15-2|Ex. §15.2]]); indeed $6 = 2 \cdot 3$, and $(\mathbb{Z}/6\mathbb{Z})/\{[0],[3]\} \cong \{1, 2, 4\} \cong \mathbb{Z}/3\mathbb{Z}$.
 > 4. In [[§39 Sources of Normal Subgroups#^thm-39-5|PS 3.2]] (§39), $G/N \cong \varphi(G) \leq S_{G/H}$, so $[G : N] = |\varphi(G)|$ divides $n!$ by [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]] — part (3) of [[§39 Sources of Normal Subgroups#^prop-39-6|The Normal Core]], recorded there.
 > 5. The conjugation homomorphism $G \to \operatorname{Aut}(G)$, $a \mapsto c_a$, has kernel $Z(G)$ and image the inner automorphisms ([[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|PS 1.2]], §18); so $G/Z(G) \cong \operatorname{Inn}(G)$, the group of inner automorphisms.
+>
+> *Source: not from class; attribution uncertain*
 
 ^ex-41-2
 
@@ -109,8 +111,36 @@ tags: [group-theory, math493]
 > an injective homomorphism is an isomorphism onto its image, which is exactly the step used in the proof of [[§25 Actions#^thm-25-5|Cayley's Theorem]] (§25).
 >
 > **[[§39 Sources of Normal Subgroups#^thm-39-5|PS 3.2]] (a normal subgroup inside $H$).** The proof defines $\bar\varphi: G/N \to S_{G/H}$, $\bar\varphi(gN) = \varphi(g)$, for $N = \operatorname{Ker}\varphi$, and checks that it is well defined ($g' = gk$ with $k \in N$ gives $\varphi(g') = \varphi(g)$) and injective ($\varphi(g) = \varphi(g')$ gives $g^{-1}g' \in N$). These are the first two steps of the proof of the First Isomorphism Theorem, carried out before the theorem was available, when $G/N$ was only a set of cosets and injectivity gave $[G:N] \leq n!$ by counting. Now that $G/N$ is a group, $\bar\varphi$ is the isomorphism $\beta$ of the theorem onto $\varphi(G) \leq S_{G/H}$, so $[G:N] = |\varphi(G)|$ divides $n!$ by Lagrange.
+>
+> *Source: PS 3.1; PS 3.2*
 
 ^rem-41-3
+
+> [!theorem] Proposition §41.3: The Pair-Partition Homomorphism $S_4 \to S_3$
+> Let $S_4$ act on the three ways of splitting $\{1, 2, 3, 4\}$ into two pairs,
+>
+> $$ P = \big\{\, \{\{1,2\},\{3,4\}\},\ \{\{1,3\},\{2,4\}\},\ \{\{1,4\},\{2,3\}\} \,\big\}, $$
+>
+> and let $\alpha: S_4 \to S_P \cong S_3$ be the associated homomorphism. Then $\alpha$ is surjective and $\operatorname{Ker}\alpha = K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$. Consequently $K$ is normal in $S_4$ and in $A_4$, and
+>
+> $$ S_4/K \cong S_3, \qquad A_4/K \cong A_3 \cong \mathbb{Z}/3\mathbb{Z}. $$
+>
+> *Source: lecture 9/30*
+
+^prop-41-3
+
+> [!proof]+ Proof
+> *Idea:* $\alpha$ is onto, so $|\operatorname{Ker}\alpha| = 4$; double transpositions fix every splitting, so $\operatorname{Ker}\alpha = K$.
+>
+> A permutation carries a splitting into pairs to another such splitting, so this is an action, and it gives $\alpha$ (Actions Are Homomorphisms to $S_X$, [[§25 Actions#^thm-25-3|§25.3]]). *Surjective:* the transposition $(3\,4)$ fixes $\{\{1,2\},\{3,4\}\}$ and swaps $\{\{1,3\},\{2,4\}\} \leftrightarrow \{\{1,4\},\{2,3\}\}$; in the same way each transposition $(a\,b)$ fixes the splitting containing $\{a, b\}$ and swaps the other two. So the image contains all three transpositions of $S_P$, which generate it. *Kernel:* $|\operatorname{Ker}\alpha| = 24/6 = 4$ ($|G| = |\operatorname{Ker}\alpha| \cdot |\operatorname{Im}\alpha|$, Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-2|§41.2]]). Each double transposition preserves every splitting, e.g. $(1\,2)(3\,4)$ swaps $\{1,3\} \leftrightarrow \{2,4\}$ and $\{1,4\} \leftrightarrow \{2,3\}$. So $K \subseteq \operatorname{Ker}\alpha$, and as both have $4$ elements, $\operatorname{Ker}\alpha = K$.
+>
+> [[§39 Sources of Normal Subgroups#^prop-39-2|Kernels are normal]], so $K \trianglelefteq S_4$, and $K \trianglelefteq A_4$ because $K \subseteq A_4$. The [[§41 The First and Second Isomorphism Theorems#^thm-41-1|First Isomorphism Theorem]] gives $S_4/K \cong S_3$. Restricted to $A_4$, $\alpha$ has kernel $K \cap A_4 = K$, so $A_4/K \cong \alpha(A_4)$, a subgroup of $S_3$ with $12/4 = 3$ elements. The only such subgroup is $A_3 = \langle (1\,2\,3) \rangle$ (Subgroups of $S_3$, [[§13 Subgroups of S₃#^prop-13-1|§13.1]]), and it is cyclic of order $3$.
+
+^pf-41-3
+
+*Uses:* [[§41 The First and Second Isomorphism Theorems#^cor-41-2|§41.2]]
+
+*Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§25 Actions#^thm-25-3|§25.3]], [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-7|§21.7]], [[§41 The First and Second Isomorphism Theorems#^cor-41-2|§41.2]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§13 Subgroups of S₃#^prop-13-1|§13.1]]
 
 ## The Second Isomorphism Theorem
 
@@ -118,15 +148,17 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §41.1: The Product Set $HN$
 > For [[§4 Subgroups#^def-4-1|subgroups]] $H, N$ of $G$, write $HN := \{hn : h \in H,\ n \in N\}$.
+>
+> *Source: lecture 10/2; WS 8; PS 4.1*
 
 ^def-41-1
 
-> [!theorem] Lemma §41.3: $HN$ Is a Subgroup When $N$ Is Normal
+> [!theorem] Lemma §41.4: $HN$ Is a Subgroup When $N$ Is Normal
 > If $H \leq G$ and $N \trianglelefteq G$ ([[§38 Normal Subgroups#^def-38-1|Def. §38.1]]), then $HN$ ([[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]]) is a subgroup of $G$, and it contains both $H$ and $N$.
 >
 > *Source: lecture 10/2; PS 4.1(2); WS 8.1*
 
-^lem-41-3
+^lem-41-4
 
 > [!proof]+ Proof
 > *Idea:* Move elements of $N$ past elements of $H$: $nh = h\,(h^{-1}nh)$ with $h^{-1}nh \in N$.
@@ -139,7 +171,7 @@ tags: [group-theory, math493]
 >
 > By the symmetric argument, $HN$ is also a subgroup when $H$, rather than $N$, is normal (as [[493 Problem Set 4#^hw-4-1|PS 4.1(2)]] notes). Without either hypothesis it can fail: $AB$ Need Not Be a Subgroup ([[§41 The First and Second Isomorphism Theorems#^ex-41-3|Ex. §41.3]]), below.
 
-^pf-41-3
+^pf-41-4
 
 *Uses:* [[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]], [[§38 Normal Subgroups#^def-38-1|Def. §38.1]], [[§4 Subgroups#^def-4-1|Def. §4.1]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]]
 
@@ -148,28 +180,28 @@ tags: [group-theory, math493]
 >
 > $$ AB = \{e,\ (1\,3),\ (1\,2),\ (1\,2)(1\,3)\} = \{e,\ (1\,2),\ (1\,3),\ (1\,3\,2)\}, $$
 >
-> since $(1\,2)(1\,3)$ sends $1 \mapsto 3 \mapsto 3$, $3 \mapsto 1 \mapsto 2$, $2 \mapsto 2 \mapsto 1$. But $(1\,3\,2)^{-1} = (1\,2\,3) \notin AB$, so $AB$ is not closed under inverses. (Neither $A$ nor $B$ is [[§38 Normal Subgroups#^def-38-1|normal]] in $S_3$ ([[§38 Normal Subgroups#^ex-38-1|Ex. §38.1]]); compare $HN$ Is a Subgroup When $N$ Is Normal ([[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]]), above. Alternatively: $|AB| = 4$ does not divide $6$.)
+> since $(1\,2)(1\,3)$ sends $1 \mapsto 3 \mapsto 3$, $3 \mapsto 1 \mapsto 2$, $2 \mapsto 2 \mapsto 1$. But $(1\,3\,2)^{-1} = (1\,2\,3) \notin AB$, so $AB$ is not closed under inverses. (Neither $A$ nor $B$ is [[§38 Normal Subgroups#^def-38-1|normal]] in $S_3$ ([[§38 Normal Subgroups#^ex-38-1|Ex. §38.1]]); compare $HN$ Is a Subgroup When $N$ Is Normal ([[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]), above. Alternatively: $|AB| = 4$ does not divide $6$.) This counting argument, with $|AB|$ computed from the product formula, is Example [[§30 Orbit–Stabilizer#^ex-30-3|§30.3]] ([[§30 Orbit–Stabilizer|§30]]), for the same two subgroups in the other order.
 >
 > *Source: PS 4.1(1)*
 
 ^ex-41-3
 
-> [!theorem] Lemma §41.4: Restricting a Homomorphism
+> [!theorem] Lemma §41.5: Restricting a Homomorphism
 > Let $f: X \to Y$ be a [[§15 Homomorphisms#^def-15-1|homomorphism]] and $X' \leq X$ a subgroup. Then the restriction $f|_{X'}: X' \to Y$ is a homomorphism with $\operatorname{Ker}(f|_{X'}) = \operatorname{Ker}(f) \cap X'$.
 >
 > *Source: lecture 10/5*
 
-^lem-41-4
+^lem-41-5
 
 > [!proof]+ Proof
 > The restriction preserves products because $f$ does. For $x \in X'$, $f|_{X'}(x) = e_Y$ iff $f(x) = e_Y$ iff $x \in \operatorname{Ker} f$; so the kernel is $\operatorname{Ker} f \cap X'$.
 
-^pf-41-4
+^pf-41-5
 
 *Uses:* [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§15 Homomorphisms#^def-15-3|Def. §15.3]]
 
-> [!theorem] Theorem §41.5: Second Isomorphism Theorem
-> Let $G$ be a group, $N \trianglelefteq G$, $H \leq G$, and $\pi: G \to G/N$ the [[§40 Quotient Groups#^def-40-1|projection]]. Then $H \cap N \trianglelefteq H$, $N \trianglelefteq HN$ ([[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]], [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]]), $\pi(H) = \pi(HN)$, and
+> [!theorem] Theorem §41.6: Second Isomorphism Theorem
+> Let $G$ be a group, $N \trianglelefteq G$, $H \leq G$, and $\pi: G \to G/N$ the [[§40 Quotient Groups#^def-40-1|projection]]. Then $H \cap N \trianglelefteq H$, $N \trianglelefteq HN$ ([[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]], [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]), $\pi(H) = \pi(HN)$, and
 >
 > $$ H/(H \cap N) \;\cong\; \pi(H) \;=\; \pi(HN) \;\cong\; HN/N. $$
 >
@@ -177,24 +209,24 @@ tags: [group-theory, math493]
 >
 > *Source: lecture 10/2, 10/5; WS 8.2*
 
-^thm-41-5
+^thm-41-6
 
 > [!proof]+ Proof
 > *Idea:* Apply the First Isomorphism Theorem to $\pi$ restricted to $H$ and to $HN$.
 >
-> *$\pi(H) = \pi(HN)$.* For $h \in H$, $\pi(h) = \pi(he) \in \pi(HN)$. For $hn \in HN$, $\pi(hn) = \pi(h)\pi(n) = \pi(h) \in \pi(H)$, since $n \in N = \operatorname{Ker}\pi$ ([[§40 Quotient Groups#^prop-40-2|§40.2]]).
+> *$\pi(H) = \pi(HN)$.* For $h \in H$, $\pi(h) = \pi(he) \in \pi(HN)$. For $hn \in HN$, $\pi(hn) = \pi(h)\pi(n) = \pi(h) \in \pi(H)$, since $n \in N = \operatorname{Ker}\pi$.
 >
-> *Two applications of the [[§41 The First and Second Isomorphism Theorems#^thm-41-1|First Isomorphism Theorem]]* (§41). Restrict $\pi$ to $H$: the kernel is $\{h \in H : hN = N\} = H \cap N$, so $H \cap N$ is normal in $H$ ([[§39 Sources of Normal Subgroups#^prop-39-2|Kernels Are Normal]]) and $H/(H \cap N) \cong \pi(H)$. Restrict $\pi$ to $HN$: the kernel is $HN \cap N = N$, since $N \subseteq HN$ ([[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]]), so $N \trianglelefteq HN$ and $HN/N \cong \pi(HN)$. Combining with $\pi(H) = \pi(HN)$ gives the chain.
+> *Two applications of the First Isomorphism Theorem* (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]). Restrict $\pi$ to $H$: by Restricting a Homomorphism (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]]) the kernel is $\operatorname{Ker}\pi \cap H = H \cap N$, so $H \cap N$ is normal in $H$ (Kernels Are Normal) and $H/(H \cap N) \cong \pi(H)$. Restrict $\pi$ to $HN$: the kernel is $HN \cap N = N$, since $N \subseteq HN$, so $N \trianglelefteq HN$ and $HN/N \cong \pi(HN)$. Combining with $\pi(H) = \pi(HN)$ gives the chain.
 
-^pf-41-5
+^pf-41-6
 
-*Uses:* [[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]], [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]], [[§40 Quotient Groups#^prop-40-2|§40.2]], [[§15 Homomorphisms#^def-15-2|Def. §15.2]], [[§15 Homomorphisms#^def-15-3|Def. §15.3]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]
+*Uses:* [[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]], [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]], [[§40 Quotient Groups#^prop-40-2|§40.2]], [[§15 Homomorphisms#^def-15-2|Def. §15.2]], [[§15 Homomorphisms#^def-15-3|Def. §15.3]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]]
 
 ![[m493-38-3.svg]]
-*The “diamond” picture of the Second Isomorphism Theorem: lines denote inclusion, and the two marked quotients on opposite sides agree, $HN/N \cong H/(H \cap N)$.*
+*The “diamond” picture of the Second Isomorphism Theorem: lines denote inclusion, and the quotients along the two parallel edges $N \subseteq HN$ and $H \cap N \subseteq H$ agree, $HN/N \cong H/(H \cap N)$.*
 
 > [!remark] Remark: The Second Isomorphism Theorem Revisited
-> The lemma ([[§41 The First and Second Isomorphism Theorems#^lem-41-4|Lemma §41.4]]) is exactly what the proof of the [[§41 The First and Second Isomorphism Theorems#^thm-41-5|Second Isomorphism Theorem]] uses: with $\pi: G \to G/N$ and a subgroup $S \leq G$ (WS 8.2's name for $H$), the restriction to $SN$ has kernel $N \cap SN = N$, the restriction to $S$ has kernel $N \cap S$, and both have the same image $\pi(SN) = \pi(S)$. So
+> The lemma ([[§41 The First and Second Isomorphism Theorems#^lem-41-5|Lemma §41.5]]) is exactly what the proof of the [[§41 The First and Second Isomorphism Theorems#^thm-41-6|Second Isomorphism Theorem]] uses: with $\pi: G \to G/N$ and a subgroup $S \leq G$ (WS 8.2's name for $H$), the restriction to $SN$ has kernel $N \cap SN = N$, the restriction to $S$ has kernel $N \cap S$, and both have the same image $\pi(SN) = \pi(S)$. So
 >
 > $$ SN/N \;\cong\; \pi(SN) \;=\; \pi(S) \;\cong\; S/(S \cap N), $$
 >
@@ -205,7 +237,7 @@ tags: [group-theory, math493]
 ^rem-41-4
 
 > [!remark] Remark: Linear Algebra Analogy
-> For subspaces $L_1, L_2$ of a vector space $V$, $\dim(L_1 \cap L_2) = \dim L_1 + \dim L_2 - \dim(L_1 + L_2)$. This is the linear-algebra shadow of the Second Isomorphism Theorem: $(L_1 + L_2)/L_2 \cong L_1/(L_1 \cap L_2)$, and taking dimensions gives the formula. The group version replaces dimensions by orders and sums by products ([[§41 The First and Second Isomorphism Theorems#^cor-41-6|Corollary §41.6]]).
+> For subspaces $L_1, L_2$ of a vector space $V$, $\dim(L_1 \cap L_2) = \dim L_1 + \dim L_2 - \dim(L_1 + L_2)$. This is the linear-algebra shadow of the Second Isomorphism Theorem: $(L_1 + L_2)/L_2 \cong L_1/(L_1 \cap L_2)$, and taking dimensions gives the formula. The group version replaces dimensions by orders and sums by products ([[§41 The First and Second Isomorphism Theorems#^cor-41-7|Corollary §41.7]]).
 >
 > *Source: lecture 10/5*
 
@@ -214,52 +246,44 @@ tags: [group-theory, math493]
 > [!remark]- Connections
 > - The dimension formula in LADR: [[§6 Dimension#^ladr-2-43|LADR 2.43]] (dimension of a sum); quotient spaces, [[§11 Products and Quotients of Vector Spaces#^ladr-3-99|LADR 3.99]].
 
-> [!theorem] Corollary §41.6: The Order of $SN$
+> [!theorem] Corollary §41.7: The Order of $SN$
 > Let $N \trianglelefteq G$ and $S \leq G$, with $S$ and $N$ finite. Then
 >
 > $$ |SN| = \frac{|S|\,|N|}{|S \cap N|}. $$
 >
 > *Source: WS 8.3*
 
-^cor-41-6
+^cor-41-7
 
 > [!proof]+ Proof
 > *Idea:* Take orders on both sides of $S/(S \cap N) \cong SN/N$.
 >
-> *(Not from lecture; filled in.)* By Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]] (with $H = S$), $SN$ is a subgroup of $G$. It is finite: by Definition [[§41 The First and Second Isomorphism Theorems#^def-41-1|§41.1]] it is the image of the map $S \times N \to SN$, $(s, n) \mapsto sn$, so it has at most $|S|\,|N|$ elements. By the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]], with $H = S$), $S \cap N \trianglelefteq S$, $N \trianglelefteq SN$, and
+> *(Not from lecture; filled in.)* By Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]] (with $H = S$), $SN$ is a subgroup of $G$. It is finite: by Definition [[§41 The First and Second Isomorphism Theorems#^def-41-1|§41.1]] it is the image of the map $S \times N \to SN$, $(s, n) \mapsto sn$, so it has at most $|S|\,|N|$ elements. By the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]], with $H = S$), $S \cap N \trianglelefteq S$, $N \trianglelefteq SN$, and
 >
-> $$ S/(S \cap N) \cong SN/N. $$
+> $$
+> S/(S \cap N) \cong SN/N.
+> $$
 >
 > An isomorphism is a bijection (Definition [[§16 Isomorphisms#^def-16-1|§16.1]]), so these two quotient groups have the same number of elements. By Theorem [[§40 Quotient Groups#^thm-40-1|§40.1]] (the order of a quotient of a finite group), applied to $S \cap N \trianglelefteq S$ and to $N \trianglelefteq SN$,
 >
-> $$ \frac{|S|}{|S \cap N|} = |S/(S \cap N)| = |SN/N| = \frac{|SN|}{|N|}. $$
+> $$
+> \frac{|S|}{|S \cap N|} = |S/(S \cap N)| = |SN/N| = \frac{|SN|}{|N|}.
+> $$
 >
 > Multiplying by $|N|$ gives $|SN| = |S|\,|N|/|S \cap N|$.
 
-^pf-41-6
-
-*Uses:* [[§41 The First and Second Isomorphism Theorems#^lem-41-3|§41.3]], [[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]], [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]], [[§40 Quotient Groups#^thm-40-1|§40.1]]
-
-> [!theorem] Corollary §41.7: Subgroup Representatives, Again
-> If a [[§40 Quotient Groups#^def-40-2|set of representatives]] $S$ for $G/N$ is a [[§4 Subgroups#^def-4-1|subgroup]], then $S \cong G/N$.
->
-> *Source: lecture 10/2*
-
-^cor-41-7
-
-> [!proof]+ Proof
-> *Idea:* The Second Isomorphism Theorem with $H = S$, where $SN = G$ and $S \cap N = \{e\}$.
->
-> Take $H = S$. Every $g \in G$ lies in some coset $sN$ with $s \in S$, so $SN = G$; and $S \cap N = \{e\}$ ([[§40 Quotient Groups#^prop-40-5|Representatives Forming a Subgroup]], §40.5). The [[§41 The First and Second Isomorphism Theorems#^thm-41-5|theorem]] gives $S \cong S/\{e\} = S/(S \cap N) \cong SN/N = G/N$.
-
 ^pf-41-7
 
-*Uses:* [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]], [[§40 Quotient Groups#^def-40-2|Def. §40.2]], [[§40 Quotient Groups#^prop-40-5|§40.5]]
+*Uses:* [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]], [[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]], [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]], [[§40 Quotient Groups#^thm-40-1|§40.1]]
 
-> [!remark]- Connections
-> - Proved directly, without the theorem: [[§40 Quotient Groups#^prop-40-5|Representatives Forming a Subgroup]] (§40.5).
+> [!proof]+ Second proof of Representatives Forming a Subgroup (Proposition [[§40 Quotient Groups#^prop-40-5|§40.5]]), via the Second Isomorphism Theorem
+> *Idea:* The Second Isomorphism Theorem with $H = S$, where $SN = G$ and $S \cap N = \{e\}$.
+>
+> *(Lecture 10/2.)* Let $S$ be a set of representatives for $G/N$ that is a subgroup, and take $H = S$ in the theorem. Every $g \in G$ lies in some coset $sN$ with $s \in S$, so $SN = G$. And $S \cap N = \{e\}$: $N = eN$ is a coset, $e \in S$ because $S$ is a subgroup, and $S$ contains only one element of each coset. The theorem gives $S \cong S/\{e\} = S/(S \cap N) \cong SN/N = G/N$, and the composite isomorphism is $s \mapsto \pi(s) = sN$.
 
-[[§45 S₃, S₄, A₄ and A₅#^ex-45-3|Example §45.3]], in the $GL_n$ part of [[§45 S₃, S₄, A₄ and A₅|§45]], applies the theorem to $GL_2^+(\mathbb{R})$, $SL_2(\mathbb{R})$ and the scalar matrices.
+^pf-41-7-2
+
+Example [[§45 S₃, S₄, A₄ and A₅#^ex-45-3|§45.3]], in the $GL_n$ part of [[§45 S₃, S₄, A₄ and A₅|§45]], applies the theorem to $GL_2^+(\mathbb{R})$, $SL_2(\mathbb{R})$ and the scalar matrices.
 
 > [!theorem] Corollary §41.8: Index of an Intersection, Normal Case
 > Let $H \trianglelefteq G$ with $[G : H]$ finite, and let $A \leq G$. Then $[A : A \cap H]$ divides $[G : H]$.
@@ -269,8 +293,8 @@ tags: [group-theory, math493]
 ^cor-41-8
 
 > [!proof]+ Proof
-> By the Second Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-5|Theorem §41.5]]), $A/(A \cap H) \cong AH/H$, and $AH/H = \pi(A)$ is a subgroup of the finite group $G/H$. By Lagrange ([[§29 The Index and Lagrange's Theorem#^thm-29-2|Theorem §29.2]]) in $G/H$, $[A : A \cap H] = |AH/H|$ divides $|G/H| = [G : H]$. (Compare [[§29 The Index and Lagrange's Theorem#^prop-29-10|Proposition §29.10]] and [[§29 The Index and Lagrange's Theorem#^ex-29-6|Example §29.6]] (PS 5.1), where $H$ is not normal and divisibility fails.)
+> By the Second Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-6|Theorem §41.6]]), $A/(A \cap H) \cong AH/H$, and $AH/H = \pi(A)$ is a subgroup of the finite group $G/H$. By Lagrange ([[§29 The Index and Lagrange's Theorem#^thm-29-2|Theorem §29.2]]) in $G/H$, $[A : A \cap H] = |AH/H|$ divides $|G/H| = [G : H]$. (Compare [[§29 The Index and Lagrange's Theorem#^prop-29-10|Proposition §29.10]] and [[§29 The Index and Lagrange's Theorem#^ex-29-6|Example §29.6]] (PS 5.1), where $H$ is not normal and divisibility fails.)
 
 ^pf-41-8
 
-*Uses:* [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]], [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]]
+*Uses:* [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]], [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]]

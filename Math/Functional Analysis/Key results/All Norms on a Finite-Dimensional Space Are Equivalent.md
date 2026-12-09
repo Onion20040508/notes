@@ -24,6 +24,7 @@ tags: [functional-analysis, hub]
 - [[§20 Compactness and the Unit Ball#^ex-20-1|Example §20.1: The Closed Unit Ball in 𝔽ⁿ]]
 - [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-1|Proposition §26.1: Linear Functionals on Finite-Dimensional Spaces are Bounded]]
 - [[§30 Boundedness and Continuity#^prop-30-7|Proposition §30.7: Linear Maps on Finite-Dimensional Spaces are Bounded]]
+- [[§45 Convergence of Operators#^prop-45-2|Proposition §45.2: The Three Modes Agree in Finite Dimensions]]
 - [[§51 Compact Operators#^lem-51-3|Lemma §51.3: Bounded Sets in Finite Dimensions are Precompact]]
 - [[§52 Schauder's Theorem#^ex-52-1|Example §52.1: The Transpose of an Operator of Finite Rank Has Finite Rank]]
 

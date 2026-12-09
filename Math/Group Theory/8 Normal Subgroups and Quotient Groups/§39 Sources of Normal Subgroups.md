@@ -21,9 +21,11 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* With only two cosets on each side, both are $H$ and its complement $G \setminus H$.
 >
-> There are exactly two left cosets. One of them is $H = eH$, and since the left cosets partition $G$, the other is the complement $G \setminus H$. Likewise there are exactly two right cosets (the number of right cosets equals the number of left cosets, [[§28 Left and Right Cosets#^prop-28-4|§28.4]]), namely $H$ and $G \setminus H$. So the set of left cosets equals the set of right cosets, and $H$ is normal by characterization (4) ([[§38 Normal Subgroups#^prop-38-2|§38.2]]).
+> There are exactly two left cosets. One of them is $H = eH$, and since the left cosets partition $G$, the other is the complement $G \setminus H$. Likewise there are exactly two right cosets (the number of right cosets equals the number of left cosets, [[§28 Left and Right Cosets#^prop-28-4|§28.4]]), namely $H$ and $G \setminus H$. So the set of left cosets equals the set of right cosets, and $H$ is normal by Proposition [[§38 Normal Subgroups#^prop-38-2|§38.2]](4) ([[§38 Normal Subgroups#^prop-38-2|§38.2]]).
 
 ^pf-39-1
+
+*Uses:* [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]], [[§28 Left and Right Cosets#^prop-28-3|§28.3]], [[§28 Left and Right Cosets#^prop-28-4|§28.4]], [[§38 Normal Subgroups#^prop-38-2|§38.2]]
 
 *Uses:* [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]], [[§28 Left and Right Cosets#^prop-28-3|§28.3]], [[§28 Left and Right Cosets#^prop-28-4|§28.4]], [[§38 Normal Subgroups#^prop-38-2|§38.2]]
 
@@ -88,6 +90,8 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 > 1. $A_n = \operatorname{Ker}(\operatorname{sgn})$ for the sign $\operatorname{sgn}: S_n \to \{\pm 1\}$, giving a second proof that $A_n \trianglelefteq S_n$ (lecture).
 > 2. $SL_n(\mathbb{R}) = \operatorname{Ker}(\det) \trianglelefteq GL_n(\mathbb{R})$.
 > 3. For $G$ acting on $X$, the kernel of $G \to S_X$ — the elements acting trivially on every point — is normal; for the conjugation action this kernel is the center, so $Z(G) \trianglelefteq G$ ([[§34 Conjugation as an Action and the Class Equation#^prop-34-1|§34.1]]).
+>
+> *Source: lecture 9/21; WS 6.3(3); item 3 not from class; attribution uncertain*
 
 ^ex-39-2
 
@@ -148,13 +152,15 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 > [!proof]+ Proof
 > *Idea:* Let $N$ be the kernel of $G \to S_{G/H}$; then $G/N$ injects into $S_{G/H}$.
 >
-> $G$ acts on the $n$-element set $G/H$ by $g \star (xH) = (gx)H$ ([[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]]), so there is a homomorphism $\varphi: G \to S_{G/H}$ (Actions Are Homomorphisms to $S_X$, [[§25 Actions#^thm-25-3|§25.3]]). Let $N = \operatorname{Ker}\varphi$, which is normal ([[§39 Sources of Normal Subgroups#^prop-39-2|Kernels Are Normal]]).
+> $G$ acts on the $n$-element set $G/H$ by $g \star (xH) = (gx)H$ (The Action of $G$ on $G/H$, Proposition [[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]]), so there is a homomorphism $\varphi: G \to S_{G/H}$ (Actions Are Homomorphisms to $S_X$, Theorem [[§25 Actions#^thm-25-3|§25.3]], [[§25 Actions#^thm-25-3|§25.3]]). Let $N = \operatorname{Ker}\varphi$, which is normal ([[§39 Sources of Normal Subgroups#^prop-39-2|Kernels Are Normal]], Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]).
 >
 > **$N \subseteq H$.** If $g \in N$, then $g$ fixes every coset, in particular $g \star (eH) = gH = H$, so $g = ge \in gH = H$.
 >
 > **$[G : N] \leq n!$.** Define $\bar\varphi: G/N \to S_{G/H}$ by $\bar\varphi(gN) = \varphi(g)$. It is well defined: if $gN = g'N$ then $g' = gk$ with $k \in N$, so $\varphi(g') = \varphi(g)\varphi(k) = \varphi(g)$. It is injective: if $\varphi(g) = \varphi(g')$, then $\varphi(g^{-1}g') = e$, so $g^{-1}g' \in N$ and $gN = g'N$. Hence $[G : N] = |G/N| \leq |S_{G/H}| = n!$, the last equality because relabelling the $n$ cosets gives $S_{G/H} \cong S_n$. The argument does not require $G$ to be finite.
 
 ^pf-39-5
+
+*Uses:* [[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]], [[§25 Actions#^thm-25-3|§25.3]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§28 Left and Right Cosets#^prop-28-3|§28.3]], [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]]
 
 *Uses:* [[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]], [[§25 Actions#^thm-25-3|§25.3]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§28 Left and Right Cosets#^prop-28-3|§28.3]], [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]]
 
@@ -165,7 +171,7 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 > - Re-read through the First Isomorphism Theorem: [[§41 The First and Second Isomorphism Theorems#^rem-41-3|PS 3.1 and PS 3.2 as Instances]]; $N$ is identified in [[§39 Sources of Normal Subgroups#^prop-39-6|The Normal Core]].
 
 > [!theorem] Proposition §39.6: The Normal Core
-> In [[§39 Sources of Normal Subgroups#^thm-39-5|PS 3.2]], let $N = \operatorname{Ker}(G \to S_{G/H})$. Then:
+> In Theorem [[§39 Sources of Normal Subgroups#^thm-39-5|§39.5]] ([[§39 Sources of Normal Subgroups#^thm-39-5|PS 3.2]]), let $N = \operatorname{Ker}(G \to S_{G/H})$. Then:
 > 1. $N = \bigcap_{x \in G} xHx^{-1}$;
 > 2. $N$ is the largest normal subgroup of $G$ contained in $H$: if $M \trianglelefteq G$ and $M \subseteq H$, then $M \subseteq N$. (So $N$ is the *normal core* of $H$.)
 > 3. $[G : N]$ divides $n!$.
@@ -175,9 +181,11 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 ^prop-39-6
 
 > [!proof]+ Proof
-> **(1)** The kernel of an action is the intersection of all [[§26 Stabilizers and Fixed Points#^def-26-1|stabilizers]], and $\operatorname{Stab}(xH) = xHx^{-1}$ ([[§31 G Acting on Coset Spaces#^prop-31-1|WS 5.4]]). **(2)** If $M \trianglelefteq G$ and $M \subseteq H$, then $M = xMx^{-1} \subseteq xHx^{-1}$ for every $x$, so $M \subseteq N$ by (1). **(3)** The image of $\bar\varphi$ is $\varphi(G)$, a subgroup of $S_{G/H}$, so $[G : N] = |\varphi(G)|$ divides $|S_{G/H}| = n!$ by [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]]. With the [[§41 The First and Second Isomorphism Theorems#^thm-41-1|First Isomorphism Theorem]] this is the statement $G/N \cong \varphi(G)$ ([[§41 The First and Second Isomorphism Theorems#^rem-41-3|PS 3.1 and PS 3.2 as Instances]], §41).
+> **(1)** The kernel of an action is the intersection of all [[§26 Stabilizers and Fixed Points#^def-26-1|stabilizers]], and $\operatorname{Stab}(xH) = xHx^{-1}$ (Proposition [[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]](3), [[§31 G Acting on Coset Spaces#^prop-31-1|WS 5.4]]). **(2)** If $M \trianglelefteq G$ and $M \subseteq H$, then $M = xMx^{-1} \subseteq xHx^{-1}$ for every $x$, so $M \subseteq N$ by (1). **(3)** The map $\bar\varphi$ of the proof of Theorem [[§39 Sources of Normal Subgroups#^thm-39-5|§39.5]] is injective with image $\varphi(G)$, a subgroup of $S_{G/H}$, so $[G : N] = |\varphi(G)|$ divides $|S_{G/H}| = n!$ by [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]]. With the [[§41 The First and Second Isomorphism Theorems#^thm-41-1|First Isomorphism Theorem]] this is the statement $G/N \cong \varphi(G)$ ([[§41 The First and Second Isomorphism Theorems#^rem-41-3|PS 3.1 and PS 3.2 as Instances]], §41).
 
 ^pf-39-6
+
+*Uses:* [[§25 Actions#^def-25-4|Def. §25.4]], [[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]], [[§38 Normal Subgroups#^prop-38-2|§38.2]], [[§39 Sources of Normal Subgroups#^thm-39-5|§39.5]], [[§15 Homomorphisms#^prop-15-2|§15.2]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]]
 
 *Uses:* [[§25 Actions#^def-25-4|Def. §25.4]], [[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]], [[§38 Normal Subgroups#^prop-38-2|§38.2]], [[§39 Sources of Normal Subgroups#^thm-39-5|§39.5]], [[§15 Homomorphisms#^prop-15-2|§15.2]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]]
 
@@ -187,7 +195,7 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 ## Unions of Conjugacy Classes
 
 > [!theorem] Proposition §39.7: Normal Subgroups Are Unions of Conjugacy Classes
-> A subgroup $H$ of $G$ is normal if and only if $H$ is a union of conjugacy classes of $G$, i.e. if and only if $h \in H$ implies $\operatorname{Conj}(h) \subseteq H$.
+> A subgroup $H$ of $G$ is normal if and only if $H$ is a union of conjugacy classes of $G$, i.e. if and only if $h \in H$ implies $\operatorname{Conj}(h) \subseteq H$. This is (1) $\Leftrightarrow$ (2) of Five Characterizations of Normality (Theorem [[§38 Normal Subgroups#^thm-38-4|§38.4]]).
 >
 > *Source: cf. Pinter Ch. 14*
 
@@ -228,10 +236,12 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 
 *Uses:* [[§39 Sources of Normal Subgroups#^def-39-1|Def. §39.1]], [[§4 Subgroups#^def-4-1|Def. §4.1]], [[§3 Basic Examples of Groups#^def-3-2|Def. §3.2]]
 
-So $K \cong U_8$ ([[§16 Isomorphisms#^prop-16-8|Proposition §16.8]]): the Klein four-group met in [[· 4 Homomorphisms and Isomorphisms|Chapter 4]] as $U_8 \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ and the subgroup $K$ of $S_4$ are the same group up to isomorphism. Lecture named $K$ on 9/30, as the kernel of the pair-partition homomorphism $S_4 \to S_3$ ([[§43 Simple Groups#^prop-43-10|Proposition §43.10]]); the notes use it from the next example on.
+So $K \cong U_8$ ([[§16 Isomorphisms#^prop-16-8|Proposition §16.8]]): the Klein four-group met in [[· 4 Homomorphisms and Isomorphisms|Chapter 4]] as $U_8 \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ and the subgroup $K$ of $S_4$ are the same group up to isomorphism. Lecture named $K$ on 9/30, as the kernel of the pair-partition homomorphism $S_4 \to S_3$ ([[§41 The First and Second Isomorphism Theorems#^prop-41-3|Proposition §41.3]]); the notes use it from the next example on.
 
 > [!example] Example §39.3: Normal Subgroups of $S_3$ and $S_4$
-> (For $S_3$, compare the lattice in [[§13 The Symmetric Group S₃#^prop-13-1|the figure of §13]].) In the language of [[· 7 Conjugacy and the Center|Chapter 7]]: $G$ acts on itself by conjugation, the orbits are the conjugacy classes, and a subgroup is normal precisely when it is a union of orbits — stable under the action. This gives a quick normality test once the conjugacy classes are known. In $S_3$ the classes are $\{e\}$, the three transpositions, and the two $3$-cycles ([[§34 Conjugation as an Action and the Class Equation#^ex-34-1|Ex. §34.1]]), so a normal subgroup must be a union of these containing $e$ with order dividing $6$: the only options are $\{e\}$, $\{e, (1\,2\,3), (1\,3\,2)\}$, and $S_3$, confirming that $\{e, (1\,2)\}$ is not normal. In $S_4$, with class sizes $1, 6, 3, 8, 6$, a normal subgroup has order a sum of class sizes including the $1$ and dividing $24$; this singles out $\{e\}$, $1 + 3 = 4$ (the Klein four-group $K$ of [[§39 Sources of Normal Subgroups#^def-39-1|Definition §39.1]], $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$), $1 + 3 + 8 = 12$ ($A_4$), and $S_4$, and each is indeed a normal subgroup.
+> (For $S_3$, compare the lattice in [[§13 Subgroups of S₃#^prop-13-1|the figure of §13]].) In the language of [[· 7 Conjugacy and the Center|Chapter 7]]: $G$ acts on itself by conjugation, the orbits are the conjugacy classes, and a subgroup is normal precisely when it is a union of orbits — stable under the action. This gives a quick normality test once the conjugacy classes are known. In $S_3$ the classes are $\{e\}$, the three transpositions, and the two $3$-cycles ([[§34 Conjugation as an Action and the Class Equation#^ex-34-1|Ex. §34.1]]), so a normal subgroup must be a union of these containing $e$ with order dividing $6$: the only options are $\{e\}$, $\{e, (1\,2\,3), (1\,3\,2)\}$, and $S_3$, confirming that $\{e, (1\,2)\}$ is not normal. In $S_4$, with class sizes $1, 6, 3, 8, 6$, a normal subgroup has order a sum of class sizes including the $1$ and dividing $24$; this singles out $\{e\}$, $1 + 3 = 4$ (the Klein four-group $K$ of [[§39 Sources of Normal Subgroups#^def-39-1|Definition §39.1]], $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$), $1 + 3 + 8 = 12$ ($A_4$), and $S_4$, and each is indeed a normal subgroup.
+>
+> *Source: WS 6.2; lecture 9/30; attribution uncertain*
 
 ^ex-39-3
 

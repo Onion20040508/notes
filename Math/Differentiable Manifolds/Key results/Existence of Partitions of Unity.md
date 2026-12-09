@@ -26,8 +26,11 @@ tags: [differentiable-manifolds, hub]
 - [[§65 Partitions of Unity#^prop-65-10|Proposition §65.10: Extension of Smooth Functions from a Closed Submanifold]]
 - [[§65 Partitions of Unity#^thm-65-11|Theorem §65.11: Extension of Vector Fields from a Submanifold]]
 - [[§65 Partitions of Unity#^prop-65-13|Proposition §65.13: Exhaustion Functions Exist]]
-- [[§91 Orientation Forms#^lem-91-1|Lemma §91.1: Orientation Forms Exist]]
-- [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6|Lemma §94.6: A Union of Two Overlapping Good Sets Is Good]]
+- [[§66 The Whitney Embedding Theorem#^lem-66-1|Lemma §66.1: Compact Manifolds Embed in Some ℝᵏ]]
+- [[§92 Orientation Forms#^lem-92-1|Lemma §92.1: Orientation Forms Exist]]
+- [[§94 Integration on Top-Degree Cohomology#^lem-94-3|Lemma §94.3: The Integral Is Linear]]
+- [[§94 Integration on Top-Degree Cohomology#^lem-94-8|Lemma §94.8: The Integral of an Orientation Form Is Positive]]
+- [[§95 Injectivity of the Integral on Top-Degree Cohomology#^lem-95-6|Lemma §95.6: A Union of Two Overlapping Good Sets Is Good]]
 
 ## Connections
 - Built from [[§65 Partitions of Unity#^lem-65-3|plateau functions]] (the bump-function construction of [[§56 Vector Fields#^cor-56-7|§56.7]]) and [[Manifolds Are Paracompact|paracompactness]].

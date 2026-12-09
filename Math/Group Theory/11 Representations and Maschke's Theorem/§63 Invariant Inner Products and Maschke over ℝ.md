@@ -69,7 +69,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 >
 > *$U \cap U^\perp = \{0\}$.* If $u \in U \cap U^\perp$, then $\langle u, u \rangle = 0$, so $u = 0$ by positive definiteness.
 >
-> *$U + U^\perp = W$.* Let $u_1, \ldots, u_m$ be an orthonormal basis of $U$ (it exists by [[Gram–Schmidt procedure|Gram–Schmidt]]): $\langle u_i, u_j \rangle = 1$ if $i = j$ and $0$ otherwise. For $w \in W$ define the orthogonal projection
+> *$U + U^\perp = W$.* Let $u_1, \ldots, u_m$ be an orthonormal basis of $U$ (it exists by [[Gram–Schmidt procedure|Gram–Schmidt]]; the proof of Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]] in [[§64 Sesquilinear and Hermitian Forms|§64]] works verbatim over $\mathbb{R}$): $\langle u_i, u_j \rangle = 1$ if $i = j$ and $0$ otherwise. For $w \in W$ define the orthogonal projection
 >
 > $$
 > P_U(w) = \sum_{j=1}^m \langle w, u_j \rangle\, u_j \in U.
@@ -84,6 +84,8 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > since only the term $j = i$ survives, and $\langle w, u_i \rangle = \langle u_i, w \rangle$ by symmetry. Hence $w = P_U(w) + \big(w - P_U(w)\big) \in U + U^\perp$.
 
 ^pf-63-1
+
+*Uses:* [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]]
 
 > [!remark]- Connections
 > - Linear Algebra: [[§22 Orthogonal Complements and Minimization Problems#^ladr-6-49|LADR 6.49]] (the same statement) and [[§22 Orthogonal Complements and Minimization Problems#^ladr-6-57|LADR 6.57]] (properties of $P_U$, with the formula used here in part (i)).
@@ -236,7 +238,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!proof]+ Proof
 > *Idea:* write the matrices in a basis that is orthonormal for an inner product $G$ preserves.
 >
-> Choose any inner product $(\ ,\ )$ on $W$. By Propositions [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]] and [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]], the averaged form $\langle\ ,\ \rangle$ (Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-4|§63.4]]) is an inner product preserved by $G$. Choose a basis $w_1, \ldots, w_n$ of $W$ orthonormal for $\langle\ ,\ \rangle$ (it exists by Gram–Schmidt), so that every $x \in W$ is $x = \sum_k \langle x, w_k \rangle w_k$. Fix $g \in G$ and let $M$ be the matrix of $\rho(g)$ in this basis: column $j$ holds the coordinates of $gw_j$, so $M_{kj} = \langle gw_j, w_k \rangle$. Then, expanding $gw_i$ and $gw_j$ in the orthonormal basis,
+> Choose any inner product $(\ ,\ )$ on $W$. By Propositions [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]] and [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]], the averaged form $\langle\ ,\ \rangle$ (Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-4|§63.4]]) is an inner product preserved by $G$. Choose a basis $w_1, \ldots, w_n$ of $W$ orthonormal for $\langle\ ,\ \rangle$ (it exists by Gram–Schmidt, Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]] read over $\mathbb{R}$), so that every $x \in W$ is $x = \sum_k \langle x, w_k \rangle w_k$. Fix $g \in G$ and let $M$ be the matrix of $\rho(g)$ in this basis: column $j$ holds the coordinates of $gw_j$, so $M_{kj} = \langle gw_j, w_k \rangle$. Then, expanding $gw_i$ and $gw_j$ in the orthonormal basis,
 >
 > $$
 > (M^TM)_{ij} = \sum_k M_{ki} M_{kj} = \sum_k \langle gw_i, w_k \rangle \langle gw_j, w_k \rangle = \langle gw_i, gw_j \rangle = \langle w_i, w_j \rangle = \begin{cases} 1 & i = j, \\ 0 & i \neq j, \end{cases}
@@ -246,7 +248,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 
 ^pf-63-7
 
-*Uses:* [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]], [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]], [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-4|Def. §63.4]]
+*Uses:* [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]], [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]], [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-4|Def. §63.4]], [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]]
 
 > [!example] Example §63.1: $S_3$ in an Orthonormal Basis
 > Return to $S_3$ acting on $\mathbb{R}^3 = U \oplus V$ as in Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-1|§62.1]]: $U = \mathbb{R}(1,1,1)$, and $V = U^\perp$ is the sum-zero plane. $S_3$ preserves the dot product, since it permutes coordinates. The bases of $V$ used so far, $f_1, f_2$ (Example [[§61 Representations and Subrepresentations#^ex-61-3|§61.3]]) and $v_1, v_2$ (Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-1|§62.1]]), are not orthonormal, and neither is the orthogonal basis $(1,-1,0), (1,1,-2)$. Normalizing the last one gives an orthonormal basis of $V$, less convenient for hand computation:

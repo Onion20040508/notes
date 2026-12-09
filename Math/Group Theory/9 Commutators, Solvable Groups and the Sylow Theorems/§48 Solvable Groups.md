@@ -22,11 +22,15 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Normal in the Next Term Only
 > Each $G_{j-1}$ is required to be normal in $G_j$, not in $G$. For example, in the chain for $S_4$ [[§48 Solvable Groups#^prop-48-2|below]], $K$ is normal in $A_4$ (and happens to be normal in $S_4$ as well), but in general the terms of such a chain need not be normal in $G$. Normality is not transitive: $A \trianglelefteq B \trianglelefteq C$ does not imply $A \trianglelefteq C$ (Example [[§39 Sources of Normal Subgroups#^ex-39-4|§39.4]], PS 6.1).
+>
+> *Source: WS 9; board 10/9; PS 6.1*
 
 ^rem-48-1
 
 > [!theorem] Proposition §48.1: Abelian Groups Are Solvable
 > Every abelian group $G$ is [[§48 Solvable Groups#^def-48-1|solvable]], via the chain $\{e\} \trianglelefteq G$.
+>
+> *Source: not from class; attribution uncertain*
 
 ^prop-48-1
 
@@ -55,11 +59,11 @@ tags: [group-theory, math493]
 >
 > *$S_3$.* $A_3$ is normal in $S_3$ (index $2$, [[§39 Sources of Normal Subgroups#^prop-39-1|Proposition §39.1]]), and $A_3/\{e\} \cong A_3 \cong \mathbb{Z}/3\mathbb{Z}$ and $S_3/A_3 \cong \{\pm 1\}$ are abelian (the sign, [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|Theorem §21.3]], and the First Isomorphism Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]).
 >
-> *$S_4$.* $K \trianglelefteq A_4$ and $A_4/K \cong \mathbb{Z}/3\mathbb{Z}$ (The Pair-Partition Homomorphism, [[§43 Simple Groups#^prop-43-10|Proposition §43.10]]); $A_4 \trianglelefteq S_4$ (index $2$) with $S_4/A_4 \cong \{\pm 1\}$; and $K/\{e\} \cong K$ is abelian, having order $4$ (Groups of Order $4$ Are Abelian, [[§34 Conjugation as an Action and the Class Equation#^prop-34-6|Proposition §34.6]]). All three quotients are abelian.
+> *$S_4$.* $K \trianglelefteq A_4$ and $A_4/K \cong \mathbb{Z}/3\mathbb{Z}$ (The Pair-Partition Homomorphism, [[§41 The First and Second Isomorphism Theorems#^prop-41-3|Proposition §41.3]]); $A_4 \trianglelefteq S_4$ (index $2$) with $S_4/A_4 \cong \{\pm 1\}$; and $K/\{e\} \cong K$ is abelian, having order $4$ (Groups of Order $4$ Are Abelian, [[§34 Conjugation as an Action and the Class Equation#^prop-34-6|Proposition §34.6]]). All three quotients are abelian.
 
 ^pf-48-2
 
-*Uses:* [[§48 Solvable Groups#^def-48-1|Def. §48.1]], [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|Def. §21.3]], [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]], [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§43 Simple Groups#^prop-43-10|§43.10]], [[§34 Conjugation as an Action and the Class Equation#^prop-34-6|§34.6]], [[§1 The Definition of a Group#^def-1-2|Def. §1.2]]
+*Uses:* [[§48 Solvable Groups#^def-48-1|Def. §48.1]], [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|Def. §21.3]], [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]], [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]], [[§34 Conjugation as an Action and the Class Equation#^prop-34-6|§34.6]], [[§1 The Definition of a Group#^def-1-2|Def. §1.2]]
 
 > [!proof]+ Second proof (direct check of the chain for $S_4$)
 > *(Not from lecture; from the student's worksheet solutions.)* The chain for $S_3$ is checked as in the first proof. For $S_4$, with $K = \{e,\ (1\,2)(3\,4),\ (1\,3)(2\,4),\ (1\,4)(2\,3)\}$ ([[§39 Sources of Normal Subgroups#^def-39-1|Definition §39.1]]):
@@ -93,11 +97,11 @@ tags: [group-theory, math493]
 >
 > *Normality.* Let $g \in S \cap G_{j-1}$ and $h \in S \cap G_j$. Then $hgh^{-1} \in G_{j-1}$, since $h \in G_j$, $g \in G_{j-1}$ and $G_{j-1} \trianglelefteq G_j$; and $hgh^{-1} \in S$, since $g, h \in S$. So $hgh^{-1} \in S \cap G_{j-1}$, and $S \cap G_{j-1} \trianglelefteq S \cap G_j$.
 >
-> *Abelian quotients.* The composite $\alpha: S \cap G_j \hookrightarrow G_j \twoheadrightarrow G_j/G_{j-1}$ is a homomorphism with kernel $(S \cap G_j) \cap G_{j-1} = S \cap G_{j-1}$ (Restricting a Homomorphism, [[§41 The First and Second Isomorphism Theorems#^lem-41-4|Lemma §41.4]]). By the First Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-1|Theorem §41.1]]), $(S \cap G_j)/(S \cap G_{j-1}) \cong \operatorname{Im}\alpha$, a subgroup of the abelian group $G_j/G_{j-1}$, hence abelian.
+> *Abelian quotients.* The composite $\alpha: S \cap G_j \hookrightarrow G_j \twoheadrightarrow G_j/G_{j-1}$ is a homomorphism with kernel $(S \cap G_j) \cap G_{j-1} = S \cap G_{j-1}$ (Restricting a Homomorphism, [[§41 The First and Second Isomorphism Theorems#^lem-41-5|Lemma §41.5]]). By the First Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-1|Theorem §41.1]]), $(S \cap G_j)/(S \cap G_{j-1}) \cong \operatorname{Im}\alpha$, a subgroup of the abelian group $G_j/G_{j-1}$, hence abelian.
 >
 > *Second proof of the abelian step (lecture 10/9).* By Abelian Quotients and Commutators ([[§47 Commutators#^prop-47-13|Proposition §47.13]]), it suffices to show that every commutator of $S \cap G_j$ lies in $S \cap G_{j-1}$. Let $g, h \in S \cap G_j$. Then $ghg^{-1}h^{-1} \in G_{j-1}$, because $g, h \in G_j$ and $G_j/G_{j-1}$ is [[§1 The Definition of a Group#^def-1-2|abelian]]; and $ghg^{-1}h^{-1} \in S$, because $g, h \in S$. Hence $ghg^{-1}h^{-1} \in S \cap G_{j-1}$.
 >
-> *Third proof of the abelian step (Second Isomorphism Theorem).* *(Not from lecture; from the student's worksheet solutions.)* Apply the Second Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-5|Theorem §41.5]]) in the group $G_j$, with the subgroup $S \cap G_j$ in the role of $H$ and the normal subgroup $G_{j-1}$ in the role of $N$. Since $(S \cap G_j) \cap G_{j-1} = S \cap G_{j-1}$,
+> *Third proof of the abelian step (Second Isomorphism Theorem).* *(Not from lecture; from the student's worksheet solutions.)* Apply the Second Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-6|Theorem §41.6]]) in the group $G_j$, with the subgroup $S \cap G_j$ in the role of $H$ and the normal subgroup $G_{j-1}$ in the role of $N$. Since $(S \cap G_j) \cap G_{j-1} = S \cap G_{j-1}$,
 >
 > $$ (S \cap G_j)/(S \cap G_{j-1}) = (S \cap G_j)\big/\big((S \cap G_j) \cap G_{j-1}\big) \cong (S \cap G_j)G_{j-1}/G_{j-1} \;\leq\; G_j/G_{j-1}, $$
 >
@@ -105,7 +109,7 @@ tags: [group-theory, math493]
 
 ^pf-48-3
 
-*Uses:* [[§48 Solvable Groups#^def-48-1|Def. §48.1]], [[§4 Subgroups#^prop-4-3|§4.3]], [[§38 Normal Subgroups#^def-38-1|Def. §38.1]], [[§40 Quotient Groups#^prop-40-2|§40.2]], [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§15 Homomorphisms#^prop-15-2|§15.2]], [[§1 The Definition of a Group#^def-1-2|Def. §1.2]], [[§47 Commutators#^prop-47-13|§47.13]], [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]]
+*Uses:* [[§48 Solvable Groups#^def-48-1|Def. §48.1]], [[§4 Subgroups#^prop-4-3|§4.3]], [[§38 Normal Subgroups#^def-38-1|Def. §38.1]], [[§40 Quotient Groups#^prop-40-2|§40.2]], [[§41 The First and Second Isomorphism Theorems#^lem-41-5|§41.5]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§15 Homomorphisms#^prop-15-2|§15.2]], [[§1 The Definition of a Group#^def-1-2|Def. §1.2]], [[§47 Commutators#^prop-47-13|§47.13]], [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]]
 
 > [!theorem] Proposition §48.4: Quotients of Solvable Groups Are Solvable
 > If $G$ is [[§48 Solvable Groups#^def-48-1|solvable]] and $\pi: G \to Q$ is a surjective [[§15 Homomorphisms#^def-15-1|homomorphism]] (for instance, the [[§40 Quotient Groups#^prop-40-2|projection]] onto a [[§40 Quotient Groups#^def-40-1|quotient group]] $G/N$), then $Q$ is solvable. For a chain $\{e\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = G$ as in [[§48 Solvable Groups#^def-48-1|the definition]], the natural candidate chain is
@@ -156,13 +160,13 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* Both maps are induced by the obvious homomorphisms out of $S \cap G_j$ and $G_j$.
 >
-> **(1)** This is the map induced by $\alpha: S \cap G_j \to G_j/G_{j-1}$, $x \mapsto xG_{j-1}$, whose kernel is $S \cap G_{j-1}$ (proof of Subgroups of Solvable Groups Are Solvable, [[§48 Solvable Groups#^prop-48-3|Proposition §48.3]]). By the First Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-1|Theorem §41.1]]) it is a well-defined isomorphism onto $\operatorname{Im}\alpha$, hence injective into $G_j/G_{j-1}$.
+> **(1)** This is the map induced by $\alpha: S \cap G_j \to G_j/G_{j-1}$, $x \mapsto xG_{j-1}$, whose kernel is $S \cap G_{j-1}$ (proof of Subgroups of Solvable Groups Are Solvable, Proposition [[§48 Solvable Groups#^prop-48-3|§48.3]]). By the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]) it is a well-defined isomorphism onto $\operatorname{Im}\alpha$, hence injective into $G_j/G_{j-1}$.
 >
-> **(2)** Let $\varphi: G_j \to \pi(G_j)/\pi(G_{j-1})$, $\varphi(x) = \pi(x)\pi(G_{j-1})$, the restriction of $\pi$ to $G_j$ followed by the projection; it is a surjective homomorphism, and $G_{j-1} \subseteq \operatorname{Ker}\varphi$ because $\pi(G_{j-1})$ is the identity of the target. *Well defined on cosets:* if $xG_{j-1} = yG_{j-1}$, then $y = xn$ with $n \in G_{j-1}$, so $\varphi(y) = \varphi(x)\varphi(n) = \varphi(x)$. The induced map is a homomorphism because $\varphi$ is, and surjective because $\varphi$ is.
+> **(2)** The target is a group, since $\pi(G_{j-1}) \trianglelefteq \pi(G_j)$ (the normality step in the proof of Quotients of Solvable Groups Are Solvable, Proposition [[§48 Solvable Groups#^prop-48-4|§48.4]]). Let $\varphi: G_j \to \pi(G_j)/\pi(G_{j-1})$, $\varphi(x) = \pi(x)\pi(G_{j-1})$, the restriction of $\pi$ to $G_j$ followed by the projection; it is a surjective homomorphism, and $G_{j-1} \subseteq \operatorname{Ker}\varphi$ because $\pi(G_{j-1})$ is the identity of the target. *Well defined on cosets:* if $xG_{j-1} = yG_{j-1}$, then $y = xn$ with $n \in G_{j-1}$, so $\varphi(y) = \varphi(x)\varphi(n) = \varphi(x)$. The induced map is a homomorphism because $\varphi$ is, and surjective because $\varphi$ is.
 
 ^pf-48-5
 
-*Uses:* [[§48 Solvable Groups#^prop-48-3|§48.3]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§40 Quotient Groups#^def-40-1|Def. §40.1]]
+*Uses:* [[§48 Solvable Groups#^prop-48-3|§48.3]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§40 Quotient Groups#^def-40-1|Def. §40.1]], [[§48 Solvable Groups#^prop-48-4|§48.4]]
 
 > [!theorem] Proposition §48.6: The Quotients of the Image Chain in $G/N$
 > Let $\{e\} = G_0 \trianglelefteq \cdots \trianglelefteq G_m = G$ be a chain, $N \trianglelefteq G$, $Q = G/N$, and $\pi: G \to Q$ the projection. Then for $1 \leq j \leq m$
@@ -177,7 +181,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* First, then Second, then Third Isomorphism Theorem.
 >
-> *First formula.* The restriction of $\pi$ to $G_j$ is a homomorphism with image $\pi(G_j)$ and kernel $G_j \cap N$, so $\pi(G_j) \cong G_j/(G_j \cap N)$ by the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]); and $G_j/(G_j \cap N) \cong G_jN/N$ by the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]]). In fact $\pi(G_j) = \{gN : g \in G_j\}$ equals $G_jN/N = \{xN : x \in G_jN\}$ as a set of cosets, since $(gn)N = gN$ for $n \in N$.
+> *First formula.* The restriction of $\pi$ to $G_j$ is a homomorphism with image $\pi(G_j)$ and kernel $G_j \cap N$, so $\pi(G_j) \cong G_j/(G_j \cap N)$ by the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]); and $G_j/(G_j \cap N) \cong G_jN/N$ by the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]]). In fact $\pi(G_j) = \{gN : g \in G_j\}$ equals $G_jN/N = \{xN : x \in G_jN\}$ as a set of cosets, since $(gn)N = gN$ for $n \in N$.
 >
 > *Second formula.* By the normality step in the proof of Quotients of Solvable Groups Are Solvable (Proposition [[§48 Solvable Groups#^prop-48-4|§48.4]]), which uses only $G_{j-1} \trianglelefteq G_j$, $\pi(G_{j-1})$ is [[§38 Normal Subgroups#^def-38-1|normal]] in $\pi(G_j)$. Its preimage under the surjection $G_jN \to \pi(G_j)$, $x \mapsto xN$, is $\{x \in G_jN : xN \in \pi(G_{j-1})\} = G_{j-1}N$, so $G_{j-1}N \trianglelefteq G_jN$ (Preimages and Images of Normal Subgroups, Proposition [[§39 Sources of Normal Subgroups#^prop-39-4|§39.4]](1)). Now $N \subseteq G_{j-1}N$ are normal subgroups of $G_jN$, and the Third Isomorphism Theorem (Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|§42.6]]) in the group $G_jN$ gives
 >
@@ -187,7 +191,7 @@ tags: [group-theory, math493]
 
 ^pf-48-6
 
-*Uses:* [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]], [[§48 Solvable Groups#^prop-48-4|§48.4]], [[§39 Sources of Normal Subgroups#^prop-39-4|§39.4]], [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|§42.6]], [[§38 Normal Subgroups#^def-38-1|Def. §38.1]]
+*Uses:* [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]], [[§48 Solvable Groups#^prop-48-4|§48.4]], [[§39 Sources of Normal Subgroups#^prop-39-4|§39.4]], [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|§42.6]], [[§38 Normal Subgroups#^def-38-1|Def. §38.1]]
 
 > [!remark] Remark: The Trap: Do Not Cancel $N$
 > For $Q = G/N$, Proposition [[§48 Solvable Groups#^prop-48-6|§48.6]] describes the pieces of the chain for $Q$: $\pi(G_j)/\pi(G_{j-1}) \cong G_jN/G_{j-1}N$. It is tempting to “cancel $N$” and conclude $\pi(G_j)/\pi(G_{j-1}) \cong G_j/G_{j-1}$. This is false in general (Example [[§48 Solvable Groups#^ex-48-1|§48.1]]). The correct relation is the surjection of part (2) of Subquotients: An Injection and a Surjection (Proposition [[§48 Solvable Groups#^prop-48-5|§48.5]]): $G_j/G_{j-1}$ maps *onto* $\pi(G_j)/\pi(G_{j-1})$, with a kernel that can be nontrivial. The lecture's advice: rather than chase isomorphism-theorem formulas, write down the obviously well-defined injection or surjection.
@@ -279,7 +283,7 @@ tags: [group-theory, math493]
 *Uses:* [[§48 Solvable Groups#^prop-48-3|§48.3]], [[§48 Solvable Groups#^prop-48-4|§48.4]], [[§48 Solvable Groups#^thm-48-7|§48.7]]
 
 > [!example] Example §48.2: $S_4$ from $K$ and $S_3$
-> Theorem [[§48 Solvable Groups#^thm-48-7|§48.7]] rebuilds the chain of $S_4$ from two smaller pieces. The Pair-Partition Homomorphism $\alpha: S_4 \to S_3$ (Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]) is surjective with kernel $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$, so $S_4/K \cong S_3$ by the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]). $K$ is abelian, hence solvable via $\{e\} \trianglelefteq K$ (Proposition [[§48 Solvable Groups#^prop-48-1|§48.1]]), and $S_3$ is solvable via $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$ (Proposition [[§48 Solvable Groups#^prop-48-2|§48.2]]). So $S_4$ is solvable. The chain the theorem produces consists of $\{e\} \trianglelefteq K$ followed by the preimages of $\{e\}$, $A_3$ and $S_3$ under $\alpha$. These are $K$, a subgroup $\alpha^{-1}(A_3)$ of index $[S_3 : A_3] = 2$ in $S_4$ (Indices Along the Correspondence, Corollary [[§42 The Correspondence and Third Isomorphism Theorems#^cor-42-5|§42.5]]), and $S_4$. A subgroup of index $2$ in $S_4$ is $A_4$ (The Subgroup of Index $2$ in $S_m$, Lemma [[§56 Simple Groups of Small Order#^lem-56-18|§56.18]]), so the chain is
+> Theorem [[§48 Solvable Groups#^thm-48-7|§48.7]] rebuilds the chain of $S_4$ from two smaller pieces. The Pair-Partition Homomorphism $\alpha: S_4 \to S_3$ (Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]) is surjective with kernel $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$, so $S_4/K \cong S_3$ by the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]). $K$ is abelian, hence solvable via $\{e\} \trianglelefteq K$ (Proposition [[§48 Solvable Groups#^prop-48-1|§48.1]]), and $S_3$ is solvable via $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$ (Proposition [[§48 Solvable Groups#^prop-48-2|§48.2]]). So $S_4$ is solvable. The chain the theorem produces consists of $\{e\} \trianglelefteq K$ followed by the preimages of $\{e\}$, $A_3$ and $S_3$ under $\alpha$. These are $K$, a subgroup $\alpha^{-1}(A_3)$ of index $[S_3 : A_3] = 2$ in $S_4$ (Indices Along the Correspondence, Corollary [[§42 The Correspondence and Third Isomorphism Theorems#^cor-42-5|§42.5]]), and $S_4$. The preimage $\alpha^{-1}(A_3)$ is $A_4$: $\alpha(A_4) = A_3$ (Example [[§47 Commutators#^ex-47-4|§47.4]]), so $A_4 \subseteq \alpha^{-1}(A_3)$, and both have $12$ elements. So the chain is
 >
 > $$
 > \{e\} \trianglelefteq K \trianglelefteq A_4 \trianglelefteq S_4,
@@ -301,9 +305,10 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* The center is a nontrivial abelian normal subgroup, and $G/Z(G)$ is a smaller $p$-group.
 >
-> Induction on $k$. If $k = 0$, then $G = \{e\}$ is abelian, hence solvable (Proposition [[§48 Solvable Groups#^prop-48-1|§48.1]]). Let $k \geq 1$, and assume that every group of order $p^j$ with $j < k$ is solvable. The center $Z(G)$ (Definition [[§35 The Center#^def-35-2|§35.2]]) is a subgroup (Proposition [[§35 The Center#^prop-35-2|§35.2]]). It is normal, since $gzg^{-1} = zgg^{-1} = z$ for $z \in Z(G)$ and $g \in G$, and it is abelian, since its elements commute with every element of $G$. By Groups of Prime-Power Order Have Nontrivial Center (Theorem [[§35 The Center#^thm-35-3|§35.3]]), $Z(G) \neq \{e\}$. By Lagrange's theorem (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]), $|Z(G)|$ divides $p^k$, so $|Z(G)| = p^i$ with $1 \leq i \leq k$, and
+> Induction on $k$. If $k = 0$, then $G = \{e\}$ is abelian, hence solvable (Proposition [[§48 Solvable Groups#^prop-48-1|§48.1]]). Let $k \geq 1$, and assume that every group of order $p^j$ with $j < k$ is solvable. The center $Z(G)$ (Definition [[§33 Conjugacy Classes#^def-33-5|§33.5]]) is a subgroup (Proposition [[§35 The Center#^prop-35-1|§35.1]]). It is normal, since $gzg^{-1} = zgg^{-1} = z$ for $z \in Z(G)$ and $g \in G$, and it is abelian, since its elements commute with every element of $G$. By Groups of Prime-Power Order Have Nontrivial Center (Theorem [[§35 The Center#^thm-35-2|§35.2]]), $Z(G) \neq \{e\}$. By Lagrange's theorem (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]), $|Z(G)|$ divides $p^k$, so $|Z(G)| = p^i$ with $1 \leq i \leq k$, and
 >
 > $$
+>
 > |G/Z(G)| = \frac{|G|}{|Z(G)|} = p^{k-i}, \qquad k - i < k.
 > $$
 >
@@ -311,4 +316,4 @@ tags: [group-theory, math493]
 
 ^pf-48-9
 
-*Uses:* [[§48 Solvable Groups#^prop-48-1|§48.1]], [[§35 The Center#^def-35-2|Def. §35.2]], [[§35 The Center#^prop-35-2|§35.2]], [[§35 The Center#^thm-35-3|§35.3]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]], [[§48 Solvable Groups#^thm-48-7|§48.7]]
+*Uses:* [[§48 Solvable Groups#^prop-48-1|§48.1]], [[§33 Conjugacy Classes#^def-33-5|Def. §33.5]], [[§35 The Center#^prop-35-1|§35.1]], [[§35 The Center#^thm-35-2|§35.2]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]], [[§48 Solvable Groups#^thm-48-7|§48.7]]

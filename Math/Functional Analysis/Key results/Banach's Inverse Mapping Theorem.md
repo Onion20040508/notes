@@ -20,7 +20,8 @@ tags: [functional-analysis, hub]
 - [[§42 Uniform Boundedness and Approximation#^thm-42-9|Theorem §42.9: Lax Equivalence Theorem]]
 - [[§48 The Resolvent and the Spectrum#^prop-48-2|Proposition §48.2: The Inverse of lambda I − M is Bounded]]
 - [[§50 The Spectral Radius#^ex-50-2|Example §50.2: The Spectrum of the Left Shift on ell²]]
-- [[§54 The Spectrum of the Transpose#^lem-54-1|Lemma §54.1: If M is Invertible, so is M']]
+- [[§51 Compact Operators#^cor-51-8|Corollary §51.8: A Compact Operator on an Infinite-Dimensional Space Has No Bounded Inverse]]
+- [[§54 The Spectrum of the Transpose#^ex-54-2|Example §54.2: The Spectrum of the Bilateral Shift]]
 - [[§54 The Spectrum of the Transpose#^prop-54-2|Proposition §54.2: M is Invertible if and only if M' is]]
 
 ## Connections

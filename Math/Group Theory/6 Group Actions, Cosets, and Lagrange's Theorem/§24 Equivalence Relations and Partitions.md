@@ -18,6 +18,8 @@ The goal is to decompose a group $G$ into disjoint subsets, given a subgroup $H$
 > 3. **transitive:** $x \sim y$ and $y \sim z$ $\implies$ $x \sim z$.
 >
 > The basic example is equality. Order relations ($\leq$ on $\mathbb{Z}$, or divisibility) are typically *not* equivalence relations, failing symmetry.
+>
+> *Source: lecture 9/11*
 
 ^def-24-1
 
@@ -32,6 +34,8 @@ The goal is to decompose a group $G$ into disjoint subsets, given a subgroup $H$
 > $$
 > R_x := \{ y \in X : x \sim y \} \ni x.
 > $$
+>
+> *Source: lecture 9/11*
 
 ^def-24-2
 
@@ -40,6 +44,8 @@ The goal is to decompose a group $G$ into disjoint subsets, given a subgroup $H$
 
 > [!definition] Definition §24.3: Partition
 > A **partition** of a set $X$ is a collection of nonempty subsets of $X$, the **parts**, such that every element of $X$ lies in exactly one part; equivalently, $X$ is the disjoint union of the parts, written $X = \bigsqcup_{i \in I} X_i$.
+>
+> *Source: lecture 9/11*
 
 ^def-24-3
 
@@ -52,6 +58,8 @@ The goal is to decompose a group $G$ into disjoint subsets, given a subgroup $H$
 > 2. $\bigcup_{x \in X} R_x = X$.
 >
 > Hence the distinct equivalence classes form a partition of $X$.
+>
+> *Source: lecture 9/11*
 
 ^prop-24-1
 
@@ -72,6 +80,8 @@ The goal is to decompose a group $G$ into disjoint subsets, given a subgroup $H$
 
 > [!theorem] Proposition §24.2: Partitions Come from Equivalence Relations
 > Every partition $X = \bigsqcup_{i \in I} X_i$ arises from a unique equivalence relation, namely “$x \sim y$ iff $x$ and $y$ lie in the same part.” So specifying an equivalence relation on $X$ and specifying a partition of $X$ are the same thing.
+>
+> *Source: lecture 9/11 (stated); proof not from class*
 
 ^prop-24-2
 

@@ -72,7 +72,7 @@ Primes are the multiplicative building blocks of the positive integers. This sec
 *Uses:* [[§23 The Sequence of Prime Numbers#^def-23-1|Def. §23.1]], [[§17 Consequences of the Euclidean Algorithm#^thm-17-4|§17.4]], [[§11 Properties of Finite Sets#^def-11-2|Def. §11.2]], [[§11 Properties of Finite Sets#^def-11-3|Def. §11.3]]
 
 > [!remark]- Connections
-> - Same result in group theory, proved there via Bézout: [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^lem-9-1|493 Lemma §9.1]] (Euclid's lemma, together with the general form $\gcd(c, a) = 1,\ c \mid ab \Rightarrow c \mid b$).
+> - Same result in group theory, proved there via Bézout: [[§8 Invertibility and Unit Groups#^lem-8-3|493 Lemma §8.3]] (Euclid's lemma, together with the general form $\gcd(c, a) = 1,\ c \mid ab \Rightarrow c \mid b$).
 
 > [!remark] Remark: Constructing the Proof
 > The conclusion is an "or" statement, so we prove it by assuming that the first alternative fails and deducing the second (as in [[§4 Proof by Contradiction#^ex-4-3|Example §4.3]]):
@@ -183,7 +183,7 @@ Factorization into primes is not unique as written, since the factors can be reo
 *Uses:* [[§23 The Sequence of Prime Numbers#^prop-23-1|§23.1]], [[§23 The Sequence of Prime Numbers#^prop-23-4|§23.4]], [[§23 The Sequence of Prime Numbers#^def-23-1|Def. §23.1]], [[§4 Proof by Contradiction#^thm-4-2|§4.2]]
 
 > [!remark]- Connections
-> - Same theorem in group theory: [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-2|493 Thm. §9.2]] (uniqueness there by induction on $n$ rather than by contradiction).
+> - Same theorem in group theory: [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|493 Thm. §9.1]] (uniqueness there by induction on $n$ rather than by contradiction).
 
 > [!definition] Definition §23.3: Standard Prime Factorization
 > The unique expression $n = p_1^{k_1} \cdots p_r^{k_r}$ of [[§23 The Sequence of Prime Numbers#^thm-23-5|Theorem §23.5]] (primes $p_1 < \cdots < p_r$, exponents $k_i \ge 1$) is the **standard prime factorization** of $n$; for $n = 1$ take $r = 0$ (the empty product). When comparing two numbers it is convenient to list all primes occurring in either and allow exponents $0$: by uniqueness, $p_1^{k_1} \cdots p_r^{k_r} = p_1^{l_1} \cdots p_r^{l_r}$ (distinct primes, exponents $\ge 0$) implies $k_i = l_i$ for every $i$.

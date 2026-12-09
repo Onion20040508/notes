@@ -19,6 +19,8 @@ tags: [group-theory, math493]
 > $$
 >
 > Equivalently, $\operatorname{inv}(\sigma)$ counts the pairs of entries in the sequence $(\sigma(1), \ldots, \sigma(n))$ that appear in decreasing order. An **adjacent inversion** is an index $k$ with $\sigma(k) > \sigma(k+1)$.
+>
+> *Source: PS 1.5(1)*
 
 ^def-21-1
 
@@ -28,6 +30,8 @@ tags: [group-theory, math493]
 > 2. The sequence has no adjacent inversion if and only if $\operatorname{inv} = 0$, i.e. it is sorted increasingly.
 > 3. Consequently, repeatedly swapping at any adjacent inversion (*bubble sort*) terminates in the sorted sequence after exactly $\operatorname{inv}$ swaps.
 > 4. If the sequence is $(\rho(1), \ldots, \rho(n))$ for $\rho \in S_n$, then swapping the entries at positions $k, k+1$ produces the sequence of $\rho \circ (k\ \ k{+}1)$.
+>
+> *Source: PS 1.5(1)*
 
 ^lem-21-1
 
@@ -80,7 +84,7 @@ tags: [group-theory, math493]
 
 ^pf-21-2
 
-*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-3|Def. §20.3]], [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-1|§20.1]], [[§21 The Sign Homomorphism and the Alternating Group#^def-21-1|Def. §21.1]], [[§21 The Sign Homomorphism and the Alternating Group#^lem-21-1|§21.1]], [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-6|Def. §20.6]], [[§37 Determinants#^ladr-9-57|LADR 9.57]], [[§37 Determinants#^ladr-9-44|LADR 9.44]]
+*Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-3|Def. §20.3]], and Representations#^prop-20-1|§20.1]], [[§21 The Sign Homomorphism and the Alternating Group#^def-21-1|Def. §21.1]], [[§21 The Sign Homomorphism and the Alternating Group#^lem-21-1|§21.1]], and Representations#^def-20-6|Def. §20.6]], [[§37 Determinants#^ladr-9-57|LADR 9.57]], [[§37 Determinants#^ladr-9-44|LADR 9.44]]
 
 > [!remark]- Connections
 > - Linear-algebra home of the determinant facts: column swaps change the sign, [[§37 Determinants#^ladr-9-57|LADR 9.57]] (b); $\det I = 1$, [[§37 Determinants#^ladr-9-44|LADR 9.44]].
@@ -89,6 +93,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §21.2: The Sign; Even and Odd Permutations
 > The **sign** of $\sigma \in S_n$ is $\operatorname{sgn}(\sigma) := \det M(\sigma) = (-1)^{\operatorname{inv}(\sigma)} = \sigma\cdot\Delta/\Delta \in \{\pm 1\}$. A permutation is **even** if $\operatorname{sgn}(\sigma) = 1$ and **odd** if $\operatorname{sgn}(\sigma) = -1$. (The problem sets write $\varepsilon(\sigma)$; the lectures, and these notes, write $\operatorname{sgn}(\sigma)$.)
+>
+> *Source: PS 1.5(2); lecture 9/9*
 
 ^def-21-2
 
@@ -138,6 +144,8 @@ tags: [group-theory, math493]
 > 1. Every transposition is odd: $\operatorname{sgn}((a\ b)) = -1$.
 > 2. If $\sigma$ is a product of $m$ transpositions, then $\operatorname{sgn}(\sigma) = (-1)^m$. In particular, the parity of the number of transpositions in any factorization of $\sigma$ is the same for all factorizations, and equals the parity of $\operatorname{inv}(\sigma)$.
 > 3. An $r$-cycle has sign $(-1)^{r-1}$; the sign of a product of disjoint cycles is the product of the signs.
+>
+> *Source: PS 1.5(4); attribution uncertain*
 
 ^cor-21-4
 
@@ -149,23 +157,29 @@ tags: [group-theory, math493]
 *Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-6|Def. §20.6]], [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|Def. §21.2]], [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]], [[§12 Multiplying and Conjugating Cycles#^prop-12-2|§12.2]], [[§37 Determinants#^ladr-9-57|LADR 9.57]], [[§37 Determinants#^ladr-9-44|LADR 9.44]]
 
 > [!remark] Remark: Parity, Settled
-> [[§12 Multiplying and Conjugating Cycles#^rem-12-1|§12]] noted that factorizations into transpositions are far from unique and that “only the parity is an invariant” — deferred to this problem. [[§21 The Sign Homomorphism and the Alternating Group#^cor-21-4|Corollary (2)]] is that statement, and the reason it holds is that parity is computed by a function $\operatorname{sgn}$ defined without reference to factorizations (via $\Delta$, inversions, or determinants) which happens to take the value $-1$ on every transposition.
+> [[§12 Multiplying and Conjugating Cycles#^rem-12-1|§12]] noted that factorizations into transpositions are far from unique and that “only the parity is an invariant” — deferred to this section. [[§21 The Sign Homomorphism and the Alternating Group#^cor-21-4|Corollary (2)]] is that statement, and the reason it holds is that parity is computed by a function $\operatorname{sgn}$ defined without reference to factorizations (via $\Delta$, inversions, or determinants) which happens to take the value $-1$ on every transposition.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^rem-21-1
 
 > [!remark] Remark: The Sign as $\det \circ M$
-> In class the sign is written $\operatorname{sgn}$ and introduced as the composite
+> In class the sign is introduced as the composite
 >
 > $$
-> S_n \xrightarrow{\ \sigma \mapsto M(\sigma)\ } GL_n(\mathbb{R}) \xrightarrow{\ \det\ } \mathbb{R}^\times,
+> S_n \xrightarrow{\ \sigma \mapsto M(\sigma)\ } GL_n(\mathbb{R}) \xrightarrow{\ \det\ } \mathbb{R}^\times
 > $$
 >
-> a composition of two homomorphisms ([[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-5|§20.5]] for the first, [[§37 Determinants#^ladr-9-49|multiplicativity]] of $\det$ for the second), hence a homomorphism; the only step that needs proof is $M(\sigma\tau) = M(\sigma)M(\tau)$. Its image is $\{\pm 1\} \cong \mathbb{Z}/2\mathbb{Z}$ (it takes both values, e.g. on $e$ and $(1\,2)$), and its kernel is the [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|alternating group]] $A_n$. The problem sets write $\varepsilon$ for this map; these notes follow the lecture and write $\operatorname{sgn}$ throughout.
+> (the first proof of Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]]). For $n \geq 2$ its image is $\{\pm 1\} \cong \mathbb{Z}/2\mathbb{Z}$ (it takes both values, e.g. on $e$ and $(1\,2)$), and its kernel is the [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|alternating group]] $A_n$.
+>
+> *Source: lecture 9/9*
 
 ^rem-21-2
 
 > [!definition] Definition §21.3: The Alternating Group $A_n$
 > The **alternating group** $A_n$ is the [[§15 Homomorphisms#^def-15-3|kernel]] of the sign homomorphism, $A_n := \operatorname{Ker}(\operatorname{sgn}) = \{\sigma \in S_n : \operatorname{sgn}(\sigma) = 1\}$, the subgroup of even permutations.
+>
+> *Source: PS 1.5*
 
 ^def-21-3
 
@@ -174,6 +188,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Proposition §21.5: Size of $A_n$
 > For $n \geq 2$, $\operatorname{sgn}$ is surjective and $|A_n| = n!/2$: exactly half the permutations are even.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^prop-21-5
 
@@ -192,11 +208,13 @@ tags: [group-theory, math493]
 
 > [!theorem] Lemma §21.6: Adjacent Transpositions from $(1\,j)$'s
 > For $k \geq 2$, $\ (k\ \ k{+}1) = (1\,k)\,(1\ k{+}1)\,(1\,k)$; and $(1\,2)$ is itself of the form $(1\,j)$.
+>
+> *Source: PS 1.5(3)*
 
 ^lem-21-6
 
 > [!proof]+ Proof
-> Track elements through the three factors (right first): $1 \mapsto k \mapsto k \mapsto 1$; $k \mapsto 1 \mapsto k{+}1 \mapsto k{+}1$; $k{+}1 \mapsto k{+}1 \mapsto 1 \mapsto k$; all other elements are fixed by every factor. The product exchanges $k \leftrightarrow k{+}1$ and fixes everything else. (The word is a palindrome, so the result is the same under either composition convention; it is also the conjugation relabeling $(1\,k)(1\ k{+}1)(1\,k)^{-1} = ((1\,k)(1)\ \ (1\,k)(k{+}1)) = (k\ \ k{+}1)$ of [[§12 Multiplying and Conjugating Cycles#^prop-12-1|§12.1]].)
+> Track elements through the three factors (right first): $1 \mapsto k \mapsto k \mapsto 1$; $k \mapsto 1 \mapsto k{+}1 \mapsto k{+}1$; $k{+}1 \mapsto k{+}1 \mapsto 1 \mapsto k$; all other elements are fixed by every factor. The product exchanges $k \leftrightarrow k{+}1$ and fixes everything else. (The word is a palindrome, so the result is the same under either composition convention; it is also the conjugation relabeling: with $\tau = (1\,k)$, $\tau(1\ k{+}1)\tau^{-1} = (\tau(1)\ \ \tau(k{+}1)) = (k\ \ k{+}1)$ of [[§12 Multiplying and Conjugating Cycles#^prop-12-1|§12.1]].)
 
 ^pf-21-6
 
@@ -223,6 +241,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Lemma §21.8: Products of Two $(1\,j)$'s
 > For $k \geq 3$: $\ (1\,k)(1\,2) = (1\,2\,k)$ and $(1\,2)(1\,k) = (1\,k\,2) = (1\,2\,k)^{-1}$. For distinct $j, k \geq 3$: $\ (1\,j)(1\,k) = (1\,2\,j)(1\,2\,k)^{-1}$.
+>
+> *Source: PS 1.5(4)*
 
 ^lem-21-8
 
@@ -258,6 +278,8 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §21.4: Alternating Polynomial
 > A polynomial $f \in \mathbb{Q}[x_1, \ldots, x_n]$ is **alternating** if $\sigma \cdot f = \operatorname{sgn}(\sigma) f$ for every $\sigma \in S_n$: fixed by even permutations and negated by odd ones. (Compare *symmetric*, $\sigma \cdot f = f$ for all $\sigma$; [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-4|Def. §20.4]].) By the [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-2|Three Formulas for the Sign]], $\Delta$ is alternating.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^def-21-4
 
@@ -265,6 +287,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Corollary §21.10: $A_n$ Is the Stabilizer of $\Delta$
 > For $\sigma \in S_n$: $\ \sigma \cdot \Delta = \Delta$ if and only if $\sigma \in A_n$.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^cor-21-10
 
@@ -280,5 +304,7 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: The Origin of the Names
 > This is the historical origin of the names: the symmetric group is attached to the [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-4|symmetric polynomials]], and the alternating group is the stabilizer of the alternating polynomial $\Delta$ (whose square, the discriminant, is symmetric). The homomorphism $\operatorname{sgn}$ is also the first nontrivial [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-7|representation]] of $S_n$ into $GL_1 = \mathbb{Q}^\times$, alongside the [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-8|permutation representation]] $\sigma \mapsto M(\sigma)$ into $GL_n$.
+>
+> *Source: PS 1.5; attribution uncertain*
 
 ^rem-21-3

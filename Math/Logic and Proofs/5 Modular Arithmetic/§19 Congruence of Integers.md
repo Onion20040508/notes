@@ -188,7 +188,7 @@ The introduction described congruence as "same remainder on division by $m$". We
 ^rem-19-1
 
 > [!remark]- Connections
-> - $r_m(a)$ is "$a \bmod n$" of [[§6 Divisibility and Congruence#^def-6-2|493 Def. §6.2]]; the general notion: [[§7 The Group ℤ∕nℤ#^def-7-2|493 Def. §7.2]] (well-defined).
+> - $r_m(a)$ is "$a \bmod n$" of [[§6 Divisibility and Congruence#^def-6-2|493 Def. §6.2]]; the general notion: [[§7 The Group ℤ∕nℤ#^def-7-1|493 Def. §7.1]] (well-defined).
 
 > [!theorem] Proposition §19.5: Congruent Means Same Remainder
 > Two integers $a$ and $b$ are congruent modulo $m$ if and only if $r_m(a) = r_m(b)$.
@@ -332,7 +332,7 @@ At the other extreme, division by an integer coprime to the modulus is harmless.
 *Uses:* [[§19 Congruence of Integers#^def-19-1|Def. §19.1]], [[§19 Congruence of Integers#^prop-19-2|§19.2]], [[§17 Consequences of the Euclidean Algorithm#^thm-17-1|§17.1]], [[§17 Consequences of the Euclidean Algorithm#^thm-17-4|§17.4]]
 
 > [!remark]- Connections
-> - The divisibility step is the general form of [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^lem-9-1|493 Lemma §9.1]] (Euclid's lemma); cancellation by $a$ is invertibility of $[a]$, [[§8 Invertibility and Unit Groups#^prop-8-1|493 Prop. §8.1]].
+> - The divisibility step is the general form of [[§8 Invertibility and Unit Groups#^lem-8-3|493 Lemma §8.3]] (Euclid's lemma); cancellation by $a$ is invertibility of $[a]$, [[§8 Invertibility and Unit Groups#^prop-8-1|493 Prop. §8.1]].
 
 Combining the two propositions gives the general cancellation law.
 

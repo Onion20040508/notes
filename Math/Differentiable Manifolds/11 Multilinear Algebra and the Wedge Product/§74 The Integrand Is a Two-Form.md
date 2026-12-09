@@ -79,6 +79,8 @@ $$
 > $$
 > \vec G \cdot (\vec r_s \times \vec r_t) = \omega_{\vec G}(\vec r_s, \vec r_t), \qquad \text{so} \qquad \iint_S \vec G \cdot d\vec S = \iint_D \omega_{\vec G}(\vec r_s, \vec r_t)\, ds\, dt .
 > $$
+>
+> The integral identity assumes, as Definition [[§73 Stokes' Theorem in Calculus III#^def-73-5|§73.5]] does, that $\vec r$ is injective on the interior of $D$.
 
 ^prop-74-2
 

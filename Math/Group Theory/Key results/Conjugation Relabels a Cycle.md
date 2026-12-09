@@ -25,5 +25,5 @@ tags: [group-theory, hub]
 
 ## Connections
 - **Used for.** Both directions of [[Conjugacy Classes of Sₙ Are Cycle Types]], and the class of (1 2) being all transpositions ([[§33 Conjugacy Classes#^prop-33-2|§33.2]]). It also shows ⟨(1 2)⟩ is not normal in S₃ ([[§38 Normal Subgroups#^ex-38-1|Ex. §38.1]]) and gives the conjugation step of [[Aₙ Is Simple for n ≥ 5]] via [[§43 Simple Groups#^lem-43-8|3-Cycles Are Conjugate in Aₙ]].
-- **Reading it.** Conjugating by σ renames each point a as σ(a) and keeps the pattern of arrows. This explains the mixed hypothesis gh₁ = h₂g of WS 1.1 ([[§13 The Symmetric Group S₃#^ex-13-1|Ex. §13.1]], [[Cancellation Laws in Groups]]).
+- **Reading it.** Conjugating by σ renames each point a as σ(a) and keeps the pattern of arrows. This explains the mixed hypothesis gh₁ = h₂g of WS 1.1 ([[§13 Subgroups of S₃#^ex-13-1|Ex. §13.1]], [[Cancellation Laws in Groups]]).
 - **Same idea elsewhere.** Conjugating a matrix is a change of basis: C⁻¹BC is the same operator in other coordinates ([[§10 Invertibility and Isomorphisms#^ladr-3-84|Change-of-basis formula]], LADR 3.84). Relabeling the points of {1, …, n} is the permutation version of relabeling a basis.

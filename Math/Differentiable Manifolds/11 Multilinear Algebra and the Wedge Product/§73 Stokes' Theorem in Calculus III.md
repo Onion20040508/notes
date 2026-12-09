@@ -61,7 +61,7 @@ are two fields of vectors along $S$, tangent to $S$: $\vec r_s$ is the velocity 
 > [!remark]- Connections
 > - Calculus III: [[§135 Oriented Surfaces and Flux#^def-135-1|Calc Def. §135.1]], with an animation of why the Möbius strip has no orientation.
 
-*(Recalled from Calculus III: Stewart, Section 16.7; MATH 452, §32.)* At each point there are two unit normals, $\mathbf{n}(q)$ and $-\mathbf{n}(q)$; the orientation is a continuous choice of one of them. The continuity is part of the definition. If $\mathbf{n}$ is an orientation, so is $-\mathbf{n}$.
+*(Recalled from Calculus III: Stewart, Section 16.7; MATH 452, §32.)* At each point there are two unit normals, $\mathbf{n}(q)$ and $-\mathbf{n}(q)$; the orientation is a continuous choice of one of them. The continuity is part of the definition. If $\mathbf{n}$ is an orientation, so is $-\mathbf{n}$. *(Filled in.)* The surfaces of Stokes' theorem below are surfaces with boundary in the sense of Calculus III, $S = \vec r(D)$ for a regular parametrization $\vec r$ (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-2|§73.2]]) that is injective on the interior of $D$. Such an $S$ contains its boundary curve, so it is not a regular submanifold. For it the definition is read with $T_qS = \operatorname{Span}(\vec r_s, \vec r_t)$ at $q = \vec r(s, t)$, boundary points included, and $\mathbf{n}$ is required to be continuous on all of $S$.
 
 > [!definition] Definition §73.4: Positive Parametrization
 > Let $S$ be oriented by $\mathbf{n}$ (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-3|§73.3]]). A regular parametrization $\vec r : D \to S$ (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-2|§73.2]]) is **positive** if the normal $\vec r_s \times \vec r_t$ points in the direction of $\mathbf{n}$:
@@ -75,7 +75,7 @@ are two fields of vectors along $S$, tangent to $S$: $\vec r_s$ is the velocity 
 > [!remark]- Connections
 > - Calculus III: the orientation a parametrization supplies, [[§135 Oriented Surfaces and Flux#^def-135-2|Calc Def. §135.2]].
 
-*(Lecture 28; Stewart, Section 16.7, calls $\mathbf{n} = \vec r_s \times \vec r_t / |\vec r_s \times \vec r_t|$ the orientation that a parametrization “supplies”.)* Exchanging $s$ and $t$ turns a positive parametrization into a negative one, since $\vec r_t \times \vec r_s = -\vec r_s \times \vec r_t$. The inverse of a positive parametrization is a positively oriented chart, once orientations of manifolds are defined (Definition [[§90 Integration of Forms on Oriented Manifolds#^def-90-4|§90.4]]).
+*(Lecture 28; Stewart, Section 16.7, calls $\mathbf{n} = \vec r_s \times \vec r_t / |\vec r_s \times \vec r_t|$ the orientation that a parametrization “supplies”.)* Exchanging $s$ and $t$ turns a positive parametrization into a negative one, since $\vec r_t \times \vec r_s = -\vec r_s \times \vec r_t$. The inverse of a positive parametrization is a positively oriented chart, once orientations of manifolds are defined (Definition [[§91 Integration of Forms on Oriented Manifolds#^def-91-5|§91.5]]).
 
 ![[m591-73-2.svg]]
 
@@ -97,7 +97,7 @@ are two fields of vectors along $S$, tangent to $S$: $\vec r_s$ is the velocity 
 > [!remark]- Connections
 > - Calculus III: [[§135 Oriented Surfaces and Flux#^def-135-5|Calc Def. §135.5]] and the formula through a parametrization, [[§135 Oriented Surfaces and Flux#^thm-135-1|Calc Thm. §135.1]]; MATH 452: [[§32 Flux Integrals and the Divergence Theorem in ℝ³#^def-32-1|452 Def. §32.1]].
 
-*(Recalled from Calculus III: Stewart, Section 16.7; MATH 452, Definition 32.1.)* The factor $|\vec r_s \times \vec r_t|\, ds\, dt$ is the area of the parallelogram spanned by $\vec r_s\, ds$ and $\vec r_t\, dt$, the image of a small rectangle of $D$ to first order. That the integral does not depend on the positive parametrization is the change of variables formula (MATH 452, §§24 and 32); for integrals of forms it is proved in this course (Theorem [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2|§90.2]], Proposition [[§90 Integration of Forms on Oriented Manifolds#^prop-90-5|§90.5]]).
+*(Recalled from Calculus III: Stewart, Section 16.7; MATH 452, Definition 32.1.)* The factor $|\vec r_s \times \vec r_t|\, ds\, dt$ is the area of the parallelogram spanned by $\vec r_s\, ds$ and $\vec r_t\, dt$, the image of a small rectangle of $D$ to first order. That the integral does not depend on the positive parametrization is the change of variables formula (MATH 452, §§24 and 32); for integrals of forms it is proved in this course (Theorem [[§91 Integration of Forms on Oriented Manifolds#^thm-91-2|§91.2]], Proposition [[§91 Integration of Forms on Oriented Manifolds#^prop-91-5|§91.5]]).
 
 > [!definition] Definition §73.6: Induced Orientation of the Boundary Curve
 > Let $S$ be a compact oriented surface with boundary in $\mathbb{R}^3$, oriented by $\mathbf{n}$, whose boundary $\partial S$ is a piecewise smooth closed curve (or a finite union of such curves). The **induced orientation** of $\partial S$ is the direction of travel along $\partial S$ in which a walker with $\mathbf{n}$ pointing from his feet to his head has the surface on his left. With this orientation, $\partial S$ is **positively oriented**.
@@ -107,7 +107,7 @@ are two fields of vectors along $S$, tangent to $S$: $\vec r_s$ is the velocity 
 > [!remark]- Connections
 > - Calculus III: [[§136 Stokes' Theorem#^def-136-1|Calc Def. §136.1]] (the same walker); MATH 452: [[§34 Stokes' Theorem in ℝ³#^rem-34-1|452 Remark: Orientation Convention]].
 
-*(Lecture 28: the right-hand rule, or “Ampère's little guy”; Stewart, Section 16.8; MATH 452, Theorem 34.1.)* Surfaces with boundary are taken here in the sense of Calculus III; manifolds with boundary are defined in [[§97 Manifolds with Boundary|§97]], for the general Stokes theorem. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
+*(Lecture 28: the right-hand rule, or “Ampère's little guy”; Stewart, Section 16.8; MATH 452, Theorem 34.1.)* Surfaces with boundary are taken here in the sense of Calculus III; manifolds with boundary are defined in [[§99 Manifolds with Boundary|§99]], for the general Stokes theorem. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
 
 > [!theorem] Lemma §73.1: The Induced Orientation Puts the Outward Direction First
 > In the setting of Definition [[§73 Stokes' Theorem in Calculus III#^def-73-6|§73.6]], let $q \in \partial S$ be a point where $\partial S$ is smooth, let $T$ be the unit tangent vector of $\partial S$ at $q$ in the direction of travel, and let $\nu$ be the unit vector tangent to $S$ at $q$, perpendicular to $T$ and pointing out of $S$. Then $\partial S$ is positively oriented at $q$ if and only if
@@ -152,7 +152,7 @@ For a region of the $(x^1, x^2)$-plane oriented by $\mathbf{n} = e_3$, the lemma
 ^pf-73-2
 
 The ingredients, all to be generalized:
-- a *surface with boundary*: manifolds with boundary will be needed ([[§97 Manifolds with Boundary|§97]]);
+- a *surface with boundary*: manifolds with boundary will be needed ([[§99 Manifolds with Boundary|§99]]);
 - an *orientation*: in Calculus III a unit normal field $\mathbf{n}$ (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-3|§73.3]]);
 - the *induced orientation* on $\partial S$, by the right-hand rule (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-6|§73.6]], Lemma [[§73 Stokes' Theorem in Calculus III#^lem-73-1|§73.1]]);
 - the *integrals* on the two sides: a line integral of $\mathbf{X}$ and a surface integral of $\nabla \times \mathbf{X}$ (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-5|§73.5]]);
@@ -177,7 +177,7 @@ All of them have to be understood and generalized to manifolds.
 > \det \begin{pmatrix} g^1 & g^2 & g^3 \\ x^1_s & x^2_s & x^3_s \\ x^1_t & x^2_t & x^3_t \end{pmatrix} = \vec G \cdot (\vec r_s \times \vec r_t) = (\vec G \cdot \mathbf{n})\, |\vec r_s \times \vec r_t| .
 > $$
 >
-> Consequently
+> Consequently, if $\vec r$ is moreover injective on the interior of $D$, as in Definition [[§73 Stokes' Theorem in Calculus III#^def-73-5|§73.5]],
 >
 > $$
 > \iint_S \vec G \cdot d\vec S = \iint_D \det \begin{pmatrix} g^1 & g^2 & g^3 \\ x^1_s & x^2_s & x^3_s \\ x^1_t & x^2_t & x^3_t \end{pmatrix} ds\, dt .

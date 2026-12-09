@@ -24,6 +24,7 @@ tags: [group-theory, hub]
 - [[§76 The Peter–Weyl Theorem#^cor-76-10|Corollary §76.10: The Peter–Weyl Theorem Restricted to G × e]]
 - [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|Proposition §79.3: Invariants of the Diagonal Subgroup]]
 - [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-4|Proposition §79.4: The Peter–Weyl Map on Class Sums]]
+- [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|Proposition §79.5: Column Orthogonality for Non-Conjugate Elements]]
 
 ## Connections
 - TODO

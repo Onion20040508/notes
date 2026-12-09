@@ -75,6 +75,7 @@ tags: [group-theory, math493]
 > Let $G$ act on $X$ and $x \in X$. Then
 >
 > $$
+>
 > |G| = |Gx| \cdot |\operatorname{Stab}(x)|,
 > $$
 >
@@ -98,6 +99,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: The Structural Picture
 > Every action of $G$ on $X$ is now understood in outline: $X$ breaks into orbits, and each orbit $O = Gx$ is in natural bijection with the coset space $G/H$ for the subgroup $H = \operatorname{Stab}(x)$, with $|O| = [G : H]$. [[§31 G Acting on Coset Spaces#^prop-31-1|WS 5.4]] provides the converse: every coset space $G/H$ is itself an orbit of a $G$-action with a point of stabilizer exactly $H$, so “orbits of actions” and “coset spaces of subgroups” are the same objects.
+>
+> *Source: WS 5*
 
 ^rem-30-1
 
@@ -117,6 +120,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Where Orbit–Stabilizer Has Already Appeared
 > Two instances: the cosets of the point stabilizer in $S_n$ ([[§30 Orbit–Stabilizer#^cor-30-5|next subsection]]), where the orbit of $n$ is all of $\{1, \ldots, n\}$ and $n! = (n-1)! \cdot n$; and the conjugacy classes of a group ([[· 7 Conjugacy and the Center|Chapter 7]]), which are the orbits of the conjugation action, so that their sizes divide $|G|$ — e.g. $1, 6, 3, 8, 6$ in $S_4$.
+>
+> *Source: PS 2.1; PS 3.4(1); attribution uncertain*
 
 ^rem-30-2
 
@@ -132,6 +137,8 @@ tags: [group-theory, math493]
 > $$
 >
 > the *stabilizer* of the point $n$ — that is, $H = \operatorname{Stab}(n)$ for the action of $S_n$ on $\{1, \ldots, n\}$ in the sense of [[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]]. It is a subgroup of $S_n$ (a special case of [[§26 Stabilizers and Fixed Points#^prop-26-1|WS 4.4]], checked directly here): $e(n) = n$; if $\sigma(n) = \tau(n) = n$ then $(\sigma\tau)(n) = \sigma(\tau(n)) = \sigma(n) = n$; and $\sigma(n) = n$ gives $\sigma^{-1}(n) = n$. Restricting a $\sigma \in H$ to $\{1, \ldots, n-1\}$ identifies $H \cong S_{n-1}$, so $|H| = (n-1)!$.
+>
+> *Source: PS 2.1*
 
 ^def-30-1
 
@@ -173,6 +180,8 @@ tags: [group-theory, math493]
 > $$
 > n! = |S_n| = |H| \cdot [S_n : H] = (n-1)!\cdot n.
 > $$
+>
+> *Source: PS 2.1; attribution uncertain*
 
 ^cor-30-5
 
@@ -185,6 +194,8 @@ tags: [group-theory, math493]
 
 > [!example] Example §30.2: Left and Right Cosets of $H$ in $S_3$
 > Take $n = 3$, so $H = \{e, (1\,2)\}$, and let $\alpha = (1\,2\,3)$, $\beta = (1\,3)$. Then $\alpha(3) = 1 = \beta(3)$, so $\alpha H = \beta H$ by [[§30 Orbit–Stabilizer#^prop-30-4|Left Cosets Record α(n)]]. But $\alpha^{-1}(3) = 2$ while $\beta^{-1}(3) = 1$, so $H\alpha \neq H\beta$. This is the same pair of cosets computed directly in [[§28 Left and Right Cosets#^ex-28-3|Ex. §28.3]].
+>
+> *Source: PS 2.1*
 
 ^ex-30-2
 
@@ -193,11 +204,15 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Why the Bijection $G/H \to H\backslash G$ Uses $g^{-1}$
 > This example explains the shape of the map in [[§28 Left and Right Cosets#^prop-28-4|§28.4]]. Left cosets of the stabilizer record $\alpha(n)$; right cosets record $\alpha^{-1}(n)$. The two decompositions of $S_n$ are therefore genuinely different — they sort permutations by different data — but they are matched by the operation $\alpha \mapsto \alpha^{-1}$, which converts one datum into the other. This is exactly why the natural bijection is $gH \mapsto Hg^{-1}$ and not $gH \mapsto Hg$.
+>
+> *Source: PS 2.1; lecture 9/11*
 
 ^rem-30-3
 
 > [!remark] Remark: As an Instance of Orbit–Stabilizer
-> This example is the orbit–stabilizer theorem for $G = S_n$ acting on $X = \{1, \ldots, n\}$ and $x = n$: the proposition is [[§30 Orbit–Stabilizer#^prop-30-1|WS 5.1]]'s criterion for this action, the corollary is the [[§30 Orbit–Stabilizer#^prop-30-2|orbit bijection]] $G/\operatorname{Stab}(n) \to Gn = X$ together with $|S_n| = |\operatorname{Stab}(n)| \cdot |X|$, and the “why $g^{-1}$” remark is [[§25 Actions#^prop-25-1|WS 4.1]] read off in a concrete case. It was proved on [[493 Problem Set 2#^hw-2-1|Problem Set 2]] before the general theory, which is why it appears here with its own direct proofs.
+> This example is the orbit–stabilizer theorem for $G = S_n$ acting on $X = \{1, \ldots, n\}$ and $x = n$: the proposition is WS 5.1's criterion for this action, the corollary is the orbit bijection $G/\operatorname{Stab}(n) \to Gn = X$ together with $|S_n| = |\operatorname{Stab}(n)| \cdot |X|$, and the “why $g^{-1}$” remark is the inversion map $g \mapsto g^{-1}$ of [[§28 Left and Right Cosets|§28]] read off in a concrete case. It was proved on Problem Set 2 before the general theory, which is why it appears here with its own direct proofs.
+>
+> *Source: PS 2.1; WS 5.1; WS 5.2; attribution uncertain*
 
 ^rem-30-4
 
@@ -253,12 +268,14 @@ For subgroups $A, B \leq G$ the product set $AB = \{ab : a \in A,\ b \in B\}$ is
 > which is surjective by the definition of $AB$. Its fibers $\mu^{-1}(c) = R_c$, for $c \in AB$, are pairwise disjoint and their union is $A \times B$. Since $G$ is finite, by (1),
 >
 > $$
+>
 > |A| \cdot |B| = |A \times B| = \sum_{c \in AB} |R_c| = \sum_{c \in AB} |A \cap B| = |AB| \cdot |A \cap B|.
 > $$
 >
 > Therefore
 >
 > $$
+>
 > |AB| = \frac{|A| \cdot |B|}{|A \cap B|}.
 > $$
 >
@@ -298,6 +315,7 @@ For subgroups $A, B \leq G$ the product set $AB = \{ab : a \in A,\ b \in B\}$ is
 > So $|AB| = |\{aB : a \in A\}| \cdot |B|$. The stabilizer of $B$ is $\{a \in A : aB = B\} = A \cap B$, because $aB = B$ if and only if $a \in B$ ([[§28 Left and Right Cosets|§28]]). By Orbit–Stabilizer (Theorem [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]], for the group $A$), the orbit has $[A : A \cap B]$ elements, so
 >
 > $$
+>
 > |AB| = [A : A \cap B] \cdot |B| = \frac{|A|}{|A \cap B|} \cdot |B|.
 > $$
 >
@@ -309,11 +327,13 @@ For subgroups $A, B \leq G$ the product set $AB = \{ab : a \in A,\ b \in B\}$ is
 
 > [!remark] Remark: The Submitted Proof Is Orbit–Stabilizer for One Action
 > The submitted proof uses no group action, but it reproves, for the action $(a, b) \star x = axb^{-1}$, the two facts on which the orbit–stabilizer theorem rests. Its map $\Phi(g) = (a_1g, g^{-1}b_1)$ is the bijection $\operatorname{Stab}(e) \to \{h : h \star e = c\}$, $s \mapsto (a_1, b_1^{-1})\,s$, written with $b$ in place of $b^{-1}$; its surjectivity step, $a_1^{-1}a_2 = b_1b_2^{-1} \in A \cap B$, is the implication (1) $\Rightarrow$ (2) of When Two Group Elements Move $x$ to the Same Place (Proposition [[§30 Orbit–Stabilizer#^prop-30-1|§30.1]]). Part (2), partitioning $A \times B$ into the sets $R_c$ of equal size, is the counting step: the group is cut into the fibres of $h \mapsto h \star e$, each a coset of the stabilizer. So the theorem is not *used* there; its proof is *repeated* for this one action, with $A \cap B$ in place of $\operatorname{Stab}(e)$. Naming the action replaces both steps by one citation.
+>
+> *Source: PS 8.1; attribution uncertain*
 
 ^rem-30-5
 
 > [!example] Example §30.3: $AB$ Need Not Be a Subgroup
-> In $S_3$ take $A = \{e, (1\,3)\}$ and $B = \{e, (1\,2)\}$, as in The Index Need Not Divide (Example [[§29 The Index and Lagrange's Theorem#^ex-29-6|§29.6]]). Then $A \cap B = \{e\}$, and the formula gives $|AB| = 2 \cdot 2 / 1 = 4$: indeed $AB = \{e, (1\,2), (1\,3), (1\,3)(1\,2)\}$ with $(1\,3)(1\,2) = (1\,2\,3)$. Since $4 \nmid 6$, $AB$ is not a subgroup of $S_3$. When $A$ or $B$ is normal, $AB$ is a subgroup, and the formula is the order count $|HN| = |H| \cdot |N| / |H \cap N|$ behind the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-5|§41.5]], later).
+> In $S_3$ take $A = \{e, (1\,3)\}$ and $B = \{e, (1\,2)\}$, as in The Index Need Not Divide (Example [[§29 The Index and Lagrange's Theorem#^ex-29-6|§29.6]]). Then $A \cap B = \{e\}$, and the formula gives $|AB| = 2 \cdot 2 / 1 = 4$: indeed $AB = \{e, (1\,2), (1\,3), (1\,3)(1\,2)\}$ with $(1\,3)(1\,2) = (1\,2\,3)$. Since $4 \nmid 6$, $AB$ is not a subgroup of $S_3$. When $A$ or $B$ is normal, $AB$ is a subgroup, and the formula is the order count $|HN| = |H| \cdot |N| / |H \cap N|$ behind the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]], later). Example [[§41 The First and Second Isomorphism Theorems#^ex-41-3|§41.3]] (PS 4.1(1)) takes the same two subgroups in the other order and shows instead that $AB$ is not closed under inverses.
 >
 > *Source: not from class*
 
@@ -351,6 +371,8 @@ For subgroups $A, B \leq G$ the product set $AB = \{ab : a \in A,\ b \in B\}$ is
 > 1. *$S_3$ on $\{1, 2, 3\}$.* The identity fixes $3$ points, each transposition $1$, each $3$-cycle $0$: $\frac{1}{6}(3 + 1 + 1 + 1 + 0 + 0) = 1$ orbit.
 > 2. *The cube on its faces.* Among the $24$ rotations ([[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]]): the identity fixes $6$ faces; the $6$ rotations by $\pm 90^\circ$ and the $3$ by $180^\circ$ about face axes each fix $2$; the $8$ rotations about body diagonals and the $6$ about edge axes fix none. So $\frac{1}{24}(6 + 9 \cdot 2) = 1$ orbit, as it must be.
 > 3. *Conjugation.* For $G$ acting on itself by conjugation, $\operatorname{Fix}(g) = C_G(g) = \{h : hg = gh\}$, the centralizer of $g$ ([[§34 Conjugation as an Action and the Class Equation#^def-34-1|Def. §34.1]]), and the orbits are the conjugacy classes, so the number of conjugacy classes is the average size of a centralizer, $\frac{1}{|G|}\sum_g |C_G(g)|$. For $S_3$: $\frac{1}{6}(6 + 2 + 2 + 2 + 3 + 3) = 3$.
+>
+> *Source: PS 3.3; attribution uncertain*
 
 ^ex-30-4
 

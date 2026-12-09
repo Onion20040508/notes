@@ -10,7 +10,9 @@ tags: [group-theory, math493]
 *Reference: Pinter Ch. 13, Ex. I; Ch. 15, Ex. G (the class equation).*
 
 > [!definition] Definition §34.1: Centralizer
-> For $g$ in a group $G$, the **centralizer** of $g$ is $C_G(g) := \{h \in G : hg = gh\}$, the set of elements commuting with $g$. ([[493 Problem Set 3#^hw-3-4|Problem Set 3]] writes $Z(g)$ and [[493 Problem Set 5#^hw-5-2|Problem Set 5]] writes $Z_G(g)$; these notes reserve $Z(G)$ for the [[§35 The Center#^def-35-2|center]].)
+> For $g$ in a group $G$, the **centralizer** of $g$ is $C_G(g) := \{h \in G : hg = gh\}$, the set of elements commuting with $g$. ([[493 Problem Set 3#^hw-3-4|Problem Set 3]] writes $Z(g)$ and [[493 Problem Set 5#^hw-5-2|Problem Set 5]] writes $Z_G(g)$; these notes reserve $Z(G)$ for the [[§33 Conjugacy Classes#^def-33-5|center]].)
+>
+> *Source: PS 3.4*
 
 ^def-34-1
 
@@ -21,15 +23,19 @@ tags: [group-theory, math493]
 > 3. $g$ has a one-point orbit if and only if $C_G(g) = G$, if and only if $g$ is central.
 >
 > The corresponding homomorphism $G \to S_G$ ([[§25 Actions#^thm-25-3|§25.3]]) is $h \mapsto c_h$, with image the inner automorphisms ([[§18 Conjugation, Products, and Pointwise Products#^def-18-4|Def. §18.4]]) and kernel $\{h : hgh^{-1} = g \text{ for all } g\} = Z(G)$.
+>
+> *Source: PS 3.4(1)*
 
 ^prop-34-1
 
 > [!proof]+ Proof
-> It is an action: $e \star g = g$, and $h_1 \star (h_2 \star g) = h_1 h_2 g h_2^{-1} h_1^{-1} = (h_1h_2) \star g$. (1) is the definition of $\operatorname{Conj}(g)$. (2) $h$ fixes $g$ iff $hgh^{-1} = g$ iff $hg = gh$; it is a subgroup because stabilizers are ([[§26 Stabilizers and Fixed Points#^prop-26-1|§26.1]]). (3) The orbit is $\{g\}$ iff every $h$ fixes $g$ iff $C_G(g) = G$ iff $hg = gh$ for all $h$. The kernel of $h \mapsto c_h$ is the set of $h$ acting trivially on every $g$, i.e. commuting with everything.
+> It is an action: $e \star g = g$, and $h_1 \star (h_2 \star g) = h_1 h_2 g h_2^{-1} h_1^{-1} = (h_1h_2) \star g$. (1) is the definition of $\operatorname{Conj}(g)$. (2) $h$ fixes $g$ iff $hgh^{-1} = g$ iff $hg = gh$; it is a subgroup because stabilizers are ([[§26 Stabilizers and Fixed Points#^prop-26-1|§26.1]]). (3) The orbit is $\{g\}$ iff every $h$ fixes $g$ iff $C_G(g) = G$ iff $hg = gh$ for all $h$, i.e. iff $g$ is central; this is WS 3.5 (Central iff Singleton Conjugacy Class, Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]]) in the language of the action. The kernel of $h \mapsto c_h$ is the set of $h$ acting trivially on every $g$, i.e. commuting with everything.
 
 ^pf-34-1
 
-*Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§27 Orbits#^def-27-1|Def. §27.1]], [[§33 Conjugacy Classes#^def-33-1|Def. §33.1]], [[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]], [[§34 Conjugation as an Action and the Class Equation#^def-34-1|Def. §34.1]], [[§26 Stabilizers and Fixed Points#^prop-26-1|§26.1]], [[§25 Actions#^thm-25-3|§25.3]], [[§25 Actions#^def-25-4|Def. §25.4]], [[§18 Conjugation, Products, and Pointwise Products#^def-18-2|Def. §18.2]], [[§18 Conjugation, Products, and Pointwise Products#^def-18-4|Def. §18.4]], [[§35 The Center#^def-35-1|Def. §35.1]], [[§35 The Center#^def-35-2|Def. §35.2]]
+*Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§27 Orbits#^def-27-1|Def. §27.1]], [[§33 Conjugacy Classes#^def-33-1|Def. §33.1]], [[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]], [[§34 Conjugation as an Action and the Class Equation#^def-34-1|Def. §34.1]], [[§26 Stabilizers and Fixed Points#^prop-26-1|§26.1]], [[§25 Actions#^thm-25-3|§25.3]], [[§25 Actions#^def-25-4|Def. §25.4]], [[§18 Conjugation, Products, and Pointwise Products#^def-18-2|Def. §18.2]], [[§33 Conjugacy Classes#^def-33-4|Def. §33.4]], [[§33 Conjugacy Classes#^def-33-5|Def. §33.5]], [[§33 Conjugacy Classes#^prop-33-5|§33.5]]
+
+*Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§27 Orbits#^def-27-1|Def. §27.1]], [[§33 Conjugacy Classes#^def-33-1|Def. §33.1]], [[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]], [[§34 Conjugation as an Action and the Class Equation#^def-34-1|Def. §34.1]], [[§26 Stabilizers and Fixed Points#^prop-26-1|§26.1]], [[§25 Actions#^thm-25-3|§25.3]], [[§25 Actions#^def-25-4|Def. §25.4]], [[§18 Conjugation, Products, and Pointwise Products#^def-18-2|Def. §18.2]], and Pointwise Products#^def-18-4|Def. §18.4]], [[§33 Conjugacy Classes#^def-33-4|Def. §33.4]], [[§33 Conjugacy Classes#^def-33-5|Def. §33.5]]
 
 > [!remark]- Connections
 > - For a matrix group, conjugation X ↦ gXg⁻¹ applied to tangent vectors at the identity is the adjoint action, [[§25 The Geometric Tangent Space#^def-25-2|591 Def. §25.2]].
@@ -50,6 +56,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Notation: $C_G(g)$ versus $Z(g)$
 > [[493 Problem Set 3#^hw-3-4|Problem Set 3]] writes $Z(g)$ for the centralizer of $g$; these notes write $C_G(g)$, reserving $Z(G)$ for the center. They are related by $Z(G) = \bigcap_{g} C_G(g)$, and $g \in Z(G)$ iff $C_G(g) = G$.
+>
+> *Source: PS 3.4*
 
 ^rem-34-1
 
@@ -77,6 +85,7 @@ tags: [group-theory, math493]
 > Let $G$ be a finite group and let $g_1, \ldots, g_r$ be representatives of the conjugacy classes with more than one element. Then
 >
 > $$
+>
 > |G| = |Z(G)| + \sum_{i=1}^{r} [G : C_G(g_i)],
 > $$
 >
@@ -93,13 +102,15 @@ tags: [group-theory, math493]
 
 ^pf-34-4
 
-*Uses:* [[§27 Orbits#^prop-27-1|§27.1]], [[§34 Conjugation as an Action and the Class Equation#^prop-34-1|§34.1]], [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]], [[§35 The Center#^def-35-2|Def. §35.2]]
+*Uses:* [[§27 Orbits#^prop-27-1|§27.1]], [[§34 Conjugation as an Action and the Class Equation#^prop-34-1|§34.1]], [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]], [[§33 Conjugacy Classes#^def-33-5|Def. §33.5]]
 
 > [!remark]- Connections
-> - The key input for [[§35 The Center#^thm-35-3|Groups of Prime-Power Order Have Nontrivial Center, §35.3]] and [[§35 The Center#^cor-35-4|§35.4]]; one route to [[§29 The Index and Lagrange's Theorem#^thm-29-6|Cauchy's Theorem, §29.6]].
+> - The key input for [[§35 The Center#^thm-35-2|Groups of Prime-Power Order Have Nontrivial Center, §35.2]] and [[§35 The Center#^cor-35-3|§35.3]]; one route to [[§29 The Index and Lagrange's Theorem#^thm-29-6|Cauchy's Theorem, §29.6]].
 
 > [!example] Example §34.1: Class Equations of $S_3$ and $S_4$
 > For $S_3$, the classes have sizes $1, 3, 2$ ([[§33 Conjugacy Classes#^ex-33-2|Ex. §33.2]]), so $6 = 1 + 3 + 2$ with $Z(S_3) = \{e\}$; the centralizers have orders $6, 2, 3$. For $S_4$: $24 = 1 + 6 + 3 + 8 + 6$, again with trivial center. In an abelian group every class is a singleton and the equation reads $|G| = |Z(G)|$.
+>
+> *Source: PS 3.4(2); lecture 11/23; attribution uncertain*
 
 ^ex-34-1
 
@@ -137,7 +148,7 @@ tags: [group-theory, math493]
 
 ^pf-34-6
 
-*Uses:* [[§29 The Index and Lagrange's Theorem#^cor-29-3|§29.3]], [[§17 Cyclic Groups#^cor-17-2|§17.2]], [[§4 Subgroups#^def-4-7|Def. §4.7]], [[§4 Subgroups#^def-4-8|Def. §4.8]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]]
+*Uses:* [[§29 The Index and Lagrange's Theorem#^cor-29-3|§29.3]], [[§17 Cyclic Groups#^cor-17-3|§17.3]], [[§4 Subgroups#^def-4-7|Def. §4.7]], [[§4 Subgroups#^def-4-8|Def. §4.8]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]]
 
 > [!theorem] Corollary §34.7: Exactly Three Conjugacy Classes: Order $3$ or $6$
 > A finite group with exactly three conjugacy classes has order $3$ or $6$, and both occur: $\mathbb{Z}/3\mathbb{Z}$ and $S_3$.
@@ -151,12 +162,14 @@ tags: [group-theory, math493]
 
 ^pf-34-7
 
-*Uses:* [[§34 Conjugation as an Action and the Class Equation#^prop-34-5|§34.5]], [[§34 Conjugation as an Action and the Class Equation#^prop-34-6|§34.6]], [[§35 The Center#^prop-35-1|§35.1]], [[§33 Conjugacy Classes#^ex-33-2|Ex. §33.2]]
+*Uses:* [[§34 Conjugation as an Action and the Class Equation#^prop-34-5|§34.5]], [[§34 Conjugation as an Action and the Class Equation#^prop-34-6|§34.6]], [[§33 Conjugacy Classes#^prop-33-5|§33.5]], [[§33 Conjugacy Classes#^ex-33-2|Ex. §33.2]]
 
 ![[m493-32-1.svg]]
 *The reciprocal class equation as a division of $G$: in each bar the class of $g_i$ takes up the fraction $|\operatorname{Conj}(g_i)|/|G| = 1/|C_G(g_i)|$. With three classes, $\tfrac1{|G|} + \tfrac1a + \tfrac1b = 1$ has only the solutions $|G| = 6$ (realized by $S_3$: $e$, the three transpositions, the two $3$-cycles), $|G| = 3$ (realized by $\mathbb{Z}/3\mathbb{Z}$), and $|G| = 4$, which is excluded (dashed) because a group of order $4$ is abelian and so has $4$ classes.*
 
 > [!remark] Remark: Reading Chapter 7 Through Actions
-> Everything in this chapter is an orbit or stabilizer computation for a conjugation action: the conjugacy classes of $S_n$ are the orbits of $S_n$ on itself, [[§33 Conjugacy Classes#^thm-33-3|classified by cycle type]]; the conjugacy class of a matrix is its orbit under $GL_n(\mathbb{C})$ acting on $\operatorname{Mat}_n(\mathbb{C})$ by $P \star A = PAP^{-1}$, classified (for distinct eigenvalues) by the [[§33 Conjugacy Classes#^prop-33-4|characteristic polynomial]]; and [[§35 The Center#^prop-35-1|WS 3.5]] and [[§35 The Center#^prop-35-2|3.6]] below say, in this language, that the center is the set of fixed points of the action and the kernel of the associated homomorphism.
+> Everything in this chapter is an orbit or stabilizer computation for a conjugation action: the conjugacy classes of $S_n$ are the orbits of $S_n$ on itself, [[§33 Conjugacy Classes#^thm-33-3|classified by cycle type]]; the conjugacy class of a matrix is its orbit under $GL_n(\mathbb{C})$ acting on $\operatorname{Mat}_n(\mathbb{C})$ by $P \star A = PAP^{-1}$, classified (for distinct eigenvalues) by the [[§33 Conjugacy Classes#^prop-33-4|characteristic polynomial]]; and [[§33 Conjugacy Classes#^prop-33-5|WS 3.5]] (Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]], [[§33 Conjugacy Classes|§33]]) and WS [[§35 The Center#^prop-35-1|3.6]] (Proposition [[§35 The Center#^prop-35-1|§35.1]], [[§35 The Center|§35]] below) say, in this language, that the center is the set of fixed points of the action and the kernel of the associated homomorphism.
+>
+> *Source: WS 3.5; WS 3.6; PS 3.4; attribution uncertain*
 
 ^rem-34-2

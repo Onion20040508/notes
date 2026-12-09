@@ -29,7 +29,7 @@ A problem states a question in words: a probability, a lifetime, a cross section
 
 > [!example] Example §C6c.13.1: The Probability That a Switched Source Creates 0 or n Particles
 > ![[ph-qft-c6b-11-1.svg]]
-> *The two connected diagrams of a switched source ([[§C6a.0 Setups and Observables#^thm-c6a-0-5|Theorem §C6a.0.5]]): the line $L$ between two source vertices (crosses, at $x$, $y$) and the line from a source vertex to an outgoing particle $\mathbf k$. Added figure.*
+> *The two connected diagrams of a switched source ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-8|Theorem §C6c.7.8]]): the line $L$ between two source vertices (crosses, at $x$, $y$) and the line from a source vertex to an outgoing particle $\mathbf k$. Added figure.*
 >
 > **Question as asked.** "Show that the probability that the source creates no particles at all is $P(0) = \bigl|\langle0|\,T\exp\bigl(i\int d^4x\,j(x)\,\phi_I(x)\bigr)|0\rangle\bigr|^2$ … Show that the probability of producing $n$ particles is $P(n) = \frac{1}{n!}\lambda^ne^{-\lambda}$", for $H_{\rm int} = -\int d^3x\,j(x)\phi(x)$ with "$j(x)$ … nonvanishing only during a finite interval of time, so that asymptotic in and out states can be defined" (PHY 513, Problem Set 8, Problem 3(a), (e)).
 >
@@ -65,7 +65,7 @@ A problem states a question in words: a probability, a lifetime, a cross section
 > P(n) = \langle0|\hat S^\dagger\,\mathbb 1_n\,\hat S|0\rangle = \frac{1}{n!}\int\prod_{i=1}^n\frac{d^3k_i}{(2\pi)^3}\,\bigl|\mathcal A(\mathbf k_1, \dots, \mathbf k_n)\bigr|^2 , \qquad P(0) = |\mathcal A(0)|^2 .
 > $$
 >
-> **Theorems, two routes.** *Dyson series with source vertices* ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route|§C6c.7]]): the only connected diagrams are the line between two sources and the line from a source to an outgoing particle ([[§C6a.0 Setups and Observables#^thm-c6a-0-5|Theorem §C6a.0.5]]), and ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-2|Theorem §C6c.7.2]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]])
+> **Theorems, two routes.** *Dyson series with source vertices* ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route|§C6c.7]]): the only connected diagrams are the line between two sources and the line from a source to an outgoing particle ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-8|Theorem §C6c.7.8]]), and ([[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-2|Theorem §C6c.7.2]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]])
 >
 > $$
 > \mathcal A(0) = e^{\mathcal A_2} , \qquad 2\operatorname{Re}\mathcal A_2 = -\lambda , \qquad \mathcal A(\mathbf k_1, \dots, \mathbf k_n) = \prod_{i=1}^n\frac{i\tilde j(k_i)}{\sqrt{2E_{\mathbf k_i}}}\,e^{\mathcal A_2} , \qquad k_i^0 = E_{\mathbf k_i} .
@@ -360,7 +360,7 @@ A problem states a question in words: a probability, a lifetime, a cross section
 > - *Each fermion line is a number.* Write it against its arrow, $\bar u(\text{out})\,u(\text{in})$; a chain that does not close into a number signals a mistake ([[§C6d.2 Contractions with External Fermions#^thm-c6d-2-4|Theorem §C6d.2.4]]).
 > - *One propagator per diagram.* The $u$-term has its own $D_F$ at $p - k'$; slide 20's "$D_F(p - p')[\cdots + p \leftrightarrow k]$" factors the $t$-propagator out of both terms ([[§C6d.5 Second Order#^cau-c6d-5-1|§C6d.5, Caution: Slips in the handwritten notes and on slide 20 for this example]]).
 > - *No symmetry factor, but $S_{\rm id}$ in $\sigma$.* The diagrams have $S = 1$ ([[§C6d.4 First Order#^thm-c6d-4-7|Theorem §C6d.4.7]]); the two identical final fermions still give $\frac{1}{2!}$ in the total cross section ([[§C6b.9 Evaluating the Cross Section#^thm-c6b-9-4|Theorem §C6b.9.4]]).
-> - *Spins.* $\mathcal M$ depends on the four spin labels; an unpolarized cross section averages over the initial and sums over the final spins, which turns each chain into a trace (PS §5.1, not yet in the course; [[§C6d.2 Contractions with External Fermions|§C6d.2]], Connections).
+> - *Spins.* $\mathcal M$ depends on the four spin labels; an unpolarized cross section averages over the initial and sums over the final spins, which turns each chain into a trace (PS §5.1; lectured for QED, [[§C8a.7 The Spin-Averaged Squared Amplitude|§C8a.7]], [[P8 Unpolarized Cross Section from Diagrams|P8]]).
 >
 > *Model:* [[§C6d.1 Yukawa Theory#^mod-c6d-1-1|Model §C6d.1.1]]; *applies:* lowest order ($g^2$), free states over $|0\rangle$ in the stated order.
 >
@@ -372,7 +372,7 @@ A problem states a question in words: a probability, a lifetime, a cross section
 
 > [!example] Example §C6c.13.7: dσ/dΩ for an Electron in the Coulomb Field of a Nucleus
 > ![[ph-qft-c8-10-1.svg]]
-> *The one diagram, panel (b): the electron line passes one vertex with the static external field, which supplies $\mathbf q = \mathbf p' - \mathbf p$ and no energy; $i\mathcal M = -ie\,\bar u^{s'}(p')\gamma^0u^s(p)\,\tilde A_0(\mathbf q)$ ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-4|Theorem §C8a.10.4]]). Added figure.*
+> *The one diagram, panel (b): the electron line passes one vertex with the static external field, which supplies $\mathbf q = \mathbf p' - \mathbf p$ (the sign of PS and Problem Set 10, not the lecture's $\mathbf p - \mathbf p'$: [[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^cau-c8a-10-2|§C8a.10, Caution: The sign of the momentum transfer]]) and no energy; $i\mathcal M = -ie\,\bar u^{s'}(p')\gamma^0u^s(p)\,\tilde A_0(\mathbf q)$ ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-4|Theorem §C8a.10.4]]). Added figure.*
 >
 > This example uses the fermion rules of C6d and the model of C8a, which come after this chapter; it stands here with the other translations.
 >
@@ -410,7 +410,7 @@ A problem states a question in words: a probability, a lifetime, a cross section
 >
 > **Pitfalls.**
 > - *Which $\mathcal M$.* The amplitude here is defined with $2\pi\delta(E_f - E_i)$; using it in $|\mathcal M|^2/64\pi^2E_{\rm cm}^2$, or looking for a $\delta^4$, mixes two setups ([[§C6b.10 Scattering off a Fixed Target꞉ the Cross Section in an External Potential#^cau-c6b-10-1|§C6b.10, Caution: This ℳ is not the ℳ of two-particle scattering]]).
-> - *The Fourier transform of $1/r$ needs a cutoff*, $e^{-\varepsilon r}$ with $\varepsilon \to 0$ after integrating ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-6|Theorem §C8a.10.6]]); the same infinite range makes the total cross section infinite ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-10|Theorem §C8a.10.10]]).
+> - *The Fourier transform of $1/r$ needs a cutoff*, $e^{-\varepsilon r}$ with $\varepsilon \to 0$ after integrating ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-6|Theorem §C8a.10.6]]); the same infinite range makes the total cross section infinite ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^thm-c8a-10-10|★ Theorem §C8a.10.10]]).
 > - *The spin average is $\frac12$, not $\frac14$*: one initial fermion ([[§C8a.7 The Spin-Averaged Squared Amplitude#^thm-c8a-7-7|Theorem §C8a.7.7]], part 4).
 > - *The letter $e$* appears in the coupling and in $Ze$; the cross sections contain $e^2$ only and do not depend on the sign of the charges ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^cau-c8a-10-1|§C8a.10, Caution: The letter e in the potential of the nucleus]]).
 > - *$\bar u'\gamma^0u \simeq 2m\,\delta^{ss'}$ is the only nonrelativistic step*; everything else in the chain is exact in the velocity ([[§C8a.10 Scattering off an External Potential꞉ the Rutherford Formula#^cau-c8a-10-3|§C8a.10, Caution: Where the nonrelativistic step enters, and what replaces it]]).

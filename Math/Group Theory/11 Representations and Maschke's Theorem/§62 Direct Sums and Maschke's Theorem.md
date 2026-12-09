@@ -47,7 +47,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 > \left(\begin{array}{c|cc} 1 & 0 & 1 \\ \hline 0 & 0 & -1 \\ 0 & 1 & -1 \end{array}\right) \qquad \text{(block upper triangular)}.
 > $$
 >
-> The zeros below the first entry say that $U$ is mapped into $U$; there are no zeros to its right, because $\operatorname{span}(e_2, e_3)$ is not a subrepresentation ($ge_3 = e_1 \notin \operatorname{span}(e_2, e_3)$).
+> The zeros below the first entry say that $U$ is mapped into $U$; the block to its right is not zero, because $\operatorname{span}(e_2, e_3)$ is not a subrepresentation ($ge_3 = e_1 \notin \operatorname{span}(e_2, e_3)$).
 >
 > All three are matrices of the same linear map in different bases, so they have the same trace ($0$), determinant ($1$) and characteristic polynomial (the remark *Checking Answers in Different Bases* in [[§61 Representations and Subrepresentations|§61]]). The lecture's slogan: in a first linear algebra course one diagonalizes a single matrix; here one wants to *block diagonalize a representation*, all the matrices $\rho(g)$ at once, and a direct sum decomposition into subrepresentations does exactly that.
 > *$S_3$ thread:* previous Example [[§61 Representations and Subrepresentations#^ex-61-3|§61.3]]; next Example [[§63 Invariant Inner Products and Maschke over ℝ#^ex-63-1|§63.1]].
@@ -92,7 +92,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 ^prop-62-2
 
 > [!proof]+ Proof
-> *Idea:* Column $k$ of a matrix records the image of the $k$-th basis vector, and subrepresentations are mapped into themselves.
+> *Idea:* Column $j$ of a matrix records the image of the $j$-th basis vector, and subrepresentations are mapped into themselves.
 >
 > Column $i \leq m$ records $gu_i$, which lies in $U$ because $U$ is a subrepresentation (Definition [[§61 Representations and Subrepresentations#^def-61-3|§61.3]]); so it is a combination of the $u$'s alone, with the coefficients of column $i$ of $\rho_U(g)$, and zeros in the $v$-rows. Likewise $gv_j \in V$ gives column $j$ of $\rho_V(g)$ with zeros in the $u$-rows.
 
@@ -284,7 +284,7 @@ Maschke's theorem is proved by building a projection onto $U$ that commutes with
 Such a $P$ depends on the choice of the extra basis vectors $e_{m+1}, \ldots, e_n$, which span its kernel. When $W$ is a representation and $U$ a subrepresentation, $\operatorname{Ker}(P)$ is in general not a subrepresentation: in Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-3|§62.3]] below no complement of $U$ is. Averaging over $G$ repairs this.
 
 > [!remark] Remark: Which Statements Need a Basis
-> An Idempotent Splits the Space (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]], WS 15.1) needs no finite-dimensionality: its proof never chooses a basis. The converse construction, every subspace is the image of an idempotent (Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]]), chooses a basis of $W$ extending one of $U$. In infinite dimensions this probably needs a weak form of the axiom of choice, such as every vector space having a basis; the submitted proof uses Zorn's lemma. In finite dimensions this is no issue.
+> An Idempotent Splits the Space (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]], WS 15.1) needs no finite-dimensionality: its proof never chooses a basis. The converse construction, every subspace is the image of an idempotent (Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]]), chooses a basis of $W$ extending one of $U$. In infinite dimensions this needs some form of the axiom of choice: the submitted proof uses Zorn's lemma, and that every vector space has a basis is in fact equivalent to the axiom of choice (Blass, 1984; not from class). In finite dimensions this is no issue.
 >
 > *Source: lecture 11/9, while clarifying the problem set*
 
@@ -434,6 +434,13 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 ^pf-ex-62-4-2
 
 *Uses:* [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]
+
+> [!example] Example §62.5: Maschke's Condition Is Not Necessary: $S_3$ over $\mathbb{F}_2$
+> Over $\mathbb{F}_2$, $|S_3| = 6 = 0$, so Maschke's theorem does not apply. Still, the permutation representation $\mathbb{F}_2\{1, 2, 3\}$ is the direct sum of the subrepresentations $U_1 = \mathbb{F}_2(1, 1, 1)$ and $U_2 = \{x_1 + x_2 + x_3 = 0\}$, because $3 = 1 \neq 0$ in $\mathbb{F}_2$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]]). So the condition $|G| \neq 0$ in $k$ is sufficient for every subrepresentation to have a complement, not necessary for a given one.
+>
+> *Source: not from class*
+
+^ex-62-5
 
 ![[m493-60-6.svg]]
 

@@ -69,7 +69,7 @@ Lemma [[§63 Sard's Theorem#^lem-63-2|§63.2]] for $m = 2$, $n = 1$, $k = 2$ ($n
 > S = \{\, q \in N : q \text{ is not a regular value of } F \,\},
 > $$
 >
-> the set of singular values. Then $S$ has measure zero in $N$ (Definition [[§62 Sets of Measure Zero#^def-62-2|§62.2]]).
+> the set of singular values. Then $S$ has measure zero in $N$ (Definition [[§62 Sets of Measure Zero#^def-62-3|§62.3]]).
 >
 > *Lee: Theorem 6.10*
 

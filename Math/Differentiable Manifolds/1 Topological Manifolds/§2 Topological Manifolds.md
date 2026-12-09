@@ -90,7 +90,7 @@ The fact that the dimension of a manifold is well-defined rests on the following
 
 ^pf-2-1-2
 
-*Uses:* [[§1 Point-Set Topology Review#^prop-1-5|§1.5]], [[§1 Point-Set Topology Review#^prop-1-7|§1.7]], [[§16 Connected Subspaces of ℝ#^thm-16-4|590 §16.4]], [[Pasting Lemma|590 §10.5 (Pasting Lemma)]]
+*Uses:* [[§1 Point-Set Topology Review#^prop-1-5|§1.5]], [[§1 Point-Set Topology Review#^prop-1-7|§1.7]], [[§16 Connected Subspaces of ℝ#^thm-16-4|590 §16.4]], [[Pasting Lemma|590 §10.5 (Pasting Lemma)]], [[§10 Continuous Functions#^thm-10-5|§10.5]]
 
 **Not proved in this course.** The theorem follows from Brouwer's *invariance of domain*; Lee proves it in Chapter 17 (Theorem 17.26) using de Rham cohomology. Note that the statement is purely about point-set topology—no differentiability is assumed—which is what makes it hard: the obvious linear-algebra argument ($\mathbb{R}^n \cong \mathbb{R}^m$ as vector spaces implies $n=m$) is unavailable, because homeomorphisms need not be linear or even differentiable. Compare: $\mathbb{R}$ and $\mathbb{R}^2$ are not homeomorphic by a connectedness argument (remove a point), but already $\mathbb{R}^2$ vs. $\mathbb{R}^3$ needs more. The connectedness argument is the proof of the cases $n \le 1$ or $m \le 1$ above.
 
@@ -342,7 +342,7 @@ The failure of second countability in Example [[§2 Topological Manifolds#^ex-2-
 
 The sphere $S^2$ with its hemisphere charts, and the spheres $S^n$ as topological manifolds, are collected in [[§8 Spheres|§8]].
 
-Many spaces are *not* topological manifolds (e.g. two lines crossing, a double cone, a closed disk—the last of these is a manifold *with boundary*, [[§97 Manifolds with Boundary|§97]]). Such examples are treated in the homework.
+Many spaces are *not* topological manifolds (e.g. two lines crossing, a double cone, a closed disk—the last of these is a manifold *with boundary*, [[§99 Manifolds with Boundary|§99]]). Such examples are treated in the homework.
 
 ## Connectedness and Path Connectedness
 
@@ -363,7 +363,7 @@ Many spaces are *not* topological manifolds (e.g. two lines crossing, a double c
 
 ^pf-2-7
 
-*Uses:* [[Pasting Lemma|590 §10.5 (Pasting Lemma)]], [[§16 Connected Subspaces of ℝ#^def-16-4|590 Def. §16.4]]
+*Uses:* [[Pasting Lemma|590 §10.5 (Pasting Lemma)]], [[§16 Connected Subspaces of ℝ#^def-16-4|590 Def. §16.4]], [[§10 Continuous Functions#^thm-10-5|§10.5]]
 
 > [!remark]- Connections
 > - The same concatenation is the product of paths in 590: [[§28 Homotopy of Paths#^def-28-6|590 Def. §28.6]], with its algebra in [[Properties of Path Concatenation]].

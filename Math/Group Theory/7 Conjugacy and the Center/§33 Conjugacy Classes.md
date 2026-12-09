@@ -25,6 +25,19 @@ tags: [group-theory, math493]
 > [!remark]- Connections
 > - Normal subgroups are exactly the subgroups that are unions of classes: [[§39 Sources of Normal Subgroups#^prop-39-7|§39.7]]; characters are constant on classes: [[§46 Characters#^prop-46-1|§46.1]].
 
+> [!definition] Definition §33.2: Cycle Type
+> Let $\sigma \in S_n$ have disjoint-cycle decomposition $\sigma = c_1 c_2 \cdots c_k$, where every element of $\{1, \ldots, n\}$ occurs in exactly one $c_i$ (so fixed points are written as $1$-cycles), and let $r_i$ be the length of $c_i$, indexed so that $r_1 \geq r_2 \geq \cdots \geq r_k$. The **cycle type** of $\sigma$ is the sequence
+>
+> $$
+> \lambda(\sigma) = (r_1, r_2, \ldots, r_k), \qquad r_1 + r_2 + \cdots + r_k = n,
+> $$
+>
+> a **partition** of $n$. For example, in $S_5$: $\lambda\big((1\,2\,3)(4\,5)\big) = (3, 2)$; $\lambda\big((1\,2)(3)(4)(5)\big) = (2,1,1,1)$, usually abbreviated $2\,1^3$; $\lambda(e) = (1,1,1,1,1) = 1^5$.
+>
+> *Source: lecture 11/23; attribution uncertain*
+
+^def-33-2
+
 > [!theorem] Lemma §33.1: Conjugation Relabels the Entries
 > Let $\sigma \in S_n$. For any cycle,
 >
@@ -39,25 +52,13 @@ tags: [group-theory, math493]
 > $$
 >
 > and the cycles on the right are again disjoint. In particular a permutation and its conjugate have the same cycle type ([[§33 Conjugacy Classes#^def-33-2|Def. §33.2]]).
+>
+> *Source: lecture 9/30 (stated)*
 
 ^lem-33-1
 
 > [!proof]+ Proof
-> *One cycle.* This is [[§12 Multiplying and Conjugating Cycles#^prop-12-1|Conjugation Relabels a Cycle, §12.1]]: if $c = (a_1\ \cdots\ a_r)$, then $(\sigma c \sigma^{-1})(\sigma(a_i)) = \sigma(c(a_i)) = \sigma(a_{i+1})$ (indices mod $r$), while a point not of the form $\sigma(a_i)$ is fixed, because $\sigma^{-1}$ of it is not among the $a_i$.
->
-> *A product of disjoint cycles.* Let $c_i = (a_{i,1}\ a_{i,2}\ \cdots\ a_{i,r_i})$. Conjugating the product factor by factor,
->
-> $$
-> \sigma\, c_1 c_2 \cdots c_k\, \sigma^{-1} = (\sigma c_1 \sigma^{-1})(\sigma c_2 \sigma^{-1}) \cdots (\sigma c_k \sigma^{-1}),
-> $$
->
-> since the $\sigma^{-1}\sigma$ inserted between consecutive factors cancels. By the one-cycle case,
->
-> $$
-> \sigma c_i \sigma^{-1} = \big(\sigma(a_{i,1})\ \sigma(a_{i,2})\ \cdots\ \sigma(a_{i,r_i})\big),
-> $$
->
-> a cycle of the same length $r_i$. These relabeled cycles are again pairwise disjoint: the entries of $\sigma c_i \sigma^{-1}$ are $\sigma(\{a_{i,1}, \ldots, a_{i,r_i}\})$, and $\sigma$ is injective, so distinct $i$ give disjoint sets.
+> This is Conjugation Relabels a Cycle (Proposition [[§12 Multiplying and Conjugating Cycles#^prop-12-1|§12.1]], [[§12 Multiplying and Conjugating Cycles|§12]]), whose proof treats one cycle and then a product of disjoint cycles $c_1 \cdots c_k$ factor by factor: $\sigma c_1 \cdots c_k \sigma^{-1} = (\sigma c_1 \sigma^{-1}) \cdots (\sigma c_k \sigma^{-1})$, since the $\sigma^{-1}\sigma$ inserted between consecutive factors cancel, and the relabeled cycles are pairwise disjoint because $\sigma$ is injective. Each $\sigma c_i \sigma^{-1}$ is a cycle of the same length as $c_i$, so the cycle type is unchanged.
 
 ^pf-33-1
 
@@ -91,19 +92,10 @@ tags: [group-theory, math493]
 
 *Uses:* [[§33 Conjugacy Classes#^def-33-1|Def. §33.1]], [[§33 Conjugacy Classes#^lem-33-1|§33.1]]
 
-> [!definition] Definition §33.2: Cycle Type
-> Let $\sigma \in S_n$ have disjoint-cycle decomposition $\sigma = c_1 c_2 \cdots c_k$, where every element of $\{1, \ldots, n\}$ occurs in exactly one $c_i$ (so fixed points are written as $1$-cycles), and let $r_i$ be the length of $c_i$, indexed so that $r_1 \geq r_2 \geq \cdots \geq r_k$. The **cycle type** of $\sigma$ is the sequence
->
-> $$
-> \lambda(\sigma) = (r_1, r_2, \ldots, r_k), \qquad r_1 + r_2 + \cdots + r_k = n,
-> $$
->
-> a **partition** of $n$. For example, in $S_5$: $\lambda\big((1\,2\,3)(4\,5)\big) = (3, 2)$; $\lambda\big((1\,2)(3)(4)(5)\big) = (2,1,1,1)$, usually abbreviated $2\,1^3$; $\lambda(e) = (1,1,1,1,1) = 1^5$.
-
-^def-33-2
-
 > [!theorem] Theorem §33.3: Conjugacy Classes in $S_n$ Are Cycle Types
 > For $\sigma, \sigma' \in S_n$: $\sigma$ and $\sigma'$ are conjugate in $S_n$ if and only if $\lambda(\sigma) = \lambda(\sigma')$. Hence the conjugacy classes of $S_n$ are in bijection with the partitions of $n$.
+>
+> *Source: lecture 11/23 (stated); attribution uncertain*
 
 ^thm-33-3
 
@@ -122,7 +114,7 @@ tags: [group-theory, math493]
 > \sigma' = (b_{1,1}\ \cdots\ b_{1,r_1})(b_{2,1}\ \cdots\ b_{2,r_2}) \cdots (b_{k,1}\ \cdots\ b_{k,r_k}).
 > $$
 >
-> Since the cycles of each decomposition are disjoint and together use every element once, the list $a_{1,1}, \ldots, a_{1,r_1}, a_{2,1}, \ldots, a_{k,r_k}$ is an enumeration of $\{1, \ldots, n\}$ without repetition, and likewise for the $b$'s. Define $\tau \in S_n$ by
+> Since the cycles of each decomposition are disjoint and together use every element once, the list $a_{1,1}, \ldots, a_{1,r_1}$, $a_{2,1}, \ldots, a_{k,r_k}$ is an enumeration of $\{1, \ldots, n\}$ without repetition, and likewise for the $b$'s. Define $\tau \in S_n$ by
 >
 > $$
 > \tau(a_{i,j}) = b_{i,j} \qquad (1 \leq i \leq k,\ 1 \leq j \leq r_i);
@@ -131,8 +123,20 @@ tags: [group-theory, math493]
 > this is a well-defined bijection, since it matches the two enumerations entry by entry. By [[§33 Conjugacy Classes#^lem-33-1|Conjugation Relabels the Entries]],
 >
 > $$
-> \tau\sigma\tau^{-1} = \big(\tau(a_{1,1})\ \cdots\ \tau(a_{1,r_1})\big) \cdots \big(\tau(a_{k,1})\ \cdots\ \tau(a_{k,r_k})\big) = (b_{1,1}\ \cdots\ b_{1,r_1}) \cdots (b_{k,1}\ \cdots\ b_{k,r_k}) = \sigma'.
+> \tau\sigma\tau^{-1} = \big(\tau(a_{1,1})\ \cdots\ \tau(a_{1,r_1})\big) \cdots \big(\tau(a_{k,1})\ \cdots\ \tau(a_{k,r_k})\big)
 > $$
+>
+> $$
+> = (b_{1,1}\ \cdots\ b_{1,r_1}) \cdots (b_{k,1}\ \cdots\ b_{k,r_k}) = \sigma'.
+> $$
+>
+> Finally, every partition $(r_1, \ldots, r_k)$ of $n$ is the cycle type of some permutation, for example of
+>
+> $$
+> (1\ \cdots\ r_1)(r_1{+}1\ \cdots\ r_1{+}r_2)\cdots.
+> $$
+>
+> So, by the two directions, $\operatorname{Conj}(\sigma) \mapsto \lambda(\sigma)$ is a well-defined bijection from the conjugacy classes of $S_n$ onto the partitions of $n$.
 
 ^pf-33-3
 
@@ -149,6 +153,8 @@ tags: [group-theory, math493]
 > $$
 >
 > i.e. $\tau = (1\,2\,5\,4\,3)$, and then $\tau\sigma\tau^{-1} = (\tau(1)\ \tau(2)\ \tau(3))(\tau(4)\ \tau(5)) = (2\,5\,1)(3\,4) = \sigma'$. The conjugating element is not unique: one may start each cycle of $\sigma'$ at any of its entries, and permute cycles of equal length among themselves.
+>
+> *Source: not from class; attribution uncertain*
 
 ^ex-33-1
 
@@ -157,6 +163,8 @@ tags: [group-theory, math493]
 
 > [!example] Example §33.2: Conjugacy Classes of $S_3$ and $S_4$
 > $S_3$ has three conjugacy classes, by cycle type: $\{e\}$; the three transpositions $\{(1\,2), (1\,3), (2\,3)\}$; the two $3$-cycles $\{(1\,2\,3), (1\,3\,2)\}$. Sizes $1 + 3 + 2 = 6$. In $S_4$ the cycle types are $1^4$, $2\,1^2$, $2^2$, $3\,1$, $4$, with classes of sizes $1, 6, 3, 8, 6$, summing to $24$. Note that the class sizes need not divide each other, but each divides $|S_n|$ — explained by the [[§30 Orbit–Stabilizer#^thm-30-3|orbit–stabilizer theorem]] in [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]].
+>
+> *Source: WS 3.2; lecture 11/23; attribution uncertain*
 
 ^ex-33-2
 
@@ -198,20 +206,54 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: What the Argument Uses
 > The direction ($\supseteq$) needed the eigenvalues to be *distinct*, which forced diagonalizability. For a repeated eigenvalue the characteristic polynomial no longer determines the conjugacy class: Examples [[§33 Conjugacy Classes#^ex-33-3|§33.3]] and [[§33 Conjugacy Classes#^ex-33-4|§33.4]]. Conjugacy classes in $GL_n(\mathbb{C})$ are classified in general by Jordan normal form, of which this problem is the diagonalizable case.
+>
+> *Source: WS 3.3; attribution uncertain*
 
 ^rem-33-1
 
 > [!example] Example §33.3: The Conjugacy Class of $3I$
-> The diagonal matrix $3I = \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix} \in GL_2(\mathbb{C})$, with the repeated eigenvalue $3$, has conjugacy class $\{3I\}$: for every $S \in GL_2(\mathbb{C})$, $S(3I)S^{-1} = 3\,SS^{-1} = 3I$, since the scalar $3$ can be pulled out of the matrix product. Equivalently, $3I$ commutes with every matrix, so it is [[§35 The Center#^def-35-1|central]] in $GL_2(\mathbb{C})$.
+> The diagonal matrix $3I = \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix} \in GL_2(\mathbb{C})$, with the repeated eigenvalue $3$, has conjugacy class $\{3I\}$: for every $S \in GL_2(\mathbb{C})$, $S(3I)S^{-1} = 3\,SS^{-1} = 3I$, since the scalar $3$ can be pulled out of the matrix product. Equivalently, $3I$ commutes with every matrix, so it is [[§33 Conjugacy Classes#^def-33-4|central]] in $GL_2(\mathbb{C})$ (Definition [[§33 Conjugacy Classes#^def-33-4|§33.4]] below).
+>
+> *Source: lecture 9/9; attribution uncertain*
 
 ^ex-33-3
 
 > [!example] Example §33.4: Same Characteristic Polynomial as $3I$, Not Similar to It
 > Let $J = \begin{pmatrix} 3 & 1 \\ 0 & 3 \end{pmatrix}$. It is upper triangular, so $\det(xI - J) = (x - 3)^2 = \det(xI - 3I)$, and $\det J = 9 \neq 0$, so $J \in GL_2(\mathbb{C})$. But $J$ is not similar to $3I$: by Example [[§33 Conjugacy Classes#^ex-33-3|§33.3]] the only matrix similar to $3I$ is $3I$ itself, and $J \neq 3I$ (their $(1,2)$ entries are $1$ and $0$).
+>
+> *Source: lecture 9/9; attribution uncertain*
 
 ^ex-33-4
 
-*Uses:* [[§33 Conjugacy Classes#^def-33-1|Def. §33.1]], [[§33 Conjugacy Classes#^def-33-3|Def. §33.3]], [[§14 Invariant Subspaces#^ladr-5-11|LADR 5.11]], [[§37 Determinants#^ladr-9-65|LADR 9.65]], [[§37 Determinants#^ladr-9-50|LADR 9.50]]
-
 > [!remark]- Connections
 > - Jordan normal form: [[§32 Consequences of Generalized Eigenspace Decomposition#^ladr-8-46|LADR 8.46 (Jordan form)]].
+
+> [!definition] Definition §33.4: Central Elements
+> Let $G$ be a group and $z \in G$. We say $z$ is **central** in $G$ if $zg = gz$ for all $g \in G$.
+>
+> *Source: WS 3*
+
+^def-33-4
+
+> [!definition] Definition §33.5: The Center $Z(G)$
+> The set of all [[§33 Conjugacy Classes#^def-33-4|central elements]] in $G$ is called the **center** of $G$ and written $Z(G)$.
+>
+> *Source: WS 3*
+
+^def-33-5
+
+> [!theorem] Proposition §33.5: Central iff Singleton Conjugacy Class
+> Let $G$ be a group and $z \in G$. Then $z$ is central in $G$ if and only if $\operatorname{Conj}(z) = \{z\}$.
+>
+> *Source: WS 3.5*
+
+^prop-33-5
+
+> [!proof]+ Proof
+> *Idea:* $gzg^{-1} = z$ for all $g$ is the same as $gz = zg$ for all $g$.
+>
+> For any $z$, $z \in \operatorname{Conj}(z)$ (take $g = e$), so $\operatorname{Conj}(z) = \{z\}$ says exactly that $gzg^{-1} = z$ for every $g \in G$. Multiplying on the right by $g$, this holds iff $gz = zg$ for every $g$, i.e. iff $z$ is central.
+
+^pf-33-5
+
+*Uses:* [[§33 Conjugacy Classes#^def-33-1|Def. §33.1]], [[§33 Conjugacy Classes#^def-33-4|Def. §33.4]]

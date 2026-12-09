@@ -345,7 +345,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > \beta: V \to V^\vee, \qquad \beta(v) = \langle v, \cdot \rangle,
 > $$
 >
-> is an isomorphism of representations (Definition [[§69 Dual Representations#^def-69-4|§69.4]]). So $V \cong V^\vee$.
+> is an isomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) onto the dual representation (Definition [[§69 Dual Representations#^def-69-4|§69.4]]). So $V \cong V^\vee$.
 >
 > *Source: not from class*
 
@@ -364,18 +364,28 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 
 *Uses:* [[§69 Dual Representations#^prop-69-1|§69.1]], [[§10 Invertibility and Isomorphisms#^ladr-3-65|§3.65]], [[§69 Dual Representations#^def-69-4|Def. §69.4]]
 
-> [!example] Example §69.3: The Duals of the Simple Representations of $S_3$
-> Each of the three simple real representations of $S_3$ (Example [[§65 Simple Representations#^ex-65-1|§65.1]]) is isomorphic to its dual.
+> [!example] Example §69.3: The Dual of a One-Dimensional Representation
+> Let $V = k$ be the one-dimensional representation given by a character $\chi: G \to k^\times$, so $g$ acts as multiplication by $\chi(g)$ (Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]). The $1 \times 1$ matrix of $\rho_V(g)$ is $\chi(g)$, and its inverse transpose is $\chi(g)^{-1}$. So $V^\vee$ is the one-dimensional representation given by the character $g \mapsto \chi(g)^{-1}$.
 >
-> 1. $\mathrm{triv}^\vee$ and $\mathrm{sign}^\vee$ are given by the characters $g \mapsto \chi(g)^{-1} = \chi(g)$ (Example [[§69 Dual Representations#^ex-69-5|§69.5]](1)), so they are the trivial and the sign representation again.
-> 2. $U^\vee \cong U$ by Proposition [[§69 Dual Representations#^prop-69-7|§69.7]], with the standard dot product of $\mathbb{R}^3$ restricted to $U$, which permutations of coordinates preserve. Explicitly, $u \mapsto (w \mapsto u \cdot w)$.
->
-> Over $\mathbb{C}$ a representation need not be self-dual: for $\mathbb{Z}/3\mathbb{Z}$, the dual of the representation with character $\zeta^j$ has character $\zeta^{-j}$ (Example [[§69 Dual Representations#^ex-69-5|§69.5]](2)).
-> *$S_3$ thread:* previous Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]].
+> 1. For the [[§61 Representations and Subrepresentations#^ex-61-1|trivial]] and the sign representation, $\chi(g) = \pm 1$ and $\chi(g)^{-1} = \chi(g)$: each of them has the same character as its dual.
+> 2. Let $G = \mathbb{Z}/3\mathbb{Z}$ and $k = \mathbb{C}$, with $\chi(j) = \omega^j$, $\omega = e^{2\pi i/3}$. The dual has the character $j \mapsto \omega^{-j} = \overline{\omega^j}$, the complex conjugate of $\chi$, as in Corollary [[§69 Dual Representations#^cor-69-6|§69.6]](2). Here $V^\vee$ is not isomorphic to $V$. An isomorphism of representations $\varphi: V \to V^\vee$ (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) would satisfy $\varphi(\omega v) = \omega^{-1}\varphi(v)$ for the generator, that is, $\omega\,\varphi(v) = \omega^{-1}\varphi(v)$; with $\varphi(v) \neq 0$ this gives $\omega^2 = 1$, which is false.
 >
 > *Source: not from class*
 
 ^ex-69-3
+
+> [!example] Example §69.4: The Duals of the Simple Representations of $S_3$
+> Each of the simple real representations triv, sign and $U$ of $S_3$ (Example [[§67 Characters of Representations#^ex-67-1|§67.1]]; $U$ is simple by Example [[§65 Simple Representations#^ex-65-1|§65.1]]) is isomorphic to its dual. (These are all of them: Example [[§71 The Character Table#^ex-71-1|§71.1]].)
+>
+> 1. $\mathrm{triv}^\vee$ and $\mathrm{sign}^\vee$ are given by the characters $g \mapsto \chi(g)^{-1} = \chi(g)$ (Example [[§69 Dual Representations#^ex-69-3|§69.3]](1)), so they are the trivial and the sign representation again.
+> 2. $U^\vee \cong U$ by Proposition [[§69 Dual Representations#^prop-69-7|§69.7]], with the standard dot product of $\mathbb{R}^3$ restricted to $U$, which permutations of coordinates preserve. Explicitly, $u \mapsto (w \mapsto u \cdot w)$.
+>
+> Over $\mathbb{C}$ a representation need not be self-dual: for $\mathbb{Z}/3\mathbb{Z}$, the dual of the representation with character $j \mapsto \omega^j$ has character $j \mapsto \omega^{-j}$ (Example [[§69 Dual Representations#^ex-69-3|§69.3]](2)).
+> *$S_3$ thread:* previous Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]].
+>
+> *Source: not from class*
+
+^ex-69-4
 
 > [!remark] Remark: Where the Inverse Comes From
 > By Proposition [[§69 Dual Representations#^prop-69-5|§69.5]], the formula of Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]] reads
@@ -393,7 +403,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > [!remark]- Connections
 > - Quantum Field Theory: the product has the same explanation, $\operatorname{Hom}(V, W) \cong V^{\ast} \otimes W$ as representations, and its invariants are the homomorphisms of representations: [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-9|QFT Thm. §CB.8.9]].
 
-> [!example] Example §69.4: The Dual of a Rotation Representation
+> [!example] Example §69.5: The Dual of a Rotation Representation
 > Let $G = \mathbb{Z}/4\mathbb{Z}$ act on $V = \mathbb{R}^2$, the generator $g$ acting by the rotation by $90^\circ$, $M = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, so that $g(x, y) = (-y, x)$ and $g^{-1}(x, y) = (y, -x)$. For the dual basis $e_1^\ast(x, y) = x$, $e_2^\ast(x, y) = y$ of the standard basis:
 >
 > $$
@@ -410,21 +420,11 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > *Source: not from class*
 
-^ex-69-4
+^ex-69-5
 
 ![[m493-69-4.svg]]
 
-*(Not from lecture; figure added.)* Example [[§69 Dual Representations#^ex-69-4|§69.4]]. Left: the level lines of $f = e_1^\ast$ and a vector $v$ with $f(v) = 2$. Right: the level lines of $g \ast f$. Since $(g \ast f)(gv) = f(g^{-1}gv) = f(v)$, the map $g \ast f$ takes at $gv$ the value that $f$ takes at $v$. So the level lines of $g \ast f$ are the level lines of $f$ moved by $g$. The inverse in the definition is what makes the picture of $f$ move with $g$.
-
-> [!example] Example §69.5: The Dual of a One-Dimensional Representation
-> Let $V = k$ be the one-dimensional representation given by a character $\chi: G \to k^\times$, so $g$ acts as multiplication by $\chi(g)$ (Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]). The $1 \times 1$ matrix of $\rho_V(g)$ is $\chi(g)$, and its inverse transpose is $\chi(g)^{-1}$. So $V^\vee$ is the one-dimensional representation given by the character $g \mapsto \chi(g)^{-1}$.
->
-> 1. For the [[§61 Representations and Subrepresentations#^ex-61-1|trivial]] and the sign representation, $\chi(g) = \pm 1$ and $\chi(g)^{-1} = \chi(g)$: each of them has the same character as its dual.
-> 2. Let $G = \mathbb{Z}/3\mathbb{Z}$ and $k = \mathbb{C}$, with $\chi(j) = \omega^j$, $\omega = e^{2\pi i/3}$. The dual has the character $j \mapsto \omega^{-j} = \overline{\omega^j}$, the complex conjugate of $\chi$, as in Corollary [[§69 Dual Representations#^cor-69-6|§69.6]](2). Here $V^\vee$ is not isomorphic to $V$. An isomorphism of representations $\varphi: V \to V^\vee$ (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) would satisfy $\varphi(\omega v) = \omega^{-1}\varphi(v)$ for the generator, that is, $\omega\,\varphi(v) = \omega^{-1}\varphi(v)$; with $\varphi(v) \neq 0$ this gives $\omega^2 = 1$, which is false.
->
-> *Source: not from class*
-
-^ex-69-5
+*(Not from lecture; figure added.)* Example [[§69 Dual Representations#^ex-69-5|§69.5]]. Left: the level lines of $f = e_1^\ast$ and a vector $v$ with $f(v) = 2$. Right: the level lines of $g \ast f$. Since $(g \ast f)(gv) = f(g^{-1}gv) = f(v)$, the map $g \ast f$ takes at $gv$ the value that $f$ takes at $v$. So the level lines of $g \ast f$ are the level lines of $f$ moved by $g$. The inverse in the definition is what makes the picture of $f$ move with $g$.
 
 ## Annihilators and the Simplicity of the Dual
 
@@ -439,11 +439,9 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > a subset of the dual space $V^\vee$ (Definition [[§69 Dual Representations#^def-69-1|§69.1]]).
 >
-> *Source: PS 10.2*
+> *Source: PS 10.2, which defines $U^\perp$ without giving it a name; Axler calls it the annihilator and writes $U^0$*
 
 ^def-69-5
-
-*Source note.* PS 10.2, which defines $U^\perp$ without giving it a name; Axler calls it the annihilator and writes $U^0$.
 
 The same symbol $U^\perp$ denotes the orthogonal complement for an inner product (Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-2|§63.2]]). That is a subspace of the same space as $U$ and needs an inner product; the annihilator lies in the dual space and needs no extra structure.
 
@@ -493,7 +491,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 > [!proof]+ Proof
 > *Idea:* extend a basis of $U$ to a basis of $V$; the dual basis vectors belonging to the added basis vectors form a basis of $U^\perp$.
 >
-> *(As submitted.)* Let $m = \dim U$ and $n = \dim V$. Choose a basis $v_1, \dots, v_m$ of $U$ and extend it to a basis $v_1, \dots, v_n$ of $V$ ([[§5 Bases#^ladr-2-32|Axler 2.32]]). Let $\varphi_1, \dots, \varphi_n \in V^\vee$ be the dual basis, $\varphi_j(v_k) = \delta_{jk}$ ([[§12 Duality#^ladr-3-112|Axler 3.112]]); it is a basis of $V^\vee$ ([[§12 Duality#^ladr-3-116|Axler 3.116]]). We claim
+> *(As submitted; (1) is Proposition [[§69 Dual Representations#^prop-69-8|§69.8]].)* Let $m = \dim U$ and $n = \dim V$. Choose a basis $v_1, \dots, v_m$ of $U$ and extend it to a basis $v_1, \dots, v_n$ of $V$ ([[§5 Bases#^ladr-2-32|Axler 2.32]]). Let $\varphi_1, \dots, \varphi_n \in V^\vee$ be the dual basis, $\varphi_j(v_k) = \delta_{jk}$ ([[§12 Duality#^ladr-3-112|Axler 3.112]]); it is a basis of $V^\vee$ ([[§12 Duality#^ladr-3-116|Axler 3.116]]). We claim
 >
 > $$
 > U^\perp = \operatorname{span}\{\varphi_{m+1}, \dots, \varphi_n\} .
@@ -516,6 +514,8 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 > $$
 
 ^pf-69-9
+
+*Uses:* [[§5 Bases#^ladr-2-32|§2.32]], [[§12 Duality#^ladr-3-112|§3.112]], [[§12 Duality#^ladr-3-116|§3.116]], [[§69 Dual Representations#^prop-69-8|§69.8]]
 
 *Uses:* [[§5 Bases#^ladr-2-32|§2.32]], [[§12 Duality#^ladr-3-112|§3.112]], [[§12 Duality#^ladr-3-116|§3.116]]
 
@@ -570,9 +570,9 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 > [!proof]+ Proof
 > *Idea:* a subrepresentation $U$ of $V$ strictly between $\{0\}$ and $V$ gives the subrepresentation $U^\perp$ of $V^\vee$ strictly between $\{0\}$ and $V^\vee$; for the converse apply this to $V^\vee$ and use $V^{\vee\vee} \cong V$.
 >
-> *(As submitted; parts (1) and (2) are Propositions [[§69 Dual Representations#^prop-69-8|§69.8]] and [[§69 Dual Representations#^prop-69-9|§69.9]], and the isomorphism $V \cong V^{\vee\vee}$ is Lemma [[§69 Dual Representations#^lem-69-10|§69.10]]. That a representation isomorphic to a simple one is simple is Lemma [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]](4).)*
+> *(As submitted; parts (1) and (2) are Propositions [[§69 Dual Representations#^prop-69-8|§69.8]] and [[§69 Dual Representations#^prop-69-9|§69.9]], and the isomorphism $V \cong V^{\vee\vee}$ is Lemma [[§69 Dual Representations#^lem-69-10|§69.10]]. That a representation isomorphic to a simple one is simple is Lemma [[§65 Simple Representations#^lem-65-1|§65.1]].)*
 >
-> **If $V^\vee$ is simple, then $V$ is simple.** We prove the contrapositive. Suppose $U \subseteq V$ is a subrepresentation with $0 < \dim U < \dim V$. By (1), $U^\perp$ is a subrepresentation of $V^\vee$, and by (2) and $\dim V^\vee = \dim V$ ([[§12 Duality#^ladr-3-111|Axler 3.111]]),
+> **If $V^\vee$ is simple, then $V$ is simple.** We prove the contrapositive. Suppose $U \subseteq V$ is a subrepresentation with $0 < \dim U < \dim V$. By (1), $U^\perp$ is a subrepresentation of $V^\vee$, and by (2) and $\dim V^\vee = \dim V$ (Axler 3.111),
 >
 > $$
 > 0 < \dim U^\perp = \dim V - \dim U < \dim V^\vee .
@@ -584,7 +584,7 @@ The same symbol $U^\perp$ denotes the orthogonal complement for an inner product
 
 ^pf-69-11
 
-*Uses:* [[§69 Dual Representations#^prop-69-8|§69.8]], [[§69 Dual Representations#^prop-69-9|§69.9]], [[§69 Dual Representations#^lem-69-10|§69.10]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]], [[§12 Duality#^ladr-3-111|§3.111]]
+*Uses:* [[§69 Dual Representations#^prop-69-8|§69.8]], [[§69 Dual Representations#^prop-69-9|§69.9]], [[§69 Dual Representations#^lem-69-10|§69.10]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]], [[§12 Duality#^ladr-3-111|§3.111]], [[§65 Simple Representations#^lem-65-1|§65.1]]
 
 The submitted proof of the first direction assumes a subrepresentation $U$ with $0 < \dim U < \dim V$. The remaining way for $V$ not to be simple is $V = \{0\}$; then $V^\vee = \{0\}$ as well, and neither is simple.
 
@@ -605,7 +605,7 @@ The submitted proof of the first direction assumes a subrepresentation $U$ with 
 >
 > Linear maps $V \to V'$ and $W \to W'$ act on $V \otimes W$: apply them to the two factors of each term and expand the result in the bases of $V'$ and $W'$. The fact that is not obvious, and was not proved, is that all of this is independent of the bases.
 >
-> Tensor products are where the product in $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ comes from, but the course will almost always use $\operatorname{Hom}$ instead. Tensor products are essential in quantum mechanics and quantum computing: the state space of several qubits is a tensor product with one factor for each qubit.
+> Tensor products are where the product in $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ comes from, but the course will almost always use $\operatorname{Hom}$ instead (the product of two characters is handled by Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]], with $\operatorname{Hom}(V^\vee, W)$ in place of $V \otimes W$). Tensor products are essential in quantum mechanics and quantum computing: the state space of several qubits is a tensor product with one factor for each qubit.
 >
 > *Source: lecture 11/13; overview only*
 

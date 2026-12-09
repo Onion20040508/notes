@@ -12,7 +12,7 @@ tags: [functional-analysis, hub]
 
 ## Its proof uses
 - [[§30 Boundedness and Continuity#^thm-30-8|Theorem §30.8: ℒ(X, Y) is a Normed Linear Space]]
-- [[§46 The Transpose#^prop-46-9|Proposition §46.9: Composition and Transpose]]
+- [[§46 The Transpose#^prop-46-11|Proposition §46.11: Composition and Transpose]]
 - [[§49 Elementary Spectral Theory#^lem-49-2|Lemma §49.2: Inverses, Products and Commuting Factors]]
 
 ## Used in (Functional Analysis)
@@ -20,6 +20,7 @@ tags: [functional-analysis, hub]
 - [[§49 Elementary Spectral Theory#^prop-49-5|Proposition §49.5: The Resolvent Set is Open and Contains ∣lambda∣ > ∣M∣]]
 - [[§50 The Spectral Radius#^lem-50-1|Lemma §50.1: The Series of the Resolvent for ∣lambda∣ > ∣M∣]]
 - [[§50 The Spectral Radius#^cor-50-6|Corollary §50.6: Where the Series of the Resolvent Converges]]
+- [[§54 The Spectrum of the Transpose#^ex-54-2|Example §54.2: The Spectrum of the Bilateral Shift]]
 
 ## Connections
 - **What it says.** If $\|A\| < 1$ in $\mathcal{L}(X, X)$, $X$ a Banach space, then $I - A$ is invertible, $(I - A)^{-1} = \sum_n A^n$, and $\|(I - A)^{-1}\| \le 1/(1 - \|A\|)$: the geometric series $\frac{1}{1 - x} = \sum x^n$ for operators.

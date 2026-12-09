@@ -13,6 +13,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Motivation
 > Groups arise as sets of maps $X \to X$ preserving some structure on $X$, with group multiplication corresponding to composition. An *action* reverses the viewpoint: starting from an abstract group $G$, it specifies how each element of $G$ is to move the points of a set $X$, compatibly with multiplication.
+>
+> *Source: WS 4; attribution uncertain*
 
 ^rem-25-1
 
@@ -42,7 +44,7 @@ tags: [group-theory, math493]
 > [!definition] Definition §25.3: Arrow Notation
 > - $f: X \to Y$ denotes a **function** from the set $X$ to the set $Y$; the arrow $\to$ goes between *sets*.
 > - $x \mapsto y$ records that the *element* $x$ is sent to the element $y$; e.g. $f: \mathbb{Z} \to \mathbb{Z}$, $n \mapsto n^2$.
-> - $G \curvearrowright X$ denotes a **left action** of the group $G$ on the set $X$, and $X \curvearrowleft G$ a **right action**; the group is written on the side from which it acts, as in the [[§27 Orbits#^def-27-4|orbit spaces]] $G \backslash X$ and $X/G$.
+> - $G \curvearrowright X$ denotes a **left action** of the group $G$ on the set $X$, and $X \curvearrowleft G$ a **right action**; the group is written on the side from which it acts, as in the [[§27 Orbits#^def-27-2|orbit spaces]] $G \backslash X$ and $X/G$.
 >
 > The three are not interchangeable. In particular an action is not a function $G \to X$, which would send group elements to points; it is a function $G \times X \to X$, or equivalently a homomorphism $G \to S_X$ (Actions Are Homomorphisms to $S_X$, [[§25 Actions#^thm-25-3|below]]).
 >
@@ -52,6 +54,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Reading the Axiom
 > The first axiom says that “multiply in $G$, then act” equals “act by $g_2$, then act by $g_1$”: the group product becomes composition of the maps $x \mapsto g \star x$. It has the shape of associativity, and for $G$ acting on itself by multiplication it *is* associativity. In a right action the factors act in the written order, $g_2$ first.
+>
+> *Source: WS 4; attribution uncertain*
 
 ^rem-25-2
 
@@ -69,6 +73,8 @@ tags: [group-theory, math493]
 > 4. $S_n$ acts on $k^n$ by $\sigma \star v = M(\sigma) v$, and on $k[x_1, \ldots, x_n]$ by permuting variables ([[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-3|§20]]); the [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-1|compatibility proved there]] is the first axiom.
 > 5. Every group acts on itself by **left multiplication**, $g \star x = gx$ (the axioms are associativity and $ex = x$), and by **conjugation**, $g \star x = gxg^{-1}$ (the axiom is $c_g \circ c_h = c_{gh}$, [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]]).
 > 6. The **trivial action**: $g \star x = x$ for all $g, x$.
+>
+> *Source: WS 4.7; PS 1.5; PS 3.1(1); PS 3.4(1); attribution uncertain*
 
 ^ex-25-2
 
@@ -99,7 +105,9 @@ tags: [group-theory, math493]
 *Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§25 Actions#^def-25-2|Def. §25.2]], [[§2 First Consequences of the Axioms#^prop-2-4|§2.4]]
 
 > [!remark] Remark: Left and Right Are Interchangeable
-> The proposition (and its mirror image) show that left and right actions carry the same information: inverting the group element converts one into the other. The distinction matters only for bookkeeping the order of composition. The same inversion produces the bijection $gH \mapsto Hg^{-1}$ between left and right cosets ([[§28 Left and Right Cosets#^prop-28-4|§28.4]]).
+> The proposition (and its mirror image) show that left and right actions carry the same information: inverting the group element converts one into the other. The distinction matters only for bookkeeping the order of composition. Inverting the points of $G$, rather than the acting element, produces the bijection $gH \mapsto Hg^{-1}$ between left and right cosets ([[§28 Left and Right Cosets#^prop-28-4|§28.4]]).
+>
+> *Source: WS 4.1; lecture 9/11*
 
 ^rem-25-3
 
@@ -141,13 +149,7 @@ tags: [group-theory, math493]
 >
 > **(1) Action $\Rightarrow$ homomorphism.** There are two things to check.
 >
-> *The values lie in $S_X$.* An element of $S_X$ is a bijection $X \to X$. For each $g$, the map $\hat g: X \to X$ has the two-sided inverse $\widehat{g^{-1}}$ ([[§25 Actions#^prop-25-2|WS 4.2]]): for every $x$,
->
-> $$
-> \widehat{g^{-1}}\big(\hat g(x)\big) = g^{-1} \star (g \star x) = (g^{-1}g) \star x = e \star x = x,
-> $$
->
-> and symmetrically $\hat g\big(\widehat{g^{-1}}(x)\big) = x$. So $\hat g$ is a bijection, i.e. $\hat g \in S_X$, and $\varphi$ is a well-defined map $G \to S_X$.
+> *The values lie in $S_X$.* By Each Group Element Acts Bijectively (Proposition [[§25 Actions#^prop-25-2|§25.2]](2), WS 4.2), each $\hat g$ is a bijection $X \to X$ with inverse $\widehat{g^{-1}}$, i.e. $\hat g \in S_X$, so $\varphi$ is a well-defined map $G \to S_X$.
 >
 > *Products go to products.* The product of $\varphi(g_1)$ and $\varphi(g_2)$ in $S_X$ is the composition $\hat g_1 \circ \hat g_2$. For every $x \in X$,
 >
@@ -157,7 +159,7 @@ tags: [group-theory, math493]
 >
 > Two maps $X \to X$ agreeing at every $x$ are equal, so $\varphi(g_1g_2) = \hat g_1 \circ \hat g_2 = \varphi(g_1)\varphi(g_2)$. Thus the action axiom $(g_1g_2) \star x = g_1 \star (g_2 \star x)$ is *literally* the statement that $\varphi$ carries the product in $G$ to the product in $S_X$.
 >
-> *Consistency with the identity and inverses of $S_X$.* Although automatic for any homomorphism ([[§15 Homomorphisms#^prop-15-1|§15.1]]), it is instructive to see these directly. The identity of $S_X$ is $\operatorname{id}_X$, and $\varphi(e) = \hat e$ satisfies $\hat e(x) = e \star x = x$, so $\varphi(e) = \operatorname{id}_X$: this is the second action axiom. The inverse of $\varphi(g)$ in $S_X$ is the inverse function of $\hat g$, which by the computation above is $\widehat{g^{-1}} = \varphi(g^{-1})$: this is [[§25 Actions#^prop-25-2|WS 4.2]].
+> *Consistency with the identity and inverses of $S_X$.* Although automatic for any homomorphism ([[§15 Homomorphisms#^prop-15-1|§15.1]]), it is instructive to see these directly. The identity of $S_X$ is $\operatorname{id}_X$, and $\varphi(e) = \hat e$ satisfies $\hat e(x) = e \star x = x$, so $\varphi(e) = \operatorname{id}_X$: this is the second action axiom. The inverse of $\varphi(g)$ in $S_X$ is the inverse function of $\hat g$, which by [[§25 Actions#^prop-25-2|WS 4.2]] is $\widehat{g^{-1}} = \varphi(g^{-1})$.
 >
 > **(2) Homomorphism $\Rightarrow$ action.** Let $\varphi: G \to S_X$ be a homomorphism. For each $g$, $\varphi(g)$ is an element of $S_X$, i.e. a map $X \to X$; so $\varphi(g)(x) \in X$ is defined for every $x$, and $g \star x := \varphi(g)(x)$ defines a map $G \times X \to X$. The axioms:
 >
@@ -173,12 +175,16 @@ tags: [group-theory, math493]
 
 *Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§25 Actions#^prop-25-2|§25.2]], [[§3 Basic Examples of Groups#^def-3-5|Def. §3.5]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§15 Homomorphisms#^prop-15-1|§15.1]]
 
+*Uses:* [[§25 Actions#^def-25-1|Def. §25.1]], [[§25 Actions#^prop-25-2|§25.2]], [[§3 Basic Examples of Groups#^def-3-5|Def. §3.5]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§15 Homomorphisms#^prop-15-1|§15.1]]
+
 > [!remark]- Connections
-> - Actions used to manufacture homomorphisms later: [[§31 G Acting on Coset Spaces#^prop-31-1|The Action of G on G/H]], [[§39 Sources of Normal Subgroups#^thm-39-5|§39.5]], [[§43 Simple Groups#^prop-43-10|The Pair-Partition Homomorphism]].
+> - Actions used to manufacture homomorphisms later: [[§31 G Acting on Coset Spaces#^prop-31-1|The Action of G on G/H]], [[§39 Sources of Normal Subgroups#^thm-39-5|§39.5]], [[§41 The First and Second Isomorphism Theorems#^prop-41-3|The Pair-Partition Homomorphism]].
 > - Topological version: for a continuous action each translation is a homeomorphism with inverse the translation by the inverse, [[§13 Group Actions and Orbit Spaces#^lem-13-2|591 Lemma §13.2]], so the homomorphism lands in the homeomorphisms of X.
 
 > [!remark] Remark: From a Function of Two Variables to a Function of One
 > An action is a function of two variables, $G \times X \to X$, $(g, x) \mapsto g \star x$. Freezing the first variable at $g$ leaves a function of one variable, $\hat g = g \star (\,\cdot\,): X \to X$, telling how $g$ moves the points of $X$. So an action produces an assignment $g \mapsto \hat g$ from $G$ to maps $X \to X$. The theorem makes two claims about this assignment: its values are *bijections*, hence elements of $S_X$; and it converts the *multiplication of $G$* into the *operation of $S_X$*, which is composition.
+>
+> *Source: WS 4.3*
 
 ^rem-25-4
 
@@ -194,6 +200,8 @@ tags: [group-theory, math493]
 > **A non-injective example.** Let $G = \mathbb{Z}/4\mathbb{Z}$ act on $X = \{1, 2\}$ by $[k] \star i = i$ if $k$ is even and swapping $1 \leftrightarrow 2$ if $k$ is odd. Then $\varphi([0]) = \varphi([2]) = e$ and $\varphi([1]) = \varphi([3]) = (1\,2)$, so $\operatorname{Ker}\varphi = \{[0], [2]\}$: the element $[2]$ acts trivially, and the action is not faithful.
 >
 > **The cube.** For the rotation group of the cube acting on its six faces ([[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]]), the $90^\circ$ rotation about the vertical axis fixes the top and bottom faces and cycles the four side faces, so $\varphi$ sends it to a $4$-cycle in $S_6$; the $120^\circ$ rotation about a body diagonal cycles the three faces meeting at one end and the three at the other, giving a product of two disjoint $3$-cycles.
+>
+> *Source: lecture 9/18; attribution uncertain*
 
 ^ex-25-3
 
@@ -202,11 +210,15 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Why the Identity Axiom Is What Lands $\varphi$ in $S_X$
 > [[§25 Actions#^thm-25-3|Part (2)]] never used that $\varphi(g)$ is a *bijection*, only that it is a map $X \to X$ and that composition matches multiplication. One could therefore consider assignments $g \mapsto \hat g$ into all maps $X \to X$ respecting products. The [[§25 Actions#^ex-25-1|lecture's example]] of the trivial group acting on $\{0, 1\}$ by $e \star 0 = e \star 1 = 0$ is exactly such an assignment: it sends $e$ to the map $0 \mapsto 0,\ 1 \mapsto 0$, which satisfies $\hat e \circ \hat e = \hat e$ but is not a bijection, so it is *not* an element of $S_X$. The axiom $e \star x = x$ is precisely what forces $\hat e = \operatorname{id}_X$, and then $\widehat{g^{-1}} \circ \hat g = \hat e = \operatorname{id}_X$ forces every $\hat g$ to be a bijection.
+>
+> *Source: WS 4.3; lecture; attribution uncertain*
 
 ^rem-25-5
 
 > [!remark] Remark: Two Languages for One Thing
 > “$G$ acts on $X$” and “there is a homomorphism $G \to S_X$” are interchangeable, and each is useful: the action language describes what happens to points of $X$; the homomorphism language brings in kernels, images, and the results of [[· 4 Homomorphisms and Isomorphisms|Chapter 4]].
+>
+> *Source: WS 4.3*
 
 ^rem-25-6
 
@@ -214,11 +226,15 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §25.4: Kernel of an Action
 > The **kernel** of an action of $G$ on $X$ is the [[§15 Homomorphisms#^def-15-3|kernel]] of the associated homomorphism $\varphi: G \to S_X$, namely $\{g \in G : g \star x = x \text{ for all } x \in X\}$, the elements acting trivially on every point.
+>
+> *Source: lecture 9/18*
 
 ^def-25-4
 
 > [!definition] Definition §25.5: Faithful Action
 > The action is **faithful** if its [[§25 Actions#^def-25-4|kernel]] is $\{e\}$, i.e. if only the identity fixes every point.
+>
+> *Source: lecture 9/18*
 
 ^def-25-5
 
@@ -227,6 +243,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Proposition §25.4: Faithful Actions Embed $G$ in $S_X$
 > If $G$ acts faithfully on $X$, then $\varphi: G \to S_X$ is injective and $G \cong \varphi(G) \leq S_X$. If moreover $|X| = n$, then $G$ is isomorphic to a subgroup of $S_n$.
+>
+> *Source: lecture 9/18; PS 3.1(1)*
 
 ^prop-25-4
 
@@ -284,5 +302,7 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Why Cayley's Theorem Matters, and Why It Is Not the End
 > Cayley's theorem says that “abstract group” and “group of permutations” are the same notion: nothing is lost by studying only subgroups of symmetric groups. Its corollary is the first appearance of the idea behind the second half of the course — every finite group has a faithful [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-7|representation]] by matrices. The embedding is, however, very inefficient: a group of order $n$ is placed inside $S_n$, of order $n!$, or into $n \times n$ matrices. Much of representation theory is about finding the small, informative representations instead.
+>
+> *Source: PS 3.1; attribution uncertain*
 
 ^rem-25-7

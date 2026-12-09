@@ -115,7 +115,7 @@ $$
 
 through the map $\mathrm{PW}$ (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]]). This is a sharper form of WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]]), which only sees $G$ acting on the left (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-9|§76.9]]).
 
-The worksheet's plan. Both sides have dimension $|G|$, by WS 19.4 (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]]). A linear map between spaces of the same finite dimension is bijective as soon as it is injective ([[§10 Invertibility and Isomorphisms#^ladr-3-65|Axler 3.65]]). So it is enough to show that $\mathrm{PW}$ is a homomorphism of representations of $G \times G$ (WS 19.5) and that it is injective (WS 19.6). The worksheet refers to the homework for a direct proof of surjectivity.
+The worksheet's plan. Both sides have dimension $|G|$, by WS 19.4 (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]]). A linear map between spaces of the same finite dimension is bijective as soon as it is injective ([[§10 Invertibility and Isomorphisms#^ladr-3-65|Axler 3.65]]). So it is enough to show that $\mathrm{PW}$ is a homomorphism of representations of $G \times G$ (WS 19.5) and that it is injective (WS 19.6). The worksheet refers to the homework for a direct proof of surjectivity; that is Problem 12.4, Proposition [[§76 The Peter–Weyl Theorem#^prop-76-13|§76.13]] in [[§76 The Peter–Weyl Theorem|§76]].
 
 > [!theorem] Proposition §76.3: $\phi_V$ and the Peter–Weyl Map Commute with $G \times G$
 > Let $G$ be a finite group.
@@ -379,7 +379,7 @@ The theorem contains WS 19.3. On the subgroup $G \times \{e\}$ the action on $\m
 
 *Uses:* [[§76 The Peter–Weyl Theorem#^def-76-1|Def. §76.1]], [[§76 The Peter–Weyl Theorem#^def-76-3|Def. §76.3]], [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]], [[§76 The Peter–Weyl Theorem#^lem-76-9|§76.9]], [[§70 Schur's Lemma and Multiplicities#^lem-70-2|§70.2]]
 
-This is WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]]); the theorem records in addition what multiplication on the right does. It is not a second proof of WS 19.3: the proof of the theorem uses WS 19.4, which was deduced from WS 19.3.
+This is WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]]); the theorem records in addition what multiplication on the right does. With the proof of the theorem given above it is not a second proof of WS 19.3, since that proof uses WS 19.4, which was deduced from WS 19.3; with the direct proof of surjectivity (Proposition [[§76 The Peter–Weyl Theorem#^prop-76-13|§76.13]]) in place of the count of dimensions, it is one.
 
 ![[m493-76-3.svg]]
 
@@ -415,7 +415,7 @@ This is WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposi
 > $$
 >
 > *WS 19.6 in this example.* Suppose the four entries of $\mathrm{PW}(x)$ vanish. In the adapted basis, $\phi_{\mathbb{C}G}(x)$ is the diagonal matrix with these four entries (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]]), so it is $0$; this is step (1). The matrix in the permutation basis is then $0$ as well, and its first column is $\phi_{\mathbb{C}G}(x)(e_0) = (a_0, a_1, a_2, a_3)$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-6|§76.6]]); so $x = 0$, which is step (2). The lecture chose an abelian group so that all blocks are $1 \times 1$; for $S_3$ the adapted basis gives blocks of sizes $1$, $1$, $2$, $2$ (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]], Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]).
-> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]]; next Example [[§78 Characters Separate Conjugacy Classes#^ex-78-2|§78.2]].
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-4|§75.4]]; next Example [[§78 Characters Separate Conjugacy Classes#^ex-78-2|§78.2]].
 >
 > *Source: board 12/2*
 
@@ -454,3 +454,194 @@ This is WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposi
 ![[m493-76-2.svg]]
 
 *(Not from lecture; figure added.)* Example [[§76 The Peter–Weyl Theorem#^ex-76-3|§76.3]] in blocks (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]]). Left: in a basis adapted to $\mathbb{C}S_3 \cong \mathrm{triv} \oplus \mathrm{sign} \oplus U \oplus U$, the matrix of $\phi_{\mathbb{C}S_3}(x)$ has four blocks, and every simple representation has a block. Right: on $V = \mathbb{C}\{1, 2, 3\}$ there are only the blocks of the trivial representation and of $U$. The element $x = \sum_g \operatorname{sgn}(g)\,e_g$ acts by $6$ on the sign representation and by $0$ on the other two, so it acts by $0$ on $V$ and not on $\mathbb{C}S_3$.
+
+## A Direct Proof of Surjectivity
+
+*Source: Problem Set 12, Problems 12.3 and 12.4 (submitted). In the submitted proofs, (12.3.1)–(12.3.3) are the numbered equations of the submission, “Problem 12.3(1)” is Lemma [[§76 The Peter–Weyl Theorem#^lem-76-11|§76.11]], and “Problem 10.3” is Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-17|§70.17]]; that proposition uses the other order of the factors (the transcription note after Definition [[§76 The Peter–Weyl Theorem#^def-76-3|§76.3]]), and a subspace is invariant under one of the two actions exactly when it is invariant under the other, so simplicity is the same for both.*
+
+Theorem [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]] obtains surjectivity from injectivity and a count of dimensions. The problem set proves it directly: the image of $\mathrm{PW}$ is a subrepresentation of a sum of pairwise non-isomorphic simple representations of $G \times G$ that reaches every summand, and such a subrepresentation is everything.
+
+> [!theorem] Lemma §76.11: Subrepresentations of a Sum of Non-Isomorphic Simple Representations
+> Let $H$ be a finite group, $k$ a field with $\mathbb{Q} \subseteq k$, and $T_1, \ldots, T_r$ finite-dimensional simple representations of $H$ over $k$ with $T_i \not\cong T_j$ for $i \neq j$. Let $\pi_j: \bigoplus_i T_i \to T_j$ be the projections, and let $X \subseteq \bigoplus_i T_i$ be a subrepresentation with $\pi_j(X) \neq \{0\}$ for every $j$. Then $X = \bigoplus_i T_i$.
+>
+> *Source: PS 12.3(1)*
+
+^lem-76-11
+
+> [!proof]+ Proof
+> *Idea:* every simple subrepresentation of $X$ maps isomorphically to one $T_j$ and to zero in the others, so it is a whole summand; all summands are reached.
+>
+> *(As submitted.)* Write $T = \bigoplus_{i=1}^r T_i$, whose elements are tuples $(t_1, \dots, t_r)$ with $t_i \in T_i$, and on which $H$ acts componentwise: $h \cdot (t_1, \dots, t_r) = (h t_1, \dots, h t_r)$.
+>
+> **The projections.** For each $j$, $\pi_j(t_1, \dots, t_r) = t_j$ is linear, and
+>
+> $$
+> \pi_j\big(h \cdot (t_1, \dots, t_r)\big) = h t_j = h \cdot \pi_j(t_1, \dots, t_r) ,
+> $$
+>
+> so $\pi_j \colon T \to T_j$ is a homomorphism of representations. Hence $\pi_j(X)$ is a subrepresentation of $T_j$: it is a subspace, and $h \cdot \pi_j(x) = \pi_j(h \cdot x) \in \pi_j(X)$ for $x \in X$, since $h \cdot x \in X$. By hypothesis $\pi_j(X) \neq 0$, and $T_j$ is simple, so
+>
+> $$
+> \pi_j(X) = T_j \qquad (j = 1, \dots, r) . \tag{12.3.1}
+> $$
+>
+> **Decomposing $X$.** $X$ is a subspace of the finite-dimensional space $T$, and it is a representation of $H$. Since $k \supseteq \mathbb{Q}$, $|H| \neq 0$ in $k$. By Maschke's theorem, applied repeatedly (by induction on dimension), $X$ is an internal direct sum
+>
+> $$
+> X = X_1 \oplus \dots \oplus X_m \tag{12.3.2}
+> $$
+>
+> of simple subrepresentations $X_1, \dots, X_m$.
+>
+> **Simple subrepresentations of $T$.** Let $S \subseteq T$ be a simple subrepresentation. Since $S \neq 0$, it contains some $(t_1, \dots, t_r) \neq 0$, and some component $t_j \neq 0$; thus $\pi_j|_S \colon S \to T_j$ is not the zero map. It is a homomorphism of representations between simple representations, so by Schur's lemma (WS 17.2) it is an isomorphism. Hence
+>
+> $$
+> \text{every simple subrepresentation } S \subseteq T \text{ satisfies } S \cong T_j \text{ for some } j . \tag{12.3.3}
+> $$
+>
+> In particular, each $X_k$ in (12.3.2) is isomorphic to some $T_j$.
+>
+> **Each $X_k$ is one of the summands.** For each $j$, let
+>
+> $$
+> T_j' = \{(0, \dots, 0, t_j, 0, \dots, 0) : t_j \in T_j\} \subseteq T
+> $$
+>
+> be the $j$-th summand, the set of tuples whose $i$-th entry is $0$ for all $i \neq j$; it is a subrepresentation of $T$, and $\pi_j|_{T_j'} \colon T_j' \to T_j$ is an isomorphism of representations, so $T_j'$ is simple. Fix $k$, and let $j$ be such that $X_k \cong T_j$, by (12.3.3). For $i \neq j$, $\pi_i|_{X_k} \colon X_k \to T_i$ is a homomorphism between simple representations, so by Schur's lemma (WS 17.2) it is either zero or an isomorphism. If it were an isomorphism, then $T_i \cong X_k \cong T_j$, contradicting $T_i \not\cong T_j$. Hence $\pi_i|_{X_k} = 0$ for all $i \neq j$, that is, every element of $X_k$ has $i$-th entry $0$ for all $i \neq j$, so $X_k \subseteq T_j'$. Since $X_k$ is a nonzero subrepresentation of the simple representation $T_j'$, $X_k = T_j'$. Thus for each $k$ there is an index $j(k)$ with
+>
+> $$
+> X_k = T_{j(k)}' .
+> $$
+>
+> **$X$ is a sum of summands.** If $k \neq l$ and $j(k) = j(l)$, then $X_k = X_l$; but the sum (12.3.2) is direct, so $X_k = X_k \cap X_l = \{0\}$, contradicting that $X_k$ is simple, hence nonzero. So $k \mapsto j(k)$ is injective, and with $J = \{j(1), \dots, j(m)\}$,
+>
+> $$
+> X = \bigoplus_{j \in J} T_j' .
+> $$
+>
+> **Every summand occurs.** If $j \notin J$, then every element of $X = \bigoplus_{i \in J} T_i'$ has $j$-th entry $0$, so $\pi_j(X) = 0$, contradicting (12.3.1). Hence $J = \{1, \dots, r\}$ and
+>
+> $$
+> X = \bigoplus_{j=1}^r T_j' = \bigoplus_{i=1}^r T_i .
+> $$
+
+^pf-76-11
+
+> [!example] Example §76.4: Isomorphic Summands Allow a Diagonal
+> For the trivial group $H = \{e\}$ and $T = k$, the diagonal $X = \{(a, a) : a \in k\}$ is a subrepresentation of $T \oplus T$ with nonzero projections onto both summands, and $X \neq T \oplus T$. So Lemma [[§76 The Peter–Weyl Theorem#^lem-76-11|§76.11]] needs $T_i \not\cong T_j$.
+>
+> *Source: PS 12.3(2)*
+
+^ex-76-4
+
+> [!proof]+ Proof
+> *(As submitted.)* Let $H = \{e\}$ be the trivial group, and let $T = k$ with $e$ acting as the identity. Since $T$ is one-dimensional, its only subspaces are $\{0\}$ and $T$, so $T$ is simple. Take $T_1 = T_2 = T$, so that $T \oplus T = k^2$, with summands the $x$-axis $\{(a, 0)\}$ and the $y$-axis $\{(0, b)\}$; here $T_1 \cong T_2$. Let
+>
+> $$
+> X = \{(a, a) : a \in k\} \subseteq T \oplus T .
+> $$
+>
+> **$X$ is a subrepresentation.** $X$ is a subspace, and the only element of $H$ acts as the identity, so $X$ is preserved by $H$.
+>
+> **Both projections are nonzero.** $(1, 1) \in X$, and $\pi_1(1, 1) = 1 \neq 0$, $\pi_2(1, 1) = 1 \neq 0$. Hence $\pi_1(X) \neq 0$ and $\pi_2(X) \neq 0$.
+>
+> **$X$ is proper.** $(1, 0) \in T \oplus T$ but $(1, 0) \notin X$, since its two entries differ. So $X \subsetneq T \oplus T$.
+>
+> Thus $X$ is a subrepresentation of $T \oplus T$ with nonzero projection onto both summands, yet $X \neq T \oplus T$. So the conclusion of (1) fails when $T_i \cong T_j$ for some $i \neq j$, and that assumption is necessary.
+
+^pf-ex-76-4
+
+> [!theorem] Lemma §76.12: The Representations $\operatorname{Hom}(S_i, S_i)$ of $G \times G$ Are Pairwise Non-Isomorphic
+> Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. For $i \neq j$, $\operatorname{Hom}(S_i, S_i) \not\cong \operatorname{Hom}(S_j, S_j)$ as representations of $G \times G$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-3|§76.3]]).
+>
+> *Source: PS 12.4(1)*
+
+^lem-76-12
+
+> [!proof]+ Proof
+> *Idea:* restricted to $G \times \{e\}$, $\operatorname{Hom}(S_i, S_i) \cong S_i^{\oplus\dim S_i}$, and these are not isomorphic for different $i$.
+>
+> *(As submitted.)* Write $\rho_i = \rho_{S_i}$ and $d_i = \dim S_i \geq 1$; $S_i \neq 0$ since it is simple. Recall that $G \times G$ acts on $\operatorname{Hom}(S_i, S_i)$ by $(h_1, h_2) \ast \alpha = \rho_i(h_1) \circ \alpha \circ \rho_i(h_2^{-1})$.
+>
+> **Restricting to $G \times \{e\}$.** Taking $h_2 = e$, the rule $g \cdot \alpha = (g, e) \ast \alpha = \rho_i(g) \circ \alpha$ makes $\operatorname{Hom}(S_i, S_i)$ a representation of $G$. If $\beta \colon \operatorname{Hom}(S_i, S_i) \to \operatorname{Hom}(S_j, S_j)$ is an isomorphism of $(G \times G)$-representations, then in particular $\beta\big((g, e) \ast \alpha\big) = (g, e) \ast \beta(\alpha)$ for all $g \in G$, so $\beta$ is also an isomorphism of these $G$-representations.
+>
+> **$\operatorname{Hom}(S_i, S_i) \cong S_i^{\oplus d_i}$ as $G$-representations.** Fix a basis $f_1, \dots, f_{d_i}$ of $S_i$ and define
+>
+> $$
+> \Theta \colon \operatorname{Hom}(S_i, S_i) \to S_i^{\oplus d_i} , \qquad \Theta(\alpha) = \big(\alpha(f_1), \dots, \alpha(f_{d_i})\big) .
+> $$
+>
+> $\Theta$ is linear, and it is bijective since a linear map may be prescribed arbitrarily on a basis. For $g \in G$,
+>
+> $$
+> \Theta\big(\rho_i(g) \circ \alpha\big) = \big(\rho_i(g)\, \alpha(f_1), \dots, \rho_i(g)\, \alpha(f_{d_i})\big) = g \cdot \Theta(\alpha) ,
+> $$
+>
+> where $G$ acts on $S_i^{\oplus d_i}$ componentwise. Hence $\Theta$ is an isomorphism of $G$-representations.
+>
+> **$\operatorname{Hom}(S_i, S_i) \not\cong \operatorname{Hom}(S_j, S_j)$.** Let $i \neq j$ and suppose $\operatorname{Hom}(S_i, S_i) \cong \operatorname{Hom}(S_j, S_j)$ as $(G \times G)$-representations. By the two preceding paragraphs, there is an isomorphism of $G$-representations $\gamma \colon S_i^{\oplus d_i} \to S_j^{\oplus d_j}$. Then $\alpha \mapsto \gamma \circ \alpha$ is a linear isomorphism $\operatorname{Hom}_G(S_i, S_i^{\oplus d_i}) \to \operatorname{Hom}_G(S_i, S_j^{\oplus d_j})$, with inverse $\alpha \mapsto \gamma^{-1} \circ \alpha$, so
+>
+> $$
+> \dim \operatorname{Hom}_G\big(S_i, S_i^{\oplus d_i}\big) = \dim \operatorname{Hom}_G\big(S_i, S_j^{\oplus d_j}\big) .
+> $$
+>
+> Since $S_i \not\cong S_j$ are simple, WS 17.5 (applied to the list $S_i, S_j$) gives
+>
+> $$
+> \dim \operatorname{Hom}_G\big(S_i, S_i^{\oplus d_i}\big) = 1 \cdot d_i = d_i , \qquad \dim \operatorname{Hom}_G\big(S_i, S_j^{\oplus d_j}\big) = 1 \cdot 0 + 0 \cdot d_j = 0 .
+> $$
+>
+> Hence $d_i = 0$, contradicting $d_i \geq 1$. Therefore $\operatorname{Hom}(S_i, S_i) \not\cong \operatorname{Hom}(S_j, S_j)$ as $(G \times G)$-representations.
+
+^pf-76-12
+
+The isomorphism $\operatorname{Hom}(S_i, S_i) \cong S_i^{\oplus\dim S_i}$ of $G$-representations in this proof is Lemma [[§76 The Peter–Weyl Theorem#^lem-76-9|§76.9]].
+
+> [!theorem] Proposition §76.13: The Peter–Weyl Map Is Surjective
+> Let $G$ be a finite group. The Peter–Weyl map $\mathrm{PW}: \mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-4|§76.4]]) is surjective.
+>
+> *Source: PS 12.4(2)*
+
+^prop-76-13
+
+> [!proof]+ Proof
+> *Idea:* Lemma [[§76 The Peter–Weyl Theorem#^lem-76-11|§76.11]] for $H = G \times G$ and $T_i = \operatorname{Hom}(S_i, S_i)$, applied to the image of $\mathrm{PW}$; it reaches every summand because $\phi_{S_i}(e_e) = \mathrm{Id}_{S_i}$.
+>
+> *(As submitted.)* Let $T = \bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i)$, with projections $\pi_i \colon T \to \operatorname{Hom}(S_i, S_i)$, and let $X = \mathrm{PW}(\mathbb{C} G) \subseteq T$ be the image of $\mathrm{PW}$. We apply Problem 12.3(1) with $H = G \times G$, $k = \mathbb{C}$, and $T_i = \operatorname{Hom}(S_i, S_i)$.
+>
+> **The hypotheses on $H$ and the $T_i$.** $H = G \times G$ is finite, and $\mathbb{C} \supseteq \mathbb{Q}$. Each $T_i = \operatorname{Hom}(S_i, S_i)$ is a simple $(G \times G)$-representation by Problem 10.3, and $T_i \not\cong T_j$ for $i \neq j$ by (1).
+>
+> **$X$ is a subrepresentation.** $X$ is a subspace, being the image of a linear map. If $x = \mathrm{PW}(y) \in X$ with $y \in \mathbb{C} G$ and $(h_1, h_2) \in G \times G$, then since $\mathrm{PW}$ is a map of $(G \times G)$-representations,
+>
+> $$
+> (h_1, h_2) \cdot x = (h_1, h_2) \cdot \mathrm{PW}(y) = \mathrm{PW}\big((h_1, h_2) \cdot y\big) \in X .
+> $$
+>
+> **Each projection of $X$ is nonzero.** By the definition of $\mathrm{PW}$, $\pi_i \circ \mathrm{PW} = \phi_{S_i}$. For the identity $e \in G$,
+>
+> $$
+> \pi_i\big(\mathrm{PW}(e_e)\big) = \phi_{S_i}(e_e) = \rho_{S_i}(e) = \mathrm{Id}_{S_i} \neq 0 ,
+> $$
+>
+> since $S_i \neq 0$. Hence $\pi_i(X) \neq 0$ for each $i$.
+>
+> **Conclusion.** By Problem 12.3(1), $X = T$, i.e.,
+>
+> $$
+> \mathrm{PW}(\mathbb{C} G) = \bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i) ,
+> $$
+>
+> so $\mathrm{PW}$ is surjective.
+
+^pf-76-13
+
+*Uses:* [[§76 The Peter–Weyl Theorem#^lem-76-11|§76.11]]
+
+With injectivity (WS 19.6, Proposition [[§76 The Peter–Weyl Theorem#^prop-76-7|§76.7]]) this proves Theorem [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]] again without counting dimensions; read backwards, the count of dimensions then gives $|G| = \sum_i (\dim S_i)^2$ (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]]) once more.
+
+> [!remark] Remark: Beyond Finite Groups
+> According to the problem set, this proof adapts to every group $G$: for any finite list $S_1, \ldots, S_r$ of pairwise non-isomorphic simple complex representations, the map $\mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$ is surjective. The adaptation (in particular of Problem 10.3) is not carried out there or in these notes.
+>
+> *Source: PS 12.4*
+
+^rem-76-1

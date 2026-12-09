@@ -18,7 +18,7 @@ tags: [differentiable-manifolds, math591]
 > (\alpha \wedge \beta)(v^1, \ldots, v^{k+l}) = \sum_{\sigma \in \mathrm{Sh}(k, l)} \operatorname{sgn}(\sigma)\, \alpha\big(v^{\sigma(1)}, \ldots, v^{\sigma(k)}\big)\, \beta\big(v^{\sigma(k+1)}, \ldots, v^{\sigma(k+l)}\big) ,
 > $$
 >
-> the sum over all $(k, l)$-shuffles (Definition [[§76 Shuffles#^def-76-1|§76.1]]). It is a linear $(k + l)$-form, $\alpha \wedge \beta \in \Lambda^{k+l} V^{\ast}$ (Proposition [[§77 The Wedge Product#^prop-77-2|§77.2]](3)).
+> the sum over all $(k, l)$-shuffles (Definition [[§76 Shuffles#^def-76-1|§76.1]]). It is a linear $(k + l)$-form, $\alpha \wedge \beta \in \Lambda^{k+l} V^{\ast}$ (Proposition [[§77 The Wedge Product#^prop-77-3|§77.3]](3)).
 >
 > *Lee: Ch. 14, The Wedge Product*
 
@@ -31,7 +31,7 @@ Degrees add under multiplication, as a degree should. Each term of the sum hands
 
 **Transcription note (Lecture 29).** The board wrote $(-1)^\sigma$ for $\operatorname{sgn}(\sigma)$, lower labels $v_{\sigma(1)}, \ldots$ for the vectors, and $r_{\sigma(1)}, \ldots, r_{\sigma(k)}$ in the entries of $\alpha$, which are $v^{\sigma(1)}, \ldots, v^{\sigma(k)}$.
 
-One can also sum over all permutations of $\{1, \ldots, k+l\}$ instead of the shuffles, but then there are many repetitions: in each term the entries of $\alpha$, and those of $\beta$, can be put into increasing order at the price of a sign. This, and the algebraic meaning of the formula, are made precise next. Lecture 29 presented the algebraic description for conceptual understanding only; it is not used in computations. Lecture 30 returned to it to answer a question left from Lecture 29: why is $\alpha \wedge \beta$ alternating, which the shuffle formula does not show at a glance? The answer is Proposition [[§77 The Wedge Product#^prop-77-2|§77.2]]: the shuffle sum is a multiple of the skew-symmetrization of $\alpha \otimes \beta$, and a skew-symmetrization is always alternating.
+One can also sum over all permutations of $\{1, \ldots, k+l\}$ instead of the shuffles, but then there are many repetitions: in each term the entries of $\alpha$, and those of $\beta$, can be put into increasing order at the price of a sign. This, and the algebraic meaning of the formula, are made precise next. Lecture 29 presented the algebraic description for conceptual understanding only; it is not used in computations. Lecture 30 returned to it to answer a question left from Lecture 29: why is $\alpha \wedge \beta$ alternating, which the shuffle formula does not show at a glance? The answer is Proposition [[§77 The Wedge Product#^prop-77-3|§77.3]]: the shuffle sum is a multiple of the skew-symmetrization of $\alpha \otimes \beta$, and a skew-symmetrization is always alternating.
 
 > [!definition] Definition §77.2: Tensor Product of Multilinear Maps
 > Let $S : V^k \to \mathbb{R}$ and $T : V^l \to \mathbb{R}$ be multilinear. Their **tensor product** is the map $S \otimes T : V^{k+l} \to \mathbb{R}$,
@@ -67,7 +67,32 @@ $S \otimes T$ is linear in each of the first $k$ entries because $S$ is, and in 
 
 *(Lecture 29 named the map and described it as the natural projection onto the completely antisymmetric maps; Lecture 30 wrote the formula, in the letters of the remark [[§76 Shuffles#^rem-76-1|Notation of Lecture 30]], and called the map the antisymmetrizer. Lee calls it alternation and writes $\operatorname{Alt}$.)* Each $T^\pi$ is multilinear, so $\mathcal{A}(T)$ is multilinear, and $\mathcal{A}$ is a linear map from the space of multilinear maps $V^n \to \mathbb{R}$ to itself.
 
-> [!theorem] Lemma §77.1: The Skew-Symmetrizer Projects onto the Forms
+> [!theorem] Lemma §77.1: Rearranging Twice
+> Let $T : V^n \to \mathbb{R}$ be multilinear and $\pi, \mu \in S_n$, with $T^\pi$ as in Definition [[§77 The Wedge Product#^def-77-3|§77.3]]. Then
+>
+> $$
+> (T^\pi)^\mu = T^{\mu \circ \pi} .
+> $$
+>
+> *Source: not from lecture · filled in*
+
+^lem-77-1
+
+> [!proof]+ Proof
+> *(Added to keep track of the order of composition.)* Let $v^1, \ldots, v^n \in V$ and put $w^i = v^{\mu(i)}$. By Definition [[§77 The Wedge Product#^def-77-3|§77.3]], applied first to $T^\pi$ and $\mu$ and then to $T$ and $\pi$,
+>
+> $$
+> \begin{aligned}
+> (T^\pi)^\mu(v^1, \ldots, v^n) &= T^\pi(w^1, \ldots, w^n) = T\big(w^{\pi(1)}, \ldots, w^{\pi(n)}\big) \\
+> &= T\big(v^{\mu(\pi(1))}, \ldots, v^{\mu(\pi(n))}\big) = T^{\mu \circ \pi}(v^1, \ldots, v^n) .
+> \end{aligned}
+> $$
+
+^pf-77-1
+
+*Uses:* [[§77 The Wedge Product#^def-77-3|Def. §77.3]]
+
+> [!theorem] Lemma §77.2: The Skew-Symmetrizer Projects onto the Forms
 > Let $T : V^n \to \mathbb{R}$ be multilinear and $\mathcal{A}$ the skew-symmetrizer (Definition [[§77 The Wedge Product#^def-77-3|§77.3]]).
 >
 > 1. $\mathcal{A}(T)$ is alternating: $\mathcal{A}(T) \in \Lambda^n V^{\ast}$.
@@ -77,19 +102,12 @@ $S \otimes T$ is linear in each of the first $k$ entries because $S$ is, and in 
 >
 > *Lee: Proposition 14.3*
 
-^lem-77-1
+^lem-77-2
 
 > [!proof]+ Proof
-> *(Lecture 30 proved (1), by the change of variables in the sum used below, and observed (2). The rule for rearranging twice is added to keep track of the order of composition.)* *A rule for rearranging twice.* For $\pi, \mu \in S_n$, $(T^\pi)^\mu = T^{\mu \circ \pi}$. Indeed, put $w^i = v^{\mu(i)}$; then
+> *(Lecture 30 proved (1), by the change of variables in the sum used below, and observed (2).)*
 >
-> $$
-> \begin{aligned}
-> (T^\pi)^\mu(v^1, \ldots, v^n) &= T^\pi(w^1, \ldots, w^n) = T\big(w^{\pi(1)}, \ldots, w^{\pi(n)}\big) \\
-> &= T\big(v^{\mu(\pi(1))}, \ldots, v^{\mu(\pi(n))}\big) = T^{\mu \circ \pi}(v^1, \ldots, v^n) .
-> \end{aligned}
-> $$
->
-> (1) Let $\mu \in S_n$. By the rule, and since $\operatorname{sgn}(\pi) = \operatorname{sgn}(\mu)\, \operatorname{sgn}(\mu \circ \pi)$ (Proposition [[§11 Topological Groups and Classical Matrix Groups#^prop-11-2|§11.2]](1), with $\operatorname{sgn}(\mu)^2 = 1$),
+> (1) Let $\mu \in S_n$. By Lemma [[§77 The Wedge Product#^lem-77-1|§77.1]], $(T^\pi)^\mu = T^{\mu \circ \pi}$ for every $\pi \in S_n$; and since $\operatorname{sgn}(\pi) = \operatorname{sgn}(\mu)\, \operatorname{sgn}(\mu \circ \pi)$ (Proposition [[§11 Topological Groups and Classical Matrix Groups#^prop-11-2|§11.2]](1), with $\operatorname{sgn}(\mu)^2 = 1$),
 >
 > $$
 > \mathcal{A}(T)^\mu = \frac{1}{n!} \sum_{\pi \in S_n} \operatorname{sgn}(\pi)\, T^{\mu \circ \pi} = \operatorname{sgn}(\mu)\, \frac{1}{n!} \sum_{\pi \in S_n} \operatorname{sgn}(\mu \circ \pi)\, T^{\mu \circ \pi} = \operatorname{sgn}(\mu)\, \mathcal{A}(T) ;
@@ -101,9 +119,9 @@ $S \otimes T$ is linear in each of the first $k$ entries because $S$ is, and in 
 >
 > *The projection.* By (1) the image of $\mathcal{A}$ lies in $\Lambda^n V^{\ast}$, and by (2) every element of $\Lambda^n V^{\ast}$ is its own image. Applying (2) to the alternating map $\mathcal{A}(T)$ gives $\mathcal{A}(\mathcal{A}(T)) = \mathcal{A}(T)$.
 
-^pf-77-1
+^pf-77-2
 
-*Uses:* [[§11 Topological Groups and Classical Matrix Groups#^prop-11-2|§11.2]], [[§75 Multilinear Algebra#^lem-75-1|§75.1]]
+*Uses:* [[§11 Topological Groups and Classical Matrix Groups#^prop-11-2|§11.2]], [[§75 Multilinear Algebra#^lem-75-1|§75.1]], [[§77 The Wedge Product#^lem-77-1|§77.1]]
 
 **Transcription note (Lecture 30).** On the board the proof of (1) reads: for $\tau \in S_n$,
 
@@ -111,9 +129,9 @@ $$
 A(\psi)(v_{\tau(1)}, \ldots, v_{\tau(n)}) = \frac{1}{n!} \sum_\sigma (-1)^\sigma\, \psi(v_{\sigma(\tau(1))}, \ldots, v_{\sigma(\tau(n))}) ;
 $$
 
-then $\mu = \sigma \circ \tau$ is substituted, with $(-1)^{\mu \circ \tau^{-1}} = (-1)^\mu (-1)^\tau$, and the sum over $\mu$ gives $(-1)^\tau A(\psi)(v_1, \ldots, v_n)$. The subscripts compose in the other order: with $w_i = v_{\tau(i)}$ one has $w_{\sigma(i)} = v_{\tau(\sigma(i))}$, so the substitution is $\mu = \tau \circ \sigma$, which is the rule $(T^\pi)^\mu = T^{\mu \circ \pi}$ of the proof above. The argument is not affected: $\sigma \mapsto \tau \circ \sigma$ is also a bijection of $S_n$, and $\operatorname{sgn}(\tau \circ \sigma) = \operatorname{sgn}(\tau)\,\operatorname{sgn}(\sigma)$.
+then $\mu = \sigma \circ \tau$ is substituted, with $(-1)^{\mu \circ \tau^{-1}} = (-1)^\mu (-1)^\tau$, and the sum over $\mu$ gives $(-1)^\tau A(\psi)(v_1, \ldots, v_n)$. The subscripts compose in the other order: with $w_i = v_{\tau(i)}$ one has $w_{\sigma(i)} = v_{\tau(\sigma(i))}$, so the substitution is $\mu = \tau \circ \sigma$, which is the rule $(T^\pi)^\mu = T^{\mu \circ \pi}$ of Lemma [[§77 The Wedge Product#^lem-77-1|§77.1]]. The argument is not affected: $\sigma \mapsto \tau \circ \sigma$ is also a bijection of $S_n$, and $\operatorname{sgn}(\tau \circ \sigma) = \operatorname{sgn}(\tau)\,\operatorname{sgn}(\sigma)$.
 
-> [!theorem] Proposition §77.2: The Wedge Product as a Skew-Symmetrized Tensor Product
+> [!theorem] Proposition §77.3: The Wedge Product as a Skew-Symmetrized Tensor Product
 > Let $\alpha \in \Lambda^k V^{\ast}$ and $\beta \in \Lambda^l V^{\ast}$.
 >
 > 1. The wedge product (Definition [[§77 The Wedge Product#^def-77-1|§77.1]]) is also the sum over all permutations, divided by $k!\, l!$:
@@ -132,7 +150,7 @@ then $\mu = \sigma \circ \tau$ is substituted, with $(-1)^{\mu \circ \tau^{-1}} 
 >
 > *Lee: Ch. 14, The Wedge Product*
 
-^prop-77-2
+^prop-77-3
 
 > [!proof]+ Proof
 > *((1) was stated in Lecture 29, and (2) in the form $\alpha \wedge \beta = \mathcal{A}(\alpha \otimes \beta)$. Lecture 30 stated (2) with its factor, as the lemma $A(\alpha \otimes \beta) = \frac{k!\, l!}{(k+l)!}\, \alpha \wedge \beta$, and proved it in outline by the factorization of Lemma [[§76 Shuffles#^lem-76-1|§76.1]](3). This is that proof with the details filled in; in the board's letters, $\pi, \sigma, \tau, \tau'$ below are $\sigma, s, \lambda, \tau$.)* Write $n = k + l$.
@@ -157,14 +175,14 @@ then $\mu = \sigma \circ \tau$ is substituted, with $(-1)^{\mu \circ \tau^{-1}} 
 >
 > (2) By Definitions [[§77 The Wedge Product#^def-77-2|§77.2]] and [[§77 The Wedge Product#^def-77-3|§77.3]], $(\alpha \otimes \beta)^\pi(v^1, \ldots, v^n) = \alpha\big(v^{\pi(1)}, \ldots, v^{\pi(k)}\big)\, \beta\big(v^{\pi(k+1)}, \ldots, v^{\pi(n)}\big)$, so the sum in (1) is $\sum_\pi \operatorname{sgn}(\pi)\, (\alpha \otimes \beta)^\pi = n!\, \mathcal{A}(\alpha \otimes \beta)$. Dividing by $k!\, l!$ gives (2).
 >
-> (3) $\mathcal{A}(\alpha \otimes \beta) \in \Lambda^n V^{\ast}$ by Lemma [[§77 The Wedge Product#^lem-77-1|§77.1]](1), and $\Lambda^n V^{\ast}$ is a vector space; so (3) follows from (2).
+> (3) $\mathcal{A}(\alpha \otimes \beta) \in \Lambda^n V^{\ast}$ by Lemma [[§77 The Wedge Product#^lem-77-2|§77.2]](1), and $\Lambda^n V^{\ast}$ is a vector space; so (3) follows from (2).
 
-^pf-77-2
+^pf-77-3
 
-*Uses:* [[§76 Shuffles#^lem-76-1|§76.1]], [[§75 Multilinear Algebra#^lem-75-1|§75.1]], [[§11 Topological Groups and Classical Matrix Groups#^prop-11-2|§11.2]], [[§77 The Wedge Product#^def-77-2|Def. §77.2]], [[§77 The Wedge Product#^def-77-3|Def. §77.3]], [[§77 The Wedge Product#^lem-77-1|§77.1]]
+*Uses:* [[§76 Shuffles#^lem-76-1|§76.1]], [[§75 Multilinear Algebra#^lem-75-1|§75.1]], [[§11 Topological Groups and Classical Matrix Groups#^prop-11-2|§11.2]], [[§77 The Wedge Product#^def-77-2|Def. §77.2]], [[§77 The Wedge Product#^def-77-3|Def. §77.3]], [[§77 The Wedge Product#^lem-77-2|§77.2]]
 
 > [!remark] Remark: Two Conventions for the Wedge Product
-> The board of Lecture 29 wrote $\alpha \wedge \beta = \mathcal{A}(\alpha \otimes \beta)$: take the tensor product, then its skew-symmetric part. With $\mathcal{A}$ normalized as a projection (Lemma [[§77 The Wedge Product#^lem-77-1|§77.1]]), this holds up to the factor $\binom{k+l}{k}$ of Proposition [[§77 The Wedge Product#^prop-77-2|§77.2]](2). Lee defines the wedge product by the formula with the factor and calls this the *determinant convention*: the factor is what makes $\varepsilon^{a_1} \wedge \cdots \wedge \varepsilon^{a_k}$ equal to the determinant $\varepsilon^A$ with no factorials (Proposition [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]](4)), and it is the convention of the shuffle formula of Definition [[§77 The Wedge Product#^def-77-1|§77.1]], which has no factorials at all. Some books, for example Kobayashi–Nomizu, define the product as $\mathcal{A}(\alpha \otimes \beta)$ without the factor (the *Alt convention*); their wedge product differs from this one by the constant $\binom{k+l}{k}$. Lecture 30 wrote the relation with its factor, $A(\alpha \otimes \beta) = \frac{k!\, l!}{(k+l)!}\, \alpha \wedge \beta$, which is Proposition [[§77 The Wedge Product#^prop-77-2|§77.2]](2).
+> The board of Lecture 29 wrote $\alpha \wedge \beta = \mathcal{A}(\alpha \otimes \beta)$: take the tensor product, then its skew-symmetric part. With $\mathcal{A}$ normalized as a projection (Lemma [[§77 The Wedge Product#^lem-77-2|§77.2]]), this holds up to the factor $\binom{k+l}{k}$ of Proposition [[§77 The Wedge Product#^prop-77-3|§77.3]](2). Lee defines the wedge product by the formula with the factor and calls this the *determinant convention*: the factor is what makes $\varepsilon^{a_1} \wedge \cdots \wedge \varepsilon^{a_k}$ equal to the determinant $\varepsilon^A$ with no factorials (Proposition [[§78 Properties of the Wedge Product#^prop-78-4|§78.4]](4)), and it is the convention of the shuffle formula of Definition [[§77 The Wedge Product#^def-77-1|§77.1]], which has no factorials at all. Some books, for example Kobayashi–Nomizu, define the product as $\mathcal{A}(\alpha \otimes \beta)$ without the factor (the *Alt convention*); their wedge product differs from this one by the constant $\binom{k+l}{k}$. Lecture 30 wrote the relation with its factor, $A(\alpha \otimes \beta) = \frac{k!\, l!}{(k+l)!}\, \alpha \wedge \beta$, which is Proposition [[§77 The Wedge Product#^prop-77-3|§77.3]](2).
 
 ^rem-77-1
 

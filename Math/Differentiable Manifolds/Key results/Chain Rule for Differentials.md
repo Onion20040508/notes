@@ -53,14 +53,15 @@ tags: [differentiable-manifolds, hub]
 - [[§60 Lie Groups and Left-Invariant Vector Fields#^prop-60-16|Proposition §60.16: Inversion Carries Left-Invariant to Right-Invariant Fields]]
 - [[§61 Lie Group Morphisms and Linear Groups#^lem-61-2|Lemma §61.2: Left-Invariant Fields Related by a Morphism]]
 - [[§61 Lie Group Morphisms and Linear Groups#^lem-61-6|Lemma §61.6: Realification Is an Injective Lie Group Morphism]]
+- [[§64 Parametric Transversality#^cor-64-3|Corollary §64.3: Translates Are Generically Transverse]]
 - [[§67 Integral Curves#^lem-67-5|Lemma §67.5: Integral Curves Under a Diffeomorphism]]
 - [[§70 Complete Vector Fields#^prop-70-10|Proposition §70.10: Naturality of Integral Curves]]
-- [[§81 The Exterior Derivative#^lem-81-5|Lemma §81.5: Pullbacks Compose]]
-- [[§81 The Exterior Derivative#^prop-81-11|Proposition §81.11: Every One-Form Is a Pullback of the Tautological One-Form]]
-- [[§84 Contraction by Vector Fields#^lem-84-7|Lemma §84.7: Left-Invariance at a Point]]
+- [[§81 The Exterior Derivative#^lem-81-6|Lemma §81.6: Pullbacks Compose]]
+- [[§81 The Exterior Derivative#^prop-81-13|Proposition §81.13: Every One-Form Is a Pullback of the Tautological One-Form]]
+- [[§85 Left-Invariant Forms and Lie Algebra Cohomology#^lem-85-1|Lemma §85.1: Left-Invariance at a Point]]
 
 ## Connections
 - **Used for.** Diffeomorphisms induce isomorphisms of tangent spaces ([[§28 Derivations and the Abstract Tangent Space#^cor-28-7|§28.7]]), so a chart identifies T_pM with a tangent space of an open subset of ℝⁿ ([[§28 Derivations and the Abstract Tangent Space#^prop-28-9|§28.9]]); this is how the [[Basis Theorem for Tangent Spaces]] is proved. It also gives the chain rule and the change of coordinates in matrices ([[§30 The Differential in Coordinates#^cor-30-3|§30.3]], [[§30 The Differential in Coordinates#^cor-30-4|§30.4]]), differentials computed by curves ([[§31 Tangent Vectors as Velocities of Curves#^cor-31-5|§31.5]]) and the [[Local Diffeomorphism Criterion]].
 - **Why the proof is one line.** Pulling back germs reverses the order, (G ∘ F)* = F* ∘ G*. The differential is the dual of pullback, so it composes in the same order as the maps, as dual maps do in linear algebra, (ST)′ = T′S′ ([[§12 Duality#^ladr-3-120|LADR 3.120]]).
 - **Same idea elsewhere.** In coordinates it is the [[Multivariable Chain Rule]] of 452: the Jacobian of a composite is the product of the Jacobians ([[§9 Matrices#^ladr-3-43|LADR 3.43]]). In 590, induced homomorphisms on π₁ compose the same way ([[Functoriality of π₁]]). Together with the basis theorem it shows that diffeomorphic manifolds have the same dimension, the easy smooth counterpart of [[Topological Invariance of Dimension]].
-- **Pullbacks of covectors.** Dually, covectors pull back along smooth maps by the dual map of F_*p ([[§34 The Cotangent Space from Germs#^def-34-3|Def. §34.3]]), one-forms pointwise ([[§53 One-Forms#^def-53-8|Def. §53.8]]), with the same reversal of order, (G ∘ F)* = F* ∘ G*; pullback commutes with d ([[§34 The Cotangent Space from Germs#^prop-34-7|§34.7]], [[§53 One-Forms#^cor-53-5|§53.5]]). Higher-degree forms are still to come; on open subsets of ℝⁿ they and their pullbacks are in 452 ([[§37 The Algebra of Differential Forms#^def-37-3|452 Def. §37.3]]).
+- **Pullbacks of covectors.** Dually, covectors pull back along smooth maps by the dual map of F_*p ([[§34 The Cotangent Space from Germs#^def-34-3|Def. §34.3]]), one-forms pointwise ([[§53 One-Forms#^def-53-8|Def. §53.8]]), with the same reversal of order, (G ∘ F)* = F* ∘ G*; pullback commutes with d ([[§34 The Cotangent Space from Germs#^prop-34-7|§34.7]], [[§53 One-Forms#^cor-53-7|§53.7]]). Higher-degree forms are still to come; on open subsets of ℝⁿ they and their pullbacks are in 452 ([[§37 The Algebra of Differential Forms#^def-37-3|452 Def. §37.3]]).

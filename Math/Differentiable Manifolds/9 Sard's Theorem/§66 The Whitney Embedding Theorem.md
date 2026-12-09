@@ -11,7 +11,7 @@ tags: [differentiable-manifolds, math591]
 
 *Lecture 21: the Whitney embedding and immersion theorems.*
 
-The proof, for $M$ compact, has two parts with entirely different ideas: bump functions embed $M$ in some $\mathbb{R}^k$ (Lemma [[§66 The Whitney Embedding Theorem#^lem-66-1|§66.1]]), and projections along well-chosen lines lower the dimension (Lemmas [[§66 The Whitney Embedding Theorem#^lem-66-3|§66.3]] and [[§66 The Whitney Embedding Theorem#^lem-66-5|§66.5]]). The lemmas come first; Theorem [[§66 The Whitney Embedding Theorem#^thm-66-6|§66.6]] assembles them. The general case, Theorem [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]], is sketched in [[§66 The Whitney Embedding Theorem#The Noncompact Case: A Sketch|§66, The Noncompact Case]].
+The proof, for $M$ compact, has two parts with entirely different ideas: bump functions embed $M$ in some $\mathbb{R}^k$ (Lemma [[§66 The Whitney Embedding Theorem#^lem-66-1|§66.1]]), and projections along well-chosen lines lower the dimension (Lemmas [[§66 The Whitney Embedding Theorem#^lem-66-3|§66.3]] and [[§66 The Whitney Embedding Theorem#^lem-66-5|§66.5]]). The lemmas come first; Theorem [[§66 The Whitney Embedding Theorem#^thm-66-6|§66.6]] assembles them. The general case, Theorem [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]], is proved in [[§66 The Whitney Embedding Theorem#The Noncompact Case: A Sketch|§66, The Noncompact Case]], following Lee, with two facts about manifolds with boundary cited (Proposition [[§66 The Whitney Embedding Theorem#^prop-66-9|§66.9]]).
 
 > [!theorem] Lemma §66.1: Compact Manifolds Embed in Some $\mathbb{R}^k$
 > Let $M$ be a compact smooth manifold of dimension $m$. Then there is an embedding $F : M \to \mathbb{R}^k$ for some $k$.
@@ -23,7 +23,7 @@ The proof, for $M$ compact, has two parts with entirely different ideas: bump fu
 > [!proof]+ Proof
 > *(Lecture 21, Part I of the proof of Theorem [[§66 The Whitney Embedding Theorem#^thm-66-6|§66.6]], in the lecture's steps with details filled in.)* The tool is bump functions; the idea of a partition of unity ([[§65 Partitions of Unity|§65]]) is behind the construction.
 >
-> *The cover.* For every $x \in M$ choose a chart $(U_x, \varphi_x)$ at $x$ and an open coordinate ball $B_x \ni x$ with $\overline{B_x} \subseteq U_x$ and $\varphi_x(\overline{B_x})$ a closed ball in $\mathbb{R}^m$ — possible because $\varphi_x(U_x)$ is open, so it contains a closed Euclidean ball $\overline{B}(\varphi_x(x), r')$ about $\varphi_x(x)$; fix $0 < r < r'$ and let $\overline{B_x}$ be the preimage under $\varphi_x$ of the smaller closed ball $\overline{B}(\varphi_x(x), r)$. Let $\chi_x \in C^\infty_0(M)$ with $\operatorname{supp}\chi_x \subseteq U_x$ and $\chi_x \equiv 1$ on $\overline{B_x}$ (Lemma [[§56 Vector Fields#^lem-56-6|§56.6]], with these radii $r < r'$). The *open* balls $B_x$ cover $M$; it matters that the cover is by the $B_x$, not the $U_x$, since the steps below use $\chi_i \equiv 1$ on $B_i$. $M$ is compact, so finitely many cover; relabel them $B_1, \ldots, B_n$, with charts $(U_i, \varphi_i)$ and bump functions $\chi_i$.
+> *The cover.* For every $x \in M$ choose a chart $(U_x, \varphi_x)$ at $x$ and an open coordinate ball $B_x \ni x$ with $\overline{B_x} \subseteq U_x$ and $\varphi_x(\overline{B_x})$ a closed ball in $\mathbb{R}^m$ — possible because $\varphi_x(U_x)$ is open, so it contains a closed Euclidean ball $\overline{B}(\varphi_x(x), r')$ about $\varphi_x(x)$; fix $0 < r < r'$ and put $B_x = \varphi_x^{-1}\big(B(\varphi_x(x), r)\big)$, an open subset of $M$ containing $x$. Its closure in $M$ is $\overline{B_x} = \varphi_x^{-1}\big(\overline{B}(\varphi_x(x), r)\big)$, a compact subset of $U_x$: this preimage is compact ($\overline{B}(\varphi_x(x), r) \subseteq \varphi_x(U_x)$ is compact and $\varphi_x^{-1}$ is continuous), hence closed in the Hausdorff space $M$; it contains $B_x$ and lies in the closure of $B_x$, as in Step 2 of the proof of Theorem [[§65 Partitions of Unity#^thm-65-7|§65.7]]. Let $\chi_x \in C^\infty_0(M)$ with $\operatorname{supp}\chi_x \subseteq U_x$ and $\chi_x \equiv 1$ on $\overline{B_x}$ (Lemma [[§56 Vector Fields#^lem-56-6|§56.6]], with these radii $r < r'$). The *open* balls $B_x$ cover $M$; it matters that the cover is by the $B_x$, not the $U_x$, since the steps below use $\chi_i \equiv 1$ on $B_i$. $M$ is compact, so finitely many cover; relabel them $B_1, \ldots, B_n$, with charts $(U_i, \varphi_i)$ and bump functions $\chi_i$.
 >
 > *The map.* Each $\chi_i\varphi_i : M \to \mathbb{R}^m$, defined as $\chi_i \varphi_i$ on $U_i$ and $0$ outside, is smooth: it is smooth on $U_i$ and zero on the open set $M \setminus \operatorname{supp}\chi_i$, and these cover $M$ ($\operatorname{supp}\chi_i$ is compact, hence closed). Define
 >
@@ -41,7 +41,7 @@ The proof, for $M$ compact, has two parts with entirely different ideas: bump fu
 
 ^pf-66-1
 
-*Uses:* [[§56 Vector Fields#^cor-56-7|§56.7]], [[§31 Tangent Vectors as Velocities of Curves#^thm-31-4|§31.4]], [[§28 Derivations and the Abstract Tangent Space#^prop-28-9|§28.9]], [[§41 Embeddings#^cor-41-12|§41.12]], [[§56 Vector Fields#^lem-56-6|§56.6]]
+*Uses:* [[§56 Vector Fields#^cor-56-7|§56.7]], [[§31 Tangent Vectors as Velocities of Curves#^thm-31-4|§31.4]], [[§28 Derivations and the Abstract Tangent Space#^prop-28-9|§28.9]], [[§41 Embeddings#^cor-41-12|§41.12]], [[§56 Vector Fields#^lem-56-6|§56.6]], [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§66 The Whitney Embedding Theorem#^thm-66-6|§66.6]]
 
 ![[m591-61-1.svg]]
 
@@ -67,11 +67,11 @@ We want: *if $N > 2m + 1$, there is an $\ell$ such that $\pi_\ell$ is an embeddi
 ^lem-66-2
 
 > [!proof]+ Proof
-> *(Assignment 6, Problem 4, with $N = 2m + 1$; the submitted solution. The fact is used in the proof of Lemma [[§66 The Whitney Embedding Theorem#^lem-66-3|§66.3]] as well.)* $H$ is well defined, since $y^N = 0$ is unchanged by scaling $y$. Index the coordinates of $\mathbb{R}^N$ by $1, \ldots, N$, and for $i = 1, \ldots, N$ let $U_i = \{[y] : y^i \neq 0\}$ with the affine chart $\varphi_i([y]) = (y^k/y^i)_{k \neq i}$ (Corollary [[§18 Projective Spaces as Smooth Manifolds#^cor-18-5|§18.5]]). Then $H \cap U_N = \varnothing$, and for $i \leq N - 1$, $\varphi_i(H \cap U_i)$ is the coordinate hyperplane $\{y^N/y^i = 0\}$ of $\mathbb{R}^{N-1}$. So the charts $\varphi_i$ are slice charts for $H$, and $H$ is an embedded $(N-2)$-dimensional submanifold of $\mathbb{RP}^{N-1}$. Since $N - 2 < N - 1$, $H$ has measure zero in $\mathbb{RP}^{N-1}$ by Corollary [[§63 Sard's Theorem#^cor-63-4|§63.4]], applied to its inclusion. *(Filled in: directly from Definition [[§62 Sets of Measure Zero#^def-62-2|§62.2]], the chart images $\varphi_i(H \cap U_i)$ are hyperplanes, of measure zero in $\mathbb{R}^{N-1}$ by the same corollary applied to a linear map $\mathbb{R}^{N-2} \to \mathbb{R}^{N-1}$ onto each.)*
+> *(Assignment 6, Problem 4, with $N = 2m + 1$; the submitted solution. The fact is used in the proof of Lemma [[§66 The Whitney Embedding Theorem#^lem-66-3|§66.3]] as well.)* $H$ is well defined, since $y^N = 0$ is unchanged by scaling $y$. Index the coordinates of $\mathbb{R}^N$ by $1, \ldots, N$, and for $i = 1, \ldots, N$ let $U_i = \{[y] : y^i \neq 0\}$ with the affine chart $\varphi_i([y]) = (y^k/y^i)_{k \neq i}$ (Corollary [[§18 Projective Spaces as Smooth Manifolds#^cor-18-5|§18.5]]). Then $H \cap U_N = \varnothing$, and for $i \leq N - 1$, $\varphi_i(H \cap U_i)$ is the coordinate hyperplane $\{y^N/y^i = 0\}$ of $\mathbb{R}^{N-1}$. So the charts $\varphi_i$ are slice charts for $H$, and $H$ is an embedded $(N-2)$-dimensional submanifold of $\mathbb{RP}^{N-1}$. Since $N - 2 < N - 1$, $H$ has measure zero in $\mathbb{RP}^{N-1}$ by Corollary [[§63 Sard's Theorem#^cor-63-4|§63.4]], applied to its inclusion. *(Filled in: directly from Definition [[§62 Sets of Measure Zero#^def-62-3|§62.3]], the chart images $\varphi_i(H \cap U_i)$ are hyperplanes, of measure zero in $\mathbb{R}^{N-1}$ by the same corollary applied to a linear map $\mathbb{R}^{N-2} \to \mathbb{R}^{N-1}$ onto each.)*
 
 ^pf-66-2
 
-*Uses:* [[§18 Projective Spaces as Smooth Manifolds#^cor-18-5|§18.5]], [[§63 Sard's Theorem#^cor-63-4|§63.4]], [[§62 Sets of Measure Zero#^def-62-2|Def. §62.2]]
+*Uses:* [[§18 Projective Spaces as Smooth Manifolds#^cor-18-5|§18.5]], [[§63 Sard's Theorem#^cor-63-4|§63.4]], [[§62 Sets of Measure Zero#^def-62-3|Def. §62.3]], [[§66 The Whitney Embedding Theorem#^lem-66-3|§66.3]]
 
 > [!theorem] Lemma §66.3: Projections That Stay Injective
 > Let $M \subseteq \mathbb{R}^N$ be a regular submanifold of dimension $m$, with $N > 2m + 1$. Then the lines $\ell \subseteq \mathbb{R}^N$ through $0$ for which $\ell \subseteq \mathbb{R}^{N-1}$, or $\pi_\ell : M \to \mathbb{R}^{N-1}$ is not injective, form a set of measure zero in $\mathbb{RP}^{N-1}$. In particular there are lines $\ell \not\subseteq \mathbb{R}^{N-1}$ with $\pi_\ell$ injective.
@@ -91,7 +91,7 @@ We want: *if $N > 2m + 1$, there is an $\ell$ such that $\pi_\ell$ is an embeddi
 
 ^pf-66-3
 
-*Uses:* [[§18 Projective Spaces as Smooth Manifolds#^cor-18-5|§18.5]], [[§63 Sard's Theorem#^cor-63-4|§63.4]], [[§66 The Whitney Embedding Theorem#^lem-66-2|§66.2]], [[§62 Sets of Measure Zero#^prop-62-4|§62.4]], [[§62 Sets of Measure Zero#^lem-62-1|§62.1]]
+*Uses:* [[§18 Projective Spaces as Smooth Manifolds#^cor-18-5|§18.5]], [[§63 Sard's Theorem#^cor-63-4|§63.4]], [[§66 The Whitney Embedding Theorem#^lem-66-2|§66.2]], [[§62 Sets of Measure Zero#^prop-62-4|§62.4]], [[§62 Sets of Measure Zero#^lem-62-1|§62.1]], [[§66 The Whitney Embedding Theorem#^thm-66-6|§66.6]]
 
 ![[m591-61-2.svg]]
 
@@ -155,7 +155,7 @@ Projection along a line $\ell$, in the plane ($N = 2$). Points of $M$ slide alon
 
 ^pf-66-5
 
-*Uses:* [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-5|§48.5]], [[§66 The Whitney Embedding Theorem#^lem-66-4|§66.4]], [[§63 Sard's Theorem#^cor-63-4|§63.4]], [[§66 The Whitney Embedding Theorem#^lem-66-2|§66.2]], [[§62 Sets of Measure Zero#^prop-62-4|§62.4]], [[§62 Sets of Measure Zero#^lem-62-1|§62.1]]
+*Uses:* [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-5|§48.5]], [[§66 The Whitney Embedding Theorem#^lem-66-4|§66.4]], [[§63 Sard's Theorem#^cor-63-4|§63.4]], [[§66 The Whitney Embedding Theorem#^lem-66-2|§66.2]], [[§62 Sets of Measure Zero#^prop-62-4|§62.4]], [[§62 Sets of Measure Zero#^lem-62-1|§62.1]], [[§66 The Whitney Embedding Theorem#^lem-66-3|§66.3]]
 
 ![[m591-61-a1.gif|640]]
 
@@ -175,7 +175,7 @@ Projection along a line $\ell$, in the plane ($N = 2$). Points of $M$ slide alon
 >
 > *Step 2: one dimension less.* Suppose $N > 2m + 1$. By Lemmas [[§66 The Whitney Embedding Theorem#^lem-66-3|§66.3]] and [[§66 The Whitney Embedding Theorem#^lem-66-5|§66.5]], the lines $\ell$ that lie in $\mathbb{R}^{N-1}$, or for which $\pi_\ell$ is not injective, or not an immersion, form the union of two sets of measure zero in $\mathbb{RP}^{N-1}$, which has measure zero (Proposition [[§62 Sets of Measure Zero#^prop-62-4|§62.4]]). A set of measure zero contains no nonempty open set (Lemma [[§62 Sets of Measure Zero#^lem-62-1|§62.1]](4), in a chart), so it is not all of $\mathbb{RP}^{N-1}$: choose $\ell$ outside it. Then $\pi_\ell : M \to \mathbb{R}^{N-1}$ is an injective immersion of a compact manifold, hence an embedding (Corollary [[§41 Embeddings#^cor-41-12|§41.12]]), and its image is a regular submanifold of $\mathbb{R}^{N-1}$ diffeomorphic to $M$.
 >
-> *Step 3: repeat.* Apply Step 2 while $N > 2m + 1$, lowering $N$ by one each time until $N = 2m + 1$: this ends with an embedding $M \to \mathbb{R}^{2m+1}$.
+> *Step 3: repeat.* Apply Step 2 while $N > 2m + 1$, lowering $N$ by one each time until $N = 2m + 1$: this ends with an embedding $M \to \mathbb{R}^{2m+1}$. *(Filled in.)* If $N < 2m + 1$ to begin with, follow the embedding by the linear inclusion $\mathbb{R}^N \to \mathbb{R}^{2m+1}$, $x \mapsto (x, 0)$: the composite is an injective immersion (chain rule) of a compact manifold, hence an embedding (Corollary [[§41 Embeddings#^cor-41-12|§41.12]]).
 >
 > *Step 4: the immersion.* *(Assignment 6, Problem 4; the submitted solution's reduction.)* Now $M \subseteq \mathbb{R}^{2m+1}$, and $N = 2m + 1 > 2m$, so Lemma [[§66 The Whitney Embedding Theorem#^lem-66-5|§66.5]] gives a line $\ell \not\subseteq \mathbb{R}^{2m}$ with $\pi_\ell : M \to \mathbb{R}^{2m}$ an immersion. For the original manifold, compose with the diffeomorphism $\iota$ from $M$ onto its image in $\mathbb{R}^{2m+1}$: if $F'$ is an immersion of $\iota(M)$, then so is $F' \circ \iota$, since by the chain rule $d(F' \circ \iota)_x = dF'_{\iota(x)} \circ d\iota_x$, where $d\iota_x$ is an isomorphism onto $T_{\iota(x)}\iota(M)$ and $dF'_{\iota(x)}$ is injective on $T_{\iota(x)}\iota(M)$. So one more projection is possible: where the embedding stops at $2m + 1$, the immersion goes one dimension further.
 
@@ -185,7 +185,7 @@ Projection along a line $\ell$, in the plane ($N = 2$). Points of $M$ slide alon
 
 ## The Noncompact Case: A Sketch
 
-*Lecture 22. Only a sketch of the proof, with precise references to Lee for the rest. The noncompact proof has the same two parts as the compact one — first put $M$ in some Euclidean space, then project as much as you can — and the lecture sketched only the first. The main tool is the existence of exhaustion functions.*
+*Lecture 22 sketched the proof; the notes give Lee's proof, citing two facts about manifolds with boundary (Proposition [[§66 The Whitney Embedding Theorem#^prop-66-9|§66.9]]). The noncompact proof has the same two parts as the compact one — first put $M$ in some Euclidean space, then project as much as you can — and the lecture sketched only the first. The main tool is the existence of exhaustion functions.*
 
 The sketch uses an exhaustion function (Definition [[§65 Partitions of Unity#^def-65-7|§65.7]]): a smooth $f \ge 0$ on $M$ whose sublevel sets $f^{-1}\big((-\infty, c]\big)$ are all compact. Every smooth manifold has one (Proposition [[§65 Partitions of Unity#^prop-65-13|§65.13]]); both are in [[§65 Partitions of Unity|§65]], where partitions of unity give the proof.
 
@@ -195,7 +195,7 @@ $$
 E_i = f^{-1}\big([b_{i-1}, a_{i+1}]\big), \qquad D_i = f^{-1}\big([i, i+1]\big) \qquad (i \ge 1),
 $$
 
-with $E_0 = f^{-1}\big((-\infty, a_1]\big)$ and $D_0 = f^{-1}\big((-\infty, 1]\big)$. Each $E_i$ is compact (a closed subset of a sublevel set), and a manifold with boundary, because $b_{i-1}$ and $a_{i+1}$ are regular values. Then $M = \bigcup_i D_i$, $D_i \subseteq \operatorname{Int}E_i$, and, for later use,
+with $E_0 = f^{-1}\big((-\infty, a_1]\big)$ and $D_0 = f^{-1}\big((-\infty, 1]\big)$. Each $E_i$ is compact (a closed subset of a sublevel set), and a manifold with boundary (Definition [[§99 Manifolds with Boundary#^def-99-4|§99.4]], from Lecture 39), because $b_{i-1}$ and $a_{i+1}$ are regular values. Then $M = \bigcup_i D_i$, $D_i \subseteq \operatorname{Int}E_i$, and, for later use,
 
 $$
 E_i \cap E_{i+2} = \varnothing ,
@@ -221,9 +221,9 @@ Left: a sublevel set of an exhaustion function on a surface with holes, as on th
 ^prop-66-7
 
 > [!proof]+ Proof
-> *(Lecture 22 gave the construction and the reason for properness; injectivity and the immersion property, completely analogous to the compact case, are filled in from Lee. The two hypotheses are assumed, not proved, in the lecture: that compact manifolds with boundary embed in $\mathbb{R}^{2m+1}$ (manifolds with boundary are not discussed in the course), and that the cutoffs $\rho_i$ exist, which partitions of unity provide.)*
+> *(Lecture 22 gave the construction and the reason for properness; injectivity and the immersion property, completely analogous to the compact case, are filled in from Lee. The two hypotheses are assumed, not proved, in the lecture: that compact manifolds with boundary embed in $\mathbb{R}^{2m+1}$ (manifolds with boundary came only in Lecture 39, [[§99 Manifolds with Boundary|§99]], and not in this generality), and that the cutoffs $\rho_i$ exist, which partitions of unity provide.)*
 >
-> *$F$ is smooth.* $\rho_iF_i$, a priori defined only on $E_i$, extends smoothly by zero outside $E_i$: it is smooth on the open set $\operatorname{Int}E_i$ and zero on the open set $M \setminus \operatorname{supp}\rho_i$, which together cover $M$. The sums are locally finite: the $E_i$ with $i$ of one parity are pairwise disjoint closed sets, and only finitely many of them meet a neighbourhood $f^{-1}\big((c - 1, c + 1)\big)$, since $E_i \subseteq f^{-1}([i - 1, i + 2])$. So near each point at most one term of each sum is nonzero.
+> *$F$ is smooth.* $\rho_iF_i$, a priori defined only on $E_i$, extends smoothly by zero outside $E_i$: it is smooth on the open set $\operatorname{Int}E_i$ and zero on the open set $M \setminus \operatorname{supp}\rho_i$, which together cover $M$. The sums are locally finite. Let $p \in M$ and $c = f(p)$. The open neighbourhood $f^{-1}\big((c - 1, c + 1)\big)$ of $p$ meets $E_i \subseteq f^{-1}([i - 1, i + 2])$ only if $i - 1 < c + 1$ and $i + 2 > c - 1$, that is, for the finitely many integers $i$ with $c - 3 < i < c + 2$. So on this neighbourhood each sum has finitely many nonzero terms, each smooth, and $F$ is smooth near $p$. Moreover the $E_i$ with $i$ of one parity are pairwise disjoint closed sets, so at each point at most one term of each sum is nonzero.
 >
 > *$F$ is proper* — properness comes from having $f$ as a component. If $K \subseteq \mathbb{R}^{2(2m+1)+1}$ is compact, the last coordinate is bounded on $K$, say by $c$, so $F^{-1}(K)$ is a closed subset of the compact sublevel set $f^{-1}\big((-\infty, c]\big)$, hence compact (Definition [[§13 Group Actions and Orbit Spaces#^def-13-6|§13.6]]).
 >
@@ -246,7 +246,7 @@ Left: a sublevel set of an exhaustion function on a surface with holes, as on th
 
 *(Not from lecture; figure added.)* Why the noncompact embedding is made proper. The curve $\gamma(t) = \big(\sin 2s, \sin s\big)$, $s = \pi + 2\arctan t$, is an injective immersion $\mathbb{R} \to \mathbb{R}^2$, but both ends approach $\gamma(0)$: the preimage of a small closed disc $\overline{B}$ about $\gamma(0)$ contains two half-lines, so $\gamma$ is not proper, and its image is not an embedded submanifold near $\gamma(0)$. Adding an exhaustion function as an extra coordinate makes the map proper: it pulls the ends apart in height, which is what Proposition [[§66 The Whitney Embedding Theorem#^prop-66-7|§66.7]] does with $f$.
 
-*The projection step.* For a noncompact manifold the image can spread all over the ambient space, and a projection of an injective immersion need not be proper. Lee's remedy, Lemma [[§66 The Whitney Embedding Theorem#^lem-66-8|§66.8]]: squeeze the image into a tube, ball $\times\ \mathbb{R}$, where projections can be controlled. Lee's proof of the theorem also embeds each slice $E_i$, a compact manifold with boundary; manifolds with boundary are not treated in these notes, and the two facts used about them are cited after the lemma (Proposition [[§66 The Whitney Embedding Theorem#^prop-66-9|§66.9]]).
+*The projection step.* For a noncompact manifold the image can spread all over the ambient space, and a projection of an injective immersion need not be proper. Lee's remedy, Lemma [[§66 The Whitney Embedding Theorem#^lem-66-8|§66.8]]: squeeze the image into a tube, ball $\times\ \mathbb{R}$, where projections can be controlled. Lee's proof of the theorem also embeds each slice $E_i$, a compact manifold with boundary; manifolds with boundary are treated only from [[§99 Manifolds with Boundary|§99]] on, and not in this generality; the two facts used about them are cited after the lemma (Proposition [[§66 The Whitney Embedding Theorem#^prop-66-9|§66.9]]).
 
 > [!theorem] Lemma §66.8: Proper Embeddings into $\mathbb{R}^{2m+1}$
 > Let $M$ be a smooth manifold of dimension $m$. If $M$ admits an embedding into some $\mathbb{R}^N$, then it admits a proper embedding into $\mathbb{R}^{2m+1}$.
@@ -301,7 +301,7 @@ Left: a sublevel set of an exhaustion function on a surface with holes, as on th
 ^prop-66-9
 
 > [!proof]+ Proof (not given in this course)
-> Compactness: $E$ is closed ($f$ is continuous) and contained in the sublevel set $f^{-1}\big((-\infty, a]\big)$, which is compact (Definition [[§65 Partitions of Unity#^def-65-7|§65.7]]). The rest concerns manifolds with boundary, which these notes treat only from [[§97 Manifolds with Boundary|§97]] on, and not in this generality: (1) is Lee, Proposition 5.47, as used in Lee's proof of Theorem 6.15; for (2), Lee's proofs of the compact case (Lemma [[§66 The Whitney Embedding Theorem#^lem-66-1|§66.1]], with regular coordinate half-balls allowed) and of Lemma [[§66 The Whitney Embedding Theorem#^lem-66-8|§66.8]] hold for manifolds with boundary.
+> Compactness: $E$ is closed ($f$ is continuous) and contained in the sublevel set $f^{-1}\big((-\infty, a]\big)$, which is compact (Definition [[§65 Partitions of Unity#^def-65-7|§65.7]]). The rest concerns manifolds with boundary, which these notes treat only from [[§99 Manifolds with Boundary|§99]] on, and not in this generality: (1) is Lee, Proposition 5.47, as used in Lee's proof of Theorem 6.15; for (2), Lee's proofs of the compact case (Lemma [[§66 The Whitney Embedding Theorem#^lem-66-1|§66.1]], with regular coordinate half-balls allowed) and of Lemma [[§66 The Whitney Embedding Theorem#^lem-66-8|§66.8]] hold for manifolds with boundary.
 
 ^pf-66-9
 
@@ -331,7 +331,7 @@ Left: a sublevel set of an exhaustion function on a surface with holes, as on th
 
 ^pf-66-10
 
-*Uses:* [[§66 The Whitney Embedding Theorem#^lem-66-5|§66.5]], [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-5|§48.5]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§66 The Whitney Embedding Theorem#^lem-66-4|§66.4]], [[§63 Sard's Theorem#^cor-63-4|§63.4]], [[§66 The Whitney Embedding Theorem#^lem-66-2|§66.2]], [[§41 Embeddings#^thm-41-1|§41.1]], [[§41 Embeddings#^cor-41-3|§41.3]]
+*Uses:* [[§66 The Whitney Embedding Theorem#^lem-66-5|§66.5]], [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-5|§48.5]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§66 The Whitney Embedding Theorem#^lem-66-4|§66.4]], [[§63 Sard's Theorem#^cor-63-4|§63.4]], [[§66 The Whitney Embedding Theorem#^lem-66-2|§66.2]], [[§41 Embeddings#^thm-41-1|§41.1]], [[§41 Embeddings#^cor-41-3|§41.3]], [[§66 The Whitney Embedding Theorem#^thm-66-6|§66.6]], [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]]
 
 This gives the immersion half of Theorem [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]] below (Lee, Theorem 6.18) from an embedding into any Euclidean space, without the dimension $2m + 1$ of the embedding half; for compact $M$, Lemma [[§66 The Whitney Embedding Theorem#^lem-66-1|§66.1]] supplies the embedding.
 
@@ -378,8 +378,8 @@ In other words, every manifold is diffeomorphic to a submanifold of some Euclide
 ^cor-66-12
 
 > [!proof]+ Proof
-> *(Not from the assignment; Assignment 6, Problem 5, with the Whitney embedding theorem.)* By Theorem [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]] there is an embedding $\Phi : M \to \mathbb{R}^N$ ($N = 2m + 1$); its image $M' = \Phi(M)$ is a regular submanifold and $\Phi : M \to M'$ is a diffeomorphism (Theorem [[§41 Embeddings#^thm-41-1|§41.1]], Corollary [[§41 Embeddings#^cor-41-3|§41.3]]). By Corollary [[§64 Parametric Transversality#^cor-64-9|§64.9]] there is $\mathbf{a}$ with $f_{\mathbf{a}} : M' \to \mathbb{R}$ Morse. Then $f = f_{\mathbf{a}} \circ \Phi$ is Morse: for a chart $(U, \psi)$ of $M'$, $(\Phi^{-1}(U), \psi \circ \Phi)$ is a chart of $M$ ($\psi \circ \Phi$ is a diffeomorphism onto the open set $\psi(U)$, Lemma [[§36 Submersions#^lem-36-5|§36.5]]), in which $f$ has the same coordinate representation $f \circ (\psi \circ \Phi)^{-1} = f_{\mathbf{a}} \circ \psi^{-1}$ as $f_{\mathbf{a}}$ in $\psi$; so $p$ is a critical point of $f$ exactly when $\Phi(p)$ is one of $f_{\mathbf{a}}$, with the same Hessian matrices (Definition [[§54 Critical Points and the Hessian#^def-54-1|§54.1]]). If $M$ is compact, the critical points of a Morse function are finite in number (Corollary [[§55 Morse Functions and the Zero Section#^cor-55-10|§55.10]]); $f$ attains a maximum and a minimum, both critical points, and they are distinct unless $f$ is constant, which a Morse function on a manifold of dimension $m \ge 1$ is not (every point would be critical, and critical points of a Morse function are isolated, Corollary [[§55 Morse Functions and the Zero Section#^cor-55-9|§55.9]]).
+> *(Not from the assignment; Assignment 6, Problem 5, with the Whitney embedding theorem.)* By Theorem [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]] there is an embedding $\Phi : M \to \mathbb{R}^N$ ($N = 2m + 1$); its image $M' = \Phi(M)$ is a regular submanifold and $\Phi : M \to M'$ is a diffeomorphism (Theorem [[§41 Embeddings#^thm-41-1|§41.1]], Corollary [[§41 Embeddings#^cor-41-3|§41.3]]). By Corollary [[§64 Parametric Transversality#^cor-64-10|§64.10]] there is $\mathbf{a}$ with $f_{\mathbf{a}} : M' \to \mathbb{R}$ Morse. Then $f = f_{\mathbf{a}} \circ \Phi$ is Morse: for a chart $(U, \psi)$ of $M'$, $(\Phi^{-1}(U), \psi \circ \Phi)$ is a chart of $M$ ($\psi \circ \Phi$ is a diffeomorphism onto the open set $\psi(U)$, Lemma [[§36 Submersions#^lem-36-5|§36.5]]), in which $f$ has the same coordinate representation $f \circ (\psi \circ \Phi)^{-1} = f_{\mathbf{a}} \circ \psi^{-1}$ as $f_{\mathbf{a}}$ in $\psi$; so $p$ is a critical point of $f$ exactly when $\Phi(p)$ is one of $f_{\mathbf{a}}$, with the same Hessian matrices (Definition [[§54 Critical Points and the Hessian#^def-54-1|§54.1]]). If $M$ is compact, the critical points of a Morse function are finite in number (Corollary [[§55 Morse Functions and the Zero Section#^cor-55-10|§55.10]]); $f$ attains a maximum and a minimum, both critical points, and they are distinct unless $f$ is constant, which a Morse function on a manifold of dimension $m \ge 1$ is not (every point would be critical, and critical points of a Morse function are isolated, Corollary [[§55 Morse Functions and the Zero Section#^cor-55-9|§55.9]]).
 
 ^pf-66-12
 
-*Uses:* [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]], [[§41 Embeddings#^thm-41-1|§41.1]], [[§41 Embeddings#^cor-41-3|§41.3]], [[§64 Parametric Transversality#^cor-64-9|§64.9]], [[§36 Submersions#^lem-36-5|§36.5]], [[§54 Critical Points and the Hessian#^def-54-1|Def. §54.1]], [[§55 Morse Functions and the Zero Section#^cor-55-10|§55.10]], [[§55 Morse Functions and the Zero Section#^cor-55-9|§55.9]]
+*Uses:* [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]], [[§41 Embeddings#^thm-41-1|§41.1]], [[§41 Embeddings#^cor-41-3|§41.3]], [[§64 Parametric Transversality#^cor-64-10|§64.10]], [[§36 Submersions#^lem-36-5|§36.5]], [[§54 Critical Points and the Hessian#^def-54-1|Def. §54.1]], [[§55 Morse Functions and the Zero Section#^cor-55-10|§55.10]], [[§55 Morse Functions and the Zero Section#^cor-55-9|§55.9]]

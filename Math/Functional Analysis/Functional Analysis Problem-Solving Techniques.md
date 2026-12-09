@@ -460,7 +460,7 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 > [!example] Example T31: Applications (Lectures 19 and 24)
 > - Helly's theorem, Step 1 (Theorem [[§44 Weak Sequential Compactness#^thm-44-1|§44.1]]): a bounded sequence of functionals has a subsequence that converges at every point of a countable dense set; a uniform bound then extends the convergence to the whole space (Technique 19).
 > - Eberlein's theorem (Theorem [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]]) uses the diagonal process through Helly's theorem, after passing to the closed linear span of the sequence to make the space separable (Lemma [[§44 Weak Sequential Compactness#^lem-44-3|§44.3]]).
-> - A set that has a finite cover by balls of radius $\varepsilon$ for every $\varepsilon > 0$ is precompact (Proposition [[§51 Compact Operators#^prop-51-1|§51.1]], (3) $\Rightarrow$ (1)): the $k$-th subsequence lies in one ball of radius $\frac1k$, and the diagonal sequence is Cauchy. The Arzelà–Ascoli theorem (Theorem [[§51 Compact Operators#^thm-51-8|§51.8]]) is proved by the same process.
+> - A set that has a finite cover by balls of radius $\varepsilon$ for every $\varepsilon > 0$ is precompact (Proposition [[§51 Compact Operators#^prop-51-1|§51.1]], (3) $\Rightarrow$ (1)): the $k$-th subsequence lies in one ball of radius $\frac1k$, and the diagonal sequence is Cauchy. The Arzelà–Ascoli theorem (Theorem [[§51 Compact Operators#^thm-51-10|§51.10]]) is proved by the same process.
 
 ^ex-t31
 
@@ -485,11 +485,11 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t33
 
 > [!example] Example T33: Applications (Lecture 20)
-> - $\|M'\| = \|M\|$ (Proposition [[§46 The Transpose#^prop-46-4|§46.4]](1)): exchange $\sup_{\|x\| = 1}$ and $\sup_{\|\ell\| = 1}$.
-> - $N(M') = R(M)^\perp$ and $N(M) = {}^\perp R(M')$ (Theorem [[§46 The Transpose#^thm-46-6|§46.6]]); the second half needs functionals that separate points.
-> - $(NM)' = M'N'$ (Proposition [[§46 The Transpose#^prop-46-9|§46.9]](2)).
-> - Weak convergence passes to transposes when $X$ is reflexive (Proposition [[§46 The Transpose#^prop-46-8|§46.8]]): test with $\eta = i(x)$.
-> - The transpose of a Hilbert–Schmidt operator (Proposition [[§46 The Transpose#^prop-46-3|§46.3]]): in $L^2$ the pairing is an integral, and moving the operator across is exchanging the order of integration.
+> - $\|M'\| = \|M\|$ (Proposition [[§46 The Transpose#^prop-46-5|§46.5]](1)): exchange $\sup_{\|x\| = 1}$ and $\sup_{\|\ell\| = 1}$.
+> - $N(M') = R(M)^\perp$ and $N(M) = {}^\perp R(M')$ (Theorem [[§46 The Transpose#^thm-46-7|§46.7]]); the second half needs functionals that separate points.
+> - $(NM)' = M'N'$ (Proposition [[§46 The Transpose#^prop-46-11|§46.11]](2)).
+> - Weak convergence passes to transposes when $X$ is reflexive (Proposition [[§46 The Transpose#^prop-46-10|§46.10]]): test with $\eta = i(x)$.
+> - The transpose of a Hilbert–Schmidt operator (Proposition [[§46 The Transpose#^prop-46-4|§46.4]]): in $L^2$ the pairing is an integral, and moving the operator across is exchanging the order of integration.
 
 ^ex-t33
 
@@ -556,7 +556,7 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t38
 
 > [!example] Example T38: Applications (Lecture 24)
-> - A compact operator maps a weakly convergent sequence to a strongly convergent one (Proposition [[§51 Compact Operators#^prop-51-10|§51.10]]): the subsequences of $\{A x_n\}$ have strongly convergent subsequences, and their limits are $A x_0$ because $A x_n \rightharpoonup A x_0$ and weak limits are unique.
+> - A compact operator maps a weakly convergent sequence to a strongly convergent one (Proposition [[§51 Compact Operators#^prop-51-12|§51.12]]): the subsequences of $\{A x_n\}$ have strongly convergent subsequences, and their limits are $A x_0$ because $A x_n \rightharpoonup A x_0$ and weak limits are unique.
 
 ^ex-t38
 

@@ -21,6 +21,8 @@ tags: [differentiable-manifolds, hub]
 - [[§17 Differentiable Structures#^def-17-4|Definition §17.4: Smoothly Compatible Charts]]
 - [[§17 Differentiable Structures#^thm-17-6|Theorem §17.6: Every Atlas Lies in a Unique Maximal Atlas]]
 - [[§17 Differentiable Structures#^def-17-8|Definition §17.8: Atlas]]
+- [[§51 The Tangent Bundle#^prop-51-4|Proposition §51.4: The Topology and Smooth Structure of TM]]
+- [[§52 The Cotangent Bundle#^prop-52-2|Proposition §52.2: The Topology and Smooth Structure of T^(ast)M]]
 
 ## Used in (Differentiable Manifolds)
 - [[§51 The Tangent Bundle#^prop-51-4|Proposition §51.4: The Topology and Smooth Structure of TM]]

@@ -38,6 +38,9 @@ For $1 \le p \le \infty$, $\ell^p$ is the space of sequences $a = (a_1, a_2, \ld
 - The spectrum of the left shift on $\ell^2$: a disk of eigenvalues, a circle of continuous spectrum ([[§50 The Spectral Radius#^ex-50-2|§50]])
 - A diagonal operator on $\ell^2$ is compact exactly when its entries tend to $0$ ([[§51 Compact Operators#^ex-51-3|§51]])
 - The spectrum of the right shift on $\ell^2$: the same disk as for the left shift, but residual spectrum inside and no eigenvalues ([[§54 The Spectrum of the Transpose#^ex-54-1|§54]])
+- The transpose of the right shift on $\ell^1$ is the left shift on $\ell^\infty$; a diagonal operator on $\ell^2$ is its own transpose ([[§46 The Transpose#^ex-46-1|§46]])
+- The coordinate projections on $\ell^2$ are compact and converge strongly to the identity, which is not compact ([[§51 Compact Operators#^ex-51-4|§51]])
+- The bilateral shift on $\ell^2(\mathbb{Z})$ has the unit circle as its spectrum ([[§54 The Spectrum of the Transpose#^ex-54-2|§54]])
 
 ## The completion is complete by the plan of the $\ell^p$ proof, with a diagonal candidate
 ![[§13 The Completion of a Normed Space#^rem-13-2]]
@@ -130,3 +133,12 @@ For $1 \le p \le \infty$, $\ell^p$ is the space of sequences $a = (a_1, a_2, \ld
 
 ## The spectrum of the right shift on $\ell^2$: the same disk as for the left shift, but residual spectrum inside and no eigenvalues
 ![[§54 The Spectrum of the Transpose#^ex-54-1]]
+
+## The transpose of the right shift on $\ell^1$ is the left shift on $\ell^\infty$; a diagonal operator on $\ell^2$ is its own transpose
+![[§46 The Transpose#^ex-46-1]]
+
+## The coordinate projections on $\ell^2$ are compact and converge strongly to the identity, which is not compact
+![[§51 Compact Operators#^ex-51-4]]
+
+## The bilateral shift on $\ell^2(\mathbb{Z})$ has the unit circle as its spectrum
+![[§54 The Spectrum of the Transpose#^ex-54-2]]

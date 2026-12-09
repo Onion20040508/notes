@@ -113,11 +113,11 @@ $S^{\mu\nu}$ is symmetric, $A_{\mu\nu}$ antisymmetric; $F_{\mu\nu} = \partial_\m
 
 ### Problem 5. The Levi-Civita symbol
 
-$\varepsilon^{\mu\nu\rho\sigma}$ is totally antisymmetric with $\varepsilon^{0123} = +1$ (the course's sign; Peskin–Schroeder use $-1$).
+$\varepsilon^{\mu\nu\rho\sigma}$ is totally antisymmetric with $\varepsilon^{0123} = +1$ (the course's sign, also Peskin–Schroeder's, p. xx; Bjorken–Drell use $-1$).
 
 ^wr-5
 
-(a) Give $\varepsilon^{3012}$, $\varepsilon^{3210}$, $\varepsilon^{0213}$, $\varepsilon_{0123}$ and $\varepsilon_{1032}$. Which of the five change in Peskin–Schroeder's convention?
+(a) Give $\varepsilon^{3012}$, $\varepsilon^{3210}$, $\varepsilon^{0213}$, $\varepsilon_{0123}$ and $\varepsilon_{1032}$. Which of the five change in the opposite convention $\varepsilon^{0123} = -1$ (Bjorken–Drell)?
 *[variation of PS1.3(a)]*
 
 ^wr-5-a
@@ -251,7 +251,7 @@ $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$, with $F^{0i} = -E^i$ and
 
 ^wr-11
 
-(a) Show $F_{\mu\nu}F^{\mu\nu} = 2(\mathbf B^2 - \mathbf E^2)$ and $\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma} = -8\,\mathbf E\cdot\mathbf B$. What is the second in Peskin–Schroeder's convention?
+(a) Show $F_{\mu\nu}F^{\mu\nu} = 2(\mathbf B^2 - \mathbf E^2)$ and $\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma} = -8\,\mathbf E\cdot\mathbf B$. What is the second in the opposite convention $\varepsilon^{0123} = -1$?
 
 ^wr-11-a
 

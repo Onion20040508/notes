@@ -9,7 +9,7 @@ tags: [group-theory, math493]
 
 *Source: Lecture and Worksheet 15 (Mon Nov 9); Problem Set 8, Problem 8.5 (submitted Thu Nov 5) for the trace; lecture of Wed Nov 11 for two more descriptions of the trace. Reference: Axler, *Linear Algebra Done Right* (projections, trace).*
 
-A representation always contains the vectors that no element of $G$ moves. For a finite group, averaging over $G$ is an idempotent onto these vectors. So they split off as a direct summand, and their number, the dimension of that summand, is the average of the traces of the matrices $\rho_V(g)$. Worksheet 15 opens with the linear algebra: idempotents (Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-2|§62.2]]) and WS 15.1, that an idempotent splits $V$ as kernel $\oplus$ image (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]). Both are in [[§62 Direct Sums and Maschke's Theorem|§62]], with the proof from Problem Set 9 and the lecture's remark on what needs a basis. This section starts with the trace: of a matrix (Problem Set 8, Problem 8.5), of a linear map and of an idempotent, and two further descriptions of it from the lecture of 11/11.
+A representation always contains the vectors that no element of $G$ moves. For a finite group with $|G| \neq 0$ in the field, averaging over $G$ is an idempotent onto these vectors. So they split off as a direct summand, and the dimension of that summand is the average of the traces of the matrices $\rho_V(g)$. Worksheet 15 opens with the linear algebra: idempotents (Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-2|§62.2]]) and WS 15.1, that an idempotent splits $V$ as kernel $\oplus$ image (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]). Both are in [[§62 Direct Sums and Maschke's Theorem|§62]], with the proof from Problem Set 9 and the lecture's remark on what needs a basis. This section starts with the trace: of a matrix (Problem Set 8, Problem 8.5), of a linear map and of an idempotent, and two further descriptions of it from the lecture of 11/11.
 
 ## The Trace
 
@@ -173,7 +173,7 @@ A representation always contains the vectors that no element of $G$ moves. For a
 *Uses:* [[§62 Direct Sums and Maschke's Theorem#^lem-62-5|§62.5]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]], [[§66 Invariant Vectors#^lem-66-4|§66.4]], [[§66 Invariant Vectors#^def-66-2|Def. §66.2]]
 
 > [!example] Example §66.2: The Trace Sees the Dimension Only Modulo $p$
-> Over $\mathbb{F}_2$, the identity map of $\mathbb{F}_2^2$ is idempotent with image of dimension $2$, but its trace is $1 + 1 = 0$. In general, over a field in which $p = 0$, Proposition [[§66 Invariant Vectors#^prop-66-5|§66.5]] determines $\dim \operatorname{Im}\pi$ only modulo $p$. This is why Worksheet 15 assumes $\mathbb{Q} \subseteq k$: then $r \cdot 1_k = r$, and the trace recovers the dimension (the remark *Why the Field Should Contain $\mathbb{Q}$* below).
+> Over $\mathbb{F}_2$, the identity map of $\mathbb{F}_2^2$ is idempotent with image of dimension $2$, but its trace is $1 + 1 = 0$. In general, over a field of characteristic $p$, Proposition [[§66 Invariant Vectors#^prop-66-5|§66.5]] determines $\dim \operatorname{Im}\pi$ only modulo $p$. This is why Worksheet 15 assumes $\mathbb{Q} \subseteq k$: then $r \cdot 1_k = r$, and the trace recovers the dimension (the remark *Why the Field Should Contain $\mathbb{Q}$* below).
 >
 > *Source: not from class*
 
@@ -328,10 +328,10 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > *$\operatorname{Im}(\pi) \subseteq V^G$.* Let $v = \pi(u) = \frac{1}{|G|}\sum_g g(u)$, and let $h \in G$. By linearity and the action axiom,
 >
 > $$
-> h(v) = \frac{1}{|G|} \sum_{g \in G} (hg)(u) = \frac{1}{|G|} \sum_{k \in G} k(u) = \pi(u) = v,
+> h(v) = \frac{1}{|G|} \sum_{g \in G} (hg)(u) = \frac{1}{|G|} \sum_{g' \in G} g'(u) = \pi(u) = v,
 > $$
 >
-> because as $g$ runs over $G$, so does $k = hg$: left multiplication by $h$ is a bijection of $G$, with inverse $k \mapsto h^{-1}k$. This is the averaging trick again, as in WS 14.8 ($G$ Preserves the Averaged Inner Product, Proposition [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]]).
+> because as $g$ runs over $G$, so does $g' = hg$: left multiplication by $h$ is a bijection of $G$, with inverse $g' \mapsto h^{-1}g'$. This is the averaging trick again, as in WS 14.8 ($G$ Preserves the Averaged Inner Product, Proposition [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]]).
 >
 > *$V^G \subseteq \operatorname{Im}(\pi)$, and (1).* If $v \in V^G$, then every $g(v) = v$, so
 >
@@ -366,10 +366,10 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > \pi(\pi(v)) = \frac{1}{|G|}\sum_{h \in G} h\Big(\frac{1}{|G|}\sum_{g \in G} g(v)\Big) = \frac{1}{|G|^2}\sum_{h \in G}\,\sum_{g \in G} (hg)(v).
 > $$
 >
-> For fixed $h$, as $g$ runs over $G$ so does $k = hg$, so the inner sum is $\sum_{k \in G} k(v)$ for every $h$. Hence
+> For fixed $h$, as $g$ runs over $G$ so does $g' = hg$, so the inner sum is $\sum_{g' \in G} g'(v)$ for every $h$. Hence
 >
 > $$
-> \pi(\pi(v)) = \frac{1}{|G|^2}\,\big(|G| \cdot 1_k\big) \sum_{k \in G} k(v) = \frac{1}{|G|}\sum_{k \in G} k(v) = \pi(v).
+> \pi(\pi(v)) = \frac{1}{|G|^2}\,\big(|G| \cdot 1_k\big) \sum_{g' \in G} g'(v) = \frac{1}{|G|}\sum_{g' \in G} g'(v) = \pi(v).
 > $$
 
 ^pf-66-10-2
@@ -385,7 +385,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > Let $g \in G$ and $v \in V$. Right multiplication $h \mapsto hg$ is a bijection $G \to G$, so
 >
 > $$
-> \pi(gv) = \frac{1}{|G|}\sum_{h \in G} (hg)(v) = \frac{1}{|G|}\sum_{k \in G} k(v) = \pi(v).
+> \pi(gv) = \frac{1}{|G|}\sum_{h \in G} (hg)(v) = \frac{1}{|G|}\sum_{g' \in G} g'(v) = \pi(v).
 > $$
 >
 > On the other hand $g\pi(v) = \pi(v)$, since $\pi(v) \in V^G$ (Proposition [[§66 Invariant Vectors#^prop-66-9|§66.9]](2)). So $\pi(gv) = g\pi(v)$. Hence $\operatorname{Ker}(\pi)$ is a subrepresentation (Kernels and Images Are Subrepresentations, Proposition [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]](1)).
@@ -417,13 +417,11 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 *Uses:* [[§66 Invariant Vectors#^prop-66-10|§66.10]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]], [[§66 Invariant Vectors#^prop-66-9|§66.9]], [[§66 Invariant Vectors#^lem-66-11|§66.11]], [[§66 Invariant Vectors#^lem-66-8|§66.8]], [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]]
 
 > [!remark] Remark: Only $|G|$ Was Inverted
-> So far the only integer divided by is $|G|$, so WS 15.3–15.5 hold whenever $|G| \neq 0$ in the field, exactly Maschke's hypothesis. Since $\operatorname{Ker}(\pi)$ is also a subrepresentation (Lemma [[§66 Invariant Vectors#^lem-66-11|§66.11]]), this is Maschke's theorem for the particular subrepresentation $V^G$, with an explicit complement and no choice of an auxiliary idempotent. The problem set shows how to use the same idea to split off any subrepresentation: the proof of Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) averages an arbitrary idempotent onto $U$, and [[§68 Homomorphisms Between Representations|§68]] shows that this averaged idempotent is the averaging operator of another representation, $\operatorname{Hom}(V, W)$ (Corollary [[§68 Homomorphisms Between Representations#^cor-68-3|§68.3]]).
+> So far the only integer divided by is $|G|$, so WS 15.3–15.5 hold whenever $|G| \neq 0$ in the field, exactly Maschke's hypothesis. Since $\operatorname{Ker}(\pi)$ is also a subrepresentation (Lemma [[§66 Invariant Vectors#^lem-66-11|§66.11]]), this is Maschke's theorem for the particular subrepresentation $V^G$, with an explicit complement and no choice of an auxiliary idempotent. Problem Set 9 (Problem 9.3) uses the same idea to split off any subrepresentation $U$: the proof of Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) averages an arbitrary idempotent with image $U$, and [[§68 Homomorphisms Between Representations|§68]] shows that this averaged idempotent is the averaging operator of another representation, $\operatorname{Hom}(V, W)$ (Corollary [[§68 Homomorphisms Between Representations#^cor-68-3|§68.3]]).
 >
-> *Source: lecture 11/9*
+> *Source: lecture 11/9; the subrepresentation $\operatorname{Ker}\pi$ and the last sentence not from class*
 
 ^rem-66-2
-
-*Source note.* Lecture 11/9; the subrepresentation $\operatorname{Ker}\pi$ and the last sentence not from class.
 
 > [!theorem] Theorem §66.13: Dimension of the Invariants
 > Let $G$ be a finite group, $k$ a field containing $\mathbb{Q}$, and $V$ a finite-dimensional representation of $G$ over $k$. Then
@@ -482,7 +480,7 @@ The lecture remarked that the formula resembles Burnside's Lemma (Theorem [[§30
 > 1. The orbit sums $s_O = \sum_{x \in O} e_x$, one for each orbit $O$, form a basis of $(kX)^G$. So $\dim (kX)^G = |G \backslash X|$, the number of orbits.
 > 2. Hence $|G \backslash X| = \frac{1}{|G|}\sum_{g \in G} |\operatorname{Fix}(g)|$, which is Burnside's Lemma (Theorem [[§30 Orbit–Stabilizer#^thm-30-7|§30.7]]).
 >
-> *Source: lecture 11/9*
+> *Source: lecture 11/9; (1) over $\mathbb{C}$: PS 12.1(1)*
 
 ^cor-66-15
 
@@ -500,6 +498,7 @@ The lecture remarked that the formula resembles Burnside's Lemma (Theorem [[§30
 > **(2)** By Theorem [[§66 Invariant Vectors#^thm-66-13|§66.13]] with $V = kX$, using Lemma [[§66 Invariant Vectors#^lem-66-14|§66.14]] and (1),
 >
 > $$
+>
 > |G \backslash X| = \dim (kX)^G = \frac{1}{|G|}\sum_{g \in G} \operatorname{Tr}\rho_{kX}(g) = \frac{1}{|G|}\sum_{g \in G} |\operatorname{Fix}(g)|.
 > $$
 >
@@ -508,6 +507,41 @@ The lecture remarked that the formula resembles Burnside's Lemma (Theorem [[§30
 ^pf-66-15
 
 *Uses:* [[§66 Invariant Vectors#^thm-66-13|§66.13]], [[§66 Invariant Vectors#^lem-66-14|§66.14]]
+
+> [!proof]+ Second proof of (1), over $\mathbb{C}$
+> *(As submitted, PS 12.1(1).)* **The action on coefficients.** $G$ acts on $\mathbb{C} X$ by $g \cdot e_x = e_{gx}$, extended linearly. For $v = \sum_{x \in X} a_x e_x$ and $g \in G$, substituting $y = gx$,
+>
+> $$
+> g \cdot v = \sum_{x \in X} a_x e_{gx} = \sum_{y \in X} a_{g^{-1}y}\, e_y .
+> $$
+>
+> Comparing coefficients of the basis vectors $e_y$, $v$ is $G$-invariant if and only if
+>
+> $$
+> a_{g^{-1}y} = a_y \qquad \text{for all } g \in G,\ y \in X . \tag{12.1.1}
+> $$
+>
+> **Invariant vectors are constant along orbits.** Suppose $v$ is $G$-invariant, and let $x, y \in X$ lie in the same orbit, say $y = gx$ with $g \in G$. Then $x = g^{-1}y$, and by (12.1.1), $a_x = a_{g^{-1}y} = a_y$. Thus, for each orbit $O$, $a_x$ takes the same value for all $x \in O$; this value depends on $v$ and may differ from orbit to orbit. Conversely, suppose that for each orbit $O$, $a_x$ takes the same value for all $x \in O$. Since $g^{-1}y$ lies in the orbit of $y$, $a_{g^{-1}y} = a_y$ for all $g, y$, so $v$ is $G$-invariant by (12.1.1). Hence
+>
+> $$
+> (\mathbb{C} X)^G = \Big\{ \sum_{x \in X} a_x e_x \;:\; \text{for each orbit } O,\ a_x \text{ takes the same value for all } x \in O \Big\} .
+> $$
+>
+> **Counting.** Let $O_1, \dots, O_k$ be the orbits of $G$ on $X$, and choose a representative $x_j \in O_j$ for each $j$. Define the linear map
+>
+> $$
+> \Phi \colon (\mathbb{C} X)^G \to \mathbb{C}^k , \qquad \sum_{x \in X} a_x e_x \mapsto (a_{x_1}, \dots, a_{x_k}) .
+> $$
+>
+> $\Phi$ is injective: if $\Phi(v) = 0$, then for each $j$, $a_x$ takes the same value $a_{x_j} = 0$ for all $x \in O_j$; as the orbits cover $X$, $v = 0$. $\Phi$ is surjective: given $(c_1, \dots, c_k) \in \mathbb{C}^k$, set $a_x = c_j$ for $x \in O_j$; this is well defined since the orbits are disjoint, and for each $j$ it takes the same value $c_j$ for all $x \in O_j$, so $v = \sum_x a_x e_x \in (\mathbb{C} X)^G$, and $\Phi(v) = (c_1, \dots, c_k)$. Hence $\Phi$ is a linear isomorphism, and
+>
+> $$
+> \dim (\mathbb{C} X)^G = k ,
+> $$
+>
+> the number of orbits of $G$ on $X$.
+
+^pf-66-15-2
 
 > [!remark]- Connections
 > - The first proof of Burnside's Lemma counts the pairs $(g, x)$ with $gx = x$ by orbit–stabilizer: [[§30 Orbit–Stabilizer#^thm-30-7|Thm. §30.7]], from [[493 Problem Set 3#^hw-3-3|Problem Set 3, Problem 3.3]].
@@ -519,7 +553,7 @@ Worksheet 15's formula therefore generalizes Burnside's Lemma from permutation r
 > [!example] Example §66.3: The Trivial and the Sign Representation
 > Let $\mathbb{Q} \subseteq k$.
 >
-> 1. If $G$ acts trivially on $V$ (Example [[§61 Representations and Subrepresentations#^ex-61-1|§61.1]]), then $V^G = V$ and $\operatorname{Tr}\rho_V(g) = \operatorname{Tr}(\mathrm{id}_V) = \dim V$ for every $g$, so Theorem [[§66 Invariant Vectors#^thm-66-13|§66.13]] reads $\dim V = \frac{1}{|G|} \cdot |G| \dim V$.
+> 1. If $G$ acts trivially on a finite-dimensional $V$ (Example [[§61 Representations and Subrepresentations#^ex-61-1|§61.1]]), then $V^G = V$ and $\operatorname{Tr}\rho_V(g) = \operatorname{Tr}(\mathrm{id}_V) = \dim V$ for every $g$, so Theorem [[§66 Invariant Vectors#^thm-66-13|§66.13]] reads $\dim V = \frac{1}{|G|} \cdot |G| \dim V$.
 > 2. Let $n \geq 2$ and let $S_n$ act on $k$ by $\sigma \cdot c = \operatorname{sgn}(\sigma)\,c$, the sign representation (Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]). An invariant $c$ satisfies $-c = (1\,2) \cdot c = c$, so $2c = 0$ and $c = 0$: $k^{S_n} = \{0\}$. On the other side $\operatorname{Tr}\rho(\sigma) = \operatorname{sgn}(\sigma)$, and $\sum_{\sigma \in S_n} \operatorname{sgn}(\sigma) = 0$, since the even permutations $A_n$ and the [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|odd permutations]], the other coset of $A_n$, have $n!/2$ elements each. So both sides of the theorem are $0$.
 >
 > *Source: not from class*

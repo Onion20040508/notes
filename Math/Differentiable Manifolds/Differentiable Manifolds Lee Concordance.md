@@ -104,20 +104,22 @@ Each row is expanded in a **Comparison with Lee** paragraph at the place indicat
 | [[§82 De Rham Cohomology\|§82]] De Rham cohomology | Chapter 17, *The de Rham Cohomology Groups* (Proposition 17.2, Corollary 17.4, Propositions 17.5 and 17.6) |
 | [[§83 The First Cohomology of the Circle\|§83]] The first cohomology of the circle | Chapter 11, Example 11.36; Chapter 17, Example 17.1, Theorem 17.21 ($n = 1$), Theorem 17.31 (stated) |
 | [[§84 Contraction by Vector Fields\|§84]] Contraction by vector fields | Chapter 14, *Interior Multiplication* (Lemma 14.13), Proposition 14.29; Proposition 14.32 (the formula for $k$-forms, assigned as reading, stated); Chapter 19, Proposition 19.8 (Assignment 10, Problem 4(a)) |
-| [[§85 Lie Derivatives of Forms\|§85]] Lie derivatives of forms | Chapter 12, *Lie Derivatives of Tensor Fields* ((12.8), Lemma 12.30, Propositions 12.32 and 12.36, Theorem 12.37); Chapter 14, Proposition 14.33 |
-| [[§86 Cartan's Magic Formula\|§86]] Cartan's magic formula | Chapter 14, *Lie Derivatives of Differential Forms* (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, *Homotopy Invariance*; Assignment 10, Problems 1 and 2: Chapter 12, Corollary 12.33 |
-| [[§87 Symplectic and Hamiltonian Vector Fields\|§87]] Symplectic and Hamiltonian vector fields | Chapter 22, *Hamiltonian Vector Fields* and *Poisson Brackets* (Propositions 22.16, 22.17, 22.19), with the opposite sign of the Hamiltonian field; Chapter 14, Proposition 14.32 |
-| [[§88 Homotopy Invariance of De Rham Cohomology\|§88]] Homotopy invariance of de Rham cohomology | Chapter 17, *Homotopy Invariance* (Lemma 17.9, Proposition 17.10, Theorem 17.11) and *Computations Using Homotopy Invariance* (Theorems 17.13 and 17.14); Appendix A, *Homotopy and the Fundamental Group*; Theorems 6.26 and 6.29; Assignment 10, Problem 4(b): Corollary 17.15, Chapter 19 (Theorems 19.12 and 19.21, stated) |
-| [[§89 Orientability\|§89]] Orientability | Chapter 15, *Orientations of Manifolds* (consistently oriented atlases, Proposition 15.6); Chapter 16, *Integration of Differential Forms* (Proposition 16.1) |
-| [[§90 Integration of Forms on Oriented Manifolds\|§90]] Integration of forms on oriented manifolds | Chapter 16, *Integration of Differential Forms* and *Integration on Manifolds* ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 |
-| [[§91 Orientation Forms\|§91]] Orientation forms | Chapter 15, *Orientations of Vector Spaces* (Proposition 15.3) and *Orientations of Manifolds* (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) |
-| [[§92 Orientation-Preserving Maps\|§92]] Orientation-preserving maps | Chapter 15, *Orientations of Manifolds* (Exercise 15.13); Chapter 16, Proposition 16.6(d) |
-| [[§93 Integration on Top-Degree Cohomology\|§93]] Integration on top-degree cohomology | Chapter 16, Theorem 16.11 and Corollary 16.13; Proposition 16.6(c); Chapter 17, Theorem 17.31 |
-| [[§94 Injectivity of the Integral on Top-Degree Cohomology\|§94]] Injectivity of the integral on top-degree cohomology | Chapter 17, Lemma 17.27 (the case $p = n$, proved differently), Theorems 17.30 and 17.31 |
-| [[§95 The Degree of a Map\|§95]] The degree of a map | Chapter 17, *Degree Theory* (Theorem 17.35); Appendix A, Proposition A.78 (lifting) |
-| [[§96 Properties and Applications of the Degree\|§96]] Properties and applications of the degree | Chapter 17, *Degree Theory* (Proposition 17.36(a) and (c)); Chapter 16, Example 16.9 (the area of the sphere); the Gauss–Bonnet theorem and the fundamental theorem of algebra are not in Lee's text |
-| [[§97 Manifolds with Boundary\|§97]] Manifolds with boundary | Chapter 1, *Manifolds with Boundary* and *Smooth Structures on Manifolds with Boundary* (Theorem 1.46, proved differently; Theorem 1.37, not proved; Exercise 1.44); Chapter 2, Theorem 2.18; Chapter 5, Theorem 5.11 |
-| [[§98 Tangent Spaces at Boundary Points\|§98]] Tangent spaces at boundary points | Chapter 3, Lemma 3.11 and Proposition 3.12, *Velocity Vectors of Curves*; Chapter 5, Proposition 5.41; Chapter 9, *Flows and Flowouts on Manifolds with Boundary* (Theorem 9.34, stated, not proved) |
+| [[§85 Left-Invariant Forms and Lie Algebra Cohomology\|§85]] Left-invariant forms and Lie algebra cohomology | Chapter 15, Proposition 15.19 (left-invariant forms on a Lie group, for orientations); the operator on $\Lambda^\bullet\mathfrak{g}^*$ and Lie algebra cohomology are not in Lee's text |
+| [[§86 Lie Derivatives of Forms\|§86]] Lie derivatives of forms | Chapter 12, *Lie Derivatives of Tensor Fields* ((12.8), Lemma 12.30, Propositions 12.32 and 12.36, Theorem 12.37); Chapter 14, Proposition 14.33 |
+| [[§87 Cartan's Magic Formula\|§87]] Cartan's magic formula | Chapter 14, *Lie Derivatives of Differential Forms* (Lemma 14.13(b), Theorem 14.35, Corollary 14.36); Chapter 17, *Homotopy Invariance*; Assignment 10, Problems 1 and 2: Chapter 12, Corollary 12.33 |
+| [[§88 Symplectic and Hamiltonian Vector Fields\|§88]] Symplectic and Hamiltonian vector fields | Chapter 22, *Hamiltonian Vector Fields* and *Poisson Brackets* (Propositions 22.16, 22.17, 22.19), with the opposite sign of the Hamiltonian field; Chapter 14, Proposition 14.32 |
+| [[§89 Homotopy Invariance of De Rham Cohomology\|§89]] Homotopy invariance of de Rham cohomology | Chapter 17, *Homotopy Invariance* (Lemma 17.9, Proposition 17.10, Theorem 17.11) and *Computations Using Homotopy Invariance* (Theorems 17.13 and 17.14); Appendix A, *Homotopy and the Fundamental Group*; Theorems 6.26 and 6.29; Assignment 10, Problem 4(b): Corollary 17.15, Chapter 19 (Theorems 19.12 and 19.21, stated) |
+| [[§90 Orientability\|§90]] Orientability | Chapter 15, *Orientations of Manifolds* (consistently oriented atlases, Proposition 15.6); Chapter 16, *Integration of Differential Forms* (Proposition 16.1) |
+| [[§91 Integration of Forms on Oriented Manifolds\|§91]] Integration of forms on oriented manifolds | Chapter 16, *Integration of Differential Forms* and *Integration on Manifolds* ((16.2), Propositions 16.3 and 16.5); Chapter 15, Exercise 15.14 |
+| [[§92 Orientation Forms\|§92]] Orientation forms | Chapter 15, *Orientations of Vector Spaces* (Proposition 15.3) and *Orientations of Manifolds* (Propositions 15.5, 15.6, 15.9, 15.19, 15.21 and 15.23) |
+| [[§93 Orientation-Preserving Maps\|§93]] Orientation-preserving maps | Chapter 15, *Orientations of Manifolds* (Exercise 15.13) and Problems 15-2 and 15-3; Chapter 16, Proposition 16.6(d) |
+| [[§94 Integration on Top-Degree Cohomology\|§94]] Integration on top-degree cohomology | Chapter 16, Theorem 16.11 and Corollary 16.13; Proposition 16.6(c); Chapter 17, Theorem 17.31 |
+| [[§95 Injectivity of the Integral on Top-Degree Cohomology\|§95]] Injectivity of the integral on top-degree cohomology | Chapter 17, Lemma 17.27 (the case $p = n$, proved differently), Theorems 17.30 and 17.31 |
+| [[§96 The Degree of a Map\|§96]] The degree of a map | Chapter 17, *Degree Theory* (Theorem 17.35); Appendix A, Proposition A.78 (lifting) |
+| [[§97 Properties of the Degree\|§97]] Properties of the degree | Chapter 17, *Degree Theory* (Proposition 17.36(a) and (c)) and Problem 17-12; Chapter 15, Problem 15-3; Chapter 16, Problems 16-5 and 16-6 (the hairy ball theorem) |
+| [[§98 Applications of the Degree\|§98]] Applications of the degree | Chapter 16, Example 16.9 (the area of the sphere); the Gauss–Bonnet theorem and the fundamental theorem of algebra are not in Lee's text |
+| [[§99 Manifolds with Boundary\|§99]] Manifolds with boundary | Chapter 1, *Manifolds with Boundary* and *Smooth Structures on Manifolds with Boundary* (Theorem 1.46, proved differently; Theorem 1.37, not proved; Exercise 1.44); Chapter 2, Theorem 2.18; Chapter 5, Theorem 5.11 |
+| [[§100 Tangent Spaces at Boundary Points\|§100]] Tangent spaces at boundary points | Chapter 3, Lemma 3.11 and Proposition 3.12, *Velocity Vectors of Curves*; Chapter 5, Proposition 5.41; Chapter 9, *Flows and Flowouts on Manifolds with Boundary* (Theorem 9.34, stated, not proved) |
 
 ## A.4 Index from Lee to these notes
 
@@ -152,8 +154,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Problem 1-6 | [[§19 Smooth Functions and Smooth Maps#^prop-19-8\|Prop. §19.8]], [[§19 Smooth Functions and Smooth Maps#^def-19-6\|Def. §19.6]], [[§19 Smooth Functions and Smooth Maps#^cor-19-9\|Cor. §19.9]] |
 | Problem 1-7 | [[§17 Differentiable Structures#^ex-17-3\|Ex. §17.3]] |
 | Problem 1-9 | [[§9 Complex Projective Space#^def-9-1\|Def. §9.1]], [[§9 Complex Projective Space#^prop-9-1\|Prop. §9.1]], [[§9 Complex Projective Space#^prop-9-2\|Prop. §9.2]], [[§9 Complex Projective Space#^prop-9-3\|Prop. §9.3]], [[§13 Group Actions and Orbit Spaces#^ex-13-5\|Ex. §13.5]], [[§18 Projective Spaces as Smooth Manifolds#^def-18-1\|Def. §18.1]], [[§18 Projective Spaces as Smooth Manifolds#^def-18-2\|Def. §18.2]], [[§18 Projective Spaces as Smooth Manifolds#^prop-18-1\|Prop. §18.1]], [[§18 Projective Spaces as Smooth Manifolds#^thm-18-2\|Thm. §18.2]] |
-| Exercise 1.44 | [[§97 Manifolds with Boundary#^def-97-4\|Def. §97.4]], [[§97 Manifolds with Boundary#^prop-97-5\|Prop. §97.5]] |
-| Theorem 1.46 | [[§97 Manifolds with Boundary#^lem-97-2\|Lem. §97.2]], [[§97 Manifolds with Boundary#^prop-97-3\|Prop. §97.3]] |
+| Exercise 1.44 | [[§99 Manifolds with Boundary#^def-99-5\|Def. §99.5]], [[§99 Manifolds with Boundary#^prop-99-5\|Prop. §99.5]] |
+| Theorem 1.46 | [[§99 Manifolds with Boundary#^lem-99-2\|Lem. §99.2]], [[§99 Manifolds with Boundary#^prop-99-3\|Prop. §99.3]] |
 | Proposition 2.5 | [[§19 Smooth Functions and Smooth Maps#^prop-19-2\|Prop. §19.2]] |
 | Proposition 2.10 | [[§19 Smooth Functions and Smooth Maps#^lem-19-5\|Lem. §19.5]] |
 | Proposition 2.15 | [[§19 Smooth Functions and Smooth Maps#^prop-19-7\|Prop. §19.7]] |
@@ -172,8 +174,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 3.8 | [[§28 Derivations and the Abstract Tangent Space#^prop-28-3\|Prop. §28.3]] |
 | Proposition 3.9 | [[§28 Derivations and the Abstract Tangent Space#^lem-28-8\|Lem. §28.8]] |
 | Proposition 3.10 | [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-10\|Thm. §29.10]] |
-| Lemma 3.11 | [[§98 Tangent Spaces at Boundary Points#^prop-98-1\|Prop. §98.1]] |
-| Proposition 3.12 | [[§98 Tangent Spaces at Boundary Points#^prop-98-1\|Prop. §98.1]] |
+| Lemma 3.11 | [[§100 Tangent Spaces at Boundary Points#^prop-100-1\|Prop. §100.1]] |
+| Proposition 3.12 | [[§100 Tangent Spaces at Boundary Points#^prop-100-1\|Prop. §100.1]] |
 | Proposition 3.13 | [[§30 The Differential in Coordinates#^prop-30-5\|Prop. §30.5]], [[§30 The Differential in Coordinates#^cor-30-6\|Cor. §30.6]] |
 | Proposition 3.14 | [[§31 Tangent Vectors as Velocities of Curves#^thm-31-7\|Thm. §31.7]], [[§31 Tangent Vectors as Velocities of Curves#^cor-31-8\|Cor. §31.8]], [[§36 Submersions#^ex-36-2\|Ex. §36.2]] |
 | Proposition 3.15 | [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8\|Thm. §29.8]] |
@@ -191,11 +193,11 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 4.22 | [[§41 Embeddings#^thm-41-11\|Thm. §41.11]], [[§41 Embeddings#^cor-41-12\|Cor. §41.12]] |
 | Proposition 4.28 | [[§36 Submersions#^cor-36-9\|Cor. §36.9]] |
 | Problem 4-5 | [[§18 Projective Spaces as Smooth Manifolds#^prop-18-4\|Prop. §18.4]], [[§47 The Hopf Fibration#^ex-47-1\|Ex. §47.1]], [[§47 The Hopf Fibration#^ex-47-2\|Ex. §47.2]] |
-| Proposition 4.33 | [[§95 The Degree of a Map#^prop-95-1\|Prop. §95.1]] |
+| Proposition 4.33 | [[§96 The Degree of a Map#^prop-96-1\|Prop. §96.1]] |
 | Proposition 5.2 | [[§41 Embeddings#^thm-41-1\|Thm. §41.1]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
 | Proposition 5.5 | [[§41 Embeddings#^prop-41-16\|Prop. §41.16]] |
 | Theorem 5.8 | [[§37 Regular Submanifolds#^def-37-2\|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3\|Def. §37.3]], [[§37 Regular Submanifolds#^prop-37-3\|Prop. §37.3]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
-| Theorem 5.11 | [[§97 Manifolds with Boundary#^prop-97-4\|Prop. §97.4]], [[§98 Tangent Spaces at Boundary Points#^prop-98-2\|Prop. §98.2]] |
+| Theorem 5.11 | [[§99 Manifolds with Boundary#^prop-99-4\|Prop. §99.4]], [[§100 Tangent Spaces at Boundary Points#^prop-100-2\|Prop. §100.2]] |
 | Corollary 5.14 | [[§7 The Regular Value Theorem#^thm-7-6\|Thm. §7.6]], [[§20 Manifolds in Euclidean Space#^prop-20-2\|Prop. §20.2]], [[§38 The Regular Value Theorem for Manifolds#^thm-38-2\|Thm. §38.2]] |
 | Corollary 5.30 | [[§37 Regular Submanifolds#^lem-37-5\|Lem. §37.5]] |
 | Theorem 5.31 | [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
@@ -203,14 +205,14 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 5.35 | [[§37 Regular Submanifolds#^prop-37-9\|Prop. §37.9]] |
 | Proposition 5.37 | [[§25 The Geometric Tangent Space#^def-25-1\|Def. §25.1]], [[§25 The Geometric Tangent Space#^cor-25-4\|Cor. §25.4]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-9\|Thm. §29.9]], [[§37 Regular Submanifolds#^prop-37-9\|Prop. §37.9]] |
 | Proposition 5.38 | [[§25 The Geometric Tangent Space#^thm-25-3\|Thm. §25.3]], [[§25 The Geometric Tangent Space#^cor-25-4\|Cor. §25.4]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-9\|Thm. §29.9]], [[§38 The Regular Value Theorem for Manifolds#^thm-38-2\|Thm. §38.2]] |
-| Proposition 5.41 | [[§98 Tangent Spaces at Boundary Points#^def-98-1\|Def. §98.1]], [[§98 Tangent Spaces at Boundary Points#^lem-98-3\|Lem. §98.3]], [[§98 Tangent Spaces at Boundary Points#^prop-98-5\|Prop. §98.5]] |
+| Proposition 5.41 | [[§100 Tangent Spaces at Boundary Points#^def-100-1\|Def. §100.1]], [[§100 Tangent Spaces at Boundary Points#^lem-100-3\|Lem. §100.3]], [[§100 Tangent Spaces at Boundary Points#^prop-100-5\|Prop. §100.5]] |
 | Proposition 5.47 | [[§66 The Whitney Embedding Theorem#^prop-66-9\|Prop. §66.9]] |
 | Problem 5-6 | [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^def-48-5\|Def. §48.5]], [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-4\|Prop. §48.4]], [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^def-48-7\|Def. §48.7]], [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-5\|Prop. §48.5]] |
 | Exercise 6.1 | [[§62 Sets of Measure Zero#^lem-62-1\|Lem. §62.1]] |
 | Proposition 6.1 | [[§62 Sets of Measure Zero#^lem-62-1\|Lem. §62.1]] |
 | Lemma 6.2 | [[§62 Sets of Measure Zero#^lem-62-5\|Lem. §62.5]] |
 | Proposition 6.5 | [[§62 Sets of Measure Zero#^lem-62-2\|Lem. §62.2]] |
-| Lemma 6.6 | [[§62 Sets of Measure Zero#^def-62-2\|Def. §62.2]], [[§62 Sets of Measure Zero#^prop-62-4\|Prop. §62.4]] |
+| Lemma 6.6 | [[§62 Sets of Measure Zero#^def-62-3\|Def. §62.3]], [[§62 Sets of Measure Zero#^prop-62-4\|Prop. §62.4]] |
 | Exercise 6.7 | [[§62 Sets of Measure Zero#^prop-62-4\|Prop. §62.4]] |
 | Lemma 6.7 | [[§62 Sets of Measure Zero#^prop-62-4\|Prop. §62.4]] |
 | Theorem 6.10 | [[§63 Sard's Theorem#^lem-63-1\|Lem. §63.1]], [[§63 Sard's Theorem#^lem-63-2\|Lem. §63.2]], [[§63 Sard's Theorem#^thm-63-3\|Thm. §63.3]] |
@@ -234,8 +236,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Problem 7-4 | [[§12 The Classical Groups Are Topological Manifolds#^prop-12-1\|Prop. §12.1]], [[§12 The Classical Groups Are Topological Manifolds#^cor-12-2\|Cor. §12.2]] |
 | Problem 7-22 | [[§43 The Unit Quaternions and SU(2)#^def-43-1\|Def. §43.1]], [[§43 The Unit Quaternions and SU(2)#^def-43-2\|Def. §43.2]], [[§43 The Unit Quaternions and SU(2)#^def-43-3\|Def. §43.3]] |
 | Proposition 8.1 | [[§56 Vector Fields#^prop-56-1\|Prop. §56.1]] |
-| Proposition 8.14 | [[§56 Vector Fields#^lem-56-11\|Lem. §56.11]] |
-| Proposition 8.15 | [[§56 Vector Fields#^prop-56-10\|Prop. §56.10]] |
+| Proposition 8.14 | [[§56 Vector Fields#^lem-56-14\|Lem. §56.14]] |
+| Proposition 8.15 | [[§56 Vector Fields#^prop-56-13\|Prop. §56.13]] |
 | Proposition 8.16 | [[§59 Related Vector Fields#^prop-59-1\|Prop. §59.1]] |
 | Proposition 8.19 | [[§59 Related Vector Fields#^prop-59-2\|Prop. §59.2]] |
 | Corollary 8.21 | [[§59 Related Vector Fields#^prop-59-2\|Prop. §59.2]] |
@@ -259,21 +261,21 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 9.6 | [[§67 Integral Curves#^lem-67-5\|Lem. §67.5]], [[§70 Complete Vector Fields#^prop-70-10\|Prop. §70.10]] |
 | Proposition 9.7 | [[§70 Complete Vector Fields#^thm-70-9\|Thm. §70.9]] |
 | Example 9.10 | [[§69 Maximal Integral Curves and Flows#^ex-69-1\|Ex. §69.1]] |
-| Theorem 9.12 | [[§68 Local Existence and Uniqueness#^prop-68-3\|Prop. §68.3]], [[§69 Maximal Integral Curves and Flows#^thm-69-4\|Thm. §69.4]], [[§69 Maximal Integral Curves and Flows#^def-69-1\|Def. §69.1]], [[§69 Maximal Integral Curves and Flows#^prop-69-1\|Prop. §69.1]], [[§69 Maximal Integral Curves and Flows#^lem-69-3\|Lem. §69.3]], [[§69 Maximal Integral Curves and Flows#^prop-69-5\|Prop. §69.5]], [[§70 Complete Vector Fields#^prop-70-7\|Prop. §70.7]], [[§72 Lie Derivatives#^lem-72-2\|Lem. §72.2]], [[§69 Maximal Integral Curves and Flows#^def-69-2\|Def. §69.2]] |
+| Theorem 9.12 | [[§68 Local Existence and Uniqueness#^prop-68-3\|Prop. §68.3]], [[§69 Maximal Integral Curves and Flows#^thm-69-4\|Thm. §69.4]], [[§69 Maximal Integral Curves and Flows#^def-69-1\|Def. §69.1]], [[§69 Maximal Integral Curves and Flows#^prop-69-1\|Prop. §69.1]], [[§69 Maximal Integral Curves and Flows#^lem-69-3\|Lem. §69.3]], [[§69 Maximal Integral Curves and Flows#^prop-69-5\|Prop. §69.5]], [[§70 Complete Vector Fields#^prop-70-7\|Prop. §70.7]], [[§69 Maximal Integral Curves and Flows#^lem-69-7\|Lem. §69.7]], [[§69 Maximal Integral Curves and Flows#^def-69-2\|Def. §69.2]] |
 | Lemma 9.15 | [[§70 Complete Vector Fields#^lem-70-1\|Lem. §70.1]] |
 | Theorem 9.16 | [[§70 Complete Vector Fields#^cor-70-6\|Cor. §70.6]] |
 | Corollary 9.17 | [[§70 Complete Vector Fields#^thm-70-2\|Thm. §70.2]] |
 | Theorem 9.18 | [[§70 Complete Vector Fields#^thm-70-11\|Thm. §70.11]] |
 | Lemma 9.19 | [[§70 Complete Vector Fields#^thm-70-4\|Thm. §70.4]], [[§70 Complete Vector Fields#^cor-70-5\|Cor. §70.5]], [[§70 Complete Vector Fields#^lem-70-3\|Lem. §70.3]] |
-| Theorem 9.22 | [[§72 Lie Derivatives#^lem-72-5\|Lem. §72.5]] |
-| Theorem 9.34 | [[§98 Tangent Spaces at Boundary Points#^thm-98-6\|Thm. §98.6]] |
-| Lemma 9.36 | [[§72 Lie Derivatives#^lem-72-4\|Lem. §72.4]] |
-| Theorem 9.38 | [[§72 Lie Derivatives#^thm-72-6\|Thm. §72.6]] |
-| Corollary 9.39 | [[§72 Lie Derivatives#^cor-72-7\|Cor. §72.7]] |
-| Proposition 9.41 | [[§72 Lie Derivatives#^prop-72-8\|Prop. §72.8]] |
-| Theorem 9.42 | [[§72 Lie Derivatives#^thm-72-9\|Thm. §72.9]] |
-| Corollary 9.43 | [[§72 Lie Derivatives#^cor-72-10\|Cor. §72.10]] |
-| Theorem 9.44 | [[§72 Lie Derivatives#^thm-72-9\|Thm. §72.9]] |
+| Theorem 9.22 | [[§72 Lie Derivatives#^lem-72-4\|Lem. §72.4]] |
+| Theorem 9.34 | [[§100 Tangent Spaces at Boundary Points#^thm-100-6\|Thm. §100.6]] |
+| Lemma 9.36 | [[§72 Lie Derivatives#^lem-72-3\|Lem. §72.3]] |
+| Theorem 9.38 | [[§72 Lie Derivatives#^thm-72-5\|Thm. §72.5]] |
+| Corollary 9.39 | [[§72 Lie Derivatives#^cor-72-6\|Cor. §72.6]] |
+| Proposition 9.41 | [[§72 Lie Derivatives#^prop-72-7\|Prop. §72.7]] |
+| Theorem 9.42 | [[§72 Lie Derivatives#^thm-72-8\|Thm. §72.8]] |
+| Corollary 9.43 | [[§72 Lie Derivatives#^cor-72-9\|Cor. §72.9]] |
+| Theorem 9.44 | [[§72 Lie Derivatives#^thm-72-8\|Thm. §72.8]] |
 | Problem 9-1 | [[§68 Local Existence and Uniqueness#^cor-68-4\|Cor. §68.4]], [[§69 Maximal Integral Curves and Flows#^prop-69-2\|Prop. §69.2]] |
 | Problem 9-6 | [[§70 Complete Vector Fields#^thm-70-4\|Thm. §70.4]], [[§70 Complete Vector Fields#^cor-70-5\|Cor. §70.5]] |
 | Problem 9-18 | [[§72 Lie Derivatives#^ex-72-2\|Ex. §72.2]] |
@@ -285,80 +287,85 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 11.9 | [[§52 The Cotangent Bundle#^def-52-4\|Def. §52.4]], [[§52 The Cotangent Bundle#^def-52-5\|Def. §52.5]], [[§52 The Cotangent Bundle#^prop-52-1\|Prop. §52.1]], [[§52 The Cotangent Bundle#^prop-52-2\|Prop. §52.2]], [[§52 The Cotangent Bundle#^cor-52-3\|Cor. §52.3]] |
 | Proposition 11.11 | [[§53 One-Forms#^prop-53-1\|Prop. §53.1]] |
 | Proposition 11.20 | [[§32 The Cotangent Space#^cor-32-3\|Cor. §32.3]] |
-| Proposition 11.25 | [[§34 The Cotangent Space from Germs#^prop-34-7\|Prop. §34.7]], [[§53 One-Forms#^cor-53-5\|Cor. §53.5]] |
+| Proposition 11.25 | [[§34 The Cotangent Space from Germs#^prop-34-7\|Prop. §34.7]], [[§53 One-Forms#^cor-53-7\|Cor. §53.7]] |
 | Example 11.36 | [[§83 The First Cohomology of the Circle#^ex-83-2\|Ex. §83.2]] |
 | Problem 11-4 | [[§28 Derivations and the Abstract Tangent Space#^def-28-3\|Def. §28.3]], [[§28 Derivations and the Abstract Tangent Space#^def-28-4\|Def. §28.4]], [[§34 The Cotangent Space from Germs#^prop-34-1\|Prop. §34.1]], [[§34 The Cotangent Space from Germs#^prop-34-2\|Prop. §34.2]], [[§34 The Cotangent Space from Germs#^thm-34-4\|Thm. §34.4]] |
-| Corollary 11.50 | [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-10\|Lem. §88.10]] |
+| Corollary 11.50 | [[§89 Homotopy Invariance of De Rham Cohomology#^lem-89-11\|Lem. §89.11]] |
 | Exercise 12.17 | [[§75 Multilinear Algebra#^lem-75-1\|Lem. §75.1]] |
-| Proposition 12.25 | [[§81 The Exterior Derivative#^lem-81-5\|Lem. §81.5]] |
-| Lemma 12.30 | [[§85 Lie Derivatives of Forms#^lem-85-3\|Lem. §85.3]] |
-| Proposition 12.32 | [[§85 Lie Derivatives of Forms#^thm-85-6\|Thm. §85.6]] |
-| Corollary 12.33 | [[§86 Cartan's Magic Formula#^lem-86-12\|Lem. §86.12]] |
-| Proposition 12.36 | [[§85 Lie Derivatives of Forms#^thm-85-6\|Thm. §85.6]], [[§85 Lie Derivatives of Forms#^cor-85-7\|Cor. §85.7]] |
-| Theorem 12.37 | [[§85 Lie Derivatives of Forms#^cor-85-7\|Cor. §85.7]] |
+| Proposition 12.25 | [[§81 The Exterior Derivative#^lem-81-6\|Lem. §81.6]] |
+| Lemma 12.30 | [[§86 Lie Derivatives of Forms#^lem-86-3\|Lem. §86.3]] |
+| Proposition 12.32 | [[§86 Lie Derivatives of Forms#^thm-86-6\|Thm. §86.6]] |
+| Corollary 12.33 | [[§87 Cartan's Magic Formula#^lem-87-11\|Lem. §87.11]] |
+| Proposition 12.36 | [[§86 Lie Derivatives of Forms#^thm-86-6\|Thm. §86.6]], [[§86 Lie Derivatives of Forms#^cor-86-7\|Cor. §86.7]] |
+| Theorem 12.37 | [[§86 Lie Derivatives of Forms#^cor-86-7\|Cor. §86.7]] |
 | Lemma 14.1 | [[§75 Multilinear Algebra#^lem-75-2\|Lem. §75.2]] |
-| Proposition 14.3 | [[§77 The Wedge Product#^lem-77-1\|Lem. §77.1]] |
+| Proposition 14.3 | [[§77 The Wedge Product#^lem-77-2\|Lem. §77.2]] |
 | Lemma 14.7 | [[§75 Multilinear Algebra#^lem-75-5\|Lem. §75.5]] |
 | Proposition 14.8 | [[§75 Multilinear Algebra#^prop-75-6\|Prop. §75.6]] |
 | Proposition 14.9 | [[§79 Pullbacks of Linear Forms#^prop-79-3\|Prop. §79.3]] |
 | Proposition 14.11 | [[§78 Properties of the Wedge Product#^lem-78-2\|Lem. §78.2]], [[§78 Properties of the Wedge Product#^prop-78-4\|Prop. §78.4]] |
-| Lemma 14.13 | [[§84 Contraction by Vector Fields#^def-84-1\|Def. §84.1]], [[§86 Cartan's Magic Formula#^lem-86-1\|Lem. §86.1]] |
+| Lemma 14.13 | [[§84 Contraction by Vector Fields#^def-84-1\|Def. §84.1]], [[§87 Cartan's Magic Formula#^lem-87-1\|Lem. §87.1]] |
 | Exercise 14.14 | [[§80 Differential Forms on Manifolds#^prop-80-3\|Prop. §80.3]] |
 | Lemma 14.16 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§79 Pullbacks of Linear Forms#^prop-79-4\|Prop. §79.4]], [[§80 Differential Forms on Manifolds#^prop-80-7\|Prop. §80.7]] |
 | Example 14.18 | [[§80 Differential Forms on Manifolds#^ex-80-1\|Ex. §80.1]] |
 | Example 14.19 | [[§80 Differential Forms on Manifolds#^ex-80-2\|Ex. §80.2]] |
 | Proposition 14.20 | [[§79 Pullbacks of Linear Forms#^prop-79-2\|Prop. §79.2]], [[§80 Differential Forms on Manifolds#^cor-80-8\|Cor. §80.8]] |
 | Corollary 14.21 | [[§80 Differential Forms on Manifolds#^cor-80-8\|Cor. §80.8]] |
-| Proposition 14.23 | [[§81 The Exterior Derivative#^prop-81-4\|Prop. §81.4]] |
-| Theorem 14.24 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-8\|Thm. §81.8]], [[§81 The Exterior Derivative#^def-81-3\|Def. §81.3]], [[§81 The Exterior Derivative#^lem-81-6\|Lem. §81.6]], [[§81 The Exterior Derivative#^cor-81-7\|Cor. §81.7]] |
-| Proposition 14.26 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-8\|Thm. §81.8]] |
+| Proposition 14.23 | [[§81 The Exterior Derivative#^prop-81-5\|Prop. §81.5]] |
+| Theorem 14.24 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-10\|Thm. §81.10]], [[§81 The Exterior Derivative#^def-81-3\|Def. §81.3]], [[§81 The Exterior Derivative#^lem-81-7\|Lem. §81.7]], [[§81 The Exterior Derivative#^cor-81-8\|Cor. §81.8]] |
+| Proposition 14.26 | [[§81 The Exterior Derivative#^def-81-1\|Def. §81.1]], [[§81 The Exterior Derivative#^thm-81-10\|Thm. §81.10]] |
 | Example 14.27 | [[§81 The Exterior Derivative#^ex-81-1\|Ex. §81.1]] |
 | Proposition 14.29 | [[§84 Contraction by Vector Fields#^thm-84-5\|Thm. §84.5]] |
-| Proposition 14.32 | [[§84 Contraction by Vector Fields#^thm-84-6\|Thm. §84.6]], [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-9\|Lem. §87.9]] |
-| Proposition 14.33 | [[§85 Lie Derivatives of Forms#^thm-85-6\|Thm. §85.6]] |
-| Theorem 14.35 | [[§86 Cartan's Magic Formula#^thm-86-2\|Thm. §86.2]] |
-| Corollary 14.36 | [[§85 Lie Derivatives of Forms#^thm-85-6\|Thm. §85.6]], [[§86 Cartan's Magic Formula#^cor-86-3\|Cor. §86.3]] |
-| Proposition 15.3 | [[§91 Orientation Forms#^prop-91-6\|Prop. §91.6]], [[§91 Orientation Forms#^def-91-3\|Def. §91.3]] |
-| Proposition 15.5 | [[§91 Orientation Forms#^lem-91-1\|Lem. §91.1]], [[§91 Orientation Forms#^prop-91-2\|Prop. §91.2]], [[§91 Orientation Forms#^cor-91-3\|Cor. §91.3]], [[§92 Orientation-Preserving Maps#^lem-92-1\|Lem. §92.1]] |
-| Proposition 15.6 | [[§89 Orientability#^def-89-3\|Def. §89.3]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-3\|Lem. §90.3]], [[§91 Orientation Forms#^lem-91-1\|Lem. §91.1]] |
-| Proposition 15.9 | [[§91 Orientation Forms#^prop-91-4\|Prop. §91.4]] |
-| Proposition 15.11 | [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6\|Lem. §90.6]] |
-| Exercise 15.13 | [[§92 Orientation-Preserving Maps#^lem-92-3\|Lem. §92.3]] |
-| Exercise 15.14 | [[§90 Integration of Forms on Oriented Manifolds#^lem-90-1\|Lem. §90.1]] |
-| Proposition 15.19 | [[§91 Orientation Forms#^ex-91-2\|Ex. §91.2]] |
-| Proposition 15.21 | [[§91 Orientation Forms#^ex-91-1\|Ex. §91.1]] |
-| Proposition 15.23 | [[§91 Orientation Forms#^ex-91-1\|Ex. §91.1]] |
-| Proposition 16.1 | [[§89 Orientability#^prop-89-2\|Prop. §89.2]] |
-| Proposition 16.3 | [[§90 Integration of Forms on Oriented Manifolds#^thm-90-2\|Thm. §90.2]] |
-| Proposition 16.5 | [[§90 Integration of Forms on Oriented Manifolds#^prop-90-5\|Prop. §90.5]] |
-| Proposition 16.6 | [[§93 Integration on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]], [[§92 Orientation-Preserving Maps#^cor-92-5\|Cor. §92.5]] |
-| Proposition 16.8 | [[§96 Properties and Applications of the Degree#^lem-96-7\|Lem. §96.7]] |
-| Example 16.9 | [[§96 Properties and Applications of the Degree#^lem-96-7\|Lem. §96.7]] |
-| Theorem 16.11 | [[§93 Integration on Top-Degree Cohomology#^lem-93-2\|Lem. §93.2]], [[§93 Integration on Top-Degree Cohomology#^prop-93-3\|Prop. §93.3]] |
-| Corollary 16.13 | [[§93 Integration on Top-Degree Cohomology#^prop-93-3\|Prop. §93.3]], [[§93 Integration on Top-Degree Cohomology#^cor-93-4\|Cor. §93.4]] |
+| Proposition 14.32 | [[§84 Contraction by Vector Fields#^thm-84-6\|Thm. §84.6]], [[§88 Symplectic and Hamiltonian Vector Fields#^lem-88-9\|Lem. §88.9]] |
+| Proposition 14.33 | [[§86 Lie Derivatives of Forms#^thm-86-6\|Thm. §86.6]] |
+| Theorem 14.35 | [[§87 Cartan's Magic Formula#^thm-87-2\|Thm. §87.2]] |
+| Corollary 14.36 | [[§86 Lie Derivatives of Forms#^thm-86-6\|Thm. §86.6]], [[§87 Cartan's Magic Formula#^cor-87-3\|Cor. §87.3]] |
+| Proposition 15.3 | [[§92 Orientation Forms#^prop-92-7\|Prop. §92.7]], [[§92 Orientation Forms#^def-92-3\|Def. §92.3]] |
+| Proposition 15.5 | [[§92 Orientation Forms#^lem-92-1\|Lem. §92.1]], [[§92 Orientation Forms#^prop-92-2\|Prop. §92.2]], [[§92 Orientation Forms#^cor-92-3\|Cor. §92.3]], [[§93 Orientation-Preserving Maps#^lem-93-1\|Lem. §93.1]] |
+| Proposition 15.6 | [[§90 Orientability#^def-90-3\|Def. §90.3]], [[§91 Integration of Forms on Oriented Manifolds#^lem-91-3\|Lem. §91.3]], [[§92 Orientation Forms#^lem-92-1\|Lem. §92.1]] |
+| Proposition 15.9 | [[§92 Orientation Forms#^prop-92-4\|Prop. §92.4]] |
+| Proposition 15.11 | [[§91 Integration of Forms on Oriented Manifolds#^lem-91-6\|Lem. §91.6]] |
+| Exercise 15.13 | [[§93 Orientation-Preserving Maps#^lem-93-3\|Lem. §93.3]], [[§93 Orientation-Preserving Maps#^lem-93-8\|Lem. §93.8]] |
+| Exercise 15.14 | [[§91 Integration of Forms on Oriented Manifolds#^lem-91-1\|Lem. §91.1]] |
+| Proposition 15.19 | [[§92 Orientation Forms#^ex-92-2\|Ex. §92.2]] |
+| Proposition 15.21 | [[§92 Orientation Forms#^ex-92-1\|Ex. §92.1]] |
+| Proposition 15.23 | [[§92 Orientation Forms#^ex-92-1\|Ex. §92.1]] |
+| Problem 15-2 | [[§93 Orientation-Preserving Maps#^prop-93-7\|Prop. §93.7]] |
+| Problem 15-3 | [[§93 Orientation-Preserving Maps#^ex-93-1\|Ex. §93.1]] |
+| Proposition 16.1 | [[§90 Orientability#^prop-90-2\|Prop. §90.2]] |
+| Proposition 16.3 | [[§91 Integration of Forms on Oriented Manifolds#^thm-91-2\|Thm. §91.2]] |
+| Proposition 16.5 | [[§91 Integration of Forms on Oriented Manifolds#^prop-91-5\|Prop. §91.5]] |
+| Proposition 16.6 | [[§94 Integration on Top-Degree Cohomology#^prop-94-7\|Prop. §94.7]], [[§93 Orientation-Preserving Maps#^cor-93-6\|Cor. §93.6]], [[§94 Integration on Top-Degree Cohomology#^lem-94-8\|Lem. §94.8]] |
+| Proposition 16.8 | [[§98 Applications of the Degree#^lem-98-6\|Lem. §98.6]] |
+| Example 16.9 | [[§98 Applications of the Degree#^lem-98-6\|Lem. §98.6]] |
+| Theorem 16.11 | [[§94 Integration on Top-Degree Cohomology#^lem-94-2\|Lem. §94.2]], [[§94 Integration on Top-Degree Cohomology#^prop-94-4\|Prop. §94.4]] |
+| Corollary 16.13 | [[§94 Integration on Top-Degree Cohomology#^prop-94-4\|Prop. §94.4]], [[§94 Integration on Top-Degree Cohomology#^cor-94-5\|Cor. §94.5]] |
 | Theorem 16.34 | [[§73 Stokes' Theorem in Calculus III#^thm-73-2\|Thm. §73.2]] |
+| Problem 16-5 | [[§97 Properties of the Degree#^prop-97-6\|Prop. §97.6]] |
+| Problem 16-6 | [[§97 Properties of the Degree#^thm-97-7\|Thm. §97.7]], [[§97 Properties of the Degree#^ex-97-2\|Ex. §97.2]] |
 | Example 17.1 | [[§83 The First Cohomology of the Circle#^ex-83-2\|Ex. §83.2]] |
 | Proposition 17.2 | [[§82 De Rham Cohomology#^prop-82-2\|Prop. §82.2]] |
 | Corollary 17.4 | [[§82 De Rham Cohomology#^prop-82-2\|Prop. §82.2]] |
 | Proposition 17.5 | [[§82 De Rham Cohomology#^prop-82-3\|Prop. §82.3]] |
 | Proposition 17.6 | [[§82 De Rham Cohomology#^prop-82-3\|Prop. §82.3]] |
-| Lemma 17.9 | [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1\|Lem. §88.1]] |
-| Proposition 17.10 | [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-5\|Thm. §88.5]], [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-1\|Lem. §88.1]] |
-| Theorem 17.11 | [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-7\|Thm. §88.7]] |
-| Theorem 17.13 | [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-8\|Cor. §88.8]] |
-| Theorem 17.14 | [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9\|Cor. §88.9]] |
-| Corollary 17.15 | [[§88 Homotopy Invariance of De Rham Cohomology#^lem-88-10\|Lem. §88.10]] |
+| Lemma 17.9 | [[§89 Homotopy Invariance of De Rham Cohomology#^lem-89-1\|Lem. §89.1]] |
+| Proposition 17.10 | [[§89 Homotopy Invariance of De Rham Cohomology#^thm-89-5\|Thm. §89.5]], [[§89 Homotopy Invariance of De Rham Cohomology#^lem-89-1\|Lem. §89.1]] |
+| Theorem 17.11 | [[§89 Homotopy Invariance of De Rham Cohomology#^thm-89-8\|Thm. §89.8]] |
+| Theorem 17.13 | [[§89 Homotopy Invariance of De Rham Cohomology#^cor-89-9\|Cor. §89.9]] |
+| Theorem 17.14 | [[§89 Homotopy Invariance of De Rham Cohomology#^cor-89-10\|Cor. §89.10]] |
+| Corollary 17.15 | [[§89 Homotopy Invariance of De Rham Cohomology#^lem-89-11\|Lem. §89.11]] |
 | Theorem 17.21 | [[§83 The First Cohomology of the Circle#^prop-83-4\|Prop. §83.4]] |
 | Theorem 17.26 | [[§2 Topological Manifolds#^thm-2-1\|Thm. §2.1]] |
-| Lemma 17.27 | [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-2\|Lem. §94.2]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^prop-94-5\|Prop. §94.5]] |
-| Theorem 17.30 | [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6\|Lem. §94.6]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8\|Thm. §94.8]] |
-| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^cor-94-10\|Cor. §94.10]] |
-| Theorem 17.35 | [[§95 The Degree of a Map#^def-95-1\|Def. §95.1]], [[§95 The Degree of a Map#^lem-95-4\|Lem. §95.4]], [[§95 The Degree of a Map#^thm-95-6\|Thm. §95.6]], [[§95 The Degree of a Map#^lem-95-5\|Lem. §95.5]] |
-| Proposition 17.36 | [[§96 Properties and Applications of the Degree#^prop-96-2\|Prop. §96.2]], [[§96 Properties and Applications of the Degree#^prop-96-1\|Prop. §96.1]] |
+| Lemma 17.27 | [[§95 Injectivity of the Integral on Top-Degree Cohomology#^lem-95-2\|Lem. §95.2]], [[§95 Injectivity of the Integral on Top-Degree Cohomology#^prop-95-5\|Prop. §95.5]] |
+| Theorem 17.30 | [[§95 Injectivity of the Integral on Top-Degree Cohomology#^lem-95-6\|Lem. §95.6]], [[§95 Injectivity of the Integral on Top-Degree Cohomology#^thm-95-8\|Thm. §95.8]] |
+| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§94 Integration on Top-Degree Cohomology#^prop-94-7\|Prop. §94.7]], [[§95 Injectivity of the Integral on Top-Degree Cohomology#^cor-95-10\|Cor. §95.10]] |
+| Theorem 17.35 | [[§96 The Degree of a Map#^def-96-1\|Def. §96.1]], [[§96 The Degree of a Map#^lem-96-4\|Lem. §96.4]], [[§96 The Degree of a Map#^thm-96-6\|Thm. §96.6]], [[§96 The Degree of a Map#^lem-96-5\|Lem. §96.5]] |
+| Proposition 17.36 | [[§97 Properties of the Degree#^prop-97-3\|Prop. §97.3]], [[§97 Properties of the Degree#^prop-97-2\|Prop. §97.2]], [[§97 Properties of the Degree#^lem-97-1\|Lem. §97.1]] |
+| Problem 17-12 | [[§97 Properties of the Degree#^prop-97-4\|Prop. §97.4]], [[§97 Properties of the Degree#^ex-97-5\|Ex. §97.5]] |
 | Example 19.1 | [[§59 Related Vector Fields#^ex-59-2\|Ex. §59.2]] |
 | Proposition 19.3 | [[§59 Related Vector Fields#^cor-59-9\|Cor. §59.9]] |
-| Proposition 19.8 | [[§84 Contraction by Vector Fields#^prop-84-14\|Prop. §84.14]] |
-| Theorem 19.12 | [[§88 Homotopy Invariance of De Rham Cohomology#^prop-88-11\|Prop. §88.11]] |
+| Proposition 19.8 | [[§84 Contraction by Vector Fields#^prop-84-8\|Prop. §84.8]] |
+| Theorem 19.12 | [[§89 Homotopy Invariance of De Rham Cohomology#^prop-89-12\|Prop. §89.12]] |
 | Theorem 20.1 | [[§71 The Exponential Map#^prop-71-1\|Prop. §71.1]], [[§71 The Exponential Map#^prop-71-3\|Prop. §71.3]] |
 | Proposition 20.2 | [[§71 The Exponential Map#^thm-71-12\|Thm. §71.12]], [[§71 The Exponential Map#^lem-71-5\|Lem. §71.5]] |
 | Example 20.4 | [[§71 The Exponential Map#^thm-71-12\|Thm. §71.12]] |
@@ -378,9 +385,9 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Example 21.21 | [[§15 The Topology of G∕H and Real Grassmannians#^prop-15-6\|Prop. §15.6]], [[§15 The Topology of G∕H and Real Grassmannians#^prop-15-7\|Prop. §15.7]], [[§15 The Topology of G∕H and Real Grassmannians#^cor-15-8\|Cor. §15.8]] |
 | Proposition 21.34 | [[§16 The Classical Groups#^thm-16-2\|Thm. §16.2]] |
 | Proposition 21.35 | [[§16 The Classical Groups#^prop-16-1\|Prop. §16.1]], [[§16 The Classical Groups#^thm-16-2\|Thm. §16.2]] |
-| Proposition 22.16 | [[§87 Symplectic and Hamiltonian Vector Fields#^cor-87-4\|Cor. §87.4]] |
-| Proposition 22.17 | [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-1\|Prop. §87.1]], [[§87 Symplectic and Hamiltonian Vector Fields#^prop-87-5\|Prop. §87.5]], [[§87 Symplectic and Hamiltonian Vector Fields#^cor-87-6\|Cor. §87.6]] |
-| Proposition 22.19 | [[§87 Symplectic and Hamiltonian Vector Fields#^lem-87-8\|Lem. §87.8]], [[§87 Symplectic and Hamiltonian Vector Fields#^thm-87-10\|Thm. §87.10]] |
+| Proposition 22.16 | [[§88 Symplectic and Hamiltonian Vector Fields#^cor-88-4\|Cor. §88.4]] |
+| Proposition 22.17 | [[§88 Symplectic and Hamiltonian Vector Fields#^prop-88-1\|Prop. §88.1]], [[§88 Symplectic and Hamiltonian Vector Fields#^prop-88-5\|Prop. §88.5]], [[§88 Symplectic and Hamiltonian Vector Fields#^cor-88-6\|Cor. §88.6]] |
+| Proposition 22.19 | [[§88 Symplectic and Hamiltonian Vector Fields#^lem-88-8\|Lem. §88.8]], [[§88 Symplectic and Hamiltonian Vector Fields#^thm-88-10\|Thm. §88.10]] |
 | Example A.4 | [[§1 Point-Set Topology Review#^ex-1-2\|Ex. §1.2]] |
 | Example A.5 | [[§1 Point-Set Topology Review#^ex-1-4\|Ex. §1.4]], [[§1 Point-Set Topology Review#^prop-1-6\|Prop. §1.6]] |
 | Proposition A.16 | [[§62 Sets of Measure Zero#^lem-62-3\|Lem. §62.3]] |
@@ -398,10 +405,10 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Lemma A.52 | [[§1 Point-Set Topology Review#^prop-1-8\|Prop. §1.8]] |
 | Theorem A.57 | [[§41 Embeddings#^prop-41-10\|Prop. §41.10]] |
 | Proposition A.60 | [[§65 Partitions of Unity#^lem-65-4\|Lem. §65.4]] |
-| Proposition A.78 | [[§95 The Degree of a Map#^prop-95-1\|Prop. §95.1]] |
+| Proposition A.78 | [[§96 The Degree of a Map#^prop-96-1\|Prop. §96.1]] |
 | Corollary B.21 | [[§21 Linear Algebra Toolkit#^prop-21-1\|Prop. §21.1]] |
 | Proposition B.24 | [[§21 Linear Algebra Toolkit#^prop-21-1\|Prop. §21.1]] |
-| Theorem C.14 | [[§86 Cartan's Magic Formula#^lem-86-7\|Lem. §86.7]] |
+| Theorem C.14 | [[§87 Cartan's Magic Formula#^lem-87-6\|Lem. §87.6]] |
 | Theorem C.15 | [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-5\|Lem. §29.5]], [[§29 Coordinate Derivations and the Basis Theorem#^lem-29-6\|Lem. §29.6]] |
 | Proposition C.18 | [[§62 Sets of Measure Zero#^lem-62-1\|Lem. §62.1]] |
 | Corollary C.25 | [[§62 Sets of Measure Zero#^lem-62-1\|Lem. §62.1]] |

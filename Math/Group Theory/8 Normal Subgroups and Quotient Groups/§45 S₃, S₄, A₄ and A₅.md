@@ -27,13 +27,15 @@ $S_3$ has exactly three normal subgroups, $\{e\}$, $A_3$ and $S_3$: $\langle (1\
 
 > [!example] Example §45.1: The Second Isomorphism Theorem in Action
 > 1. $G = S_3$, $N = A_3$ ([[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|Def. §21.3]]), $H = \langle (1\,2) \rangle$: $H \cap N = \{e\}$ and $HN = S_3$, so $\langle (1\,2) \rangle \cong S_3/A_3$.
-> 2. $G = S_4$, $N = K$ ([[§39 Sources of Normal Subgroups#^ex-39-3|Ex. §39.3]]), $H = \operatorname{Stab}(4) \cong S_3$ ([[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]]): every non-identity element of $K$ moves $4$, so $H \cap K = \{e\}$, and $HK/K \cong H$ has $6 = 24/4 = |S_4/K|$ elements, so $HK/K = S_4/K$. Hence $S_4/K \cong S_3$, recovering [[§43 Simple Groups#^prop-43-10|The Pair-Partition Homomorphism]] (§43) by a second route.
+> 2. $G = S_4$, $N = K$ ([[§39 Sources of Normal Subgroups#^ex-39-3|Ex. §39.3]]), $H = \operatorname{Stab}(4) \cong S_3$ ([[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]]): every non-identity element of $K$ moves $4$, so $H \cap K = \{e\}$, and $HK/K \cong H$ has $6 = 24/4 = |S_4/K|$ elements, so $HK/K = S_4/K$. Hence $S_4/K \cong S_3$, recovering [[§41 The First and Second Isomorphism Theorems#^prop-41-3|The Pair-Partition Homomorphism]] (§41) by a second route.
+>
+> *Source: not from class*
 
 ^ex-45-1
 
 ![[§41 The First and Second Isomorphism Theorems#^ex-41-3]]
 
-$S_3/A_3$ first appears as item (3) of [[§40 Quotient Groups#^ex-40-1|Quotient Groups]] (in the ℤ part); $S_4/K \cong S_3$ and $PSL_2(\mathbb{F}_2) \cong S_3$ are in [[§43 Simple Groups#^prop-43-10|The Pair-Partition Homomorphism]] and [[§43 Simple Groups#^ex-43-3|The Two Exceptions]] (in the $S_4$ part).
+$S_3/A_3$ first appears as item (3) of [[§40 Quotient Groups#^ex-40-1|Quotient Groups]] (in the ℤ part); $S_4/K \cong S_3$ and $PSL_2(\mathbb{F}_2) \cong S_3$ are in [[§41 The First and Second Isomorphism Theorems#^prop-41-3|The Pair-Partition Homomorphism]] and [[§43 Simple Groups#^ex-43-3|The Two Exceptions]] (in the $S_4$ part).
 
 *$S_3$ elsewhere:* ← [[§36 S₃, S₄ and GLₙ#The Symmetric Group S₃|Chapter 7]] · [[§53 S₃, S₄, Aₙ and GLₙ#The Symmetric Group S₃|Chapter 9]] → · [[The symmetric group S₃|all appearances]]
 
@@ -41,7 +43,7 @@ $S_3/A_3$ first appears as item (3) of [[§40 Quotient Groups#^ex-40-1|Quotient 
 
 The normal subgroups of $S_4$ are $\{e\}$, $K$, $A_4$ and $S_4$, read off from its class sizes. The pair-partition homomorphism $S_4 \to S_3$ has kernel $K$, so $S_4/K \cong S_3$; inside $A_4$ it makes $K$ normal and keeps $(1\,2\,3)$ and $(1\,3\,2)$ apart, which is why $A_4$ is the one non-simple $A_n$ with $n \geq 3$.
 
-![[§43 Simple Groups#^prop-43-10]]
+![[§41 The First and Second Isomorphism Theorems#^prop-41-3]]
 
 ![[§43 Simple Groups#^ex-43-1]]
 
@@ -49,10 +51,12 @@ The normal subgroups of $S_4$ are $\{e\}$, $K$, $A_4$ and $S_4$, read off from i
 
 ![[§43 Simple Groups#^ex-43-3]]
 
-The normal subgroups of $S_4$ and the Second Isomorphism Theorem route to $S_4/K \cong S_3$ are in [[§39 Sources of Normal Subgroups#^ex-39-3|Normal Subgroups of S₃ and S₄]] and [[§45 S₃, S₄, A₄ and A₅#^ex-45-1|The Second Isomorphism Theorem in Action]] (in the $S_3$ part); [[§43 Simple Groups#^cor-43-11|Which Aₙ Are Simple]] records $A_4$ as the exception. [[§45 S₃, S₄, A₄ and A₅#^ex-45-2|Example §45.2]] (below) lists the six subgroups of $S_4$ containing $K$ through the Correspondence Theorem. [[§44 Conjugacy in a Normal Subgroup#^prop-44-2|Proposition §44.2]] and [[§44 Conjugacy in a Normal Subgroup#^ex-44-1|Example §44.1]] ([[§44 Conjugacy in a Normal Subgroup|§44]]) show which $S_5$-classes split in $A_5$.
+The normal subgroups of $S_4$ and the Second Isomorphism Theorem route to $S_4/K \cong S_3$ are in [[§39 Sources of Normal Subgroups#^ex-39-3|Normal Subgroups of S₃ and S₄]] and [[§45 S₃, S₄, A₄ and A₅#^ex-45-1|The Second Isomorphism Theorem in Action]] (in the $S_3$ part); [[§43 Simple Groups#^cor-43-10|Which Aₙ Are Simple]] records $A_4$ as the exception. [[§45 S₃, S₄, A₄ and A₅#^ex-45-2|Example §45.2]] (below) lists the six subgroups of $S_4$ containing $K$ through the Correspondence Theorem. [[§44 Conjugacy in a Normal Subgroup#^prop-44-2|Proposition §44.2]] and [[§44 Conjugacy in a Normal Subgroup#^ex-44-1|Example §44.1]] ([[§44 Conjugacy in a Normal Subgroup|§44]]) show which $S_5$-classes split in $A_5$.
 
 > [!example] Example §45.2: The Correspondence for $S_4$ and $K$
-> Take $G = S_4$ and $N = K$, so $G/N \cong S_3$ ([[§43 Simple Groups#^prop-43-10|Proposition §43.10]]); by the Correspondence Theorem ([[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-3|Theorem §42.3]]), $S_3$ has six subgroups, so it predicts exactly six subgroups of $S_4$ containing $K$: these are $K$, $A_4$, $S_4$, and three subgroups of order $8$, the preimages of the three subgroups of order $2$; each has the form $K \cup \tau K$ for a transposition $\tau$, e.g. $K \cup (1\,2)K$. Normal ones match normal ones: $K$, $A_4$, $S_4$ correspond to $\{e\}$, $A_3$, $S_3$.
+> Take $G = S_4$ and $N = K$, so $G/N \cong S_3$ ([[§41 The First and Second Isomorphism Theorems#^prop-41-3|Proposition §41.3]]); by the Correspondence Theorem ([[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-3|Theorem §42.3]]), $S_3$ has six subgroups, so it predicts exactly six subgroups of $S_4$ containing $K$: these are $K$, $A_4$, $S_4$, and three subgroups of order $8$, the preimages of the three subgroups of order $2$; each has the form $K \cup \tau K$ for a transposition $\tau$, e.g. $K \cup (1\,2)K$. Normal ones match normal ones: $K$, $A_4$, $S_4$ correspond to $\{e\}$, $A_3$, $S_3$.
+>
+> *Source: not from class*
 
 ^ex-45-2
 
@@ -66,7 +70,7 @@ $A_n$ is normal in $S_n$ twice over, as a subgroup of index $2$ and as the kerne
 
 ![[§41 The First and Second Isomorphism Theorems#^ex-41-2]]
 
-Index $2$ is item (2) of [[§39 Sources of Normal Subgroups#^ex-39-1|Index-2 Examples]] (in the $S_3$ part). In [[§43 Simple Groups|§43]]: [[§43 Simple Groups#^cor-43-2|Sₙ Is Not Simple for n ≥ 3]], [[§43 Simple Groups#^prop-43-4|Homomorphisms into a Simple Group]] (ℤ/3ℤ into A₅), [[§43 Simple Groups#^prop-43-6|A₅ Is Simple]], [[§43 Simple Groups#^thm-43-7|A₅ Is the Smallest Non-Abelian Simple Group]], [[§43 Simple Groups#^lem-43-8|3-Cycles Are Conjugate in Aₙ]], [[§43 Simple Groups#^thm-43-9|Aₙ Is Simple for n ≥ 5]] (with the remark [[§43 Simple Groups#^rem-43-5|The Course Handout “Simplicity of Aₙ”]], which follows the handout's route), [[§43 Simple Groups#^cor-43-11|Which Aₙ Are Simple]].
+Index $2$ is item (2) of [[§39 Sources of Normal Subgroups#^ex-39-1|Index-2 Examples]] (in the $S_3$ part). In [[§43 Simple Groups|§43]]: [[§43 Simple Groups#^cor-43-2|Sₙ Is Not Simple for n ≥ 3]], [[§43 Simple Groups#^prop-43-4|Homomorphisms into a Simple Group]] (ℤ/3ℤ into A₅), [[§43 Simple Groups#^prop-43-6|A₅ Is Simple]], [[§43 Simple Groups#^thm-43-7|A₅ Is the Smallest Non-Abelian Simple Group]], [[§43 Simple Groups#^lem-43-8|3-Cycles Are Conjugate in Aₙ]], [[§43 Simple Groups#^thm-43-9|Aₙ Is Simple for n ≥ 5]] (with the remark [[§43 Simple Groups#^rem-43-6|The Course Handout “Simplicity of Aₙ”]], which follows the handout's route), [[§43 Simple Groups#^cor-43-10|Which Aₙ Are Simple]].
 
 *$A_n$ elsewhere:* ← [[§23 S₃, Aₙ, Uₙ and GLₙ#The Alternating Groups Aₙ|Chapter 5]] · [[§53 S₃, S₄, Aₙ and GLₙ#The Alternating Groups Aₙ|Chapter 9]] → · [[The alternating group A₅|all appearances]]
 
@@ -99,7 +103,7 @@ $SL_n$ is normal in $GL_n$ as the kernel of $\det$, with $GL_n(k)/SL_n(k) \cong 
 
 ![[§43 Simple Groups#^def-43-2]]
 
-![[§43 Simple Groups#^thm-43-13]]
+![[§43 Simple Groups#^thm-43-12]]
 
 $\det$ is item (2) of [[§39 Sources of Normal Subgroups#^ex-39-2|Kernels]] and of [[§41 The First and Second Isomorphism Theorems#^ex-41-2|The First Isomorphism Theorem in Action]] (both in the $A_n$ part); the exceptions are [[§43 Simple Groups#^ex-43-3|The Two Exceptions]] (in the $S_4$ part). [[§45 S₃, S₄, A₄ and A₅#^ex-45-3|Example §45.3]] (below) applies the Second Isomorphism Theorem to $GL_2^+(\mathbb{R})$, $SL_2(\mathbb{R})$ and the scalars, reaching $PSL_2(\mathbb{R})$. [[§44 Conjugacy in a Normal Subgroup#^ex-44-2|Example §44.2]] ([[§44 Conjugacy in a Normal Subgroup|§44]]) shows two rotations conjugate in $GL_2(\mathbb{R})$ but not in $SL_2(\mathbb{R})$.
 
@@ -108,7 +112,7 @@ $\det$ is item (2) of [[§39 Sources of Normal Subgroups#^ex-39-2|Kernels]] and 
 >
 > $$ SL_2(\mathbb{R})\,Z = GL_2^+(\mathbb{R}) := \{g : \det g > 0\}: $$
 >
-> $\det(zA) = z^2 \det A > 0$ for $A \in SL_2(\mathbb{R})$, and conversely if $\det g = d > 0$ then $g = (\sqrt{d}\,I_2)(g/\sqrt{d})$ with $\det(g/\sqrt{d}) = d/d = 1$. The [[§41 The First and Second Isomorphism Theorems#^thm-41-5|Second Isomorphism Theorem]] then gives two isomorphisms, according to which subgroup plays the normal role:
+> $\det(zA) = z^2 \det A > 0$ for $A \in SL_2(\mathbb{R})$, and conversely if $\det g = d > 0$ then $g = (\sqrt{d}\,I_2)(g/\sqrt{d})$ with $\det(g/\sqrt{d}) = d/d = 1$. The [[§41 The First and Second Isomorphism Theorems#^thm-41-6|Second Isomorphism Theorem]] then gives two isomorphisms, according to which subgroup plays the normal role:
 > 1. normal subgroup $Z$, other subgroup $SL_2(\mathbb{R})$ (the statement on the board):
 >
 >    $$ GL_2^+(\mathbb{R})/Z \;\cong\; SL_2(\mathbb{R})/\{\pm I_2\} = PSL_2(\mathbb{R}) $$

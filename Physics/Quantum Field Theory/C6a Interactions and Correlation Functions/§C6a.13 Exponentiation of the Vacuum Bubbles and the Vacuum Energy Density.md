@@ -48,6 +48,10 @@ The exponential formula ([[§CA.9 Splitting Pairings and the Exponential Formula
 > **Step 3** (apply). [[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]], 1, with $t = \lambda$: $\sum_D\frac{w(D)}{S(D)}\lambda^{n(D)} = \exp\bigl(\sum_C\frac{w(C)}{S(C)}\lambda^{n(C)}\bigr) = \exp\bigl(\sum_iV_i\bigr)$.
 >
 > **Step 4** (check, [[§C6a.12 The iε Limit and Vacuum Bubbles#^ex-c6a-12-1|Example §C6a.12.1]]). Through $\lambda^2$, $\exp(V_1 + V_2^{\rm conn} + \dots) = 1 + V_1 + \bigl(V_2^{\rm conn} + \frac12V_1^2\bigr) + O(\lambda^3)$, with $V_2^{\rm conn} = \frac1{16}(\text{dumbbell}) + \frac1{48}(\text{melon})$ and $\frac12V_1^2 = \frac1{128}(\text{two figure-eights})$: Step 3 of that example.
+>
+> **What the derivation shows.**
+> - The exponential is a property of the counting, not of $\phi^4$: any weight constant on orbits and multiplicative over components exponentiates ([[§CA.9 Splitting Pairings and the Exponential Formula#^thm-ca-9-3|Theorem §CA.9.3]]).
+> - Used next: comparing the $T$-dependence with [[§C6a.5 The Interacting Vacuum and the Two-Point Function#^thm-c6a-5-4|Theorem §C6a.5.4]] ([[§C6a.13 Exponentiation of the Vacuum Bubbles and the Vacuum Energy Density#^thm-c6a-13-2|Theorem §C6a.13.2]]).
 
 ^der-c6a-13-1
 

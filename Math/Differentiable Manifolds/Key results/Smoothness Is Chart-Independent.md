@@ -41,11 +41,11 @@ tags: [differentiable-manifolds, hub]
 - [[§41 Embeddings#^lem-41-4|Lemma §41.4: Smooth Structures Related by the Identity]]
 - [[§46 Examples of Fibrations#^prop-46-1|Proposition §46.1: The Möbius Band Is a Fibration]]
 - [[§53 One-Forms#^prop-53-1|Proposition §53.1: One-Forms in Coordinates]]
-- [[§53 One-Forms#^prop-53-6|Proposition §53.6: Pullbacks in Coordinates]]
+- [[§53 One-Forms#^prop-53-8|Proposition §53.8: Pullbacks in Coordinates]]
 - [[§56 Vector Fields#^prop-56-1|Proposition §56.1: Vector Fields in Coordinates]]
 
 ## Connections
 - **Used for.** Transport of smooth structure ([[§19 Smooth Functions and Smooth Maps#^prop-19-8|§19.8]]), smoothness of projections and slice inclusions ([[§19 Smooth Functions and Smooth Maps#^prop-19-12|§19.12]]), diffeomorphisms onto open sets being charts ([[§36 Submersions#^lem-36-5|§36.5]], the step that finishes the [[Submersion Normal Form]]) and smooth maps into submanifolds ([[§37 Regular Submanifolds#^lem-37-5|§37.5]]).
 - **Why compatibility is needed.** The proof pays one transition function, which is smooth because both charts lie in one maximal atlas ([[Unique Maximal Atlas]], [[§17 Differentiable Structures#^thm-17-2|§17.2]]). Charts from different structures give different answers: with ℝ̃ the line with the chart ∛x, the identity ℝ → ℝ̃ is not smooth, while x ↦ x³ is a diffeomorphism ([[§19 Smooth Functions and Smooth Maps#^ex-19-1|Ex. §19.1]]).
 - **Same idea elsewhere.** The Euclidean core is the 452 [[Multivariable Chain Rule]]: a smooth map composed with a diffeomorphism is smooth. Between vector spaces the same check is independence of linear coordinates ([[§22 The Differential of a Map Between Vector Spaces#^lem-22-1|§22.1]]).
-- **Later in the notes.** Every later construction made in charts, from vector fields to integrals of differential forms, needs the same independence check; for integrals ([[§90 Integration of Forms on Oriented Manifolds#^prop-90-5|Prop. §90.5]]) it comes from the [[Change of Variables Formula (multiple integrals)|change-of-variables formula]].
+- **Later in the notes.** Every later construction made in charts, from vector fields to integrals of differential forms, needs the same independence check; for integrals ([[§91 Integration of Forms on Oriented Manifolds#^prop-91-5|Prop. §91.5]]) it comes from the [[Change of Variables Formula (multiple integrals)|change-of-variables formula]].

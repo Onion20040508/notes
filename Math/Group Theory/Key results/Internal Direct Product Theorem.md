@@ -13,7 +13,7 @@ tags: [group-theory, hub]
 ## Its proof uses
 - [[§3 Basic Examples of Groups#^def-3-2|Definition §3.2: Direct Products]]
 - [[§15 Homomorphisms#^prop-15-3|Proposition §15.3: Surjectivity and Injectivity via Image and Kernel]]
-- [[§47 Commutators#^prop-47-8|Proposition §47.8: Normal Subgroups with Trivial Intersection Commute]]
+- [[§47 Commutators#^prop-47-9|Proposition §47.9: Normal Subgroups with Trivial Intersection Commute]]
 
 ## Used in (Group Theory)
 - [[§57 Internal and External Direct Products#^cor-57-2|Corollary §57.2: The Quotient by N_1 ∩ N_2 Is a Direct Product]]

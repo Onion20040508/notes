@@ -11,7 +11,7 @@ tags: [group-theory, math493]
 
 *Reference: Pinter Ch. 5, exercises.*
 
-**WS 1.7** asks us to list as many subgroups as we can of $\mathbb{Z}$, $\mathbb{Z}^2$, $\mathbb{R}$, $S_3$, $GL_2(\mathbb{R})$, and $GL_3(\mathbb{R})$. For $\mathbb{Z}$, $\mathbb{R}$, and $S_3$ ([[§13 The Symmetric Group S₃#^prop-13-1|§13.1]]) we can do better than list subgroups: we can *classify* them completely; for $\mathbb{Z}^2$ and $GL_n(\mathbb{R})$ we give lists.
+**WS 1.7** asks us to list as many subgroups as we can of $\mathbb{Z}$, $\mathbb{Z}^2$, $\mathbb{R}$, $S_3$, $GL_2(\mathbb{R})$, and $GL_3(\mathbb{R})$. For $\mathbb{Z}$ and $S_3$ ([[§13 Subgroups of S₃#^prop-13-1|§13.1]]) we can do better than list subgroups: we can *classify* them completely ($S_3$ in [[§13 Subgroups of S₃|§13]]); for $\mathbb{R}$ we prove a dichotomy (cyclic or dense) ($S_3$ in [[§13 Subgroups of S₃|§13]]); for $\mathbb{R}$ we prove a dichotomy (cyclic or dense); for $\mathbb{Z}^2$ and $GL_n(\mathbb{R})$ we give lists.
 
 ## Subgroups of $\mathbb{Z}$: Complete Classification
 
@@ -29,11 +29,13 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* Take the least positive element $n$ of $H$; remainders on division by $n$ must vanish.
 >
-> **Each $n\mathbb{Z}$ is a subgroup:** it is $\langle n \rangle$ in additive notation, so this is [[§4 Subgroups#^prop-4-5|WS 1.5]] (or directly: $0 = n \cdot 0$; $-(nk) = n(-k)$; $nk + nl = n(k + l)$).
+> **Each $n\mathbb{Z}$ is a subgroup:** it is $\langle n \rangle$ in additive notation, so this is WS 1.5 (or directly: $0 = n \cdot 0$; $-(nk) = n(-k)$; $nk + nl = n(k + l)$).
 >
-> **Every subgroup has this form:** Let $H \leq \mathbb{Z}$. If $H = \{0\}$, then $H = 0\mathbb{Z}$. Otherwise $H$ contains some $h \neq 0$; since $-h \in H$ as well, $H$ contains a positive integer. By [[§1 The Set ℕ of Natural Numbers#^thm-1-2|well-ordering]], let $n$ be the *smallest* positive element of $H$. Then $n\mathbb{Z} \subseteq H$ (closure under addition and negation, by induction). Conversely, let $h \in H$. By the [[§6 Divisibility and Congruence#^lem-6-1|division algorithm]], $h = qn + r$ with $0 \leq r < n$. Then
+> **Every subgroup has this form:** Let $H \leq \mathbb{Z}$. If $H = \{0\}$, then $H = 0\mathbb{Z}$. Otherwise $H$ contains some $h \neq 0$; since $-h \in H$ as well, $H$ contains a positive integer. By well-ordering, let $n$ be the *smallest* positive element of $H$. Then $n\mathbb{Z} \subseteq H$ (closure under addition and negation, by induction). Conversely, let $h \in H$. By the Division Algorithm (Lemma [[§6 Divisibility and Congruence#^lem-6-1|§6.1]], proved in [[§6 Divisibility and Congruence|§6]] from well-ordering alone), $h = qn + r$ with $0 \leq r < n$. Then
 >
-> $$ r = h - qn \in H $$
+> $$
+> r = h - qn \in H
+> $$
 >
 > (since $h \in H$ and $qn \in n\mathbb{Z} \subseteq H$, and $H$ is closed under subtraction). But $0 \leq r < n$ and $n$ is the smallest *positive* element of $H$, so $r = 0$, i.e. $h = qn \in n\mathbb{Z}$. Hence $H = n\mathbb{Z}$.
 >
@@ -43,12 +45,14 @@ tags: [group-theory, math493]
 
 *Uses:* [[§4 Subgroups#^prop-4-5|§4.5]], [[§4 Subgroups#^prop-4-6|§4.6]], [[§4 Subgroups#^def-4-1|Def. §4.1]], [[§6 Divisibility and Congruence#^lem-6-1|§6.1]], [[§1 The Set ℕ of Natural Numbers#^thm-1-2|451 §1.2]]
 
+*Uses:* [[§4 Subgroups#^prop-4-5|§4.5]], [[§4 Subgroups#^prop-4-6|§4.6]], [[§4 Subgroups#^def-4-1|Def. §4.1]], [[§6 Divisibility and Congruence#^lem-6-1|§6.1]], [[§1 The Set ℕ of Natural Numbers#^thm-1-2|451 §1.2]]
+
 > [!remark]- Connections
-> - Generalized from ℤ to every cyclic group: [[§17 Cyclic Groups#^thm-17-4|Subgroups of Cyclic Groups Are Cyclic]]; the same division-algorithm argument is sketched in MATH 590, [[§26 Algebra Prerequisites꞉ Groups#^prop-26-1|590 Proposition §26.1]] (2).
+> - Generalized from ℤ to every cyclic group: [[§17 Cyclic Groups#^thm-17-5|Subgroups of Cyclic Groups Are Cyclic]]; the same division-algorithm argument is sketched in MATH 590, [[§26 Algebra Prerequisites꞉ Groups#^prop-26-1|590 Proposition §26.1]] (2).
 > - The well-ordering step: [[§5 The Induction Principle#^cor-5-7|250 Cor. §5.7]] (proved there from induction).
 
 > [!theorem] Corollary §5.2: Generated Subgroups of $\mathbb{Z}$, and Bézout
-> Let $a, b \in \mathbb{Z}$, not both zero, and let $d = \gcd(a, b)$. Then
+> Let $a, b \in \mathbb{Z}$, not both zero, and let $d = \gcd(a, b)$ (Definition [[§8 Invertibility and Unit Groups#^def-8-1|§8.1]]; divisibility is Definition [[§6 Divisibility and Congruence#^def-6-1|§6.1]]) (Definition [[§8 Invertibility and Unit Groups#^def-8-1|§8.1]]; divisibility is Definition [[§6 Divisibility and Congruence#^def-6-1|§6.1]]). Then
 >
 > $$ \langle a, b \rangle = a\mathbb{Z} + b\mathbb{Z} = d\mathbb{Z}. $$
 >
@@ -66,8 +70,11 @@ tags: [group-theory, math493]
 ^pf-5-2
 
 *Uses:* [[§5 A Zoo of Subgroups#^prop-5-1|§5.1]]
+
 > [!remark] Remark: The Dependency of $U_n$ on Bézout
-> The proof that $U_n$ is a group invoked Bézout's identity. Generated Subgroups of $\mathbb{Z}$, and Bézout derives Bézout from the [[§5 A Zoo of Subgroups#^prop-5-1|classification of subgroups]] of $\mathbb{Z}$, which used only the division algorithm — so the dependency chain is: well-ordering $\Rightarrow$ division algorithm $\Rightarrow$ subgroups of $\mathbb{Z}$ $\Rightarrow$ Bézout $\Rightarrow$ $U_n$ is a group.
+> The proof that $U_n$ is a group (Proposition [[§8 Invertibility and Unit Groups#^prop-8-2|§8.2]], [[§8 Invertibility and Unit Groups|§8]]) uses Bézout's identity. Generated Subgroups of $\mathbb{Z}$, and Bézout derives Bézout from the [[§5 A Zoo of Subgroups#^prop-5-1|classification of subgroups]] of $\mathbb{Z}$, which used only the division algorithm — so the dependency chain is: well-ordering $\Rightarrow$ division algorithm $\Rightarrow$ subgroups of $\mathbb{Z}$ $\Rightarrow$ Bézout $\Rightarrow$ $U_n$ is a group.
+>
+> *Source: not from class*
 
 ^rem-5-1
 
@@ -81,12 +88,12 @@ tags: [group-theory, math493]
 *Uses:* [[§4 Subgroups#^def-4-5|Def. §4.5]], [[§5 A Zoo of Subgroups#^prop-5-1|§5.1]], [[§8 Invertibility and Unit Groups#^def-8-1|Def. §8.1]]
 
 > [!remark]- Connections
-> - Bézout is what makes the [[§8 Invertibility and Unit Groups#^prop-8-1|Invertibility Criterion]] and [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^lem-9-1|Euclid's Lemma]] work.
+> - Bézout is what makes the [[§8 Invertibility and Unit Groups#^prop-8-1|Invertibility Criterion]] and [[§8 Invertibility and Unit Groups#^lem-8-3|Euclid's Lemma]] work.
 > - Linear-algebra analogue of $a\mathbb{Z} + b\mathbb{Z}$: [[§3 Subspaces#^ladr-1-40|Sum of subspaces is the smallest containing subspace]].
 > - Elementary version: [[§17 Consequences of the Euclidean Algorithm#^thm-17-1|250 Thm. §17.1]] (constructive proof by the [[Euclidean Algorithm]], 250 Thm. §16.3); its folded [[§17 Consequences of the Euclidean Algorithm#^rem-17-1|250 Remark §17.1]] gives this smallest-positive-combination proof without subgroups.
 
 > [!remark]- Connections
-> - The full chain, extended to Euclid, unique factorization and CRT: [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^rem-9-1|The Dependency Chain in ℤ]].
+> - The full chain, extended to Euclid, unique factorization and CRT: [[§9 Unique Factorization and the Chinese Remainder Theorem#^rem-9-1|The Dependency Chain in ℤ]].
 
 ## Subgroups of $\mathbb{Z}^2$
 
@@ -95,7 +102,7 @@ tags: [group-theory, math493]
 > - The trivial subgroup $\{(0, 0)\}$ and $\mathbb{Z}^2$ itself.
 > - **Cyclic subgroups** $\langle (a, b) \rangle = \{(ka, kb) : k \in \mathbb{Z}\}$: e.g. the diagonal $\langle (1, 1) \rangle$, or $\langle (2, 3) \rangle$. These are “lines of lattice points.”
 > - **Products** $m\mathbb{Z} \times n\mathbb{Z}$ for $m, n \geq 0$ (a direct product of subgroups of the factors is a subgroup of the [[§3 Basic Examples of Groups#^def-3-2|direct product]] — check componentwise): e.g. $2\mathbb{Z} \times 3\mathbb{Z}$, $\mathbb{Z} \times \{0\}$ (the “$x$-axis”), $\{0\} \times 5\mathbb{Z}$.
-> - **Rank-two lattices not of product form:** e.g. $\langle (2, 0), (1, 1) \rangle$, or
+> - **Rank-two lattices not of product form:** e.g. $\langle (3, 0), (1, 1) \rangle = \{(x, y) : x \equiv y \pmod 3\}$, or
 >
 >   $$ \langle (1, 1), (1, -1) \rangle = \{(x, y) \in \mathbb{Z}^2 : x \equiv y \pmod 2\}. $$
 >
@@ -109,7 +116,9 @@ tags: [group-theory, math493]
 *The checkerboard subgroup $\{(x,y) \in \mathbb{Z}^2 : x \equiv y \pmod 2\} = \langle (1,1), (1,-1) \rangle$ (blue points) inside $\mathbb{Z}^2$, with its two generators in red. The hollow points are its translate by $(1,0)$, so it has index $2$; it contains $(1,1)$ but not $(1,0)$, which is why it is not a product $m\mathbb{Z} \times n\mathbb{Z}$.*
 
 > [!remark] Remark: Forward Pointer: Rank
-> It is a theorem (not yet available to us) that *every* subgroup of $\mathbb{Z}^2$ is generated by at most two elements — more generally, every subgroup of $\mathbb{Z}^n$ is free abelian of rank $\leq n$. This is part of the structure theory of finitely generated abelian groups, later in the course. The checkerboard sublattice above is, incidentally, exactly the index-2 bipartite decomposition underlying the quadrupole checkerboard analysis in the thesis — the same lattice, in its natural habitat.
+> It is a theorem (not yet available to us) that *every* subgroup of $\mathbb{Z}^2$ is generated by at most two elements — more generally, every subgroup of $\mathbb{Z}^n$ is free abelian of rank $\leq n$. This is part of the structure theory of finitely generated abelian groups, which these notes do not cover. The checkerboard sublattice above is, incidentally, exactly the index-2 bipartite decomposition underlying the quadrupole checkerboard analysis in the thesis — the same lattice, in its natural habitat.
+>
+> *Source: not from class*
 
 ^rem-5-2
 
@@ -130,6 +139,8 @@ tags: [group-theory, math493]
 > Let $H$ be a subgroup of $(\mathbb{R}, +)$ with $H \neq \{0\}$. Then exactly one of the following holds:
 > 1. $H = a\mathbb{Z}$ for a unique $a > 0$; or
 > 2. $H$ is dense in $\mathbb{R}$ (every open interval contains a point of $H$).
+>
+> *Source: WS 1.7; the dichotomy not from class; attribution uncertain*
 
 ^prop-5-3
 
@@ -153,6 +164,8 @@ tags: [group-theory, math493]
 
 > [!example] Example §5.4: $\mathbb{Z} + \sqrt{2}\,\mathbb{Z}$ Is Dense
 > [[§5 A Zoo of Subgroups#^prop-5-3|The dichotomy]] has teeth: $H = \mathbb{Z} + \sqrt{2}\,\mathbb{Z}$ is not cyclic — if $H = a\mathbb{Z}$, then $1 = am$ and $\sqrt{2} = an$ for integers $m, n$, whence $\sqrt{2} = n/m \in \mathbb{Q}$, [[§2 The Set ℚ of Rational Numbers#^thm-2-1|contradiction]] — so it is dense in $\mathbb{R}$. (This density is the additive shadow of the equidistribution of $n\sqrt{2} \bmod 1$, and the same mechanism behind quasiperiodic structures.)
+>
+> *Source: WS 1.7; the density argument not from class; attribution uncertain*
 
 ^ex-5-4
 
@@ -178,7 +191,7 @@ tags: [group-theory, math493]
 > - *[[§3 Basic Examples of Groups#^def-3-9|Special orthogonal group]]* $SO(n) = O(n) \cap SL_n(\mathbb{R})$  ([[§4 Subgroups#^prop-4-3|an intersection of subgroups is a subgroup]]: each condition is preserved separately). For $n = 2$ these are the rotation matrices $R_\theta = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$, with $R_\theta R_\varphi = R_{\theta + \varphi}$.
 > - **Permutation matrices** ($0$/$1$ matrices with one $1$ per row and column)  (they compose like the permutations they encode); this subgroup “is” $S_n$ sitting inside $GL_n(\mathbb{R})$.
 > - **Rational and integer points**: $GL_n(\mathbb{Q})$  (products of rational matrices are rational; inverses by Cramer's rule are rational), and $GL_n(\mathbb{Z}) = \{A \text{ integer}: \det A = \pm 1\}$  (Cramer: the inverse of an integer matrix is integer iff $\det A \mid 1$; closure since $\det(AB) = \pm 1$).
-> - **Cyclic subgroups** $\langle A \rangle$ for any single $A$ ([[§4 Subgroups#^prop-4-5|WS 1.5]]), e.g. $\langle R_{2\pi/n} \rangle$, a copy of $C_n$ realized by rotations.
+> - **Cyclic subgroups** $\langle A \rangle$ for any single $A$ ([[§4 Subgroups#^prop-4-5|WS 1.5]]), e.g. $\langle R_{2\pi/m} \rangle$ ($m \geq 1$), a copy of $C_m$ realized by rotations.
 > - In $GL_3(\mathbb{R})$: **block copies of smaller groups**, e.g. $\left\{ \begin{pmatrix} A & 0 \\ 0 & 1 \end{pmatrix} : A \in GL_2(\mathbb{R}) \right\}$  (block multiplication is componentwise in the blocks), so every subgroup of $GL_2(\mathbb{R})$ reappears inside $GL_3(\mathbb{R})$.
 >
 > *(Not from lecture; from the student's worksheet solutions.)* Further subgroups, using $\det(AB) = \det A \det B$ and $\det(A^{-1}) = (\det A)^{-1}$:
@@ -200,6 +213,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Summary of WS 1.7
 > The six groups display the full spectrum: $\mathbb{Z}$ and $S_3$ admit complete, short classifications; $\mathbb{Z}^2$ is classifiable but needs more theory ([[§5 A Zoo of Subgroups#^rem-5-2|rank]]); $\mathbb{R}$ obeys a clean dichotomy but contains wild dense subgroups; and $GL_n(\mathbb{R})$ is inexhaustible — it contains copies of essentially every group we will meet ($C_n$, $S_n$, $(\mathbb{R}, +)$, $\mathbb{R}^\times$, circle rotations, lattice groups). This last fact is the seed of [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-7|representation theory]].
+>
+> *Source: WS 1.7*
 
 ^rem-5-3
 
@@ -217,9 +232,9 @@ $S_3$ is the smallest non-abelian group, and Chapter 1 uses it to refute identit
 
 ![[§4 Subgroups#^lem-4-7]]
 
-Its six subgroups, which WS 1.7 also asks for, are classified in [[§13 The Symmetric Group S₃|§13]].
+Its six subgroups, which WS 1.7 also asks for, are classified in [[§13 Subgroups of S₃|§13]].
 
-*$S_3$ elsewhere:* first appearance · [[§13 The Symmetric Group S₃#S₃ Earlier in This Chapter|Chapter 3]] → · [[The symmetric group S₃|all appearances]]
+*$S_3$ elsewhere:* first appearance · [[§13 Subgroups of S₃#S₃ Earlier in This Chapter|Chapter 3]] → · [[The symmetric group S₃|all appearances]]
 
 ## ℤ and nℤ
 

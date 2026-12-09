@@ -25,11 +25,10 @@ tags: [group-theory, hub]
 - [[§21 The Sign Homomorphism and the Alternating Group#^cor-21-4|Corollary §21.4: Parity of a Permutation]]
 - [[§21 The Sign Homomorphism and the Alternating Group#^prop-21-5|Proposition §21.5: Size of Aₙ]]
 - [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-9|Theorem §21.9: Generators of Aₙ]]
-- [[§47 Commutators#^ex-47-2|Example §47.2: The Characters of Sₙ with Values in ℂ^×]]
 - [[§47 Commutators#^prop-47-3|Proposition §47.3: Transpositions Are Not Commutators]]
 - [[§47 Commutators#^thm-47-5|Theorem §47.5: The Commutator Subgroup and Characters of Sₙ]]
 - [[§48 Solvable Groups#^prop-48-2|Proposition §48.2: S_3 and S_4 Are Solvable]]
-- [[§56 Simple Groups of Small Order#^lem-56-8|Lemma §56.8: Homomorphisms That Leave A_N]]
+- [[§56 Simple Groups of Small Order#^lem-56-5|Lemma §56.5: Homomorphisms That Leave A_N]]
 
 ## Used in (Differentiable Manifolds)
 - [[§11 Topological Groups and Classical Matrix Groups#^prop-11-2|Proposition §11.2: Properties of the Sign]]

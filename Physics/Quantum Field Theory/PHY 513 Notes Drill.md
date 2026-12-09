@@ -107,7 +107,7 @@ Within a term an index appears at most twice, once up and once down; free indice
 → drilled as [[PHY 513 PS Drill#^ps1-1|PS1.1]] and [[PHY 513 PS Drill#^ps1-2|PS1.2]]
 
 ### [B] The sign of the Levi-Civita symbol
-The course and Yu take $\varepsilon^{0123} = +1$, hence $\varepsilon_{0123} = -1$; Peskin–Schroeder take $\varepsilon^{0123} = -1$, and every quantity with one $\varepsilon$ flips sign between them, see [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³: these notes versus Peskin–Schroeder]]. *Source: PS1 Problem 3 (the definition) · the user's notes Ch. 1 §1.5*
+The course and Yu take $\varepsilon^{0123} = +1$, hence $\varepsilon_{0123} = -1$; Peskin–Schroeder take the same $\varepsilon^{0123} = +1$ (p. xx); books with $\varepsilon^{0123} = -1$ (Bjorken–Drell) flip the sign of every quantity with one $\varepsilon$, see [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³: these notes, Peskin–Schroeder and other books]]. *Source: PS1 Problem 3 (the definition) · the user's notes Ch. 1 §1.5*
 
 ^nd-cau-c1a-5-5
 
@@ -457,7 +457,7 @@ $\partial_\mu F^{\mu\nu} = J^\nu$ and $\partial_\mu\tilde F^{\mu\nu} = 0$, the l
 > - Derivation of Theorem [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-2|§C1a.8.2]] Maxwell's Equations in Heaviside–Lorentz Form, steps 4–6 (steps 1–3 are the PS part); index moves [[§C1a.8 Relativistic Electrodynamics in Index Form#^rem-c1a-8-1|§C1a.8, Remark: Index techniques in Maxwell's equations]].
 
 ### [B] Duality exchanges E and B; the two invariants ★
-$\tilde F^{0i} = -B^i$, $\tilde F^{ij} = \varepsilon_{ijk}E^k$; $F_{\mu\nu}F^{\mu\nu} = 2(\mathbf B^2 - \mathbf E^2)$, $F_{\mu\nu}\tilde F^{\mu\nu} = -4\,\mathbf E\cdot\mathbf B$ (course; $+$ in PS for the $\varepsilon FF$ form), see Theorem [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|§C1a.8.3]] Duality Exchanges E and B; the Two Invariants. *Source: the user's notes Ch. 1 §1.7*
+$\tilde F^{0i} = -B^i$, $\tilde F^{ij} = \varepsilon_{ijk}E^k$; $F_{\mu\nu}F^{\mu\nu} = 2(\mathbf B^2 - \mathbf E^2)$, $F_{\mu\nu}\tilde F^{\mu\nu} = -4\,\mathbf E\cdot\mathbf B$ (course and PS; with $\varepsilon^{0123} = -1$ both one-$\varepsilon$ invariants flip sign), see Theorem [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|§C1a.8.3]] Duality Exchanges E and B; the Two Invariants. *Source: the user's notes Ch. 1 §1.7*
 
 ^nd-thm-c1a-8-3
 
@@ -465,11 +465,11 @@ $\tilde F^{0i} = -B^i$, $\tilde F^{ij} = \varepsilon_{ijk}E^k$; $F_{\mu\nu}F^{\m
 - [ ] Q2 Compute $\tilde F^{0i}$: which $\rho\sigma$ contribute, and how is $\varepsilon^{0ijk}$ related to $\varepsilon_{ijk}$?
 - [ ] Q3 Compute $F_{\mu\nu}F^{\mu\nu}$ by splitting into time–space and space–space terms. Why does the time–space term appear twice?
 - [ ] Q4 Compute $F_{\mu\nu}\tilde F^{\mu\nu}$ the same way.
-- [ ] Q5 **[conv]** Which of the invariants change sign in PS's convention, and why does the scalar not?
+- [ ] Q5 **[conv]** Which of the invariants change sign in a convention with $\varepsilon^{0123} = -1$ (Bjorken–Drell; PS use $+1$), and why does the scalar not?
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|§C1a.8.3]] Duality Exchanges E and B; the Two Invariants, steps 1–6; [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³: these notes versus Peskin–Schroeder]].
+> - Derivation of Theorem [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|§C1a.8.3]] Duality Exchanges E and B; the Two Invariants, steps 1–6; [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³: these notes, Peskin–Schroeder and other books]].
 
 ### [B] E ± iB: the self-dual halves of F ★
 $F \pm i\tilde F$ are the $\mp i$ eigenvectors of duality, carried by $\mathbf E \pm i\mathbf B$; proper Lorentz transformations act on $\mathbf E + i\mathbf B$ by complex orthogonal matrices, parity exchanges the halves, and the two invariants form one complex invariant, see Theorem [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-4|§C1a.8.4]] E ± iB: the Self-Dual Halves of F. *Source: the user's notes Ch. 1 §1.5 (the remark on $\mathbf E \pm i\mathbf B$); items 2–3 derived in the vault*
@@ -6671,7 +6671,7 @@ $\operatorname{tr}\gamma^5 = 0$, $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^5
 - [ ] Q1 **[state]** State the three traces with $\gamma^5$.
 - [ ] Q2 Why does $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^5)$ vanish?
 - [ ] Q3 Evaluate $\operatorname{tr}(\gamma^0\gamma^1\gamma^2\gamma^3\gamma^5)$ from the definition of $\gamma^5$.
-- [ ] Q4 **[conv]** PS take $\varepsilon^{0123} = -1$. What is the sign of the $\varepsilon$ trace there, and which pages of PS are internally inconsistent?
+- [ ] Q4 **[conv]** PS take $\varepsilon^{0123} = +1$ as well (p. xx). Which equation on PS p. 50 is a misprint listed in Peskin's corrections, and what is its correct sign?
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5

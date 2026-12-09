@@ -22,7 +22,7 @@ tags: [functional-analysis, hub]
 - [[§44 Weak Sequential Compactness#^cor-44-5|Corollary §44.5: Closed Balls of a Reflexive Space]]
 - [[§44 Weak Sequential Compactness#^cor-44-7|Corollary §44.7: Bounded Closed Convex Sets in a Reflexive Space]]
 - [[§44 Weak Sequential Compactness#^thm-44-10|Theorem §44.10: Closest Point in a Closed Convex Subset of a Reflexive Space]]
-- [[§51 Compact Operators#^prop-51-11|Proposition §51.11: The Converse in a Reflexive Space]]
+- [[§51 Compact Operators#^prop-51-13|Proposition §51.13: The Converse in a Reflexive Space]]
 
 ## Connections
 - **What it says.** In a reflexive Banach space every bounded sequence has a weakly convergent subsequence. This is the replacement for the Bolzano–Weierstrass theorem, which fails for strong convergence in infinite dimensions ([[The Unit Ball of an Infinite-Dimensional Space Is Not Compact]]).

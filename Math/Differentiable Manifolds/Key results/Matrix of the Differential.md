@@ -46,23 +46,25 @@ tags: [differentiable-manifolds, hub]
 - [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-1|Proposition §48.1: The Normal Bundle Is a Submanifold]]
 - [[§49 Recap꞉ Germs, Derivations and Tangent Vectors#^ex-49-1|Example §49.1: Vectors in the Plane in Three Ways]]
 - [[§50 Recap꞉ Covectors and the Four Differentials#^ex-50-1|Example §50.1: Covectors in the Plane]]
-- [[§53 One-Forms#^prop-53-6|Proposition §53.6: Pullbacks in Coordinates]]
+- [[§53 One-Forms#^prop-53-8|Proposition §53.8: Pullbacks in Coordinates]]
 - [[§55 Morse Functions and the Zero Section#^prop-55-1|Proposition §55.1: The Zero Section Is a Regular Submanifold]]
 - [[§55 Morse Functions and the Zero Section#^prop-55-6|Proposition §55.6: The Vertical Space of T^*M Along the Zero Section]]
 - [[§55 Morse Functions and the Zero Section#^prop-55-7|Proposition §55.7: The Differential of df at a Critical Point]]
+- [[§59 Related Vector Fields#^ex-59-1|Example §59.1: Fields Related by a Projection]]
 - [[§72 Lie Derivatives#^ex-72-3|Example §72.3: A Lie Derivative Computed from the Definition]]
-- [[§72 Lie Derivatives#^lem-72-4|Lemma §72.4: The Lie Derivative Exists and Is Smooth]]
-- [[§72 Lie Derivatives#^prop-72-14|Proposition §72.14: The Lie Derivative along a Linear Field]]
+- [[§72 Lie Derivatives#^lem-72-3|Lemma §72.3: The Lie Derivative Exists and Is Smooth]]
+- [[§72 Lie Derivatives#^prop-72-13|Proposition §72.13: The Lie Derivative along a Linear Field]]
 - [[§80 Differential Forms on Manifolds#^prop-80-7|Proposition §80.7: Properties of the Pullback of Forms]]
 - [[§80 Differential Forms on Manifolds#^prop-80-10|Proposition §80.10: The Area Form in a Parametrization]]
-- [[§81 The Exterior Derivative#^lem-81-9|Lemma §81.9: The Differential of the Projection in Standard Coordinates]]
-- [[§81 The Exterior Derivative#^prop-81-11|Proposition §81.11: Every One-Form Is a Pullback of the Tautological One-Form]]
-- [[§92 Orientation-Preserving Maps#^lem-92-3|Lemma §92.3: Orientation Preserving in Positive Charts]]
-- [[§92 Orientation-Preserving Maps#^cor-92-5|Corollary §92.5: Integrals under Orientation-Preserving or Reversing Diffeomorphisms]]
-- [[§95 The Degree of a Map#^lem-95-4|Lemma §95.4: The Preimage of a Regular Value in Equal Dimensions]]
+- [[§81 The Exterior Derivative#^lem-81-11|Lemma §81.11: The Differential of the Projection in Standard Coordinates]]
+- [[§81 The Exterior Derivative#^prop-81-13|Proposition §81.13: Every One-Form Is a Pullback of the Tautological One-Form]]
+- [[§93 Orientation-Preserving Maps#^lem-93-3|Lemma §93.3: Orientation Preserving in Positive Charts]]
+- [[§93 Orientation-Preserving Maps#^cor-93-6|Corollary §93.6: Integrals under Orientation-Preserving or Reversing Diffeomorphisms]]
+- [[§93 Orientation-Preserving Maps#^prop-93-7|Proposition §93.7: Local Diffeomorphisms of a Connected Manifold Preserve or Reverse Orientation]]
+- [[§96 The Degree of a Map#^lem-96-4|Lemma §96.4: The Preimage of a Regular Value in Equal Dimensions]]
 
 ## Connections
 - **Used for.** Every local computation with differentials: the chain rule and change of coordinates in matrices ([[§30 The Differential in Coordinates#^cor-30-3|§30.3]], [[§30 The Differential in Coordinates#^cor-30-4|§30.4]]), agreement with the Jacobian on ℝⁿ ([[§30 The Differential in Coordinates#^prop-30-5|§30.5]]), regular values inside one chart ([[§30 The Differential in Coordinates#^prop-30-9|§30.9]]), the [[Local Diffeomorphism Criterion]], the [[Submersion Normal Form]] and the transition maps of TM ([[Tangent Bundle Is a Smooth Manifold]]).
 - **The map is intrinsic, the matrix is not.** Changing charts multiplies the matrix by Jacobians of transition maps, so only rank, kernel, image, injectivity and surjectivity are properties of F; that is why regular values are defined through F_*p ([[§30 The Differential in Coordinates#^rem-30-5|The Map Is Intrinsic — the Matrix Is Not]]). In polar coordinates ∂/∂θ corresponds to a vector of length r, not 1 ([[§30 The Differential in Coordinates#^ex-30-1|Ex. §30.1]]).
 - **Same idea elsewhere.** It is the matrix of a linear map in given bases ([[§9 Matrices#^ladr-3-31|LADR 3.31]]), with the change-of-basis rule ([[§10 Invertibility and Isomorphisms#^ladr-3-84|LADR 3.84]]), and it is the Jacobian matrix of 452 ([[§7 Differentiability#^def-7-3|452 Def. §7.3]]). Row j is the gradient of the component Fʲ: gradients go across ([[§30 The Differential in Coordinates#^rem-30-2|§30, Remark]]).
-- **Later in the notes.** When m = n, F pulls back dy¹ ∧ ⋯ ∧ dyⁿ to the determinant of this matrix times dx¹ ∧ ⋯ ∧ dxⁿ ([[§80 Differential Forms on Manifolds#^cor-80-8|Cor. §80.8]]), the change-of-variables factor in integrating differential forms ([[§90 Integration of Forms on Oriented Manifolds|§90]]). 452 works out the case n = 2 ([[§37 The Algebra of Differential Forms#^ex-37-4|452 Ex. §37.4]]), the signed form of the [[Change of Variables Formula (multiple integrals)|change-of-variables formula]].
+- **Later in the notes.** When m = n, F pulls back dy¹ ∧ ⋯ ∧ dyⁿ to the determinant of this matrix times dx¹ ∧ ⋯ ∧ dxⁿ ([[§80 Differential Forms on Manifolds#^cor-80-8|Cor. §80.8]]), the change-of-variables factor in integrating differential forms ([[§91 Integration of Forms on Oriented Manifolds|§91]]). 452 works out the case n = 2 ([[§37 The Algebra of Differential Forms#^ex-37-4|452 Ex. §37.4]]), the signed form of the [[Change of Variables Formula (multiple integrals)|change-of-variables formula]].

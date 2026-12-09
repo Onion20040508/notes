@@ -201,7 +201,7 @@ Putting together [[§20 Linear Congruences#^thm-20-4|Theorem §20.4]], Propositi
 ^rem-20-1
 
 > [!remark]- Connections
-> - The same solvability criterion in group theory: [[§8 Invertibility and Unit Groups#^ex-8-4|493 Ex. §8.4]] (solving linear congruences); several congruences to different coprime moduli at once: [[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-3|493 Thm. §9.3]] (Chinese remainder theorem).
+> - The same solvability criterion in group theory: [[§8 Invertibility and Unit Groups#^ex-8-4|493 Ex. §8.4]] (solving linear congruences); several congruences to different coprime moduli at once: [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-2|493 Thm. §9.2]] (Chinese remainder theorem).
 
 ## 20.2 Linear Congruences and Diophantine Equations
 

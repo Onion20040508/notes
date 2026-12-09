@@ -46,7 +46,7 @@ tags: [group-theory, math493]
 
 ^hw-6-3
 
-*Treated in [[§54 p-Groups and Sylow Subgroups|§54]] ([[§54 p-Groups and Sylow Subgroups#^thm-54-7|§54.7]], [[§54 p-Groups and Sylow Subgroups#^lem-54-6|§54.6]], [[§54 p-Groups and Sylow Subgroups#^cor-54-8|§54.8]]).*
+*Treated in [[§54 p-Groups and Sylow Subgroups|§54]] ([[§54 p-Groups and Sylow Subgroups#^thm-54-8|§54.8]], [[§54 p-Groups and Sylow Subgroups#^lem-54-7|§54.7]], [[§54 p-Groups and Sylow Subgroups#^cor-54-9|§54.9]]).*
 
 > [!question] Problem 6.4: The Order of $GL_n(\mathbb{F}_p)$
 > 1. Prove by induction on $k$ that the number of linearly independent $k$-tuples $(\vec v_1, \ldots, \vec v_k)$ in $\mathbb{F}_p^n$ is $(p^n - 1)(p^n - p) \cdots (p^n - p^{k-1})$.
@@ -54,4 +54,4 @@ tags: [group-theory, math493]
 
 ^hw-6-4
 
-*Treated in [[§54 p-Groups and Sylow Subgroups|§54]] ([[§54 p-Groups and Sylow Subgroups#^lem-54-2|§54.2]], [[§54 p-Groups and Sylow Subgroups#^lem-54-3|§54.3]], [[§54 p-Groups and Sylow Subgroups#^prop-54-4|§54.4]]).*
+*Treated in [[§54 p-Groups and Sylow Subgroups|§54]] ([[§54 p-Groups and Sylow Subgroups#^lem-54-3|§54.3]], [[§54 p-Groups and Sylow Subgroups#^lem-54-4|§54.4]], [[§54 p-Groups and Sylow Subgroups#^prop-54-5|§54.5]]).*

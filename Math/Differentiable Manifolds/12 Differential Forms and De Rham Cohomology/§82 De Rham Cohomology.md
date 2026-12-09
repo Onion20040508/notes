@@ -18,15 +18,13 @@ tags: [differentiable-manifolds, math591]
 > Z^k(M) = \{ \text{all closed } k\text{-forms on } M \} = \ker\big(d : \Omega^k(M) \to \Omega^{k+1}(M)\big) .
 > $$
 >
-> For one-forms this is the notion of Definition [[§53 One-Forms#^def-53-5|§53.5]] (see the end of [[§81 The Exterior Derivative|§81]]).
+> For one-forms this is the notion of Definition [[§53 One-Forms#^def-53-5|§53.5]] (Corollary [[§81 The Exterior Derivative#^cor-81-9|§81.9]]).
 >
 > *Source: Lecture 33 · Lee's terminology*
 >
 > *Lee: Ch. 17, The de Rham Cohomology Groups*
 
 ^def-82-1
-
-These notes used the term *closed* before Lecture 33, in the material of Lecture 32.
 
 > [!remark]- Connections
 > - For one-forms: [[§53 One-Forms#^def-53-5|Def. §53.5]]. In MATH 452, on open subsets of $\mathbb{R}^n$: [[§39 Closed and Exact Forms#^def-39-2|452 Def. §39.2]].
@@ -55,11 +53,11 @@ These notes used the term *closed* before Lecture 33, in the material of Lecture
 ^lem-82-1
 
 > [!proof]+ Proof
-> *(Lecture 33 stated the equivalence; the one-line proof is filled in.)* $B^k(M) \subseteq Z^k(M)$ says that $d(d\eta) = 0$ for every $\eta \in \Omega^{k-1}(M)$, which is $d \circ d = 0$ on $\Omega^{k-1}(M)$. By Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](3) it holds. For $k = 0$, $B^0(M) = 0$.
+> *(Lecture 33 stated the equivalence; the one-line proof is filled in.)* $B^k(M) \subseteq Z^k(M)$ says that $d(d\eta) = 0$ for every $\eta \in \Omega^{k-1}(M)$, which is $d \circ d = 0$ on $\Omega^{k-1}(M)$. By Theorem [[§81 The Exterior Derivative#^thm-81-10|§81.10]](3) it holds. For $k = 0$, $B^0(M) = 0$.
 
 ^pf-82-1
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-8|§81.8]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-10|§81.10]]
 
 So the image is a linear subspace of the kernel, and the quotient vector space makes sense.
 
@@ -83,14 +81,14 @@ So the image is a linear subspace of the kernel, and the quotient vector space m
 
 **Transcription note (Lecture 32).** The board wrote the denominator as $\operatorname{Im}\big(d : \Omega^{k+1} \to \Omega^k\big)$; the map into $\Omega^k$ is $d : \Omega^{k-1} \to \Omega^k$, from the previous term of the sequence.
 
-$H^k(M)$ measures the failure of equality between exact and closed forms. *(Lecture 33.)* The sequence $\cdots \to \Omega^k(M) \xrightarrow{d} \Omega^{k+1}(M) \xrightarrow{d} \cdots$ is a co-chain complex; in MATH 592 the same algebra appears with the arrows reversed, a boundary map from $k$-chains to $(k-1)$-chains, and that is a chain complex. These are real vector spaces. (In MATH 592 a different type of homology and cohomology appears, with groups instead of vector spaces; Lee also says “de Rham groups”.) A real vector space, at least a finite-dimensional one, has only one invariant, its dimension.
+$H^k(M)$ measures the failure of equality between exact and closed forms. *(Lecture 33.)* The sequence $\cdots \to \Omega^k(M) \xrightarrow{d} \Omega^{k+1}(M) \xrightarrow{d} \cdots$ is a co-chain complex; in MATH 592 the same algebra appears with the arrows reversed, a boundary map from $k$-chains to $(k-1)$-chains, and that is a chain complex. These are real vector spaces. (Singular homology and cohomology, with groups in place of vector spaces, are a different theory; Lee also says “de Rham groups”.) A real vector space, at least a finite-dimensional one, has only one invariant, its dimension.
 
 > [!definition] Definition §82.4: Betti Numbers
 > The **$k$-th Betti number** of $M$ is $b_k(M) = \dim H^k(M)$, a nonnegative integer or $\infty$.
 
 ^def-82-4
 
-The board writes $\beta_k$ (see the remark *Notation of Lecture 32* in [[§81 The Exterior Derivative|§81]]). The spaces $H^k(M)$, and so the Betti numbers, turn out to be topological invariants of $M$, and in fact homotopy invariants: Theorem [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-7|§88.7]] (Lecture 35; Lee, Theorem 17.11 and Corollary 17.12). In general they can be hard to compute; for the unitary group, for instance, the cohomology is an interesting problem, with a beautiful answer. The first step towards invariance is naturality.
+The board writes $\beta_k$ (see the remark *Notation of Lecture 32* in [[§81 The Exterior Derivative|§81]]). The spaces $H^k(M)$, and so the Betti numbers, turn out to be topological invariants of $M$, and in fact homotopy invariants: Theorem [[§89 Homotopy Invariance of De Rham Cohomology#^thm-89-8|§89.8]] (Lecture 35; Lee, Theorem 17.11 and Corollary 17.12). In general they can be hard to compute. The first step towards invariance is naturality.
 
 > [!theorem] Proposition §82.2: Smooth Maps Act on Cohomology
 > Let $F : M \to N$ be smooth. Then $F^{\ast}$ maps closed forms to closed forms and exact forms to exact forms, $F^{\ast} : Z^k(N) \to Z^k(M)$ and $F^{\ast} : B^k(N) \to B^k(M)$, so it induces linear maps, also denoted $F^{\ast}$,
@@ -108,17 +106,17 @@ The board writes $\beta_k$ (see the remark *Notation of Lecture 32* in [[§81 Th
 ^prop-82-2
 
 > [!proof]+ Proof
-> *(Written out.)* By naturality (Theorem [[§81 The Exterior Derivative#^thm-81-8|§81.8]](4)), $d F^{\ast} = F^{\ast} d$: if $d\omega = 0$ then $d(F^{\ast}\omega) = F^{\ast}(d\omega) = 0$, and if $\omega = d\eta$ then $F^{\ast}\omega = d(F^{\ast}\eta)$. So the linear map $F^{\ast}$ sends $Z^k(N)$ into $Z^k(M)$ and $B^k(N)$ into $B^k(M)$, and therefore induces a linear map of the quotients, by pulling back representatives of classes; $[F^{\ast}\omega]$ does not depend on the representative $\omega$, because two representatives differ by an exact form, whose pullback is exact. The composition rules follow from Lemma [[§81 The Exterior Derivative#^lem-81-5|§81.5]](1) on representatives. For a diffeomorphism, take $G = F^{-1}$: then $F^{\ast} \circ (F^{-1})^{\ast} = (F^{-1} \circ F)^{\ast} = \mathrm{id}$ and likewise in the other order, so $(F^{-1})^{\ast}$ is an inverse of $F^{\ast}$ on $H^k$.
+> *(Written out.)* By naturality (Theorem [[§81 The Exterior Derivative#^thm-81-10|§81.10]](4)), $d F^{\ast} = F^{\ast} d$: if $d\omega = 0$ then $d(F^{\ast}\omega) = F^{\ast}(d\omega) = 0$, and if $\omega = d\eta$ then $F^{\ast}\omega = d(F^{\ast}\eta)$. So the linear map $F^{\ast}$ sends $Z^k(N)$ into $Z^k(M)$ and $B^k(N)$ into $B^k(M)$, and therefore induces a linear map of the quotients, by pulling back representatives of classes; $[F^{\ast}\omega]$ does not depend on the representative $\omega$, because two representatives differ by an exact form, whose pullback is exact. The composition rules follow from Lemma [[§81 The Exterior Derivative#^lem-81-6|§81.6]](1) on representatives. For a diffeomorphism, take $G = F^{-1}$: then $F^{\ast} \circ (F^{-1})^{\ast} = (F^{-1} \circ F)^{\ast} = \mathrm{id}$ and likewise in the other order, so $(F^{-1})^{\ast}$ is an inverse of $F^{\ast}$ on $H^k$.
 
 ^pf-82-2
 
-*Uses:* [[§81 The Exterior Derivative#^thm-81-8|§81.8]], [[§81 The Exterior Derivative#^lem-81-5|§81.5]]
+*Uses:* [[§81 The Exterior Derivative#^thm-81-10|§81.10]], [[§81 The Exterior Derivative#^lem-81-6|§81.6]]
 
 ![[m591-80-1.svg]]
 
 *(Figure after the board.)* The co-chain complexes of $N$ and $M$, one above the other, with the differentials horizontal and the pullbacks vertical (the diagram after Definition [[§81 The Exterior Derivative#^def-81-1|§81.1]], around degree $k$). Naturality says that every square commutes, and Proposition [[§82 De Rham Cohomology#^prop-82-2|§82.2]] is the consequence for the quotients $Z^k/B^k$.
 
-The induced map is written with the same star as the pullback of forms, and the context says which is meant. (Before Lecture 33 these notes wrote it $F^\#$.) Note the order: $(G \circ F)^{\ast} = F^{\ast} \circ G^{\ast}$, pullbacks compose in reverse. A diffeomorphism therefore preserves Betti numbers; in fact the Betti numbers are homotopy invariants (Theorem [[§88 Homotopy Invariance of De Rham Cohomology#^thm-88-7|§88.7]], proved with Cartan's magic formula).
+The induced map is written with the same star as the pullback of forms, and the context says which is meant. Note the order: $(G \circ F)^{\ast} = F^{\ast} \circ G^{\ast}$, pullbacks compose in reverse. A diffeomorphism therefore preserves Betti numbers; in fact the Betti numbers are homotopy invariants (Theorem [[§89 Homotopy Invariance of De Rham Cohomology#^thm-89-8|§89.8]], proved with Cartan's magic formula).
 
 > [!theorem] Proposition §82.3: Cohomology in Degree Zero
 > $H^0(M) = \{ f \in C^\infty(M) : df = 0 \}$ is the space of locally constant smooth functions on $M$, and $b_0(M)$ is the number of connected components of $M$.

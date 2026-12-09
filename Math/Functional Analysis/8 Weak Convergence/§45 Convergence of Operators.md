@@ -86,7 +86,37 @@ Uniform convergence is convergence in the normed linear space $\mathcal{L}(X, Y)
 
 *Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]]
 
-> [!theorem] Theorem §45.2: Weakly Convergent Sequences of Operators are Bounded
+> [!theorem] Proposition §45.2: The Three Modes Agree in Finite Dimensions
+> Let $X, Y$ be finite-dimensional normed linear spaces over $\mathbb{F}$ and $A_n, A \in \mathcal{L}(X, Y)$, $n = 1, 2, \ldots$. The following are equivalent:
+>
+> 1. $A_n \rightrightarrows A$ (Definition [[§45 Convergence of Operators#^def-45-1|§45.1]]);
+> 2. $A_n \to A$ strongly (Definition [[§45 Convergence of Operators#^def-45-2|§45.2]]);
+> 3. $A_n \rightharpoonup A$ weakly (Definition [[§45 Convergence of Operators#^def-45-3|§45.3]]).
+>
+> *Source: HW11, Problem 1 · filled in*
+
+^prop-45-2
+
+> [!proof]+ Proof
+> (1) $\Rightarrow$ (2) $\Rightarrow$ (3) is Proposition [[§45 Convergence of Operators#^prop-45-1|§45.1]], which holds in all normed linear spaces. What has to be shown is (3) $\Rightarrow$ (1). If $X = \{0\}$, then $\|A_n - A\| = 0$ for all $n$; let $X \neq \{0\}$ and let $x_1, \ldots, x_d$ be a basis of $X$.
+>
+> *Convergence on the basis.* By Definition [[§45 Convergence of Operators#^def-45-3|§45.3]], (3) says that $A_n x \rightharpoonup A x$ in $Y$ for every $x \in X$. $Y$ is finite-dimensional, so weak and strong convergence agree in $Y$ (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-2|§43.2]]): $\|A_n x_k - A x_k\| \to 0$ for $k = 1, \ldots, d$.
+>
+> *From the basis to the unit ball.* Every $x \in X$ is $x = \sum_{k=1}^d c_k x_k$ with unique $c_k \in \mathbb{F}$, and $\|x\|_1 = \sum_{k=1}^d |c_k|$ is a norm on $X$. All norms on the finite-dimensional space $X$ are equivalent (Proposition [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]), so there is $C$ with $\sum_k |c_k| \le C\, \|x\|$ for all $x \in X$. For $\|x\| \le 1$, by the triangle inequality,
+>
+> $$
+> \|(A_n - A)x\| = \Bigl\| \sum_{k=1}^d c_k\, (A_n - A) x_k \Bigr\| \le \sum_{k=1}^d |c_k|\, \|(A_n - A) x_k\| \le C \max_{1 \le k \le d} \|(A_n - A) x_k\| .
+> $$
+>
+> Taking the supremum over $\|x\| \le 1$, $\|A_n - A\| \le C \max_k \|(A_n - A) x_k\| \to 0$: $A_n \rightrightarrows A$.
+
+^pf-45-2
+
+*Uses:* [[§45 Convergence of Operators#^prop-45-1|§45.1]], [[§45 Convergence of Operators#^def-45-3|Def. §45.3]], [[§43 Weak and Weak-Star Convergence#^prop-43-2|§43.2]], [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]
+
+The shifts below show that none of the implications (2) $\Rightarrow$ (1), (3) $\Rightarrow$ (2) survives in infinite dimensions.
+
+> [!theorem] Theorem §45.3: Weakly Convergent Sequences of Operators are Bounded
 > Let $X$ be a Banach space, $Y$ a normed linear space, and $\{A_n\}_{n=1}^\infty \subset \mathcal{L}(X, Y)$, $A_0 \in \mathcal{L}(X, Y)$. If $A_n \rightharpoonup A_0$ weakly, then
 >
 > $$
@@ -97,7 +127,7 @@ Uniform convergence is convergence in the normed linear space $\mathcal{L}(X, Y)
 >
 > *Lax: §15.3, Cor 7$'$ (for Banach spaces $X$, $U$)*
 
-^thm-45-2
+^thm-45-3
 
 > [!proof]+ Proof
 > The notes say: by the uniform boundedness principle.
@@ -110,7 +140,7 @@ Uniform convergence is convergence in the normed linear space $\mathcal{L}(X, Y)
 >
 > **Step 2: uniformly bounded.** $X$ is a Banach space and $\{A_n\}$ is a family of bounded linear maps from $X$ to the normed linear space $Y$ that is bounded at every point of $X$. By the uniform boundedness principle (Theorem [[§42 Uniform Boundedness and Approximation#^thm-42-6|§42.6]]), $\sup_n \|A_n\| < \infty$.
 
-^pf-45-2
+^pf-45-3
 
 *Uses:* [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]], [[§42 Uniform Boundedness and Approximation#^thm-42-6|§42.6]]
 

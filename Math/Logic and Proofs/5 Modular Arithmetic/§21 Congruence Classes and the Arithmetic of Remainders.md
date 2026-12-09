@@ -140,7 +140,7 @@ Each integer $a$ lies in its own class $[a]_m$, and by [[§21 Congruence Classes
 *Uses:* [[§21 Congruence Classes and the Arithmetic of Remainders#^prop-21-1|§21.1]], [[§19 Congruence of Integers#^prop-19-5|§19.5]], [[§19 Congruence of Integers#^def-19-3|Def. §19.3]], [[§10 Counting#^def-10-1|Def. §10.1]], [[§9 Injections, Surjections and Bijections#^thm-9-2|§9.2]] (inverse maps)
 
 > [!remark]- Connections
-> - The same set as a group: [[§7 The Group ℤ∕nℤ#^def-7-1|493 Def. §7.1]] ($\mathbb{Z}/n\mathbb{Z}$, of order $n$).
+> - The same set as a group: [[§7 The Group ℤ∕nℤ#^def-7-2|493 Def. §7.2]] ($\mathbb{Z}/n\mathbb{Z}$, of order $n$).
 
 ## 21.2 The Arithmetic of Congruence Classes
 
@@ -200,7 +200,7 @@ The same idea works for every $m$: to add two columns of the table, pick any ele
 *Uses:* [[§21 Congruence Classes and the Arithmetic of Remainders#^prop-21-1|§21.1]], [[§19 Congruence of Integers#^prop-19-2|§19.2]], [[§21 Congruence Classes and the Arithmetic of Remainders#^def-21-3|Def. §21.3]]
 
 > [!remark]- Connections
-> - [[§7 The Group ℤ∕nℤ#^prop-7-1|493 Prop. §7.1]] (addition of residue classes is well defined); the general notion: [[§7 The Group ℤ∕nℤ#^def-7-2|493 Def. §7.2]].
+> - [[§7 The Group ℤ∕nℤ#^prop-7-1|493 Prop. §7.1]] (addition of residue classes is well defined); the general notion: [[§7 The Group ℤ∕nℤ#^def-7-1|493 Def. §7.1]].
 
 > [!theorem] Proposition §21.4: Laws of Arithmetic in $\mathbb{Z}_m$
 > For all $\alpha, \beta, \gamma \in \mathbb{Z}_m$:
@@ -228,7 +228,7 @@ The same idea works for every $m$: to add two columns of the table, pick any ele
 *Uses:* [[§21 Congruence Classes and the Arithmetic of Remainders#^def-21-3|Def. §21.3]], [[§21 Congruence Classes and the Arithmetic of Remainders#^prop-21-3|§21.3]], [[§2 Implications#^def-2-9|Def. §2.9]] (the laws in $\mathbb{Z}$)
 
 > [!remark]- Connections
-> - With (1)–(5), $\mathbb{Z}_m$ under $+$ is the group [[§7 The Group ℤ∕nℤ#^def-7-1|493 Def. §7.1]]; it is a field exactly when $m$ is prime, [[§8 Invertibility and Unit Groups#^prop-8-4|493 Prop. §8.4]].
+> - With (1)–(5), $\mathbb{Z}_m$ under $+$ is the group [[§7 The Group ℤ∕nℤ#^def-7-2|493 Def. §7.2]]; it is a field exactly when $m$ is prime, [[§8 Invertibility and Unit Groups#^prop-8-5|493 Prop. §8.5]].
 
 ## 21.3 The Arithmetic of Remainders
 

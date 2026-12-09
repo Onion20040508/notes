@@ -39,7 +39,7 @@ Conventions throughout ([[Larsen PHY 513]]): $g = \mathrm{diag}(+1,-1,-1,-1)$; $
 ### PS1.3 The Levi-Civita symbol
 *Literal re-ask: [[PHY 513 PS Drill#^ps1-3|PS Drill, PS1.3]], parts (a)–(b).*
 
-**X1.3.1** *[variation of PS1.3(a)]* With the course's $\varepsilon^{0123} = +1$, give $\varepsilon^{3012}$, $\varepsilon^{2301}$, $\varepsilon_{0123}$, $\varepsilon_{1032}$. What are the same four numbers in Peskin–Schroeder's convention?
+**X1.3.1** *[variation of PS1.3(a)]* With the course's $\varepsilon^{0123} = +1$, give $\varepsilon^{3012}$, $\varepsilon^{2301}$, $\varepsilon_{0123}$, $\varepsilon_{1032}$. What are the same four numbers in Peskin–Schroeder's convention (p. xx), and in a book with $\varepsilon^{0123} = -1$ such as Bjorken–Drell?
 
 ^px-1-3-1
 

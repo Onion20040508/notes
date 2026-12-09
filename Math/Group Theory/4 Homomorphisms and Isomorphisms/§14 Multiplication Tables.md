@@ -5,7 +5,7 @@ chapter: 4
 section: 14
 tags: [group-theory, math493]
 ---
-← [[§13 The Symmetric Group S₃]] · ↑ [[· 4 Homomorphisms and Isomorphisms]] · [[§15 Homomorphisms]] →
+← [[§13 Subgroups of S₃]] · ↑ [[· 4 Homomorphisms and Isomorphisms]] · [[§15 Homomorphisms]] →
 
 *Reference: Pinter Ch. 3 (group tables), Ch. 9 (isomorphism).*
 
@@ -13,6 +13,8 @@ tags: [group-theory, math493]
 > For a finite group $G = \{g_1, \ldots, g_n\}$, the **multiplication table** (or **Cayley table**) is the $n \times n$ array whose entry in row $g_i$, column $g_j$ is the product $g_i g_j$ (row element on the left). By [[§2 First Consequences of the Axioms#^prop-2-7|Unique Solvability]], every row and every column is a permutation of $G$; the table is symmetric about the main diagonal exactly when $G$ is abelian.
 >
 > When the group operation is composition of functions ($\sigma\tau = \sigma \circ \tau$, right factor first), the two conventions combine as follows: *the element from the top row (the column label) is applied first; the element from the left column (the row label) is applied second.* E.g. in the $S_3$ table ([[§14 Multiplication Tables#^ex-14-5|Ex. §14.5]]), row $(1\,2)$, column $(2\,3)$ holds $(1\,2)(2\,3) = (1\,2\,3)$, computed by applying $(2\,3)$ first.
+>
+> *Source: WS 2; lecture 9/2*
 
 ^def-14-1
 
@@ -34,6 +36,8 @@ tags: [group-theory, math493]
 > | $4$ | $4$ | $3$ | $2$ | $1$ |
 >
 > Both are symmetric (abelian). Each entry of the right table is a product reduced modulo $5$, e.g. $3 \cdot 4 = 12 \equiv 2$.
+>
+> *Source: WS 2; lecture 9/2*
 
 ^ex-14-1
 

@@ -9,16 +9,29 @@ tags: [differentiable-manifolds, math591]
 
 *Stage: analysis — Sets that are negligible, in Euclidean space and then on manifolds. Only the notion of a set of measure zero is needed, not measure theory.*
 
-> [!definition] Definition §62.1: Measure Zero in $\mathbb{R}^n$
-> A set $S \subseteq \mathbb{R}^n$ has **measure zero** if for every $\varepsilon > 0$ there is a countable cover $\{C_a\}$ of $S$ such that each $C_a$ is an open **rectangle**, a product of open intervals $C_a = (\alpha_1, \beta_1) \times \cdots \times (\alpha_n, \beta_n)$, and
+> [!definition] Definition §62.1: Open Rectangle and Its Volume
+> An **open rectangle** in $\mathbb{R}^n$ is a product of open intervals
 >
 > $$
-> \sum_a \operatorname{Vol}(C_a) < \varepsilon, \qquad \operatorname{Vol}(C_a) = \prod_{i=1}^n (\beta_i - \alpha_i) \ \ \text{(Euclidean volume)}.
+> C = (\alpha_1, \beta_1) \times \cdots \times (\alpha_n, \beta_n), \qquad \alpha_i < \beta_i .
+> $$
+>
+> Its **volume** is the Euclidean volume $\operatorname{Vol}(C) = \prod_{i=1}^n (\beta_i - \alpha_i)$.
+>
+> *Source: Lecture 19*
+
+^def-62-1
+
+> [!definition] Definition §62.2: Measure Zero in $\mathbb{R}^n$
+> A set $S \subseteq \mathbb{R}^n$ has **measure zero** if for every $\varepsilon > 0$ there is a countable cover $\{C_a\}$ of $S$ such that each $C_a$ is an open rectangle (Definition [[§62 Sets of Measure Zero#^def-62-1|§62.1]]), and
+>
+> $$
+> \sum_a \operatorname{Vol}(C_a) < \varepsilon .
 > $$
 >
 > *Lee: Ch. 6, Sets of Measure Zero; Appendix C*
 
-^def-62-1
+^def-62-2
 
 > [!remark]- Connections
 > - Lebesgue measure: $S$ has measure zero exactly when its outer measure is $0$, [[§10 Lebesgue Outer Measure#^def-10-4|551 Def. §10.4]] (covers by closed rectangles, [[§10 Lebesgue Outer Measure#^def-10-3|551 Def. §10.3]], [[§10 Lebesgue Outer Measure#^def-10-1|551 Def. §10.1]]); such sets are measurable, [[§11 Lebesgue Measurable Sets#^ex-11-1|551 Ex. §11.1]].
@@ -38,7 +51,7 @@ A curve $S$ in the plane, covered by rectangles. Refining the cover shrinks the 
 >
 > 1. a subset of a set of measure zero has measure zero;
 > 2. a countable union of sets of measure zero has measure zero;
-> 3. in Definition [[§62 Sets of Measure Zero#^def-62-1|§62.1]], the open rectangles may be replaced by closed rectangles, or by open or closed cubes;
+> 3. in Definition [[§62 Sets of Measure Zero#^def-62-2|§62.2]], the open rectangles may be replaced by closed rectangles, or by open or closed cubes;
 > 4. a nonempty open set does not have measure zero (for $n \ge 1$).
 >
 > *Lee: Proposition C.18, Exercise 6.1, Corollary C.25*
@@ -46,7 +59,7 @@ A curve $S$ in the plane, covered by rectangles. Refining the cover shrinks the 
 ^lem-62-1
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in. Item (4) is the observation after Definition [[§62 Sets of Measure Zero#^def-62-1|§62.1]] that a set of measure zero cannot contain an open set.)*
+> *(Not from lecture; filled in. Item (4) is the observation after Definition [[§62 Sets of Measure Zero#^def-62-2|§62.2]] that a set of measure zero cannot contain an open set.)*
 >
 > *(1)* A cover of the larger set covers the smaller one.
 >
@@ -60,7 +73,7 @@ A curve $S$ in the plane, covered by rectangles. Refining the cover shrinks the 
 
 ^pf-62-1
 
-*Uses:* [[§62 Sets of Measure Zero#^def-62-1|Def. §62.1]]
+*Uses:* [[§62 Sets of Measure Zero#^def-62-2|Def. §62.2]]
 
 > [!remark]- Connections
 > - Items (1)–(2) are monotonicity and countable subadditivity of outer measure, [[§10 Lebesgue Outer Measure#^prop-10-1|551 §10.1]]; countable sets: [[§10 Lebesgue Outer Measure#^ex-10-2|551 Ex. §10.2]]; item (4): the outer measure of a closed rectangle is its volume, [[§10 Lebesgue Outer Measure#^prop-10-2|551 §10.2]].
@@ -125,14 +138,14 @@ A curve $S$ in the plane, covered by rectangles. Refining the cover shrinks the 
 
 Lemma [[§62 Sets of Measure Zero#^lem-62-2|§62.2]] is what makes it possible to define sets of measure zero on a manifold.
 
-> [!definition] Definition §62.2: Measure Zero in a Manifold
-> Let $M$ be a smooth manifold of dimension $m$ and $S \subseteq M$ any subset, not necessarily a submanifold. $S$ has **measure zero** if $S$ can be covered by coordinate charts $\{(U_\alpha, \varphi_\alpha)\}$, $S \subseteq \bigcup_\alpha U_\alpha$, such that for every $\alpha$ the set $\varphi_\alpha(S \cap U_\alpha) \subseteq \mathbb{R}^m$ has measure zero (Definition [[§62 Sets of Measure Zero#^def-62-1|§62.1]]).
+> [!definition] Definition §62.3: Measure Zero in a Manifold
+> Let $M$ be a smooth manifold of dimension $m$ and $S \subseteq M$ any subset, not necessarily a submanifold. $S$ has **measure zero** if $S$ can be covered by coordinate charts $\{(U_\alpha, \varphi_\alpha)\}$, $S \subseteq \bigcup_\alpha U_\alpha$, such that for every $\alpha$ the set $\varphi_\alpha(S \cap U_\alpha) \subseteq \mathbb{R}^m$ has measure zero (Definition [[§62 Sets of Measure Zero#^def-62-2|§62.2]]).
 >
 > *Lee: Ch. 6, Sets of Measure Zero; Lemma 6.6*
 
-^def-62-2
+^def-62-3
 
-Any number of charts is allowed in Definition [[§62 Sets of Measure Zero#^def-62-2|§62.2]], but countably many always suffice, because $M$ is second countable — the next lemma.
+Any number of charts is allowed in Definition [[§62 Sets of Measure Zero#^def-62-3|§62.3]], but countably many always suffice, because $M$ is second countable — the next lemma.
 
 > [!theorem] Lemma §62.3: Countable Subcovers
 > Let $X$ be a second-countable space (Definition [[§1 Point-Set Topology Review#^def-1-6|§1.6]]), $A \subseteq X$, and $\{U_\alpha\}$ a family of open sets covering $A$. Then countably many of the $U_\alpha$ cover $A$.
@@ -154,7 +167,7 @@ Any number of charts is allowed in Definition [[§62 Sets of Measure Zero#^def-6
 ^prop-62-4
 
 > [!proof]+ Proof
-> *(Stated in Lecture 19 as an observation; filled in.)* Let $\{(U_\alpha, \varphi_\alpha)\}$ be as in Definition [[§62 Sets of Measure Zero#^def-62-2|§62.2]], and $(U, \varphi)$ any chart. By Lemma [[§62 Sets of Measure Zero#^lem-62-3|§62.3]] (manifolds are second countable), countably many $U_\alpha$ cover $S \cap U$, and
+> *(Stated in Lecture 19 as an observation; filled in.)* Let $\{(U_\alpha, \varphi_\alpha)\}$ be as in Definition [[§62 Sets of Measure Zero#^def-62-3|§62.3]], and $(U, \varphi)$ any chart. By Lemma [[§62 Sets of Measure Zero#^lem-62-3|§62.3]] (manifolds are second countable), countably many $U_\alpha$ cover $S \cap U$, and
 >
 > $$
 > \varphi(S \cap U \cap U_\alpha) = \big(\varphi \circ \varphi_\alpha^{-1}\big)\big(\varphi_\alpha(S \cap U \cap U_\alpha)\big),
@@ -166,7 +179,7 @@ Any number of charts is allowed in Definition [[§62 Sets of Measure Zero#^def-6
 
 ^pf-62-4
 
-*Uses:* [[§62 Sets of Measure Zero#^def-62-2|Def. §62.2]], [[§62 Sets of Measure Zero#^lem-62-3|§62.3]], [[§17 Differentiable Structures#^def-17-4|Def. §17.4]], [[§62 Sets of Measure Zero#^lem-62-1|§62.1]], [[§62 Sets of Measure Zero#^lem-62-2|§62.2]]
+*Uses:* [[§62 Sets of Measure Zero#^def-62-3|Def. §62.3]], [[§62 Sets of Measure Zero#^lem-62-3|§62.3]], [[§17 Differentiable Structures#^def-17-4|Def. §17.4]], [[§62 Sets of Measure Zero#^lem-62-1|§62.1]], [[§62 Sets of Measure Zero#^lem-62-2|§62.2]]
 
 ![[m591-58-3.svg]]
 
@@ -200,7 +213,7 @@ The same piece of $S$ seen in two charts. The transition map carries one picture
 > [!remark] Remark: Measure Zero and Lebesgue Measure
 > The course uses only the notion of a set of measure zero, not measure theory. For readers who know Lebesgue measure the dictionary is short.
 >
-> 1. $S \subseteq \mathbb{R}^n$ has measure zero in the sense of Definition [[§62 Sets of Measure Zero#^def-62-1|§62.1]] exactly when its Lebesgue outer measure is $m^{\ast}(S) = 0$ (outer measure is defined with countable covers by rectangles, open or closed, as in Lemma [[§62 Sets of Measure Zero#^lem-62-1|§62.1]](3)); such sets are Lebesgue measurable.
+> 1. $S \subseteq \mathbb{R}^n$ has measure zero in the sense of Definition [[§62 Sets of Measure Zero#^def-62-2|§62.2]] exactly when its Lebesgue outer measure is $m^{\ast}(S) = 0$ (outer measure is defined with countable covers by rectangles, open or closed, as in Lemma [[§62 Sets of Measure Zero#^lem-62-1|§62.1]](3)); such sets are Lebesgue measurable.
 > 2. Lemma [[§62 Sets of Measure Zero#^lem-62-1|§62.1]](1)–(2) are monotonicity and countable subadditivity of $m^{\ast}$; item (4) is $m^{\ast}(\text{closed rectangle}) =$ its volume.
 > 3. Lemma [[§62 Sets of Measure Zero#^lem-62-5|§62.5]] is the cross-section theorem (a consequence of Tonelli's theorem) for a compact, hence measurable, set: $m(A) = \int_{\mathbb{R}} m(A_c)\, dc = 0$. The proof above avoids measurability and integration and uses only compactness.
 >

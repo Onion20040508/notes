@@ -19,15 +19,15 @@ Chapter 4 sees $S_3$ whole: its multiplication table, and its non-commutativity 
 
 ![[§16 Isomorphisms#^ex-16-2]]
 
-*$S_3$ elsewhere:* ← [[§13 The Symmetric Group S₃#S₃ Earlier in This Chapter|Chapter 3]] · [[§23 S₃, Aₙ, Uₙ and GLₙ#The Symmetric Group S₃|Chapter 5]] → · [[The symmetric group S₃|all appearances]]
+*$S_3$ elsewhere:* ← [[§13 Subgroups of S₃#S₃ Earlier in This Chapter|Chapter 3]] · [[§23 S₃, Aₙ, Uₙ and GLₙ#The Symmetric Group S₃|Chapter 5]] → · [[The symmetric group S₃|all appearances]]
 
 ## ℤ and nℤ
 
 $\mathbb{Z}$ is the source of every cyclic group: the homomorphism $k \mapsto g^k$ out of $\mathbb{Z}$ has kernel $N\mathbb{Z}$, so every cyclic group is $\mathbb{Z}$ or some $\mathbb{Z}/N\mathbb{Z}$.
 
-![[§17 Cyclic Groups#^thm-17-1]]
+![[§17 Cyclic Groups#^thm-17-2]]
 
-![[§17 Cyclic Groups#^prop-17-3]]
+![[§17 Cyclic Groups#^prop-17-4]]
 
 The reduction $\mathbb{Z} \to \mathbb{Z}/n\mathbb{Z}$, with kernel $n\mathbb{Z}$, is item (2) of [[§15 Homomorphisms#^ex-15-1|Homomorphisms and Their Kernels]] (in the $GL_n$ part).
 

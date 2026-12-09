@@ -63,7 +63,7 @@ For $n = \dim V$ and $m = \dim W$, the rule $g \ast \alpha = \rho_W(g) \circ \al
 > 1. The rule of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]] is an action of $G$ on $\operatorname{Hom}(V, W)$ by linear maps. So $\operatorname{Hom}(V, W)$ is a representation of $G$.
 > 2. Its invariant vectors are exactly the homomorphisms of $G$-representations: $\operatorname{Hom}(V, W)^G = \operatorname{Hom}_G(V, W)$.
 >
-> *Source: WS 16.1; worksheet session 11/11*
+> *Source: WS 16.1; worksheet session 11/11; review 12/9*
 
 ^prop-68-2
 
@@ -83,6 +83,15 @@ For $n = \dim V$ and $m = \dim W$, the rule $g \ast \alpha = \rho_W(g) \circ \al
 ^pf-68-2
 
 *Uses:* [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]], [[§68 Homomorphisms Between Representations#^def-68-2|Def. §68.2]]
+
+*(Board 12/9.)* So for $\alpha \in \operatorname{Hom}(V, W)$ and $g \in G$, the following four conditions are equivalent:
+
+1. $\alpha(gv) = g\,\alpha(v)$ for all $v \in V$;
+2. $\alpha \circ \rho_V(g) = \rho_W(g) \circ \alpha$;
+3. $\alpha = \rho_W(g) \circ \alpha \circ \rho_V(g)^{-1}$;
+4. $g \ast \alpha = \alpha$, that is, $g$ fixes $\alpha$.
+
+(1) is (2) evaluated at $v$; (2) and (3) differ by composing with $\rho_V(g)^{-1}$ on the right; (3) is (4) by Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]]. In words: moving a vector and then mapping it gives the same as mapping it and then moving it. Requiring this for every $g \in G$ gives $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$, part (2) of the proposition.
 
 In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(V, W)$ (Lemma [[§66 Invariant Vectors#^lem-66-8|§66.8]]).
 
@@ -222,7 +231,7 @@ In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(
 > \chi_{\operatorname{Hom}(V, W)}(g) = \operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = \big(\operatorname{Tr}\rho_W(g)\big)\big(\operatorname{Tr}\rho_V(g^{-1})\big) = \chi_W(g)\,\chi_V(g^{-1}).
 > $$
 >
-> *Source: WS 16.2; board 11/11*
+> *Source: WS 16.2; board 11/11; review 12/9*
 
 ^prop-68-5
 
@@ -244,7 +253,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 >
 > The first form is the board's, the second the worksheet's.
 >
-> *Source: WS 16, theorem; lecture 11/11*
+> *Source: WS 16, theorem; lecture 11/11; review 12/9*
 
 ^thm-68-6
 
@@ -278,7 +287,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 *Uses:* [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]
 
 > [!example] Example §68.2: $\operatorname{Hom}_G$ for $S_3$
-> Over $\mathbb{R}$, take the characters of $S_3$ from Example [[§67 Characters of Representations#^ex-67-1|§67.1]], as values on the classes of $e$, $(1\,2)$, $(1\,2\,3)$, of sizes $1$, $3$, $2$: trivial $(1, 1, 1)$, sign $(1, -1, 1)$, $U = (1,1,1)^\perp$ with $(2, 0, -1)$, and $\mathbb{R}^3$ with $(3, 1, 0)$. In $S_3$ the inverse $g^{-1}$ has the same [[§33 Conjugacy Classes#^def-33-2|cycle type]] as $g$, so it is conjugate to $g$ (Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]), and $\chi(g^{-1}) = \chi(g)$ for every character (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). A sum over $G$ of a function that is constant on [[§33 Conjugacy Classes#^def-33-1|conjugacy classes]] is the sum over the classes of (class size) $\times$ (value). So Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]] gives $\dim\operatorname{Hom}_{S_3}(V, W) = \frac16\big(\chi_V(e)\chi_W(e) + 3\,\chi_V((1\,2))\chi_W((1\,2)) + 2\,\chi_V((1\,2\,3))\chi_W((1\,2\,3))\big)$:
+> Over $\mathbb{R}$, take the characters of $S_3$ from Example [[§67 Characters of Representations#^ex-67-1|§67.1]], as values on the classes of $e$, $(1\,2)$, $(1\,2\,3)$, of sizes $1$, $3$, $2$: trivial $(1, 1, 1)$, sign $(1, -1, 1)$, $U = (1,1,1)^\perp$ with $(2, 0, -1)$, and $\mathbb{R}^3$ with $(3, 1, 0)$. In $S_3$ the inverse $g^{-1}$ has the same [[§33 Conjugacy Classes#^def-33-2|cycle type]] as $g$, so it is conjugate to $g$ (Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]), and $\chi(g^{-1}) = \chi(g)$ for every character (Corollary [[§67 Characters of Representations#^cor-67-2|§67.2]]). A sum over $G$ of a function that is constant on [[§33 Conjugacy Classes#^def-33-1|conjugacy classes]] is the sum over the classes of (class size) $\times$ (value). So Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]] gives $\dim\operatorname{Hom}_{S_3}(V, W) = \frac16\big(\chi_V(e)\chi_W(e) + 3\,\chi_V((1\,2))\chi_W((1\,2)) + 2\,\chi_V((1\,2\,3))\chi_W((1\,2\,3))\big)$:
 >
 > | $\dim\operatorname{Hom}_{S_3}(V, W)$ | triv | sign | $U$ | $\mathbb{R}^3$ |
 > |---|---|---|---|---|
@@ -289,10 +298,10 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 >
 > 1. $\dim \operatorname{Hom}_{S_3}(U, U) = \frac16(2 \cdot 2 + 3 \cdot 0 \cdot 0 + 2 \cdot (-1)(-1)) = 1$. The homomorphisms $U \to U$ are the multiples of the identity.
 > 2. $\dim \operatorname{Hom}_{S_3}(\mathrm{triv}, U) = \frac16(1 \cdot 2 + 3 \cdot 1 \cdot 0 + 2 \cdot 1 \cdot (-1)) = 0$, and $\dim \operatorname{Hom}_{S_3}(\mathrm{triv}, \mathrm{sign}) = \frac16(1 - 3 + 2) = 0$: the only homomorphism is $0$.
-> 3. $\dim \operatorname{Hom}_{S_3}(\mathbb{R}^3, \mathbb{R}^3) = \frac16(3 \cdot 3 + 3 \cdot 1 \cdot 1 + 2 \cdot 0 \cdot 0) = 2$. Two independent homomorphisms are the identity and the averaging operator $\pi$ of Example [[§66 Invariant Vectors#^ex-66-4|§66.4]], whose matrix is $\frac13$ times the all-ones matrix; $\pi$ commutes with every $\rho(g)$ (the proof of Corollary [[§66 Invariant Vectors#^cor-66-12|§66.12]]) and is not a multiple of the identity.
+> 3. $\dim \operatorname{Hom}_{S_3}(\mathbb{R}^3, \mathbb{R}^3) = \frac16(3 \cdot 3 + 3 \cdot 1 \cdot 1 + 2 \cdot 0 \cdot 0) = 2$. Two independent homomorphisms are the identity and the averaging operator $\pi$ of Example [[§66 Invariant Vectors#^ex-66-4|§66.4]], whose matrix is $\frac13$ times the all-ones matrix; $\pi$ commutes with every $\rho(g)$ (Lemma [[§66 Invariant Vectors#^lem-66-11|§66.11]]) and is not a multiple of the identity.
 > 4. The row of $\mathbb{R}^3$ is the sum of the rows of triv and $U$, because $\chi_{\mathbb{R}^3} = \chi_{\mathrm{triv}} + \chi_U$ (Proposition [[§67 Characters of Representations#^prop-67-4|§67.4]]) and the formula is additive in $\chi_V$.
 >
-> *$S_3$ thread:* previous Example [[§67 Characters of Representations#^ex-67-1|§67.1]]; next Example [[§69 Dual Representations#^ex-69-3|§69.3]].
+> *$S_3$ thread:* previous Example [[§67 Characters of Representations#^ex-67-1|§67.1]]; next Example [[§69 Dual Representations#^ex-69-4|§69.4]].
 >
 > *Source: not from class; the table checked by computer*
 

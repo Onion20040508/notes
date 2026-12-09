@@ -21,6 +21,7 @@ tags: [functional-analysis, hub]
 ## Used in (Functional Analysis)
 - [[§50 The Spectral Radius#^ex-50-2|Example §50.2: The Spectrum of the Left Shift on ell²]]
 - [[§50 The Spectral Radius#^thm-50-4|Theorem §50.4: The Spectral Radius Formula]]
+- [[§54 The Spectrum of the Transpose#^ex-54-2|Example §54.2: The Spectrum of the Bilateral Shift]]
 
 ## Connections
 - **What it says.** For a bounded operator $M$ on a Banach space $X \neq \{0\}$ over $\mathbb{C}$, $\sigma(M)$ is a nonempty, closed and bounded subset of $\mathbb{C}$, contained in the disk $|\lambda| \le \|M\|$.

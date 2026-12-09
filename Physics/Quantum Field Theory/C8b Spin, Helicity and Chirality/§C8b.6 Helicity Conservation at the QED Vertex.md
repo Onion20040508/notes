@@ -568,7 +568,7 @@ The vector vertex keeps the two chiralities apart (Theorem §C8b.6.4) because on
 
 > [!example] Example §C8b.6.1: The Two Terms of the Electron Propagator in Compton Scattering
 > ![[ph-qft-c8a-15-1.svg]]
-> *The two diagrams of Compton scattering (the figure of [[§C8a.15 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-15-1|Theorem §C8a.15.1]]). The example concerns diagram (b), the $u$-channel diagram, whose virtual electron carries $p - k'$.*
+> *The two diagrams of Compton scattering (the figure of [[§C8a.16 Compton Scattering꞉ the Amplitude and Its Square#^thm-c8a-16-1|Theorem §C8a.16.1]]). The example concerns diagram (b), the $u$-channel diagram, whose virtual electron carries $p - k'$.*
 >
 > At high energy the spinor string of diagram (b) is
 >

@@ -17,7 +17,7 @@ tags: [quantum-field-theory, level-c]
 
 **Setup.** Any relativistic quantum theory ([[§C3.4 Quantum Poincaré Transformations and the Poincaré Algebra#^mod-c3-4-4|Model §C3.4.4]]), free or interacting. The states studied are those of one stable particle species, an irreducible subspace of the Hilbert space ([[§C8b.2 Particle States and the Little Group#^pr-c8b-2-1|Principle §C8b.2.1]]): for the free fields of C2–C5 the one-particle states $\hat a^\dagger|0\rangle$ of Fock space, with interactions the one-particle states of the full $\hat H$ ([[§C6a.0 Setups and Observables#^mod-c6a-0-3|Model §C6a.0.3]], assumption 2). Normalization: relativistic ([[§C2a.4 Particles and Relativistic Normalization#^def-c2a-4-1|Def. §C2a.4.1]]), momentum eigenstates read as kernels. The results are exact; the massive results need $m > 0$. Statements about the Lorentz group alone (the little groups) hold independently of any theory. [[§C8b.2 Particle States and the Little Group#^law-c8b-2-2|Law §C8b.2.2]] is an experimental input, with its scope in its *Valid when* line. "*applies:* as in the opening" in the boxes below refers to this setup.
 
-*Conventions* ([[Larsen PHY 513]]): as in [[§C3.4 Quantum Poincaré Transformations and the Poincaré Algebra|§C3.4]]: active transformations, $U(\mathbb 1 + \omega, \varepsilon) = \mathbb 1 - \frac i2\omega_{\mu\nu}\hat J^{\mu\nu} + i\varepsilon_\mu \hat P^\mu$, $\hat K^i = \hat J^{0i}$, $\varepsilon^{0123} = +1$ (PS: $-1$); relativistic normalization. Momentum eigenstates $|p, \sigma\rangle$ are kernels, not vectors: every statement about them means the corresponding statement for wave packets $\int d\mu(p)\,g_\sigma(\mathbf p)|p, \sigma\rangle$ ([[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-5|Theorem §C2a.4.5]]), with $d\mu(p) = \frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}$. Yu reads transformations passively and keeps a normalization factor $N(p)$; here $N = 1$ ([[§C8b.2 Particle States and the Little Group#^thm-c8b-2-6|Theorem §C8b.2.6]]).
+*Conventions* ([[Larsen PHY 513]]): as in [[§C3.4 Quantum Poincaré Transformations and the Poincaré Algebra|§C3.4]]: active transformations, $U(\mathbb 1 + \omega, \varepsilon) = \mathbb 1 - \frac i2\omega_{\mu\nu}\hat J^{\mu\nu} + i\varepsilon_\mu \hat P^\mu$, $\hat K^i = \hat J^{0i}$, $\varepsilon^{0123} = +1$ (PS: the same); relativistic normalization. Momentum eigenstates $|p, \sigma\rangle$ are kernels, not vectors: every statement about them means the corresponding statement for wave packets $\int d\mu(p)\,g_\sigma(\mathbf p)|p, \sigma\rangle$ ([[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-5|Theorem §C2a.4.5]]), with $d\mu(p) = \frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}$. Yu reads transformations passively and keeps a normalization factor $N(p)$; here $N = 1$ ([[§C8b.2 Particle States and the Little Group#^thm-c8b-2-6|Theorem §C8b.2.6]]).
 
 ## Particles as representations
 
@@ -221,7 +221,7 @@ tags: [quantum-field-theory, level-c]
 >
 > **What the derivation shows.**
 > - The infinite-dimensional representation is *induced* from a finite-dimensional one of a subgroup: the momentum dependence is entirely in $\Lambda p$ and in the Wigner element, both fixed by the choice of $V$; only $D$ is a choice of physics.
-> - The converse of part 3 (irreducible $D$ gives irreducible $U$) is true and is the starting point of Mackey's theory of induced representations; it is stated, not proved, in the sources.
+> - The converse of part 3 (irreducible $D$ gives irreducible $U$) is true and is the starting point of Mackey's theory of induced representations; it is proved in [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-14|Theorem §CB.22.14]] (Mackey), and only stated in Yu and the user's notes.
 > - Used next: the massive case ([[§C8b.2 Particle States and the Little Group#^thm-c8b-2-9|Theorem §C8b.2.9]]) and the massless case ([[§C8b.3 Massless Particles and Helicity#^thm-c8b-3-5|Theorem §C8b.3.5]]).
 
 ^der-c8b-2-5
@@ -438,7 +438,7 @@ tags: [quantum-field-theory, level-c]
 > \hat W^\mu \equiv -\frac12\,\varepsilon^{\mu\nu\rho\sigma}\hat J_{\nu\rho}\hat P_\sigma, \qquad \varepsilon^{0123} = +1 ,
 > $$
 >
-> built from the generators of [[§C3.4 Quantum Poincaré Transformations and the Poincaré Algebra#^def-c3-4-1|Def. §C3.4.1]] with indices lowered by $g$. (With PS's $\varepsilon^{0123} = -1$ the same formula defines $-\hat W^\mu$; [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³]].)
+> built from the generators of [[§C3.4 Quantum Poincaré Transformations and the Poincaré Algebra#^def-c3-4-1|Def. §C3.4.1]] with indices lowered by $g$. (Peskin–Schroeder use the same $\varepsilon^{0123} = +1$; with the opposite convention $\varepsilon^{0123} = -1$, as in Bjorken–Drell, the same formula defines $-\hat W^\mu$; [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³]].)
 >
 > *Model:* any relativistic quantum theory ([[§C3.4 Quantum Poincaré Transformations and the Poincaré Algebra#^mod-c3-4-4|Model §C3.4.4]]); *applies:* as in the opening.
 >

@@ -231,7 +231,7 @@ The argument given in lecture is the same one specialized by hand; it is recorde
 
 ^pf-12-5
 
-*Uses:* [[§12 The Classical Groups Are Topological Manifolds#^prop-12-1|§12.1]], [[§7 The Regular Value Theorem#^def-7-4|Def. §7.4]], [[§7 The Regular Value Theorem#^thm-7-6|§7.6]]
+*Uses:* [[§12 The Classical Groups Are Topological Manifolds#^prop-12-1|§12.1]], [[§7 The Regular Value Theorem#^def-7-4|Def. §7.4]], [[§7 The Regular Value Theorem#^thm-7-6|§7.6]], [[§12 The Classical Groups Are Topological Manifolds#^cor-12-3|§12.3]]
 
 > [!theorem] Theorem §12.6: Classical Groups Are Manifolds
 > Each of $\mathrm{GL}(n,\mathbb{R})$, $\mathrm{SL}(n,\mathbb{R})$, $\mathrm{O}(n,\mathbb{R})$, $\mathrm{SO}(n,\mathbb{R})$, $\mathrm{GL}(n,\mathbb{C})$, and $\mathrm{U}(n)$, with the topology induced from the Euclidean space of matrices, is a topological manifold. (In fact they will turn out to be smooth manifolds, indeed Lie groups.)

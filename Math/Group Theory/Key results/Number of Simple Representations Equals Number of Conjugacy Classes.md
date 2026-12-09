@@ -13,8 +13,8 @@ tags: [group-theory, hub]
 ## Its proof uses
 - [[§70 Schur's Lemma and Multiplicities#^cor-70-4|Corollary §70.4: Decomposition into Simple Representations with Multiplicities]]
 - [[§71 The Character Table#^prop-71-1|Proposition §71.1: The Dimension of the Space of Class Functions]]
-- [[§71 The Character Table#^prop-71-7|Proposition §71.7: Characters of Non-Isomorphic Simple Representations Are Linearly Independent]]
-- [[§71 The Character Table#^prop-71-10|Proposition §71.10: Multiplicities from the Character]]
+- [[§71 The Character Table#^prop-71-8|Proposition §71.8: Characters of Non-Isomorphic Simple Representations Are Linearly Independent]]
+- [[§71 The Character Table#^prop-71-11|Proposition §71.11: Multiplicities from the Character]]
 - [[§73 The Character Table of S₄#^lem-73-5|Lemma §73.5: The Product of Two Characters Is a Character]]
 - [[§78 Characters Separate Conjugacy Classes#^thm-78-6|Theorem §78.6: Characters Separate Conjugacy Classes]]
 

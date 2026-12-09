@@ -67,8 +67,11 @@ Recall that for $N \trianglelefteq G$ we have $gN = Ng$ for every $g$ ([[§38 No
 ^pf-40-2
 
 *Uses:* [[§28 Left and Right Cosets#^prop-28-3|§28.3]]
+
 > [!theorem] Corollary §40.3: Kernels and Normal Subgroups Are the Same Thing
 > A subset $N \subseteq G$ is a normal subgroup of $G$ if and only if $N = \operatorname{Ker}\alpha$ for some homomorphism $\alpha$ out of $G$.
+>
+> *Source: lecture 9/21 (stated), 9/25*
 
 ^cor-40-3
 
@@ -92,6 +95,8 @@ This is why normality, a condition that looks technical, is the natural one.
 > 1. $\mathbb{Z}/n\mathbb{Z}$ is the quotient of $\mathbb{Z}$ by the (normal, since $\mathbb{Z}$ is abelian) subgroup $n\mathbb{Z}$: its elements are the cosets $a + n\mathbb{Z} = [a]$, and coset addition is the addition of residue classes of [[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]]. The notation of [[· 2 Arithmetic Modulo n|Chapter 2]] is thus an instance of the general one.
 > 2. $G/G$ is the trivial group, and $G/\{e\} \cong G$ via $g\{e\} \mapsto g$.
 > 3. $S_3/A_3$ has two elements, $A_3$ and $(1\,2)A_3$; it is cyclic of order $2$.
+>
+> *Source: lecture 10/2 (item 3); items 1-2 not from class; attribution uncertain*
 
 ^ex-40-1
 
@@ -167,24 +172,28 @@ This is why normality, a condition that looks technical, is the natural one.
 > [!proof]+ Proof
 > *Idea:* $\pi$ restricted to $S$ is a homomorphism hitting each coset of $N$ exactly once.
 >
-> The composite is the restriction of the projection $\pi$ ([[§40 Quotient Groups#^prop-40-2|§40.2]]) to $S$, hence a homomorphism. The fibres of $\pi$ are the cosets of $N$, and $S$ contains exactly one element of each, so the composite is a bijection. For $S \cap N$: $N = eN$ is a coset, and $e \in S$ because $S$ is a subgroup; by uniqueness $e$ is the only element of $S$ in $N$. (This is also the special case $H = S$ of the [[§41 The First and Second Isomorphism Theorems#^thm-41-5|Second Isomorphism Theorem]], §41.5.)
+> The composite is the restriction of the projection $\pi$ ([[§40 Quotient Groups#^prop-40-2|§40.2]]) to $S$, hence a homomorphism. The fibres of $\pi$ are the cosets of $N$, and $S$ contains exactly one element of each, so the composite is a bijection. For $S \cap N$: $N = eN$ is a coset, and $e \in S$ because $S$ is a subgroup; by uniqueness $e$ is the only element of $S$ in $N$. (A second proof, the special case $H = S$ of the [[§41 The First and Second Isomorphism Theorems#^thm-41-6|Second Isomorphism Theorem]], is given after that theorem, §41.5.)
 
 ^pf-40-5
 
 *Uses:* [[§40 Quotient Groups#^prop-40-2|§40.2]], [[§40 Quotient Groups#^def-40-2|Def. §40.2]], [[§4 Subgroups#^def-4-1|Def. §4.1]], [[§16 Isomorphisms#^def-16-1|Def. §16.1]]
 
-Life is especially nice when $S$ is a subgroup, but a set of representatives forming a subgroup need not exist.
+Computing in $G/N$ is easiest when $S$ is a subgroup, but a set of representatives forming a subgroup need not exist.
 
 > [!example] Example §40.4: $S_3/A_3$ Is Realized by the Subgroup $\langle (2\,3) \rangle$
 > In $S_3/A_3$ the representatives $S = \{e, (2\,3)\}$ of Example [[§40 Quotient Groups#^ex-40-3|§40.3]] form a subgroup, namely $\langle (2\,3) \rangle$, since $(2\,3)^2 = e$. By Representatives Forming a Subgroup (Proposition [[§40 Quotient Groups#^prop-40-5|§40.5]]), $S_3/A_3 \cong \langle (2\,3) \rangle$.
+>
+> *Source: lecture 10/2*
 
 ^ex-40-4
 
 > [!example] Example §40.5: No Subgroup of Representatives for $(\mathbb{Z}/4\mathbb{Z})/\{0, 2\}$
 > In $(\mathbb{Z}/4\mathbb{Z})/\{0, 2\}$ no choice of representatives is a subgroup. There are two cosets, $\{0, 2\}$ and $\{1, 3\}$, so a set of representatives has exactly $2$ elements, one from each coset; a subgroup set of representatives would therefore have order $2$. A subgroup of order $2$ consists of $0$ and an element $x \neq 0$ with $x + x = 0$; in $\mathbb{Z}/4\mathbb{Z}$ the only such $x$ is $2$ (as $1 + 1 = 2$ and $3 + 3 = 2$), so the only subgroup of order $2$ is $\{0, 2\} = N$ itself, which lies in a single coset. The quotient is still $\cong \mathbb{Z}/2\mathbb{Z}$ (Example [[§40 Quotient Groups#^ex-40-2|§40.2]]); it just is not realized by a subgroup of $\mathbb{Z}/4\mathbb{Z}$.
+>
+> *Source: lecture 10/2 (stated); proof not from class; attribution uncertain*
 
 ^ex-40-5
 
 > [!remark]- Connections
-> - Re-proved from the Second Isomorphism Theorem: [[§41 The First and Second Isomorphism Theorems#^cor-41-7|Subgroup Representatives, Again]] (§41.7).
+> - Re-proved from the Second Isomorphism Theorem: [[§41 The First and Second Isomorphism Theorems#^pf-41-7-2|second proof]] (§41).
 > - Vector-space analogue: a complement $W$ of $U$ ([[§5 Bases#^ladr-2-33|LADR 2.33]]) plays the role of $S$, with $V/U \cong W$; for groups such a subgroup need not exist ([[§40 Quotient Groups#^ex-40-4|Ex. §40.4]] below).

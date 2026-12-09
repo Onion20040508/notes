@@ -196,11 +196,11 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 ^cor-77-4
 
 > [!proof]+ Proof
-> Suppose $\Phi_{S_i} = \Phi_{S_j}$. Their degrees agree, so $\dim S_i = \dim S_j = d$ (Lemma [[§77 Frobenius's Group Determinant#^lem-77-1|§77.1]](2)), and the coefficients of $a_e^{\,d-1}a_g$ agree, so $\chi_{S_i}(g) = \chi_{S_j}(g)$ for $g \neq e$ (Proposition [[§77 Frobenius's Group Determinant#^prop-77-3|§77.3]](1)). Also $\chi_{S_i}(e) = d = \chi_{S_j}(e)$. So $S_i$ and $S_j$ have the same character, hence are isomorphic (Corollary [[§71 The Character Table#^cor-71-11|§71.11]]), and $i = j$ because each isomorphism class is listed once.
+> Suppose $\Phi_{S_i} = \Phi_{S_j}$. Their degrees agree, so $\dim S_i = \dim S_j = d$ (Lemma [[§77 Frobenius's Group Determinant#^lem-77-1|§77.1]](2)), and the coefficients of $a_e^{\,d-1}a_g$ agree, so $\chi_{S_i}(g) = \chi_{S_j}(g)$ for $g \neq e$ (Proposition [[§77 Frobenius's Group Determinant#^prop-77-3|§77.3]](1)). Also $\chi_{S_i}(e) = d = \chi_{S_j}(e)$. So $S_i$ and $S_j$ have the same character, hence are isomorphic (Corollary [[§71 The Character Table#^cor-71-12|§71.12]]), and $i = j$ because each isomorphism class is listed once.
 
 ^pf-77-4
 
-*Uses:* [[§77 Frobenius's Group Determinant#^lem-77-1|§77.1]], [[§77 Frobenius's Group Determinant#^prop-77-3|§77.3]], [[§71 The Character Table#^cor-71-11|§71.11]]
+*Uses:* [[§77 Frobenius's Group Determinant#^lem-77-1|§77.1]], [[§77 Frobenius's Group Determinant#^prop-77-3|§77.3]], [[§71 The Character Table#^cor-71-12|§71.12]]
 
 > [!example] Example §77.2: The Character Table of $S_3$ inside Its Group Determinant
 > Read the factors of Example [[§77 Frobenius's Group Determinant#^ex-77-1|§77.1]] with Proposition [[§77 Frobenius's Group Determinant#^prop-77-3|§77.3]](1), where $a = a_e$.

@@ -52,7 +52,7 @@ tags: [group-theory, math493]
 
 ^hw-3-5
 
-*Treated in [[§35 The Center|§35]] ([[§35 The Center#^thm-35-3|§35.3]]).*
+*Treated in [[§35 The Center|§35]] ([[§35 The Center#^thm-35-2|§35.2]]).*
 
 > [!question] Problem 3.6: Three Conjugacy Classes
 > Let $G$ be a finite group with $3$ conjugacy classes. Show that $|G| \leq 6$. Hint: see [[493 Problem Set 3#^hw-3-4|Problem 3.4]].

@@ -9,7 +9,7 @@ tags: [group-theory, math493]
 
 *Source: Lecture (Mon Nov 23), from the board page and the transcript; there was no worksheet.*
 
-This section finds all simple representations of $S_4$. The method is the one of [[§71 The Character Table|§71]], now used to discover representations and not only to check them. The columns of the table are the five conjugacy classes. Two rows are known at once, the trivial and the sign representation. The permutation representation $k^4$ gives a third row after the trivial representation is split off. Products of characters give further characters: the product with the sign is a fourth row, and the square of the third row is not simple. Its multiplicities are read off with the pairing, and what is left over is the fifth row, a two-dimensional representation that nobody wrote down in advance. There are five conjugacy classes, so there is no sixth row. At the end the two-dimensional representation is identified: its character shows that the Klein four-group acts trivially, so it comes from the two-dimensional representation of $S_3 \cong S_4/K$.
+This section finds all simple representations of $S_4$. The method is the one of [[§71 The Character Table|§71]], now used to discover representations and not only to check them. The columns of the table are the five conjugacy classes. Two rows are known at once, the trivial and the sign representation. The permutation representation $k^4$ gives a third row after the trivial representation is split off. Products of characters give further characters: the product with the sign is a fourth row, and the representation whose character is the square of the third row is not simple. Its multiplicities are read off with the pairing, and what is left over is the fifth row, a two-dimensional representation that nobody wrote down in advance. There are five conjugacy classes, so there is no sixth row. At the end the two-dimensional representation is identified: its character shows that the Klein four-group acts trivially, so it comes from the two-dimensional representation of $S_3 \cong S_4/K$.
 
 Throughout this section $k$ is a field containing $\mathbb{Q}$, all representations are finite-dimensional representations over $k$, and $\chi_0, \ldots, \chi_4$ denote the five rows of the table of $S_4$, as on the board. (In [[§72 Representations of Cyclic Groups|§72]] the letters $\chi_k$ denoted the characters of $\mathbb{Z}/N\mathbb{Z}$.)
 
@@ -50,7 +50,7 @@ Throughout this section $k$ is a field containing $\mathbb{Q}$, all representati
 ^lem-73-1
 
 > [!proof]+ Proof
-> *(In the lecture: “in the symmetric group, $g$ is always conjugate to $g^{-1}$, because it has the same cycle type”; details filled in.)* **(1)** Write $\sigma = c_1c_2 \cdots c_m$ as a product of disjoint cycles (Theorem [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]]). The inverse of an $r$-cycle $(a_1\,a_2\,\ldots\,a_r)$ is $(a_r\,\ldots\,a_2\,a_1)$, an $r$-cycle that moves the same entries. Disjoint cycles commute (Lemma [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]]), so $\sigma^{-1} = c_1^{-1}c_2^{-1} \cdots c_m^{-1}$, a product of disjoint cycles of the same lengths as those of $\sigma$. So $\sigma^{-1}$ and $\sigma$ have the same cycle type, and they are conjugate (Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]).
+> *(In the lecture: “in the symmetric group, $g$ is always conjugate to $g^{-1}$, because it has the same cycle type”.)* **(1)–(2)** are Corollary [[§67 Characters of Representations#^cor-67-2|§67.2]] and its proof, for $G = S_n$. In more detail for (1): Write $\sigma = c_1c_2 \cdots c_m$ as a product of disjoint cycles (Theorem [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]]). The inverse of an $r$-cycle $(a_1\,a_2\,\ldots\,a_r)$ is $(a_r\,\ldots\,a_2\,a_1)$, an $r$-cycle that moves the same entries. Disjoint cycles commute (Lemma [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]]), so $\sigma^{-1} = c_1^{-1}c_2^{-1} \cdots c_m^{-1}$, a product of disjoint cycles of the same lengths as those of $\sigma$. So $\sigma^{-1}$ and $\sigma$ have the same cycle type, and they are conjugate (Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]).
 >
 > **(2)** Characters are constant on conjugacy classes (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)).
 >
@@ -58,11 +58,11 @@ Throughout this section $k$ is a field containing $\mathbb{Q}$, all representati
 
 ^pf-73-1
 
-*Uses:* [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]], [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]], [[§33 Conjugacy Classes#^thm-33-3|§33.3]], [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§71 The Character Table#^def-71-2|Def. §71.2]]
+*Uses:* [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]], [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]], [[§33 Conjugacy Classes#^thm-33-3|§33.3]], [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§71 The Character Table#^def-71-2|Def. §71.2]], [[§67 Characters of Representations#^cor-67-2|§67.2]]
 
 **Transcription note (board 11/23).** The board computes the sums $\sum_C |C|\,\chi(C)\,\psi(C)$ without the factor $\frac{1}{24}$ and divides by $24$ at the end. Its “$(\chi_2, \chi_2) = 24$” is $\langle \chi_2, \chi_2 \rangle = 1$ in these notes, and its “$96/4 = 24$” is $\langle \chi_2^2, \chi_2^2 \rangle = 4$.
 
-The lecture reads off multiplicities “as in an orthogonal basis”: to write a vector in an orthogonal basis, take dot products with the basis vectors. For characters this is the following statement, valid for every finite group.
+The lecture reads off multiplicities “as in an orthogonal basis”: to write a vector in an orthogonal basis, take dot products with the basis vectors. For characters this is Multiplicities from the Character (Proposition [[§71 The Character Table#^prop-71-11|§71.11]]), valid for every finite group; it is used for the fifth row below.
 
 ## The First Four Rows
 
@@ -145,7 +145,7 @@ The lecture reads off multiplicities “as in an orthogonal basis”: to write a
 
 *Uses:* [[§73 The Character Table of S₄#^lem-73-1|§73.1]], [[§71 The Character Table#^cor-71-5|§71.5]], [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]], [[§70 Schur's Lemma and Multiplicities#^cor-70-13|§70.13]]
 
-Two exercises are left open: to prove directly from the definitions that $V_2$ is simple, and to carry the statements of this subsection over to $S_n$.
+The lecture left two exercises: to prove directly from the definitions that $V_2$ is simple, and to carry the statements of this subsection over to $S_n$. Problem Set 12 settles the simplicity for every $n \geq 2$ over $\mathbb{C}$, by counting orbits on pairs: $S_n$ is transitive on pairs of distinct points, so the sum-zero subspace of $\mathbb{C}^n$ is simple (Example [[§71 The Character Table#^ex-71-3|§71.3]](1)).
 
 To find more rows, the lecture multiplies characters.
 
@@ -258,7 +258,7 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 > 2. *The matrices.* The table lists this linear map for the representatives of the four classes other than $\{e\}$, and the map $\operatorname{sgn}(\sigma)\rho_{V_2}(\sigma)$ by which $\sigma$ acts on $V_3$ (Lemma [[§73 The Character Table of S₄#^lem-73-6|§73.6]](1)). The traces are the entries of $\chi_2$ and $\chi_3$.
 > 3. *The geometry of $V_2$ for $k = \mathbb{R}$.* $(1\,2)$ is the reflection in the plane $y = -z$, which contains $q_3$ and $q_4$ and exchanges $q_1$ and $q_2$. $(1\,2\,3)$ is the rotation by $120^\circ$ about the line through $q_4$. $(1\,2)(3\,4)$ is the rotation by $180^\circ$ about the $x$-axis. $(1\,2\,3\,4)$ is the rotation by $90^\circ$ about the $y$-axis followed by the reflection $y \mapsto -y$. So $S_4$ acts on $V_2$ as the group of all symmetries of the regular tetrahedron.
 > 4. *The geometry of $V_3$ for $k = \mathbb{R}$.* On $V_3$ every $\sigma$ acts with determinant $1$: $\det\rho_{V_2}(\sigma) = \operatorname{sgn}(\sigma)$, because the permutation matrix of $\sigma$ on $k^4 = U_1 \oplus V_2$ has determinant $\operatorname{sgn}(\sigma)$ (Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-2|§21.2]]) and $\sigma$ acts on $U_1$ as the identity; so $\det\big(\operatorname{sgn}(\sigma)\rho_{V_2}(\sigma)\big) = \operatorname{sgn}(\sigma)^3\operatorname{sgn}(\sigma) = 1$. The transposition $(1\,2)$ acts on $V_3$ as the rotation by $180^\circ$ about the line $x = 0$, $y = z$, and $(1\,2\,3\,4)$ as a rotation by $90^\circ$ about the $y$-axis. All these maps permute the eight vertices $\pm q_i$ of the cube, and different $\sigma$ give different maps: if $\operatorname{sgn}(\sigma)\rho_{V_2}(\sigma)$ is the identity, then $\rho_{V_2}(\sigma) = \pm\mathrm{id}$; the map $-\mathrm{id}$ does not permute the $q_i$, and $\rho_{V_2}(\sigma) = \mathrm{id}$ means $\sigma = e$. The cube has $24$ rotations (Proposition [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]]), so $S_4$ acts on $V_3$ by all of them. This gives the isomorphism of Theorem [[§32 Linear Groups, the Cube, S₃ and A₄#^thm-32-5|§32.5]] by explicit matrices.
-> 5. *The three axes.* Each of the matrices permutes the three coordinate axes. The $x$-axis passes through the midpoints of the edges $q_1q_2$ and $q_3q_4$ of the tetrahedron, the $y$-axis through those of $q_1q_3$ and $q_2q_4$, the $z$-axis through those of $q_1q_4$ and $q_2q_3$. So the action on the three axes is the action of $S_4$ on the three ways of splitting $\{1, 2, 3, 4\}$ into two pairs (Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]), and the double transpositions map each axis to itself.
+> 5. *The three axes.* Each of the matrices permutes the three coordinate axes. The $x$-axis passes through the midpoints of the edges $q_1q_2$ and $q_3q_4$ of the tetrahedron, the $y$-axis through those of $q_1q_3$ and $q_2q_4$, the $z$-axis through those of $q_1q_4$ and $q_2q_3$. So the action on the three axes is the action of $S_4$ on the three ways of splitting $\{1, 2, 3, 4\}$ into two pairs (Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]), and the double transpositions map each axis to itself.
 >
 > | $\sigma$ | $(x, y, z) \mapsto$ on $V_2$ | trace | $(x, y, z) \mapsto$ on $V_3$ | trace |
 > |---|---|---|---|---|
@@ -313,13 +313,13 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 > W \cong \mathrm{triv}^{\oplus a_0} \oplus \mathrm{sign}^{\oplus a_1} \oplus V_2^{\oplus a_2} \oplus V_3^{\oplus a_3} \oplus R
 > $$
 >
-> with integers $a_i \geq 0$. The four representations are simple and pairwise non-isomorphic, with $\langle \chi_i, \chi_i \rangle = 1$ (Example [[§73 The Character Table of S₄#^ex-73-2|§73.2]], Propositions [[§73 The Character Table of S₄#^prop-73-3|§73.3]] and [[§73 The Character Table of S₄#^prop-73-7|§73.7]]). So by Proposition [[§71 The Character Table#^prop-71-10|§71.10]](2) and by (2), $a_0 = 1$, $a_1 = 0$, $a_2 = 1$, $a_3 = 1$. On the board, as an identity of column vectors:
+> with integers $a_i \geq 0$. The four representations are simple and pairwise non-isomorphic, with $\langle \chi_i, \chi_i \rangle = 1$ (Example [[§73 The Character Table of S₄#^ex-73-2|§73.2]], Propositions [[§73 The Character Table of S₄#^prop-73-3|§73.3]] and [[§73 The Character Table of S₄#^prop-73-7|§73.7]]). Every simple summand $T$ of $R$ is non-isomorphic to $\mathrm{triv}$, $\mathrm{sign}$, $V_2$, $V_3$, so $\langle \chi_T, \chi_i \rangle = 0$ for $i = 0, \ldots, 3$ (Proposition [[§71 The Character Table#^prop-71-7|§71.7]](1)), and hence $\langle \chi_R, \chi_i \rangle = 0$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-3|§70.3]], Proposition [[§71 The Character Table#^prop-71-4|§71.4]](1)). Pairing $\chi_W = \sum_{j=0}^3 a_j\chi_j + \chi_R$ with $\chi_i$ therefore gives $\langle \chi_W, \chi_i \rangle = a_i\,\langle \chi_i, \chi_i \rangle = a_i$, and by (2) $a_0 = 1$, $a_1 = 0$, $a_2 = 1$, $a_3 = 1$. On the board, as an identity of column vectors:
 >
 > $$
 > \begin{pmatrix} 9 \\ 1 \\ 0 \\ 1 \\ 1 \end{pmatrix} = 1\begin{pmatrix} 1 \\ 1 \\ 1 \\ 1 \\ 1 \end{pmatrix} + 0\begin{pmatrix} 1 \\ -1 \\ 1 \\ 1 \\ -1 \end{pmatrix} + 1\begin{pmatrix} 3 \\ 1 \\ 0 \\ -1 \\ -1 \end{pmatrix} + 1\begin{pmatrix} 3 \\ -1 \\ 0 \\ -1 \\ 1 \end{pmatrix} + \begin{pmatrix} 2 \\ 0 \\ -1 \\ 2 \\ 0 \end{pmatrix}.
 > $$
 >
-> The last column is $\chi_R = \chi_W - \chi_0 - \chi_2 - \chi_3$ (Proposition [[§71 The Character Table#^prop-71-10|§71.10]](1)). Its first entry is $\dim R = 9 - 1 - 3 - 3 = 2$, so $R \neq \{0\}$. Finally
+> The last column is $\chi_R = \chi_W - \chi_0 - \chi_2 - \chi_3$ (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]], Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-3|§70.3]]). Its first entry is $\dim R = 9 - 1 - 3 - 3 = 2$, so $R \neq \{0\}$. Finally
 >
 > $$
 > \langle \chi_R, \chi_R \rangle = \tfrac{1}{24}\big(4 + 0 + 8 \cdot 1 + 3 \cdot 4 + 0\big) = 1,
@@ -329,9 +329,9 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 
 ^pf-73-8
 
-*Uses:* [[§73 The Character Table of S₄#^lem-73-4|§73.4]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§73 The Character Table of S₄#^ex-73-2|Ex. §73.2]], [[§73 The Character Table of S₄#^prop-73-3|§73.3]], [[§73 The Character Table of S₄#^prop-73-7|§73.7]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§71 The Character Table#^cor-71-5|§71.5]], [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]]
+*Uses:* [[§73 The Character Table of S₄#^lem-73-4|§73.4]], [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§73 The Character Table of S₄#^ex-73-2|Ex. §73.2]], [[§73 The Character Table of S₄#^prop-73-3|§73.3]], [[§73 The Character Table of S₄#^prop-73-7|§73.7]], [[§71 The Character Table#^prop-71-11|§71.11]], [[§71 The Character Table#^cor-71-5|§71.5]], [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]], [[§71 The Character Table#^prop-71-7|§71.7]], [[§70 Schur's Lemma and Multiplicities#^prop-70-3|§70.3]], [[§71 The Character Table#^prop-71-4|§71.4]], [[§67 Characters of Representations#^lem-67-5|§67.5]]
 
-The value $\langle \chi_W, \chi_W \rangle = 4$ fits Proposition [[§71 The Character Table#^prop-71-10|§71.10]](3): $4 = 1^2 + 1^2 + 1^2 + 1^2$, four different simple representations, each once. The lecture uses it beforehand, to see that $W$ is not simple and that its multiplicities satisfy $a_1^2 + a_2^2 + \cdots = 4$. Over $\mathbb{C}$ the value $4 \neq 1$ shows at once that $W$ is not simple (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-13|§70.13]]); over a general field containing $\mathbb{Q}$ this follows from part (3).
+The value $\langle \chi_W, \chi_W \rangle = 4$ fits Proposition [[§71 The Character Table#^prop-71-11|§71.11]](3): $4 = 1^2 + 1^2 + 1^2 + 1^2$, four different simple representations, each once. The lecture uses it beforehand, to see that $W$ is not simple and that its multiplicities satisfy $a_1^2 + a_2^2 + \cdots = 4$. Over $\mathbb{C}$ the value $4 \neq 1$ shows at once that $W$ is not simple (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-13|§70.13]]); over a general field containing $\mathbb{Q}$ this follows from part (3).
 
 ![[m493-73-3.svg]]
 
@@ -357,11 +357,11 @@ The value $\langle \chi_W, \chi_W \rangle = 4$ fits Proposition [[§71 The Chara
 > [!proof]+ Proof
 > *Idea:* five orthogonal rows in the five-dimensional space of class functions leave no room for a sixth.
 >
-> *(In the lecture: “five orthogonal vectors in a five-dimensional space”; written out.)* The five representations are simple, with $\langle \chi_i, \chi_i \rangle = \dim\operatorname{Hom}_{S_4}(S, S) = 1$: Example [[§73 The Character Table of S₄#^ex-73-2|§73.2]], Propositions [[§73 The Character Table of S₄#^prop-73-3|§73.3]], [[§73 The Character Table of S₄#^prop-73-7|§73.7]] and [[§73 The Character Table of S₄#^prop-73-8|§73.8]]. Their characters are five different rows, so no two of them are isomorphic (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]). $S_4$ has $c = 5$ conjugacy classes (Example [[§73 The Character Table of S₄#^ex-73-1|§73.1]]), so by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-8|§71.8]]) there are at most five pairwise non-isomorphic simple representations over $k$. Hence a simple representation $S$ is isomorphic to one of the five; and to only one, because being isomorphic is an equivalence relation (Lemma [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]](3)).
+> *(In the lecture: “five orthogonal vectors in a five-dimensional space”; written out.)* The five representations are simple, with $\langle \chi_i, \chi_i \rangle = \dim\operatorname{Hom}_{S_4}(S, S) = 1$: Example [[§73 The Character Table of S₄#^ex-73-2|§73.2]], Propositions [[§73 The Character Table of S₄#^prop-73-3|§73.3]], [[§73 The Character Table of S₄#^prop-73-7|§73.7]] and [[§73 The Character Table of S₄#^prop-73-8|§73.8]]. Their characters are five different rows, so no two of them are isomorphic (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]). $S_4$ has $c = 5$ conjugacy classes (Example [[§73 The Character Table of S₄#^ex-73-1|§73.1]]), so by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]) there are at most five pairwise non-isomorphic simple representations over $k$. Hence a simple representation $S$ is isomorphic to one of the five; and to only one, because being isomorphic is an equivalence relation (Lemma [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]](3)).
 
 ^pf-73-9
 
-*Uses:* [[§73 The Character Table of S₄#^ex-73-2|Ex. §73.2]], [[§73 The Character Table of S₄#^prop-73-3|§73.3]], [[§73 The Character Table of S₄#^prop-73-7|§73.7]], [[§73 The Character Table of S₄#^prop-73-8|§73.8]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§73 The Character Table of S₄#^ex-73-1|Ex. §73.1]], [[§71 The Character Table#^cor-71-8|§71.8]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]]
+*Uses:* [[§73 The Character Table of S₄#^ex-73-2|Ex. §73.2]], [[§73 The Character Table of S₄#^prop-73-3|§73.3]], [[§73 The Character Table of S₄#^prop-73-7|§73.7]], [[§73 The Character Table of S₄#^prop-73-8|§73.8]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§73 The Character Table of S₄#^ex-73-1|Ex. §73.1]], [[§71 The Character Table#^cor-71-9|§71.9]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]]
 
 The lecture points out that the table, and the classification with it, is the same over every field of characteristic $0$. For $\mathbb{Z}/4\mathbb{Z}$ this was not so: it has three simple representations over $\mathbb{R}$ and four over $\mathbb{C}$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]], Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]]).
 
@@ -372,18 +372,18 @@ The lecture points out that the table, and the classification with it, is the sa
 > V \cong \mathrm{triv}^{\oplus a_0} \oplus \mathrm{sign}^{\oplus a_1} \oplus V_2^{\oplus a_2} \oplus V_3^{\oplus a_3} \oplus V_4^{\oplus a_4}, \qquad a_i = \langle \chi_V, \chi_i \rangle.
 > $$
 >
-> In matrices: if matrices $\rho(\sigma)$, $\sigma \in S_4$, multiply as the elements of $S_4$ do, then in a suitable basis they are all block diagonal at the same time (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]), with blocks of sizes $1$, $1$, $3$, $3$, $2$, each block being the matrix of $\sigma$ on one of the five simple representations.
+> In matrices: if matrices $\rho(\sigma)$, $\sigma \in S_4$, multiply as the elements of $S_4$ do, then in a suitable basis they are all block diagonal at the same time (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]), with $a_0$ blocks of size $1$ on which $\sigma$ acts by $1$, $a_1$ blocks of size $1$ on which it acts by $\operatorname{sgn}\sigma$, $a_2$ and $a_3$ blocks of size $3$ (the matrices of $\sigma$ on $V_2$ and $V_3$) and $a_4$ blocks of size $2$ (the matrix of $\sigma$ on $V_4$), each in a fixed basis of that simple representation.
 >
 > *Source: lecture 11/23*
 
 ^cor-73-10
 
 > [!proof]+ Proof
-> *(Stated as a comment on the table; written out.)* By Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], $V$ is isomorphic to a direct sum of simple representations, and by Theorem [[§73 The Character Table of S₄#^thm-73-9|§73.9]] each of them is isomorphic to one of the five; replace it by that one, as in the proof of Proposition [[§73 The Character Table of S₄#^prop-73-8|§73.8]](3). The multiplicities are $a_i = \langle \chi_V, \chi_i \rangle$ by Proposition [[§71 The Character Table#^prop-71-10|§71.10]](2), since $\langle \chi_i, \chi_i \rangle = 1$. An isomorphism from the direct sum to $V$ carries the bases of the summands, taken one after the other, to a basis of $V$ in which $V$ is an internal direct sum of subrepresentations isomorphic to the summands (Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-1|§70.1]]); in such a basis the matrices are block diagonal (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]).
+> *(Stated as a comment on the table; written out.)* By Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], $V$ is isomorphic to a direct sum of simple representations, and by Theorem [[§73 The Character Table of S₄#^thm-73-9|§73.9]] each of them is isomorphic to one of the five; replace it by that one, as in the proof of Proposition [[§73 The Character Table of S₄#^prop-73-8|§73.8]](3). The multiplicities are $a_i = \langle \chi_V, \chi_i \rangle$ by Proposition [[§71 The Character Table#^prop-71-11|§71.11]](2), since $\langle \chi_i, \chi_i \rangle = 1$. An isomorphism from the direct sum to $V$ carries the bases of the summands, taken one after the other, to a basis of $V$ in which $V$ is the internal direct sum of the images of the summands; these images are subrepresentations isomorphic to the summands, because the isomorphism commutes with $G$; in such a basis the matrices are block diagonal (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]).
 
 ^pf-73-10
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§73 The Character Table of S₄#^thm-73-9|§73.9]], [[§73 The Character Table of S₄#^prop-73-8|§73.8]], [[§71 The Character Table#^prop-71-10|§71.10]], [[§70 Schur's Lemma and Multiplicities#^lem-70-1|§70.1]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§73 The Character Table of S₄#^thm-73-9|§73.9]], [[§73 The Character Table of S₄#^prop-73-8|§73.8]], [[§71 The Character Table#^prop-71-11|§71.11]], [[§70 Schur's Lemma and Multiplicities#^lem-70-1|§70.1]], [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]
 
 ## The Two-Dimensional Representation Comes from $S_3$
 
@@ -449,7 +449,7 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 >
 > 1. $\operatorname{Ker}\rho = K$.
 > 2. $\rho(S_4) \cong S_4/K \cong S_3$.
-> 3. $V_4 \cong \alpha^\ast U$ (Definition [[§73 The Character Table of S₄#^def-73-1|§73.1]]), where $\alpha: S_4 \to S_3$ is the pair-partition homomorphism (Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]) and $U = \{x \in k^3 : x_1 + x_2 + x_3 = 0\}$ is the two-dimensional simple representation of $S_3$, with character $(2, 0, -1)$ (Examples [[§67 Characters of Representations#^ex-67-1|§67.1]] and [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]]). So $\chi_4(\sigma) = \chi_U(\alpha(\sigma))$, and the values $2$, $0$, $-1$ of $\chi_4$ are those of $\chi_U$.
+> 3. $V_4 \cong \alpha^\ast U$ (Definition [[§73 The Character Table of S₄#^def-73-1|§73.1]]), where $\alpha: S_4 \to S_3$ is the pair-partition homomorphism (Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]) and $U = \{x \in k^3 : x_1 + x_2 + x_3 = 0\}$ is the two-dimensional simple representation of $S_3$, with character $(2, 0, -1)$ (Examples [[§67 Characters of Representations#^ex-67-1|§67.1]] and [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]]). So $\chi_4(\sigma) = \chi_U(\alpha(\sigma))$, and the values $2$, $0$, $-1$ of $\chi_4$ are those of $\chi_U$.
 >
 > *Source: lecture 11/23*
 
@@ -460,7 +460,7 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 >
 > *(Board 11/23; the proof of (3) is filled in.)* **(1)** Let $g = (1\,2)(3\,4)$. Then $g^2 = e$ and $\chi_4(g) = 2 = \dim V_4$, so $\rho(g) = \mathrm{id}$ by Lemma [[§73 The Character Table of S₄#^lem-73-11|§73.11]](3). The other two double transpositions have the same character value $2$ and also square to $e$, so they lie in $\operatorname{Ker}\rho$ as well; with $e$ this gives $K \subseteq \operatorname{Ker}\rho$. The elements of the other three classes have $\chi_4 = 0$, $-1$ or $0$, which is not the trace $2$ of the identity, so they are not in the kernel.
 >
-> **(2)** By the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]), $\rho(S_4) \cong S_4/\operatorname{Ker}\rho = S_4/K$, and $S_4/K \cong S_3$ by Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]: $S_4$ acts on the three ways of splitting $\{1, 2, 3, 4\}$ into two pairs, with kernel $K$. The lecture describes the same action as the conjugation action of $S_4$ on the three double transpositions.
+> **(2)** By the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]), $\rho(S_4) \cong S_4/\operatorname{Ker}\rho = S_4/K$, and $S_4/K \cong S_3$ by Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]: $S_4$ acts on the three ways of splitting $\{1, 2, 3, 4\}$ into two pairs, with kernel $K$. The lecture describes the same action as the conjugation action of $S_4$ on the three double transpositions.
 >
 > **(3)** Number the three splittings $P_1 = \{1,2\},\{3,4\}$,  $P_2 = \{1,3\},\{2,4\}$,  $P_3 = \{1,4\},\{2,3\}$, so that $\alpha(\sigma)$ is a permutation of $\{1, 2, 3\}$. Then $\alpha(e) = e$ and $\alpha\big((1\,2)(3\,4)\big) = e$; $\alpha\big((1\,2)\big)$ fixes $P_1$ and exchanges $P_2$ and $P_3$, a transposition; $\alpha\big((1\,2\,3)\big)$ maps $P_1 \to P_3 \to P_2 \to P_1$, a $3$-cycle; and $\alpha\big((1\,2\,3\,4)\big)$ fixes $P_2$ and exchanges $P_1$ and $P_3$, a transposition. By Lemma [[§73 The Character Table of S₄#^lem-73-12|§73.12]](1) the character of $\alpha^\ast U$ on the five classes of $S_4$ is therefore
 >
@@ -468,11 +468,11 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 > \big(\chi_U(e),\ \chi_U(\text{transposition}),\ \chi_U(3\text{-cycle}),\ \chi_U(e),\ \chi_U(\text{transposition})\big) = (2, 0, -1, 2, 0) = \chi_4.
 > $$
 >
-> Representations of $S_4$ over $k$ with the same character are isomorphic (Corollary [[§71 The Character Table#^cor-71-11|§71.11]]), so $V_4 \cong \alpha^\ast U$.
+> Representations of $S_4$ over $k$ with the same character are isomorphic (Corollary [[§71 The Character Table#^cor-71-12|§71.12]]), so $V_4 \cong \alpha^\ast U$.
 
 ^pf-73-13
 
-*Uses:* [[§73 The Character Table of S₄#^lem-73-11|§73.11]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§43 Simple Groups#^prop-43-10|§43.10]], [[§73 The Character Table of S₄#^lem-73-12|§73.12]], [[§71 The Character Table#^cor-71-11|§71.11]]
+*Uses:* [[§73 The Character Table of S₄#^lem-73-11|§73.11]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]], [[§73 The Character Table of S₄#^lem-73-12|§73.12]], [[§71 The Character Table#^cor-71-12|§71.12]]
 
 ![[m493-73-1.svg]]
 

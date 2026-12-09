@@ -14,7 +14,7 @@ The alternating group $A_5$ of even permutations of five letters, of order $60$.
 - $A_5$ is the smallest non-abelian simple group ([[§43 Simple Groups#^thm-43-7|§43]])
 - $3$-cycles are conjugate in $A_n$ for $n \geq 5$ ([[§43 Simple Groups#^lem-43-8|§43]])
 - $A_n$ is simple for every $n \geq 5$ ([[§43 Simple Groups#^thm-43-9|§43]])
-- $A_n$ is simple iff $n = 3$ or $n \geq 5$ ([[§43 Simple Groups#^cor-43-11|§43]])
+- $A_n$ is simple iff $n = 3$ or $n \geq 5$ ([[§43 Simple Groups#^cor-43-10|§43]])
 - $(1\,2\,3)$ and $(1\,3\,2)$ are conjugate in $A_5$, the two $5$-cycles $(1\,2\,3\,4\,5)$, $(1\,2\,3\,5\,4)$ are not ([[§44 Conjugacy in a Normal Subgroup#^prop-44-2|§44]])
 - Which classes of $S_5$ split in $A_5$, explained by centralizers ([[§44 Conjugacy in a Normal Subgroup#^ex-44-1|§44]])
 - $[S_n, S_n] = A_n$ ([[§47 Commutators#^thm-47-5|§47]])
@@ -52,7 +52,7 @@ Revisit parts for $A_n$, chapter by chapter: [[§23 S₃, Aₙ, Uₙ and GLₙ#T
 ![[§43 Simple Groups#^thm-43-9]]
 
 ## $A_n$ is simple iff $n = 3$ or $n \geq 5$
-![[§43 Simple Groups#^cor-43-11]]
+![[§43 Simple Groups#^cor-43-10]]
 
 ## $(1\,2\,3)$ and $(1\,3\,2)$ are conjugate in $A_5$, the two $5$-cycles are not
 ![[§44 Conjugacy in a Normal Subgroup#^prop-44-2]]

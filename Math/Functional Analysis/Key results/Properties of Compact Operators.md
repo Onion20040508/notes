@@ -17,7 +17,9 @@ tags: [functional-analysis, hub]
 
 ## Used in (Functional Analysis)
 - [[§51 Compact Operators#^cor-51-7|Corollary §51.7: Limits of Operators of Finite Rank are Compact]]
-- [[§51 Compact Operators#^prop-51-10|Proposition §51.10: Compact Operators Turn Weak Convergence into Strong Convergence]]
+- [[§51 Compact Operators#^cor-51-8|Corollary §51.8: A Compact Operator on an Infinite-Dimensional Space Has No Bounded Inverse]]
+- [[§51 Compact Operators#^prop-51-12|Proposition §51.12: Compact Operators Turn Weak Convergence into Strong Convergence]]
+- [[§51 Compact Operators#^prop-51-16|Proposition §51.16: An Interpolation Inequality for a Compact Embedding]]
 
 ## Connections
 - **What it says.** A compact operator ([[§51 Compact Operators#^def-51-2|Def. §51.2]]) is bounded; compact operators form a linear subspace of $\mathcal{L}(X, Y)$ that is closed in the operator norm; a product of a compact operator with a bounded one, on either side, is compact.

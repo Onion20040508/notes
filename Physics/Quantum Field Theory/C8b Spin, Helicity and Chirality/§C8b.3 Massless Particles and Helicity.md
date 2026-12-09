@@ -413,7 +413,7 @@ The algebra used is that of [[§C3.2 The Lorentz Algebra and the Representations
 >
 > by Steps 2–3, and $V(\Lambda p)\varepsilon(k, \pm) = \varepsilon(\Lambda p, \pm)$, $V(\Lambda p)k = \Lambda p$.
 >
-> ⚑ By-product: the extra term is proportional to $p^\mu$. A vector field built from these modes, $\hat A^\mu(x) = \sum_\pm\int d\mu(p)\,\bigl(\varepsilon^\mu(p, \pm)\,\hat\alpha_{\mathbf p, \pm}e^{-ip\cdot x} + \text{h.c.}\bigr)$, therefore transforms under $U(\Lambda)$ as a four-vector *plus* a term $\partial^\mu\hat\Omega(x)$: a gauge transformation → [[§C8b.3 Massless Particles and Helicity#^rem-c8b-3-4|Remark: Two polarizations, and why a massless vector field needs gauge invariance]].
+> ⚑ By-product: the extra term is proportional to $p^\mu$. A vector field built from these modes, $\hat A^\mu(x) = \sum_\pm\int d\mu(p)\,\bigl(\varepsilon^\mu(p, \pm)\,\hat\alpha_{\mathbf p, \pm}e^{-ip\cdot x} + \text{h.c.}\bigr)$ ($\hat\alpha_{\mathbf p,\pm} = \sqrt{2E_{\mathbf p}}\,\hat a_{\mathbf p,\pm}$, the relativistically normalized helicity operators: [[§C3.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c3-5-4|Theorem §C3.5.4]], [[§C8b.9 Photon Helicity#^def-c8b-9-1|Def. §C8b.9.1]]), therefore transforms under $U(\Lambda)$ as a four-vector *plus* a term $\partial^\mu\hat\Omega(x)$: a gauge transformation → [[§C8b.3 Massless Particles and Helicity#^rem-c8b-3-4|Remark: Two polarizations, and why a massless vector field needs gauge invariance]].
 >
 > **What the derivation shows.**
 > - The helicity states are covariant (Theorem §C8b.3.5); their polarization *vectors* are not, because the little-group translations act trivially on the states but not on the four-vector index.

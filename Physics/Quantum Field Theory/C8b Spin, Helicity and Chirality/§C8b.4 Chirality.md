@@ -11,7 +11,7 @@ tags: [quantum-field-theory, level-c]
 
 *Sources: PHY 513 Lecture 20 (Larsen, 16 Nov 2026), slides 8, 9, 11 and 24, and transcript · the user's PHY 513 notes, Lecture 20 update, §20.1 (Definition "The chiral projectors"; paragraph "Asked in the lecture: is this chirality?"); Ch. 9 §9.6 (Definition "The matrix $\gamma^5$") · PHY 513 Lecture 7, Part B, and Lecture 8 (the Weyl halves of the Dirac spinor) · Peskin & Schroeder, An Introduction to Quantum Field Theory, §3.4, pp. 50–51, eqs. (3.68)–(3.72); §5.2, p. 141 · Yu Zhao-Huan, 量子场论讲义, §5.1, eq. (5.36); §8.3, eqs. (8.159)–(8.168), (8.174)–(8.189) · for the general part (2026-11-20): the user's PHY 513 notes, Ch. 7 §7.4.6 and §7.7; Srednicki, Quantum Field Theory, §34, eqs. (34.37)–(34.38); Weinberg, The Quantum Theory of Fields I, §5.9 (by section only).*
 
-Helicity labels a state ([[§C8b.3 Massless Particles and Helicity#^def-c8b-3-2|Def. §C8b.3.2]]). What labels a component of a field, and when do the two labels say the same thing? The second label is chirality. Its home is [[§C5a.5 Chirality and Weyl Spinors|§C5a.5]], where $\gamma^5$, the projectors $P_L$, $P_R$ and the Weyl halves are built and proved as part of the Dirac representation; this section does not repeat those proofs. It quotes the definition, states in two boxes what kind of label chirality is (the label of an irreducible piece of the representation carried by the spinor index, the same in every frame), and then sets the two labels side by side, with the reading of Lecture 20's slides that the comparison gives. The section is built general first. It opens with what chirality means for any field ([[§C8b.4 Chirality#^def-c8b-4-1|Def. §C8b.4.1]]), then treats the spinor, the case the course teaches. Two starred parts go beyond the course: the rule that ties the two labels together for every massless field ([[§C8b.4 Chirality#^thm-c8b-4-3|★ Theorem §C8b.4.3]]), and the vector field, whose potential has no chirality and whose field strength does ([[§C8b.4 Chirality#^thm-c8b-4-4|★ Theorem §C8b.4.4]]), with the Maxwell Lagrangian and field equations written in the two members ([[§C8b.4 Chirality#^thm-c8b-4-5|★ Theorem §C8b.4.5]]; both used in [[§C8b.9 Photon Helicity|§C8b.9]]). Where the two meet for spinors, for massless and for fast particles, is [[§C8b.5 Helicity Spinors and the Massless Limit|§C8b.5]] and [[§C8b.6 Helicity Conservation at the QED Vertex|§C8b.6]].
+Helicity labels a state ([[§C8b.3 Massless Particles and Helicity#^def-c8b-3-2|Def. §C8b.3.2]]). What labels a component of a field, and when do the two labels say the same thing? The second label is chirality. Its home is [[§C5a.5 Chirality and Weyl Spinors|§C5a.5]], where $\gamma^5$, the projectors $P_L$, $P_R$ and the Weyl halves are built and proved as part of the Dirac representation; this section does not repeat those proofs. It quotes the definition, states in two boxes what kind of label chirality is (the label of an irreducible piece of the representation carried by the spinor index, the same in every frame), and then sets the two labels side by side, with the reading of Lecture 20's slides that the comparison gives. The section is built general first. It opens with what chirality means for any field ([[§C8b.4 Chirality#^def-c8b-4-1|★ Def. §C8b.4.1]]–[[§C8b.4 Chirality#^def-c8b-4-3|★ Def. §C8b.4.3]], beyond the course), then treats the spinor, the case the course teaches. Two further starred parts go beyond the course: the rule that ties the two labels together for every massless field ([[§C8b.4 Chirality#^thm-c8b-4-3|★ Theorem §C8b.4.3]]), and the vector field, whose potential has no chirality and whose field strength does ([[§C8b.4 Chirality#^thm-c8b-4-4|★ Theorem §C8b.4.4]]), with the Maxwell Lagrangian and field equations written in the two members ([[§C8b.4 Chirality#^thm-c8b-4-5|★ Theorem §C8b.4.5]]; both used in [[§C8b.9 Photon Helicity|§C8b.9]]). Where the two meet for spinors, for massless and for fast particles, is [[§C8b.5 Helicity Spinors and the Massless Limit|§C8b.5]] and [[§C8b.6 Helicity Conservation at the QED Vertex|§C8b.6]].
 
 **The mathematical picture.** A particle and a field carry different kinds of representation ([[§C3.4 Quantum Poincaré Transformations and the Poincaré Algebra#^rem-c3-4-2|§C3.4, Remark: Two kinds of representation]]). The states of a particle carry a unitary representation of the Poincaré group, labelled by the mass and by a representation of the little group: spin for $m > 0$ ([[§C8b.2 Particle States and the Little Group#^thm-c8b-2-9|Theorem §C8b.2.9]]), helicity for $m = 0$ ([[§C8b.3 Massless Particles and Helicity#^thm-c8b-3-5|Theorem §C8b.3.5]]). The index of a field carries a finite-dimensional representation of the Lorentz group, labelled by $(j_+, j_-)$ ([[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^def-c3-2-2|Def. §C3.2.2]]). The Dirac index carries the reducible sum $(\frac12, 0)\oplus(0, \frac12)$ ([[§C5a.3 The Lorentz Action on Spinor Space#^thm-c5a-3-3|Theorem §C5a.3.3]]), and chirality says in which of the two summands a component lies. Helicity is therefore a label on the side of states, chirality a label on the side of fields. The same question can be asked of any index: a vector index carries the single type $(\frac12, \frac12)$ and has no chirality, while the antisymmetric tensor $F^{\mu\nu}$ carries $(1, 0)\oplus(0, 1)$ and has one.
 
@@ -23,11 +23,28 @@ Helicity labels a state ([[§C8b.3 Massless Particles and Helicity#^def-c8b-3-2|
 
 Chirality is not special to spinors. For any field, the question "which chirality" is the question "which representation $(j_+, j_-)$ does this component carry". The spinor is the case the course teaches. The vector field is the second case this chapter needs ([[§C8b.9 Photon Helicity|§C8b.9]]).
 
-> [!definition] Definition §C8b.4.1: Type of a Field Component; Chiral Types and Mirror Pairs
+> [!definition] ★ Definition §C8b.4.1: Type of a Field Component
 > Let a component of a field carry the irreducible representation $(j_+, j_-)$ of the Lorentz group ([[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^def-c3-2-2|Def. §C3.2.2]]). The pair $(j_+, j_-)$ is its **type**.
+>
+> *Model:* none (a representation fact); *applies:* any field with a finite-dimensional index representation, every mass.
+>
+> *Source: the user's PHY 513 notes, Ch. 7 §7.4.6 · the general wording written for the user's question of 2026-11-20*
+
+^def-c8b-4-1
+
+> [!definition] ★ Definition §C8b.4.2: Chiral Type and Mirror Pair
+> Let $(j_+, j_-)$ be the type of a field component ([[§C8b.4 Chirality#^def-c8b-4-1|★ Def. §C8b.4.1]]).
 > 1. The type is **chiral** if $j_+ \ne j_-$ and **non-chiral** if $j_+ = j_-$.
 > 2. Parity exchanges $(j_+, j_-)$ and $(j_-, j_+)$ ([[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c3-2-6|Theorem §C3.2.6]]). A chiral type and its image are two different types, a **mirror pair**. A non-chiral type is its own image.
-> 3. For a field whose index carries a mirror pair, $(j_+, j_-)\oplus(j_-, j_+)$, the **chirality** of a component says in which of the two summands it lies.
+>
+> *Model:* none (a representation fact); *applies:* any field with a finite-dimensional index representation, every mass.
+>
+> *Source: the user's PHY 513 notes, Ch. 7 §7.4.6 (paragraph "Parity and conjugation exchange the two copies") · PS §3.2, eq. (3.37) (left- and right-handed Weyl spinors) · the general wording written for the user's question of 2026-11-20*
+
+^def-c8b-4-2
+
+> [!definition] ★ Definition §C8b.4.3: Chirality of a Field Component
+> For a field whose index carries a mirror pair ([[§C8b.4 Chirality#^def-c8b-4-2|★ Def. §C8b.4.2]]), $(j_+, j_-)\oplus(j_-, j_+)$, the **chirality** of a component says in which of the two summands it lies.
 >
 > | field | its index carries | chiral? | the two members of the pair |
 > |---|---|---|---|
@@ -40,9 +57,9 @@ Chirality is not special to spinors. For any field, the question "which chiralit
 >
 > *Model:* none (a representation fact); *applies:* any field with a finite-dimensional index representation, every mass.
 >
-> *Source: the user's PHY 513 notes, Ch. 7 §7.4.6 (paragraph "Parity and conjugation exchange the two copies") · PS §3.2, eq. (3.37) (left- and right-handed Weyl spinors) · Srednicki, Quantum Field Theory, §34, eqs. (34.37)–(34.38) (the antisymmetric tensor; his $(3, 1)$ and $(1, 3)$ are $(1, 0)$ and $(0, 1)$) · the general wording and the table written for the user's question of 2026-11-20*
+> *Source: Srednicki, Quantum Field Theory, §34, eqs. (34.37)–(34.38) (the antisymmetric tensor; his $(3, 1)$ and $(1, 3)$ are $(1, 0)$ and $(0, 1)$) · the table written for the user's question of 2026-11-20*
 
-^def-c8b-4-1
+^def-c8b-4-3
 
 ## The spinor field: chirality as the eigenvalue of γ⁵
 

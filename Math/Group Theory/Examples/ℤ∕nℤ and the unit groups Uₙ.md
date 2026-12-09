@@ -9,17 +9,17 @@ The cyclic group $\mathbb{Z}/n\mathbb{Z}$ of residue classes modulo $n$ under ad
 - $(\mathbb{Z}/n\mathbb{Z}, +)$ is a group; the nonzero classes form a group under multiplication iff $n$ is prime ([[§3 Basic Examples of Groups#^ex-3-1|§3]])
 - Orders of elements: $3$ generates $U_7$, and $U_8$ is not cyclic ([[§4 Subgroups#^rem-4-5|§4]])
 - Residue classes $[a] = a + n\mathbb{Z}$ ([[§6 Divisibility and Congruence#^def-6-4|§6]])
-- The cyclic group $\mathbb{Z}/n\mathbb{Z} = C_n$ ([[§7 The Group ℤ∕nℤ#^def-7-1|§7]])
+- The cyclic group $\mathbb{Z}/n\mathbb{Z} = C_n$ ([[§7 The Group ℤ∕nℤ#^def-7-2|§7]])
 - Addition of residue classes is well defined ([[§7 The Group ℤ∕nℤ#^prop-7-1|§7]])
 - The Descent Lemma: when a map on $\mathbb{Z}$ descends to $\mathbb{Z}/n\mathbb{Z}$ ([[§7 The Group ℤ∕nℤ#^lem-7-2|§7]])
 - Inverses modulo $5$ and modulo $8$ ([[§8 Invertibility and Unit Groups#^ex-8-1|§8]])
 - $[a]$ is invertible modulo $n$ iff $\gcd(a, n) = 1$ ([[§8 Invertibility and Unit Groups#^prop-8-1|§8]])
 - Euler's totient counts the units ([[§8 Invertibility and Unit Groups#^def-8-3|§8]])
-- The unit groups $U_n$ for $n \leq 12$ ([[§8 Invertibility and Unit Groups#^ex-8-5|§8]])
+- The unit groups $U_n$ for $n \leq 12$ ([[§8 Invertibility and Unit Groups#^ex-8-6|§8]])
 - The unit group $U_n = (\mathbb{Z}/n\mathbb{Z})^\times$ ([[§8 Invertibility and Unit Groups#^def-8-4|§8]])
-- $U_n$ is a group, with inverses from Bézout ([[§8 Invertibility and Unit Groups#^prop-8-3|§8]])
-- $\mathbb{Z}/n\mathbb{Z}$ is a field iff $n$ is prime ([[§8 Invertibility and Unit Groups#^prop-8-4|§8]])
-- The Chinese Remainder Theorem: $\mathbb{Z}/mn\mathbb{Z} \cong \mathbb{Z}/m\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z}$ for coprime $m, n$ ([[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-3|§9]])
+- $U_n$ is a group, with inverses from Bézout ([[§8 Invertibility and Unit Groups#^prop-8-2|§8]])
+- $\mathbb{Z}/n\mathbb{Z}$ is a field iff $n$ is prime ([[§8 Invertibility and Unit Groups#^prop-8-5|§8]])
+- The Chinese Remainder Theorem: $\mathbb{Z}/mn\mathbb{Z} \cong \mathbb{Z}/m\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z}$ for coprime $m, n$ ([[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-2|§9]])
 - The tables of $\mathbb{Z}/4\mathbb{Z}$ and $U_5$ ([[§14 Multiplication Tables#^ex-14-1|§14]])
 - The table of $\mathbb{Z}/6\mathbb{Z}$ ([[§14 Multiplication Tables#^ex-14-2|§14]])
 - The table of $U_7$ ([[§14 Multiplication Tables#^ex-14-3|§14]])
@@ -29,8 +29,8 @@ The cyclic group $\mathbb{Z}/n\mathbb{Z}$ of residue classes modulo $n$ under ad
 - $\mathbb{Z}/4\mathbb{Z} \not\cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ ([[§16 Isomorphisms#^prop-16-3|§16]])
 - $\mathbb{Z}/4\mathbb{Z} \cong U_5$ via $k \mapsto 2^k$ ([[§16 Isomorphisms#^prop-16-7|§16]])
 - $U_8 \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ is not cyclic, while $U_7 \cong \mathbb{Z}/6\mathbb{Z}$ ([[§16 Isomorphisms#^prop-16-8|§16]])
-- Every cyclic group of order $n$ is isomorphic to $\mathbb{Z}/n\mathbb{Z}$ ([[§17 Cyclic Groups#^thm-17-1|§17]])
-- Generators and subgroups of a finite cyclic group ([[§17 Cyclic Groups#^cor-17-6|§17]])
+- Every cyclic group of order $n$ is isomorphic to $\mathbb{Z}/n\mathbb{Z}$ ([[§17 Cyclic Groups#^thm-17-2|§17]])
+- Generators and subgroups of a finite cyclic group ([[§17 Cyclic Groups#^cor-17-7|§17]])
 - The six subgroups of $\mathbb{Z}/12\mathbb{Z}$ ([[§17 Cyclic Groups#^ex-17-4|§17]])
 - $U_n$ is the product of the unit groups of its prime-power factors ([[§22 The Structure of Uₙ#^thm-22-2|§22]])
 - Euler's totient formula ([[§22 The Structure of Uₙ#^cor-22-3|§22]])
@@ -59,7 +59,7 @@ Revisit parts for $\mathbb{Z}/n\mathbb{Z}$ and $U_n$, chapter by chapter: [[§5 
 ![[§6 Divisibility and Congruence#^def-6-4]]
 
 ## The cyclic group $\mathbb{Z}/n\mathbb{Z} = C_n$
-![[§7 The Group ℤ∕nℤ#^def-7-1]]
+![[§7 The Group ℤ∕nℤ#^def-7-2]]
 
 ## Addition of residue classes is well defined
 ![[§7 The Group ℤ∕nℤ#^prop-7-1]]
@@ -77,19 +77,19 @@ Revisit parts for $\mathbb{Z}/n\mathbb{Z}$ and $U_n$, chapter by chapter: [[§5 
 ![[§8 Invertibility and Unit Groups#^def-8-3]]
 
 ## The unit groups $U_n$ for $n \leq 12$
-![[§8 Invertibility and Unit Groups#^ex-8-5]]
+![[§8 Invertibility and Unit Groups#^ex-8-6]]
 
 ## The unit group $U_n = (\mathbb{Z}/n\mathbb{Z})^\times$
 ![[§8 Invertibility and Unit Groups#^def-8-4]]
 
 ## $U_n$ is a group, with inverses from Bézout
-![[§8 Invertibility and Unit Groups#^prop-8-3]]
+![[§8 Invertibility and Unit Groups#^prop-8-2]]
 
 ## $\mathbb{Z}/n\mathbb{Z}$ is a field iff $n$ is prime
-![[§8 Invertibility and Unit Groups#^prop-8-4]]
+![[§8 Invertibility and Unit Groups#^prop-8-5]]
 
 ## The Chinese Remainder Theorem: $\mathbb{Z}/mn\mathbb{Z} \cong \mathbb{Z}/m\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z}$ for coprime $m, n$
-![[§9 Euclid's Lemma, Unique Factorization, and the Chinese Remainder Theorem#^thm-9-3]]
+![[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-2]]
 
 ## The tables of $\mathbb{Z}/4\mathbb{Z}$ and $U_5$
 ![[§14 Multiplication Tables#^ex-14-1]]
@@ -119,10 +119,10 @@ Revisit parts for $\mathbb{Z}/n\mathbb{Z}$ and $U_n$, chapter by chapter: [[§5 
 ![[§16 Isomorphisms#^prop-16-8]]
 
 ## Every cyclic group of order $n$ is isomorphic to $\mathbb{Z}/n\mathbb{Z}$
-![[§17 Cyclic Groups#^thm-17-1]]
+![[§17 Cyclic Groups#^thm-17-2]]
 
 ## Generators and subgroups of a finite cyclic group
-![[§17 Cyclic Groups#^cor-17-6]]
+![[§17 Cyclic Groups#^cor-17-7]]
 
 ## The six subgroups of $\mathbb{Z}/12\mathbb{Z}$
 ![[§17 Cyclic Groups#^ex-17-4]]

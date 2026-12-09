@@ -79,7 +79,7 @@ tags: [differentiable-manifolds, math591]
 
 ^pf-65-2
 
-*Uses:* [[§65 Partitions of Unity#^def-65-1|Def. §65.1]]
+*Uses:* [[§65 Partitions of Unity#^def-65-1|Def. §65.1]], [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§65 Partitions of Unity#^prop-65-13|§65.13]]
 
 > [!example] Example §65.4: Pointwise Finiteness Is Not Enough
 > Lemma [[§65 Partitions of Unity#^lem-65-2|§65.2]] needs the supports to be locally finite; it is not enough that each point lies in only finitely many supports. On $M = \mathbb{R}$ let $a_n = \tfrac{1}{n+1}$, $b_n = \tfrac1n$ ($n \ge 1$), and let $f_n$ be the smooth function equal to $c_n\, e^{-1/((x - a_n)(b_n - x))}$ on $(a_n, b_n)$ and $0$ elsewhere, with $c_n > 0$ chosen so that $\max f_n = 1$, attained at the midpoint $m_n$ of $[a_n, b_n]$ (the exponent is largest there). Then $\operatorname{supp} f_n = [a_n, b_n]$.
@@ -211,7 +211,7 @@ Compactness gives a finite subcover; paracompactness gives a locally finite refi
 *(Not from lecture; figure added.)* The proof of Theorem [[§65 Partitions of Unity#^thm-65-5|§65.5]] for $j = 2$. The compact ring $A_2 = K_3 \setminus \operatorname{Int}K_2$ (teal) is covered by finitely many basis sets $B_x$ (blue), each inside some $U_\alpha$ and inside the open ring $W_2 = \operatorname{Int}K_4 \setminus K_1$ (between the dashed circles). Rings $W_j$ and $W_k$ with $|j - k| \ge 3$ are disjoint, so a point of $A_j$ has the neighbourhood $W_j$, which meets only the sets chosen for $j - 2, \ldots, j + 2$: the refinement is locally finite.
 
 > [!remark] Remark: Is Local Compactness Needed?
-> Page 58 of the handwritten notes states the theorem as “if $X$ is $T_2$ and 2nd countable, then it is paracompact (need locally compact?)”, leaving open whether local compactness is needed. Local compactness is needed: as stated the theorem is false in general, and local compactness, which manifolds have, is the missing hypothesis; Hausdorff, second countable and locally compact imply paracompact, and Lee proves directly what is needed for manifolds in Theorem 1.15 (p. 9). So the theorem is stated with local compactness, as above. *(Filled in.)* Some hypothesis beyond Hausdorff and second countable is needed: the $K$-topology on $\mathbb{R}$ is Hausdorff and second countable but not paracompact (Example [[§65 Partitions of Unity#^ex-65-6|§65.6]] below). Local compactness, as above, suffices; so does regularity. For manifolds nothing changes: they are locally compact. Second countability is essential here; it was used once before, for countable subcovers in measure zero (Lemma [[§62 Sets of Measure Zero#^lem-62-3|§62.3]]).
+> Page 58 of the handwritten notes states the theorem as “if $X$ is $T_2$ and 2nd countable, then it is paracompact (need locally compact?)”, leaving open whether local compactness is needed. As stated the theorem is false in general, so a further hypothesis is needed; local compactness, which manifolds have, is one that suffices: Hausdorff, second countable and locally compact imply paracompact, and Lee proves directly what is needed for manifolds in Theorem 1.15 (p. 9). So the theorem is stated with local compactness, as above. *(Filled in.)* Some hypothesis beyond Hausdorff and second countable is needed: the $K$-topology on $\mathbb{R}$ is Hausdorff and second countable but not paracompact (Example [[§65 Partitions of Unity#^ex-65-6|§65.6]] below). Local compactness, as above, suffices, but it is not necessary: regularity also suffices (a regular Lindel\"of space is paracompact, Munkres, §41; in a second-countable space a locally finite open cover has only countably many nonempty members, as Definition [[§65 Partitions of Unity#^def-65-5|§65.5]] asks), and $\mathbb{Q}$ is Hausdorff, second countable and regular but not locally compact. For manifolds nothing changes: they are locally compact. Second countability is essential here; it was used once before, for countable subcovers in measure zero (Lemma [[§62 Sets of Measure Zero#^lem-62-3|§62.3]]).
 >
 > *Source: Lecture 22 · transcription note*
 
@@ -235,7 +235,7 @@ Compactness gives a finite subcover; paracompactness gives a locally finite refi
 ^ex-65-6
 
 > [!definition] Definition §65.6: Regular Coordinate Ball
-> An open set $B \subseteq M$ is a **regular coordinate ball** if there are a chart $(U, \varphi)$ with $B \subseteq U$ and numbers $0 < \delta < \varepsilon$ such that $\varphi(B) = B_\delta(0)$, the $\delta$-ball centred at $0$, and $B_\varepsilon(0) \subseteq \varphi(U)$ — an $\varepsilon$-ball centred at $0$ containing $\varphi(B)$, with room to spare. The room makes $\varphi^{-1}\big(\overline{B}_\delta(0)\big)$ a compact subset of $U$, which is then the closure of $B$ in $M$ (Step 2 of the proof of Theorem [[§65 Partitions of Unity#^thm-65-7|§65.7]]); the lecture's first version of that proof also uses it to pull back the plateau function of Lemma [[§65 Partitions of Unity#^lem-65-3|§65.3]], equal to $1$ on $\overline{B}_\delta$ and supported in $B_\varepsilon$.
+> An open set $B \subseteq M$ is a **regular coordinate ball** if there are a chart $(U, \varphi)$ with $B \subseteq U$ and numbers $0 < \delta < \varepsilon$ such that $\varphi(B) = B_\delta(0)$, the $\delta$-ball centred at $0$, and $B_\varepsilon(0) \subseteq \varphi(U)$ — an $\varepsilon$-ball centred at $0$ containing $\varphi(B)$, with room to spare.
 >
 > *Lee: Ch. 1, Regular Coordinate Balls*
 
@@ -244,6 +244,8 @@ Compactness gives a finite subcover; paracompactness gives a locally finite refi
 ![[m591-66-4.svg]]
 
 *(Figure redrawn with the manifold side.)* Definition [[§65 Partitions of Unity#^def-65-6|§65.6]] in pictures. Left, in $M$: the chart domain $U$, the regular coordinate ball $B$ around $p = \varphi^{-1}(0)$, and the larger set $\varphi^{-1}(B_\varepsilon(0))$, which still lies in $U$. Right, their images under $\varphi$: the open set $\varphi(U) \subseteq \mathbb{R}^m$, the $\varepsilon$-ball inside it, and $\varphi(B) = B_\delta(0)$. The room between the two balls is where the plateau function of Lemma [[§65 Partitions of Unity#^lem-65-3|§65.3]], used in the lecture's first version of the proof of Theorem [[§65 Partitions of Unity#^thm-65-7|§65.7]], falls from $1$ to $0$.
+
+The room makes $\varphi^{-1}\big(\overline{B}_\delta(0)\big)$ a compact subset of $U$, which is then the closure of $B$ in $M$ (proved in Step 2 of the proof of Theorem [[§65 Partitions of Unity#^thm-65-7|§65.7]]). The lecture's first version of that proof also uses the room to pull back the plateau function of Lemma [[§65 Partitions of Unity#^lem-65-3|§65.3]], equal to $1$ on $\overline{B}_\delta(0)$ and supported in $B_\varepsilon(0)$.
 
 > [!theorem] Lemma §65.6: Regular Coordinate Balls Form a Basis
 > Let $\{U_\alpha\}$ be an open cover of $M$. The regular coordinate balls $B$ whose chart $(U, \varphi)$ can be chosen with $U$ inside some $U_\alpha$ form a basis of the topology of $M$.
@@ -324,7 +326,7 @@ Compactness gives a finite subcover; paracompactness gives a locally finite refi
 
 ^pf-65-8
 
-*Uses:* [[§65 Partitions of Unity#^thm-65-7|§65.7]]
+*Uses:* [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§66 The Whitney Embedding Theorem#^thm-66-11|§66.11]]
 
 ## Application: Extending Functions and Vector Fields from a Submanifold
 
@@ -370,7 +372,7 @@ Compactness gives a finite subcover; paracompactness gives a locally finite refi
 
 ^pf-65-10
 
-*Uses:* [[§37 Regular Submanifolds#^lem-37-6|§37.6]], [[§37 Regular Submanifolds#^lem-37-7|§37.7]], [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§37 Regular Submanifolds#^lem-37-8|§37.8]], [[§65 Partitions of Unity#^lem-65-9|§65.9]], [[§65 Partitions of Unity#^lem-65-2|§65.2]]
+*Uses:* [[§37 Regular Submanifolds#^lem-37-6|§37.6]], [[§37 Regular Submanifolds#^lem-37-7|§37.7]], [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§37 Regular Submanifolds#^lem-37-8|§37.8]], [[§65 Partitions of Unity#^lem-65-9|§65.9]], [[§65 Partitions of Unity#^lem-65-2|§65.2]], [[§65 Partitions of Unity#^thm-65-11|§65.11]]
 
 > [!theorem] Theorem §65.11: Extension of Vector Fields from a Submanifold
 > Let $S \subseteq M$ be a regular submanifold, $\iota : S \hookrightarrow M$ the inclusion, and $\mathbf{X} \in \mathfrak{X}(S)$.
@@ -397,7 +399,7 @@ Compactness gives a finite subcover; paracompactness gives a locally finite refi
 
 ^pf-65-11
 
-*Uses:* [[§37 Regular Submanifolds#^lem-37-6|§37.6]], [[§59 Related Vector Fields#^lem-59-10|§59.10]], [[§65 Partitions of Unity#^lem-65-9|§65.9]], [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§37 Regular Submanifolds#^def-37-1|Def. §37.1]]
+*Uses:* [[§37 Regular Submanifolds#^lem-37-6|§37.6]], [[§59 Related Vector Fields#^lem-59-10|§59.10]], [[§65 Partitions of Unity#^lem-65-9|§65.9]], [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§37 Regular Submanifolds#^def-37-1|Def. §37.1]], [[§37 Regular Submanifolds#^lem-37-7|§37.7]], [[§37 Regular Submanifolds#^lem-37-8|§37.8]], [[§65 Partitions of Unity#^ex-65-7|Ex. §65.7]]
 
 > [!example] Example §65.7: A Vector Field on a Non-Closed Submanifold That Does Not Extend
 > In $M = \mathbb{R}^2$ let $S = \{(x, 0) : x > 0\}$, and on $S$ let $\mathbf{X} = \frac{1}{x}\, \frac{\partial}{\partial x}\big|^S$. There is no $\widetilde{\mathbf{X}} \in \mathfrak{X}(\mathbb{R}^2)$ with $\widetilde{\mathbf{X}}_p = \iota_{\ast p}(\mathbf{X}_p)$ for every $p \in S$. So the hypothesis “$S$ closed” in Theorem [[§65 Partitions of Unity#^thm-65-11|§65.11]](2) cannot be dropped; by part (1), $\mathbf{X}$ does extend to the open set $W = \{(x, y) : x > 0\}$, for instance by $\frac{1}{x}\, \partial/\partial x$.
@@ -488,7 +490,7 @@ The proof starts from a countable cover by open sets with compact closures, whic
 *Uses:* [[§65 Partitions of Unity#^lem-65-12|§65.12]], [[§65 Partitions of Unity#^thm-65-7|§65.7]], [[§65 Partitions of Unity#^def-65-2|Def. §65.2]], [[§65 Partitions of Unity#^lem-65-2|§65.2]], [[§65 Partitions of Unity#^def-65-3|Def. §65.3]]
 
 > [!remark] Remark: Why the Closures
-> Should the contrapositive use the union of the *closures*? The proof shows the inclusion in $\bigcup_{i \le N} V_i$, which is contained in the union of the closures, so it makes no difference. The open sets give the stronger statement; the closures are where compactness lives, since the $V_i$ were chosen so that the $\overline{V_i}$ are compact, and $\bigcup_{i \le N} V_i$ alone need not be compact. Lee runs the contrapositive from $p \notin \bigcup_{j \le N} \overline{V_j}$ instead (Proposition 2.28); either way the sublevel set lands inside the compact set $\bigcup_{j \le N} \overline{V_j}$.
+> The contrapositive may equally start from the union of the *closures*: the proof shows the inclusion in $\bigcup_{i \le N} V_i$, which is contained in the union of the closures. The open sets give the stronger statement; the closures are where compactness lives, since the $V_i$ were chosen so that the $\overline{V_i}$ are compact, and $\bigcup_{i \le N} V_i$ alone need not be compact. Lee runs the contrapositive from $p \notin \bigcup_{j \le N} \overline{V_j}$ instead (Proposition 2.28); either way the sublevel set lands inside the compact set $\bigcup_{j \le N} \overline{V_j}$.
 
 ^rem-65-3
 

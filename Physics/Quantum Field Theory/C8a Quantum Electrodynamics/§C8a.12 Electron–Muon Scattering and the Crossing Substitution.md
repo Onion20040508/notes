@@ -107,7 +107,7 @@ The diagram itself is not new: it is the one-photon exchange of [[§C8a.4 Feynma
 >
 > *Equivalently,* it is [[§C8a.7 The Spin-Averaged Squared Amplitude#^thm-c8a-7-7|Theorem §C8a.7.7]], parts 2–4, with $w_1 = u(p_1')$, $w_2 = u(p_1)$, $\Gamma = \gamma^\mu$, $\Gamma' = \gamma^\nu$ for the electron line and $w_1 = u(p_2')$, $w_2 = u(p_2)$, $\Gamma = \gamma_\mu$, $\Gamma' = \gamma_\nu$ for the muon line (the traces agree after a cyclic shift).
 >
-> *Evaluated (Problem Set 13, Problem 2(a)):* the two traces with both masses and their contraction: [[§C8a.23 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-23-2|Theorem §C8a.23.2]].
+> *Evaluated (Problem Set 13, Problem 2(a)):* the two traces with both masses and their contraction: [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-2|Theorem §C8a.24.2]].
 >
 > *Model:* [[§C8a.6 Electron–Positron Annihilation꞉ the Amplitude and the Virtual Photon#^mod-c8a-6-1|Model §C8a.6.1]]; *applies:* order $e^2$, unpolarized, on-shell external momenta, any frame; the traces are written with both masses and are not evaluated here.
 >
@@ -239,7 +239,7 @@ The diagram itself is not new: it is the one-photon exchange of [[§C8a.4 Feynma
 > 3. The prefactor $\frac{1}{q^4}$ is no longer $\frac{1}{E_{\rm cm}^4}$: $q^2 = -2p_1\cdot p_1'$ depends on the scattering angle and vanishes in the forward direction ([[§C8a.13 The Cross Section for Electron–Muon Scattering#^thm-c8a-13-2|Theorem §C8a.13.2]]).
 > 4. Checked numerically against the explicit sum over the sixteen spin combinations of $u$ spinors, with $m_e = 0$ and $m_\mu \ne 0$.
 >
-> *With the electron mass kept (Problem Set 13, Problem 2(a)):* [[§C8a.23 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-23-2|Theorem §C8a.23.2]] (the traces evaluated directly), [[§C8a.23 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-23-3|Theorem §C8a.23.3]] (the substitution applied to the annihilation result with both masses).
+> *With the electron mass kept (Problem Set 13, Problem 2(a)):* [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-2|Theorem §C8a.24.2]] (the traces evaluated directly), [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-3|Theorem §C8a.24.3]] (the substitution applied to the annihilation result with both masses).
 >
 > *Model:* [[§C8a.6 Electron–Positron Annihilation꞉ the Amplitude and the Virtual Photon#^mod-c8a-6-1|Model §C8a.6.1]]; *applies:* order $e^2$, unpolarized, on-shell external momenta, $m_e = 0$ as lectured, the muon mass kept, any frame, $p_1' \ne p_1$.
 >
@@ -290,4 +290,5 @@ The diagram itself is not new: it is the one-photon exchange of [[§C8a.4 Feynma
 > - The steps as a procedure, with crossing as a shortcut for steps 3–4 — [[P8 Unpolarized Cross Section from Diagrams|P8]].
 > - Forward: the centre-of-mass frame, the cross section and the forward peak — [[§C8a.13 The Cross Section for Electron–Muon Scattering|§C8a.13]]; the substitution as a general symmetry, and the two results as one function of the Mandelstam variables — [[§C8a.14 Crossing Symmetry and Mandelstam Variables#^pr-c8a-14-1|Principle §C8a.14.1]], [[§C8a.14 Crossing Symmetry and Mandelstam Variables#^thm-c8a-14-6|Theorem §C8a.14.6]].
 > - With two identical fermions in place of $e^-$ and $\mu^-$ the diagram with the outgoing momenta exchanged is present as well, with a relative minus sign: the amplitude of $e^-e^- \to e^-e^-$ in the helicity basis (Problem Set 11, Problem 2) — [[§C8b.12 Helicity Amplitudes for Electron–Electron Scattering#^thm-c8b-12-1|Theorem §C8b.12.1]].
-> - With the electron mass kept: the two traces evaluated, the heavy-muon limit and Mott's formula (Problem Set 13, Problem 2) — [[§C8a.23 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-23-2|Theorem §C8a.23.2]], [[§C8a.23 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-23-8|Theorem §C8a.23.8]].
+> - With the electron mass kept: the two traces evaluated, the heavy-muon limit and Mott's formula (Problem Set 13, Problem 2) — [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-2|Theorem §C8a.24.2]], [[§C8a.24 Electron–Muon Scattering with Both Masses꞉ Mott's Formula as the Heavy-Muon Limit#^thm-c8a-24-8|Theorem §C8a.24.8]].
+> - The substitution with one crossed fermion and one crossed photon, where one minus sign survives: Compton scattering into pair annihilation — [[§C8a.26 Pair Annihilation into Two Photons꞉ Crossing from Compton Scattering and the Cross Section#^thm-c8a-26-3|Theorem §C8a.26.3]].

@@ -9,7 +9,7 @@ tags: [group-theory, math493]
 
 *Source: Lecture and Worksheet 17, *Dimensions of hom spaces, and Schur's lemma* (Mon Nov 16): WS 17.1–17.5; Problem Set 10, Problem 10.3 (submitted), in the last subsection. Reference: Axler, *Linear Algebra Done Right* (existence of eigenvalues).*
 
-Throughout this section, unless something else is said, $G$ is a finite group, $k$ is a field containing $\mathbb{Q}$, and all representations are finite-dimensional representations of $G$ over $k$. Under these hypotheses there are two main results so far. The first is Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]), by which every representation is a direct sum of simple representations (Corollary [[§65 Simple Representations#^cor-65-3|§65.3]]). The second is the formula
+Throughout this section, unless something else is said, $G$ is a finite group, $k$ is a field containing $\mathbb{Q}$, and all representations are finite-dimensional representations of $G$ over $k$. Under these hypotheses there are two main results so far. The first is Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]), by which every representation is a direct sum of simple representations (Corollary [[§65 Simple Representations#^cor-65-4|§65.4]]). The second is the formula
 
 $$
 \dim\operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_{g \in G} \chi_V(g^{-1})\,\chi_W(g)
@@ -162,7 +162,7 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 > [!proof]+ Proof
 > *(The lecture used it in the proof of Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]]; the proof is not from class.)* *Idea:* decompose $V$ into simple subrepresentations and collect the summands that are isomorphic to each other.
 >
-> *(Not from class; filled in.)* By Corollary [[§65 Simple Representations#^cor-65-3|§65.3]], $V = V_1 \oplus \cdots \oplus V_n$ (internal direct sum, Definition [[§65 Simple Representations#^def-65-3|§65.3]]) with simple subrepresentations $V_1, \ldots, V_n$.
+> *(Not from class; filled in.)* By Corollary [[§65 Simple Representations#^cor-65-4|§65.4]], $V = V_1 \oplus \cdots \oplus V_n$ (internal direct sum, Definition [[§65 Simple Representations#^def-65-3|§65.3]]) with simple subrepresentations $V_1, \ldots, V_n$.
 >
 > *Choosing the $S_i$.* Being isomorphic is an equivalence relation on representations (Lemma [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]](3)). It divides $V_1, \ldots, V_n$ into classes of mutually isomorphic summands. Choose one summand from each class and call the chosen ones $S_1, \ldots, S_r$. They are simple and pairwise non-isomorphic, and every $V_j$ is isomorphic to exactly one of them, say to $S_{i(j)}$. Let $a_i \geq 1$ be the number of $j$ with $i(j) = i$.
 >
@@ -176,7 +176,7 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 
 ^pf-70-4
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]], [[§65 Simple Representations#^cor-65-3|§65.3]], [[§65 Simple Representations#^def-65-3|Def. §65.3]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]], [[§70 Schur's Lemma and Multiplicities#^lem-70-1|§70.1]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]], [[§65 Simple Representations#^cor-65-4|§65.4]], [[§65 Simple Representations#^def-65-3|Def. §65.3]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]], [[§70 Schur's Lemma and Multiplicities#^lem-70-1|§70.1]]
 
 > [!remark]- Connections
 > - Quantum Field Theory: complete reducibility of unitary representations of compact groups, [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-16|QFT Thm. §CB.7.16]].
@@ -323,7 +323,7 @@ By (2), it is enough to understand $\operatorname{Hom}_G(S, T)$ for two simple r
 > \dim\operatorname{Hom}_G\Big(\bigoplus_{i=1}^r S_i^{\oplus a_i},\ \bigoplus_{j=1}^r S_j^{\oplus b_j}\Big) = \sum_{i=1}^r a_ib_i\,\dim\operatorname{Hom}_G(S_i, S_i).
 > $$
 >
-> *Source: WS 17.3; worksheet session 11/16*
+> *Source: WS 17.3; worksheet session 11/16; review 12/9*
 
 ^prop-70-8
 
@@ -357,7 +357,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 >
 > the set of multiples of the identity. In particular $\dim\operatorname{Hom}_G(S, S) = 1$.
 >
-> *Source: WS 17.4; board 11/16*
+> *Source: WS 17.4; board 11/16; review 12/9*
 
 ^prop-70-9
 
@@ -432,7 +432,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 >
 > 1. *The rows are orthogonal as vectors in $\mathbb{R}^6$* (observed in class): trivial $\cdot$ sign $= 1 - 1 - 1 - 1 + 1 + 1 = 0$,  trivial $\cdot\ U = 2 + 0 + 0 + 0 - 1 - 1 = 0$,  sign $\cdot\ U = 2 + 0 + 0 + 0 - 1 - 1 = 0$.
 > 2. *They are not unit vectors.* Each row has dot product $6$ with itself: $1 + 1 + 1 + 1 + 1 + 1 = 6$ for the trivial and for the sign representation, and $4 + 0 + 0 + 0 + 1 + 1 = 6$ for $U$. So each row has length $\sqrt{6}$, and $6 = |S_3|$.
-> 3. *What the dot products are.* On the board, each transposition is marked as its own inverse and the two $3$-cycles as inverse to each other. In $S_3$, and in every symmetric group, $g^{-1}$ has the same [[§33 Conjugacy Classes#^def-33-2|cycle type]] as $g$ and is therefore conjugate to $g$ (Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]), so $\chi(g^{-1}) = \chi(g)$ for every character (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)), and there is no need to distinguish $\chi(g)$ from $\chi(g^{-1})$. Hence, by Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], the dot product of the rows of $V$ and $W$ is
+> 3. *What the dot products are.* On the board, each transposition is marked as its own inverse and the two $3$-cycles as inverse to each other. In $S_3$, and in every symmetric group, $g^{-1}$ has the same [[§33 Conjugacy Classes#^def-33-2|cycle type]] as $g$ and is therefore conjugate to $g$ (Theorem [[§33 Conjugacy Classes#^thm-33-3|§33.3]]), so $\chi(g^{-1}) = \chi(g)$ for every character (Corollary [[§67 Characters of Representations#^cor-67-2|§67.2]]), and there is no need to distinguish $\chi(g)$ from $\chi(g^{-1})$. Hence, by Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], the dot product of the rows of $V$ and $W$ is
 >
 > $$
 > \sum_{g \in S_3} \chi_V(g)\,\chi_W(g) = \sum_{g \in S_3} \chi_V(g^{-1})\,\chi_W(g) = 6\,\dim\operatorname{Hom}_{S_3}(V, W).
@@ -440,7 +440,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 >
 > 4. *Conclusion.* By (1), $\dim\operatorname{Hom}_{S_3}(V, W) = 0$ for two different rows. By (2), $\dim\operatorname{Hom}_{S_3}(V, V) = \frac{6}{6} = 1$ for each of the three rows. These are the diagonal and off-diagonal entries of the table in Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]].
 >
-> *$S_3$ thread:* previous Example [[§69 Dual Representations#^ex-69-3|§69.3]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]].
+> *$S_3$ thread:* previous Example [[§69 Dual Representations#^ex-69-4|§69.4]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]].
 >
 > *Source: lecture 11/16*
 
@@ -476,7 +476,7 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > [!theorem] Lemma §70.12: A Simplicity Test
 > Let $G$ be a finite group, $k$ a field containing $\mathbb{Q}$, and $V$ a finite-dimensional representation of $G$ over $k$. If $\dim\operatorname{Hom}_G(V, V) = 1$, then $V$ is [[§65 Simple Representations#^def-65-1|simple]].
 >
-> *Source: board 11/16*
+> *Source: board 11/16; review 12/9*
 
 ^lem-70-12
 
@@ -495,11 +495,11 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > 1 = \dim\operatorname{Hom}_G(V, V) = \sum_{i=1}^r a_i^2\,\dim\operatorname{Hom}_G(S_i, S_i).
 > $$
 >
-> Each term is at least $1$: $a_i^2 \geq 1$ is the square of a positive integer, and $\dim\operatorname{Hom}_G(S_i, S_i) \geq 1$ because the identity $\mathrm{Id}_{S_i} \neq 0$ lies in $\operatorname{Hom}_G(S_i, S_i)$. The sum has at least one term, since an empty sum is $0 \neq 1$. A sum of $r \geq 1$ integers, each at least $1$, equals $1$ only if $r = 1$ and the single term is $1$. So $r = 1$ and $a_1^2\dim\operatorname{Hom}_G(S_1, S_1) = 1$, which forces $a_1 = 1$. Hence $V \cong S_1^{\oplus 1} = S_1$, and a representation isomorphic to a simple representation is simple (Lemma [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]](4)).
+> Each term is at least $1$: $a_i^2 \geq 1$ is the square of a positive integer, and $\dim\operatorname{Hom}_G(S_i, S_i) \geq 1$ because the identity $\mathrm{Id}_{S_i} \neq 0$ lies in $\operatorname{Hom}_G(S_i, S_i)$. The sum has at least one term, since an empty sum is $0 \neq 1$. A sum of $r \geq 1$ integers, each at least $1$, equals $1$ only if $r = 1$ and the single term is $1$. So $r = 1$ and $a_1^2\dim\operatorname{Hom}_G(S_1, S_1) = 1$, which forces $a_1 = 1$. Hence $V \cong S_1^{\oplus 1} = S_1$, and a representation isomorphic to a simple representation is simple (Lemma [[§65 Simple Representations#^lem-65-1|§65.1]]).
 
 ^pf-70-12
 
-*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]]
+*Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]], [[§61 Representations and Subrepresentations#^lem-61-6|§61.6]], [[§65 Simple Representations#^lem-65-1|§65.1]]
 
 > [!proof]+ Second proof
 > *(Not from class; the argument of the second half of the proof of Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-17|§70.17]]. It does not use multiplicities.)* Suppose $V$ is not simple. $V \neq \{0\}$, since $\dim\operatorname{Hom}_G(V, V) = 1$. So $V$ has a subrepresentation $U$ with $\{0\} \subsetneq U \subsetneq V$. Since $k$ contains $\mathbb{Q}$, $|G| \neq 0$ in $k$, and Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) gives a subrepresentation $U'$ with $V = U \oplus U'$; $U' \neq \{0\}$ because $U \neq V$. Let $P: V \to V$, $P(u + u') = u$ ($u \in U$, $u' \in U'$), be the projection onto $U$ along $U'$. It is linear, and it is a homomorphism of representations: for $g \in G$, $g(u + u') = gu + gu'$ with $gu \in U$ and $gu' \in U'$, so $P\big(g(u + u')\big) = gu = g\,P(u + u')$. $P$ is the identity on $U \neq \{0\}$ and $0$ on $U' \neq \{0\}$, so it is not a multiple of $\mathrm{Id}_V$. Hence $\mathrm{Id}_V$ and $P$ are linearly independent in $\operatorname{Hom}_G(V, V)$, and $\dim\operatorname{Hom}_G(V, V) \geq 2$, a contradiction.
@@ -511,7 +511,7 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > [!theorem] Corollary §70.13: Simplicity over $\mathbb{C}$
 > Let $G$ be a finite group and $V$ a finite-dimensional representation of $G$ over $\mathbb{C}$. Then $V$ is [[§65 Simple Representations#^def-65-1|simple]] if and only if $\dim\operatorname{Hom}_G(V, V) = 1$.
 >
-> *Source: not from class; WS 17.4; board 11/16*
+> *Source: WS 17.4; board 11/16; review 12/9*
 
 ^cor-70-13
 
@@ -561,7 +561,7 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 
 ## An Application: $\operatorname{Hom}(V, W)$ as a Representation of $G \times H$
 
-*Source: Problem Set 10, Problem 10.3 (submitted); the action was announced in the lecture of Fri Nov 13.*
+*Source: Problem Set 10, Problem 10.3 (submitted); the action was announced in the lecture of Fri Nov 13. In the submitted proofs, “(1)”, “(2)”, “(3)” are Propositions [[§70 Schur's Lemma and Multiplicities#^prop-70-14|§70.14]], [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]] and [[§70 Schur's Lemma and Multiplicities#^prop-70-16|§70.16]].*
 
 In this subsection $G$ and $H$ are finite groups, $V$ is a finite-dimensional representation of $G$ and $W$ a finite-dimensional representation of $H$, over the same field. As in the problem set, $X$ stands for $\operatorname{Hom}(V, W)$, the vector space of linear maps $V \to W$.
 
@@ -572,11 +572,13 @@ In this subsection $G$ and $H$ are finite groups, $V$ is a finite-dimensional re
 > (g, h) \ast \alpha = \rho_W(h) \circ \alpha \circ \rho_V(g^{-1}).
 > $$
 >
-> *Source: PS 10.3; lecture 11/13 (announced)*
+> *Source: PS 10.3; lecture 11/13 (announced); review 12/9*
 
 ^def-70-3
 
 For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g^{-1})$, which is the action of $G$ on $\operatorname{Hom}(V, W)$ of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]].
+
+The inverse on the $V$ side is needed (board 12/9). The map $\alpha$ takes its input in $V$, so $g$ can only act before $\alpha$, by composing on the right. Without the inverse, $\alpha \circ \rho_V(g_1g_2) = \big(\alpha \circ \rho_V(g_1)\big) \circ \rho_V(g_2)$: the rule $\alpha \mapsto \alpha \circ \rho_V(g)$ applies $g_1$ first and then $g_2$, so it is a right action (Definition [[§25 Actions#^def-25-2|§25.2]]). Replacing $g$ by $g^{-1}$ turns it into a left action, as in A Left Action Gives a Right Action (Proposition [[§25 Actions#^prop-25-1|§25.1]]).
 
 > [!theorem] Proposition §70.14: $\operatorname{Hom}(V, W)$ Is a Representation of $G \times H$
 > The rule of Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]] is an action of $G \times H$ on $X = \operatorname{Hom}(V, W)$ by linear maps. So $X$ is a representation of $G \times H$.
@@ -615,7 +617,7 @@ For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g
 > \chi_X(g, h) = \chi_V(g^{-1})\,\chi_W(h).
 > $$
 >
-> *Source: PS 10.3(2)*
+> *Source: PS 10.3(2); review 12/9*
 
 ^prop-70-15
 
@@ -645,6 +647,8 @@ For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g
 ^pf-70-15
 
 *Uses:* [[§68 Homomorphisms Between Representations#^lem-68-4|§68.4]]
+
+For $H = G$ and the diagonal elements $(g, g)$, the proposition gives $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$, the character of WS 16.2 (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]). The computation is the same, with the two matrices coming from the two different groups (board 12/9).
 
 > [!theorem] Proposition §70.16: $\dim\operatorname{Hom}_{G \times H}(X, X)$ Is a Product
 > Let the field contain $\mathbb{Q}$, and let $X = \operatorname{Hom}(V, W)$ with the action of Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]]. Then

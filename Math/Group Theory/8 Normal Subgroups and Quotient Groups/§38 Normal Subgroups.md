@@ -36,6 +36,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Where to Look for Non-Normal Subgroups
 > To find a subgroup that is *not* normal one must therefore look in a non-abelian group, and at a proper nontrivial subgroup.
+>
+> *Source: lecture 9/21*
 
 ^rem-38-1
 
@@ -76,6 +78,8 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Multiplying Sets
 > Here $gH$, $Hg$, $gHg^{-1}$ are subsets of $G$, and “multiplying an equality of subsets by $g$” means applying the bijection $x \mapsto xg$ of $G$ to both sides; this is legitimate for equalities of sets, and preserves inclusions as well.
+>
+> *Source: lecture 9/21; attribution uncertain*
 
 ^rem-38-2
 
@@ -100,7 +104,6 @@ tags: [group-theory, math493]
 ^pf-38-3
 
 *Uses:* [[§38 Normal Subgroups#^prop-38-2|§38.2]], [[§38 Normal Subgroups#^rem-38-2|Multiplying Sets]]
-
 
 > [!theorem] Theorem §38.4: Five Characterizations of Normality
 > Let $G$ be a group and $N$ a subgroup. The following are equivalent:
@@ -196,7 +199,9 @@ tags: [group-theory, math493]
 > - Lecture form: [[§38 Normal Subgroups#^prop-38-2|Characterizations of Normality]].
 
 > [!remark] Remark: Relation to the Lecture
-> Four of the five conditions have already appeared: (1) is characterization (2) of [[§38 Normal Subgroups#^prop-38-2|Characterizations of Normality]] (lecture), (4) is its characterization (4), (5) is the well-definedness of coset multiplication ([[§37 Multiplying Cosets#^prop-37-1|§37.1]]), and (2) is [[§39 Sources of Normal Subgroups#^prop-39-7|Normal Subgroups Are Unions of Conjugacy Classes]] (§39). Condition (3) is new: it phrases normality through the action of $G$ on $G/N$ from Worksheet 5 ([[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]]).
+> Three of the five conditions have already appeared: (1) is characterization (2) of [[§38 Normal Subgroups#^prop-38-2|Characterizations of Normality]] (lecture), (4) is its characterization (4), and (5) is the well-definedness of coset multiplication ([[§37 Multiplying Cosets#^prop-37-1|§37.1]]). Condition (2) is restated in [[§39 Sources of Normal Subgroups|§39]] as [[§39 Sources of Normal Subgroups#^prop-39-7|Normal Subgroups Are Unions of Conjugacy Classes]]. Condition (3) is new: it phrases normality through the action of $G$ on $G/N$ from Worksheet 5 ([[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]]).
+>
+> *Source: WS 6.1; attribution uncertain*
 
 ^rem-38-3
 
@@ -205,7 +210,7 @@ tags: [group-theory, math493]
 >
 > $$ (1\,3)H = \{(1\,3),\ (1\,2\,3)\} \neq \{(1\,3),\ (1\,3\,2)\} = H(1\,3), $$
 >
-> so by the characterization (3) ([[§38 Normal Subgroups#^prop-38-2|§38.2]]), $H$ is not normal. Directly: $(1\,3)(1\,2)(1\,3)^{-1} = (3\,2) \notin H$ ([[§12 Multiplying and Conjugating Cycles#^prop-12-1|conjugation relabels the cycle]]).
+> so by Characterizations of Normality (Proposition [[§38 Normal Subgroups#^prop-38-2|§38.2]](3)) ([[§38 Normal Subgroups#^prop-38-2|§38.2]]), $H$ is not normal. Directly: $(1\,3)(1\,2)(1\,3)^{-1} = (3\,2) \notin H$ ([[§12 Multiplying and Conjugating Cycles#^prop-12-1|conjugation relabels the cycle]]).
 >
 > The subgroup $\langle(1\,2\,3)\rangle$ would have been a poor choice for a non-normal example: it has index $2$, and index-$2$ subgroups are always normal ([[§39 Sources of Normal Subgroups#^prop-39-1|below]]). The same computation works with any of the three transposition subgroups.
 >

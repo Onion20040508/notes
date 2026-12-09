@@ -354,7 +354,7 @@ It is important that $\ell$ is *bounded*, and that $K$ is *closed* and convex. T
 > \operatorname{Re} \ell(x_0) > a > \operatorname{Re} \ell(x) \qquad \text{for all } x \in K .
 > $$
 >
-> *Source: not from lecture*
+> *Source: not from lecture · HW11, Problem 7*
 
 ^cor-43-9
 

@@ -364,7 +364,7 @@ The unit quaternions form a group $S^3$; acting on $\mathbb{C}^2$ they identify 
 
 ^pf-43-5-2
 
-*Uses:* [[§43 The Unit Quaternions and SU(2)#^def-43-1|Def. §43.1]], [[§43 The Unit Quaternions and SU(2)#^prop-43-1|§43.1]], [[§43 The Unit Quaternions and SU(2)#^prop-43-3|§43.3]], [[§36 Submersions#^lem-36-5|§36.5]], [[§37 Regular Submanifolds#^def-37-2|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3|Def. §37.3]], [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]], [[§28 Derivations and the Abstract Tangent Space#^thm-28-6|§28.6]], [[§5 Bases#^ladr-2-32|LADR 2.32]]
+*Uses:* [[§43 The Unit Quaternions and SU(2)#^def-43-1|Def. §43.1]], [[§43 The Unit Quaternions and SU(2)#^prop-43-1|§43.1]], [[§43 The Unit Quaternions and SU(2)#^prop-43-3|§43.3]], [[§36 Submersions#^lem-36-5|§36.5]], [[§37 Regular Submanifolds#^def-37-2|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3|Def. §37.3]], [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§37 Regular Submanifolds#^lem-37-5|§37.5]], [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]], [[§28 Derivations and the Abstract Tangent Space#^thm-28-6|§28.6]], [[§5 Bases#^ladr-2-32|LADR 2.32]], [[§30 The Differential in Coordinates#^prop-30-11|§30.11]], [[§44 SU(2) → SO(3)꞉ The Double Cover#^thm-44-5|§44.5]]
 
 > [!remark]- Connections
 > - $\mathrm{SU}(2)$ in Quantum Mechanics: [[§C5.2 Spin One-Half, SU(2), SO(3) and Euler Rotations#^def-c5-2-1|QM Def. §C5.2.1]], [[§C5.2 Spin One-Half, SU(2), SO(3) and Euler Rotations#^thm-c5-2-7|QM Theorem §C5.2.7]]; unitary matrices in LADR: [[§26 Isometries, Unitary Operators, and Matrix Factorization#^ladr-7-56|LADR 7.56]].
@@ -512,7 +512,7 @@ The sphere through the course: a topological manifold with hemisphere charts in 
 
 ^pf-43-6-2
 
-*Uses:* [[§43 The Unit Quaternions and SU(2)#^def-43-4|Def. §43.4]], [[§43 The Unit Quaternions and SU(2)#^lem-43-2|§43.2]], [[§43 The Unit Quaternions and SU(2)#^prop-43-3|§43.3]], [[§43 The Unit Quaternions and SU(2)#^prop-43-5|§43.5]], [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§30 The Differential in Coordinates#^cor-30-6|§30.6]], [[§30 The Differential in Coordinates#^cor-30-4|§30.4]], [[§31 Tangent Vectors as Velocities of Curves#^def-31-1|Def. §31.1]], [[§31 Tangent Vectors as Velocities of Curves#^def-31-2|Def. §31.2]], [[§31 Tangent Vectors as Velocities of Curves#^thm-31-4|§31.4]], [[§31 Tangent Vectors as Velocities of Curves#^cor-31-5|§31.5]]
+*Uses:* [[§43 The Unit Quaternions and SU(2)#^def-43-4|Def. §43.4]], [[§43 The Unit Quaternions and SU(2)#^lem-43-2|§43.2]], [[§43 The Unit Quaternions and SU(2)#^prop-43-3|§43.3]], [[§43 The Unit Quaternions and SU(2)#^prop-43-5|§43.5]], [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§30 The Differential in Coordinates#^cor-30-6|§30.6]], [[§30 The Differential in Coordinates#^cor-30-4|§30.4]], [[§31 Tangent Vectors as Velocities of Curves#^def-31-1|Def. §31.1]], [[§31 Tangent Vectors as Velocities of Curves#^def-31-2|Def. §31.2]], [[§31 Tangent Vectors as Velocities of Curves#^thm-31-4|§31.4]], [[§31 Tangent Vectors as Velocities of Curves#^cor-31-5|§31.5]], [[§44 SU(2) → SO(3)꞉ The Double Cover#^thm-44-5|§44.5]], [[§37 Regular Submanifolds#^def-37-3|Def. §37.3]]
 
 > [!remark]- Connections
 > - The tangent space of $\mathrm{U}(n)$ at the identity: [[§25 The Geometric Tangent Space#^ex-25-3|Ex. §25.3]], [[§25 The Geometric Tangent Space#^thm-25-5|§25.5]].

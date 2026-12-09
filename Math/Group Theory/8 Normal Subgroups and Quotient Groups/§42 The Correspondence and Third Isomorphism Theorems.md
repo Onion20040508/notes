@@ -10,7 +10,9 @@ tags: [group-theory, math493]
 *Source: Lecture (Fri Oct 2); Lecture and Worksheet 8 (Mon Oct 5).*
 
 > [!remark] Remark: Notation $A/N$
-> For any subgroup $A$, the [[§41 The First and Second Isomorphism Theorems#^thm-41-5|Second Isomorphism Theorem]] gives $\pi(A) \cong AN/N$. When $N \subseteq A$, $AN = A$, and $\pi(A) = \{aN : a \in A\}$ is written $A/N$: it is the quotient group $A/N$ (as $N \trianglelefteq A$), sitting inside $G/N$. In this notation, the question of WS 8.4(2) is: if $A/N \trianglelefteq G/N$, i.e. $(gag^{-1})N \in A/N$ for all $g \in G$ and $a \in A$, must $A \trianglelefteq G$? Since $N \subseteq A$, $gAg^{-1}N = A$ forces $gAg^{-1} = A$ (lecture 10/5).
+> For any subgroup $A$, the [[§41 The First and Second Isomorphism Theorems#^thm-41-6|Second Isomorphism Theorem]] gives $\pi(A) \cong AN/N$. When $N \subseteq A$, $AN = A$, and $\pi(A) = \{aN : a \in A\}$ is written $A/N$: it is the quotient group $A/N$ (as $N \trianglelefteq A$), sitting inside $G/N$. In this notation, the question of WS 8.4(2) is: if $A/N \trianglelefteq G/N$, i.e. $(gag^{-1})N \in A/N$ for all $g \in G$ and $a \in A$, must $A \trianglelefteq G$? The condition says $gAg^{-1}N \subseteq AN = A$, and since $N = gNg^{-1} \subseteq gAg^{-1}$ the left side is just $gAg^{-1}$; so $gAg^{-1} \subseteq A$ for all $g$, and the answer is yes (lecture 10/5; Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-1|§42.1]](2)).
+>
+> *Source: WS 8.4(2); lecture 10/5*
 
 ^rem-42-1
 
@@ -34,7 +36,7 @@ tags: [group-theory, math493]
 >
 > $$ \pi(gag^{-1}) = \pi(g)\pi(a)\pi(g)^{-1} \in \pi(A) = A/N, $$
 >
-> so $gag^{-1} = a'n$ for some $a' \in A$ and $n \in N$. Since $N \subseteq A$, $a'n \in A$. (This is the only place the hypothesis $N \subseteq A$ is needed, as discussed in lecture.)
+> so $(gag^{-1})N = a'N$ for some $a' \in A$, i.e. $gag^{-1} = a'n$ for some $n \in N$. Since $N \subseteq A$, $a'n \in A$. (This is the only place the hypothesis $N \subseteq A$ is needed, as discussed in lecture.)
 
 ^pf-42-1
 
@@ -66,6 +68,8 @@ tags: [group-theory, math493]
 > $$ \{\text{subgroups of } G \text{ containing } N\} \;\longleftrightarrow\; \{\text{subgroups of } G/N\}, $$
 >
 > and they take normal subgroups to normal subgroups. (In the lecture's summary: $\downarrow$ is WS 8.4, [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-1|Proposition §42.1]]; $\uparrow$ is WS 8.5, [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-2|Proposition §42.2]].)
+>
+> *Source: WS 8; lecture 10/5 (stated); proof not from class*
 >
 > *Source: the “third/fourth isomorphism theorem” of WS 8*
 
@@ -158,7 +162,7 @@ tags: [group-theory, math493]
 *Uses:* [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|§42.4]], [[§29 The Index and Lagrange's Theorem#^def-29-1|Def. §29.1]]
 
 > [!example] Example §42.1: Indices Along the Correspondence for $S_4$ and $K$
-> Take $G = S_4$ and $N = K$. The pair-partition homomorphism $\alpha: S_4 \to S_3$ is surjective with kernel $K$, so $S_4/K \cong S_3$ via $gK \mapsto \alpha(g)$, and $\alpha(A_4) = A_3$ (Proposition [[§43 Simple Groups#^prop-43-10|§43.10]]). Under this identification the subgroup $A_4 \supseteq K$ corresponds to $A_4/K \leftrightarrow \alpha(A_4) = A_3$, the subgroup $K$ to $K/K \leftrightarrow \{e\}$, and $S_4$ to $S_3$. By [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]],
+> Take $G = S_4$ and $N = K$. The pair-partition homomorphism $\alpha: S_4 \to S_3$ is surjective with kernel $K$, so $S_4/K \cong S_3$ via $gK \mapsto \alpha(g)$, and $\alpha(A_4) = A_3$ (Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]). Under this identification the subgroup $A_4 \supseteq K$ corresponds to $A_4/K \leftrightarrow \alpha(A_4) = A_3$, the subgroup $K$ to $K/K \leftrightarrow \{e\}$, and $S_4$ to $S_3$. By [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]],
 >
 > $$
 > [A_4 : K] = \tfrac{12}{4} = 3 = [A_3 : \{e\}], \qquad [S_4 : A_4] = \tfrac{24}{12} = 2 = \tfrac{6}{3} = [S_3 : A_3],
@@ -211,12 +215,16 @@ tags: [group-theory, math493]
 *Uses:* [[§42 The Correspondence and Third Isomorphism Theorems#^rem-42-1|Notation A/N (§42)]], [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-1|§42.1]], [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|§42.4]], [[§40 Quotient Groups#^prop-40-2|§40.2]], [[§16 Isomorphisms#^prop-16-1|§16.1]], [[§28 Left and Right Cosets#^prop-28-3|§28.3]], [[§28 Left and Right Cosets#^def-28-1|Def. §28.1]], [[§40 Quotient Groups#^def-40-1|Def. §40.1]], [[§40 Quotient Groups#^thm-40-1|§40.1]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]
 
 > [!remark] Remark: The Isomorphism Theorems
-> The lecture's theme: these theorems are about how to work in a quotient that did not come to you as the image of some map. The [[§41 The First and Second Isomorphism Theorems#^thm-41-1|first]] identifies $G/N$ with an image; the [[§41 The First and Second Isomorphism Theorems#^thm-41-5|second]] and [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|third]] compare quotients of subgroups and quotients of quotients. Experimenting with small groups is the way to make them intuitive.
+> The lecture's theme: these theorems are about how to work in a quotient that did not come to you as the image of some map. The [[§41 The First and Second Isomorphism Theorems#^thm-41-1|first]] identifies $G/N$ with an image; the [[§41 The First and Second Isomorphism Theorems#^thm-41-6|second]] and [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|third]] compare quotients of subgroups and quotients of quotients.
+>
+> *Source: lecture 10/2*
 
 ^rem-42-2
 
 > [!remark] Remark: Naming the Isomorphism Theorems
-> Part (3) of [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|Proposition §42.4]] with $A_1 = K$ and $A_2 = G$ is the Third Isomorphism Theorem, $G/K \cong (G/N)/(K/N)$, [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|Theorem §42.6]], just above. Worksheet 8 calls the correspondence theorem the “third/fourth isomorphism theorem”; textbooks vary, and many call it the correspondence (or lattice) theorem and number it fourth. Note also that the worksheet's “$N \subset A$” allows $A = N$, which corresponds to the trivial subgroup of $G/N$.
+> Part (3) of Quotients Along the Correspondence (Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|§42.4]]) of [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|Proposition §42.4]] with $A_1 = K$ and $A_2 = G$ is the Third Isomorphism Theorem, $G/K \cong (G/N)/(K/N)$, [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|Theorem §42.6]], just above. Worksheet 8 calls the correspondence theorem the “third/fourth isomorphism theorem”; textbooks vary, and many call it the correspondence (or lattice) theorem and number it fourth. Note also that the worksheet's “$N \subset A$” allows $A = N$, which corresponds to the trivial subgroup of $G/N$.
+>
+> *Source: WS 8; attribution uncertain*
 
 ^rem-42-3
 

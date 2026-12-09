@@ -301,7 +301,7 @@ By (2), the forms $\varepsilon^A$ behave like a dual basis: each is $1$ on its o
 
 ^pf-75-6
 
-*Uses:* [[§75 Multilinear Algebra#^def-75-2|Def. §75.2]], [[§75 Multilinear Algebra#^lem-75-5|§75.5]], [[§75 Multilinear Algebra#^lem-75-4|§75.4]], [[§75 Multilinear Algebra#^lem-75-2|§75.2]], [[§75 Multilinear Algebra#^lem-75-1|§75.1]], [[§11 Topological Groups and Classical Matrix Groups#^prop-11-3|§11.3]], [[§75 Multilinear Algebra#^def-75-3|Def. §75.3]], [[§75 Multilinear Algebra#^cor-75-3|§75.3]]
+*Uses:* [[§75 Multilinear Algebra#^def-75-2|Def. §75.2]], [[§75 Multilinear Algebra#^lem-75-5|§75.5]], [[§75 Multilinear Algebra#^lem-75-4|§75.4]], [[§75 Multilinear Algebra#^lem-75-2|§75.2]], [[§75 Multilinear Algebra#^lem-75-1|§75.1]], [[§11 Topological Groups and Classical Matrix Groups#^prop-11-3|§11.3]], [[§75 Multilinear Algebra#^def-75-3|Def. §75.3]], [[§75 Multilinear Algebra#^cor-75-3|§75.3]], [[§75 Multilinear Algebra#^rem-75-1|Rem. §75.1]]
 
 The proof gives more than the dimension: every $k$-form is a linear combination of determinants of size $k$, the forms $\varepsilon^A$.
 
@@ -331,7 +331,7 @@ The proof gives more than the dimension: every $k$-form is a linear combination 
 On $V = \mathbb{R}^m$ with the standard basis this says that every linear $m$-form is a constant multiple of the determinant of Example [[§75 Multilinear Algebra#^ex-75-1|§75.1]](2).
 
 > [!example] Example §75.2: The Euclidean Case
-> On $V = \mathbb{R}^m$ take $\varepsilon^i = dx^i : \mathbb{R}^m \to \mathbb{R}$, the differential of the $i$-th coordinate function, which extracts the $i$-th coordinate: $dx^i(u) = u^i$. The basis of $\mathbb{R}^m$ dual to $(dx^i)$ is the standard basis. For $i < j$,
+> On $V = \mathbb{R}^m$ take $\varepsilon^i = dx^i : \mathbb{R}^m \to \mathbb{R}$, the differential of the $i$-th coordinate function, which extracts the $i$-th coordinate: $dx^i(u) = u^i$. The basis of $\mathbb{R}^m$ dual to $(dx^i)$ is the standard basis. For two vectors $u, v \in \mathbb{R}^m$ with components $u^i, v^i$ (upper indices, as in Definition [[§74 The Integrand Is a Two-Form#^def-74-1|§74.1]]; in the notation of the remark *Notation in This Section* these are $v^1_i, v^2_i$ for $(v^1, v^2) = (u, v)$) and $i < j$,
 >
 > $$
 > \varepsilon^{\{i, j\}}(u, v) = \det \begin{pmatrix} u^i & v^i \\ u^j & v^j \end{pmatrix} = u^i v^j - u^j v^i ,

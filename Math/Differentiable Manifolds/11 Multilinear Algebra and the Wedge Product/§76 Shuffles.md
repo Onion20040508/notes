@@ -34,8 +34,15 @@ The name comes from shuffling a deck of cards. Put $k$ cards on the left and $l$
 
 *(Not from lecture; animation added, vault only.)* All ten $(2, 3)$-shuffles, one after another, as riffles of two piles. The red cards are the two entries of $\alpha$ and the blue cards the three entries of $\beta$; the places of the deck hold the vectors $v^1, \ldots, v^5$, and a card landing on $v^p$ means that this entry receives $v^p$. Each pile keeps its order, so strands of one colour never cross; every crossing of a red strand with a blue one is an inversion of $\sigma$, and the sign of the shuffle is $+1$ for an even number of crossings and $-1$ for an odd number. Each riffle is one term of $(\alpha \wedge \beta)(v^1, \ldots, v^5)$ in Definition [[§77 The Wedge Product#^def-77-1|§77.1]]; the sixth one is the shuffle of the figure above.
 
+> [!definition] Definition §76.2: The Block Subgroup $S_k \times S_l$
+> $S_k \times S_l \subseteq S_{k+l}$ denotes the set of permutations $\rho \in S_{k+l}$ with $\rho(\{1, \ldots, k\}) = \{1, \ldots, k\}$. Such a $\rho$, a bijection, then also maps $\{k+1, \ldots, k+l\}$ onto itself; so it permutes $\{1, \ldots, k\}$ by some $\tau \in S_k$, $\rho(j) = \tau(j)$ for $1 \le j \le k$, and $\{k+1, \ldots, k+l\}$ by $\rho(k + j) = k + \tau'(j)$ for some $\tau' \in S_l$. Write $\rho \leftrightarrow (\tau, \tau')$.
+>
+> *Source: Lecture 30 (the board's $\lambda \oplus \tau$) · filled in*
+
+^def-76-2
+
 > [!theorem] Lemma §76.1: Shuffles and the Subgroup $S_k \times S_l$
-> Let $S_k \times S_l \subseteq S_{k+l}$ denote the set of permutations $\rho$ with $\rho(\{1, \ldots, k\}) = \{1, \ldots, k\}$. Such a $\rho$ permutes $\{1, \ldots, k\}$ by some $\tau \in S_k$ and $\{k+1, \ldots, k+l\}$ by $\rho(k + j) = k + \tau'(j)$ for some $\tau' \in S_l$.
+> Let $S_k \times S_l$ and $\rho \leftrightarrow (\tau, \tau')$ be as in Definition [[§76 Shuffles#^def-76-2|§76.2]].
 >
 > 1. $S_k \times S_l$ is a subgroup of $S_{k+l}$ with $k!\, l!$ elements, and $\operatorname{sgn}(\rho) = \operatorname{sgn}(\tau)\, \operatorname{sgn}(\tau')$.
 > 2. A $(k, l)$-shuffle $\sigma$ is determined by the set $\sigma(\{1, \ldots, k\})$, and every $k$-element subset of $\{1, \ldots, k+l\}$ is $\sigma(\{1, \ldots, k\})$ for a shuffle $\sigma$. Hence $|\mathrm{Sh}(k, l)| = \binom{k+l}{k}$.
@@ -58,7 +65,7 @@ The name comes from shuffling a deck of cards. Put $k$ cards on the left and $l$
 
 ^pf-76-1
 
-*Uses:* [[§11 Topological Groups and Classical Matrix Groups#^def-11-4|Def. §11.4]]
+*Uses:* [[§11 Topological Groups and Classical Matrix Groups#^def-11-4|Def. §11.4]], [[§76 Shuffles#^rem-76-1|Rem. §76.1]], [[§76 Shuffles#^ex-76-1|Ex. §76.1]]
 
 > [!remark]- Connections
 > - Left cosets and their count in MATH 493: [[§28 Left and Right Cosets#^def-28-2|493 Def. §28.2]] and Lagrange's theorem, [[§29 The Index and Lagrange's Theorem#^thm-29-2|493 Thm. §29.2]]: the index of $S_k \times S_l$ in $S_{k+l}$ is the number of shuffles.
@@ -121,7 +128,7 @@ By (3) the shuffles are a set of representatives for the left cosets $\sigma \ci
 > (\sigma' \circ \sigma)(1) = \sigma'(2) = 1, \qquad (\sigma' \circ \sigma)(2) = \sigma'(1) = 3, \qquad (\sigma' \circ \sigma)(3) = \sigma'(3) = 2 ,
 > $$
 >
-> so $\sigma' \circ \sigma = (1, 3, 2)$, which is not a shuffle: its values at $2$ and $3$ are $3 > 2$. So $\mathrm{Sh}(1, 2)$ is not closed under composition. The subgroup in the picture is $S_1 \times S_2 = \{(1, 2, 3), (1, 3, 2)\}$, with two elements, and the three shuffles represent its three left cosets (Lemma [[§76 Shuffles#^lem-76-1|§76.1]](3)).
+> so $\sigma' \circ \sigma = (1, 3, 2)$, which is not a shuffle: its values at $2$ and $3$ are $3 > 2$. So $\mathrm{Sh}(1, 2)$ is not closed under composition. The block subgroup (Definition [[§76 Shuffles#^def-76-2|§76.2]]) is $S_1 \times S_2 = \{(1, 2, 3), (1, 3, 2)\}$, with two elements, and the three shuffles represent its three left cosets (Lemma [[§76 Shuffles#^lem-76-1|§76.1]](3)).
 >
 > *Source: Lecture 29 · question in class · filled in*
 

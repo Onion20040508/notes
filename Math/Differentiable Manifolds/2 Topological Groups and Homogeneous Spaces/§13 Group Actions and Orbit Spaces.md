@@ -143,7 +143,7 @@ tags: [differentiable-manifolds, math591]
 ^def-13-5
 
 > [!remark]- Connections
-> - The underlying set is the orbit set of [[§27 Orbits#^def-27-4|493 Def. §27.4 (Orbit Space Notation)]], written $G \backslash X$ there for a left action.
+> - The underlying set is the orbit set of [[§27 Orbits#^def-27-2|493 Def. §27.2 (Orbit Space)]], written $G \backslash X$ there for a left action.
 > - The topology is the quotient topology of [[§13 Quotient Topology#^def-13-3|590 Def. §13.3 (Quotient Space)]].
 
 > [!example] Example §13.5: $\mathbb{CP}^n$ Is an Orbit Space
@@ -208,7 +208,7 @@ Complex projective space through the course: the open quotient $S^{2n+1}/S^1$, H
 *Uses:* [[§13 Group Actions and Orbit Spaces#^ex-13-7|Ex. §13.7]], [[§13 Group Actions and Orbit Spaces#^def-13-5|Def. §13.5]], [[§5 Quotient Maps#^cor-5-3|§5.3]], [[Universal Property of Quotient Maps]]
 
 > [!remark]- Connections
-> - The same orbits for $\mathrm{O}_3$, with the orthonormal-basis argument and the bijection with the radius: [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-2|493 §32.2]], [[§27 Orbits#^def-27-4|493 Def. §27.4]]; extending to an orthonormal basis is [[§21 Orthonormal Bases#^ladr-6-36|LADR 6.36]] ([[Gram–Schmidt procedure]]).
+> - The same orbits for $\mathrm{O}_3$, with the orthonormal-basis argument and the bijection with the radius: [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-2|493 §32.2]], [[§27 Orbits#^def-27-2|493 Def. §27.2]]; extending to an orthonormal basis is [[§21 Orthonormal Bases#^ladr-6-36|LADR 6.36]] ([[Gram–Schmidt procedure]]).
 > - With $r = 1$ this is the transitivity used in [[§14 Homogeneous Spaces#^ex-14-5|The Sphere as a Homogeneous Space, §14.5]].
 
 > [!remark] Remark
@@ -247,7 +247,7 @@ Throughout, $G$ is a topological group acting continuously on a topological spac
 
 ^pf-13-2
 
-*Uses:* [[§13 Group Actions and Orbit Spaces#^def-13-1|Def. §13.1]], [[§13 Group Actions and Orbit Spaces#^def-13-2|Def. §13.2]], [[§3 Subspaces and Products#^thm-3-10|§3.10]], [[§10 Continuous Functions#^thm-10-4|590 §10.4]]
+*Uses:* [[§13 Group Actions and Orbit Spaces#^def-13-1|Def. §13.1]], [[§13 Group Actions and Orbit Spaces#^def-13-2|Def. §13.2]], [[§3 Subspaces and Products#^thm-3-10|§3.10]], [[§10 Continuous Functions#^thm-10-4|590 §10.4]], [[§13 Group Actions and Orbit Spaces#^rem-13-6|Rem. §13.6]]
 
 > [!remark]- Connections
 > - The algebraic half (2)–(3) is [[§25 Actions#^prop-25-2|493 §25.2 (Each Group Element Acts Bijectively)]]; (2) says $g \mapsto L_g$ is a homomorphism, as in [[§25 Actions#^thm-25-3|493 §25.3]].

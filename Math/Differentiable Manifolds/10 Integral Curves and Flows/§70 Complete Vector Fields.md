@@ -68,11 +68,11 @@ In general it is hard to tell whether a given vector field is complete, so resul
 
 *(Figure after the board.)* The horizontal line is $M$ and the vertical direction is $\mathbb{R}$: over each $p$, the maximal domain $(\alpha(p), \beta(p))$, between the graphs $t = \beta(p) > 0$ and $t = \alpha(p) < 0$. The lemma's hypothesis is that a uniform strip $(-\varepsilon, \varepsilon) \times M$ fits inside; its conclusion is that the whole of $\mathbb{R} \times M$ does.
 
-Announced at the end of Lecture 24 and proved in Lecture 25 (Theorems [[§70 Complete Vector Fields#^thm-70-2|§70.2]] and [[§70 Complete Vector Fields#^thm-70-11|§70.11]] below), as consequences of Lemma [[§70 Complete Vector Fields#^lem-70-1|§70.1]]:
+Two consequences of Lemma [[§70 Complete Vector Fields#^lem-70-1|§70.1]], proved in Lecture 25 (Theorems [[§70 Complete Vector Fields#^thm-70-2|§70.2]] and [[§70 Complete Vector Fields#^thm-70-11|§70.11]] below):
 - every vector field on a compact manifold is complete, since compactness gives a uniform time (Lee, Corollary 9.17);
 - every left-invariant vector field on a Lie group is complete, because solutions can be left-translated (Lee, Theorem 9.18).
 
-The uniform time lemma (Lemma [[§70 Complete Vector Fields#^lem-70-1|§70.1]], proved in Lecture 25) says: if $(-\varepsilon, \varepsilon) \times M \subseteq \mathcal{D}$ for some $\varepsilon > 0$, that is, if a strip of constant width fits inside $\mathcal{D}$, then $\mathcal{D} = \mathbb{R} \times M$. The first corollary:
+The first consequence:
 
 > [!theorem] Theorem §70.2: Vector Fields on Compact Manifolds Are Complete
 > If $M$ is compact, every $\mathbf{X} \in \mathfrak{X}(M)$ is complete.
@@ -112,7 +112,7 @@ So on a compact manifold there is no need to check where the flow is defined.
 ^lem-70-3
 
 > [!proof]+ Proof
-> *(Assignment 7, Problem 4: the submitted solution, the step “a uniform time of existence on $K$”. For $K = M$ compact it is the proof of Theorem [[§70 Complete Vector Fields#^thm-70-2|§70.2]].)* By Lemma [[§69 Maximal Integral Curves and Flows#^lem-69-3|§69.3]], for each $q \in K$ there are $\varepsilon_q > 0$ and an open neighbourhood $U_q$ of $q$ in $M$ with $(-\varepsilon_q, \varepsilon_q) \times U_q \subseteq \mathcal{D}$ (Definition [[§69 Maximal Integral Curves and Flows#^def-69-3|§69.3]]); that is, $\alpha(q') \le -\varepsilon_q$ and $\beta(q') \ge \varepsilon_q$ for all $q' \in U_q$. Since $q \in U_q$ for each $q \in K$, $\{U_q\}_{q \in K}$ is a cover of $K$ by open subsets of $M$. Since $K$ is compact, there are $q_1, \ldots, q_m \in K$ with
+> *(Assignment 7, Problem 4: the submitted solution, the step “a uniform time of existence on $K$”. For $K = M$ compact it is the proof of Theorem [[§70 Complete Vector Fields#^thm-70-2|§70.2]].)* By Lemma [[§69 Maximal Integral Curves and Flows#^lem-69-3|§69.3]], for each $q \in K$ there are $\varepsilon_q > 0$ and an open neighbourhood $U_q$ of $q$ in $M$ with $(-\varepsilon_q, \varepsilon_q) \times U_q \subseteq \mathcal{D}$ (Definition [[§69 Maximal Integral Curves and Flows#^def-69-4|§69.4]]); that is, $\alpha(q') \le -\varepsilon_q$ and $\beta(q') \ge \varepsilon_q$ for all $q' \in U_q$. Since $q \in U_q$ for each $q \in K$, $\{U_q\}_{q \in K}$ is a cover of $K$ by open subsets of $M$. Since $K$ is compact, there are $q_1, \ldots, q_m \in K$ with
 >
 > $$
 > K \subseteq U_{q_1} \cup \cdots \cup U_{q_m} .
@@ -122,7 +122,7 @@ So on a compact manifold there is no need to check where the flow is defined.
 
 ^pf-70-3
 
-*Uses:* [[§70 Complete Vector Fields#^thm-70-2|§70.2]], [[§69 Maximal Integral Curves and Flows#^lem-69-3|§69.3]], [[§69 Maximal Integral Curves and Flows#^def-69-3|Def. §69.3]]
+*Uses:* [[§70 Complete Vector Fields#^thm-70-2|§70.2]], [[§69 Maximal Integral Curves and Flows#^lem-69-3|§69.3]], [[§69 Maximal Integral Curves and Flows#^def-69-4|Def. §69.4]]
 
 > [!theorem] Theorem §70.4: The Escape Lemma
 > Let $\mathbf{X} \in \mathfrak{X}(M)$ and $p \in M$ with $\beta(p) < +\infty$. Then the image $\varphi^p\big((\alpha(p), \beta(p))\big)$ of the maximal integral curve is not contained in any compact subset of $M$. The same holds if $\alpha(p) > -\infty$.
@@ -227,16 +227,22 @@ There is a clash of notations: for an action, $(t, p) \mapsto t \cdot p$; for a 
 *Uses:* [[§31 Tangent Vectors as Velocities of Curves#^cor-31-5|§31.5]], [[§70 Complete Vector Fields#^prop-70-7|§70.7]], [[§67 Integral Curves#^lem-67-4|§67.4]]
 
 > [!definition] Definition §70.2: Infinitesimal Generator
-> If $\mathbf{X} \in \mathfrak{X}(M)$ is complete, it is the **infinitesimal generator** of the $\mathbb{R}$-action $\varphi$ of Proposition [[§70 Complete Vector Fields#^prop-70-7|§70.7]].
+> Let $\varphi : \mathbb{R} \times M \to M$ be a smooth action of $(\mathbb{R}, +)$ on $M$ (Definition [[§13 Group Actions and Orbit Spaces#^def-13-1|§13.1]]), written $\varphi_t(p) = \varphi^p(t) = \varphi(t, p)$. Its **infinitesimal generator** is the assignment $\mathbf{X}$ of a tangent vector to each point of $M$,
+>
+> $$
+> \mathbf{X}_p = \frac{d}{dt}\Big|_{t=0} \varphi^p(t) = \dot\varphi^p(0) \in T_pM , \qquad p \in M .
+> $$
 >
 > *Lee: Ch. 9, Flows*
 
 ^def-70-2
 
+*(Filled in.)* The vector $\mathbf{X}_p$ is defined because the curve $\varphi^p$ is smooth; that $\mathbf{X}$ is a smooth vector field is part of Theorem [[§70 Complete Vector Fields#^thm-70-9|§70.9]] below. If $\mathbf{X} \in \mathfrak{X}(M)$ is complete, it is the infinitesimal generator of its own flow, the $\mathbb{R}$-action $\varphi$ of Proposition [[§70 Complete Vector Fields#^prop-70-7|§70.7]]: $t \mapsto \varphi_t(p)$ is the integral curve of $\mathbf{X}$ starting at $p$, so its velocity at $t = 0$ is $\mathbf{X}_p$.
+
 This is half of a theorem: a complete vector field gives rise to an $\mathbb{R}$-action on $M$. The converse is also true.
 
 > [!theorem] Theorem §70.9: Every Smooth $\mathbb{R}$-Action Has a Generator
-> Let $\varphi : \mathbb{R} \times M \to M$ be a smooth action of $(\mathbb{R}, +)$ on $M$, written $\varphi_t(p) = \varphi^p(t) = \varphi(t, p)$. Define
+> Let $\varphi : \mathbb{R} \times M \to M$ be a smooth action of $(\mathbb{R}, +)$ on $M$, written $\varphi_t(p) = \varphi^p(t) = \varphi(t, p)$. Let $\mathbf{X}$ be its infinitesimal generator (Definition [[§70 Complete Vector Fields#^def-70-2|§70.2]]),
 >
 > $$
 > \mathbf{X}_p = \frac{d}{dt}\Big|_{t=0} \varphi^p(t) = \dot\varphi^p(0) \in T_pM , \qquad p \in M .

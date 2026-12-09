@@ -9,7 +9,7 @@ tags: [differentiable-manifolds, math591]
 
 *Stage: fields — Vector fields cannot be pushed forward along an arbitrary smooth map, but two fields can be related by one; related fields have related brackets, and a diffeomorphism carries fields and brackets across.*
 
-*Lecture 17. Back to vector fields, still from the operator point of view; vector fields as generators of dynamics come later ([[§67 Integral Curves|§67]]). Recap: every [[§56 Vector Fields#^def-56-1|vector field]] defines a [[§56 Vector Fields#^def-56-7|derivation]] of $C^\infty(M)$, and conversely (Lemma [[§56 Vector Fields#^lem-56-4|§56.4]], Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]); so the [[§58 Lie Bracket and Lie Algebra#^def-58-1|commutator]] of two fields is again a field (Lemma [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]]). Officially, a vector field is a smooth section of the tangent bundle (Definition [[§56 Vector Fields#^def-56-1|§56.1]]).*
+*Lecture 17. Back to vector fields, still from the operator point of view; vector fields as generators of dynamics come later ([[§67 Integral Curves|§67]]). Recap: every [[§56 Vector Fields#^def-56-1|vector field]] defines a [[§56 Vector Fields#^def-56-7|derivation]] of $C^\infty(M)$, and conversely (Lemma [[§56 Vector Fields#^lem-56-4|§56.4]], Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]); so the [[§58 Lie Bracket and Lie Algebra#^def-58-1|commutator]] of two fields is again a field (Lemma [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]]). Officially, a vector field is a smooth section of the tangent bundle (Definition [[§56 Vector Fields#^def-56-1|§56.1]]).*
 
 > [!remark] Remark: Vector Fields Do Not Push Forward
 > Given a [[§19 Smooth Functions and Smooth Maps#^def-19-3|smooth map]] $F : M \to N$, in general vector fields can be neither pushed forward nor pulled back: vector fields have no functorial properties, as opposed to [[§53 One-Forms#^def-53-1|differential forms]], which can always be [[§53 One-Forms#^def-53-8|pulled back]]. Single tangent vectors *can* be [[§28 Derivations and the Abstract Tangent Space#^def-28-6|pushed forward]], by $dF_p$; the trouble is assembling the results into a field on $N$.
@@ -41,7 +41,7 @@ The exception is a [[§19 Smooth Functions and Smooth Maps#^def-19-4|diffeomorph
 > (F_{\ast}\mathbf{X})_q = dF_{F^{-1}(q)}\big(\mathbf{X}_{F^{-1}(q)}\big), \qquad q \in N .
 > $$
 >
-> *Lee: Ch. 8, Pushforwards of Vector Fields*
+> *Lee: Ch. 8, Vector Fields and Smooth Maps (after Proposition 8.19)*
 
 ^def-59-1
 
@@ -116,7 +116,7 @@ $$
 
 ^pf-ex-59-1
 
-*Uses:* [[§59 Related Vector Fields#^def-59-2|Def. §59.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-6|Def. §28.6]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§29 Coordinate Derivations and the Basis Theorem#^def-29-3|Def. §29.3]], [[§32 The Cotangent Space#^def-32-2|Def. §32.2]], [[§28 Derivations and the Abstract Tangent Space#^prop-28-5|§28.5]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]]
+*Uses:* [[§59 Related Vector Fields#^def-59-2|Def. §59.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-6|Def. §28.6]], [[§56 Vector Fields#^prop-56-1|§56.1]], [[§29 Coordinate Derivations and the Basis Theorem#^def-29-3|Def. §29.3]], [[§32 The Cotangent Space#^def-32-2|Def. §32.2]], [[§28 Derivations and the Abstract Tangent Space#^prop-28-5|§28.5]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], [[§30 The Differential in Coordinates#^thm-30-2|§30.2]]
 
 Only the horizontal component matters, and it must be the same along each vertical line, the fibre $\pi^{-1}(x)$, equal to the value of $\mathbf{Y}$ at $x$ below.
 
@@ -180,7 +180,7 @@ Only the horizontal component matters, and it must be the same along each vertic
 ^prop-59-2
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in.)* Four things are claimed: the formula, smoothness, $F$-relatedness, and uniqueness. Here $(F_\ast\mathbf{X})\,g$ denotes the function $q \mapsto (F_\ast\mathbf{X})_q[g]$ on $N$, as in Lemma [[§56 Vector Fields#^lem-56-11|§56.11]].
+> *(Not from lecture; filled in.)* Four things are claimed: the formula, smoothness, $F$-relatedness, and uniqueness. Here $(F_\ast\mathbf{X})\,g$ denotes the function $q \mapsto (F_\ast\mathbf{X})_q[g]$ on $N$, as in Lemma [[§56 Vector Fields#^lem-56-14|§56.14]].
 >
 > *The formula.* For $q \in N$ put $p = F^{-1}(q)$. By Definition [[§59 Related Vector Fields#^def-59-1|§59.1]], then Definition [[§28 Derivations and the Abstract Tangent Space#^def-28-6|§28.6]] with $D = \mathbf{X}_p$, then Lemma [[§56 Vector Fields#^lem-56-4|§56.4]],
 >
@@ -190,7 +190,7 @@ Only the horizontal component matters, and it must be the same along each vertic
 >
 > which is the formula.
 >
-> *Smoothness.* At each $q$, $(F_\ast\mathbf{X})_q = dF_p(\mathbf{X}_p)$ lies in $T_{F(p)}N = T_qN$, so $F_\ast\mathbf{X}$ is a rough section of $TN$. In the formula, $g \circ F \in C^\infty(M)$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]), so $\mathbf{X}(g \circ F)$ is smooth (Lemma [[§56 Vector Fields#^lem-56-4|§56.4]]); and $F^{-1}$ is smooth because $F$ is a diffeomorphism (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-4|§19.4]]), so the composite $\mathbf{X}(g \circ F) \circ F^{-1}$ is smooth (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]). This holds for every $g \in C^\infty(N)$, so $F_\ast\mathbf{X}$ is smooth by Lemma [[§56 Vector Fields#^lem-56-11|§56.11]].
+> *Smoothness.* At each $q$, $(F_\ast\mathbf{X})_q = dF_p(\mathbf{X}_p)$ lies in $T_{F(p)}N = T_qN$, so $F_\ast\mathbf{X}$ is a rough section of $TN$. In the formula, $g \circ F \in C^\infty(M)$ (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]), so $\mathbf{X}(g \circ F)$ is smooth (Lemma [[§56 Vector Fields#^lem-56-4|§56.4]]); and $F^{-1}$ is smooth because $F$ is a diffeomorphism (Definition [[§19 Smooth Functions and Smooth Maps#^def-19-4|§19.4]]), so the composite $\mathbf{X}(g \circ F) \circ F^{-1}$ is smooth (Lemma [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]]). This holds for every $g \in C^\infty(N)$, so $F_\ast\mathbf{X}$ is smooth by Lemma [[§56 Vector Fields#^lem-56-14|§56.14]].
 >
 > *$F$-related.* For $p \in M$, $F^{-1}(F(p)) = p$, so Definition [[§59 Related Vector Fields#^def-59-1|§59.1]] at $q = F(p)$ reads $(F_\ast\mathbf{X})_{F(p)} = dF_p(\mathbf{X}_p)$. This is Definition [[§59 Related Vector Fields#^def-59-2|§59.2]] with $\mathbf{Y} = F_\ast\mathbf{X}$.
 >
@@ -204,7 +204,7 @@ Only the horizontal component matters, and it must be the same along each vertic
 
 ^pf-59-2
 
-*Uses:* [[§59 Related Vector Fields#^def-59-1|Def. §59.1]], [[§59 Related Vector Fields#^def-59-2|Def. §59.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-6|Def. §28.6]], [[§19 Smooth Functions and Smooth Maps#^def-19-4|Def. §19.4]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§56 Vector Fields#^lem-56-11|§56.11]]
+*Uses:* [[§59 Related Vector Fields#^def-59-1|Def. §59.1]], [[§59 Related Vector Fields#^def-59-2|Def. §59.2]], [[§28 Derivations and the Abstract Tangent Space#^def-28-6|Def. §28.6]], [[§19 Smooth Functions and Smooth Maps#^def-19-4|Def. §19.4]], [[§56 Vector Fields#^lem-56-4|§56.4]], [[§19 Smooth Functions and Smooth Maps#^lem-19-5|§19.5]], [[§56 Vector Fields#^lem-56-14|§56.14]]
 
 The reason for the characterization through operators is the following proposition.
 
@@ -267,8 +267,8 @@ The reason for the characterization through operators is the following propositi
 ![[m591-56-4.svg]]
 
 > [!remark] Remark: Conversion Diagram for Vector Fields
-> 1. *Section to operator.* $(\mathbf{X}f)(p) = \mathbf{X}_p[f]$, a derivation of $C^\infty(M)$: $\mathbf{X}(fg) = f\,\mathbf{X}g + g\,\mathbf{X}f$ (Lemma [[§56 Vector Fields#^lem-56-4|§56.4]]); $\mathbf{X}f$ is smooth for every smooth $f$ exactly when $\mathbf{X}$ is smooth (Lemma [[§56 Vector Fields#^lem-56-11|§56.11]]).
-> 2. *Operator to section.* Every derivation of $C^\infty(M)$ is a vector field: $\mathbf{X}_p[f] = (\mathbf{X}\tilde f)(p)$ for a global $\tilde f$ with the same germ at $p$, which exists by bump functions and does not depend on the choice (Corollary [[§56 Vector Fields#^cor-56-8|§56.8]], Lemma [[§56 Vector Fields#^lem-56-9|§56.9]], Proposition [[§56 Vector Fields#^prop-56-10|§56.10]]).
+> 1. *Section to operator.* $(\mathbf{X}f)(p) = \mathbf{X}_p[f]$, a derivation of $C^\infty(M)$: $\mathbf{X}(fg) = f\,\mathbf{X}g + g\,\mathbf{X}f$ (Lemma [[§56 Vector Fields#^lem-56-4|§56.4]]); $\mathbf{X}f$ is smooth for every smooth $f$ exactly when $\mathbf{X}$ is smooth (Lemma [[§56 Vector Fields#^lem-56-14|§56.14]]).
+> 2. *Operator to section.* Every derivation of $C^\infty(M)$ is a vector field: $\mathbf{X}_p[f] = (\mathbf{X}\tilde f)(p)$ for a global $\tilde f$ with the same germ at $p$, which exists by bump functions and does not depend on the choice (Corollary [[§56 Vector Fields#^cor-56-8|§56.8]], Lemma [[§56 Vector Fields#^lem-56-12|§56.12]], Proposition [[§56 Vector Fields#^prop-56-13|§56.13]]).
 > 3. *Section to components.* On $U$, $\mathbf{X}^j = \mathbf{X}(x^j)$, that is, $\mathbf{X}^j(p) = \mathbf{X}_p[x^j] = dx^j|_p(\mathbf{X}_p)$.
 > 4. *Components to section.* $\mathbf{X}_p = \sum_j \mathbf{X}^j(p)\, \partial/\partial x^j|_p$, smooth if and only if all $\mathbf{X}^j$ are (Proposition [[§56 Vector Fields#^prop-56-1|§56.1]]); then $\mathbf{X}f = \sum_j \mathbf{X}^j\, \partial f/\partial x^j$.
 >
@@ -279,6 +279,8 @@ The reason for the characterization through operators is the following propositi
 > - *the tangent bundle.* The section $\mathbf{X}$ in the standard chart of $TM$ ([[§51 The Tangent Bundle|§51]]) is $p \mapsto (x^1, \ldots, x^m, \mathbf{X}^1, \ldots, \mathbf{X}^m)$, with transition $(r, v) \mapsto (\tau(r), \tau'(r)v)$, $\tau$ the transition function of the base.
 
 ^rem-59-3
+
+## Vector Fields Tangent to a Submanifold
 
 *Lecture 21 opened with the last problem of the midterm.*
 
@@ -291,7 +293,7 @@ The reason for the characterization through operators is the following propositi
 >
 > Identifying $T_pS$ with the subspace $\iota_{\ast p}(T_pS) \subseteq T_pM$ (Proposition [[§37 Regular Submanifolds#^prop-37-9|§37.9]]), this reads $\mathbf{X}_p \in T_pS$ for every $p \in S$. Nothing is required at points of $M \setminus S$.
 >
-> *Lee: Ch. 8, Vector Fields on Submanifolds*
+> *Lee: Ch. 8, Vector Fields and Submanifolds*
 
 ^def-59-3
 
@@ -317,7 +319,7 @@ The reason for the characterization through operators is the following propositi
 
 ^pf-59-5
 
-*Uses:* [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]]
+*Uses:* [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], [[§59 Related Vector Fields#^prop-59-7|§59.7]]
 
 > [!theorem] Proposition §59.6: Restricting a Tangent Field to the Submanifold
 > Let $S \subseteq M$ be a regular submanifold of dimension $k$, $\iota : S \hookrightarrow M$ the inclusion, and $\mathbf{X} \in \mathfrak{X}(M)$ tangent to $S$ (Definition [[§59 Related Vector Fields#^def-59-3|§59.3]]). Then there is a unique smooth vector field $\mathbf{X}|_S \in \mathfrak{X}(S)$ that is $\iota$-related to $\mathbf{X}$ (Definition [[§59 Related Vector Fields#^def-59-2|§59.2]]):
@@ -363,7 +365,7 @@ The reason for the characterization through operators is the following propositi
 ^prop-59-7
 
 > [!proof]+ Proof
-> *(Lecture 21, in outline; the bookkeeping is filled in.)* Use adapted coordinates: near $p \in S$ take a slice chart $(x, y) = (x^1, \ldots, x^k, y^1, \ldots, y^{m-k})$ with $S = \{ y = 0 \}$ (Definitions [[§37 Regular Submanifolds#^def-37-2|§37.2]] and [[§37 Regular Submanifolds#^def-37-3|§37.3]]); on the exam, $M$ was two-dimensional, but $x$ and $y$ may be vector-valued: neither the dimension nor the codimension matters. Write
+> *(Lecture 21, in outline; the bookkeeping is filled in.)* Use adapted coordinates: near $p \in S$ take a slice chart $(U, (x, y)) = (U, (x^1, \ldots, x^k, y^1, \ldots, y^{m-k}))$ with $S \cap U = \{ y = 0 \}$ (Definitions [[§37 Regular Submanifolds#^def-37-2|§37.2]] and [[§37 Regular Submanifolds#^def-37-3|§37.3]]); $x$ and $y$ may be vector-valued: neither the dimension nor the codimension matters. Write
 >
 > $$
 > \mathbf{X} = \sum_i f^i\, \frac{\partial}{\partial x^i} + \sum_a g^a\, \frac{\partial}{\partial y^a}, \qquad
@@ -376,11 +378,11 @@ The reason for the characterization through operators is the following propositi
 > \mathbf{X}(v^b) - \mathbf{Y}(g^b) = \sum_i f^i\, \frac{\partial v^b}{\partial x^i} + \sum_a g^a\, \frac{\partial v^b}{\partial y^a} - \sum_i u^i\, \frac{\partial g^b}{\partial x^i} - \sum_a v^a\, \frac{\partial g^b}{\partial y^a} .
 > $$
 >
-> Evaluate at $y = 0$. The terms with $\partial/\partial x^i$ vanish for one reason: a partial with respect to $x$ at $y = 0$ is computed by first setting $y = 0$ and then differentiating in $x$, and with $y = 0$ the function is already zero — $\frac{\partial v^b}{\partial x^i}(x, 0) = \frac{\partial}{\partial x^i}\big(v^b(x, 0)\big) = 0$, and likewise for $g^b$. The terms with $\partial/\partial y^a$ vanish for a different reason: the partials $\partial v^b/\partial y^a$ and $\partial g^b/\partial y^a$ need not be zero, but their coefficients $g^a(x, 0)$ and $v^a(x, 0)$ are. So the $y$-components of $[\mathbf{X}, \mathbf{Y}]$ vanish on $S$, and $[\mathbf{X}, \mathbf{Y}]_p \in T_pS$ for $p \in S$.
+> Evaluate at $y = 0$. The terms with $\partial/\partial x^i$ vanish for one reason: a partial with respect to $x$ at $y = 0$ is computed by first setting $y = 0$ and then differentiating in $x$, and with $y = 0$ the function is already zero — $\frac{\partial v^b}{\partial x^i}(x, 0) = \frac{\partial}{\partial x^i}\big(v^b(x, 0)\big) = 0$, and likewise for $g^b$. The terms with $\partial/\partial y^a$ vanish for a different reason: the partials $\partial v^b/\partial y^a$ and $\partial g^b/\partial y^a$ need not be zero, but their coefficients $g^a(x, 0)$ and $v^a(x, 0)$ are. So the $y$-components of $[\mathbf{X}, \mathbf{Y}]$ vanish on $S \cap U$. The bracket $[\mathbf{X}, \mathbf{Y}]$ is a vector field on $M$ (Lemma [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]]), so Lemma [[§59 Related Vector Fields#^lem-59-5|§59.5]], in its “if” direction and applied to $[\mathbf{X}, \mathbf{Y}]$, gives $[\mathbf{X}, \mathbf{Y}]_p \in T_pS$ for every $p \in S \cap U$. Every point of $S$ lies in the domain of such an adapted chart, so $[\mathbf{X}, \mathbf{Y}]$ is tangent to $S$ (Definition [[§59 Related Vector Fields#^def-59-3|§59.3]]).
 
 ^pf-59-7
 
-*Uses:* [[§37 Regular Submanifolds#^def-37-2|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3|Def. §37.3]], [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§59 Related Vector Fields#^lem-59-5|§59.5]]
+*Uses:* [[§37 Regular Submanifolds#^def-37-2|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3|Def. §37.3]], [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§59 Related Vector Fields#^lem-59-5|§59.5]], [[§58 Lie Bracket and Lie Algebra#^lem-58-1|§58.1]], [[§59 Related Vector Fields#^def-59-3|Def. §59.3]]
 
 > [!proof]+ Second proof, through related fields
 > *(Lee's proof of Corollary 8.32; it is the route of the submitted solution of Assignment 8, Problem 5.)* By Proposition [[§59 Related Vector Fields#^prop-59-6|§59.6]], $\mathbf{X}|_S$ and $\mathbf{Y}|_S$ are smooth vector fields on $S$, $\iota$-related to $\mathbf{X}$ and to $\mathbf{Y}$. By the naturality of the bracket (Proposition [[§59 Related Vector Fields#^prop-59-3|§59.3]], with $F = \iota$), $[\mathbf{X}|_S, \mathbf{Y}|_S]$ is $\iota$-related to $[\mathbf{X}, \mathbf{Y}]$: for every $p \in S$,
@@ -436,7 +438,7 @@ The reason for the characterization through operators is the following propositi
 
 *Uses:* [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§59 Related Vector Fields#^def-59-3|Def. §59.3]], [[§59 Related Vector Fields#^prop-59-7|§59.7]]
 
-Read in the other direction: if at some point the fields are independent and one of their brackets leaves their span, then no $k$-dimensional regular submanifold through that point is tangent to all of them. For $k = 1$ the condition is empty, since $[\mathbf{X}, \mathbf{X}] = 0$, in agreement with the existence of integral curves (Theorem [[§68 Local Existence and Uniqueness#^thm-68-2|§68.2]]). For commuting fields it holds trivially; their flows commute (Theorem [[§72 Lie Derivatives#^thm-72-9|§72.9]], later). That the condition, imposed at every point, is also sufficient for integral submanifolds to exist is the Frobenius theorem (Lee, Chapter 19), which is not part of these notes. A special case, the kernel of a one-form, is Assignment 10, Problem 4 ([[§84 Contraction by Vector Fields|§84]], [[§88 Homotopy Invariance of De Rham Cohomology|§88]]).
+Read in the other direction: if at some point the fields are independent and one of their brackets leaves their span, then no $k$-dimensional regular submanifold through that point is tangent to all of them. For $k = 1$ the condition is empty, since $[\mathbf{X}, \mathbf{X}] = 0$, in agreement with the existence of integral curves (Theorem [[§68 Local Existence and Uniqueness#^thm-68-2|§68.2]], later). For commuting fields it holds trivially; their flows commute (Theorem [[§72 Lie Derivatives#^thm-72-8|§72.8]], later). That the condition, imposed at every point, is also sufficient for integral submanifolds to exist is the Frobenius theorem (Lee, Chapter 19), which is not part of these notes. A special case, the kernel of a one-form, is Assignment 10, Problem 4 ([[§84 Contraction by Vector Fields|§84]], [[§89 Homotopy Invariance of De Rham Cohomology|§89]]).
 
 > [!example] Example §59.2: Two Fields in $\mathbb{R}^3$ with No Integral Surface
 > On $\mathbb{R}^3$, with coordinates $(x, y, z)$, let
@@ -447,7 +449,7 @@ Read in the other direction: if at some point the fields are independent and one
 >
 > 1. $[\mathbf{X}, \mathbf{Y}] = \partial/\partial z$.
 > 2. There is no non-empty regular submanifold $S \subseteq \mathbb{R}^3$ of dimension two such that $\mathbf{X}$ and $\mathbf{Y}$ are both tangent to $S$.
-> 3. The flows of $\mathbf{X}$ and $\mathbf{Y}$ are $\varphi_s(x, y, z) = (x + s,\ y,\ z - \tfrac{ys}{2})$ and $\psi_t(x, y, z) = (x,\ y + t,\ z + \tfrac{xt}{2})$, and
+> 3. *(Uses integral curves and flows, [[§67 Integral Curves|§67]], later.)* The flows of $\mathbf{X}$ and $\mathbf{Y}$ are $\varphi_s(x, y, z) = (x + s,\ y,\ z - \tfrac{ys}{2})$ and $\psi_t(x, y, z) = (x,\ y + t,\ z + \tfrac{xt}{2})$, and
 >
 > $$
 > \psi_{-t} \circ \varphi_{-s} \circ \psi_t \circ \varphi_s(0, 0, 0) = (0, 0, st) .
@@ -455,13 +457,9 @@ Read in the other direction: if at some point the fields are independent and one
 >
 > So integral curves have no analogue for a general pair of vector fields, with surfaces in place of curves: at every point the plane $\operatorname{Span}\{\mathbf{X}_p, \mathbf{Y}_p\}$ is defined, but no surface is tangent to all these planes.
 >
-> *Lee: cf. Example 19.1(d)*
+> *Lee: cf.\ Example 19.1(d)*
 
 ^ex-59-2
-
-> [!remark]- Connections
-> - $\mathbf{X}$, $\mathbf{Y}$ and $\partial/\partial z$ are the left-invariant vector fields of the Heisenberg group: [[§71 The Exponential Map#^ex-71-4|Ex. §71.4]].
-> - The open path of part (3) is the bracket as the failure of flows to commute: [[§72 Lie Derivatives#^prop-72-12|§72.12]]; commuting fields have commuting flows: [[§72 Lie Derivatives#^thm-72-9|§72.9]].
 
 > [!proof]+ Proof
 > *(Assignment 8, Problem 5: the submitted solution. Part (3) is not from the assignment.)*
@@ -480,7 +478,7 @@ Read in the other direction: if at some point the fields are independent and one
 >
 > and if this equals $[\mathbf{X}, \mathbf{Y}]_p = \partial/\partial z|_p$, comparing the $\partial_x$ and $\partial_y$ components gives $a = b = 0$, and then the left side is $0 \neq \partial/\partial z|_p$. This contradiction shows that no such $S$ exists. (The submitted solution obtains $[\mathbf{X}, \mathbf{Y}]_p \in \iota_{\ast p}(T_pS)$ by restricting $\mathbf{X}$ and $\mathbf{Y}$ to $S$ and using the naturality of the bracket: the second proof of Proposition [[§59 Related Vector Fields#^prop-59-7|§59.7]].)
 >
-> *(3).* By Proposition [[§67 Integral Curves#^prop-67-2|§67.2]], a curve $(x(s), y(s), z(s))$ is an integral curve of $\mathbf{X}$ if and only if $\dot x = 1$, $\dot y = 0$, $\dot z = -y/2$; the solution starting at $(x, y, z)$ is $(x + s,\ y,\ z - \tfrac{ys}{2})$, defined for all $s$. Likewise for $\mathbf{Y}$: $\dot x = 0$, $\dot y = 1$, $\dot z = x/2$, with solution $(x,\ y + t,\ z + \tfrac{xt}{2})$. Following the four flows from the origin,
+> *(3).* By Proposition [[§67 Integral Curves#^prop-67-2|§67.2]] (later), a curve $(x(s), y(s), z(s))$ is an integral curve of $\mathbf{X}$ if and only if $\dot x = 1$, $\dot y = 0$, $\dot z = -y/2$; the solution starting at $(x, y, z)$ is $(x + s,\ y,\ z - \tfrac{ys}{2})$, defined for all $s$. Likewise for $\mathbf{Y}$: $\dot x = 0$, $\dot y = 1$, $\dot z = x/2$, with solution $(x,\ y + t,\ z + \tfrac{xt}{2})$. Following the four flows from the origin,
 >
 > $$
 > (0, 0, 0) \ \xrightarrow{\ \varphi_s\ }\ (s, 0, 0) \ \xrightarrow{\ \psi_t\ }\ \big(s, t, \tfrac{st}{2}\big) \ \xrightarrow{\ \varphi_{-s}\ }\ \big(0, t, \tfrac{st}{2} + \tfrac{ts}{2}\big) = (0, t, st) \ \xrightarrow{\ \psi_{-t}\ }\ (0, 0, st) .
@@ -490,7 +488,27 @@ Read in the other direction: if at some point the fields are independent and one
 
 *Uses:* [[§58 Lie Bracket and Lie Algebra#^prop-58-2|§58.2]], [[§59 Related Vector Fields#^cor-59-9|§59.9]], [[§59 Related Vector Fields#^prop-59-7|§59.7]], [[§67 Integral Curves#^prop-67-2|§67.2]]
 
-The path of (3) is tangent to the planes $\operatorname{Span}\{\mathbf{X}, \mathbf{Y}\}$ on each of its four legs, and its shadow in the $(x, y)$-plane is a closed rectangle; but the path does not close: it climbs by $st$, the area of the rectangle, in the direction of $[\mathbf{X}, \mathbf{Y}] = \partial/\partial z$. This is the bracket as the failure of the flows to commute (Proposition [[§72 Lie Derivatives#^prop-72-12|§72.12]], later). It also gives a second reason, in outline, why no surface is tangent to the planes. A surface $S$ through the origin tangent to them would contain the path for all small $s$ and $t$, because an integral curve of $\mathbf{X}$ or $\mathbf{Y}$ that starts on $S$ stays on $S$ for a short time: it is the integral curve of the restricted field of Proposition [[§59 Related Vector Fields#^prop-59-6|§59.6]] (by Proposition [[§70 Complete Vector Fields#^prop-70-10|§70.10]], later, and uniqueness). Then $S$ would contain points $(0, 0, st)$ of the $z$-axis arbitrarily close to the origin; but the tangent plane of $S$ at the origin is horizontal, so near the origin $S$ is a graph over the $(x, y)$-plane and meets the $z$-axis only at the origin. The fields $\mathbf{X}$, $\mathbf{Y}$ and $\partial/\partial z$ are the left-invariant vector fields of the Heisenberg group (Example [[§71 The Exponential Map#^ex-71-4|§71.4]], later).*
+> [!proof]+ Second proof of (2), in outline
+> *(Not from the assignment; it uses integral curves and flows, [[§67 Integral Curves|§67]], later.)* A surface $S$ through the origin tangent to the planes would contain the path of (3) for all small $s$ and $t$, because an integral curve of $\mathbf{X}$ or $\mathbf{Y}$ that starts on $S$ stays on $S$ for a short time: it is the integral curve of the restricted field of Proposition [[§59 Related Vector Fields#^prop-59-6|§59.6]] (by Proposition [[§70 Complete Vector Fields#^prop-70-10|§70.10]], later, and uniqueness). Then $S$ would contain points $(0, 0, st)$ of the $z$-axis arbitrarily close to the origin; but the tangent plane of $S$ at the origin is horizontal, so near the origin $S$ is a graph over the $(x, y)$-plane and meets the $z$-axis only at the origin. At another point $p = (a, b, c)$ of $S$ the argument is the same: the four flows of (3), started at $p$, give
+>
+> $$
+> \begin{aligned}
+> (a, b, c) &\xrightarrow{\ \varphi_s\ } \big(a + s, b, c - \tfrac{bs}{2}\big) \xrightarrow{\ \psi_t\ } \big(a + s, b + t, c - \tfrac{bs}{2} + \tfrac{(a + s)t}{2}\big) \\
+> &\xrightarrow{\ \varphi_{-s}\ } \big(a, b + t, c + \tfrac{at}{2} + st\big) \xrightarrow{\ \psi_{-t}\ } (a, b, c + st) ,
+> \end{aligned}
+> $$
+>
+> and $\partial/\partial z|_p$ is not in $\operatorname{Span}\{\mathbf{X}_p, \mathbf{Y}_p\}$ (the computation in (2)), so near $p$ the surface meets the vertical line through $p$ only at $p$.
+
+^pf-ex-59-2-2
+
+*Uses:* [[§59 Related Vector Fields#^prop-59-6|§59.6]], [[§70 Complete Vector Fields#^prop-70-10|§70.10]]
+
+> [!remark]- Connections
+> - $\mathbf{X}$, $\mathbf{Y}$ and $\partial/\partial z$ are the left-invariant vector fields of the Heisenberg group: [[§71 The Exponential Map#^ex-71-4|Ex. §71.4]].
+> - The open path of part (3) is the bracket as the failure of flows to commute: [[§72 Lie Derivatives#^prop-72-11|§72.11]]; commuting fields have commuting flows: [[§72 Lie Derivatives#^thm-72-8|§72.8]].
+
+The path of (3) is tangent to the planes $\operatorname{Span}\{\mathbf{X}, \mathbf{Y}\}$ on each of its four legs, and its shadow in the $(x, y)$-plane is a closed rectangle; but the path does not close: it climbs by $st$, the area of the rectangle, in the direction of $[\mathbf{X}, \mathbf{Y}] = \partial/\partial z$. This is the bracket as the failure of the flows to commute (Proposition [[§72 Lie Derivatives#^prop-72-11|§72.11]], later). The fields $\mathbf{X}$, $\mathbf{Y}$ and $\partial/\partial z$ are the left-invariant vector fields of the Heisenberg group (Example [[§71 The Exponential Map#^ex-71-4|§71.4]], later).
 
 ![[m591-77-3.svg]]
 
@@ -507,7 +525,7 @@ The path of (3) is tangent to the planes $\operatorname{Span}\{\mathbf{X}, \math
 > \mathbf{Y} = \sum_{i=1}^k (\mathbf{X}^i \circ \pi)\, \frac{\partial}{\partial x^i} \in \mathfrak{X}(U)
 > $$
 >
-> satisfies $\mathbf{Y}_p = \iota_{\ast p}(\mathbf{X}_p)$ for every $p \in U \cap S$. In particular $\mathbf{Y}$ is tangent to $S$ (Definition [[§59 Related Vector Fields#^def-59-3|§59.3]]).
+> satisfies $\mathbf{Y}_p = \iota_{\ast p}(\mathbf{X}_p)$ for every $p \in U \cap S$. In particular $\mathbf{Y}$ is tangent to $S \cap U$ (Definition [[§59 Related Vector Fields#^def-59-3|§59.3]], with the open submanifold $U$ in place of $M$ and its regular submanifold $S \cap U$ in place of $S$).
 
 ^lem-59-10
 
@@ -526,4 +544,4 @@ The path of (3) is tangent to the planes $\operatorname{Span}\{\mathbf{X}, \math
 
 *Uses:* [[§56 Vector Fields#^prop-56-1|§56.1]], [[§37 Regular Submanifolds#^lem-37-8|§37.8]], [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§59 Related Vector Fields#^lem-59-5|§59.5]]
 
-The local extension depends on the chart; a global one is glued from local ones with a partition of unity, in Theorem [[§65 Partitions of Unity#^thm-65-11|§65.11]].
+The local extension depends on the chart; a global one is glued from local ones with a partition of unity, in Theorem [[§65 Partitions of Unity#^thm-65-11|§65.11]], later.

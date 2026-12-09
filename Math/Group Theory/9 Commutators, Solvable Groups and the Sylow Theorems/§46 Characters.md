@@ -17,7 +17,7 @@ tags: [group-theory, math493]
 ^def-46-1
 
 > [!example] Example §46.1: Characters
-> 1. The sign $\operatorname{sgn} = \operatorname{sgn}: S_n \to \{\pm 1\}$ ([[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]]) is a character of $S_n$, the target $\{\pm 1\}$ being abelian.
+> 1. The sign $\operatorname{sgn}: S_n \to \{\pm 1\}$ ([[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]]) is a character of $S_n$, the target $\{\pm 1\}$ being abelian.
 > 2. The determinant $\det: GL_n(k) \to k^\times$ is a character of $GL_n(k)$: $\det(AB) = \det A \det B$, and $k^\times$ is abelian.
 > 3. For any $G$ and $A$, the **trivial character** $g \mapsto e_A$.
 > 4. If $G$ is abelian, the identity map $G \to G$ is a character; so is any homomorphism between abelian groups, e.g. $\mathbb{Z}/4\mathbb{Z} \to U_5$, $k \mapsto 2^k$ ([[§16 Isomorphisms#^prop-16-7|§16.7]]).
@@ -31,11 +31,15 @@ tags: [group-theory, math493]
 
 > [!remark] Remark: Why Characters
 > A character takes the non-commutative multiplication of $G$ and maps it into a commutative group, where computation is much easier. The price is information: as shown below, a character cannot distinguish [[§18 Conjugation, Products, and Pointwise Products#^def-18-3|conjugate elements]] and sends every commutator to $e_A$, so it sees only the “abelian part” of $G$.
+>
+> *Source: lecture 9/23*
 
 ^rem-46-1
 
 > [!remark] Remark: The Word “Character”
-> The definition is explicitly provisional: the word will be used in a somewhat different sense later in the course. The standard later meaning, in representation theory, is the *trace* function $g \mapsto \operatorname{tr}\rho(g)$ of a representation $\rho: G \to GL_n(k)$; for $1$-dimensional representations $\rho: G \to GL_1(k) = k^\times$ the two notions agree, since the trace of a $1 \times 1$ matrix is its entry.
+> The definition is explicitly provisional: the word is used in a somewhat different sense later in the course. The later meaning, in representation theory, is the *trace* function $g \mapsto \operatorname{tr}\rho(g)$ of a representation $\rho: G \to GL_n(k)$ (The Character of a Representation, Definition [[§67 Characters of Representations#^def-67-1|§67.1]]); for $1$-dimensional representations $\rho: G \to GL_1(k) = k^\times$ the two notions agree, since the trace of a $1 \times 1$ matrix is its entry.
+>
+> *Source: lecture 9/23; lecture 11/9*
 
 ^rem-46-2
 
@@ -53,9 +57,16 @@ tags: [group-theory, math493]
 
 ^pf-46-1
 
-*Uses:* [[§15 Homomorphisms#^prop-15-1|§15.1]]
+*Uses:* [[§46 Characters#^def-46-1|Def. §46.1]], [[§33 Conjugacy Classes#^def-33-1|Def. §33.1]], [[§15 Homomorphisms#^prop-15-1|§15.1]]
+
+> [!remark]- Connections
+> - Used in [[§47 Commutators#^thm-47-5|The Commutator Subgroup and Characters of Sₙ]] to pin down all characters of $S_n$.
+> - The model case: the determinant, a character of GLₙ, is a similarity invariant, [[§37 Determinants#^ladr-9-52|LADR 9.52]]; the trace is also constant on conjugacy classes, [[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-50|LADR 8.50]], without being a character.
+
 > [!remark] Remark: Where Commutativity of $A$ Is Needed
 > The middle step swaps $\chi(g)$ past $\chi(h^{-1})$, which requires $A$ abelian. For a homomorphism into a non-abelian target the conclusion fails (Example [[§46 Characters#^ex-46-2|§46.2]]). What survives in general is only that a homomorphism carries conjugates to conjugates (Lemma [[§46 Characters#^lem-46-2|§46.2]]).
+>
+> *Source: not from class*
 
 ^rem-46-3
 
@@ -63,6 +74,8 @@ tags: [group-theory, math493]
 > The identity map $\operatorname{id}: S_3 \to S_3$ is a homomorphism into a non-abelian group which takes different values on two conjugate elements, so Proposition [[§46 Characters#^prop-46-1|§46.1]] fails without the hypothesis that the target is abelian.
 > - *$(1\,2)$ and $(1\,3)$ are conjugate.* With $h = (2\,3)$, Conjugation Relabels the Entries (Lemma [[§33 Conjugacy Classes#^lem-33-1|§33.1]]) gives $h\,(1\,2)\,h^{-1} = (h(1)\ h(2)) = (1\,3)$.
 > - *Their values differ.* $\operatorname{id}((1\,2)) = (1\,2) \neq (1\,3) = \operatorname{id}((1\,3))$, since $(1\,2)$ fixes $3$ and $(1\,3)$ does not.
+>
+> *Source: not from class*
 
 ^ex-46-2
 
@@ -74,6 +87,8 @@ tags: [group-theory, math493]
 > $$
 >
 > In particular $\varphi$ maps each conjugacy class of $G$ into a conjugacy class of $H$.
+>
+> *Source: not from class*
 
 ^lem-46-2
 
@@ -85,12 +100,6 @@ tags: [group-theory, math493]
 ^pf-46-2
 
 *Uses:* [[§15 Homomorphisms#^prop-15-1|§15.1]]
-
-*Uses:* [[§46 Characters#^def-46-1|Def. §46.1]], [[§33 Conjugacy Classes#^def-33-1|Def. §33.1]], [[§15 Homomorphisms#^prop-15-1|§15.1]]
-
-> [!remark]- Connections
-> - Used in [[§47 Commutators#^thm-47-5|The Commutator Subgroup and Characters of Sₙ]] to pin down all characters of $S_n$.
-> - The model case: the determinant, a character of GLₙ, is a similarity invariant, [[§37 Determinants#^ladr-9-52|LADR 9.52]]; the trace is also constant on conjugacy classes, [[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-50|LADR 8.50]], without being a character.
 
 > [!theorem] Theorem §46.3: A Common Eigenvector Yields a Character
 > Let $k$ be a field, $V$ a $k$-vector space, and let $G$ act on $V$ by linear maps — for instance $G$ a subgroup of $GL(V)$; in lecture, $k = \mathbb{C}$. Suppose $v \in V$ is nonzero and is an eigenvector of every $g \in G$, say $g v = \lambda(g)\,v$ for a scalar $\lambda(g) \in k$. Then $\lambda(g) \in k^\times$ for every $g$, and
@@ -142,11 +151,15 @@ tags: [group-theory, math493]
 ^ex-46-3
 
 > [!remark] Remark: One-Dimensional Representations
-> A character $G \to k^\times = GL_1(k)$ is precisely a $1$-dimensional representation of $G$. [[§46 Characters#^thm-46-3|The theorem]] says that a line in $V$ fixed by all of $G$ (a common eigenvector spans one) carves a $1$-dimensional representation out of a larger one. For $S_n$ acting on polynomials, the line spanned by $\Delta$ gives the sign (Example [[§46 Characters#^ex-46-3|§46.3]]); the line spanned by any symmetric polynomial gives the trivial character $\sigma \mapsto 1$ (Example [[§46 Characters#^ex-46-4|§46.4]]). Decomposing a representation into such pieces is the central problem of the second half of the course.
+> A character $G \to k^\times = GL_1(k)$ is precisely a $1$-dimensional representation of $G$. [[§46 Characters#^thm-46-3|The theorem]] says that a line in $V$ fixed by all of $G$ (a common eigenvector spans one) carves a $1$-dimensional representation out of a larger one. For $S_n$ acting on polynomials, the line spanned by $\Delta$ gives the sign (Example [[§46 Characters#^ex-46-3|§46.3]]); the line spanned by any symmetric polynomial gives the trivial character $\sigma \mapsto 1$ (Example [[§46 Characters#^ex-46-4|§46.4]]). Decomposing a representation into irreducible pieces, of which these lines are the simplest (for a non-abelian group not every representation splits into lines), is the central problem of the second half of the course (Chapter [[· 11 Representations and Maschke's Theorem|Chapter 11]]).
+>
+> *Source: lecture 11/9; the rest not from class; attribution uncertain*
 
 ^rem-46-4
 
 > [!example] Example §46.4: Symmetric Polynomials and the Trivial Character
 > Let $V$ be a space of polynomials in $x_1, \ldots, x_n$ over $k$ that is stable under permuting the variables, for instance the homogeneous polynomials of a fixed degree $d$, with $S_n$ acting by permuting variables. Let $f \in V$ be a nonzero symmetric polynomial (Definition [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-4|§20.4]]); for example $f = (x_1 + \cdots + x_n)^d$ in degree $d$. By definition $\sigma \cdot f = f = 1 \cdot f$ for every $\sigma \in S_n$, so $f$ is a common eigenvector with $\lambda(\sigma) = 1$ for all $\sigma$. The character of Theorem [[§46 Characters#^thm-46-3|§46.3]] is therefore the trivial character $\sigma \mapsto 1$.
+>
+> *Source: not from class; attribution uncertain*
 
 ^ex-46-4

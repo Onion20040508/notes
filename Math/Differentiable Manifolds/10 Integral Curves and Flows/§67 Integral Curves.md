@@ -169,7 +169,7 @@ The lift exists for every smooth curve, injective or not. By Proposition [[§67 
 *(Not from lecture; figure added.)* Proposition [[§67 Integral Curves#^prop-67-3|§67.3]] in the tangent bundle, for $M = \mathbb{R}$, where $TM = \mathbb{R} \times \mathbb{R}$ is a plane: the base point horizontally, and the fibre $T_xM$, the velocities at $x$, as the vertical line over $x$. A vector field is a section $x \mapsto (x, \mathbf{X}_x)$, so its image is a graph, which meets each fibre exactly once, and the lift of an integral curve lies on it ($\tilde c = \mathbf{X} \circ c$, Proposition [[§67 Integral Curves#^prop-67-1|§67.1]]). The curve $c(t) = t^2 - 1$ passes through $0$ at $t = -1$, moving left, and at $t = 1$, moving right. Its lift $\tilde c(t) = (t^2 - 1, 2t)$ meets the fibre $T_0M$ in the two points $(0, -2)$ and $(0, 2)$, and no graph contains both. So $c$ is an integral curve of no vector field.
 
 > [!example] Example §67.3: A Curve with a Loop
-> Let $c : I \to M$ pass through the same point at two times, $c(t_1) = c(t_2)$, with different velocities $\dot c(t_1) \neq \dot c(t_2)$, as in the figure. Its lift $\tilde c$ is still a well-defined map: it records the time, not just the point. But $c$ is an integral curve of no vector field (Proposition [[§67 Integral Curves#^prop-67-3|§67.3]]).
+> Let $c : I \to M$ pass through the same point at two times, $c(t_1) = c(t_2)$, with different velocities $\dot c(t_1) \neq \dot c(t_2)$, as in the figure. For instance, in $M = \mathbb{R}^2$ the curve $c(t) = (t^2 - 1, t^3 - t)$ has $c(-1) = c(1) = (0, 0)$ and $\dot c(t) = (2t, 3t^2 - 1)$, so $\dot c(-1) = (-2, 2) \neq (2, 2) = \dot c(1)$. Its lift $\tilde c$ is still a well-defined map: it records the time, not just the point. But $c$ is an integral curve of no vector field (Proposition [[§67 Integral Curves#^prop-67-3|§67.3]]).
 
 ^ex-67-3
 
@@ -177,7 +177,7 @@ The lift exists for every smooth curve, injective or not. By Proposition [[§67 
 
 ![[m591-67-13.svg]]
 
-*(Not from lecture; figure added.)* A loop in the tangent bundle: $c(t) = (t^2 - 1, t^3 - t)$ in $M = \mathbb{R}^2$ passes through the origin at $t = -1$ and at $t = 1$, with velocities $\dot c(\mp 1) = (\mp 2, 2)$. Here $TM = \mathbb{R}^2 \times \mathbb{R}^2$ is four-dimensional; the figure keeps the point $c(t)$ (the grey floor) and, as height, only the direction of $\dot c(t)$, its angle, forgetting the speed (the angle is unrolled: $\theta$ and $\theta + 2\pi$ are the same direction). Over the crossing point the lift passes at two heights, $135^\circ$ and $45^\circ$. In $TM$ the two visits are different points of the same fibre, and the lift does not cross itself; a vector field would put only one point in that fibre.
+*(Not from lecture; figure added.)* A loop in the tangent bundle: $c(t) = (t^2 - 1, t^3 - t)$ in $M = \mathbb{R}^2$ passes through the origin at $t = -1$ and at $t = 1$, with velocities $\dot c(\mp 1) = (\mp 2, 2)$. Here $TM = \mathbb{R}^2 \times \mathbb{R}^2$ is four-dimensional; the figure keeps the point $c(t)$ (the grey floor) and, as height, only the direction of $\dot c(t)$, its angle, forgetting the speed (the angle is unrolled: $\theta$ and $\theta + 2\pi$ are the same direction). Over the crossing point the lift passes at two heights, $135^\circ$ and $405^\circ$, the directions $135^\circ$ and $45^\circ$ unrolled: along $c$ the angle of $\dot c(t) = (2t, 3t^2 - 1)$ increases continuously from $135^\circ$ at $t = -1$ through $270^\circ$ at $t = 0$ to $405^\circ$ at $t = 1$. In $TM$ the two visits are different points of the same fibre, and the lift does not cross itself; a vector field would put only one point in that fibre.
 
 ![[m591-67-a3.gif|440]]
 
@@ -244,6 +244,6 @@ Time can always be translated, and this is used often below. Rescaling a field p
 
 ^pf-67-5
 
-*Uses:* [[§28 Derivations and the Abstract Tangent Space#^thm-28-6|§28.6]], [[§59 Related Vector Fields#^def-59-1|Def. §59.1]]
+*Uses:* [[§28 Derivations and the Abstract Tangent Space#^thm-28-6|§28.6]], [[§59 Related Vector Fields#^def-59-1|Def. §59.1]], [[§68 Local Existence and Uniqueness#^thm-68-2|§68.2]]
 
 This is a kind of naturality that recurs later in greater generality (Proposition [[§70 Complete Vector Fields#^prop-70-10|§70.10]]; Lee, Proposition 9.6: a smooth $F$ takes integral curves of $\mathbf{X}$ to integral curves of $\mathbf{Y}$ for all integral curves exactly when $\mathbf{X}$ and $\mathbf{Y}$ are $F$-related.)

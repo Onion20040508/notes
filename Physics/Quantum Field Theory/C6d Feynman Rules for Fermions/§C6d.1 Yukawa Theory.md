@@ -133,6 +133,8 @@ Lecture 17 does for a theory with fermions what Lectures 15–16 did for $\phi^4
 > 2. A monomial $\mathcal L_{\rm int} = -g\prod_k\phi_k^{m_k}$ of scalar fields: $i\cdot(-g)\cdot\prod_km_k! = -ig\prod_km_k!$ ([[§C6a.14 Feynman Rules for Polynomial Interactions#^thm-c6a-14-2|Theorem §C6a.14.2]]); for $\phi^4$, $i\cdot(-\frac{\lambda}{4!})\cdot4! = -i\lambda$ ([[§C6c.4 First Order꞉ Enumerate, then Filter#^thm-c6c-4-4|Theorem §C6c.4.4]], 2).
 > 3. A matrix between the fermion fields stays as a matrix: $\mathcal L_{\rm int} = -e\,\bar\psi\gamma^\mu\psi A_\mu$ gives $-ie\gamma^\mu$ ([[§C8a.4 Feynman Rules for QED#^thm-c8a-4-3|Theorem §C8a.4.3]]; PS §4.8).
 >
+> *Equivalently,* as a derivative for every field of the course (fermions by a left and a right derivative): [[§C6c.11 Feynman Rules from the Lagrangian#^thm-c6c-11-1|Theorem §C6c.11.1]], [[§C6c.11 Feynman Rules from the Lagrangian#^thm-c6c-11-3|Theorem §C6c.11.3]].
+>
 > Only the vertex depends on $\mathcal L_{\rm int}$; the lines come from the free fields ([[§C6d.6 Momentum-Space Feynman Rules#^thm-c6d-6-1|Theorem §C6d.6.1]]).
 >
 > *Proof:* [[§C6d.1 Yukawa Theory#^thm-c6d-1-3|Theorem §C6d.1.3]] (Steps 1–3) for item 1; [[§C6a.14 Feynman Rules for Polynomial Interactions#^thm-c6a-14-2|Theorem §C6a.14.2]] for item 2. In both the $-i$ of $e^{-i\int\hat H_I}$ meets the $-$ of $\mathcal H_{\rm int} = -\mathcal L_{\rm int}$: $-i\int d^4x\,\mathcal H_{\rm int} = +i\int d^4x\,\mathcal L_{\rm int}$, and each field of the term is used up by exactly one line ending at the vertex.

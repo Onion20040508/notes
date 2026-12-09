@@ -150,7 +150,7 @@ The model is the geometric series of numbers, $\frac{1}{1 - x} = \sum_{n=0}^\inf
 > \Bigl\| \sum_{n=0}^k A^n - \sum_{n=0}^m A^n \Bigr\| = \Bigl\| \sum_{n=m+1}^k A^n \Bigr\| \le \sum_{n=m+1}^k \|A^n\| \le \sum_{n=m+1}^k \|A\|^n \to 0 \qquad \text{as } m, k \to \infty .
 > $$
 >
-> Here $\|A^n\| \le \|A\|^n$ follows from $\|NM\| \le \|N\|\, \|M\|$ (Proposition [[§46 The Transpose#^prop-46-9|§46.9]](1)) by induction on $n$, and the last sum is a piece of the convergent geometric series $\sum_n \|A\|^n$, $\|A\| < 1$. So $\{S_m\}$ is Cauchy, and
+> Here $\|A^n\| \le \|A\|^n$ follows from $\|NM\| \le \|N\|\, \|M\|$ (Proposition [[§46 The Transpose#^prop-46-11|§46.11]](1)) by induction on $n$, and the last sum is a piece of the convergent geometric series $\sum_n \|A\|^n$, $\|A\| < 1$. So $\{S_m\}$ is Cauchy, and
 >
 > $$
 > S := \lim_{m \to \infty} \sum_{n=0}^m A^n = \sum_{n=0}^\infty A^n \qquad \text{exists in } \mathcal{L}(X, X) .
@@ -168,7 +168,7 @@ The model is the geometric series of numbers, $\frac{1}{1 - x} = \sum_{n=0}^\inf
 
 ^pf-49-3
 
-*Uses:* [[§30 Boundedness and Continuity#^thm-30-8|§30.8]], [[§46 The Transpose#^prop-46-9|§46.9]], [[§49 Elementary Spectral Theory#^lem-49-2|§49.2]]
+*Uses:* [[§30 Boundedness and Continuity#^thm-30-8|§30.8]], [[§46 The Transpose#^prop-46-11|§46.11]], [[§49 Elementary Spectral Theory#^lem-49-2|§49.2]]
 
 > [!remark]- Connections
 > - The scalar model: [[§73a The Geometric Series]] (Complex Variables).

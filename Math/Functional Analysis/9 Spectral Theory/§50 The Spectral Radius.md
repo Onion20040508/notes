@@ -261,13 +261,13 @@ The spectrum, the circle $C$ of radius $|\sigma(M)| + \varepsilon$ (dashed) and 
 ^cor-50-5
 
 > [!proof]+ Proof
-> (1) The first inequality is Part 1 of the proof of Theorem [[§50 The Spectral Radius#^thm-50-4|§50.4]]; the second is $\|M^n\| \le \|M\|^n$ (Proposition [[§46 The Transpose#^prop-46-9|§46.9]](1)). So $|\sigma(M)|$ is a lower bound of the numbers $\|M^n\|^{1/n}$, and by the theorem it is their limit; a lower bound that is also the limit is the infimum.
+> (1) The first inequality is Part 1 of the proof of Theorem [[§50 The Spectral Radius#^thm-50-4|§50.4]]; the second is $\|M^n\| \le \|M\|^n$ (Proposition [[§46 The Transpose#^prop-46-11|§46.11]](1)). So $|\sigma(M)|$ is a lower bound of the numbers $\|M^n\|^{1/n}$, and by the theorem it is their limit; a lower bound that is also the limit is the infimum.
 >
 > (2) This is the computation in the margin of the notes: $\|M^{2n}\| = \|M^n \cdot M^n\| \le \|M^n\|\, \|M^n\| = \|M^n\|^2$, so $\|M^{2n}\|^{1/(2n)} \le \bigl( \|M^n\|^2 \bigr)^{1/(2n)} = \|M^n\|^{1/n}$.
 
 ^pf-50-5
 
-*Uses:* [[§50 The Spectral Radius#^thm-50-4|§50.4]], [[§46 The Transpose#^prop-46-9|§46.9]]
+*Uses:* [[§50 The Spectral Radius#^thm-50-4|§50.4]], [[§46 The Transpose#^prop-46-11|§46.11]]
 
 > [!theorem] Corollary §50.6: Where the Series of the Resolvent Converges
 > Let $X \neq \{0\}$ be a Banach space over $\mathbb{C}$ and $M \in \mathcal{L}(X, X)$.
@@ -275,7 +275,7 @@ The spectrum, the circle $C$ of radius $|\sigma(M)| + \varepsilon$ (dashed) and 
 > 1. For every $\lambda$ with $|\lambda| > |\sigma(M)|$ the series $\sum_{n=0}^\infty \frac{M^n}{\lambda^{n+1}}$ converges in $\mathcal{L}(X, X)$, and its sum is $(\lambda I - M)^{-1}$.
 > 2. For every $\lambda \neq 0$ with $|\lambda| < |\sigma(M)|$ the series does not converge.
 >
-> *Source: not from lecture · filled in*
+> *Source: HW12, Problem 5 · filled in*
 
 ^cor-50-6
 

@@ -11,11 +11,15 @@ tags: [group-theory, math493]
 
 > [!definition] Definition §11.1: Disjoint Cycles
 > Two cycles $(a_1\ \cdots\ a_r)$ and $(b_1\ \cdots\ b_s)$ are **disjoint** if they move no common element: $\{a_i\} \cap \{b_j\} = \varnothing$. More generally, a family of cycles is disjoint if no element of $\{1, \ldots, n\}$ appears in two of them.
+>
+> *Source: not from class; attribution uncertain*
 
 ^def-11-1
 
 > [!theorem] Lemma §11.1: An $r$-Cycle Has Order $r$
 > An $r$-cycle $c = (a_1\ \cdots\ a_r)$ has order $r$.
+>
+> *Source: not from class; attribution uncertain*
 
 ^lem-11-1
 
@@ -28,6 +32,8 @@ tags: [group-theory, math493]
 
 > [!theorem] Lemma §11.2: Disjoint Cycles Commute
 > If $c$ and $d$ are disjoint cycles, then $cd = dc$.
+>
+> *Source: not from class; attribution uncertain*
 
 ^lem-11-2
 
@@ -66,6 +72,8 @@ tags: [group-theory, math493]
 > $$ \sigma = (1\,5\,4)(3\,7\,6), $$
 >
 > with $2$ fixed and omitted. Its inverse reverses each loop: $\sigma^{-1} = (1\,4\,5)(3\,6\,7)$. A single loop through all of $\{1,2,3,4\}$, such as $(2\,3\,1\,4)$, unrolls to $2\mapsto3,\ 3\mapsto1,\ 1\mapsto4,\ 4\mapsto2$; by convention it is written starting at its smallest entry, $(1\,4\,2\,3)$.
+>
+> *Source: not from class*
 
 ^ex-11-1
 
@@ -81,14 +89,18 @@ tags: [group-theory, math493]
 > 1. $\sigma^{-1} = c_1^{-1} \cdots c_k^{-1}$, where the inverse of a cycle is the same loop traversed backwards: $(a_1\ a_2\ \cdots\ a_r)^{-1} = (a_r\ \cdots\ a_2\ a_1)$.
 > 2. $\sigma^m = c_1^m c_2^m \cdots c_k^m$ for all $m \in \mathbb{Z}$.
 > 3. The order of $\sigma$ is $\operatorname{lcm}(r_1, \ldots, r_k)$.
+>
+> *Source: not from class; attribution uncertain*
 
 ^prop-11-4
 
 > [!proof]+ Proof
 > *Idea:* Disjoint cycles commute and move disjoint sets, so $\sigma^m = e$ iff every $c_i^m = e$.
 >
-> (1) Since the $c_i$ commute, $(c_1 \cdots c_k)(c_1^{-1} \cdots c_k^{-1}) = e$ after pairing each $c_i$ with $c_i^{-1}$; the formula for a cycle's inverse is read off by reversing arrows. (2) Commuting factors can be regrouped: $(c_1 \cdots c_k)^m = c_1^m \cdots c_k^m$. (3) Since the $c_i^m$ act on disjoint sets, $\sigma^m = e$ iff each $c_i^m = e$, iff $r_i \mid m$ for every $i$, iff $\operatorname{lcm}(r_1, \ldots, r_k) \mid m$. The least such positive $m$ is the lcm.
+> (1) Since the $c_i$ commute, $(c_1 \cdots c_k)(c_1^{-1} \cdots c_k^{-1}) = e$ after pairing each $c_i$ with $c_i^{-1}$; the formula for a cycle's inverse is read off by reversing arrows. (2) Commuting factors can be regrouped: $(c_1 \cdots c_k)^m = c_1^m \cdots c_k^m$. (3) Since the $c_i^m$ act on disjoint sets, $\sigma^m = e$ iff each $c_i^m = e$, iff $r_i \mid m$ for every $i$ (by the proof of Lemma [[§11 Disjoint Cycle Decomposition#^lem-11-1|§11.1]], $c_i^m$ sends $a_j \mapsto a_{j+m}$, indices modulo $r_i$, so $c_i^m = e$ iff $r_i \mid m$), iff $\operatorname{lcm}(r_1, \ldots, r_k) \mid m$. The least such positive $m$ is the lcm.
 
 ^pf-11-4
+
+*Uses:* [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]], [[§11 Disjoint Cycle Decomposition#^lem-11-1|§11.1]], [[§4 Subgroups#^lem-4-4|§4.4]], [[§4 Subgroups#^def-4-7|Def. §4.7]], [[§2 First Consequences of the Axioms#^cor-2-5|§2.5]]
 
 *Uses:* [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]], [[§11 Disjoint Cycle Decomposition#^lem-11-1|§11.1]], [[§4 Subgroups#^lem-4-4|§4.4]], [[§4 Subgroups#^def-4-7|Def. §4.7]], [[§2 First Consequences of the Axioms#^cor-2-5|§2.5]]

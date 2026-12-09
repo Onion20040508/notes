@@ -512,3 +512,34 @@ The closest points of the half-plane $K = \{x_1 \ge 1\}$ to $x_0 = 0$ are where 
 ^pf-ex-44-4
 
 *Uses:* [[§30 Boundedness and Continuity#^prop-30-2|§30.2]], [[§31 Dual Spaces#^prop-31-5|§31.5]], [[§31 Dual Spaces#^ex-31-2|Ex. §31.2]]
+
+## Bounded Functionals Attain Their Extremes on Bounded Closed Convex Sets
+
+> [!theorem] Proposition §44.12: A Bounded Functional Attains its Maximum and Minimum on a Bounded Closed Convex Set
+> Let $X$ be a reflexive Banach space, $K$ a nonempty bounded closed convex subset of $X$, and $\ell \in X'$. Then there are $x_+, x_- \in K$ with
+>
+> $$
+> \operatorname{Re} \ell(x_-) \le \operatorname{Re} \ell(x) \le \operatorname{Re} \ell(x_+) \qquad \text{for all } x \in K .
+> $$
+>
+> Over $\mathbb{R}$, $\operatorname{Re} \ell = \ell$: $\ell$ attains its maximum and its minimum on $K$.
+>
+> *Source: HW11, Problem 5 · filled in*
+
+^prop-44-12
+
+> [!proof]+ Proof
+> *The supremum is finite.* $K$ is bounded, say $\|x\| \le R$ for $x \in K$, so $\operatorname{Re} \ell(x) \le |\ell(x)| \le \|\ell\|\, R$, and $s = \sup_{x \in K} \operatorname{Re} \ell(x)$ is a real number ($K \neq \varnothing$).
+>
+> *A maximizing sequence.* Choose $x_n \in K$ with $\operatorname{Re} \ell(x_n) \to s$. By Corollary [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], $K$ is weakly sequentially compact: a subsequence converges weakly to some $x_+ \in K$, $x_{n_k} \rightharpoonup x_+$. By the definition of weak convergence (Definition [[§43 Weak and Weak-Star Convergence#^def-43-1|§43.1]]), $\ell(x_{n_k}) \to \ell(x_+)$, hence $\operatorname{Re} \ell(x_{n_k}) \to \operatorname{Re} \ell(x_+)$, and so $\operatorname{Re} \ell(x_+) = s$: the supremum is a maximum.
+>
+> *The minimum.* Apply this to $-\ell \in X'$: there is $x_- \in K$ with $\operatorname{Re}(-\ell)(x_-) = \sup_K \operatorname{Re}(-\ell)$, that is, $\operatorname{Re} \ell(x_-) = \inf_K \operatorname{Re} \ell$.
+
+^pf-44-12
+
+*Uses:* [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], [[§43 Weak and Weak-Star Convergence#^def-43-1|Def. §43.1]]
+
+> [!remark] Remark: Which Hypotheses Matter
+> Over $\mathbb{C}$ the values $\ell(x)$ are complex numbers, which have no maximum; the homework's “maximal and minimal values” are read as those of $\operatorname{Re} \ell$ (equivalently, of $\ell$ over $\mathbb{R}$). The proof is that of Theorem [[§44 Weak Sequential Compactness#^thm-44-10|§44.10]]: a minimizing or maximizing sequence, a weakly convergent subsequence, and a quantity that is continuous along weakly convergent sequences. Reflexivity cannot be dropped: in $C[0,1]$, which is not reflexive, the functional $\ell(x) = \int_0^1 (t - \frac12)\, x(t)\, dt$ does not attain its supremum $\frac14$ on the closed unit ball (Example [[§31 Dual Spaces#^ex-31-2|§31.2]]; the ball is symmetric, so $\sup \ell = \sup |\ell| = \|\ell\|$). Boundedness of $K$ cannot be dropped either: on $K = X \neq \{0\}$ a nonzero $\ell$ is unbounded.
+
+^rem-44-3

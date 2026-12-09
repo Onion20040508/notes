@@ -96,7 +96,7 @@ The linearity axioms say exactly that, for each fixed $g$, the map $v \mapsto g 
 >
 > using the action axiom for $X$.
 >
-> **(2)** $(1\,2\,3)$ sends $e_1 \mapsto e_2$, $e_2 \mapsto e_3$, $e_3 \mapsto e_1$; these are the three columns. For $X = \{1, \ldots, n\}$ and $G = S_n$, $\rho(\sigma)$ is the permutation matrix $M(\sigma)$ (Definition [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-6|§20.6]]), and the homomorphism $\sigma \mapsto M(\sigma)$ found there is this representation.
+> **(2)** $(1\,2\,3)$ sends $e_1 \mapsto e_2$, $e_2 \mapsto e_3$, $e_3 \mapsto e_1$; these are the three columns, as for the permutation matrix $M\big((1\,2\,3)\big)$ (Definition [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-6|§20.6]]).
 
 ^pf-61-2
 
@@ -192,7 +192,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 *(Not from lecture; figure added.)* The case $3 = 0$: the $27$ vectors of $\mathbb{F}_3^3$, coordinates $0, 1, 2$. The nine vectors with $x + y + z = 0$ form $U_2$ (blue), and the three multiples of $(1,1,1)$, which make up $U_1$ (red rings), all lie among them. So $U_1 \subseteq U_2$, $U_1 + U_2 = U_2 \neq \mathbb{F}_3^3$, and the decomposition fails.
 
 > [!remark] Remark: Why This Is “Tricky”
-> The worksheet did not say what the field is, and the answer depends on it. The lecturer's point: subrepresentations and decompositions into them are very useful, but there are subtleties, and fields in which $3 = 0$ (or $p = 0$) are part of the course. Two further observations (not from class): over $\mathbb{F}_3$, the “orthogonal complement” $U_2$ of $U_1$ contains $U_1$, so complements for a dot product need not be complements in the sense of direct sums over arbitrary fields, which is why WS 14 works over $\mathbb{R}$ ([[§63 Invariant Inner Products and Maschke over ℝ|§63]]). And $|S_3| = 6$, so Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) guarantees a complement whenever $6 \neq 0$ in $k$. Over $\mathbb{F}_2$ its hypothesis fails, yet $3 = 1 \neq 0$ and the decomposition still holds: Maschke's condition is sufficient, not necessary.
+> The worksheet did not say what the field is, and the answer depends on it. The lecturer's point: subrepresentations and decompositions into them are very useful, but there are subtleties, and fields in which $3 = 0$ (or $p = 0$) are part of the course. Two further observations (not from class): over $\mathbb{F}_3$, the “orthogonal complement” $U_2$ of $U_1$ contains $U_1$, so complements for a dot product need not be complements in the sense of direct sums over arbitrary fields, which is why WS 14 works over $\mathbb{R}$ ([[§63 Invariant Inner Products and Maschke over ℝ|§63]]). And $|S_3| = 6$, so Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) guarantees a complement whenever $6 \neq 0$ in $k$. Over $\mathbb{F}_2$ its hypothesis fails, yet the decomposition still holds (Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-5|§62.5]]).
 >
 > *Source: lecture 11/2; the last two observations not from class*
 
@@ -303,7 +303,6 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > 1. If $\varphi: U \to V$ and $\psi: V \to W$ are homomorphisms of $G$-representations, then so is $\psi \circ \varphi: U \to W$. If $\varphi$ and $\psi$ are isomorphisms, then so is $\psi \circ \varphi$.
 > 2. If $\varphi: U \to V$ is an isomorphism of $G$-representations, then so is $\varphi^{-1}: V \to U$.
 > 3. Being isomorphic is an equivalence relation on representations of $G$: $U \cong U$; if $U \cong V$, then $V \cong U$; if $U \cong V$ and $V \cong W$, then $U \cong W$.
-> 4. If $U \cong V$ and $U$ is simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]), then $V$ is simple.
 >
 > *Source: not from class; used in [[§70 Schur's Lemma and Multiplicities|§70]]*
 
@@ -321,7 +320,5 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > **(2)** The inverse of an invertible linear map is linear. Let $g \in G$ and $v \in V$. Then $\varphi\big(g\varphi^{-1}(v)\big) = g\,\varphi\big(\varphi^{-1}(v)\big) = gv$, and applying $\varphi^{-1}$ to both sides gives $g\varphi^{-1}(v) = \varphi^{-1}(gv)$. So $\varphi^{-1}$ is a homomorphism of $G$-representations, and it is invertible, with inverse $\varphi$.
 >
 > **(3)** The identity $U \to U$ is an isomorphism of $G$-representations, so $U \cong U$. Symmetry is (2), and transitivity is (1).
->
-> **(4)** Let $\varphi: U \to V$ be an isomorphism. Since $U \neq \{0\}$ and $\varphi$ is injective, $V \neq \{0\}$. Let $V' \subseteq V$ be a subrepresentation. Its preimage $\varphi^{-1}(V') = \{u \in U : \varphi(u) \in V'\}$ is a subspace of $U$, because $\varphi$ is linear, and it is $G$-stable: if $\varphi(u) \in V'$, then $\varphi(gu) = g\varphi(u) \in V'$. So $\varphi^{-1}(V')$ is a subrepresentation of $U$, hence equal to $\{0\}$ or to $U$. Since $\varphi$ is surjective, $V' = \varphi\big(\varphi^{-1}(V')\big)$, which is $\varphi(\{0\}) = \{0\}$ or $\varphi(U) = V$. So $V$ has exactly the two subrepresentations $\{0\}$ and $V$.
 
 ^pf-61-6

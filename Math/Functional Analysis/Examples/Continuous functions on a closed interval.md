@@ -33,7 +33,7 @@ The space $C[a,b]$ of continuous functions $f : [a,b] \to \mathbb{F}$, the first
 - The powers $t^n$ have no weak limit in $C[0,1]$ ([[§43 Weak and Weak-Star Convergence#^ex-43-3|§43]])
 - A closed convex set in $C[0,1]$ with no point closest to $0$ ([[§44 Weak Sequential Compactness#^ex-44-4|§44]])
 - Multiplication by $t$ on $C[0,1]$: the spectrum is $[0,1]$, all of it residual ([[§48 The Resolvent and the Spectrum#^ex-48-3|§48]])
-- An integral operator with continuous kernel is compact on $C(\Omega)$ ([[§51 Compact Operators#^ex-51-4|§51]])
+- An integral operator with continuous kernel is compact on $C(\Omega)$ ([[§51 Compact Operators#^ex-51-5|§51]])
 
 ## $C[a,b]$ with the supremum norm is a Banach space
 ![[§12 Completeness#^thm-12-1]]
@@ -111,4 +111,4 @@ The space $C[a,b]$ of continuous functions $f : [a,b] \to \mathbb{F}$, the first
 ![[§48 The Resolvent and the Spectrum#^ex-48-3]]
 
 ## An integral operator with continuous kernel is compact on $C(\Omega)$
-![[§51 Compact Operators#^ex-51-4]]
+![[§51 Compact Operators#^ex-51-5]]

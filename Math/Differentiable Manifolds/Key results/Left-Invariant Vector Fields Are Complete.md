@@ -21,6 +21,7 @@ tags: [differentiable-manifolds, hub]
 - [[§71 The Exponential Map#^cor-71-9|Corollary §71.9: The Exponential Map of a Lie Subgroup]]
 - [[§71 The Exponential Map#^cor-71-10|Corollary §71.10: Lie Group Morphisms Commute with the Exponential Map]]
 - [[§71 The Exponential Map#^prop-71-11|Proposition §71.11: Integral Curves of Left-Invariant Fields on a Linear Group]]
+- [[§72 Lie Derivatives#^cor-72-14|Corollary §72.14: The Exponential of a Sum of Commuting Elements]]
 
 ## Connections
 - TODO

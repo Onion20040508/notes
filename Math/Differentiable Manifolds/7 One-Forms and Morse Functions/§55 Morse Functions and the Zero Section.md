@@ -82,6 +82,8 @@ $$
 
 *Uses:* [[§52 The Cotangent Bundle#^cor-52-3|§52.3]], [[§33 Covectors in Coordinates#^cor-33-2|§33.2]], [[§33 Covectors in Coordinates#^lem-33-1|§33.1]], [[§37 Regular Submanifolds#^def-37-3|Def. §37.3]], [[§37 Regular Submanifolds#^def-37-2|Def. §37.2]], [[§53 One-Forms#^prop-53-1|§53.1]], [[§30 The Differential in Coordinates#^thm-30-2|§30.2]], [[§37 Regular Submanifolds#^prop-37-9|§37.9]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8|§29.8]], [[§45 Fibrations#^def-45-5|Def. §45.5]]
 
+## The Conormal Bundle
+
 The zero section is the first of a family of submanifolds of $T^{\ast}M$, one for each regular submanifold $S$ of $M$: put all the conormal spaces of $S$ together, as the cotangent spaces are put together in $T^{\ast}M$. *(Not from the assignment; the conormal spaces are those of [[§37 Regular Submanifolds|§37]], see the remark [[§39 Transversality and Lagrange Multipliers#^rem-39-2|The Conormal Bundle]] in [[§39 Transversality and Lagrange Multipliers|§39]].)*
 
 > [!definition] Definition §55.1: Conormal Bundle
@@ -148,7 +150,7 @@ The dimension of $N^{\ast}S$ is $m$ whatever the codimension $k$ of $S$ is (Prop
 ^ex-55-2
 
 > [!remark] Remark: The Conormal Bundle Is Lagrangian
-> In the language of symplectic geometry, of which these notes have only the beginnings (Theorem [[§81 The Exterior Derivative#^thm-81-13|§81.13]], [[§87 Symplectic and Hamiltonian Vector Fields|§87]]), $N^{\ast}S$ is a Lagrangian submanifold of $T^{\ast}M$ — the cotangent side where, as the remark [[§37 Regular Submanifolds#^rem-37-1|No Normal Vectors Without a Metric]] notes, Hamiltonian mechanics takes place.
+> In the language of symplectic geometry, of which these notes have only the beginnings (Theorem [[§81 The Exterior Derivative#^thm-81-15|§81.15]], [[§88 Symplectic and Hamiltonian Vector Fields|§88]]), $N^{\ast}S$ is a Lagrangian submanifold of $T^{\ast}M$ — the cotangent side where, as the remark [[§37 Regular Submanifolds#^rem-37-1|No Normal Vectors Without a Metric]] notes, Hamiltonian mechanics takes place.
 >
 > *Source: not from the assignment*
 
@@ -179,7 +181,7 @@ The dimension of $N^{\ast}S$ is $m$ whatever the codimension $k$ of $S$ is (Prop
 *Uses:* [[§36 Submersions#^def-36-5|Def. §36.5]], [[§55 Morse Functions and the Zero Section#^def-55-1|Def. §55.1]], [[§39 Transversality and Lagrange Multipliers#^prop-39-6|§39.6]]
 
 > [!remark] Remark: Critical Points and the Zero Section
-> For $S = M$ the conormal bundle is the zero section (Example [[§55 Morse Functions and the Zero Section#^ex-55-1|§55.1]]), and Corollary [[§55 Morse Functions and the Zero Section#^cor-55-3|§55.3]] reads $\operatorname{Crit}(\Phi) = s_\Phi^{-1}(\mathcal{Z})$: this is the starting point of the next subsection, Proposition [[§55 Morse Functions and the Zero Section#^prop-55-7|§55.7]](1) later in this section, where $s_\Phi$ is transverse to the zero section exactly when $\Phi$ is a Morse function (Theorem [[§55 Morse Functions and the Zero Section#^thm-55-8|§55.8]]). For $S = G^{-1}(0)$ the corollary is the theorem on Lagrange multipliers, read in $N^{\ast}S$ (Corollary [[§55 Morse Functions and the Zero Section#^cor-55-4|§55.4]]).
+> For $S = M$ the conormal bundle is the zero section (Example [[§55 Morse Functions and the Zero Section#^ex-55-1|§55.1]]), and Corollary [[§55 Morse Functions and the Zero Section#^cor-55-3|§55.3]] reads $\operatorname{Crit}(\Phi) = s_\Phi^{-1}(\mathcal{Z})$: this is Proposition [[§55 Morse Functions and the Zero Section#^prop-55-7|§55.7]](1) below, the starting point of Theorem [[§55 Morse Functions and the Zero Section#^thm-55-8|§55.8]]: $s_\Phi$ is transverse to the zero section exactly when $\Phi$ is a Morse function. For $S = G^{-1}(0)$ the corollary is the theorem on Lagrange multipliers, read in $N^{\ast}S$ (Corollary [[§55 Morse Functions and the Zero Section#^cor-55-4|§55.4]]).
 >
 > *Source: not from the assignment*
 
@@ -201,6 +203,8 @@ The dimension of $N^{\ast}S$ is $m$ whatever the codimension $k$ of $S$ is (Prop
 ^pf-55-4
 
 *Uses:* [[§55 Morse Functions and the Zero Section#^def-55-1|Def. §55.1]], [[§39 Transversality and Lagrange Multipliers#^prop-39-7|§39.7]], [[§55 Morse Functions and the Zero Section#^cor-55-3|§55.3]], [[§39 Transversality and Lagrange Multipliers#^thm-39-8|§39.8]]
+
+## The Vertical Space Along the Zero Section
 
 > [!theorem] Lemma §55.5: The Fibre Inclusion of $T^{\ast}M$
 > Let $p \in M$, give $T_p^{\ast}M$ its standard smooth structure (Definition [[§22 The Differential of a Map Between Vector Spaces#^def-22-4|§22.4]]), and let $(U, \varphi = (x^1, \ldots, x^m))$ be a chart at $p$. Then $L_p : T_p^{\ast}M \to \mathbb{R}^m$, $L_p(\eta) = (\eta_1, \ldots, \eta_m)$ with $\eta_j = \eta\big(\partial/\partial x^j|_p\big)$, is a smooth chart of $T_p^{\ast}M$, and the fibre inclusion
@@ -588,11 +592,13 @@ $$
 the first sum does not vanish in general, so the matrix does not transform like a quadratic form unless the first partials $\partial f/\partial y^j$ are zero (Proposition [[§54 Critical Points and the Hessian#^prop-54-2|§54.2]]).
 
 > [!remark] Remark: Natural Is Not Canonical
-> Natural is not the same thing as canonical. *Canonical* means that this is how it is done by convention: one follows the canon, an established set of traditions. *Natural* means that it is not a convention: the object is simply there in the mathematical world. The splitting $T_{(p,0)}(T^{\ast}M) = T_pM \oplus T_p^{\ast}M$ is natural, not canonical.
+> Natural is not the same thing as canonical. *Canonical* means that this is how it is done by convention: one follows the canon, an established set of traditions. *Natural* means that it is not a convention: the object is simply there in the mathematical world. The splitting $T_{(p,0)}(T^{\ast}M) = T_pM \oplus T_p^{\ast}M$ is natural, not canonical. This is the lecture's usage. Elsewhere these notes use *canonical* in the common sense of “defined without choices” (for instance, $I_p/I_p^2$ is canonically the cotangent space, Theorem [[§34 The Cotangent Space from Germs#^thm-34-4|§34.4]]), which is what this remark calls *natural*.
 
 ^rem-55-4
 
-*Jets.* In the same direction: for every $k$ the quotient of germs by a power of $I_p$ makes sense, generalizing $T_p^{\ast}M \cong I_p/I_p^2$ (Theorem [[§34 The Cotangent Space from Germs#^thm-34-4|§34.4]]).
+## Jets and Taylor Polynomials
+
+*(Lecture 20, continued.)* In the same direction as the Hessian: for every $k$ the quotient of germs by a power of $I_p$ makes sense, generalizing $T_p^{\ast}M \cong I_p/I_p^2$ (Theorem [[§34 The Cotangent Space from Germs#^thm-34-4|§34.4]]).
 
 > [!definition] Definition §55.2: Jets
 > Let $p \in M$ and $k \ge 0$. The space of **$k$-jets** at $p$ is
@@ -601,7 +607,7 @@ the first sum does not vanish in general, so the matrix does not transform like 
 > J^k_p = C^\infty_p(M) \big/ I_p^{k+1},
 > $$
 >
-> where $I_p^{k+1}$ is spanned by products of $k + 1$ germs vanishing at $p$. The class of a germ is its $k$-jet.
+> where $C^\infty_p(M)$ is the algebra of germs at $p$ (Definition [[§27 Germs#^def-27-2|§27.2]]) and $I_p^{k+1}$ is the set of all finite sums of products $\gamma_1 \cdots \gamma_{k+1}$ of $k + 1$ elements of $I_p$ (Definition [[§28 Derivations and the Abstract Tangent Space#^def-28-3|§28.3]]), the germs vanishing at $p$, the empty sum $0$ included; for $k = 1$ this is $I_p^2$ (Definition [[§28 Derivations and the Abstract Tangent Space#^def-28-4|§28.4]]). It is a linear subspace of $C^\infty_p(M)$, since a sum of such sums is one, and $c\,\gamma_1 \cdots \gamma_{k+1} = (c\,\gamma_1)\,\gamma_2 \cdots \gamma_{k+1}$ with $c\,\gamma_1 \in I_p$ (Lemma [[§28 Derivations and the Abstract Tangent Space#^lem-28-1|§28.1]]); so the quotient is a vector space. The class of a germ is its $k$-jet.
 
 ^def-55-2
 

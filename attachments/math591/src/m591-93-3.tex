@@ -5,6 +5,6 @@
 \foreach \k/\lab in {6.2832/2\pi, 12.5664/4\pi} { \draw[gray!60] (\k,-0.4) -- (\k,0.4); \node[font=\scriptsize, below] at (\k,-0.4) {$\lab$}; }
 \draw[dashed, gray!60, domain=0:12.5664] plot (\x, {2*\x});
 \draw[thick, blue!70!black, domain=0:12.5664, samples=150, smooth] plot (\x, {2*\x + 1.6*sin(3*\x r) + 1.0*cos(\x r) - 1.0});
-\node[font=\scriptsize, gray!60!black, anchor=west] at (9.6,16.5) {$2t$};
+\node[font=\scriptsize, gray!60!black, anchor=south east] at (9.8,19.7) {$2t$};
 \node[font=\scriptsize, blue!70!black, anchor=west] at (1.2,22) {$\tilde F(t) = 2t + h(t)$};
 \end{tikzpicture}

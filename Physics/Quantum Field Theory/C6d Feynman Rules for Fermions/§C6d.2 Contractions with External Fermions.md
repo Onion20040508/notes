@@ -184,7 +184,7 @@ A scalar field in $\hat H_I$ that meets an external particle produces its wave f
 ^thm-c6d-2-2
 
 > [!derivation]- Derivation
-> Write $[A, B\}_\epsilon = AB - \epsilon BA$ with $\epsilon = -1$ if $A$ and $B$ are both fermion operators and $\epsilon = +1$ otherwise ([[§C6d.3 Wick's Theorem with Fermions and the Contraction Rule#^thm-c6d-3-2|Theorem §C6d.3.2]]'s conventions); $[F, \hat c^\dagger\}_\epsilon$ is a $c$-number for every frequency part $F$ and creation operator $\hat c^\dagger$ ([[§C5b.2 Mode Expansion and the Anticommutator Algebra#^thm-c5b-2-4|Theorem §C5b.2.4]], [[§C2a.2 Mode Expansion and the Mode Algebra#^thm-c2a-2-6|Theorem §C2a.2.6]]).
+> Write $[A, B\}_\epsilon = AB - \epsilon BA$ with $\epsilon = -1$ if $A$ and $B$ are both fermion operators and $\epsilon = +1$ otherwise; $[F, \hat c^\dagger\}_\epsilon$ is a $c$-number for every frequency part $F$ and creation operator $\hat c^\dagger$ ([[§C5b.2 Mode Expansion and the Anticommutator Algebra#^thm-c5b-2-4|Theorem §C5b.2.4]], [[§C2a.2 Mode Expansion and the Mode Algebra#^thm-c2a-2-6|Theorem §C2a.2.6]]).
 >
 > **Step 1** (the innermost field). Move $F_1$ to the right through the creation operators:
 >
@@ -293,7 +293,7 @@ A scalar field in $\hat H_I$ that meets an external particle produces its wave f
 > [!derivation]- Derivation
 > **Step 1** (indices at a vertex). The vertex $\hat{\bar\psi}_c(z)\hat\psi_c(z)$ ([[§C6d.1 Yukawa Theory#^thm-c6d-1-3|Theorem §C6d.1.3]]) joins the index of its incoming line (the $\hat\psi_c$ leg, arrow in) to that of its outgoing line (the $\hat{\bar\psi}_c$ leg, arrow out) by $\delta$.
 >
-> **Step 2** (indices of the pieces). An internal line from $\hat{\bar\psi}_b(y)$ to $\hat\psi_a(x)$ is $S_F(x - y)_{ab}$ ([[§C6d.3 Wick's Theorem with Fermions and the Contraction Rule#^def-c6d-3-1|Def. §C6d.3.1]]): first index at the arrow's head, second at its tail. External contractions ([[§C6d.2 Contractions with External Fermions#^thm-c6d-2-1|Theorem §C6d.2.1]]): $\hat{\bar\psi}_a$ gives a row component $\bar u_a$ or $\bar v_a$; $\hat\psi_a$ gives a column component $u_a$ or $v_a$.
+> **Step 2** (indices of the pieces). An internal line from $\hat{\bar\psi}_b(y)$ to $\hat\psi_a(x)$ is $S_F(x - y)_{ab} = \langle0|T\hat\psi_a(x)\hat{\bar\psi}_b(y)|0\rangle$ ([[§C5b.8 Green's Functions and the Dirac Feynman Propagator#^thm-c5b-8-3|Theorem §C5b.8.3]]; as a contraction, used next in [[§C6d.3 Wick's Theorem with Fermions and the Contraction Rule#^def-c6d-3-1|Def. §C6d.3.1]]): first index at the arrow's head, second at its tail. External contractions ([[§C6d.2 Contractions with External Fermions#^thm-c6d-2-1|Theorem §C6d.2.1]]): $\hat{\bar\psi}_a$ gives a row component $\bar u_a$ or $\bar v_a$; $\hat\psi_a$ gives a column component $u_a$ or $v_a$.
 >
 > **Step 3** (assemble). Follow an open line against its arrow from its head: the outgoing end contributes $\bar w_{e}$ (row; $\hat{\bar\psi}_e(z_k)$ at the last vertex $z_k$); the vertex $z_k$ passes $e$ to its $\hat\psi_e(z_k)$, contracted with $\hat{\bar\psi}_d(z_{k-1})$: $S_F(z_k - z_{k-1})_{ed}$; and so on down to the first vertex $z_1$, whose $\hat\psi_c(z_1)$ meets the incoming end, $w'_c$ (column). Summing over repeated indices,
 >

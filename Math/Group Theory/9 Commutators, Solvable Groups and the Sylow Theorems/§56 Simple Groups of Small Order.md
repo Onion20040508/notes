@@ -10,7 +10,7 @@ tags: [group-theory, math493]
 *Source: Lecture and slides (Fri Oct 23). Reference: not covered in the Pinter chapters used so far.*
 
 > [!remark] Remark: The Game
-> Which numbers $n \leq 100$ are the order of a simple group? The slides list $n = 2, \ldots, 100$ and mark each $n$ with the test that rules it out: *prime*; $\clubsuit$, a prime power (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]]); $\diamondsuit p$, a prime $p$ for which $n_p = 1$ is forced (Corollary [[§56 Simple Groups of Small Order#^cor-56-5|§56.5]]); $\blacksquare p$, a prime $p$ for which $|G|$ does not divide $n_p!$ (Proposition [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]]). After these tests only $30$, $56$, $60$ and $90$ survive. The orders $30$, $56$ and $90$ are ruled out on the homework, and $60$ is the order of $A_5$.
+> Which numbers $n \leq 100$ are the order of a simple group? The slides list $n = 2, \ldots, 100$ and mark each $n$ with the test that settles it: *prime*, where $G \cong \mathbb{Z}/p\mathbb{Z}$ is simple (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]](2)); the other tests rule $n$ out: $\clubsuit$, a prime power (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]]); $\diamondsuit p$, a prime $p$ for which $n_p = 1$ is forced (Corollary [[§56 Simple Groups of Small Order#^cor-56-2|§56.2]]); $\blacksquare p$, a prime $p$ for which $|G|$ does not divide $n_p!$ for any allowed $n_p > 1$ (Proposition [[§56 Simple Groups of Small Order#^prop-56-4|§56.4]]). After these tests, besides the primes, only $30$, $56$, $60$ and $90$ survive. The orders $30$, $56$ and $90$ are ruled out on the homework, and $60$ is the order of $A_5$.
 >
 > *Source: lecture 10/23*
 
@@ -18,7 +18,7 @@ tags: [group-theory, math493]
 
 ![[m493-53-1.svg]]
 
-*(Not from lecture; figure added.)* The slides' table, recomputed: each $n \leq 100$ is coloured by the first test that rules it out, in the order prime, $\clubsuit$, $\diamondsuit p$, $\blacksquare p$. Exactly $30$, $56$, $60$ and $90$ survive. ($18$ is $\diamondsuit 3$, as corrected in lecture.)
+*(Not from lecture; figure added.)* The slides' table, recomputed: each $n \leq 100$ is coloured by the first test that rules it out, in the order prime, $\clubsuit$, $\diamondsuit p$, $\blacksquare p$. Exactly $30$, $56$, $60$ and $90$ survive. ($18$ is $\diamondsuit 3$, as corrected in lecture. Transcription note: the slides also leave $96$ unmarked, though it is $\blacksquare 2$; mark $72$ as $\blacksquare 2$, though $72 \mid 9!$ and only $\blacksquare 3$ applies; and write $\diamondsuit 34$ for $\diamondsuit 17$.)
 
 > [!theorem] Proposition §56.1: Primes and Prime Powers
 > 1. The trivial group is not simple.
@@ -36,135 +36,48 @@ tags: [group-theory, math493]
 >
 > **(2)** A group of prime order is cyclic, hence $\cong \mathbb{Z}/p\mathbb{Z}$ (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-7|§29.7]]), and it is simple by Theorem [[§43 Simple Groups#^thm-43-1|§43.1]].
 >
-> **(3)** The center $Z(G) = \{z \in G : zg = gz \text{ for all } g \in G\}$ (Definition [[§35 The Center#^def-35-2|§35.2]]) is nontrivial by Theorem [[§35 The Center#^thm-35-3|§35.3]], and it is normal in $G$: for $z \in Z(G)$ and $g \in G$, $gzg^{-1} = z$. If $Z(G) \neq G$, then $Z(G)$ is a proper nontrivial normal subgroup, and $G$ is not simple. If $Z(G) = G$, then $G$ is abelian, and an abelian simple group has prime order (Theorem [[§43 Simple Groups#^thm-43-1|§43.1]]); but $|G| = p^k$ with $k \geq 2$ is not prime. Either way $G$ is not simple.
+> **(3)** The center $Z(G) = \{z \in G : zg = gz \text{ for all } g \in G\}$ (Definition [[§33 Conjugacy Classes#^def-33-5|§33.5]]) is nontrivial by Theorem [[§35 The Center#^thm-35-2|§35.2]], and it is normal in $G$: for $z \in Z(G)$ and $g \in G$, $gzg^{-1} = z$. If $Z(G) \neq G$, then $Z(G)$ is a proper nontrivial normal subgroup, and $G$ is not simple. If $Z(G) = G$, then $G$ is abelian, and an abelian simple group has prime order (Theorem [[§43 Simple Groups#^thm-43-1|§43.1]]); but $|G| = p^k$ with $k \geq 2$ is not prime. Either way $G$ is not simple.
 
 ^pf-56-1
 
-*Uses:* [[§43 Simple Groups#^def-43-1|Def. §43.1]], [[§29 The Index and Lagrange's Theorem#^thm-29-7|§29.7]], [[§43 Simple Groups#^thm-43-1|§43.1]], [[§35 The Center#^def-35-2|Def. §35.2]], [[§35 The Center#^thm-35-3|§35.3]]
+*Uses:* [[§43 Simple Groups#^def-43-1|Def. §43.1]], [[§29 The Index and Lagrange's Theorem#^thm-29-7|§29.7]], [[§43 Simple Groups#^thm-43-1|§43.1]], [[§33 Conjugacy Classes#^def-33-5|Def. §33.5]], [[§35 The Center#^thm-35-2|§35.2]]
 
 > [!remark] Remark: Notation for This Section
-> Throughout, $G$ is finite, $p$ is a prime dividing $|G|$, and $|G| = p^k m$ with $p \nmid m$. Write $n_p$ for the number of Sylow $p$-subgroups of $G$. $G$ acts on the set of Sylow $p$-subgroups by conjugation, $g \cdot P = gPg^{-1}$ (Lemma [[§56 Simple Groups of Small Order#^lem-56-2|§56.2]]), as in the proof of Theorem [[§55 The Sylow Theorems#^thm-55-9|§55.9]].
+> Throughout, $G$ is finite, $p$ is a prime dividing $|G|$, and $|G| = p^k m$ with $p \nmid m$. Write $n_p$ for the number of Sylow $p$-subgroups of $G$. $G$ acts on the set of Sylow $p$-subgroups by conjugation, $g \cdot P = gPg^{-1}$ (Lemma [[§55 The Sylow Theorems#^lem-55-9|§55.9]]), as in the proof of Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]].
+>
+> *Source: lecture and slides 10/23*
 
 ^rem-56-2
 
-> [!theorem] Lemma §56.2: Conjugation Permutes the Sylow $p$-Subgroups
-> If $P$ is a Sylow $p$-subgroup of $G$ and $g \in G$, then $gPg^{-1}$ is again a Sylow $p$-subgroup. Hence $g \cdot P = gPg^{-1}$ is an action of $G$ on the set of Sylow $p$-subgroups.
-
-^lem-56-2
-
-> [!proof]+ Proof
-> *Idea:* conjugation by $g$ is an automorphism, so it preserves subgroups and their orders.
->
-> Conjugation $c_g: x \mapsto gxg^{-1}$ is an isomorphism $G \to G$ (Conjugation Is an Automorphism, Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]]). So $gPg^{-1} = c_g(P)$ is a subgroup of $G$ (the image of a subgroup under a homomorphism, Proposition [[§15 Homomorphisms#^prop-15-4|§15.4]]), and $|gPg^{-1}| = |P| = p^k$ because $c_g$ is injective; hence $gPg^{-1}$ is a Sylow $p$-subgroup. The action axioms hold: $e \cdot P = P$, and $g \cdot (h \cdot P) = g(hPh^{-1})g^{-1} = (gh)P(gh)^{-1} = (gh) \cdot P$.
-
-^pf-56-2
-
-*Uses:* [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]], [[§15 Homomorphisms#^prop-15-4|§15.4]]
-
-> [!definition] Definition §56.1: Normalizer
-> Let $H \leq G$. The **normalizer** of $H$ in $G$ is
->
-> $$
-> N_G(H) = N(H) := \{ g \in G : gHg^{-1} = H \},
-> $$
->
-> the stabilizer of $H$ under the action of $G$ on its subgroups by conjugation.
->
-> *Source: lecture 10/23*
-
-^def-56-1
-
-> [!theorem] Proposition §56.3: Basic Properties of the Normalizer
-> Let $H \leq G$.
->
-> 1. $N(H)$ is a subgroup of $G$.
-> 2. $H \subseteq N(H)$.
-> 3. $H \trianglelefteq N(H)$.
-> 4. $H$ is normal in $G$ (Definition [[§38 Normal Subgroups#^def-38-1|§38.1]]) if and only if $N(H) = G$.
-
-^prop-56-3
-
-> [!proof]+ Proof
-> *Idea:* $N(H)$ is a stabilizer, and normality is the condition $gHg^{-1} = H$ for all $g$.
->
-> **(1)** $N(H)$ is the stabilizer of $H$ for the conjugation action of $G$ on its subgroups (Definition [[§56 Simple Groups of Small Order#^def-56-1|§56.1]]), and stabilizers are subgroups (Proposition [[§26 Stabilizers and Fixed Points#^prop-26-1|§26.1]]).
->
-> **(2)** For $h \in H$, $hHh^{-1} \subseteq H$ because $H$ is closed under products and inverses; applying this to $h^{-1}$ gives $h^{-1}Hh \subseteq H$, so $H = h(h^{-1}Hh)h^{-1} \subseteq hHh^{-1}$. Hence $hHh^{-1} = H$ and $h \in N(H)$.
->
-> **(3)** By (2), $H$ is a subgroup of $N(H)$, and for $g \in N(H)$, $gHg^{-1} = H$; in particular $ghg^{-1} \in H$ for all $h \in H$, which is normality of $H$ in $N(H)$.
->
-> **(4)** If $N(H) = G$, then $gHg^{-1} = H$ for all $g \in G$, so $H \trianglelefteq G$. Conversely, if $H \trianglelefteq G$, then $gHg^{-1} \subseteq H$ for every $g$, and applying this to $g^{-1}$ gives $H \subseteq gHg^{-1}$ as in (2); so $gHg^{-1} = H$ for every $g$, i.e. $N(H) = G$.
-
-^pf-56-3
-
-*Uses:* [[§56 Simple Groups of Small Order#^def-56-1|Def. §56.1]], [[§26 Stabilizers and Fixed Points#^prop-26-1|§26.1]]
-
-> [!theorem] Proposition §56.4: $n_p$ and the Normalizer
-> Let $P$ be a Sylow $p$-subgroup of $G$. Then $n_p = [G : N(P)]$, and
->
-> $$
-> m = [N(P) : P] \cdot n_p.
-> $$
->
-> In particular $n_p$ divides $m$ (Corollary [[§55 The Sylow Theorems#^cor-55-10|§55.10]]). Together with the Third Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-9|§55.9]]), $n_p \mid m$ and $n_p \equiv 1 \pmod p$.
->
-> *Source: lecture 10/23*
-
-^prop-56-4
-
-> [!proof]+ Proof
-> *Idea:* orbit–stabilizer for the single conjugation orbit, whose stabilizer is $N(P) \supseteq P$.
->
-> *(Board 10/23.)* Let $G$ act on the set of Sylow $p$-subgroups by conjugation. By the Second Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-6|§55.6]]), any two Sylow $p$-subgroups are conjugate, so there is only one orbit, of size $n_p$. The stabilizer of $P$ is $\operatorname{Stab}(P) = \{g \in G : gPg^{-1} = P\} = N(P)$ (Definition [[§56 Simple Groups of Small Order#^def-56-1|§56.1]]). By Orbit–Stabilizer (Theorem [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]]), $n_p = [G : N(P)]$, and using Lagrange (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]) for $P \leq N(P)$,
->
-> $$
-> p^k m = |G| = |N(P)| \cdot n_p = |P| \cdot [N(P) : P] \cdot n_p = p^k \, [N(P) : P] \cdot n_p.
-> $$
->
-> Cancelling $p^k$ gives $m = [N(P) : P] \cdot n_p$.
-
-^pf-56-4
-
-*Uses:* [[§55 The Sylow Theorems#^thm-55-6|§55.6]], [[§56 Simple Groups of Small Order#^def-56-1|Def. §56.1]], [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]
-
-> [!proof]+ Alternative proof that $n_p \mid m$ (number theory)
-> *(Board 10/23.)* From $n_p = [G : N(P)]$, $n_p$ divides $|G| = p^k m$. By the Third Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-9|§55.9]]) $n_p \equiv 1 \pmod p$, so $p \nmid n_p$; hence no factor of $p$ occurs in $n_p$, and $n_p$ divides $m$.
-
-^pf-56-4-2
-
-*Uses:* [[§55 The Sylow Theorems#^thm-55-9|§55.9]]
-
-![[m493-53-2.svg]]
-
-*(Not from lecture; figure added.)* Left: the chain $\{e\} \leq P \leq N(P) \leq G$ with its indices; the index $m$ of $P$ in $G$ splits as $[N(P) : P] \cdot n_p$. Right: $G$ permutes the Sylow $p$-subgroups $P_1, \ldots, P_{n_p}$ transitively by conjugation (Theorem [[§55 The Sylow Theorems#^thm-55-6|§55.6]]); the stabilizer of $P_1$ is $N(P_1)$, so the orbit has $[G : N(P_1)]$ points.
-
-> [!theorem] Corollary §56.5: A Unique Sylow Subgroup Rules Out Simplicity
+> [!theorem] Corollary §56.2: A Unique Sylow Subgroup Rules Out Simplicity
 > If $n_p = 1$, then the Sylow $p$-subgroup $P$ is normal in $G$. If moreover $|G|$ is not a power of $p$, then $\{e\} \neq P \neq G$, so $G$ is not simple.
 >
 > *Source: lecture 10/23*
 
-^cor-56-5
+^cor-56-2
 
 > [!proof]+ Proof
-> $P$ is normal by Corollary [[§55 The Sylow Theorems#^cor-55-7|§55.7]](2): $gPg^{-1}$ is a Sylow $p$-subgroup for every $g \in G$, and $P$ is the only one, so $gPg^{-1} = P$. Since $p$ divides $|G|$, $|P| = p^k > 1$; if $|G|$ is not a power of $p$, then $m > 1$, so $|P| = p^k < |G|$.
+> $P$ is normal by Corollary [[§55 The Sylow Theorems#^cor-55-8|§55.8]](2): $gPg^{-1}$ is a Sylow $p$-subgroup for every $g \in G$, and $P$ is the only one, so $gPg^{-1} = P$. Since $p$ divides $|G|$, $|P| = p^k > 1$; if $|G|$ is not a power of $p$, then $m > 1$, so $|P| = p^k < |G|$.
 
-^pf-56-5
+^pf-56-2
 
-*Uses:* [[§55 The Sylow Theorems#^cor-55-7|§55.7]]
+*Uses:* [[§55 The Sylow Theorems#^cor-55-8|§55.8]]
 
-> [!theorem] Corollary §56.6: The Sylow Test
+> [!theorem] Corollary §56.3: The Sylow Test
 > Let $n = p^k m$ with $p$ prime, $p \nmid m$ and $m > 1$ (that is, $n$ is not a power of $p$). If the only divisor $d$ of $m$ with $d \equiv 1 \pmod p$ is $d = 1$, then no group of order $n$ is simple.
+>
+> *Source: lecture and slides 10/23*
 
-^cor-56-6
+^cor-56-3
 
 > [!proof]+ Proof
 > *Idea:* the constraints on $n_p$ leave only $n_p = 1$.
 >
-> Let $|G| = n$. By Proposition [[§56 Simple Groups of Small Order#^prop-56-4|§56.4]], $n_p$ divides $m$ and $n_p \equiv 1 \pmod p$, so $n_p = 1$ by hypothesis. Since $|G|$ is not a power of $p$, Corollary [[§56 Simple Groups of Small Order#^cor-56-5|§56.5]] shows that $G$ is not simple.
+> Let $|G| = n$. By Corollary [[§55 The Sylow Theorems#^cor-55-12|§55.12]], $n_p$ divides $m$ and $n_p \equiv 1 \pmod p$, so $n_p = 1$ by hypothesis. Since $|G|$ is not a power of $p$, Corollary [[§56 Simple Groups of Small Order#^cor-56-2|§56.2]] shows that $G$ is not simple.
 
-^pf-56-6
+^pf-56-3
 
-*Uses:* [[§56 Simple Groups of Small Order#^prop-56-4|§56.4]], [[§56 Simple Groups of Small Order#^cor-56-5|§56.5]]
+*Uses:* [[§55 The Sylow Theorems#^cor-55-12|§55.12]], [[§56 Simple Groups of Small Order#^cor-56-2|§56.2]]
 
 This rules out a large part of the table.
 
@@ -176,7 +89,8 @@ This rules out a large part of the table.
 ^ex-56-1
 
 > [!example] Example §56.2: Four Orders That Survive the Sylow Test
-> The class split into four groups to compute the candidates for $n_p$, namely the divisors $d$ of $m$ with $d \equiv 1 \pmod p$:
+> For four orders, the candidates for $n_p$, namely the divisors $d$ of $m$ with $d \equiv 1 \pmod p$, are:
+>
 > | Order | $p$ | candidates for $n_p$ |
 > |---|---|---|
 > | $12 = 2^2 \cdot 3$ | $2$ | $1, 3$ |
@@ -194,7 +108,7 @@ This rules out a large part of the table.
 
 ^ex-56-2
 
-> [!theorem] Proposition §56.7: The Conjugation Homomorphism $G \to S_{n_p}$
+> [!theorem] Proposition §56.4: The Conjugation Homomorphism $G \to S_{n_p}$
 > Suppose $n_p > 1$. Numbering the Sylow $p$-subgroups $1, \ldots, n_p$, the conjugation action gives a homomorphism
 >
 > $$
@@ -205,16 +119,16 @@ This rules out a large part of the table.
 >
 > *Source: lecture 10/23*
 
-^prop-56-7
+^prop-56-4
 
 > [!proof]+ Proof
 > *Idea:* a [[§27 Orbits#^def-27-3|transitive action]] on $n_p > 1$ points is not trivial, so its kernel is a normal subgroup other than $G$.
 >
-> An action on a set with $n_p$ elements is a homomorphism to $S_{n_p}$ (Theorem [[§25 Actions#^thm-25-3|§25.3]]). By the Second Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-6|§55.6]]) the action is transitive, and there are $n_p > 1$ points, so some $g$ moves some point: $\varphi$ is not trivial, i.e. $\operatorname{Ker}\varphi \neq G$. Kernels are normal (Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]), so if $G$ is simple then $\operatorname{Ker}\varphi = \{e\}$, and $\varphi$ is injective. Then $G \cong \varphi(G) \leq S_{n_p}$ (First Isomorphism Theorem, Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]), so $|G|$ divides $|S_{n_p}| = n_p!$ by Lagrange (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]).
+> An action on a set with $n_p$ elements is a homomorphism to $S_{n_p}$ (Theorem [[§25 Actions#^thm-25-3|§25.3]]). By the Second Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-7|§55.7]]) the action is transitive, and there are $n_p > 1$ points, so some $g$ moves some point: $\varphi$ is not trivial, i.e. $\operatorname{Ker}\varphi \neq G$. Kernels are normal (Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]), so if $G$ is simple then $\operatorname{Ker}\varphi = \{e\}$, and $\varphi$ is injective. Then $G \cong \varphi(G) \leq S_{n_p}$ (First Isomorphism Theorem, Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]), so $|G|$ divides $|S_{n_p}| = n_p!$ by Lagrange (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]).
 
-^pf-56-7
+^pf-56-4
 
-*Uses:* [[§25 Actions#^thm-25-3|§25.3]], [[§55 The Sylow Theorems#^thm-55-6|§55.6]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]], [[§27 Orbits#^def-27-3|Def. §27.3]]
+*Uses:* [[§25 Actions#^thm-25-3|§25.3]], [[§55 The Sylow Theorems#^thm-55-7|§55.7]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]], [[§27 Orbits#^def-27-3|Def. §27.3]]
 
 > [!example] Example §56.3: Orders $12$ and $80$
 > 1. $|G| = 12$. If $n_2 = 1$, the Sylow $2$-subgroup is normal. If $n_2 = 3$, we get $\varphi: G \to S_3$, and $12 > 6 = |S_3|$, so $\varphi$ is not injective: $\operatorname{Ker}\varphi$ is a proper nontrivial normal subgroup. Either way $G$ is not simple. (Marked $\blacksquare 2$.)
@@ -226,52 +140,52 @@ This rules out a large part of the table.
 
 ^ex-56-3
 
-> [!theorem] Lemma §56.8: Homomorphisms That Leave $A_N$
+> [!theorem] Lemma §56.5: Homomorphisms That Leave $A_N$
 > Let $\varphi: G \to S_N$ be a homomorphism with $\varphi(G) \not\subseteq A_N$, and suppose $|G| > 2$. Then $G$ is not simple: $\varphi^{-1}(A_N)$ is a normal subgroup of $G$ of index $2$.
 >
 > *Source: lecture and slides 10/23*
 
-^lem-56-8
+^lem-56-5
 
 > [!proof]+ Proof
 > *Idea:* the composite $\operatorname{sgn} \circ \varphi : G \to \{\pm 1\}$ is a homomorphism onto a group of order $2$; its kernel is normal, not all of $G$, and not trivial.
 >
 > *(Board 10/23; the lecture's version: normal subgroups come from kernels, so to find one, build a map.)* Let $\psi = \operatorname{sgn} \circ \varphi: G \to S_N \to \{\pm 1\}$, a homomorphism (Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]]). Then $\operatorname{Ker}\psi \trianglelefteq G$ (Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). $\operatorname{Ker}\psi \neq G$, because $\operatorname{Ker}\psi = \varphi^{-1}(\operatorname{Ker}\operatorname{sgn}) = \varphi^{-1}(A_N)$ (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|§21.3]]) and $\varphi(G) \not\subseteq A_N$. And $\operatorname{Ker}\psi \neq \{e\}$, because $|G| > 2 = |\{\pm 1\}|$, so $\psi$ cannot be injective. Hence $\operatorname{Ker}\psi$ is a proper nontrivial normal subgroup. It has index $2$: $\psi$ is onto $\{\pm 1\}$ (its image is not $\{1\}$), so $G/\operatorname{Ker}\psi \cong \{\pm 1\}$ (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]).
 
-^pf-56-8
+^pf-56-5
 
 *Uses:* [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]], [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|Def. §21.3]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]
 
 > [!proof]+ Second proof (indices)
 > *(Not from class.)* Let $H = \varphi^{-1}(A_N)$. It is normal in $G$: for $h \in H$ and $g \in G$, $\varphi(ghg^{-1}) = \varphi(g)\varphi(h)\varphi(g)^{-1} \in A_N$, because $A_N \trianglelefteq S_N$ (it is the kernel of $\operatorname{sgn}$, Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). The rule $gH \mapsto \varphi(g)A_N$ is well defined and injective ($\varphi(g)A_N = \varphi(g')A_N \iff \varphi(g^{-1}g') \in A_N \iff g^{-1}g' \in H$), so $[G : H] \leq [S_N : A_N] = 2$. Hence $|H| \geq |G|/2 > 1$, so $H \neq \{e\}$; and $H \neq G$ because $\varphi(G) \not\subseteq A_N$.
 
-^pf-56-8-2
+^pf-56-5-2
 
 *Uses:* [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]
 
-> [!theorem] Corollary §56.9: Simple Groups Land in $A_{n_p}$
+> [!theorem] Corollary §56.6: Simple Groups Land in $A_{n_p}$
 > If $G$ is simple with $|G| > 2$, then every homomorphism $G \to S_N$ has image in $A_N$. In particular, if $n_p > 1$, then $G$ embeds in $A_{n_p}$, and $|G|$ divides $n_p!/2$.
 >
 > *Source: lecture and slides 10/23*
 
-^cor-56-9
+^cor-56-6
 
 > [!proof]+ Proof
-> The first statement is Lemma [[§56 Simple Groups of Small Order#^lem-56-8|§56.8]]. For the second, the map $\varphi: G \to S_{n_p}$ of Proposition [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]] is injective with image in $A_{n_p}$, so $|G|$ divides $|A_{n_p}| = n_p!/2$ by Lagrange (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]).
+> The first statement is Lemma [[§56 Simple Groups of Small Order#^lem-56-5|§56.5]]. For the second, the map $\varphi: G \to S_{n_p}$ of Proposition [[§56 Simple Groups of Small Order#^prop-56-4|§56.4]] is injective with image in $A_{n_p}$, so $|G|$ divides $|A_{n_p}| = n_p!/2$ by Lagrange (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]).
 
-^pf-56-9
+^pf-56-6
 
-*Uses:* [[§56 Simple Groups of Small Order#^lem-56-8|§56.8]], [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]
+*Uses:* [[§56 Simple Groups of Small Order#^lem-56-5|§56.5]], [[§56 Simple Groups of Small Order#^prop-56-4|§56.4]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]
 
 > [!example] Example §56.4: Order $112$
-> The first order where the lemma is needed for the Sylow action is beyond the table: $112 = 2^4 \cdot 7$. Here $n_2 \in \{1, 7\}$ and $n_7 \in \{1, 8\}$. If $G$ were simple, $n_2 = 7$ and $G$ would embed in $S_7$. Now $112$ divides $7! = 5040$ ($5040 = 45 \cdot 112$), so Proposition [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]] alone does not help; but $112 \nmid 7!/2 = 2520$, so by Corollary [[§56 Simple Groups of Small Order#^cor-56-9|§56.9]] $G$ is not simple.
+> The first order where the lemma is needed for the Sylow action is beyond the table: $112 = 2^4 \cdot 7$. Here $n_2 \in \{1, 7\}$ and $n_7 \in \{1, 8\}$. If $G$ were simple, $n_2 = 7$ and $G$ would embed in $S_7$. Now $112$ divides $7! = 5040$ ($5040 = 45 \cdot 112$), so Proposition [[§56 Simple Groups of Small Order#^prop-56-4|§56.4]] alone does not help; but $112 \nmid 7!/2 = 2520$, so by Corollary [[§56 Simple Groups of Small Order#^cor-56-6|§56.6]] $G$ is not simple.
 >
 > *Source: slides 10/23*
 
 ^ex-56-4
 
 > [!remark] Remark: Other Embeddings
-> The homework uses another way of mapping a group into a symmetric group, besides the action on Sylow subgroups, together with the lemma, to rule out the orders $30$ and $90$, and yet another trick to rule out $56$. These are left to the homework: Propositions [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]] and [[§56 Simple Groups of Small Order#^prop-56-13|§56.13]] (Problem Set 7).
+> The homework uses another way of mapping a group into a symmetric group, besides the action on Sylow subgroups, together with the lemma, to rule out the orders $30$ and $90$, and yet another trick to rule out $56$. They are carried out in [[§56 Simple Groups of Small Order|§56]] below: Propositions [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]] and [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]] (Problem Set 7).
 >
 > *Source: slides 10/23*
 
@@ -281,15 +195,15 @@ This rules out a large part of the table.
 
 *Source: Problem Set 7 (submitted Thu Oct 29). The homework rules out the three orders that the tests above leave open besides $60$, with two other ways of producing a normal subgroup.*
 
-> [!theorem] Proposition §56.10: Groups of Order $2 \bmod 4$ Are Not Simple
+> [!theorem] Proposition §56.7: Groups of Order $2 \bmod 4$ Are Not Simple
 > Let $G$ be a finite group with $|G| \equiv 2 \pmod 4$ and $|G| > 2$. Then $G$ is not simple. In particular there are no simple groups of order $30$ or $90$.
 >
 > *Source: PS 7.2*
 
-^prop-56-10
+^prop-56-7
 
 > [!proof]+ Proof
-> *Idea:* an element $t$ of order $2$ acts on $G$ by left multiplication as a product of $|G|/2$ disjoint transpositions, an odd number, so the Cayley embedding $G \to S_{|G|}$ leaves $A_{|G|}$ (Lemma [[§56 Simple Groups of Small Order#^lem-56-8|§56.8]]).
+> *Idea:* an element $t$ of order $2$ acts on $G$ by left multiplication as a product of $|G|/2$ disjoint transpositions, an odd number, so the Cayley embedding $G \to S_{|G|}$ leaves $A_{|G|}$ (Lemma [[§56 Simple Groups of Small Order#^lem-56-5|§56.5]]).
 >
 > *(As submitted.)* Since $|G| \equiv 2 \bmod 4$, write $|G| = 4k + 2 = 2(2k+1)$, where $k \geq 1$ since $|G| > 2$.
 >
@@ -331,29 +245,29 @@ This rules out a large part of the table.
 >
 > Thus $\ker(\operatorname{sgn} \circ \phi)$ is a normal subgroup of $G$ other than $\{e\}$ and $G$, so $G$ is not simple.
 
-^pf-56-10
+^pf-56-7
 
-*Uses:* [[§56 Simple Groups of Small Order#^lem-56-8|§56.8]], [[§25 Actions#^thm-25-5|§25.5]]
+*Uses:* [[§56 Simple Groups of Small Order#^lem-56-5|§56.5]], [[§25 Actions#^thm-25-5|§25.5]]
 
 The proof gives more:
 
-> [!theorem] Corollary §56.11: Groups of Order $2m$, $m$ Odd, Have a Normal Subgroup of Index $2$
+> [!theorem] Corollary §56.8: Groups of Order $2m$, $m$ Odd, Have a Normal Subgroup of Index $2$
 > Let $m > 1$ be odd. Every group $G$ of order $2m$ has a normal subgroup of index $2$, namely $\operatorname{Ker}(\operatorname{sgn} \circ \phi)$ for the left-multiplication embedding $\phi: G \to S_{2m}$.
 >
 > *Source: not from class*
 
-^cor-56-11
+^cor-56-8
 
 > [!proof]+ Proof
-> *Idea:* the proof of Proposition [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]] shows that $\phi(G) \not\subseteq A_{2m}$; then Lemma [[§56 Simple Groups of Small Order#^lem-56-8|§56.8]] gives the index.
+> *Idea:* the proof of Proposition [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]] shows that $\phi(G) \not\subseteq A_{2m}$; then Lemma [[§56 Simple Groups of Small Order#^lem-56-5|§56.5]] gives the index.
 >
-> Write $m = 2k + 1$; then $|G| = 4k + 2 \equiv 2 \pmod 4$ and $|G| > 2$ since $m > 1$. Parts (1) and (2) of the proof of Proposition [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]] give $t \in G$ with $\operatorname{sgn}\phi(t) = -1$, so $\phi(G) \not\subseteq A_{2m}$. By Homomorphisms That Leave $A_N$ (Lemma [[§56 Simple Groups of Small Order#^lem-56-8|§56.8]]), $\phi^{-1}(A_{2m}) = \operatorname{Ker}(\operatorname{sgn} \circ \phi)$ is a normal subgroup of $G$ of index $2$.
+> Write $m = 2k + 1$; then $|G| = 4k + 2 \equiv 2 \pmod 4$ and $|G| > 2$ since $m > 1$. Parts (1) and (2) of the proof of Proposition [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]] give $t \in G$ with $\operatorname{sgn}\phi(t) = -1$, so $\phi(G) \not\subseteq A_{2m}$. By Homomorphisms That Leave $A_N$ (Lemma [[§56 Simple Groups of Small Order#^lem-56-5|§56.5]]), $\phi^{-1}(A_{2m}) = \operatorname{Ker}(\operatorname{sgn} \circ \phi)$ is a normal subgroup of $G$ of index $2$.
 
-^pf-56-11
+^pf-56-8
 
-*Uses:* [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]], [[§56 Simple Groups of Small Order#^lem-56-8|§56.8]]
+*Uses:* [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]], [[§56 Simple Groups of Small Order#^lem-56-5|§56.5]]
 
-> [!theorem] Lemma §56.12: The Sign of Left Multiplication
+> [!theorem] Lemma §56.9: The Sign of Left Multiplication
 > Let $G$ be finite, $\phi: G \to S_{|G|}$ the left-multiplication embedding, $\phi(g)(x) = gx$, and let $g \in G$ have order $d$. Then the orbits of $\phi(g)$ are the [[§28 Left and Right Cosets#^def-28-2|right cosets]] $\langle g \rangle x$, each with $d$ elements, $\phi(g)$ is a product of $|G|/d$ disjoint $d$-cycles, and
 >
 > $$
@@ -364,28 +278,28 @@ The proof gives more:
 >
 > *Source: not from class*
 
-^lem-56-12
+^lem-56-9
 
 > [!proof]+ Proof
 > *Idea:* on each right coset of $\langle g \rangle$, left multiplication by $g$ is a single $d$-cycle.
 >
 > Following $x$ under $\phi(g)$ gives $x \mapsto gx \mapsto g^2x \mapsto \cdots$, so the orbit of $x$ is $\{g^ix : i \in \mathbb{Z}\} = \langle g \rangle x$. Its elements $x, gx, \ldots, g^{d-1}x$ are distinct, since $g^ix = g^jx$ gives $g^i = g^j$, and $g^dx = x$; so on $\langle g \rangle x$, $\phi(g)$ acts as the $d$-cycle $(x\ \ gx\ \ \cdots\ \ g^{d-1}x)$. The right cosets of $\langle g \rangle$ partition $G$ into $|G|/d$ sets of size $d$, so $\phi(g)$ is a product of $|G|/d$ disjoint $d$-cycles. A $d$-cycle has sign $(-1)^{d-1}$ and $\operatorname{sgn}$ is a homomorphism ([[§21 The Sign Homomorphism and the Alternating Group|§21]]), so $\operatorname{sgn}\phi(g) = \big((-1)^{d-1}\big)^{|G|/d} = (-1)^{(d-1)|G|/d}$. For $d = 2$ the exponent is $|G|/2$, which is odd by assumption, giving $-1$.
 
-^pf-56-12
+^pf-56-9
 
 > [!remark] Remark: Another Source for $t$
-> The element $t$ of part (1) also comes directly from Cauchy's theorem (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-6|§29.6]]), and part (2) is the case $d = 2$ of Lemma [[§56 Simple Groups of Small Order#^lem-56-12|§56.12]].
+> The element $t$ of part (1) also comes directly from Cauchy's theorem (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-6|§29.6]]), and part (2) is the case $d = 2$ of Lemma [[§56 Simple Groups of Small Order#^lem-56-9|§56.9]].
 >
 > *Source: not from class*
 
 ^rem-56-4
 
-> [!theorem] Proposition §56.13: There Is No Simple Group of Order $56$
+> [!theorem] Proposition §56.10: There Is No Simple Group of Order $56$
 > There is no simple group of order $56$.
 >
 > *Source: PS 7.3*
 
-^prop-56-13
+^prop-56-10
 
 > [!proof]+ Proof
 > *Idea:* a simple group of order $56$ would have eight Sylow $7$-subgroups, with $48$ elements of order $7$ between them, and seven Sylow $2$-subgroups, two of which already have at least $12$ elements; $48 + 12 > 56$.
@@ -403,6 +317,7 @@ The proof gives more:
 > **(2) $|P_1 \cup P_2| \geq 12$ and $|Q_1 \cup \cdots \cup Q_8| = 49$.** **$|P_1 \cup P_2| \geq 12$.** The intersection $P_1 \cap P_2$ is a subgroup of $P_1$, so by Lagrange's theorem $|P_1 \cap P_2|$ divides $|P_1| = 8$, that is, $|P_1 \cap P_2| \in \{1, 2, 4, 8\}$. If $|P_1 \cap P_2| = 8$, then $P_1 \cap P_2 = P_1$, so $P_1 \subseteq P_2$, and since $|P_1| = |P_2| = 8$, $P_1 = P_2$, contradicting $P_1 \neq P_2$. Hence $|P_1 \cap P_2| \leq 4$, and
 >
 > $$
+>
 > |P_1 \cup P_2| = |P_1| + |P_2| - |P_1 \cap P_2| = 16 - |P_1 \cap P_2| \geq 16 - 4 = 12.
 > $$
 >
@@ -417,6 +332,7 @@ The proof gives more:
 > is a disjoint union. Therefore
 >
 > $$
+>
 > |Q_1 \cup Q_2 \cup \cdots \cup Q_8| = 1 + 8 \cdot 6 = 49.
 > $$
 >
@@ -433,78 +349,81 @@ The proof gives more:
 > **Counting.** By inclusion–exclusion and (2),
 >
 > $$
+>
 > |P_1 \cup P_2 \cup Q| = |P_1 \cup P_2| + |Q| - |(P_1 \cup P_2) \cap Q| \geq 12 + 49 - 1 = 60.
 > $$
 >
 > But $P_1 \cup P_2 \cup Q$ is a subset of $G$, so $|P_1 \cup P_2 \cup Q| \leq |G| = 56$, a contradiction. Hence there is no simple group of order $56$.
 
-^pf-56-13
+^pf-56-10
 
 The count shows more. First, the general tool:
 
-> [!theorem] Lemma §56.14: Counting Elements of Order $p$
+> [!theorem] Lemma §56.11: Counting Elements of Order $p$
 > If the Sylow $p$-subgroups of $G$ have order $p$, then any two of them intersect trivially, and $G$ has exactly $n_p(p - 1)$ elements of order $p$.
 >
 > *Source: not from class*
 
-^lem-56-14
+^lem-56-11
 
 > [!proof]+ Proof
 > *Idea:* distinct subgroups of prime order meet trivially, and each contains $p - 1$ elements of order $p$.
 >
 > Let $Q \neq Q'$ be Sylow $p$-subgroups. $Q \cap Q'$ is a subgroup of $Q$, so its order divides $p$ (Lagrange, Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]); order $p$ would give $Q = Q \cap Q' = Q'$. So $Q \cap Q' = \{e\}$. Each non-identity element of a group of prime order $p$ has order $p$ (its order divides $p$ and is not $1$), so each Sylow $p$-subgroup contains exactly $p - 1$ elements of order $p$. Conversely, an element $x$ of order $p$ generates a subgroup $\langle x \rangle$ of order $p$, which is a Sylow $p$-subgroup since these have order $p$. So the elements of order $p$ are the non-identity elements of the $n_p$ Sylow $p$-subgroups, which are pairwise disjoint sets of $p - 1$ elements: there are $n_p(p - 1)$ of them.
 
-^pf-56-14
+^pf-56-11
 
 *Uses:* [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]
 
-> [!theorem] Proposition §56.15: Groups of Order $56$ Have a Normal Sylow Subgroup
+> [!theorem] Proposition §56.12: Groups of Order $56$ Have a Normal Sylow Subgroup
 > In a group of order $56$, $n_7 = 8$ forces $n_2 = 1$. So every group of order $56$ has a normal Sylow $7$-subgroup or a normal Sylow $2$-subgroup.
 >
 > *Source: not from class*
 
-^prop-56-15
+^prop-56-12
 
 > [!proof]+ Proof
 > *Idea:* eight Sylow $7$-subgroups use up $48$ elements, and a Sylow $2$-subgroup must fit in the remaining $8$.
 >
-> Let $|G| = 56 = 2^3 \cdot 7$. As in part (1) of the proof of Proposition [[§56 Simple Groups of Small Order#^prop-56-13|§56.13]], $n_7 \in \{1, 8\}$. If $n_7 = 1$, the Sylow $7$-subgroup is normal (Corollary [[§55 The Sylow Theorems#^cor-55-7|§55.7]]). If $n_7 = 8$, the Sylow $7$-subgroups have order $7$, so by Lemma [[§56 Simple Groups of Small Order#^lem-56-14|§56.14]] $G$ has exactly $8 \cdot 6 = 48$ elements of order $7$, which leaves a set $R$ of $56 - 48 = 8$ elements. A Sylow $2$-subgroup $P$ has $8$ elements, whose orders divide $8$ (Lagrange), so none has order $7$; hence $P \subseteq R$, and as $|P| = 8 = |R|$, $P = R$. So every Sylow $2$-subgroup equals $R$: there is only one, $n_2 = 1$, and it is normal (Corollary [[§55 The Sylow Theorems#^cor-55-7|§55.7]]).
+> Let $|G| = 56 = 2^3 \cdot 7$. As in part (1) of the proof of Proposition [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]], $n_7 \in \{1, 8\}$. If $n_7 = 1$, the Sylow $7$-subgroup is normal (Corollary [[§55 The Sylow Theorems#^cor-55-8|§55.8]]). If $n_7 = 8$, the Sylow $7$-subgroups have order $7$, so by Lemma [[§56 Simple Groups of Small Order#^lem-56-11|§56.11]] $G$ has exactly $8 \cdot 6 = 48$ elements of order $7$, which leaves a set $R$ of $56 - 48 = 8$ elements. A Sylow $2$-subgroup $P$ has $8$ elements, whose orders divide $8$ (Lagrange), so none has order $7$; hence $P \subseteq R$, and as $|P| = 8 = |R|$, $P = R$. So every Sylow $2$-subgroup equals $R$: there is only one, $n_2 = 1$, and it is normal (Corollary [[§55 The Sylow Theorems#^cor-55-8|§55.8]]).
 
-^pf-56-15
+^pf-56-12
 
-*Uses:* [[§56 Simple Groups of Small Order#^prop-56-13|§56.13]], [[§55 The Sylow Theorems#^cor-55-7|§55.7]], [[§56 Simple Groups of Small Order#^lem-56-14|§56.14]]
+*Uses:* [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]], [[§55 The Sylow Theorems#^cor-55-8|§55.8]], [[§56 Simple Groups of Small Order#^lem-56-11|§56.11]]
 
 > [!remark] Remark: What the Count Gives
-> The same approach of counting elements handles a number of other orders as well, for example $30$ (this sentence is from lecture).
+> The same approach of counting elements handles a number of other orders as well, for example $30$.
+>
+> *Source: PS 7.3, closing comment*
 
 ^rem-56-5
 
-> [!theorem] Theorem §56.16: Simple Groups of Order at Most $100$
+> [!theorem] Theorem §56.13: Simple Groups of Order at Most $100$
 > If $G$ is a simple group with $|G| \leq 100$, then either $G \cong \mathbb{Z}/p\mathbb{Z}$ for a prime $p$, or $|G| = 60$.
 >
 > *Source: lecture 10/23*
 
-^thm-56-16
+^thm-56-13
 
 > [!proof]+ Proof
 > *Idea:* the tests of the lecture leave only $30$, $56$, $60$, $90$ besides the primes; the homework rules out $30$, $56$, $90$.
 >
-> The tests of this section (the remark *The Game* and its table) rule out every order $n \le 100$ except the primes and $30$, $56$, $60$, $90$; a group of prime order is $\mathbb{Z}/p\mathbb{Z}$ (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]](2)). Since $30 = 4 \cdot 7 + 2$ and $90 = 4 \cdot 22 + 2$, Proposition [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]] (PS 7.2) rules out $30$ and $90$, and Proposition [[§56 Simple Groups of Small Order#^prop-56-13|§56.13]] (PS 7.3) rules out $56$.
+> The tests of this section (the remark *The Game* and its table) rule out every order $n \le 100$ except the primes and $30$, $56$, $60$, $90$; a group of prime order is $\mathbb{Z}/p\mathbb{Z}$ (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]](2)). Since $30 = 4 \cdot 7 + 2$ and $90 = 4 \cdot 22 + 2$, Proposition [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]] (PS 7.2) rules out $30$ and $90$, and Proposition [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]] (PS 7.3) rules out $56$.
 
-^pf-56-16
+^pf-56-13
 
-*Uses:* [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]], [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]], [[§56 Simple Groups of Small Order#^prop-56-13|§56.13]]
+*Uses:* [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]], [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]], [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]]
 
 ## Simple Groups of Order $60$
 
 *Source: Problem Set 7, Problem 7.1 (submitted Thu Oct 29); Problem Set 8, Problem 8.4 (submitted Thu Nov 5).*
 
-> [!theorem] Proposition §56.17: Proper Subgroups of $A_n$ Have Index at Least $n$
+> [!theorem] Proposition §56.14: Proper Subgroups of $A_n$ Have Index at Least $n$
 > Let $n \geq 5$ and let $H$ be a subgroup of $A_n$ other than $A_n$ itself. Then $[A_n : H] \geq n$.
 >
 > *Source: PS 7.1(1)*
 
-^prop-56-17
+^prop-56-14
 
 > [!proof]+ Proof
 > *Idea:* $A_n$ acts on the $k = [A_n : H]$ cosets of $H$; the action is injective because $A_n$ is simple, so $n!/2 \leq k!$, which fails for $k < n$.
@@ -547,23 +466,23 @@ The count shows more. First, the general tool:
 >
 > contradicting $\frac{n!}{2} \leq k!$. Hence $k \geq n$, that is, $[A_n : H] \geq n$.
 
-^pf-56-17
+^pf-56-14
 
 *Uses:* [[§25 Actions#^def-25-1|Def. §25.1]]
 
 > [!remark] Remark: A Shortcut
-> By Corollary [[§56 Simple Groups of Small Order#^cor-56-9|§56.9]], the injective homomorphism $A_n \to S_k$ has image in $A_k$, so $n!/2$ divides $k!/2$ (Lagrange), i.e. $n!$ divides $k!$, which forces $k \geq n$; this replaces the counting step.
+> By Corollary [[§56 Simple Groups of Small Order#^cor-56-6|§56.6]], the injective homomorphism $A_n \to S_k$ has image in $A_k$, so $n!/2$ divides $k!/2$ (Lagrange), i.e. $n!$ divides $k!$, which forces $k \geq n$; this replaces the counting step.
 >
 > *Source: not from class*
 
 ^rem-56-6
 
-> [!theorem] Lemma §56.18: The Subgroup of Index $2$ in $S_m$
+> [!theorem] Lemma §56.15: The Subgroup of Index $2$ in $S_m$
 > Let $m \geq 3$ and let $U$ be a subgroup of $S_m$ with $|U| = \frac{m!}{2}$. Then $U = A_m$.
 >
 > *Source: PS 7.1(2), lemma*
 
-^lem-56-18
+^lem-56-15
 
 > [!proof]+ Proof
 > *Idea:* a subgroup of index $2$ missing a $3$-cycle $(i\,j\,k)$ would have the three distinct cosets $U$, $(i\,j\,k)U$, $(i\,k\,j)U$.
@@ -582,21 +501,22 @@ The count shows more. First, the general tool:
 >
 > a contradiction. So these are three distinct left cosets of $U$ in $S_m$. But by Lagrange's theorem, $[S_m : U] = \frac{m!}{m!/2} = 2$, so $U$ has exactly two left cosets in $S_m$, a contradiction. Hence $U = A_m$.
 
-^pf-56-18
+^pf-56-15
 
-> [!theorem] Proposition §56.19: Subgroups of Index $n$ in $A_n$
+> [!theorem] Proposition §56.16: Subgroups of Index $n$ in $A_n$
 > Let $n \geq 5$ and let $H$ be a subgroup of $A_n$ with $[A_n : H] = n$. Then $H \cong A_{n-1}$.
 >
 > *Source: PS 7.1(2)*
 
-^prop-56-19
+^prop-56-16
 
 > [!proof]+ Proof
-> *Idea:* $H$ fixes the coset $H$ in the action of $A_n$ on $A_n/H$, so it embeds in the stabilizer of a point, a copy of $S_{n-1}$, as a subgroup of index $2$; Lemma [[§56 Simple Groups of Small Order#^lem-56-18|§56.18]] identifies it.
+> *Idea:* $H$ fixes the coset $H$ in the action of $A_n$ on $A_n/H$, so it embeds in the stabilizer of a point, a copy of $S_{n-1}$, as a subgroup of index $2$; Lemma [[§56 Simple Groups of Small Order#^lem-56-15|§56.15]] identifies it.
 >
 > *(As submitted.)* Now suppose $[A_n : H] = n$. Since $n > 1$, $H \neq A_n$. Let $\psi \colon A_n \to S_{A_n/H}$, $\psi(g) = \hat g$, be as in (1); since $H \neq A_n$, (1) gives $\ker\psi = \{e\}$. By Lagrange's theorem,
 >
 > $$
+>
 > |H| = \frac{|A_n|}{[A_n : H]} = \frac{n!/2}{n} = \frac{(n-1)!}{2}.
 > $$
 >
@@ -633,19 +553,19 @@ The count shows more. First, the general tool:
 > H \cong \psi(H) \cong \Theta(\psi(H)) = A_{n-1}.
 > $$
 
-^pf-56-19
+^pf-56-16
 
-*Uses:* [[§56 Simple Groups of Small Order#^lem-56-18|§56.18]]
+*Uses:* [[§56 Simple Groups of Small Order#^lem-56-15|§56.15]]
 
-> [!theorem] Theorem §56.20: Simple Groups of Order $60$
+> [!theorem] Theorem §56.17: Simple Groups of Order $60$
 > Every simple group of order $60$ is isomorphic to $A_5$.
 >
 > *Source: PS 7.1(3); second proof PS 8.4*
 
-^thm-56-20
+^thm-56-17
 
 > [!proof]+ Proof
-> *Idea:* conjugation on the six Sylow $5$-subgroups embeds $G$ in $A_6$ with index $6$; Proposition [[§56 Simple Groups of Small Order#^prop-56-19|§56.19]] with $n = 6$ gives $G \cong A_5$.
+> *Idea:* conjugation on the six Sylow $5$-subgroups embeds $G$ in $A_6$ with index $6$; Proposition [[§56 Simple Groups of Small Order#^prop-56-16|§56.16]] with $n = 6$ gives $G \cong A_5$.
 >
 > *(As submitted.)* Let $G$ be a simple group of order $60 = 2^2 \cdot 3 \cdot 5$.
 >
@@ -678,9 +598,9 @@ The count shows more. First, the general tool:
 >
 > **Conclusion.** Let $H = \varphi(G)$, a subgroup of $A_6$ with $|H| = |G| = 60$. Since $|A_6| = \frac{6!}{2} = 360 \neq 60$, $H \neq A_6$, and $[A_6 : H] = 360/60 = 6$. Applying (2) with $n = 6 \geq 5$ gives $H \cong A_5$. Therefore $G \cong \varphi(G) = H \cong A_5$.
 
-^pf-56-20
+^pf-56-17
 
-*Uses:* [[§56 Simple Groups of Small Order#^prop-56-19|§56.19]]
+*Uses:* [[§56 Simple Groups of Small Order#^prop-56-16|§56.16]]
 
 > [!proof]+ Second proof ($G$ acting on the cosets $A_6/G$)
 > *Idea:* Embed $G$ in $A_6$ as before. Then $G$ acts on the six cosets of $A_6/G$ and fixes the coset $G$, so it embeds in the stabilizer of a point, a copy of $S_5$, as a subgroup of order $60 = 5!/2$.
@@ -692,6 +612,7 @@ The count shows more. First, the general tool:
 > **$|Y| = 6$.** By Lagrange's theorem,
 >
 > $$
+>
 > |Y| = [A_6 : G] = \frac{|A_6|}{|G|} = \frac{6!/2}{60} = \frac{360}{60} = 6.
 > $$
 >
@@ -716,7 +637,7 @@ The count shows more. First, the general tool:
 >
 > Thus every $\psi(g)$ fixes the coset $G \in Y$. Hence $\psi(G) \subseteq \operatorname{Stab}(G) = \{\sigma \in S_Y : \sigma(G) = G\}$, and since $\psi(G)$ is a subgroup of $S_Y$, $\psi(G) \leq \operatorname{Stab}(G)$.
 >
-> As in the proof of Problem 7.1(2) (Proposition [[§56 Simple Groups of Small Order#^prop-56-19|§56.19]]), with $Y' = Y \setminus \{G\}$, which has $5$ elements, restriction $\sigma \mapsto \sigma|_{Y'}$ is a group isomorphism $\operatorname{Stab}(G) \to S_{Y'}$, and labeling the five cosets in $Y'$ by $1, \dots, 5$ identifies $S_{Y'}$ with $S_5$. Composing gives an isomorphism
+> As in the proof of Problem 7.1(2) (Proposition [[§56 Simple Groups of Small Order#^prop-56-16|§56.16]]), with $Y' = Y \setminus \{G\}$, which has $5$ elements, restriction $\sigma \mapsto \sigma|_{Y'}$ is a group isomorphism $\operatorname{Stab}(G) \to S_{Y'}$, and labeling the five cosets in $Y'$ by $1, \dots, 5$ identifies $S_{Y'}$ with $S_5$. Composing gives an isomorphism
 >
 > $$
 > \Theta \colon \operatorname{Stab}(G) \to S_5.
@@ -726,50 +647,52 @@ The count shows more. First, the general tool:
 >
 > **(5) $\psi$ is injective.** Since $\ker\psi$ is a normal subgroup of $G$ and $G$ is simple, either $\ker\psi = \{e\}$ or $\ker\psi = G$. Suppose $\ker\psi = G$. Then for all $g \in G$ and $x \in A_6$, $gxG = \psi(g)(xG) = xG$, so $x^{-1}gx \in G$. Hence $x^{-1}Gx \subseteq G$ for every $x \in A_6$; applying this to $x^{-1}$ gives $xGx^{-1} \subseteq G$, so $G \subseteq x^{-1}Gx$, and therefore $x^{-1}Gx = G$ for all $x \in A_6$. Thus $G$ is a normal subgroup of $A_6$ with $1 < |G| = 60 < 360 = |A_6|$, contradicting the simplicity of $A_6$ (Theorem [[§43 Simple Groups#^thm-43-9|§43.9]]). Hence $\ker\psi = \{e\}$, and $\psi$ is injective.
 >
-> **Conclusion.** Since $\psi$ is injective and $\Theta$ is an isomorphism, $\Theta \circ \psi \colon G \to S_5$ is injective, so $G$ is isomorphic to $\Theta(\psi(G))$, a subgroup of $S_5$ of order $|G| = 60 = \frac{5!}{2}$. By the lemma in the proof of Problem 7.1(2) (Lemma [[§56 Simple Groups of Small Order#^lem-56-18|§56.18]]), applied with $m = 5 \geq 3$, $\Theta(\psi(G)) = A_5$. Therefore $G \cong A_5$.
+> **Conclusion.** Since $\psi$ is injective and $\Theta$ is an isomorphism, $\Theta \circ \psi \colon G \to S_5$ is injective, so $G$ is isomorphic to $\Theta(\psi(G))$, a subgroup of $S_5$ of order $|G| = 60 = \frac{5!}{2}$. By the lemma in the proof of Problem 7.1(2) (Lemma [[§56 Simple Groups of Small Order#^lem-56-15|§56.15]]), applied with $m = 5 \geq 3$, $\Theta(\psi(G)) = A_5$. Therefore $G \cong A_5$.
 
-^pf-56-20-2
+^pf-56-17-2
 
-*Uses:* [[§56 Simple Groups of Small Order#^prop-56-19|§56.19]], [[§43 Simple Groups#^thm-43-9|§43.9]], [[§56 Simple Groups of Small Order#^lem-56-18|§56.18]]
+*Uses:* [[§56 Simple Groups of Small Order#^prop-56-16|§56.16]], [[§43 Simple Groups#^thm-43-9|§43.9]], [[§56 Simple Groups of Small Order#^lem-56-15|§56.15]]
 
 > [!remark] Remark: Two Maps from $G$ to $S_6$
-> The two proofs of Theorem [[§56 Simple Groups of Small Order#^thm-56-20|§56.20]] use the same two actions. The first proof packages the second action into Proposition [[§56 Simple Groups of Small Order#^prop-56-19|§56.19]] with $n = 6$; the second proof (Problem Set 8, a repair of Problem 7.1, whose statement was harder than intended) carries it out for $G$ directly. The first map $G \to S_6$, from conjugation on the six $5$-Sylows, does not land in the obvious copy of $A_5$ inside $A_6$, the stabilizer of a point: no $5$-Sylow is fixed by all of $G$, since a fixed one would be normal. Only the second map, from the action on $Y = A_6/G$, fixes a point, the coset $G$. *(Not from class.)* So $A_6$ contains copies of $A_5$ of two kinds, those fixing one of the six points and those moving all six, such as $\varphi(G)$; the action of $A_6$ on the cosets of a copy of the second kind is what turns it into one of the first kind.
+> The two proofs of Theorem [[§56 Simple Groups of Small Order#^thm-56-17|§56.17]] use the same two actions. The first proof packages the second action into Proposition [[§56 Simple Groups of Small Order#^prop-56-16|§56.16]] with $n = 6$; the second proof (Problem Set 8.4) carries it out for $G$ directly. The first map $G \to S_6$, from conjugation on the six $5$-Sylows, does not land in the obvious copy of $A_5$ inside $A_6$, the stabilizer of a point: no $5$-Sylow is fixed by all of $G$, since a fixed one would be normal. Only the second map, from the action on $Y = A_6/G$, fixes a point, the coset $G$. *(Not from class.)* So $A_6$ contains copies of $A_5$ of two kinds, those fixing one of the six points and those moving all six, such as $\varphi(G)$; the action of $A_6$ on the cosets of a copy of the second kind is what turns it into one of the first kind.
 >
 > *Source: PS 8.4, closing comment*
 
 ^rem-56-7
 
-> [!theorem] Corollary §56.21: The Simple Groups of Order at Most $100$
+> [!theorem] Corollary §56.18: The Simple Groups of Order at Most $100$
 > A simple group of order at most $100$ is isomorphic to $\mathbb{Z}/p\mathbb{Z}$ for a prime $p$, or to $A_5$.
+>
+> *Source: lecture 10/23; PS 7.1(3); PS 7.2; PS 7.3; PS 8.4*
 
-^cor-56-21
+^cor-56-18
 
 > [!proof]+ Proof
-> By Theorem [[§56 Simple Groups of Small Order#^thm-56-16|§56.16]], $G \cong \mathbb{Z}/p\mathbb{Z}$ or $|G| = 60$, and in the second case $G \cong A_5$ by Theorem [[§56 Simple Groups of Small Order#^thm-56-20|§56.20]]. Conversely, these groups are simple (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]](2) and Theorem [[§43 Simple Groups#^thm-43-9|§43.9]]).
+> By Theorem [[§56 Simple Groups of Small Order#^thm-56-13|§56.13]], $G \cong \mathbb{Z}/p\mathbb{Z}$ or $|G| = 60$, and in the second case $G \cong A_5$ by Theorem [[§56 Simple Groups of Small Order#^thm-56-17|§56.17]]. Conversely, these groups are simple (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]](2) and Theorem [[§43 Simple Groups#^thm-43-9|§43.9]]).
 
-^pf-56-21
+^pf-56-18
 
-*Uses:* [[§56 Simple Groups of Small Order#^thm-56-16|§56.16]], [[§56 Simple Groups of Small Order#^thm-56-20|§56.20]], [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]], [[§43 Simple Groups#^thm-43-9|§43.9]]
+*Uses:* [[§56 Simple Groups of Small Order#^thm-56-13|§56.13]], [[§56 Simple Groups of Small Order#^thm-56-17|§56.17]], [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]], [[§43 Simple Groups#^thm-43-9|§43.9]]
 
-Since $A_5$ is simple of order $60$ (Proposition [[§43 Simple Groups#^prop-43-6|§43.6]]), the order $60$ does occur; the homework also shows that every simple group of order $60$ is isomorphic to $A_5$. Theorem [[§56 Simple Groups of Small Order#^thm-56-16|§56.16]] also proves Theorem [[§43 Simple Groups#^thm-43-7|§43.7]] of [[§43 Simple Groups|§43]]: every non-abelian simple group has order at least $60$.
+Since $A_5$ is simple of order $60$ (Proposition [[§43 Simple Groups#^prop-43-6|§43.6]]), the order $60$ does occur, and by Theorem [[§56 Simple Groups of Small Order#^thm-56-17|§56.17]] only for $A_5$. Theorem [[§56 Simple Groups of Small Order#^thm-56-13|§56.13]] also proves Theorem [[§43 Simple Groups#^thm-43-7|§43.7]] of [[§43 Simple Groups|§43]]: every non-abelian simple group has order at least $60$.
 
 > [!proof]+ Proof of Theorem [[§43 Simple Groups#^thm-43-7|§43.7]]
 > *Idea:* below $60$ the only simple groups are the $\mathbb{Z}/p\mathbb{Z}$, which are abelian.
 >
-> *(Not from class.)* Let $G$ be a non-abelian simple group; we show $|G| \geq 60$. Suppose $|G| < 60$. Then $|G| \leq 100$, so by Theorem [[§56 Simple Groups of Small Order#^thm-56-16|§56.16]] either $G \cong \mathbb{Z}/p\mathbb{Z}$ for a prime $p$, or $|G| = 60$. The first is impossible, since $\mathbb{Z}/p\mathbb{Z}$ is abelian and $G$ is not; the second contradicts $|G| < 60$. Hence $|G| \geq 60$.
+> *(Not from class.)* Let $G$ be a non-abelian simple group; we show $|G| \geq 60$. Suppose $|G| < 60$. Then $|G| \leq 100$, so by Theorem [[§56 Simple Groups of Small Order#^thm-56-13|§56.13]] either $G \cong \mathbb{Z}/p\mathbb{Z}$ for a prime $p$, or $|G| = 60$. The first is impossible, since $\mathbb{Z}/p\mathbb{Z}$ is abelian and $G$ is not; the second contradicts $|G| < 60$. Hence $|G| \geq 60$.
 >
-> The bound is attained by $A_5$: $|A_5| = 5!/2 = 60$; $A_5$ is simple (Proposition [[§43 Simple Groups#^prop-43-6|§43.6]]); and $A_5$ is not abelian, since an abelian simple group is isomorphic to $\mathbb{Z}/p\mathbb{Z}$ for a prime $p$ (Theorem [[§43 Simple Groups#^thm-43-1|§43.1]]) and $60$ is not prime. By Theorem [[§56 Simple Groups of Small Order#^thm-56-20|§56.20]], $A_5$ is, up to isomorphism, the only non-abelian simple group of order $60$.
+> The bound is attained by $A_5$: $|A_5| = 5!/2 = 60$; $A_5$ is simple (Proposition [[§43 Simple Groups#^prop-43-6|§43.6]]); and $A_5$ is not abelian, since an abelian simple group is isomorphic to $\mathbb{Z}/p\mathbb{Z}$ for a prime $p$ (Theorem [[§43 Simple Groups#^thm-43-1|§43.1]]) and $60$ is not prime. By Theorem [[§56 Simple Groups of Small Order#^thm-56-17|§56.17]], $A_5$ is, up to isomorphism, the only non-abelian simple group of order $60$.
 
 ^pf-43-7-2
 
-*Uses:* [[§56 Simple Groups of Small Order#^thm-56-16|§56.16]], [[§43 Simple Groups#^prop-43-6|§43.6]], [[§43 Simple Groups#^thm-43-1|§43.1]], [[§56 Simple Groups of Small Order#^thm-56-20|§56.20]]
+*Uses:* [[§56 Simple Groups of Small Order#^thm-56-13|§56.13]], [[§43 Simple Groups#^prop-43-6|§43.6]], [[§43 Simple Groups#^thm-43-1|§43.1]], [[§56 Simple Groups of Small Order#^thm-56-17|§56.17]]
 
 > [!remark] Remark: The Classification of Finite Simple Groups
 > The classification was an enormous 20th-century project, run in two streams in parallel: ruling out more and more orders, with computations like those above, and finding new ways to construct simple groups. The proof is spread over journal articles totalling about $10{,}000$ pages. There is an ongoing effort to collect it in one place and check that it has no gaps, and ultimately to verify it in a proof assistant such as Lean. Very roughly, every finite simple group is one of the following.
 >
 > 1. The cyclic groups $\mathbb{Z}/p\mathbb{Z}$, $p$ prime.
 > 2. The alternating groups $A_n$ for $n \neq 1, 2, 4$. ($A_1$ and $A_2$ are trivial and $A_4$ is not simple; $A_3 \cong \mathbb{Z}/3\mathbb{Z}$ is already in the first family, so one usually says $n \geq 5$.)
-> 3. The groups of Lie type, very roughly groups of matrices with entries in a finite field. The most tractable are the $PSL_n(\mathbb{F}_q)$, $\mathbb{F}_q$ a finite field with $q$ elements, $n \geq 2$, except $(n, q) = (2, 2)$ and $(2, 3)$, where $PSL_2(\mathbb{F}_2) \cong S_3$ and $PSL_2(\mathbb{F}_3) \cong A_4$ (Theorem [[§43 Simple Groups#^thm-43-13|§43.13]]). There are coincidences between the families: $PSL_2(\mathbb{F}_4) \cong PSL_2(\mathbb{F}_5) \cong A_5$.
+> 3. The groups of Lie type, very roughly groups of matrices with entries in a finite field. The most tractable are the $PSL_n(\mathbb{F}_q)$, $\mathbb{F}_q$ a finite field with $q$ elements, $n \geq 2$, except $(n, q) = (2, 2)$ and $(2, 3)$, where $PSL_2(\mathbb{F}_2) \cong S_3$ and $PSL_2(\mathbb{F}_3) \cong A_4$ (Theorem [[§43 Simple Groups#^thm-43-12|§43.12]]). There are coincidences between the families: $PSL_2(\mathbb{F}_4) \cong PSL_2(\mathbb{F}_5) \cong A_5$.
 > 4. $26$ sporadic groups, which fit in no family. The largest is the **Monster**, of order
 >
 > $$
@@ -785,7 +708,7 @@ Since $A_5$ is simple of order $60$ (Proposition [[§43 Simple Groups#^prop-43-6
 ^rem-56-8
 
 > [!remark] Remark: Where the Groups of Lie Type Come From
-> A **[[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Lie group]]** is a group that is also a manifold, with the group operations smooth. There is a much easier classification, due to Killing and Cartan (late 19th century), of the compact Lie groups. Roughly, they fall into three infinite families,
+> A **[[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Lie group]]** is a group that is also a manifold, with the group operations smooth. There is a much easier classification, due to Killing and Cartan (late 19th century), of the compact simple Lie groups (through their Lie algebras). Roughly, they fall into three infinite families,
 >
 > $$
 > \begin{aligned}O_n(\mathbb{R}) &= \{ g \in GL_n(\mathbb{R}) : g g^{T} = I_n \} && \text{(orthogonal group)}, \\
@@ -793,7 +716,7 @@ Since $A_5$ is simple of order $60$ (Proposition [[§43 Simple Groups#^prop-43-6
 > Sp(n) &= \{ g \in GL_n(\mathbb{H}) : g \bar{g}^{T} = I_n \} && \text{(quaternionic unitary group)},\end{aligned}
 > $$
 >
-> where $\mathbb{H}$ denotes the quaternions (notation for the third family varies), together with five exceptional groups with the unbeautiful names $E_6$, $E_7$, $E_8$, $F_4$, $G_2$. The groups of Lie type arise by replacing $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ by finite fields and doing the analogous constructions with matrices over finite fields. For example, the $n \times n$ matrices over $\mathbb{F}_q$ with $gg^{T} = I_n$ form a finite orthogonal group, and passing to a suitable subgroup and quotient (in the spirit of $SL_n \to PSL_n$) gives simple groups. There are choices when making this replacement, so a single family on the Lie side can give several families of finite groups.
+> where $\mathbb{H}$ denotes the quaternions (notation for the third family varies), together with five exceptional groups named $E_6$, $E_7$, $E_8$, $F_4$, $G_2$. The groups of Lie type arise by replacing $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ by finite fields and doing the analogous constructions with matrices over finite fields. For example, the $n \times n$ matrices over $\mathbb{F}_q$ with $gg^{T} = I_n$ form a finite orthogonal group, and passing to a suitable subgroup and quotient (in the spirit of $SL_n \to PSL_n$) gives simple groups. There are choices when making this replacement, so a single family on the Lie side can give several families of finite groups.
 >
 > *Source: lecture 10/23; overview only*
 
