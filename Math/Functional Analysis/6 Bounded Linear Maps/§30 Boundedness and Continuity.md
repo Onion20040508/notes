@@ -418,6 +418,6 @@ The same happens in one variable with only one derivative available, which is th
 ^rem-30-3
 
 > [!remark] Remark: Comparison with Lax
-> Lax states Theorem 1 of §15.1 for Banach spaces $X, U$, but the proof uses no completeness. In the ($\Rightarrow$) direction Lax normalizes differently: he rescales $x_n$ to have $|x_n| = 1/\sqrt{n}$, so that $x_n \to 0$ while $|Mx_n| > \sqrt{n} \to \infty$; the proof here divides by $n\|x_n\|_X$, so that $\|y_n\|_X = 1/n \to 0$ while $\|Ty_n\|_Y > 1$ merely stays away from $0$. Either contradicts continuity at $0$. Lax proves homogeneity and positivity of the operator norm as “obvious” and leaves subadditivity as his Exercise 1; here it is the argument given in lecture.
+> Lax states Theorem 1 of §15.1 (Proposition [[§30 Boundedness and Continuity#^prop-30-2|§30.2]]) for Banach spaces $X, U$, but the proof uses no completeness. In the ($\Rightarrow$) direction Lax normalizes differently: he rescales $x_n$ to have $|x_n| = 1/\sqrt{n}$, so that $x_n \to 0$ while $|Mx_n| > \sqrt{n} \to \infty$; the proof of Proposition [[§30 Boundedness and Continuity#^prop-30-2|§30.2]] divides by $n\|x_n\|_X$, so that $\|y_n\|_X = 1/n \to 0$ while $\|Ty_n\|_Y > 1$ merely stays away from $0$. Either contradicts continuity at $0$. Lax proves homogeneity and positivity of the operator norm as “obvious” and leaves subadditivity as his Exercise 1; here it is the argument given in lecture, in the proof of Theorem [[§30 Boundedness and Continuity#^thm-30-8|§30.8]](1).
 
 ^rem-30-4

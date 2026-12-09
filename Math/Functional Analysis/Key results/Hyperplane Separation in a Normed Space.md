@@ -16,7 +16,7 @@ tags: [functional-analysis, hub]
 
 ## Used in (Functional Analysis)
 - [[§43 Weak and Weak-Star Convergence#^cor-43-9|Corollary §43.9: Hyperplane Separation over ℂ]]
-- [[§43 Weak and Weak-Star Convergence#^thm-43-10|Theorem §43.10: Mazur's Theorem]]
+- [[§43 Weak and Weak-Star Convergence#^thm-43-12|Theorem §43.12: Mazur's Theorem]]
 
 ## Connections
 - **How.** Since $K$ is closed, $x_0$ is at positive distance $d$ from it. Fatten $K$ to $K_\varepsilon = \{x : \operatorname{dist}(x, K) < \varepsilon\}$ with $\varepsilon < d$: it is convex, all its points are interior, and it still misses $x_0$ ([[Functional Analysis Problem-Solving Techniques#^rem-t30|Technique 30]]). The algebraic [[Hyperplane Separation Theorem]] separates $x_0$ from $K_\varepsilon$; a metric interior point is an interior point in the algebraic sense ([[§11 Normed Linear Spaces#^prop-11-9|§11.9]]). The room $\varepsilon$ makes the functional bounded and the separation strict. The proof was left to the class in Lecture 18.

@@ -9,11 +9,16 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: invertibility $\times$ functionals. $M$ is invertible if and only if $M'$ is, so $\sigma(M) = \sigma(M')$. The way back from $M'$ to $M$ goes through $M''$ (injective, closed range) and Hahn–Banach (onto). The parts of the spectrum need not agree: for the shifts, eigenvalues of one are residual spectrum of the other.*
 
-*Lecture 25 (Thu Dec 3), third part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax §20.1 and §20.2. The spectral theory of compact operators compares a compact operator with its transpose, and this section supplies the comparison of the spectra.*
+*Lecture 25 (Thu Dec 3), third part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax §20.1 and §20.2. The spectral theory of compact operators (Lax §21.2, Thm 8; not yet in these notes) compares a compact operator with its transpose, and this section supplies the comparison of the spectra.*
 
 ## Invertibility Passes Between $M$ and $M'$
 
-For Banach spaces $X, Y$, an operator $M \in \mathcal{L}(X, Y)$ is called **invertible** if it is one-to-one and onto, as for $\lambda I - M$ in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]]; its inverse $M^{-1} : Y \to X$ is then linear and bounded, by Banach's inverse mapping theorem (Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]]).
+> [!definition] Definition §54.1: Invertible Operator
+> Let $X, Y$ be Banach spaces. An operator $M \in \mathcal{L}(X, Y)$ is **invertible** if it is one-to-one and onto.
+
+^def-54-1
+
+For $Y = X$ and $\lambda I - M$ in place of $M$ this is the notion of Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]]. The inverse $M^{-1} : Y \to X$ of an invertible $M$ is linear and bounded, by Banach's inverse mapping theorem (Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]]).
 
 > [!theorem] Lemma §54.1: If $M$ Has a Bounded Inverse, so Has $M'$
 > Let $X, Y$ be normed linear spaces and $M \in \mathcal{L}(X, Y)$. Assume $M^{-1}$ exists and $M^{-1} \in \mathcal{L}(Y, X)$. Then $M' : Y' \to X'$ is invertible, $(M')^{-1} \in \mathcal{L}(X', Y')$, and
@@ -37,11 +42,11 @@ For Banach spaces $X, Y$, an operator $M \in \mathcal{L}(X, Y)$ is called **inve
 > M M^{-1} = I_Y , \qquad M^{-1} M = I_X ,
 > $$
 >
-> where $I_X$, $I_Y$ are the identities of $X$ and $Y$. By Proposition [[§46 The Transpose#^prop-46-5|§46.5]](1), $(M^{-1})' \in \mathcal{L}(X', Y')$; it is the candidate for the inverse of $M' \in \mathcal{L}(Y', X')$.
+> where $I_X$, $I_Y$ are the identities of $X$ and $Y$. By Proposition [[§46 The Transpose#^prop-46-7|§46.7]](1), $(M^{-1})' \in \mathcal{L}(X', Y')$; it is the candidate for the inverse of $M' \in \mathcal{L}(Y', X')$.
 >
 > *The transpose of an identity is the identity.* For $m \in X'$ and $x \in X$, by the definition of the transpose (Definition [[§46 The Transpose#^def-46-1|§46.1]]), $\langle x, (I_X)'m \rangle = \langle I_X x, m \rangle = \langle x, m \rangle$; two functionals that agree at every $x$ are equal, so $(I_X)' m = m$ and $(I_X)' = I_{X'}$. In the same way $(I_Y)' = I_{Y'}$.
 >
-> *Transposing the two identities.* By Proposition [[§46 The Transpose#^prop-46-11|§46.11]](2), $(NM)' = M'N'$ for composable bounded maps. Applied to $M M^{-1} = I_Y$ (first $M^{-1} : Y \to X$, then $M : X \to Y$) and to $M^{-1} M = I_X$ (first $M$, then $M^{-1}$),
+> *Transposing the two identities.* By Proposition [[§46 The Transpose#^prop-46-13|§46.13]](2), $(NM)' = M'N'$ for composable bounded maps. Applied to $M M^{-1} = I_Y$ (first $M^{-1} : Y \to X$, then $M : X \to Y$) and to $M^{-1} M = I_X$ (first $M$, then $M^{-1}$),
 >
 > $$
 > (M^{-1})'\, M' = (M M^{-1})' = (I_Y)' = I_{Y'} , \qquad M'\, (M^{-1})' = (M^{-1} M)' = (I_X)' = I_{X'} .
@@ -51,7 +56,7 @@ For Banach spaces $X, Y$, an operator $M \in \mathcal{L}(X, Y)$ is called **inve
 
 ^pf-54-1
 
-*Uses:* [[§46 The Transpose#^prop-46-5|§46.5]], [[§46 The Transpose#^def-46-1|Def. §46.1]], [[§46 The Transpose#^prop-46-11|§46.11]]
+*Uses:* [[§46 The Transpose#^prop-46-7|§46.7]], [[§46 The Transpose#^def-46-1|Def. §46.1]], [[§46 The Transpose#^prop-46-13|§46.13]]
 
 > [!theorem] Proposition §54.2: $M$ is Invertible if and only if $M'$ is
 > Let $X, Y$ be Banach spaces and $M \in \mathcal{L}(X, Y)$. Then $M : X \to Y$ is invertible if and only if $M' : Y' \to X'$ is invertible.
@@ -84,7 +89,8 @@ For Banach spaces $X, Y$, an operator $M \in \mathcal{L}(X, Y)$ is called **inve
 > so, as $i$ and $j$ are isometries,
 >
 > $$
-> \|x_n - x_m\|_X = \|i(x_n - x_m)\|_{X''} = \|B\, j(Mx_n - Mx_m)\|_{X''} \le \|B\|\, \|j(Mx_n - Mx_m)\|_{Y''} = \|B\|\, \|Mx_n - Mx_m\|_Y .
+> \begin{aligned}\|x_n - x_m\|_X &= \|i(x_n - x_m)\|_{X''} = \|B\, j(Mx_n - Mx_m)\|_{X''} \\
+> &\le \|B\|\, \|j(Mx_n - Mx_m)\|_{Y''} = \|B\|\, \|Mx_n - Mx_m\|_Y .\end{aligned}
 > $$
 >
 > Since $\{Mx_n\}$ converges, it is Cauchy, and so $\{x_n\}$ is Cauchy. $X$ is complete, so there is $x_0 \in X$ with $x_n \to x_0$. Since $M \in \mathcal{L}(X, Y)$ is continuous, $Mx_n \to Mx_0$, and by uniqueness of limits $y = Mx_0 \in R(M)$.
@@ -147,7 +153,7 @@ For Banach spaces $X, Y$, an operator $M \in \mathcal{L}(X, Y)$ is called **inve
 Step 3 of the proof. The functional $\ell_0$ vanishes on $R(M)$ and equals $1$ at $y_0$; its level sets are the translates of $R(M)$. It is bounded because $y_0$ keeps a positive distance $d$ from the closed set $R(M)$ (Step 2); if $R(M)$ were not closed, $d$ could be $0$, and then $\ell_0$ would not be bounded. (Not from lecture; figure added.)
 
 > [!remark] Remark: Step 3 and the Closure of the Range
-> Step 3 is a special case of the closure of the range (Corollary [[§46 The Transpose#^cor-46-8|§46.8]](1)): $\overline{R(M)} = {}^\perp N(M') = {}^\perp \{0\} = Y$, because $M'$ is one-to-one; with Step 2, $R(M) = Y$. Its proof, through Theorem [[§36 Duality in Normed Spaces#^thm-36-10|§36.10]], is the same Hahn–Banach argument. So the direction ($\Leftarrow$) has two halves of different kinds: the injectivity of $M'$ makes $R(M)$ dense, and the bound $\|x\| \le \|B\|\, \|Mx\|$ coming from $M''$ makes $R(M)$ closed and $M$ one-to-one.
+> Step 3 is a special case of the closure of the range (Corollary [[§46 The Transpose#^cor-46-10|§46.10]](1)): $\overline{R(M)} = {}^\perp N(M') = {}^\perp \{0\} = Y$, because $M'$ is one-to-one; with Step 2, $R(M) = Y$. Its proof, through Theorem [[§36 Duality in Normed Spaces#^thm-36-10|§36.10]], is the same Hahn–Banach argument. So the direction ($\Leftarrow$) has two halves of different kinds: the injectivity of $M'$ makes $R(M)$ dense, the estimate $\|x_n - x_m\| \le \|B\|\, \|Mx_n - Mx_m\|$ of Step 2, which comes from the invertibility of $M''$, makes $R(M)$ closed, and the injectivity of $M''$ makes $M$ one-to-one (Step 1).
 
 ^rem-54-1
 
@@ -211,14 +217,14 @@ The theorem says nothing about the parts of the spectrum (Definitions [[§48 The
 ^cor-54-5
 
 > [!proof]+ Proof
-> Let $\lambda \in \sigma_r(M)$, so $\overline{R(\lambda I - M)} \neq X$ (Definition [[§48 The Resolvent and the Spectrum#^def-48-7|§48.7]]). By Corollary [[§46 The Transpose#^cor-46-8|§46.8]](1), $\overline{R(\lambda I - M)} = {}^\perp N((\lambda I - M)')$. If $N((\lambda I - M)')$ were $\{0\}$, this would be ${}^\perp\{0\} = X$. So $N((\lambda I - M)') \neq \{0\}$, and since $(\lambda I - M)' = \lambda I - M'$ (Lemma [[§54 The Spectrum of the Transpose#^lem-54-3|§54.3]]), there is $\ell \neq 0$ in $X'$ with $M'\ell = \lambda \ell$: $\lambda \in \sigma_p(M')$.
+> Let $\lambda \in \sigma_r(M)$, so $\overline{R(\lambda I - M)} \neq X$ (Definition [[§48 The Resolvent and the Spectrum#^def-48-7|§48.7]]). By Corollary [[§46 The Transpose#^cor-46-10|§46.10]](1), $\overline{R(\lambda I - M)} = {}^\perp N((\lambda I - M)')$. If $N((\lambda I - M)')$ were $\{0\}$, this would be ${}^\perp\{0\} = X$. So $N((\lambda I - M)') \neq \{0\}$, and since $(\lambda I - M)' = \lambda I - M'$ (Lemma [[§54 The Spectrum of the Transpose#^lem-54-3|§54.3]]), there is $\ell \neq 0$ in $X'$ with $M'\ell = \lambda \ell$: $\lambda \in \sigma_p(M')$.
 
 ^pf-54-5
 
-*Uses:* [[§48 The Resolvent and the Spectrum#^def-48-7|Def. §48.7]], [[§46 The Transpose#^cor-46-8|§46.8]], [[§54 The Spectrum of the Transpose#^lem-54-3|§54.3]]
+*Uses:* [[§48 The Resolvent and the Spectrum#^def-48-7|Def. §48.7]], [[§46 The Transpose#^cor-46-10|§46.10]], [[§54 The Spectrum of the Transpose#^lem-54-3|§54.3]]
 
 > [!remark]- Connections
-> - [[Null Spaces and Ranges of a Map and its Transpose]]; the closure of the range: [[§46 The Transpose#^cor-46-8|Cor. §46.8]].
+> - [[Null Spaces and Ranges of a Map and its Transpose]]; the closure of the range: [[§46 The Transpose#^cor-46-10|Cor. §46.10]].
 
 > [!example] Example §54.1: The Spectrum of the Right Shift on $\ell^2$
 > Let $L$ be the left shift of Example [[§50 The Spectral Radius#^ex-50-2|§50.2]] and $S$ the right shift (Example [[§45 Convergence of Operators#^ex-45-2|§45.2]]), both with entries indexed from $0$:
@@ -244,7 +250,7 @@ The theorem says nothing about the parts of the spectrum (Definitions [[§48 The
 ^ex-54-1
 
 > [!proof]+ Proof
-> (1) Let $\bar b = (\overline{b_0}, \overline{b_1}, \ldots)$. Then $Jb = \ell_{\bar b}$ in the notation of Example [[§31 Dual Spaces#^ex-31-1|§31.1]], $\ell_c(a) = \sum_k a_k \overline{c_k}$: every element of $(\ell^2)'$ is $\ell_c$ for a unique $c \in \ell^2$, with $\|\ell_c\| = \|c\|_2$. Since $b \mapsto \bar b$ is a bijection of $\ell^2$ with $\|\bar b\|_2 = \|b\|_2$, $J$ is onto and $\|Jb\| = \|b\|_2$. $J$ is linear, since $\sum_k a_k (\beta b_k + \gamma c_k) = \beta \sum_k a_k b_k + \gamma \sum_k a_k c_k$ (the series converge absolutely, by Cauchy–Schwarz).
+> (1) For $c \in \ell^2$ write $\ell_c(a) = \sum_k a_k \overline{c_k}$. By Example [[§31 Dual Spaces#^ex-31-1|§31.1]] (there with the entries indexed from $1$), every element of $(\ell^2)'$ is $\ell_c$ for a unique $c \in \ell^2$, with $\|\ell_c\| = \|c\|_2$. Let $\bar b = (\overline{b_0}, \overline{b_1}, \ldots)$. Then $(Jb)(a) = \sum_k a_k \overline{\overline{b_k}}$, that is, $Jb = \ell_{\bar b}$. Since $b \mapsto \bar b$ is a bijection of $\ell^2$ with $\|\bar b\|_2 = \|b\|_2$, $J$ is onto and $\|Jb\| = \|b\|_2$. $J$ is linear, since $\sum_k a_k (\beta b_k + \gamma c_k) = \beta \sum_k a_k b_k + \gamma \sum_k a_k c_k$ (the series converge absolutely, by Cauchy–Schwarz).
 >
 > (2) For $a, b \in \ell^2$, shifting the index of summation,
 >
@@ -258,15 +264,15 @@ The theorem says nothing about the parts of the spectrum (Definitions [[§48 The
 >
 > (4) Let $(\lambda I - S)a = 0$, i.e. $\lambda a_0 = 0$ and $\lambda a_k = a_{k-1}$ for $k \ge 1$. If $\lambda = 0$, then $a_{k-1} = 0$ for all $k \ge 1$, so $a = 0$. If $\lambda \neq 0$, then $a_0 = 0$, and $a_k = a_{k-1}/\lambda = 0$ by induction on $k$. So $\lambda I - S$ is one-to-one for every $\lambda$, and $S$ has no eigenvalues.
 >
-> (5) Let $\lambda \in \sigma(S)$; by (4), $\lambda I - S$ is one-to-one, so $\lambda$ is in $\sigma_c(S)$ or $\sigma_r(S)$ according as $R(\lambda I - S)$ is dense or not (Proposition [[§48 The Resolvent and the Spectrum#^prop-48-3|§48.3]]). By Corollary [[§46 The Transpose#^cor-46-8|§46.8]](1) and Lemma [[§54 The Spectrum of the Transpose#^lem-54-3|§54.3]], $R(\lambda I - S)$ is dense if and only if $N(\lambda I - S') = \{0\}$: if $N(\lambda I - S') = \{0\}$, the closure is ${}^\perp\{0\} = \ell^2$; if it contains some $\ell \neq 0$, the closure lies in $\{ a : \ell(a) = 0 \} \neq \ell^2$. By (2), $\lambda I - S' = J (\lambda I - L) J^{-1}$, so $N(\lambda I - S') = J\bigl( N(\lambda I - L) \bigr)$, which is $\{0\}$ exactly when $\lambda$ is not an eigenvalue of $L$. By Example [[§50 The Spectral Radius#^ex-50-2|§50.2]](2) the eigenvalues of $L$ are the $\lambda$ with $|\lambda| < 1$. So for $|\lambda| < 1$ the range is not dense, $\lambda \in \sigma_r(S)$; for $|\lambda| = 1$ it is dense, $\lambda \in \sigma_c(S)$.
+> (5) Let $\lambda \in \sigma(S)$; by (4), $\lambda I - S$ is one-to-one, so $\lambda$ is in $\sigma_c(S)$ or $\sigma_r(S)$ according as $R(\lambda I - S)$ is dense or not (Proposition [[§48 The Resolvent and the Spectrum#^prop-48-4|§48.4]]). By Corollary [[§46 The Transpose#^cor-46-10|§46.10]](1) and Lemma [[§54 The Spectrum of the Transpose#^lem-54-3|§54.3]], $R(\lambda I - S)$ is dense if and only if $N(\lambda I - S') = \{0\}$: if $N(\lambda I - S') = \{0\}$, the closure is ${}^\perp\{0\} = \ell^2$; if it contains some $\ell \neq 0$, the closure lies in $\{ a : \ell(a) = 0 \} \neq \ell^2$. By (2), $\lambda I - S' = J (\lambda I - L) J^{-1}$, so $N(\lambda I - S') = J\bigl( N(\lambda I - L) \bigr)$, which is $\{0\}$ exactly when $\lambda$ is not an eigenvalue of $L$. By Example [[§50 The Spectral Radius#^ex-50-2|§50.2]](2) the eigenvalues of $L$ are the $\lambda$ with $|\lambda| < 1$. So for $|\lambda| < 1$ the range is not dense, $\lambda \in \sigma_r(S)$; for $|\lambda| = 1$ it is dense, $\lambda \in \sigma_c(S)$.
 
 ^pf-ex-54-1
 
-*Uses:* [[§31 Dual Spaces#^ex-31-1|Ex. §31.1]], [[§54 The Spectrum of the Transpose#^thm-54-4|§54.4]], [[§50 The Spectral Radius#^ex-50-2|Ex. §50.2]], [[§48 The Resolvent and the Spectrum#^prop-48-3|§48.3]], [[§46 The Transpose#^cor-46-8|§46.8]], [[§54 The Spectrum of the Transpose#^lem-54-3|§54.3]]
+*Uses:* [[§31 Dual Spaces#^ex-31-1|Ex. §31.1]], [[§54 The Spectrum of the Transpose#^thm-54-4|§54.4]], [[§50 The Spectral Radius#^ex-50-2|Ex. §50.2]], [[§48 The Resolvent and the Spectrum#^prop-48-4|§48.4]], [[§46 The Transpose#^cor-46-10|§46.10]], [[§54 The Spectrum of the Transpose#^lem-54-3|§54.3]]
 
 > [!remark]- Connections
 > - The left shift: [[§50 The Spectral Radius#^ex-50-2|Ex. §50.2]]; one-sided inverses of the shifts: [[§49 Elementary Spectral Theory#^ex-49-1|Ex. §49.1]]; their powers: [[§45 Convergence of Operators#^ex-45-1|Ex. §45.1]], [[§45 Convergence of Operators#^ex-45-2|Ex. §45.2]].
-> - Point, continuous and residual spectrum: [[§48 The Resolvent and the Spectrum#^prop-48-3|Prop. §48.3]].
+> - Point, continuous and residual spectrum: [[§48 The Resolvent and the Spectrum#^prop-48-4|Prop. §48.4]].
 
 ![[m556-54-2.svg]]
 
@@ -286,9 +292,9 @@ The spectra of the two shifts on $\ell^2$: the same closed unit disk (Theorem [[
 ^ex-54-2
 
 > [!proof]+ Proof
-> $\ell^2(\mathbb{Z})$ is a Hilbert space (the square integrable functions on $\mathbb{Z}$ with counting measure). Let $(Lx)_n = a_{n+1}$. Both $R$ and $L$ are linear, and $\|Rx\| = \|Lx\| = \|x\|$, since they only renumber the entries; $RL = LR = I$. So $R$ is invertible with $R^{-1} = L$, and $\|R\| = \|L\| = 1$.
+> $\ell^2(\mathbb{Z})$ is a Hilbert space, with $(x, y) = \sum_{n \in \mathbb{Z}} a_n \overline{b_n}$ for $x = (a_n)$, $y = (b_n)$ (the series converges absolutely, by Cauchy–Schwarz): listing the entries in the order $a_0, a_1, a_{-1}, a_2, a_{-2}, \ldots$ is a linear bijection onto $\ell^2$ that preserves the norm, and $\ell^2$ is complete, so $\ell^2(\mathbb{Z})$ is complete. Let $(Lx)_n = a_{n+1}$. Both $R$ and $L$ are linear, and $\|Rx\| = \|Lx\| = \|x\|$, since they only renumber the entries; $RL = LR = I$. So $R$ is invertible with $R^{-1} = L$, and $\|R\| = \|L\| = 1$.
 >
-> *$|\lambda| > 1$.* $\sigma(R) \subset \{ |\lambda| \le \|R\| = 1 \}$ (Theorem [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]]).
+> *$|\lambda| > 1$.* $\sigma(R) \subset \{ |\lambda| \le \|R\| = 1 \}$ (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]]).
 >
 > *$|\lambda| < 1$.* Since $RL = I$,
 >
@@ -304,12 +310,12 @@ The spectra of the two shifts on $\ell^2$: the same closed unit disk (Theorem [[
 > \|(\lambda I - R) x_N\| = \sqrt{\frac{2}{2N+1}} \to 0 , \qquad \|x_N\| = 1 .
 > $$
 >
-> If $\lambda I - R$ were invertible, its inverse $B$ would be bounded (Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]]), and $1 = \|x_N\| = \|B (\lambda I - R) x_N\| \le \|B\| \sqrt{\frac{2}{2N+1}} \to 0$, which is impossible. So $\lambda \in \sigma(R)$.
+> By Lemma [[§48 The Resolvent and the Spectrum#^lem-48-3|§48.3]](2), with the unit vectors $x_N$, $\lambda \in \sigma(R)$.
 >
 > *No eigenvalues.* If $Rx = \lambda x$, then $a_{n-1} = \lambda a_n$ for all $n$, so $|a_n| = |\lambda|^{-n} |a_0|$ ($\lambda \neq 0$, as $R$ is one-to-one). If $a_0 \neq 0$, the terms $|a_n|^2$ do not tend to $0$ as $n \to \infty$ (when $|\lambda| \le 1$) or as $n \to -\infty$ (when $|\lambda| \ge 1$), so $x \notin \ell^2(\mathbb{Z})$. Hence $a_0 = 0$, and then all $a_n = 0$.
 
 ^pf-ex-54-2
 
-*Uses:* [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]], [[§49 Elementary Spectral Theory#^lem-49-3|§49.3]], [[§39 Solving Mx = y#^thm-39-2|§39.2]]
+*Uses:* [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]], [[§49 Elementary Spectral Theory#^lem-49-3|§49.3]], [[§48 The Resolvent and the Spectrum#^lem-48-3|§48.3]]
 
-Compared with the one-sided shifts of Example [[§54 The Spectrum of the Transpose#^ex-54-1|§54.1]], the bilateral shift loses nothing at the start of the sequence: it is invertible, and the open disk drops out of its spectrum; only the circle, where the approximate eigenvectors live, remains.
+Compared with the one-sided shifts of Example [[§54 The Spectrum of the Transpose#^ex-54-1|§54.1]], the bilateral shift loses nothing at the start of the sequence: it is invertible, and the open disk drops out of its spectrum; only the circle remains. There $\lambda I - R$ has approximate eigenvectors: the unit vectors $x_N$ of the proof, with $\|(\lambda I - R) x_N\| \to 0$, as for multiplication by $t$ in Proposition [[§48 The Resolvent and the Spectrum#^prop-48-5|§48.5]].

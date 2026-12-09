@@ -9,13 +9,13 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: compactness. A bounded sequence of functionals on a separable space has a weak-$\ast$ convergent subsequence (Helly); a bounded sequence in a reflexive space has a weakly convergent subsequence (Eberlein). With Mazur's theorem and the norm bound this produces closest points.*
 
-*Lecture 19 (Tue Nov 10). Source: the handwritten notes of the lecture; there is no transcript. Statements and proofs follow the notes. The steps the notes leave out, and the examples marked as such, are filled in from Lax (§10.2, §10.3, Ch. 12). Two statements that the notes record without a hypothesis they need are stated here with it; the remarks after them say what was changed.*
+*Lecture 19 (Tue Nov 10). Source: the handwritten notes of the lecture; there is no transcript. Statements and proofs follow the notes. The steps the notes leave out are filled in from Lax (§10.2, §10.3, Ch. 12); the examples marked “not from lecture” are added. Two statements that the notes record without a hypothesis they need are stated here with it; the remarks after them say what was changed.*
 
 ## The Question
 
-Three modes of convergence are now available, in decreasing strength. In a normed linear space $X$, strong convergence implies weak convergence (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1)). In a dual space $X'$, weak convergence implies weak-$\ast$ convergence (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-11|§43.11]](1)), and the two coincide when $X$ is reflexive, $X = X''$ (part (2) of that proposition).
+Three modes of convergence are now available, in decreasing strength. In a normed linear space $X$, strong convergence implies weak convergence (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1)). In a dual space $X'$, weak convergence implies weak-$\ast$ convergence (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-13|§43.13]](1)), and the two coincide when $X$ is reflexive, $X = X''$ (part (2) of that proposition).
 
-The question left open at the end of [[§43 Weak and Weak-Star Convergence|§43]]: let $\{x_n\}_{n=1}^\infty$ be a bounded sequence in $X$. Is there a subsequence $\{x_{n_j}\}_{j=1}^\infty$ that converges weakly, or (when $X$ is a dual space) in the weak-$\ast$ sense, to some $x_0 \in X$? For strong convergence the answer is no as soon as $X$ is infinite-dimensional, since the closed unit ball is then not compact (Theorem [[§20 Compactness and the Unit Ball#^thm-20-5|§20.5]]). In $\ell^2$, for instance, the bounded sequence $\{e_n\}$ of Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]] has $\|e_n - e_m\| = \sqrt{2}$ for $n \neq m$, so none of its subsequences is Cauchy.
+The question left open at the end of [[§43 Weak and Weak-Star Convergence|§43]]: let $\{x_n\}_{n=1}^\infty$ be a bounded sequence in $X$. Is there a subsequence $\{x_{n_j}\}_{j=1}^\infty$ that converges weakly, or (when $X$ is a dual space) in the weak-$\ast$ sense, to some $x_0 \in X$? For strong convergence the answer is no as soon as $X$ is infinite-dimensional: the closed unit ball then contains a sequence of unit vectors with mutual distances at least $\frac12$, none of whose subsequences converges (Theorem [[§20 Compactness and the Unit Ball#^thm-20-5|§20.5]] and its proof). In $\ell^2$, for instance, the bounded sequence $\{e_n\}$ of Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]] has $\|e_n - e_m\| = \sqrt{2}$ for $n \neq m$, so none of its subsequences is Cauchy.
 
 > [!definition] Definition §44.1: Weakly Sequentially Compact Set
 > Let $X$ be a normed linear space and $C$ a subset of $X$. $C$ is **weakly sequentially compact** if every sequence $\{x_n\}_{n=1}^\infty \subset C$ has a subsequence $\{x_{n_j}\}_{j=1}^\infty$ and a point $x_0 \in C$ such that $x_{n_j} \rightharpoonup x_0$ as $j \to \infty$ (Definition [[§43 Weak and Weak-Star Convergence#^def-43-1|§43.1]]).
@@ -29,7 +29,7 @@ The question left open at the end of [[§43 Weak and Weak-Star Convergence|§43]
 > - In finite dimensions weak and strong convergence agree and this is Bolzano–Weierstrass: [[Bolzano–Weierstrass Theorem]].
 
 > [!definition] Definition §44.2: Weak-$\ast$ Sequentially Compact Set
-> Let $X$ be a normed linear space and $C$ a subset of $X'$. $C$ is **weak-$\ast$ sequentially compact** if every sequence $\{\ell_n\}_{n=1}^\infty \subset C$ has a subsequence $\{\ell_{n_j}\}_{j=1}^\infty$ and a point $\ell_0 \in C$ such that $\ell_{n_j} \overset{\ast}{\rightharpoonup} \ell_0$ as $j \to \infty$ (Definition [[§43 Weak and Weak-Star Convergence#^def-43-2|§43.2]]).
+> Let $X$ be a normed linear space and $C$ a subset of $X'$. $C$ is **weak-$\ast$ sequentially compact** if every sequence $\{\ell_n\}_{n=1}^\infty \subset C$ has a subsequence $\{\ell_{n_j}\}_{j=1}^\infty$ and a point $\ell_0 \in C$ such that $\ell_{n_j} \overset{\ast}{\rightharpoonup} \ell_0$ as $j \to \infty$ (Definition [[§43 Weak and Weak-Star Convergence#^def-43-4|§43.4]]).
 >
 > *Lax: §10.3, definition*
 
@@ -132,11 +132,11 @@ Both definitions copy Definition [[§20 Compactness and the Unit Ball#^def-20-1|
 > |\ell_0(x)| = \lim_{j \to \infty} |\ell_{n_j}(x)| \le M\, \|x\| ,
 > $$
 >
-> since $|\ell_{n_j}(x)| \le M \|x\|$ for every $j$. So $\ell_0$ is bounded, $\ell_0 \in X'$, and $\|\ell_0\| \le M$. Finally, $\ell_{n_j}(x) \to \ell_0(x)$ for every $x \in X$ is the definition of $\ell_{n_j} \overset{\ast}{\rightharpoonup} \ell_0$ (Definition [[§43 Weak and Weak-Star Convergence#^def-43-2|§43.2]]).
+> since $|\ell_{n_j}(x)| \le M \|x\|$ for every $j$. So $\ell_0$ is bounded, $\ell_0 \in X'$, and $\|\ell_0\| \le M$. Finally, $\ell_{n_j}(x) \to \ell_0(x)$ for every $x \in X$ is the definition of $\ell_{n_j} \overset{\ast}{\rightharpoonup} \ell_0$ (Definition [[§43 Weak and Weak-Star Convergence#^def-43-4|§43.4]]).
 
 ^pf-44-1
 
-*Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§42 Uniform Boundedness and Approximation#^prop-42-8|§42.8]], [[§43 Weak and Weak-Star Convergence#^def-43-2|Def. §43.2]]
+*Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§42 Uniform Boundedness and Approximation#^prop-42-8|§42.8]], [[§43 Weak and Weak-Star Convergence#^def-43-4|Def. §43.4]]
 
 > [!remark]- Connections
 > - Each extraction step is [[Bolzano–Weierstrass Theorem]] for a bounded sequence of numbers.
@@ -264,12 +264,14 @@ In a reflexive space, Helly's theorem applies to $X'' = X$ and gives weakly conv
 > [!theorem] Corollary §44.5: Closed Balls of a Reflexive Space
 > Let $X$ be a reflexive Banach space and $R \ge 0$. Then the closed ball $\{ x \in X : \|x\| \le R \}$ is weakly sequentially compact (Definition [[§44 Weak Sequential Compactness#^def-44-1|§44.1]]).
 >
+> *Source: not from lecture*
+>
 > *Lax: §10.2, Thm 7*
 
 ^cor-44-5
 
 > [!proof]+ Proof
-> *(Not from lecture; filled in.)* Let $\{x_n\}$ be a sequence with $\|x_n\| \le R$. By Theorem [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]] a subsequence $\{x_{n_j}\}$ converges weakly to some $x_0 \in X$, and by Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]], $\|x_0\| \le \liminf_{j \to \infty} \|x_{n_j}\| \le R$. So $x_0$ lies in the ball.
+> Let $\{x_n\}$ be a sequence with $\|x_n\| \le R$. By Theorem [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]] a subsequence $\{x_{n_j}\}$ converges weakly to some $x_0 \in X$, and by Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]], $\|x_0\| \le \liminf_{j \to \infty} \|x_{n_j}\| \le R$. So $x_0$ lies in the ball.
 
 ^pf-44-5
 
@@ -283,9 +285,19 @@ In a reflexive space, Helly's theorem applies to $X'' = X$ and gives weakly conv
 ^thm-44-6
 
 > [!proof]+ Proof (not given in this course)
-> Stated in lecture without proof, under the name of Eberlein; Lax also states it without proof. With Corollary [[§44 Weak Sequential Compactness#^cor-44-5|§44.5]] it says that the closed unit ball of a Banach space is weakly sequentially compact if and only if the space is reflexive.
+> Stated in lecture without proof, under the name of Eberlein; Lax also states it without proof, for a Banach space $X$. With Corollary [[§44 Weak Sequential Compactness#^cor-44-5|§44.5]] it says that the closed unit ball of a Banach space is weakly sequentially compact if and only if the space is reflexive.
+>
+> *(Filled in.)* For a normed linear space $X$ the completeness of $X$ follows directly from the hypothesis; only the reflexivity is not proved here. Let $\{x_n\}$ be a Cauchy sequence in $X$. It is bounded: if $N_1$ is such that $\|x_n - x_{N_1}\| < 1$ for $n \ge N_1$, then $\|x_n\| \le R := \max\{\|x_1\|, \ldots, \|x_{N_1}\|\} + 1$ for all $n$. The points $x_n / R$ lie in the closed unit ball, so by the hypothesis (Definition [[§44 Weak Sequential Compactness#^def-44-1|§44.1]]) there are a subsequence $\{x_{n_j}\}$ and $z$ in the ball with $x_{n_j}/R \rightharpoonup z$. Put $x_0 = Rz$. For every $\ell \in X'$, $\ell(x_{n_j}) = R\, \ell(x_{n_j}/R) \to R\, \ell(z) = \ell(x_0)$, so $x_{n_j} \rightharpoonup x_0$. Fix $n$. For every $\ell \in X'$, $\ell(x_{n_j} - x_n) = \ell(x_{n_j}) - \ell(x_n) \to \ell(x_0 - x_n)$ as $j \to \infty$, so $x_{n_j} - x_n \rightharpoonup x_0 - x_n$, and Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]] gives
+>
+> $$
+> \|x_0 - x_n\| \le \liminf_{j \to \infty} \|x_{n_j} - x_n\| .
+> $$
+>
+> Let $\varepsilon > 0$ and let $N$ be such that $\|x_m - x_n\| < \varepsilon$ for all $m, n \ge N$. For $n \ge N$ and every $j$ with $n_j \ge N$, which holds for all large $j$, $\|x_{n_j} - x_n\| < \varepsilon$; so $\|x_0 - x_n\| \le \varepsilon$ for all $n \ge N$. Hence $x_n \to x_0$ in $X$, and $X$ is complete.
 
 ^pf-44-6
+
+*Uses:* [[§44 Weak Sequential Compactness#^cor-44-5|§44.5]], [[§44 Weak Sequential Compactness#^def-44-1|Def. §44.1]], [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]
 
 > [!theorem] Corollary §44.7: Bounded Closed Convex Sets in a Reflexive Space
 > Let $X$ be a reflexive Banach space. Then every bounded closed convex subset $K$ of $X$ is weakly sequentially compact.
@@ -297,11 +309,11 @@ In a reflexive space, Helly's theorem applies to $X'' = X$ and gives weakly conv
 > [!proof]+ Proof
 > *(Stated in lecture without proof; filled in, following Lax.)* Let $\{x_n\}$ be a sequence in $K$. It is bounded, since $K$ is. By Theorem [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]] there are a subsequence $\{x_{n_j}\}$ and $x_0 \in X$ with $x_{n_j} \rightharpoonup x_0$. It remains to show $x_0 \in K$.
 >
-> By Mazur's theorem (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-10|§43.10]]), applied to the sequence $\{x_{n_j}\}_j$, for every $k \in \mathbb{N}$ there is a convex combination $u_k$ of finitely many terms of $\{x_{n_j}\}_j$ with $\|x_0 - u_k\| < \frac1k$. The terms $x_{n_j}$ lie in the convex set $K$, and a convex set contains the finite convex combinations of its points (by induction on the number of points, as in the paragraph after the proof of Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-10|§43.10]]); so $u_k \in K$. Thus $u_k \to x_0$ with $u_k \in K$, and since $K$ is closed, $x_0 \in K$ (Definition [[§11 Normed Linear Spaces#^def-11-6|§11.6]]).
+> By Mazur's theorem (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-12|§43.12]]), applied to the sequence $\{x_{n_j}\}_j$, for every $k \in \mathbb{N}$ there is a convex combination $u_k$ of finitely many terms of $\{x_{n_j}\}_j$ with $\|x_0 - u_k\| < \frac1k$. The terms $x_{n_j}$ lie in the convex set $K$, and a convex set contains the finite convex combinations of its points (by induction on the number of points, as in the paragraph after the proof of Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-12|§43.12]]); so $u_k \in K$. Thus $u_k \to x_0$ with $u_k \in K$, and since $K$ is closed, $x_0 \in K$ (Definition [[§11 Normed Linear Spaces#^def-11-6|§11.6]]).
 
 ^pf-44-7
 
-*Uses:* [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]], [[§43 Weak and Weak-Star Convergence#^thm-43-10|§43.10]], [[§11 Normed Linear Spaces#^def-11-6|Def. §11.6]]
+*Uses:* [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]], [[§43 Weak and Weak-Star Convergence#^thm-43-12|§43.12]], [[§11 Normed Linear Spaces#^def-11-6|Def. §11.6]]
 
 > [!theorem] Corollary §44.8: Bounded Closed Convex Sets in the Dual of a Reflexive Space
 > Let $X$ be a reflexive normed linear space. Then every bounded convex subset $C$ of $X'$ that is closed in the norm of $X'$ is weak-$\ast$ sequentially compact.
@@ -311,11 +323,11 @@ In a reflexive space, Helly's theorem applies to $X'' = X$ and gives weakly conv
 ^cor-44-8
 
 > [!proof]+ Proof
-> $X$ is a Banach space (Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-6|§37.6]]), so $X'$ is reflexive (Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-9|§37.9]]), and $X'$ is a Banach space (Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]). Let $\{\ell_n\}$ be a sequence in $C$. By Corollary [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], applied to the reflexive Banach space $X'$ and its bounded closed convex subset $C$, there are a subsequence $\{\ell_{n_j}\}$ and $\ell_0 \in C$ with $\ell_{n_j} \rightharpoonup \ell_0$ weakly in $X'$. Weak convergence in $X'$ implies weak-$\ast$ convergence (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-11|§43.11]](1)), so $\ell_{n_j} \overset{\ast}{\rightharpoonup} \ell_0 \in C$.
+> $X$ is a Banach space (Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-6|§37.6]]), so $X'$ is reflexive (Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-9|§37.9]]), and $X'$ is a Banach space (Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]). Let $\{\ell_n\}$ be a sequence in $C$. By Corollary [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], applied to the reflexive Banach space $X'$ and its bounded closed convex subset $C$, there are a subsequence $\{\ell_{n_j}\}$ and $\ell_0 \in C$ with $\ell_{n_j} \rightharpoonup \ell_0$ weakly in $X'$. Weak convergence in $X'$ implies weak-$\ast$ convergence (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-13|§43.13]](1)), so $\ell_{n_j} \overset{\ast}{\rightharpoonup} \ell_0 \in C$.
 
 ^pf-44-8
 
-*Uses:* [[§37 Separable Duals and Reflexive Spaces#^prop-37-6|§37.6]], [[§37 Separable Duals and Reflexive Spaces#^thm-37-9|§37.9]], [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], [[§43 Weak and Weak-Star Convergence#^prop-43-11|§43.11]]
+*Uses:* [[§37 Separable Duals and Reflexive Spaces#^prop-37-6|§37.6]], [[§37 Separable Duals and Reflexive Spaces#^thm-37-9|§37.9]], [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], [[§43 Weak and Weak-Star Convergence#^prop-43-13|§43.13]]
 
 ![[m556-44-2.svg]]
 
@@ -335,13 +347,13 @@ Helly's theorem asks for a separable $X$. For sequences this hypothesis cannot b
 > [!proof]+ Proof
 > $\delta_n$ is linear and $|\delta_n(x)| = |x_n| \le \|x\|_\infty$, so $\delta_n \in X'$ with $\|\delta_n\| \le 1$; and $\delta_n(e_n) = 1$ for the sequence $e_n \in \ell^\infty$ with $1$ in the $n$-th place and $0$ elsewhere, $\|e_n\|_\infty = 1$, so $\|\delta_n\| = 1$.
 >
-> Let $n_1 < n_2 < \cdots$ be any sequence of indices. Define $x \in \ell^\infty$ by $x_{n_j} = (-1)^j$ for $j = 1, 2, \ldots$ and $x_i = 0$ for all other $i$; then $\|x\|_\infty = 1$. The numbers $\delta_{n_j}(x) = (-1)^j$ do not converge as $j \to \infty$. So $\{\delta_{n_j}\}$ does not converge at the point $x$, and hence has no weak-$\ast$ limit (Definition [[§43 Weak and Weak-Star Convergence#^def-43-2|§43.2]]).
+> Let $n_1 < n_2 < \cdots$ be any sequence of indices. Define $x \in \ell^\infty$ by $x_{n_j} = (-1)^j$ for $j = 1, 2, \ldots$ and $x_i = 0$ for all other $i$; then $\|x\|_\infty = 1$. The numbers $\delta_{n_j}(x) = (-1)^j$ do not converge as $j \to \infty$. So $\{\delta_{n_j}\}$ does not converge at the point $x$, and hence has no weak-$\ast$ limit (Definition [[§43 Weak and Weak-Star Convergence#^def-43-4|§43.4]]).
 
 ^pf-ex-44-2
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^def-43-2|Def. §43.2]]
+*Uses:* [[§43 Weak and Weak-Star Convergence#^def-43-4|Def. §43.4]]
 
-What holds without separability is compactness in a topology on $X'$, not compactness for sequences.
+What holds without separability is compactness in a topology on $X'$, not compactness for sequences. This topology, defined next, is needed to state Alaoglu's theorem.
 
 > [!definition] Definition §44.3: Weak-$\ast$ Topology
 > Let $X$ be a normed linear space. A subset $U \subset X'$ is **weak-$\ast$ open** if for every $\ell_1 \in U$ there are finitely many points $x_1, \ldots, x_k \in X$ and $\varepsilon > 0$ such that
@@ -350,7 +362,7 @@ What holds without separability is compactness in a topology on $X'$, not compac
 > \bigl\{ \ell \in X' : |\ell(x_i) - \ell_1(x_i)| < \varepsilon \text{ for } i = 1, \ldots, k \bigr\} \subset U .
 > $$
 >
-> The collection of weak-$\ast$ open sets is the **weak-$\ast$ topology** of $X'$. It is the coarsest topology on $X'$ in which every function $\ell \mapsto \ell(x)$, $x \in X$, is continuous.
+> The collection of weak-$\ast$ open sets is the **weak-$\ast$ topology** of $X'$. Lemma [[§44 Weak Sequential Compactness#^lem-44-9|§44.9]] below shows that it is a topology, and the coarsest topology on $X'$ in which every function $\ell \mapsto \ell(x)$, $x \in X$, is continuous.
 >
 > *Source: not from lecture*
 >
@@ -358,7 +370,45 @@ What holds without separability is compactness in a topology on $X'$, not compac
 
 ^def-44-3
 
-*Source note.* Needed to state Alaoglu's theorem.
+> [!theorem] Lemma §44.9: The Weak-$\ast$ Topology is the Coarsest Topology Making Evaluations Continuous
+> Let $X$ be a normed linear space.
+>
+> 1. The weak-$\ast$ open sets (Definition [[§44 Weak Sequential Compactness#^def-44-3|§44.3]]) form a topology on $X'$: $\varnothing$ and $X'$ are weak-$\ast$ open, and every union and every finite intersection of weak-$\ast$ open sets is weak-$\ast$ open.
+> 2. For every $x \in X$ the function $\ell \mapsto \ell(x)$, $X' \to \mathbb{F}$, is continuous for the weak-$\ast$ topology: the preimage of every open subset of $\mathbb{F}$ is weak-$\ast$ open.
+> 3. Every topology on $X'$ in which all the functions $\ell \mapsto \ell(x)$, $x \in X$, are continuous contains every weak-$\ast$ open set.
+>
+> So the weak-$\ast$ topology is the coarsest topology on $X'$ in which every function $\ell \mapsto \ell(x)$, $x \in X$, is continuous; this is how Lax defines it.
+>
+> *Source: not from lecture · filled in*
+
+^lem-44-9
+
+> [!proof]+ Proof
+> For $\ell_1 \in X'$, points $x_1, \ldots, x_k \in X$ and $\varepsilon > 0$ write
+>
+> $$
+> N(\ell_1; x_1, \ldots, x_k; \varepsilon) = \bigl\{ \ell \in X' : |\ell(x_i) - \ell_1(x_i)| < \varepsilon \text{ for } i = 1, \ldots, k \bigr\} .
+> $$
+>
+> By Definition [[§44 Weak Sequential Compactness#^def-44-3|§44.3]], $U \subset X'$ is weak-$\ast$ open if and only if every $\ell_1 \in U$ has some $N(\ell_1; x_1, \ldots, x_k; \varepsilon) \subset U$. Note that $\ell_1 \in N(\ell_1; x_1, \ldots, x_k; \varepsilon)$.
+>
+> (1) $\varnothing$ is weak-$\ast$ open because the condition is about its points and it has none. $X'$ is weak-$\ast$ open because every $N(\ell_1; x_1, \ldots, x_k; \varepsilon)$ is a subset of $X'$. Let $\{U_\alpha\}$ be weak-$\ast$ open sets and $\ell_1 \in \bigcup_\alpha U_\alpha$, say $\ell_1 \in U_\beta$. There is $N(\ell_1; x_1, \ldots, x_k; \varepsilon) \subset U_\beta \subset \bigcup_\alpha U_\alpha$; so the union is weak-$\ast$ open. For finite intersections it suffices, by induction on the number of sets, to treat two weak-$\ast$ open sets $U$, $V$. Let $\ell_1 \in U \cap V$, with $N(\ell_1; x_1, \ldots, x_k; \varepsilon) \subset U$ and $N(\ell_1; x'_1, \ldots, x'_m; \varepsilon') \subset V$. Put $\delta = \min\{\varepsilon, \varepsilon'\}$. If $\ell \in N(\ell_1; x_1, \ldots, x_k, x'_1, \ldots, x'_m; \delta)$, then $|\ell(x_i) - \ell_1(x_i)| < \delta \le \varepsilon$ for $i \le k$ and $|\ell(x'_i) - \ell_1(x'_i)| < \delta \le \varepsilon'$ for $i \le m$, so $\ell \in U \cap V$. Hence $U \cap V$ is weak-$\ast$ open.
+>
+> (2) Let $x \in X$, let $W \subset \mathbb{F}$ be open, and let $\ell_1$ be a point of the preimage $\{ \ell \in X' : \ell(x) \in W \}$. Since $W$ is open and $\ell_1(x) \in W$, there is $\varepsilon > 0$ with $\{ c \in \mathbb{F} : |c - \ell_1(x)| < \varepsilon \} \subset W$. Then every $\ell \in N(\ell_1; x; \varepsilon)$ has $|\ell(x) - \ell_1(x)| < \varepsilon$, so $\ell(x) \in W$: $N(\ell_1; x; \varepsilon)$ lies in the preimage, which is therefore weak-$\ast$ open.
+>
+> (3) Let $\tau$ be a topology on $X'$ in which every function $\ell \mapsto \ell(x)$ is continuous. For $\ell_1 \in X'$, $x_1, \ldots, x_k \in X$ and $\varepsilon > 0$ let $D_i = \{ c \in \mathbb{F} : |c - \ell_1(x_i)| < \varepsilon \}$, an open subset of $\mathbb{F}$. Then
+>
+> $$
+> N(\ell_1; x_1, \ldots, x_k; \varepsilon) = \bigcap_{i=1}^k \{ \ell \in X' : \ell(x_i) \in D_i \} ,
+> $$
+>
+> a finite intersection of preimages of open sets under functions continuous for $\tau$; so it belongs to $\tau$. Now let $U$ be weak-$\ast$ open. For each $\ell_1 \in U$ choose $N_{\ell_1} = N(\ell_1; x_1, \ldots, x_k; \varepsilon) \subset U$. Since $\ell_1 \in N_{\ell_1}$, $U = \bigcup_{\ell_1 \in U} N_{\ell_1}$, a union of sets in $\tau$; so $U \in \tau$.
+>
+> By (1) and (2) the weak-$\ast$ topology is a topology on $X'$ in which every $\ell \mapsto \ell(x)$ is continuous, and by (3) it is contained in every such topology: it is the coarsest one.
+
+^pf-44-9
+
+*Uses:* [[§44 Weak Sequential Compactness#^def-44-3|Def. §44.3]]
 
 > [!definition] Definition §44.4: Weak-$\ast$ Compact Set
 > Let $X$ be a normed linear space. A subset $K \subset X'$ is **weak-$\ast$ compact** if every collection of weak-$\ast$ open sets (Definition [[§44 Weak Sequential Compactness#^def-44-3|§44.3]]) whose union contains $K$ has a finite subcollection whose union still contains $K$. This is Definition [[§20 Compactness and the Unit Ball#^def-20-4|§20.4]] with weak-$\ast$ open sets in place of open sets.
@@ -367,17 +417,17 @@ What holds without separability is compactness in a topology on $X'$, not compac
 
 ^def-44-4
 
-> [!theorem] Theorem §44.9: Alaoglu's Theorem
+> [!theorem] Theorem §44.10: Alaoglu's Theorem
 > Let $X$ be a normed linear space. Then the closed unit ball $\{ \ell \in X' : \|\ell\| \le 1 \}$ of $X'$ is weak-$\ast$ compact (Definition [[§44 Weak Sequential Compactness#^def-44-4|§44.4]]).
 >
 > *Lax: Ch. 12, Thm 3*
 
-^thm-44-9
+^thm-44-10
 
 > [!proof]+ Proof (not given in this course)
 > Stated in lecture without proof. Lax's proof regards a functional $\ell$ with $\|\ell\| \le 1$ as the point $(\ell(x))_{x \in X}$ of the product of the compact sets $\{ c \in \mathbb{F} : |c| \le \|x\| \}$, $x \in X$. The product is compact by Tychonoff's theorem, the weak-$\ast$ topology of the ball is the topology it inherits from the product, and the image of the ball is closed in the product.
 
-^pf-44-9
+^pf-44-10
 
 > [!remark]- Connections
 > - Compactness by open covers: [[§20 Compactness and the Unit Ball#^def-20-4|Def. §20.4]]; topologies and compact spaces in general: [[Topology]].
@@ -392,7 +442,7 @@ What holds without separability is compactness in a topology on $X'$, not compac
 
 In a Hilbert space every nonempty closed convex set has a unique closest point to any given point (Theorem [[§25 Projection and Orthogonal Decomposition#^thm-25-2|§25.2]]); the proof used the parallelogram law to show that a minimizing sequence is Cauchy. In a reflexive Banach space there is no parallelogram law, but a minimizing sequence still has a weakly convergent subsequence, and that is enough for existence.
 
-> [!theorem] Theorem §44.10: Closest Point in a Closed Convex Subset of a Reflexive Space
+> [!theorem] Theorem §44.11: Closest Point in a Closed Convex Subset of a Reflexive Space
 > Let $X$ be a reflexive Banach space, $K$ a nonempty closed convex subset of $X$, and $x_0 \in X$. Then there is $y_0 \in K$ such that
 >
 > $$
@@ -401,7 +451,7 @@ In a Hilbert space every nonempty closed convex set has a unique closest point t
 >
 > *Lax: §10.2, Thm 10*
 
-^thm-44-10
+^thm-44-11
 
 > [!proof]+ Proof
 > Let $d = \inf_{y \in K} \|x_0 - y\|$; it is a finite number $\ge 0$ because $K$ is nonempty. We find $y_0 \in K$ with $\|x_0 - y_0\| \le d$; since $\|x_0 - y_0\| \ge d$ for every point of $K$, this proves the theorem.
@@ -423,7 +473,7 @@ In a Hilbert space every nonempty closed convex set has a unique closest point t
 > Then also $y_{n_j} \rightharpoonup y_0$, since $\ell(y_{n_j}) = \ell(y_{n_j} - x_0) + \ell(x_0) \to \ell(y_0 - x_0) + \ell(x_0) = \ell(y_0)$ for every $\ell \in X'$.
 >
 > **Step 3: $y_0 \in K$.**
-> By Mazur's theorem (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-10|§43.10]]), $y_0$ lies in the closed convex hull of $\{y_{n_j}\}_j$: for every $k$ there is a finite convex combination $u_k$ of the points $y_{n_j} \in K$ with $\|y_0 - u_k\| < \frac1k$. As in the proof of Corollary [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], $u_k \in K$ because $K$ is convex, and $y_0 = \lim_k u_k \in K$ because $K$ is closed.
+> By Mazur's theorem (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-12|§43.12]]), $y_0$ lies in the closed convex hull of $\{y_{n_j}\}_j$: for every $k$ there is a finite convex combination $u_k$ of the points $y_{n_j} \in K$ with $\|y_0 - u_k\| < \frac1k$. As in the proof of Corollary [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], $u_k \in K$ because $K$ is convex, and $y_0 = \lim_k u_k \in K$ because $K$ is closed.
 >
 > **Step 4: $y_0$ is a closest point.** Since $y_0 \in K$, $d \le \|y_0 - x_0\|$. By the bound for the norm of a weak limit (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]), applied to $y_{n_j} - x_0 \rightharpoonup y_0 - x_0$, and by Step 1,
 >
@@ -433,9 +483,9 @@ In a Hilbert space every nonempty closed convex set has a unique closest point t
 >
 > So $\|x_0 - y_0\| = d$.
 
-^pf-44-10
+^pf-44-11
 
-*Uses:* [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]], [[§43 Weak and Weak-Star Convergence#^thm-43-10|§43.10]], [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]
+*Uses:* [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]], [[§43 Weak and Weak-Star Convergence#^thm-43-12|§43.12]], [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]
 
 > [!remark]- Connections
 > - The Hilbert space case, with uniqueness: [[Closest Point in a Closed Convex Set]] ([[§25 Projection and Orthogonal Decomposition#^thm-25-2|§25.2]]).
@@ -447,12 +497,12 @@ The closest point (the picture in the notes): $y_0 \in K$ with $\|x_0 - y_0\| = 
 
 The theorem gives existence only. Uniqueness, which holds in a Hilbert space, can fail; and existence can fail when $X$ is not reflexive. The next lemma supplies a reflexive space for the first example.
 
-> [!theorem] Lemma §44.11: Finite-Dimensional Normed Spaces are Reflexive
+> [!theorem] Lemma §44.12: Finite-Dimensional Normed Spaces are Reflexive
 > Let $X$ be a finite-dimensional normed linear space. Then $X$ is reflexive.
 >
 > *Source: not from lecture*
 
-^lem-44-11
+^lem-44-12
 
 > [!proof]+ Proof
 > If $X = \{0\}$, then $X' = \{0\}$ and $X'' = \{0\}$, and $i$ is onto. Let $n = \dim X \ge 1$ and let $e_1, \ldots, e_n$ be a basis of $X$.
@@ -461,12 +511,12 @@ The theorem gives existence only. Uniqueness, which holds in a Hilbert space, ca
 >
 > *$i$ is onto.* Applying the previous step to the $n$-dimensional normed linear space $X'$ gives $\dim X'' = n$. The canonical embedding $i : X \to X''$ is linear and an isometry (Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]), hence one-to-one (Lemma [[§13 The Completion of a Normed Space#^lem-13-2|§13.2]](2)). So $i(e_1), \ldots, i(e_n)$ are linearly independent in $X''$: if $\sum_k c_k\, i(e_k) = i\bigl( \sum_k c_k e_k \bigr) = 0$, then $\sum_k c_k e_k = 0$ and all $c_k = 0$. Being $n$ linearly independent vectors in a space of dimension $n$, they span $X''$. So $i$ is onto, and $X$ is reflexive (Definition [[§37 Separable Duals and Reflexive Spaces#^def-37-1|§37.1]]).
 
-^pf-44-11
+^pf-44-12
 
 *Uses:* [[§30 Boundedness and Continuity#^prop-30-7|§30.7]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]], [[§13 The Completion of a Normed Space#^lem-13-2|§13.2]], [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]]
 
 > [!example] Example §44.3: The Closest Point Need Not be Unique
-> Let $X = \mathbb{R}^2$ with the maximum norm $\|x\|_\infty = \max\{|x_1|, |x_2|\}$, a reflexive Banach space (Lemma [[§44 Weak Sequential Compactness#^lem-44-11|§44.11]]). Let $K = \{ x \in \mathbb{R}^2 : x_1 \ge 1 \}$ and $x_0 = 0$. Then $K$ is nonempty, closed and convex, $\operatorname{dist}(x_0, K) = 1$, and every point $(1, t)$ with $|t| \le 1$ is a closest point of $K$ to $x_0$.
+> Let $X = \mathbb{R}^2$ with the maximum norm $\|x\|_\infty = \max\{|x_1|, |x_2|\}$, a reflexive Banach space (Lemma [[§44 Weak Sequential Compactness#^lem-44-12|§44.12]]). Let $K = \{ x \in \mathbb{R}^2 : x_1 \ge 1 \}$ and $x_0 = 0$. Then $K$ is nonempty, closed and convex, $\operatorname{dist}(x_0, K) = 1$, and every point $(1, t)$ with $|t| \le 1$ is a closest point of $K$ to $x_0$.
 >
 > *Source: not from lecture*
 
@@ -488,7 +538,7 @@ The closest points of the half-plane $K = \{x_1 \ge 1\}$ to $x_0 = 0$ are where 
 > K = \bigl\{ x \in C[0,1] : \ell(x) = \tfrac14 \bigr\} .
 > $$
 >
-> Then $K$ is nonempty, closed and convex, $\operatorname{dist}(0, K) = 1$, and no point of $K$ has norm $1$: $K$ has no closest point to $0$. So in Theorem [[§44 Weak Sequential Compactness#^thm-44-10|§44.10]] the reflexivity of $X$ cannot be dropped.
+> Then $K$ is nonempty, closed and convex, $\operatorname{dist}(0, K) = 1$, and no point of $K$ has norm $1$: $K$ has no closest point to $0$. So in Theorem [[§44 Weak Sequential Compactness#^thm-44-11|§44.11]] the reflexivity of $X$ cannot be dropped.
 >
 > *Source: not from lecture*
 
@@ -515,7 +565,7 @@ The closest points of the half-plane $K = \{x_1 \ge 1\}$ to $x_0 = 0$ are where 
 
 ## Bounded Functionals Attain Their Extremes on Bounded Closed Convex Sets
 
-> [!theorem] Proposition §44.12: A Bounded Functional Attains its Maximum and Minimum on a Bounded Closed Convex Set
+> [!theorem] Proposition §44.13: A Bounded Functional Attains its Maximum and Minimum on a Bounded Closed Convex Set
 > Let $X$ be a reflexive Banach space, $K$ a nonempty bounded closed convex subset of $X$, and $\ell \in X'$. Then there are $x_+, x_- \in K$ with
 >
 > $$
@@ -526,7 +576,7 @@ The closest points of the half-plane $K = \{x_1 \ge 1\}$ to $x_0 = 0$ are where 
 >
 > *Source: HW11, Problem 5 · filled in*
 
-^prop-44-12
+^prop-44-13
 
 > [!proof]+ Proof
 > *The supremum is finite.* $K$ is bounded, say $\|x\| \le R$ for $x \in K$, so $\operatorname{Re} \ell(x) \le |\ell(x)| \le \|\ell\|\, R$, and $s = \sup_{x \in K} \operatorname{Re} \ell(x)$ is a real number ($K \neq \varnothing$).
@@ -535,11 +585,11 @@ The closest points of the half-plane $K = \{x_1 \ge 1\}$ to $x_0 = 0$ are where 
 >
 > *The minimum.* Apply this to $-\ell \in X'$: there is $x_- \in K$ with $\operatorname{Re}(-\ell)(x_-) = \sup_K \operatorname{Re}(-\ell)$, that is, $\operatorname{Re} \ell(x_-) = \inf_K \operatorname{Re} \ell$.
 
-^pf-44-12
+^pf-44-13
 
 *Uses:* [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]], [[§43 Weak and Weak-Star Convergence#^def-43-1|Def. §43.1]]
 
 > [!remark] Remark: Which Hypotheses Matter
-> Over $\mathbb{C}$ the values $\ell(x)$ are complex numbers, which have no maximum; the homework's “maximal and minimal values” are read as those of $\operatorname{Re} \ell$ (equivalently, of $\ell$ over $\mathbb{R}$). The proof is that of Theorem [[§44 Weak Sequential Compactness#^thm-44-10|§44.10]]: a minimizing or maximizing sequence, a weakly convergent subsequence, and a quantity that is continuous along weakly convergent sequences. Reflexivity cannot be dropped: in $C[0,1]$, which is not reflexive, the functional $\ell(x) = \int_0^1 (t - \frac12)\, x(t)\, dt$ does not attain its supremum $\frac14$ on the closed unit ball (Example [[§31 Dual Spaces#^ex-31-2|§31.2]]; the ball is symmetric, so $\sup \ell = \sup |\ell| = \|\ell\|$). Boundedness of $K$ cannot be dropped either: on $K = X \neq \{0\}$ a nonzero $\ell$ is unbounded.
+> Over $\mathbb{C}$ the values $\ell(x)$ are complex numbers, which have no maximum; the homework's “maximal and minimal values” are read as those of $\operatorname{Re} \ell$ (equivalently, of $\ell$ over $\mathbb{R}$). The proof follows the pattern of the proof of Theorem [[§44 Weak Sequential Compactness#^thm-44-11|§44.11]]: a maximizing or minimizing sequence, a weakly convergent subsequence whose limit lies in $K$ (here by Corollary [[§44 Weak Sequential Compactness#^cor-44-7|§44.7]]), and a quantity that passes to the weak limit. Here the quantity $\operatorname{Re} \ell$ is continuous along weakly convergent sequences. In Theorem [[§44 Weak Sequential Compactness#^thm-44-11|§44.11]] the quantity $\|y - x_0\|$ is in general not, but the bound for the norm of a weak limit (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]) is enough for a minimum. Reflexivity cannot be dropped: in $C[0,1]$, which is not reflexive, take $\ell(x) = \int_0^1 (t - \frac12)\, x(t)\, dt$ and $K$ the closed unit ball. For $x$ in the ball choose $c$ with $|c| = 1$ and $c\, \ell(x) = |\ell(x)|$; then $cx$ is in the ball and $\operatorname{Re} \ell(cx) = |\ell(x)|$. So $\sup_{\|x\| \le 1} \operatorname{Re} \ell(x) = \sup_{\|x\| \le 1} |\ell(x)| = \|\ell\| = \frac14$, while $\operatorname{Re} \ell(x) \le |\ell(x)| < \frac14$ for every $x$ in the ball (Example [[§31 Dual Spaces#^ex-31-2|§31.2]]): the supremum is not attained. Boundedness of $K$ cannot be dropped either: on $K = X \neq \{0\}$ a nonzero $\ell$ is unbounded.
 
 ^rem-44-3

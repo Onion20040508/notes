@@ -11,7 +11,7 @@ tags: [functional-analysis, math556]
 
 *Lecture 23 (Tue Nov 24). Source: the handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax §17.1 and §20.2. In the lecture the example of the left shift comes between the statement of the spectral radius formula and its proof; here the proof follows the statement and the example closes the section.*
 
-Throughout this section $X \neq \{0\}$ is a Banach space over $\mathbb{C}$ and $M \in \mathcal{L}(X, X)$, as in [[§49 Elementary Spectral Theory|§49]]. Recall from there: $\rho(M) = \{ \lambda \in \mathbb{C} : \lambda I - M : X \to X \text{ is invertible} \}$ and $\sigma(M) = \mathbb{C} \setminus \rho(M)$; the spectrum $\sigma(M)$ is bounded, closed and nonempty (Theorem [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]]); and every $\lambda$ with $|\lambda| > \|M\|$ belongs to $\rho(M)$ (Proposition [[§49 Elementary Spectral Theory#^prop-49-5|§49.5]](1)).
+Throughout this section $X \neq \{0\}$ is a Banach space over $\mathbb{C}$ and $M \in \mathcal{L}(X, X)$, as in [[§49 Elementary Spectral Theory|§49]]. Recall from there: $\rho(M) = \{ \lambda \in \mathbb{C} : \lambda I - M : X \to X \text{ is invertible} \}$ and $\sigma(M) = \mathbb{C} \setminus \rho(M)$; the spectrum $\sigma(M)$ is bounded, closed and nonempty (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]]); and every $\lambda$ with $|\lambda| > \|M\|$ belongs to $\rho(M)$ (Proposition [[§49 Elementary Spectral Theory#^prop-49-6|§49.6]](1)).
 
 ## The Spectral Radius and the Series of the Resolvent
 
@@ -30,7 +30,7 @@ Throughout this section $X \neq \{0\}$ is a Banach space over $\mathbb{C}$ and $
 > - The spectrum is nonempty, closed and bounded: [[The Spectrum Is Nonempty, Closed and Bounded]].
 > - In finite dimensions the spectral radius is the largest absolute value of an eigenvalue ([[§48 The Resolvent and the Spectrum#^ex-48-2|Ex. §48.2]]).
 
-Since $\sigma(M)$ is nonempty, closed and bounded (Theorem [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]]), the supremum is a maximum, and $0 \le |\sigma(M)| \le \|M\|$. The closed disk of radius $|\sigma(M)|$ about $0$ is the smallest closed disk about $0$ that contains the spectrum.
+Since $\sigma(M)$ is nonempty, closed and bounded (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]]), the supremum is a maximum, and $0 \le |\sigma(M)| \le \|M\|$. The closed disk of radius $|\sigma(M)|$ about $0$ is the smallest closed disk about $0$ that contains the spectrum.
 
 > [!remark] Remark: The Set in the Definition
 > In the notes of the lecture the definition reads $|\sigma(M)| = \sup \{ |\lambda| : \lambda \in \rho(M) \}$. The set meant is $\sigma(M)$, as in the proof of the formula later in the same notes: the resolvent set contains every $\lambda$ with $|\lambda| > \|M\|$, so a supremum over $\rho(M)$ would be infinite.
@@ -39,7 +39,7 @@ Since $\sigma(M)$ is nonempty, closed and bounded (Theorem [[§49 Elementary Spe
 
 ![[m556-50-1.svg]]
 
-The spectrum and the circle of radius $|\sigma(M)|$ about $0$: the circle passes through a point of the spectrum of largest absolute value, and everything outside it is in the resolvent set.
+The spectrum and the circle of radius $|\sigma(M)|$ about $0$: the circle passes through a point $\lambda$ of the spectrum of largest absolute value (dot), and everything outside it is in the resolvent set.
 
 > [!theorem] Lemma §50.1: The Series of the Resolvent for $|\lambda| > \|M\|$
 > For every $\lambda \in \mathbb{C}$ with $|\lambda| > \|M\|$, $\lambda I - M$ is invertible and
@@ -120,7 +120,7 @@ The spectrum and the circle of radius $|\sigma(M)|$ about $0$: the circle passes
 > [!remark]- Connections
 > - Commuting factors of an invertible product: [[§49 Elementary Spectral Theory#^lem-49-2|Lem. §49.2]](3); method [[Functional Analysis Problem-Solving Techniques#^rem-t37|Technique 37]].
 
-The second half of the proof of the formula integrates the resolvent over circles. In the lecture the integrals are written for the operator-valued function itself. Here they are read through functionals, as in the proof that the spectrum is not empty: for $\ell \in \bigl( \mathcal{L}(X, X) \bigr)'$ the function $\ell\bigl( (\zeta I - M)^{-1} \bigr)$ is a scalar analytic function on $\rho(M)$ (Propositions [[§49 Elementary Spectral Theory#^prop-49-7|§49.7]] and [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]), and only integrals of scalar functions occur. Three more facts of complex analysis are used; they are not proved in this course. Let $C_r = \{ \zeta : |\zeta| = r \}$ denote the circle of radius $r$ about $0$, traversed counterclockwise.
+The second half of the proof of the formula integrates the resolvent over circles. In the lecture the integrals are written for the operator-valued function itself. Here they are read through functionals, as in the proof that the spectrum is not empty: for $\ell \in \bigl( \mathcal{L}(X, X) \bigr)'$ the function $\ell\bigl( (\zeta I - M)^{-1} \bigr)$ is a scalar analytic function on $\rho(M)$ (Propositions [[§49 Elementary Spectral Theory#^prop-49-8|§49.8]] and [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]), and only integrals of scalar functions occur. Three further facts of complex analysis are used, besides those listed before Dunford's theorem in [[§47 Weak and Strong Analyticity|§47]]; they are not proved in this course. Let $C_r = \{ \zeta : |\zeta| = r \}$ denote the circle of radius $r$ about $0$, traversed counterclockwise.
 
 1. *Powers.* $\frac{1}{2\pi i} \oint_{C_r} \frac{d\zeta}{\zeta} = 1$, and $\frac{1}{2\pi i} \oint_{C_r} \zeta^j\, d\zeta = 0$ for every integer $j \neq -1$.
 2. *Term-by-term integration.* If continuous functions $g_m$ converge to $g$ uniformly on $C_r$, then $\oint_{C_r} g_m\, d\zeta \to \oint_{C_r} g\, d\zeta$.
@@ -152,7 +152,7 @@ The second half of the proof of the formula integrates the resolvent over circle
 > \zeta^n\, (\zeta I - M)^{-1} = \sum_{m=0}^\infty \frac{M^m}{\zeta^{m+1}}\, \zeta^n , \qquad \text{hence} \qquad g(\zeta) = \sum_{m=0}^\infty \ell(M^m)\, \zeta^{n - m - 1} ,
 > $$
 >
-> because $\ell$ is linear and continuous. On $C_1$ the convergence is uniform: by the estimate of Lemma [[§50 The Spectral Radius#^lem-50-1|§50.1]] with $r = \|M\| + 1$, the remainder of the series for $g$ after $m$ terms is at most $\|\ell\|\, (\|M\| + 1)^n \bigl( \frac{\|M\|}{\|M\| + 1} \bigr)^{m+1}$ at every point of $C_1$. So the series may be integrated term by term (fact (2)), and by fact (1)
+> because $\ell$ is linear and continuous. On $C_1$ the convergence is uniform: by the estimate of Lemma [[§50 The Spectral Radius#^lem-50-1|§50.1]] with $r = \|M\| + 1$, for every $p \ge 0$ the remainder of the series for $g$ after the terms with index $0, \ldots, p$ is at most $\|\ell\|\, (\|M\| + 1)^n \bigl( \frac{\|M\|}{\|M\| + 1} \bigr)^{p+1}$ at every point of $C_1$ (there $|\zeta|^n = (\|M\| + 1)^n$ and $\frac{1}{r - \|M\|} = 1$). So the series may be integrated term by term (fact (2)), and by fact (1)
 >
 > $$
 > \frac{1}{2\pi i} \oint_{C_1} \frac{1}{\zeta}\, d\zeta = 1 , \qquad \frac{1}{2\pi i} \oint_{C_1} \zeta^{n - m - 1}\, d\zeta = 0 \quad \text{for all } m \neq n ,
@@ -164,7 +164,7 @@ The second half of the proof of the formula integrates the resolvent over circle
 > \frac{1}{2\pi i} \oint_{C_1} g(\zeta)\, d\zeta = \ell(M^n) .
 > $$
 >
-> **Step 2: from $C_1$ to $C$.** The function $g$ is analytic on $\rho(M)$: the resolvent is analytic there (Proposition [[§49 Elementary Spectral Theory#^prop-49-7|§49.7]]), so $\ell\bigl( (\zeta I - M)^{-1} \bigr)$ is analytic (Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]), and $\zeta^n$ is a polynomial. By Definition [[§50 The Spectral Radius#^def-50-1|§50.1]], every $\zeta$ with $|\zeta| > |\sigma(M)|$ is in $\rho(M)$. The closed ring between the circles $C$ and $C_1$ consists of points with $|\zeta| \ge \min(|\sigma(M)| + \varepsilon, \|M\| + 1) > |\sigma(M)|$, so it lies in the open set $\{ |\zeta| > |\sigma(M)| \} \subset \rho(M)$, on which $g$ is analytic. By fact (3),
+> **Step 2: from $C_1$ to $C$.** The function $g$ is analytic on $\rho(M)$: the resolvent is analytic there (Proposition [[§49 Elementary Spectral Theory#^prop-49-8|§49.8]]), so $\ell\bigl( (\zeta I - M)^{-1} \bigr)$ is analytic (Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]), and $\zeta^n$ is a polynomial. By Definition [[§50 The Spectral Radius#^def-50-1|§50.1]], every $\zeta$ with $|\zeta| > |\sigma(M)|$ is in $\rho(M)$. The closed ring between the circles $C$ and $C_1$ consists of points with $|\zeta| \ge \min(|\sigma(M)| + \varepsilon, \|M\| + 1) > |\sigma(M)|$, so it lies in the open set $\{ |\zeta| > |\sigma(M)| \} \subset \rho(M)$, on which $g$ is analytic. By fact (3),
 >
 > $$
 > \ell(M^n) = \frac{1}{2\pi i} \oint_{C_1} \ell\bigl( (\zeta I - M)^{-1} \bigr)\, \zeta^n\, d\zeta = \frac{1}{2\pi i} \oint_{C} \ell\bigl( (\zeta I - M)^{-1} \bigr)\, \zeta^n\, d\zeta .
@@ -172,11 +172,11 @@ The second half of the proof of the formula integrates the resolvent over circle
 
 ^pf-50-3
 
-*Uses:* [[§50 The Spectral Radius#^lem-50-1|§50.1]], [[§49 Elementary Spectral Theory#^prop-49-7|§49.7]], [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], [[§50 The Spectral Radius#^def-50-1|Def. §50.1]]
+*Uses:* [[§50 The Spectral Radius#^lem-50-1|§50.1]], [[§49 Elementary Spectral Theory#^prop-49-8|§49.8]], [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], [[§50 The Spectral Radius#^def-50-1|Def. §50.1]]
 
 > [!remark]- Connections
 > - Tools from complex analysis: [[§53 Multiply Connected Domains#^cor-53-2|deformation of paths]], [[Cauchy–Goursat Theorem]]; the integrals of powers, [[§45 Some Examples (Contour Integrals)]].
-> - Tools from this course: the resolvent is analytic, [[§49 Elementary Spectral Theory#^prop-49-7|Prop. §49.7]]; method [[Functional Analysis Problem-Solving Techniques#^rem-t36|Technique 36]].
+> - Tools from this course: the resolvent is analytic, [[§49 Elementary Spectral Theory#^prop-49-8|Prop. §49.8]]; method [[Functional Analysis Problem-Solving Techniques#^rem-t36|Technique 36]].
 
 ![[m556-50-2.svg]]
 
@@ -194,7 +194,7 @@ The spectrum, the circle $C$ of radius $|\sigma(M)| + \varepsilon$ (dashed) and 
 ^thm-50-4
 
 > [!proof]+ Proof
-> **Part 1: $|\sigma(M)| \le \liminf_{n \to \infty} \|M^n\|^{1/n}$.** Let $\lambda \in \sigma(M)$ and $n \ge 1$. By Lemma [[§50 The Spectral Radius#^lem-50-2|§50.2]](2), $\lambda^n \in \sigma(M^n)$. The spectrum of the operator $M^n$ lies in the disk of radius $\|M^n\|$ (Theorem [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]], applied to $M^n$), so
+> **Part 1: $|\sigma(M)| \le \liminf_{n \to \infty} \|M^n\|^{1/n}$.** Let $\lambda \in \sigma(M)$ and $n \ge 1$. By Lemma [[§50 The Spectral Radius#^lem-50-2|§50.2]](2), $\lambda^n \in \sigma(M^n)$. The spectrum of the operator $M^n$ lies in the disk of radius $\|M^n\|$ (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]], applied to $M^n$), so
 >
 > $$
 > |\lambda^n| \le \|M^n\| , \qquad \text{that is,} \qquad |\lambda| \le \|M^n\|^{1/n} .
@@ -208,13 +208,13 @@ The spectrum, the circle $C$ of radius $|\sigma(M)| + \varepsilon$ (dashed) and 
 >
 > and therefore $|\sigma(M)| \le \liminf_{n \to \infty} \|M^n\|^{1/n}$.
 >
-> **Part 2: $\limsup_{n \to \infty} \|M^n\|^{1/n} \le |\sigma(M)| + \varepsilon$ for every $\varepsilon > 0$.** Let $\varepsilon > 0$, $r = |\sigma(M)| + \varepsilon$ and $C = \{ |\zeta| = r \}$, counterclockwise. The resolvent is continuous on $\rho(M) \supset C$ (Proposition [[§49 Elementary Spectral Theory#^prop-49-7|§49.7]]), and $C$ is compact, so
+> **Part 2: $\limsup_{n \to \infty} \|M^n\|^{1/n} \le |\sigma(M)| + \varepsilon$ for every $\varepsilon > 0$.** Let $\varepsilon > 0$, $r = |\sigma(M)| + \varepsilon$ and $C = \{ |\zeta| = r \}$, counterclockwise. The resolvent is continuous on $\rho(M) \supset C$ (Proposition [[§49 Elementary Spectral Theory#^prop-49-8|§49.8]]), and $C$ is compact, so
 >
 > $$
 > c := \max_{\zeta \in C} \|(\zeta I - M)^{-1}\| < \infty .
 > $$
 >
-> Let $k \ge 1$ and $\ell \in \bigl( \mathcal{L}(X, X) \bigr)'$. By Lemma [[§50 The Spectral Radius#^lem-50-3|§50.3]] and the bound for contour integrals (the circle $C$ has length $2\pi r$),
+> Let $k \ge 1$ and $\ell \in \bigl( \mathcal{L}(X, X) \bigr)'$. By Lemma [[§50 The Spectral Radius#^lem-50-3|§50.3]] and the bound for contour integrals (fact (3) of the list before Dunford's theorem in [[§47 Weak and Strong Analyticity|§47]]; the circle $C$ has length $2\pi r$),
 >
 > $$
 > |\ell(M^k)| = \Bigl| \frac{1}{2\pi i} \oint_C \ell\bigl( (\zeta I - M)^{-1} \bigr)\, \zeta^k\, d\zeta \Bigr| \le \frac{1}{2\pi}\, \|\ell\|\, c\, r^k \cdot 2\pi r = \|\ell\|\, c\, r^{k+1} .
@@ -226,13 +226,13 @@ The spectrum, the circle $C$ of radius $|\sigma(M)| + \varepsilon$ (dashed) and 
 > \|M^k\| \le c\, r^{k+1} = c(M)\, \bigl( |\sigma(M)| + \varepsilon \bigr)^k , \qquad c(M) := c\, r ,
 > $$
 >
-> where $c(M)$ does not depend on $k$. Taking $k$-th roots,
+> where $c(M)$ depends on $\varepsilon$ but not on $k$. Taking $k$-th roots,
 >
 > $$
 > \|M^k\|^{1/k} \le \bigl( |\sigma(M)| + \varepsilon \bigr)\, c(M)^{1/k} ,
 > $$
 >
-> and $c(M)^{1/k} \to 1$ as $k \to \infty$, since $c(M) > 0$. So $\limsup_{k \to \infty} \|M^k\|^{1/k} \le |\sigma(M)| + \varepsilon$.
+> and $c(M)^{1/k} \to 1$ as $k \to \infty$, since $c(M) > 0$: for $\zeta \in C$ the operator $(\zeta I - M)^{-1}$ is invertible, so it is not the zero operator on $X \neq \{0\}$, hence $c > 0$ and $c(M) = c\, r > 0$. So $\limsup_{k \to \infty} \|M^k\|^{1/k} \le |\sigma(M)| + \varepsilon$.
 >
 > **Conclusion.** Since $\varepsilon > 0$ is arbitrary, Part 2 gives $\limsup_n \|M^n\|^{1/n} \le |\sigma(M)|$. With Part 1,
 >
@@ -244,7 +244,7 @@ The spectrum, the circle $C$ of radius $|\sigma(M)| + \varepsilon$ (dashed) and 
 
 ^pf-50-4
 
-*Uses:* [[§50 The Spectral Radius#^lem-50-2|§50.2]], [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]], [[§49 Elementary Spectral Theory#^prop-49-7|§49.7]], [[§50 The Spectral Radius#^lem-50-3|§50.3]], [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]]
+*Uses:* [[§50 The Spectral Radius#^lem-50-2|§50.2]], [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]], [[§49 Elementary Spectral Theory#^prop-49-8|§49.8]], [[§50 The Spectral Radius#^lem-50-3|§50.3]], [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]]
 
 > [!remark]- Connections
 > - The bound for contour integrals: [[ML-Inequality]]; the norm through functionals: [[The Norm as a Maximum over the Dual]].
@@ -261,13 +261,13 @@ The spectrum, the circle $C$ of radius $|\sigma(M)| + \varepsilon$ (dashed) and 
 ^cor-50-5
 
 > [!proof]+ Proof
-> (1) The first inequality is Part 1 of the proof of Theorem [[§50 The Spectral Radius#^thm-50-4|§50.4]]; the second is $\|M^n\| \le \|M\|^n$ (Proposition [[§46 The Transpose#^prop-46-11|§46.11]](1)). So $|\sigma(M)|$ is a lower bound of the numbers $\|M^n\|^{1/n}$, and by the theorem it is their limit; a lower bound that is also the limit is the infimum.
+> (1) The first inequality is Part 1 of the proof of Theorem [[§50 The Spectral Radius#^thm-50-4|§50.4]]; the second is $\|M^n\| \le \|M\|^n$ (Proposition [[§46 The Transpose#^prop-46-13|§46.13]](1)). So $|\sigma(M)|$ is a lower bound of the numbers $\|M^n\|^{1/n}$, and by the theorem it is their limit; a lower bound that is also the limit is the infimum.
 >
 > (2) This is the computation in the margin of the notes: $\|M^{2n}\| = \|M^n \cdot M^n\| \le \|M^n\|\, \|M^n\| = \|M^n\|^2$, so $\|M^{2n}\|^{1/(2n)} \le \bigl( \|M^n\|^2 \bigr)^{1/(2n)} = \|M^n\|^{1/n}$.
 
 ^pf-50-5
 
-*Uses:* [[§50 The Spectral Radius#^thm-50-4|§50.4]], [[§46 The Transpose#^prop-46-11|§46.11]]
+*Uses:* [[§50 The Spectral Radius#^thm-50-4|§50.4]], [[§46 The Transpose#^prop-46-13|§46.13]]
 
 > [!theorem] Corollary §50.6: Where the Series of the Resolvent Converges
 > Let $X \neq \{0\}$ be a Banach space over $\mathbb{C}$ and $M \in \mathcal{L}(X, X)$.
@@ -286,7 +286,7 @@ The spectrum, the circle $C$ of radius $|\sigma(M)| + \varepsilon$ (dashed) and 
 > (\lambda I - M)\, S_m = S_m\, (\lambda I - M) = \sum_{n=0}^m \frac{M^n}{\lambda^n} - \sum_{n=0}^m \frac{M^{n+1}}{\lambda^{n+1}} = I - \frac{M^{m+1}}{\lambda^{m+1}} ,
 > $$
 >
-> and $\bigl\| \frac{M^{m+1}}{\lambda^{m+1}} \bigr\| \le \bigl( \frac{q}{|\lambda|} \bigr)^{m+1} \to 0$. Letting $m \to \infty$, $(\lambda I - M) S = S (\lambda I - M) = I$, so $S = (\lambda I - M)^{-1}$ (Lemma [[§49 Elementary Spectral Theory#^lem-49-2|§49.2]](1)).
+> and, for $m + 1 \ge N$, $\bigl\| \frac{M^{m+1}}{\lambda^{m+1}} \bigr\| \le \bigl( \frac{q}{|\lambda|} \bigr)^{m+1}$, which tends to $0$ as $m \to \infty$. Letting $m \to \infty$, $(\lambda I - M) S = S (\lambda I - M) = I$, so $S = (\lambda I - M)^{-1}$ (Lemma [[§49 Elementary Spectral Theory#^lem-49-2|§49.2]](1)).
 >
 > (2) Let $0 < |\lambda| < |\sigma(M)|$ and suppose the series converges. Then its terms tend to $0$, so they are bounded: there is $K$ with $\|M^n\| \le K |\lambda|^{n+1}$ for all $n$. Taking $n$-th roots and the limit, $|\sigma(M)| = \lim_n \|M^n\|^{1/n} \le |\lambda|$, a contradiction.
 
@@ -336,15 +336,15 @@ $L$ is the left shift; it is the operator $T$ of Examples [[§45 Convergence of 
 > \|L^n a\|_{\ell^2}^2 = \sum_{j=n}^\infty |a_j|^2 \le \|a\|_{\ell^2}^2 , \qquad \text{so} \qquad \|L^n\| \le 1 .
 > $$
 >
-> For a sequence that begins with $n$ zeros, $a^0 = (0, 0, \ldots, 0, a_n, a_{n+1}, \ldots)$,
+> For the unit vector $e_n = (0, \ldots, 0, 1, 0, \ldots)$, whose entry $1$ is preceded by $n$ zeros,
 >
 > $$
-> L^n (0, 0, \ldots, 0, a_n, a_{n+1}, \ldots) = (a_n, a_{n+1}, \ldots) , \qquad \|L^n a^0\| = \|a^0\| ,
+> L^n e_n = (1, 0, 0, \ldots) = e_0 , \qquad \|L^n e_n\| = \|e_0\| = 1 = \|e_n\| ,
 > $$
 >
 > so $\|L^n\| \ge 1$. Together $\|L^n\| = 1$. By the spectral radius formula (Theorem [[§50 The Spectral Radius#^thm-50-4|§50.4]]), $|\sigma(L)| = \lim_n \|L^n\|^{1/n} = 1$, and therefore $\sigma(L) \subset \{ \lambda : |\lambda| \le 1 \}$.
 >
-> **(2) Case 1: the eigenvalues.** For $\lambda \in \mathbb{C}$ and $a \in \ell^2$,
+> **(2) The eigenvalues.** For $\lambda \in \mathbb{C}$ and $a \in \ell^2$,
 >
 > $$
 > (\lambda I - L) a = (\lambda a_0 - a_1,\ \lambda a_1 - a_2,\ \lambda a_2 - a_3,\ \ldots) .
@@ -358,9 +358,9 @@ $L$ is the left shift; it is the operator $T$ of Examples [[§45 Convergence of 
 >
 > For $a_0 \neq 0$ this sequence belongs to $\ell^2$ if and only if $\sum_{k=0}^\infty |\lambda|^{2k} < \infty$, that is, if and only if $|\lambda| < 1$. Hence for $|\lambda| < 1$ the vector $(1, \lambda, \lambda^2, \ldots) \in \ell^2$ is an eigenvector and $\lambda \in \sigma_p(L)$; for $|\lambda| \ge 1$ the only solution in $\ell^2$ is $a = 0$, so $\lambda I - L$ is one-to-one and $\lambda \notin \sigma_p(L)$.
 >
-> **(3) Case 2: $|\lambda| = 1$.** By Case 1, $\lambda I - L : \ell^2 \to \ell^2$ is one-to-one.
+> **(3) The unit circle $|\lambda| = 1$.** By (2), $\lambda I - L : \ell^2 \to \ell^2$ is one-to-one.
 >
-> *$R(\lambda I - L) \neq \ell^2$.* The spectrum $\sigma(L)$ is closed (Theorem [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]]) and contains $\{ \lambda : |\lambda| < 1 \}$ by Case 1, so it contains the closure of this set: every $\lambda$ with $|\lambda| = 1$ is in $\sigma(L)$, and $\lambda I - L$ is not invertible. Since it is one-to-one, it is not onto. (If it were onto, it would be one-to-one and onto, and its inverse would be bounded by the open mapping theorem, in the form of Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]].)
+> *$R(\lambda I - L) \neq \ell^2$.* The spectrum $\sigma(L)$ is closed (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]]) and contains $\{ \lambda : |\lambda| < 1 \}$ by (2), so it contains the closure of this set: every $\lambda$ with $|\lambda| = 1$ is in $\sigma(L)$, and $\lambda I - L$ is not invertible. Since it is one-to-one, it is not onto. (If it were onto, it would be one-to-one and onto, and its inverse would be bounded by the open mapping theorem, in the form of Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]].)
 >
 > *Claim: $\overline{R(\lambda I - L)} = \ell^2$.* Let $b = (b_0, b_1, \ldots) \in \ell^2$. We look for $a \in \ell^2$ with $(\lambda I - L) a = b$, that is,
 >
@@ -400,11 +400,11 @@ $L$ is the left shift; it is the operator $T$ of Examples [[§45 Convergence of 
 >
 > *The finite sequences are dense in $\ell^2$.* For $b \in \ell^2$ let $b^{(N)} = (b_0, \ldots, b_N, 0, 0, \ldots)$. Then $\|b - b^{(N)}\|^2 = \sum_{j > N} |b_j|^2 \to 0$ as $N \to \infty$, the tail of a convergent series. So every $b \in \ell^2$ is a limit of elements of $R(\lambda I - L)$, and $\overline{R(\lambda I - L)} = \ell^2$. By Definition [[§48 The Resolvent and the Spectrum#^def-48-6|§48.6]], $\lambda \in \sigma_c(L)$.
 >
-> **(4) Conclusion.** By (1), $\sigma(L) \subset \{ |\lambda| \le 1 \}$; by Cases 1 and 2 every $\lambda$ with $|\lambda| \le 1$ is in $\sigma_p(L)$ or in $\sigma_c(L)$. So $\sigma(L)$ is the closed unit disk, $\sigma_p(L)$ the open unit disk and $\sigma_c(L)$ the unit circle; by Proposition [[§48 The Resolvent and the Spectrum#^prop-48-3|§48.3]], $\sigma_r(L) = \varnothing$.
+> **(4) Conclusion.** By (1), $\sigma(L) \subset \{ |\lambda| \le 1 \}$; by (2) and (3) every $\lambda$ with $|\lambda| \le 1$ is in $\sigma_p(L)$ or in $\sigma_c(L)$. So $\sigma(L)$ is the closed unit disk, $\sigma_p(L)$ the open unit disk and $\sigma_c(L)$ the unit circle; by Proposition [[§48 The Resolvent and the Spectrum#^prop-48-4|§48.4]], $\sigma_r(L) = \varnothing$.
 
 ^pf-ex-50-2
 
-*Uses:* [[§50 The Spectral Radius#^thm-50-4|§50.4]], [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]], [[§39 Solving Mx = y#^thm-39-2|§39.2]], [[§48 The Resolvent and the Spectrum#^def-48-6|Def. §48.6]], [[§48 The Resolvent and the Spectrum#^prop-48-3|§48.3]]
+*Uses:* [[§50 The Spectral Radius#^thm-50-4|§50.4]], [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]], [[§39 Solving Mx = y#^thm-39-2|§39.2]], [[§48 The Resolvent and the Spectrum#^def-48-6|Def. §48.6]], [[§48 The Resolvent and the Spectrum#^prop-48-4|§48.4]]
 
 > [!remark]- Connections
 > - The left shift before: powers converge strongly but not uniformly, [[§45 Convergence of Operators#^ex-45-1|Ex. §45.1]]; it has only a right inverse, [[§49 Elementary Spectral Theory#^ex-49-1|Ex. §49.1]].

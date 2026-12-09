@@ -24,7 +24,6 @@ tags: [functional-analysis, hub]
 - [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-2|Theorem §32.2: Lax–Milgram]]
 - [[§35 Measures and the Radon–Nikodym Theorem#^thm-35-1|Theorem §35.1: Radon–Nikodym]]
 - [[§43 Weak and Weak-Star Convergence#^prop-43-3|Proposition §43.3: Orthonormal Sequences Converge Weakly to 0]]
-- [[§43 Weak and Weak-Star Convergence#^prop-43-7|Proposition §43.7: Weak Convergence and Convergence of the Norms in a Hilbert Space]]
 - [[§55 Bras, Kets, and the Riesz Map#^thm-55-1|Theorem §55.1: The Riesz Map]]
 
 ## Connections

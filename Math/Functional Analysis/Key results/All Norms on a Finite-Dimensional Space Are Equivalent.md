@@ -26,7 +26,6 @@ tags: [functional-analysis, hub]
 - [[§30 Boundedness and Continuity#^prop-30-7|Proposition §30.7: Linear Maps on Finite-Dimensional Spaces are Bounded]]
 - [[§45 Convergence of Operators#^prop-45-2|Proposition §45.2: The Three Modes Agree in Finite Dimensions]]
 - [[§51 Compact Operators#^lem-51-3|Lemma §51.3: Bounded Sets in Finite Dimensions are Precompact]]
-- [[§52 Schauder's Theorem#^ex-52-1|Example §52.1: The Transpose of an Operator of Finite Rank Has Finite Rank]]
 
 ## Connections
 - **How.** Compare an arbitrary norm with the coordinate norm ‖x‖₁ = Σ|aᵢ|. The bound ‖x‖′ ≤ C‖x‖₁ is pure algebra (the triangle inequality on a basis). The reverse bound comes from minimizing ‖·‖′ on the ‖·‖₁-unit sphere: the sphere is sequentially compact by the [[Bolzano–Weierstrass Theorem]] applied coordinate by coordinate, ‖·‖′ is continuous there by the reverse triangle inequality, and the minimum is positive. This is [[Functional Analysis Problem-Solving Techniques#^rem-t7|Technique 7]].

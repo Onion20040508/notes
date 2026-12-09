@@ -1,4 +1,4 @@
-%% Figure from MATH 556 notes, section 51 (Lecture 24). ADDED (not from lecture).
+%% Figure from MATH 556 notes, section 51 (Lecture 24). ADDED (not from lecture). QC 2026-12-09 revised.
 \begin{tikzpicture}[>=stealth, scale=1.0]
     \begin{scope}
         \foreach \x/\y in {-0.9/0.35, -0.1/0.6, 0.75/0.4, -0.55/-0.4, 0.35/-0.35, 1.1/-0.3}
@@ -11,6 +11,7 @@
     \end{scope}
     \begin{scope}[shift={(6.2,0)}]
         \draw[thick, gray] (-2.1,-1.0) rectangle (2.1,1.0);
+        \node[gray!40!black] at (1.8,0.72) {$S$};
         \foreach \x/\y/\n in {-1.5/0.4/1, -0.4/-0.5/2, 0.6/0.5/3, 1.6/-0.4/4}
         {
             \draw[red!65!black, dashed] (\x,\y) circle (0.45);

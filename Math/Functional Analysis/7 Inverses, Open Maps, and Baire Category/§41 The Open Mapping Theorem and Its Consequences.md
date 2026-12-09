@@ -240,7 +240,7 @@ In other words, if both norms are complete and one of them is stronger than the 
 >
 > **Step 2: they are not equivalent.** Let $f_n(t) = t^n$. Then $\|f_n\|_\infty = 1$ and $\|f_n\|_1 = \int_0^1 t^n\, dt = \frac{1}{n+1}$. If there were $C$ with $\|f\|_\infty \le C \|f\|_1$ for all $f$, then $1 \le \frac{C}{n+1}$ for every $n$, which is impossible. So the two norms are not equivalent (Definition [[§14 New Normed Spaces from Old#^def-14-1|§14.1]]).
 >
-> **Step 3: conclusion.** $(C[0,1], \|\cdot\|_\infty)$ is a Banach space (Theorem [[§12 Completeness#^thm-12-1|§12.1]]). If $(C[0,1], \|\cdot\|_1)$ were also a Banach space, then by Step 1 the hypotheses of Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-3|§41.3]] would hold with $c = 1$, and the two norms would be equivalent, contradicting Step 2. So $(C[0,1], \|\cdot\|_1)$ is not complete. (Its completion is $L^1[0,1]$, Proposition [[§19 The Function Spaces Lᵖ(Ω)#^prop-19-8|§19.8]].)
+> **Step 3: conclusion.** $(C[0,1], \|\cdot\|_\infty)$ is a Banach space (Theorem [[§12 Completeness#^thm-12-1|§12.1]]). If $(C[0,1], \|\cdot\|_1)$ were also a Banach space, then by Step 1 the hypotheses of Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-3|§41.3]] would hold with $c = 1$, and the two norms would be equivalent, contradicting Step 2. So $(C[0,1], \|\cdot\|_1)$ is not complete. (Proposition [[§19 The Function Spaces Lᵖ(Ω)#^prop-19-8|§19.8]] shows this directly and identifies the completion as $L^1[0,1]$; here it follows from the equivalent norm theorem.)
 
 ^pf-ex-41-2
 

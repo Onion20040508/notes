@@ -29,7 +29,7 @@ tags: [measure-theory, hub]
 - [[§30 Differentiating the Integral#^lem-30-6|Lemma §30.6: Averaging Lemma]]
 
 ## Used in (Functional Analysis)
-- [[§46 The Transpose#^prop-46-3|Proposition §46.3: Hilbert–Schmidt Operators are Bounded]]
+- [[§46 The Transpose#^prop-46-4|Proposition §46.4: Hilbert–Schmidt Operators are Bounded]]
 
 ## Connections
 - **Proof idea.** Show that the [[§25 Invariance Properties and Fubini's Theorem#^def-25-2|Tonelli class]] contains every nonnegative measurable f by climbing, using the closure properties of [[§25 Invariance Properties and Fubini's Theorem#^lem-25-5|Lemma §25.5]]. The steps are: rectangles; open sets as disjoint unions of dyadic cubes ([[§7 Structure of Open Sets#^prop-7-3|§7.3]]); G_δ sets as decreasing limits; null sets; measurable sets as E = H ∖ Z ([[Outer Regularity of Lebesgue Measure]]); simple functions; and finally increasing limits ([[Simple Function Approximation Theorem]], MCT).

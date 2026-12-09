@@ -210,6 +210,8 @@ In [[§C6c.9 The Linear Sigma Model꞉ the Broken Phase|§C6c.9]] the potential 
 >
 > which is proportional to $a$ and vanishes for $a \to 0$, the result of [[§C6c.9 The Linear Sigma Model꞉ the Broken Phase#^thm-c6c-9-7|Theorem §C6c.9.7]]. For one pion ($N = 2$, all $\Delta = 1$) it is $i\lambda^{3/2}a/\mu^3$.
 >
+> *Equivalently* (official solution SOL10, which keeps $v$ instead of $\mu$): part 1 is $4i\lambda^2v^2\bigl[\frac{\Delta_s}{2\lambda v^2 - 3a/v} + \frac{\Delta_t + \Delta_u}{2\lambda v^2 + a/v}\bigr] - 2i\lambda(\Delta_s + \Delta_t + \Delta_u)$, the same by $\lambda v^2 = \mu^2 + a/v$ ([[§C6c.10 The Linear Sigma Model꞉ Explicit Symmetry Breaking#^thm-c6c-10-2|Theorem §C6c.10.2]]), and to first order in $a$ it gives $\frac{ia}{v^3}(3\Delta_s - \Delta_t - \Delta_u)$. This equals part 2 to first order in $a$, since $\frac{\lambda}{v\mu^2} = \frac{1}{v^3} + O(a)$; the two forms differ at order $a^2$ (checked, `qft-C/tools/sol8-11/verify.py`).
+>
 > *Model:* [[§C6c.10 The Linear Sigma Model꞉ Explicit Symmetry Breaking#^mod-c6c-10-1|Model §C6c.10.1]]; *applies:* tree level, order $\lambda$ with $\lambda v^2$ counted as order one; part 1 exact in $a$, parts 2–3 for $a/v \ll \mu^2$; the amplitude is dimensionless ([[§C6b.1 The S-Matrix and the Invariant Amplitude#^thm-c6b-1-5|Theorem §C6b.1.5]]; $[a] = 3$, $[\mu] = 1$, $[\lambda] = 0$).
 >
 > *Source: PHY 513, Problem Set 10, Problem 1(d) (the user's solution; statement: "Compute the $\pi^i\pi^j \to \pi^k\pi^l$ amplitude at threshold, $s = 4m_\pi^2$, $t = u = 0$. Show that, to leading order in $a$, it is proportional to $a$") · checked with `qft-C/tools/hw10/verify.py` (series in $a$, and numerically with the exact $v$)*

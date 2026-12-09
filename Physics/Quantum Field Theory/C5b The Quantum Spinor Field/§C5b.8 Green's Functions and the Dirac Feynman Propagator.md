@@ -234,6 +234,7 @@ This is the spinor counterpart of [[§C2b.6 Green's Functions and Contours|§C2b
 >
 > **What the derivation shows**
 > - The Dirac propagator is a derivative of the scalar one; a contact term could have appeared and is absent because $[\hat\phi(t, \mathbf x), \hat\phi(t, \mathbf y)] = 0$.
+> - The official solution of Problem Set 9, Problem 1(d) (SOL9) compares the two forms, with $\theta$ outside and inside the derivative, only away from coincident points, noting that their difference sits at $x^0 = y^0$. That difference is the contact term of Step 1, supported on the whole hyperplane $x^0 = y^0$, not only at $x = y$; Step 3 (and the user's solution) shows that it vanishes there as a distribution, so the two forms agree everywhere.
 >
 > *Source: PS §3.5, eqs. (3.117), (3.121) · the user's pre-course notes, §6.4 ("the energy factors assemble into $\slashed{p}$") · Steps 1 and 3: PHY 513, Problem Set 9, Problem 1(d) (the user's solution; at $x^0 = y^0$ the user shows $D_W(x - y) - D_W(y - x) = 0$ directly, the two integrals $\int\frac{d^3p}{(2\pi)^3 2E_{\mathbf p}}e^{\pm i\mathbf p\cdot\mathbf r}$ coinciding after $\mathbf p \to -\mathbf p$)*
 

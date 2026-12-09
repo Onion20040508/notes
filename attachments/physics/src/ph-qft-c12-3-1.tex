@@ -1,0 +1,16 @@
+% ADDED figure (2026-12-09): the superficial degree of divergence D = 4 - (4 - n)V - E of four-point diagrams (E = 4) in lambda phi^n theory against the number of vertices, for n = 3 (delta = 1), n = 4 (delta = 0), n = 6 (delta = -2) (PHY 513 Lecture 26, slides 20-21); only V with nV - E even; source qft-C/tools/l26/figs/
+\begin{tikzpicture}
+  \begin{axis}[nfig, width=9.5cm, height=6.4cm, xmin=0.5, xmax=6.6, ymin=-7, ymax=7.5, xtick={1,...,6}, ytick={-6,-4,-2,0,2,4,6},
+      xlabel={number of vertices $V$}, ylabel={$D$}, axis lines=middle, xlabel style={at={(axis description cs:0.5,-0.04)}, anchor=north}, ylabel style={at={(axis description cs:0.02,1)}, anchor=south},
+      clip=false]
+    \fill[figR!8] (axis cs:0.5,0) rectangle (axis cs:6.6,7.5);
+    \node[figR, font=\scriptsize, anchor=south east] at (axis cs:6.55,2.2) {$D \ge 0$: superficially divergent};
+    \node[figG, font=\scriptsize, anchor=south east] at (axis cs:6.55,-6.95) {$D < 0$: superficially convergent};
+    \addplot[figR, mark=*, mark size=1.8pt] coordinates {(1,2) (2,4) (3,6)};
+    \addplot[figB, mark=square*, mark size=1.8pt] coordinates {(1,0) (2,0) (3,0) (4,0) (5,0) (6,0)};
+    \addplot[figG, mark=triangle*, mark size=2.2pt] coordinates {(2,-2) (4,-4) (6,-6)};
+    \node[figR, font=\scriptsize, anchor=west] at (axis cs:3.15,5.6) {$\lambda\phi^6$: $\delta = -2$, $D = 2V$};
+    \node[figB, font=\scriptsize, anchor=south] at (axis cs:4.5,0.15) {$\lambda\phi^4$: $\delta = 0$, $D = 0$};
+    \node[figG, font=\scriptsize, anchor=west] at (axis cs:2.15,-2.4) {$g\phi^3$: $\delta = 1$, $D = -V$};
+  \end{axis}
+\end{tikzpicture}

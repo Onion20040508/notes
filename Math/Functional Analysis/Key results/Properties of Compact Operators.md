@@ -11,6 +11,8 @@ tags: [functional-analysis, hub]
 - [[§51 Compact Operators#^prop-51-5|Proposition §51.5: Properties of Compact Operators]], in [[§51 Compact Operators]]
 
 ## Its proof uses
+- [[§30 Boundedness and Continuity#^def-30-2|Definition §30.2: Bounded Linear Map]]
+- [[§30 Boundedness and Continuity#^def-30-3|Definition §30.3: Operator Norm]]
 - [[§51 Compact Operators#^prop-51-1|Proposition §51.1: Criteria for Precompactness]]
 - [[§51 Compact Operators#^lem-51-2|Lemma §51.2: Precompact Sets are Bounded]]
 - [[§51 Compact Operators#^prop-51-4|Proposition §51.4: Compactness through the Image of the Unit Ball]]

@@ -13,13 +13,12 @@ tags: [functional-analysis, hub]
 ## Its proof uses
 - [[§30 Boundedness and Continuity#^prop-30-1|Proposition §30.1: The Operator Norm]]
 - [[§42 Uniform Boundedness and Approximation#^prop-42-8|Proposition §42.8: Banach–Steinhaus Without a Given Limit]]
-- [[§43 Weak and Weak-Star Convergence#^def-43-2|Definition §43.2: Weak-ast Convergence]]
+- [[§43 Weak and Weak-Star Convergence#^def-43-4|Definition §43.4: Weak-ast Convergence]]
 
 ## Its proof uses (other subjects)
 - [[Bolzano–Weierstrass Theorem]] (Single Variable Analysis)
 
 ## Used in (Functional Analysis)
-- [[§44 Weak Sequential Compactness#^cor-44-2|Corollary §44.2: Closed Balls in the Dual of a Separable Space]]
 - [[§44 Weak Sequential Compactness#^thm-44-4|Theorem §44.4: Eberlein's Theorem]]
 
 ## Connections

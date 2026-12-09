@@ -165,6 +165,29 @@ The Rutherford formula of [[§C8a.10 Scattering off an External Potential꞉ the
 
 ^der-c8a-11-2
 
+> [!derivation]- Derivation (second route: official solution SOL10, the tensor first)
+> **Step 1** (any component). Steps 1, 2 and 4 above, with the two $\gamma^0$'s replaced by $\gamma^\mu$ and $\gamma^\nu$ ($\gamma^{\nu\dagger} = \gamma^0\gamma^\nu\gamma^0$, so $(\bar u'\gamma^\nu u)^{\ast} = \bar u\gamma^\nu u'$), give
+>
+> $$
+> \frac12\sum_{s, s'}\bigl(\bar u^{s'}(p')\gamma^\mu u^s(p)\bigr)\bigl(\bar u^{s'}(p')\gamma^\nu u^s(p)\bigr)^{\ast} = \frac12\operatorname{tr}\bigl[\gamma^\mu(\slashed p + m)\gamma^\nu(\slashed p' + m)\bigr] .
+> $$
+>
+> **Step 2** (the traces). The terms with one or three $\gamma$'s have zero trace; $\operatorname{tr}[\gamma^\mu\gamma^\nu] = 4g^{\mu\nu}$ and $\operatorname{tr}[\gamma^\mu\gamma^\alpha\gamma^\nu\gamma^\beta]p_\alpha p'_\beta = 4(p^\mu p'^\nu - g^{\mu\nu}\,p\cdot p' + p^\nu p'^\mu)$ ([[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-3|Theorem §C5a.13.3]]), so
+>
+> $$
+> \frac12\operatorname{tr}\bigl[\gamma^\mu(\slashed p + m)\gamma^\nu(\slashed p' + m)\bigr] = 2\bigl(p^\mu p'^\nu + p^\nu p'^\mu - g^{\mu\nu}\,p\cdot p'\bigr) + 2m^2g^{\mu\nu} .
+> $$
+>
+> **Step 3** ($\mu = \nu = 0$). Only $\tilde A_0 \ne 0$, so only this component enters. With $p^0 = p'^0 = E$ and $p\cdot p' = E^2 - |\mathbf p|^2\cos\theta$: $2(2E^2 - E^2 + |\mathbf p|^2\cos\theta) + 2m^2 = 2(E^2 + |\mathbf p|^2\cos\theta + m^2)$, the expression of Step 7 above; Step 8 gives $4E^2(1 - \beta^2\sin^2\frac\theta2)$.
+>
+> **What the derivation shows**
+> - The tensor of Step 2 serves any external field $\tilde A_\mu$, and it is the one of each fermion line in [[§C8a.7 The Spin-Averaged Squared Amplitude#^thm-c8a-7-7|Theorem §C8a.7.7]]; the first route reaches the $00$ component in one step through $\gamma^0\slashed p\gamma^0 = \slashed{\tilde p}$.
+> - Checked numerically, every component, against the first route (`qft-C/tools/sol8-11/verify.py`).
+>
+> *Source: PHY 513, Solution to Problem Set 10, Problem 3 (official), p. 7*
+
+^der-c8a-11-2b
+
 *Uses:* [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-7|Theorem §C5a.12.7]], [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-3|Theorem §C9.4.3]], [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-3|Theorem §C5a.13.3]], [[§C8a.7 The Spin-Averaged Squared Amplitude#^thm-c8a-7-7|Theorem §C8a.7.7]], [[§C6b.3 The Cross Section#^def-c6b-3-5|Def. §C6b.3.5]]
 
 *Procedure:* [[P8 Unpolarized Cross Section from Diagrams#^p8-3|P8, step 3]]

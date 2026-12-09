@@ -9,7 +9,7 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: functionals. Sequences of bounded linear maps converge uniformly, strongly or weakly; each mode implies the next, and even the weakest forces a uniform bound on the norms when the domain is complete.*
 
-*Lecture 19 (Tue Nov 10), last part, and the beginning of Lecture 20 (Thu Nov 12), which recalled the three modes of convergence and gave the second example. Sources: the handwritten notes of both lectures and, for Lecture 20, the Otter.ai transcript. The proofs of the proposition and of the theorem, which the notes only name, are filled in.*
+*Lecture 19 (Tue Nov 10), last part, and the beginning of Lecture 20 (Thu Nov 12), which recalled the three modes of convergence and gave the second example. Sources: the handwritten notes of both lectures and, for Lecture 20, the Otter.ai transcript. The proofs of Proposition [[§45 Convergence of Operators#^prop-45-1|§45.1]] and Theorem [[§45 Convergence of Operators#^thm-45-3|§45.3]], which the notes only name, are filled in.*
 
 ## Three Modes of Convergence
 
@@ -102,7 +102,7 @@ Uniform convergence is convergence in the normed linear space $\mathcal{L}(X, Y)
 >
 > *Convergence on the basis.* By Definition [[§45 Convergence of Operators#^def-45-3|§45.3]], (3) says that $A_n x \rightharpoonup A x$ in $Y$ for every $x \in X$. $Y$ is finite-dimensional, so weak and strong convergence agree in $Y$ (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-2|§43.2]]): $\|A_n x_k - A x_k\| \to 0$ for $k = 1, \ldots, d$.
 >
-> *From the basis to the unit ball.* Every $x \in X$ is $x = \sum_{k=1}^d c_k x_k$ with unique $c_k \in \mathbb{F}$, and $\|x\|_1 = \sum_{k=1}^d |c_k|$ is a norm on $X$. All norms on the finite-dimensional space $X$ are equivalent (Proposition [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]), so there is $C$ with $\sum_k |c_k| \le C\, \|x\|$ for all $x \in X$. For $\|x\| \le 1$, by the triangle inequality,
+> *From the basis to the unit ball.* Every $x \in X$ is $x = \sum_{k=1}^d c_k x_k$ with unique $c_k \in \mathbb{F}$, and $\|x\|_1 = \sum_{k=1}^d |c_k|$ is a norm on $X$. All norms on the finite-dimensional space $X$ are equivalent (Theorem [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]), so there is $C$ with $\sum_k |c_k| \le C\, \|x\|$ for all $x \in X$. For $\|x\| \le 1$, by the triangle inequality,
 >
 > $$
 > \|(A_n - A)x\| = \Bigl\| \sum_{k=1}^d c_k\, (A_n - A) x_k \Bigr\| \le \sum_{k=1}^d |c_k|\, \|(A_n - A) x_k\| \le C \max_{1 \le k \le d} \|(A_n - A) x_k\| .
@@ -114,7 +114,7 @@ Uniform convergence is convergence in the normed linear space $\mathcal{L}(X, Y)
 
 *Uses:* [[§45 Convergence of Operators#^prop-45-1|§45.1]], [[§45 Convergence of Operators#^def-45-3|Def. §45.3]], [[§43 Weak and Weak-Star Convergence#^prop-43-2|§43.2]], [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]
 
-The shifts below show that none of the implications (2) $\Rightarrow$ (1), (3) $\Rightarrow$ (2) survives in infinite dimensions.
+Without finite dimensionality both converses fail in general: on $\ell^2$ the powers of the left shift below converge strongly but not uniformly, and the powers of the right shift converge weakly but not strongly.
 
 > [!theorem] Theorem §45.3: Weakly Convergent Sequences of Operators are Bounded
 > Let $X$ be a Banach space, $Y$ a normed linear space, and $\{A_n\}_{n=1}^\infty \subset \mathcal{L}(X, Y)$, $A_0 \in \mathcal{L}(X, Y)$. If $A_n \rightharpoonup A_0$ weakly, then
@@ -163,7 +163,7 @@ Neither implication of Proposition [[§45 Convergence of Operators#^prop-45-1|§
 > Then $T \in \mathcal{L}(\ell^2, \ell^2)$, and for the powers $T^j$, $j = 1, 2, \ldots$:
 >
 > 1. $T^j \to 0$ strongly as $j \to \infty$;
-> 2. $\|T^j\| = 1$ for every $j$, so $T^j \not\rightrightarrows 0$.
+> 2. $\|T^j\| = 1$ for every $j$, so $T^j \not\rightrightarrows 0$, and $\{T^j\}$ converges uniformly to no $A \in \mathcal{L}(\ell^2, \ell^2)$.
 >
 > Strong convergence does not imply uniform convergence.
 
@@ -185,10 +185,18 @@ Neither implication of Proposition [[§45 Convergence of Operators#^prop-45-1|§
 > $$
 >
 > (2) $T e_n = e_{n-1}$ for $n \ge 2$, so $T^j e_n = e_{n-j}$ for $n > j$; in particular $T^j e_{j+1} = e_1$. Since $\|e_{j+1}\| = 1$ and $\|T^j e_{j+1}\| = \|e_1\| = 1$, $\|T^j\| \ge 1$ (Proposition [[§30 Boundedness and Continuity#^prop-30-1|§30.1]](a)). With $\|T^j\| \le 1$, $\|T^j\| = 1$ for every $j$. So $\|T^j - 0\| = 1$ does not tend to $0$.
+>
+> *(Filled in.)* Suppose $T^j \rightrightarrows A$ for some $A \in \mathcal{L}(\ell^2, \ell^2)$. Then $T^j \to A$ strongly (Proposition [[§45 Convergence of Operators#^prop-45-1|§45.1]](1)), and by (1) $T^j x \to 0$; so for every $x \in \ell^2$
+>
+> $$
+> \|Ax\| \le \|Ax - T^j x\| + \|T^j x\| \longrightarrow 0 \qquad \text{as } j \to \infty ,
+> $$
+>
+> that is, $A = 0$. This contradicts $\|T^j - 0\| = 1$ for every $j$.
 
 ^pf-ex-45-1
 
-*Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]]
+*Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§45 Convergence of Operators#^prop-45-1|§45.1]]
 
 > [!remark]- Connections
 > - On a finite-dimensional space a linear operator is injective if and only if it is surjective: [[§10 Invertibility and Isomorphisms#^ladr-3-65|LADR 3.65]]. The left shift is surjective but not injective, and the right shift injective but not surjective, so this fails on $\ell^2$.
@@ -203,7 +211,7 @@ Neither implication of Proposition [[§45 Convergence of Operators#^prop-45-1|§
 > Then $S \in \mathcal{L}(\ell^2, \ell^2)$, and:
 >
 > 1. $S^j \rightharpoonup 0$ weakly as $j \to \infty$;
-> 2. $\|S^j x\| = \|x\|$ for every $x \in \ell^2$ and every $j$, so $S^j \not\to 0$ strongly.
+> 2. $\|S^j x\| = \|x\|$ for every $x \in \ell^2$ and every $j$, so $S^j \not\to 0$ strongly, and $\{S^j\}$ converges strongly to no $A \in \mathcal{L}(\ell^2, \ell^2)$.
 >
 > Weak convergence does not imply strong convergence.
 >
@@ -212,7 +220,7 @@ Neither implication of Proposition [[§45 Convergence of Operators#^prop-45-1|§
 ^ex-45-2
 
 > [!proof]+ Proof
-> $S$ is linear, and $\|S^j x\|^2 = \sum_{i=1}^\infty |x_i|^2 = \|x\|^2$, since $S^j x$ has the same nonzero entries as $x$. This is (2): for $x \neq 0$, $\|S^j x - 0\| = \|x\|$ does not tend to $0$. It also shows $S^j \in \mathcal{L}(\ell^2, \ell^2)$ with $\|S^j\| = 1$. Nor does $\{S^j\}$ converge strongly to any other $A \in \mathcal{L}(\ell^2, \ell^2)$: strong convergence would give $S^j x \rightharpoonup Ax$ (Proposition [[§45 Convergence of Operators#^prop-45-1|§45.1]](2)), while $S^j x \rightharpoonup 0$ by (1), and weak limits are unique (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](2)); so $A = 0$, which is excluded.
+> $S$ is linear, and $\|S^j x\|^2 = \sum_{i=1}^\infty |x_i|^2 = \|x\|^2$, since $S^j x$ has the same nonzero entries as $x$. So $S^j \in \mathcal{L}(\ell^2, \ell^2)$ with $\|S^j\| = 1$.
 >
 > (1) Every $\ell \in (\ell^2)'$ is $\ell(u) = (u, y) = \sum_i u_i\, \overline{y_i}$ for some $y \in \ell^2$ (Example [[§31 Dual Spaces#^ex-31-1|§31.1]]). The $i$-th entry of $S^j x$ is $x_{i-j}$ for $i > j$ and $0$ for $i \le j$, so by the Cauchy–Schwarz inequality
 >
@@ -221,10 +229,12 @@ Neither implication of Proposition [[§45 Convergence of Operators#^prop-45-1|§
 > $$
 >
 > as $j \to \infty$, a tail of the convergent series $\sum_i |y_i|^2$. So $\ell(S^j x) \to 0 = \ell(0\, x)$ for all $x \in \ell^2$ and $\ell \in (\ell^2)'$.
+>
+> (2) By the computation in the first paragraph, $\|S^j x\| = \|x\|$; for $x \neq 0$, $\|S^j x - 0\| = \|x\|$ does not tend to $0$. Nor does $\{S^j\}$ converge strongly to any other $A \in \mathcal{L}(\ell^2, \ell^2)$: strong convergence would give $S^j x \rightharpoonup Ax$ (Proposition [[§45 Convergence of Operators#^prop-45-1|§45.1]](2)), while $S^j x \rightharpoonup 0$ by (1), and weak limits are unique (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](2)); so $A = 0$, which is excluded.
 
 ^pf-ex-45-2
 
-*Uses:* [[§45 Convergence of Operators#^prop-45-1|§45.1]], [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]], [[§31 Dual Spaces#^ex-31-1|Ex. §31.1]]
+*Uses:* [[§31 Dual Spaces#^ex-31-1|Ex. §31.1]], [[§45 Convergence of Operators#^prop-45-1|§45.1]], [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]]
 
 ![[m556-45-1.svg]]
 
@@ -234,4 +244,4 @@ The two shifts applied to $x = (1, 0.8, 0.8^2, \ldots)$, entries drawn as bars. 
 
 *(Not from lecture; animation added, vault only.)* The powers $T^j$ and $S^j$ for $j = 0, 1, \ldots, 16$, applied to $x_i = 0.82^{\,i-1}$. Top left: $T^j x$ (blue) over $x$ (grey); the bars that remain are the tail of $x$. Bottom left: $S^j x$ (red) moving to the right over a fixed $y \in \ell^2$ (grey). Right: $\|T^j x\|$ decreases to $0$, $\|S^j x\|$ stays equal to $\|x\|$, and $|(S^j x, y)|$ decreases to $0$.
 
-A third instance is in the companion chapter: for a complete orthonormal set $\{e_n\}$ in a Hilbert space, the partial sums $P_N$ of the completeness relation converge to the identity strongly (Theorem [[§56 The Completeness Relation#^thm-56-2|§56.2]]) but not uniformly (Proposition [[§56 The Completeness Relation#^prop-56-3|§56.3]]).
+A third instance is in the companion chapter: for a countably infinite complete orthonormal set $\{e_n\}_{n \ge 1}$ in a Hilbert space, the partial sums $P_N$ of the completeness relation converge to the identity strongly (Theorem [[§56 The Completeness Relation#^thm-56-2|§56.2]]) but not uniformly (Proposition [[§56 The Completeness Relation#^prop-56-3|§56.3]]).

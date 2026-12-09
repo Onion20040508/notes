@@ -44,7 +44,7 @@ Orthonormal vectors are all at distance $\sqrt{2}$ from one another, so balls of
 
 ^pf-57-2
 
-*Uses:* [[§29 Sequence and Function Spaces#^prop-29-5|§29.5]], [[§35 Lᵖ as a Banach Space#^cor-35-13|551 §35.13]], [[§57 Position Eigenstates and Continuous Resolutions#^prop-57-1|§57.1]], [[§27 Orthonormal Sets and Bases#^def-27-5|Def. §27.5]], [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]], [[§4 Span and Linear Independence#^ladr-2-22|LADR 2.22]]
+*Uses:* [[§29 Sequence and Function Spaces#^prop-29-5|§29.5]], [[§35 Lᵖ as a Banach Space#^cor-35-13|551 §35.13]], [[§57 Position Eigenstates and Continuous Resolutions#^prop-57-1|§57.1]], [[§27 Orthonormal Sets and Bases#^def-27-5|Def. §27.5]], [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]], [[§4 Span and Linear Independence#^ladr-2-22|LADR 2.22]], [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Def. §28.1]]
 
 > [!remark]- Connections
 > - [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Separability]] of $L^p(E)$, proved in Chapter 5: [[§29 Sequence and Function Spaces#^prop-29-5|§29.5]]; its home in measure theory: [[§35 Lᵖ as a Banach Space#^cor-35-13|551 §35.13]].

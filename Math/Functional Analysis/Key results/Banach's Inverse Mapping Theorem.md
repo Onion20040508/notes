@@ -21,7 +21,6 @@ tags: [functional-analysis, hub]
 - [[§48 The Resolvent and the Spectrum#^prop-48-2|Proposition §48.2: The Inverse of lambda I − M is Bounded]]
 - [[§50 The Spectral Radius#^ex-50-2|Example §50.2: The Spectrum of the Left Shift on ell²]]
 - [[§51 Compact Operators#^cor-51-8|Corollary §51.8: A Compact Operator on an Infinite-Dimensional Space Has No Bounded Inverse]]
-- [[§54 The Spectrum of the Transpose#^ex-54-2|Example §54.2: The Spectrum of the Bilateral Shift]]
 - [[§54 The Spectrum of the Transpose#^prop-54-2|Proposition §54.2: M is Invertible if and only if M' is]]
 
 ## Connections

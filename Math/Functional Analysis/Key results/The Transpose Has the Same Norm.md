@@ -2,17 +2,18 @@
 subject: math
 type: theorem
 source: "[[Functional Analysis]]"
-aliases: ["MATH 556 46.5", "norm of the transpose", "Lax §15.1, Thm 5"]
+aliases: ["MATH 556 46.7", "norm of the transpose", "Lax §15.1, Thm 5"]
 tags: [functional-analysis, hub]
 ---
-![[§46 The Transpose#^prop-46-5]]
+![[§46 The Transpose#^prop-46-7]]
 
 ## Treated in
-- [[§46 The Transpose#^prop-46-5|Proposition §46.5: Properties of the Transpose]], in [[§46 The Transpose]]
+- [[§46 The Transpose#^prop-46-7|Proposition §46.7: Properties of the Transpose]], in [[§46 The Transpose]]
 
 ## Its proof uses
 - [[§30 Boundedness and Continuity#^prop-30-1|Proposition §30.1: The Operator Norm]]
 - [[§36 Duality in Normed Spaces#^thm-36-2|Theorem §36.2: The Norm as a Maximum over the Dual]]
+- [[§46 The Transpose#^def-46-1|Definition §46.1: Transpose]]
 
 ## Used in (Functional Analysis)
 - [[§52 Schauder's Theorem#^thm-52-5|Theorem §52.5: Schauder's Theorem]]

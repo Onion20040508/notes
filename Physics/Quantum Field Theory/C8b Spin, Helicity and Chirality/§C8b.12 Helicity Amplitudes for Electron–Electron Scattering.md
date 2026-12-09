@@ -39,7 +39,7 @@ Which helicity amplitudes of electron–electron scattering are large, and where
 >
 > *Model:* [[§C8a.1 The QED Lagrangian and the Covariant Derivative#^mod-c8a-1-1|Model §C8a.1.1]]; *applies:* order $e^2$, Feynman gauge, any helicities, any mass; the overall sign for the bra stated ([[§C8b.12 Helicity Amplitudes for Electron–Electron Scattering#^cau-c8b-12-1|Caution: The overall sign of the electron–electron amplitude]]).
 >
-> *Source: PHY 513, Problem Set 11, Problem 2(a) (statement: "Draw the two Feynman diagrams … Write the corresponding transition amplitudes. Justify your choice of relative sign between the two terms"; the user's solution) · the rules: [[§C8a.4 Feynman Rules for QED#^thm-c8a-4-4|Theorem §C8a.4.4]] · item 3 and the formula checked numerically with massive helicity spinors (`qft-C/tools/hw11/verify.py`)*
+> *Source: PHY 513, Problem Set 11, Problem 2(a) (statement: "Draw the two Feynman diagrams … Write the corresponding transition amplitudes. Justify your choice of relative sign between the two terms"; the user's solution) · the rules: [[§C8a.4 Feynman Rules for QED#^thm-c8a-4-4|Theorem §C8a.4.4]] · item 3 and the formula checked numerically with massive helicity spinors (`qft-C/tools/hw11/verify.py`) · item 3 is the justification of the relative sign in the official solution (PHY 513, Solution to Problem Set 11, Problem 2(a), official), which writes the amplitude with the signs of PS (4.119), the opposite overall sign ([[§C8b.12 Helicity Amplitudes for Electron–Electron Scattering#^cau-c8b-12-1|Caution: The overall sign of the electron–electron amplitude]])*
 
 ^thm-c8b-12-1
 
@@ -241,7 +241,7 @@ Which helicity amplitudes of electron–electron scattering are large, and where
 >
 > *Model:* [[§C8a.1 The QED Lagrangian and the Covariant Derivative#^mod-c8a-1-1|Model §C8a.1.1]]; *applies:* order $e^2$, centre-of-mass frame, $\theta \to \pi$, $\theta \ne \pi$, any mass; the phases of item 3 as for [[§C8b.12 Helicity Amplitudes for Electron–Electron Scattering#^thm-c8b-12-3|Theorem §C8b.12.3]].
 >
-> *Source: PHY 513, Problem Set 11, Problem 2(d) (statement: "Which helicity amplitudes are largest near the backward direction? Hint: this is an easy question"; the user's solution) · checked numerically as for [[§C8b.12 Helicity Amplitudes for Electron–Electron Scattering#^thm-c8b-12-3|Theorem §C8b.12.3]] (`qft-C/tools/hw11/verify.py`)*
+> *Source: PHY 513, Problem Set 11, Problem 2(d) (statement: "Which helicity amplitudes are largest near the backward direction? Hint: this is an easy question"; the user's solution) · checked numerically as for [[§C8b.12 Helicity Amplitudes for Electron–Electron Scattering#^thm-c8b-12-3|Theorem §C8b.12.3]] (`qft-C/tools/hw11/verify.py`) · the official solution (PHY 513, Solution to Problem Set 11, Problem 2(d), official) obtains the list from that of part (c) by exchanging the two final electrons, the first point of "What the derivation shows" below*
 
 ^thm-c8b-12-4
 

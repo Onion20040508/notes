@@ -77,7 +77,6 @@ graph TD
   X4 -.->|11| C4
   X4 -.->|6| C5
   X4 -.->|11| C6
-  X4 -.->|2| C10
 ```
 
 ## Chapters
@@ -142,18 +141,18 @@ graph TD
 - [[Lax Equivalence Theorem]] (§42.9)
 - [[Criterion for Weak Convergence]] (§43.5)
 - [[Hyperplane Separation in a Normed Space]] (§43.8)
-- [[Mazur's Theorem]] (§43.10)
+- [[Mazur's Theorem]] (§43.12)
 - [[Helly's Theorem]] (§44.1)
 - [[Eberlein's Theorem]] (§44.4)
-- [[Alaoglu's Theorem]] (§44.9)
-- [[Closest Point in a Reflexive Space]] (§44.10)
-- [[Hilbert–Schmidt Operators Are Bounded]] (§46.3)
-- [[The Transpose Has the Same Norm]] (§46.5)
-- [[Null Spaces and Ranges of a Map and its Transpose]] (§46.7)
+- [[Alaoglu's Theorem]] (§44.10)
+- [[Closest Point in a Reflexive Space]] (§44.11)
+- [[Hilbert–Schmidt Operators Are Bounded]] (§46.4)
+- [[The Transpose Has the Same Norm]] (§46.7)
+- [[Null Spaces and Ranges of a Map and its Transpose]] (§46.9)
 - [[Dunford's Theorem]] (§47.3)
 - [[Neumann Series]] (§49.3)
-- [[First Resolvent Identity]] (§49.6)
-- [[The Spectrum Is Nonempty, Closed and Bounded]] (§49.8)
+- [[First Resolvent Identity]] (§49.7)
+- [[The Spectrum Is Nonempty, Closed and Bounded]] (§49.9)
 - [[Spectral Radius Formula]] (§50.4)
 - [[Properties of Compact Operators]] (§51.5)
 - [[Arzelà–Ascoli Theorem]] (§51.10)

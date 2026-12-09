@@ -1,0 +1,10 @@
+% ADDED figure (2026-12-09): the Wilsonian picture of PHY 513 Lecture 26, slides 22-24: energy scales on one axis, unknown short-distance physics above the cutoff, heavy particles integrated out, the effective Lagrangian of the light fields ordered by mass dimension, and the suppression (p/Lambda)^r; schematic, not to scale; source qft-C/tools/l26/figs/
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \fill[gray!14] (0,6.0) rectangle (6.4,7.2); \node[align=center, font=\footnotesize] at (3.2,6.6) {short distances: physics unknown};
+  \fill[figR!10] (0,3.6) rectangle (6.4,6.0); \node[align=center, font=\footnotesize] at (3.2,5.2) {modes and heavy particles integrated out:\\ only their indirect effects remain,\\ in the couplings below};
+  \fill[figB!10] (0,0) rectangle (6.4,3.6); \node[align=center, font=\footnotesize] at (3.2,1.8) {effective field theory of the light fields:\\ $\mathcal L = $ relevant $+$ marginal $+ \displaystyle\sum_r\frac{c_r}{\Lambda^r}\,\mathcal O_{4+r}$\\[2pt] effects of $\mathcal O_{4+r}$ $\sim (p/\Lambda)^r$};
+  \draw[->, line width=0.9pt] (-0.5,0)--(-0.5,7.4) node[above] {energy (log scale)};
+  \foreach \y/\t in {6.0/{$\Lambda_0$ (where the description starts)}, 4.3/{$M$ (heavy mass)}, 3.6/{$\Lambda$ (cutoff of the effective theory)}, 1.0/{$p$ (process)}, 0.4/{$m$ (light masses)}} { \draw (-0.6,\y)--(-0.4,\y); \node[anchor=east, font=\footnotesize] at (-0.65,\y) {\t}; }
+  \draw[dashed, gray, line width=0.8pt] (0,6.0)--(6.4,6.0); \draw[dashed, figB, line width=0.8pt] (0,3.6)--(6.4,3.6); \draw[dashed, figR, line width=0.6pt] (0,4.3)--(6.4,4.3);
+  \draw[->, figO, line width=1.0pt] (6.8,5.6)--(6.8,2.4); \node[figO, anchor=west, align=left, font=\footnotesize] at (6.9,4.0) {lower the cutoff:\\ couplings change\\ (marginal ones: logarithms,\\ the running coupling)};
+\end{tikzpicture}

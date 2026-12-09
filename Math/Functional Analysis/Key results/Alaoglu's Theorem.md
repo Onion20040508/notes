@@ -2,13 +2,13 @@
 subject: math
 type: theorem
 source: "[[Functional Analysis]]"
-aliases: ["MATH 556 44.9", "Banach–Alaoglu", "Lax Ch. 12, Thm 3"]
+aliases: ["MATH 556 44.10", "Banach–Alaoglu", "Lax Ch. 12, Thm 3"]
 tags: [functional-analysis, hub]
 ---
-![[§44 Weak Sequential Compactness#^thm-44-9]]
+![[§44 Weak Sequential Compactness#^thm-44-10]]
 
 ## Treated in
-- [[§44 Weak Sequential Compactness#^thm-44-9|Theorem §44.9: Alaoglu's Theorem]], in [[§44 Weak Sequential Compactness]]
+- [[§44 Weak Sequential Compactness#^thm-44-10|Theorem §44.10: Alaoglu's Theorem]], in [[§44 Weak Sequential Compactness]]
 
 ## Its proof uses
 - (only definitions)

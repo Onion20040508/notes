@@ -1,9 +1,10 @@
-%% Figure from MATH 556 notes, section 50 (Lecture 23). board sketch (Lecture 23), redrawn.
+%% Figure from MATH 556 notes, section 50 (Lecture 23). board sketch (Lecture 23), redrawn. QC 2026-12-09 revised.
 \begin{tikzpicture}[scale=1.0, >=stealth]
     \draw[dashed, green!45!black] (0,0) circle (1.75);
     \draw[thick, fill=gray!10] plot[smooth cycle, tension=0.8] coordinates {(-1.2,0.2) (-0.5,0.85) (0.6,0.7) (1.1,0.1) (0.5,-0.75) (-0.3,-1.72) (-0.9,-0.5)};
     \node at (-0.4,0.3) {$\sigma(M)$};
     \node at (-1.7,1.6) {$\rho(M)$};
-    \draw[green!45!black] (0,0) -- node[right, font=\scriptsize, pos=0.42] {$|\sigma(M)|$} (-80:1.75);
+    \draw[green!45!black] (0,0) -- node[right, font=\scriptsize, pos=0.3, inner sep=1pt] {$|\sigma(M)|$} (-0.3,-1.72);
     \fill (0,0) circle (1pt);
+    \fill (-0.3,-1.72) circle (1.3pt) node[below left, font=\scriptsize] {$\lambda$, $|\lambda| = |\sigma(M)|$};
 \end{tikzpicture}

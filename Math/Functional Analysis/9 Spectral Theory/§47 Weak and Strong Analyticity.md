@@ -15,7 +15,7 @@ The next section studies $(\lambda I - M)^{-1}$ as a function of the complex num
 
 ## Analytic Functions with Values in a Banach Space
 
-Let $D \subset \mathbb{C}$ be an open set. Recall that a function $f : D \to \mathbb{C}$ is **analytic** on $D$ if the limit
+Let $D \subset \mathbb{C}$ be an open set. In complex analysis a function $f : D \to \mathbb{C}$ is called **analytic** on $D$ if the limit
 
 $$
 \lim_{z \to z_0} \frac{f(z) - f(z_0)}{z - z_0}
@@ -159,7 +159,7 @@ The proof also uses that a family of vectors whose mutual distances become small
 ^lem-47-2
 
 > [!proof]+ Proof
-> Let $h_n = \frac{r}{n+1}$, so that $0 < h_n < r$ and $h_n \to 0$. *The sequence $\{q_{h_n}\}$ is Cauchy:* given $\varepsilon > 0$, take $\delta$ as in the assumption and $N$ with $h_n < \delta$ for all $n > N$; then $\|q_{h_n} - q_{h_m}\| < \varepsilon$ for all $n, m > N$. Since $X$ is complete, there is $g \in X$ with $q_{h_n} \to g$.
+> For $n = 1, 2, \ldots$ let $h_n = \frac{r}{n+1}$, so that $0 < h_n \le \frac{r}{2} < r$ and $h_n \to 0$. *The sequence $\{q_{h_n}\}$ is Cauchy:* given $\varepsilon > 0$, take $\delta$ as in the assumption and $N$ with $h_n < \delta$ for all $n > N$; then $\|q_{h_n} - q_{h_m}\| < \varepsilon$ for all $n, m > N$. Since $X$ is complete, there is $g \in X$ with $q_{h_n} \to g$.
 >
 > *The whole family converges to $g$:* let $\varepsilon > 0$ and take $\delta$ as in the assumption. Choose $n$ so large that $h_n < \delta$ and $\|q_{h_n} - g\| < \varepsilon$. Then for every $h$ with $0 < |h| < \delta$,
 >
@@ -310,8 +310,8 @@ The proof of Dunford's theorem at a glance, with $q_h$ the difference quotient a
 
 ^rem-47-3
 
-> [!remark] Remark: Where the Theorem is Used
-> Dunford's theorem says that the analyticity of a vector-valued function can be checked one functional at a time, where all of scalar complex analysis is available. The main example is the resolvent $\lambda \mapsto (\lambda I - M)^{-1}$ of [[§48 The Resolvent and the Spectrum|§48]], a function with values in the Banach space $\mathcal{L}(X, X)$. It is analytic on the resolvent set (Proposition [[§49 Elementary Spectral Theory#^prop-49-7|§49.7]]). In the other direction, a strongly analytic function can be studied through the scalar functions $\ell(f(z))$: this is how Liouville's theorem is applied to the resolvent to show that the spectrum is not empty (Theorem [[§49 Elementary Spectral Theory#^thm-49-8|§49.8]], Lecture 22). Lax returns to the notion in his Chapter 17: there the resolvent is shown to be analytic by its power series (§17.1, Thm 3), and the Cauchy integral theorem for analytic functions with values in a Banach space is used to show that the spectrum is not empty (§17.1, Thm 4).
+> [!remark] Remark: Where Each Direction is Used
+> Dunford's theorem says that the analyticity of a vector-valued function can be checked one functional at a time, where all of scalar complex analysis is available. In these notes it is not needed for the main example, the resolvent $\lambda \mapsto (\lambda I - M)^{-1}$ of [[§48 The Resolvent and the Spectrum|§48]], a function with values in the Banach space $\mathcal{L}(X, X)$: its analyticity on the resolvent set is proved directly in the norm of $\mathcal{L}(X, X)$, from the resolvent identity (Proposition [[§49 Elementary Spectral Theory#^prop-49-8|§49.8]]). The direction that is used later is the easy one, strong $\Rightarrow$ weak (Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]): a strongly analytic function can be studied through the scalar functions $\ell(f(z))$. This is how Liouville's theorem is applied to the resolvent to show that the spectrum is not empty (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]], Lecture 22). Lax returns to the notion in his Chapter 17: there the resolvent is shown to be analytic by its power series (§17.1, Thm 3), and the Cauchy integral theorem for analytic functions with values in a Banach space is used to show that the spectrum is not empty (§17.1, Thm 4).
 
 ^rem-47-4
 
@@ -371,7 +371,14 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 > \int_C f(z)\, dz = \sum_{j=1}^m \int_{s_{j-1}}^{s_j} f(\gamma(t))\, \gamma'(t)\, dt ,
 > $$
 >
-> each integral being that of Definition [[§47 Weak and Strong Analyticity#^def-47-3|§47.3]] (its integrand is continuous). For a closed curve one writes $\oint_C$. By Lemma [[§47 Weak and Strong Analyticity#^lem-47-4|§47.4]](1), applied on each piece,
+> each integral being that of Definition [[§47 Weak and Strong Analyticity#^def-47-3|§47.3]] (its integrand is continuous). For a closed curve one writes $\oint_C$.
+>
+> *Source: not from lecture · filled in*
+
+^def-47-4
+
+> [!theorem] Corollary §47.5: Functionals Commute with Contour Integrals
+> Let $X$, $C$, $\gamma$ and $f$ be as in Definition [[§47 Weak and Strong Analyticity#^def-47-4|§47.4]]. Then
 >
 > $$
 > \ell\Bigl( \int_C f(z)\, dz \Bigr) = \int_C \ell(f(z))\, dz \qquad \text{for every } \ell \in X' .
@@ -379,9 +386,22 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > *Source: not from lecture · filled in*
 
-^def-47-4
+^cor-47-5
 
-> [!theorem] Proposition §47.5: Cauchy's Theorem for Vector-Valued Analytic Functions
+> [!proof]+ Proof
+> Let $\ell \in X'$. For $j = 1, \ldots, m$ the function $g_j(t) = f(\gamma(t))\, \gamma'(t)$ is continuous on $[s_{j-1}, s_j]$ with values in $X$, so Lemma [[§47 Weak and Strong Analyticity#^lem-47-4|§47.4]](1) gives $\ell\bigl( \int_{s_{j-1}}^{s_j} g_j(t)\, dt \bigr) = \int_{s_{j-1}}^{s_j} \ell(g_j(t))\, dt$. Since $\ell$ is linear over $\mathbb{C}$ and $\gamma'(t) \in \mathbb{C}$, $\ell(g_j(t)) = \ell(f(\gamma(t)))\, \gamma'(t)$. Summing over $j$ and using the linearity of $\ell$ once more,
+>
+> $$
+> \ell\Bigl( \int_C f(z)\, dz \Bigr) = \sum_{j=1}^m \ell\Bigl( \int_{s_{j-1}}^{s_j} g_j(t)\, dt \Bigr) = \sum_{j=1}^m \int_{s_{j-1}}^{s_j} \ell(f(\gamma(t)))\, \gamma'(t)\, dt = \int_C \ell(f(z))\, dz ,
+> $$
+>
+> where the last sum is the contour integral of the scalar function $\ell \circ f$, which is continuous on $C$ because $\ell$ is continuous.
+
+^pf-47-5
+
+*Uses:* [[§47 Weak and Strong Analyticity#^lem-47-4|§47.4]]
+
+> [!theorem] Proposition §47.6: Cauchy's Theorem for Vector-Valued Analytic Functions
 > Let $D \subset \mathbb{C}$ be open, $X$ a Banach space over $\mathbb{C}$, $f : D \to X$ analytic (Definition [[§47 Weak and Strong Analyticity#^def-47-1|§47.1]]), and $C$ a closed piecewise $C^1$ curve in $D$ such that $\oint_C \varphi(z)\, dz = 0$ for every analytic $\varphi : D \to \mathbb{C}$ (by Cauchy's theorem of complex analysis this holds for every such $C$ when $D$ is simply connected, e.g. a disk). Then
 >
 > $$
@@ -390,12 +410,12 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > *Source: HW12, Problem 4 · filled in*
 
-^prop-47-5
+^prop-47-6
 
 > [!proof]+ Proof
 > *$f$ is continuous*, so that the integral is defined: for $z_0 \in D$ and small $h \neq 0$, $f(z_0 + h) - f(z_0) = h\, q_h$ with $q_h = \frac{f(z_0 + h) - f(z_0)}{h} \to f'(z_0)$, so $\|q_h\|$ stays bounded as $h \to 0$ and $\|f(z_0 + h) - f(z_0)\| = |h|\, \|q_h\| \to 0$.
 >
-> Let $w = \oint_C f(z)\, dz$ and $\ell \in X'$. By Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], $\ell \circ f$ is analytic on $D$, so by the hypothesis on $C$ and Definition [[§47 Weak and Strong Analyticity#^def-47-4|§47.4]],
+> Let $w = \oint_C f(z)\, dz$ and $\ell \in X'$. By Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], $\ell \circ f$ is analytic on $D$, so by Corollary [[§47 Weak and Strong Analyticity#^cor-47-5|§47.5]] and the hypothesis on $C$,
 >
 > $$
 > \ell(w) = \oint_C \ell(f(z))\, dz = 0 .
@@ -403,9 +423,9 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > As this holds for every $\ell \in X'$, $w = 0$ (Corollary [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]]).
 
-^pf-47-5
+^pf-47-6
 
-*Uses:* [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], [[§47 Weak and Strong Analyticity#^def-47-4|Def. §47.4]], [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]]
+*Uses:* [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], [[§47 Weak and Strong Analyticity#^cor-47-5|§47.5]], [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]]
 
 The homework's hint, the equivalence of strong and weak analyticity, is used only in the direction strong $\Rightarrow$ weak (Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]); Dunford's theorem is not needed. The homework states the result for any closed curve in a domain $D$; for a domain that is not simply connected this is false, already for $X = \mathbb{C}$, and the hypothesis on $C$ in the proposition is what the proof uses.
 

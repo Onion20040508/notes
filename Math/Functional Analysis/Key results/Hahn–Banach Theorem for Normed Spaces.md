@@ -21,7 +21,7 @@ tags: [functional-analysis, hub]
 - [[§37 Separable Duals and Reflexive Spaces#^thm-37-8|Theorem §37.8: Closed Subspaces of Reflexive Spaces are Reflexive]]
 - [[§37 Separable Duals and Reflexive Spaces#^prop-37-10|Proposition §37.10: Distance from a Functional to Y^perp]]
 - [[§37 Separable Duals and Reflexive Spaces#^cor-37-11|Corollary §37.11: The Dual of a Subspace: Y' ≅ X'/Y^perp]]
-- [[§52 Schauder's Theorem#^ex-52-1|Example §52.1: The Transpose of an Operator of Finite Rank Has Finite Rank]]
+- [[§52 Schauder's Theorem#^ex-52-1|Example §52.1: The Transpose of an Operator of Finite Rank Has the Same Rank]]
 - [[§54 The Spectrum of the Transpose#^prop-54-2|Proposition §54.2: M is Invertible if and only if M' is]]
 
 ## Connections

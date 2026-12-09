@@ -1,4 +1,4 @@
-% ADDED figure (2026-12-07; Part V updated after Lecture 25 the same day): roadmap of the QFT notes. Bands = the five parts of PHY 513 (after the roadmap of the user's PHY 513 notes, "Roadmap and schedule", state of the Lecture 23-24 update); boxes = chapters of the vault; colour = spin of the field; arrow labels = the bridges. qft-C/tools/roadmap
+% ADDED figure (2026-12-07; Part V updated after Lecture 25 the same day and after Lecture 26 on 2026-12-09): roadmap of the QFT notes. Bands = the five parts of PHY 513 (after the roadmap of the user's PHY 513 notes, "Roadmap and schedule", state of the Lecture 23-24 update); boxes = chapters of the vault; colour = spin of the field; arrow labels = the bridges. qft-C/tools/roadmap
 \begin{tikzpicture}[>=Stealth, font=\footnotesize, x=1cm, y=1cm,
   ch/.style={draw=black!55, fill=black!5, thick, rounded corners=3pt, align=center, text width=4.4cm, execute at begin node={\hyphenpenalty=10000 \exhyphenpenalty=10000 }, minimum height=1.05cm, inner sep=3pt},
   s0/.style={ch, draw=figB, fill=figB!8},
@@ -17,7 +17,7 @@
   \node[ptitle, anchor=north] at (5.8,\yII+1.03) {II\enspace The spin-0 quantum field\enspace (Lectures 4--6)};
   \node[ptitle] at (-2.5,\yIII+1.03) {III\enspace Spin $\tfrac12$\enspace (Lectures 7--12)};
   \node[ptitle, anchor=north east] at (12.1,\yIV+1.03) {IV\enspace Interactions, QED\enspace (Lectures 13--22)};
-  \node[ptitle, anchor=north] at (5.9,\yV+1.03) {V\enspace Path integrals\enspace (Lectures 23--26)};
+  \node[ptitle] at (-2.5,\yV+1.03) {V\enspace Path integrals; outlook\enspace (Lectures 23--26)};
   \draw[part] (-2.6,\yM+0.9) rectangle (12.95,\yM-0.75);
   \node[ptitle] at (-2.5,\yM+0.88) {Mathematics, used throughout};
   % I
@@ -40,7 +40,7 @@
   \node[s12, text width=1.78cm, font=\scriptsize] (c8b) at (-1.25,\yIV-0.15) {\textbf{C8b}\\ spin, helicity,\\ chirality};
   % V (right to left)
   \node[s0, text width=3.7cm] (c11) at (9.85,\yV-0.15) {\textbf{C11}\enspace Path Integral\\ $Z(J)$, Wick, rules; photons};
-  \node[todo, text width=2.5cm] (p) at (5.55,\yV-0.15) {Lecture 26\\ fermions};
+  \node[ch, text width=2.9cm] (c12) at (5.95,\yV-0.15) {\textbf{C12}\enspace Loops,\\ power counting, EFT};
   \node[s1, text width=4.2cm] (c4) at (1.2,\yV-0.15) {\textbf{C4}\enspace Quantum Vector Field\\ gauge fixing, photons};
   % mathematics
   \node[ch, text width=7.0cm, minimum height=0.9cm] (ca) at (1.3,\yM-0.08) {\textbf{CA}\enspace Mathematical Methods\\ {\scriptsize distributions, Fourier, contours, Gaussians, pairings}};
@@ -52,7 +52,6 @@
   \draw[arr] (c5a) -- (c5b);  \node[lab] at ($(c5a.east)!0.5!(c5b.west)+(0,-0.78)$) {$u(p)$, $v(p)$, spin sums};
   \draw[arr] (c5b) -- (c9);   \node[lab] at ($(c5b.east)!0.5!(c9.west)+(0,-0.78)$) {P, C, T};
   \draw[arr] (c6a) -- (c6b); \draw[arr] (c6b) -- (c6c); \draw[arr] (c6c) -- (c6d); \draw[arr] (c6d) -- (c8a); \draw[arr] (c8a) -- (c8b);
-  \draw[arr] (c11) -- (p);
   \draw[arr, dashed] ($(c11.south)+(-0.6,0)$) -- ++(0,-0.3) -| (c4.south);
   \node[lab, fill=black!3] at (5.55,\yV-0.98) {photon propagator: canonical route in C4};
   % I -> II
@@ -77,10 +76,11 @@
   % IV -> V, V -> IV
   \draw[arr] (c6a.south) -- node[lab, left=2pt, pos=0.5] {master formula,\\ Wick's theorem} (c6a.south |- c11.north);
   \draw[arr] (c8a.south |- c4.north) -- node[lab, right=2pt, pos=0.5] {photon lines} (c8a.south);
+  \draw[arr] (c6c.south) -- node[lab, right=2pt, pos=0.45, fill=black!3] {loops, EFT} (c12.north);
   % legend
   \node[ch, text width=0.35cm, minimum height=0.3cm, inner sep=0pt] (l0) at (-2.3,\yM-1.25) {}; \node[anchor=west, font=\scriptsize] at (l0.east) {framework, symmetry};
   \node[s0, text width=0.35cm, minimum height=0.3cm, inner sep=0pt] (l1) at (1.6,\yM-1.25) {}; \node[anchor=west, font=\scriptsize] at (l1.east) {spin 0};
   \node[s12, text width=0.35cm, minimum height=0.3cm, inner sep=0pt] (l2) at (3.7,\yM-1.25) {}; \node[anchor=west, font=\scriptsize] at (l2.east) {spin $\tfrac12$};
   \node[s1, text width=0.35cm, minimum height=0.3cm, inner sep=0pt] (l3) at (5.8,\yM-1.25) {}; \node[anchor=west, font=\scriptsize] at (l3.east) {spin 1 (photon)};
-  \node[todo, text width=0.35cm, minimum height=0.3cm, inner sep=0pt] (l4) at (9.0,\yM-1.25) {}; \node[anchor=west, font=\scriptsize] at (l4.east) {lectures still to come};
+  
 \end{tikzpicture}

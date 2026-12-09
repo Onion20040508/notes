@@ -2,17 +2,17 @@
 subject: math
 type: theorem
 source: "[[Functional Analysis]]"
-aliases: ["MATH 556 44.10", "Lax §10.2, Thm 10"]
+aliases: ["MATH 556 44.11", "Lax §10.2, Thm 10"]
 tags: [functional-analysis, hub]
 ---
-![[§44 Weak Sequential Compactness#^thm-44-10]]
+![[§44 Weak Sequential Compactness#^thm-44-11]]
 
 ## Treated in
-- [[§44 Weak Sequential Compactness#^thm-44-10|Theorem §44.10: Closest Point in a Closed Convex Subset of a Reflexive Space]], in [[§44 Weak Sequential Compactness]]
+- [[§44 Weak Sequential Compactness#^thm-44-11|Theorem §44.11: Closest Point in a Closed Convex Subset of a Reflexive Space]], in [[§44 Weak Sequential Compactness]]
 
 ## Its proof uses
 - [[§43 Weak and Weak-Star Convergence#^thm-43-6|Theorem §43.6: The Norm of a Weak Limit]]
-- [[§43 Weak and Weak-Star Convergence#^thm-43-10|Theorem §43.10: Mazur's Theorem]]
+- [[§43 Weak and Weak-Star Convergence#^thm-43-12|Theorem §43.12: Mazur's Theorem]]
 - [[§44 Weak Sequential Compactness#^thm-44-4|Theorem §44.4: Eberlein's Theorem]]
 - [[§44 Weak Sequential Compactness#^cor-44-7|Corollary §44.7: Bounded Closed Convex Sets in a Reflexive Space]]
 

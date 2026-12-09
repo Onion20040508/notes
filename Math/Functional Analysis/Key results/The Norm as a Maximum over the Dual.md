@@ -19,7 +19,7 @@ tags: [functional-analysis, hub]
 - [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|Proposition §37.5: The Canonical Embedding X → X'']]
 - [[§43 Weak and Weak-Star Convergence#^prop-43-1|Proposition §43.1: Basic Properties of Weak Limits]]
 - [[§43 Weak and Weak-Star Convergence#^thm-43-6|Theorem §43.6: The Norm of a Weak Limit]]
-- [[§46 The Transpose#^prop-46-5|Proposition §46.5: Properties of the Transpose]]
+- [[§46 The Transpose#^prop-46-7|Proposition §46.7: Properties of the Transpose]]
 - [[§50 The Spectral Radius#^thm-50-4|Theorem §50.4: The Spectral Radius Formula]]
 
 ## Connections

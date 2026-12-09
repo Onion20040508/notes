@@ -149,7 +149,7 @@ tags: [functional-analysis, math556]
 
 ## An Integral Functional on $C[0,1]$
 
-A first dual norm computed by hand. The space is $C[0,1]$ with the maximum norm $\|x\| = \max_{t \in [0,1]} |x(t)|$ (a Banach space, Theorem [[§12 Completeness#^thm-12-1|§12.1]]), with real or complex values.
+A dual norm computed by hand on a space that is not a Hilbert space. The space is $C[0,1]$ with the maximum norm $\|x\| = \max_{t \in [0,1]} |x(t)|$ (a Banach space, Theorem [[§12 Completeness#^thm-12-1|§12.1]]), with real or complex values.
 
 > [!theorem] Proposition §31.5: The Norm of $x \mapsto \int_0^1 f_0\, x\, dt$ on $C[0,1]$
 > Let $f_0 \in C[0,1]$ be given and define

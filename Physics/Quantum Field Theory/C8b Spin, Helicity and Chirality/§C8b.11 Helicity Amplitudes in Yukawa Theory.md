@@ -492,6 +492,14 @@ What do the sixteen helicity amplitudes of fermion–fermion scattering look lik
 
 *Procedure:* [[P9 Helicity Amplitudes#^p9-7|P9, step 7]]
 
+> [!caution] Caution: The official solution (SOL11) has other phases, and computes ℳ_LR;RL in part (f)
+> 1. *Phases.* The official solution writes the amplitude with the signs of PS (4.119) (the bra $\langle0|\,\hat a_{k'}\hat a_{p'}$) and keeps the azimuth $\phi$ of $\mathbf p'$ for every momentum: $k$ at $(\pi, \phi)$ and $k'$ at $(\theta + \pi, \phi)$. At $\phi = 0$ its two-spinors of $k$ are those of [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-4|Theorem §C8b.11.4]] and those of $k'$ are $-1$ times the table's, so its products are $2Ee^{-i\phi}\sin\frac\theta2$, $2Ee^{-i\phi}\sin\frac\theta2$, $-2Ee^{-i\phi}\cos\frac\theta2$, $2Ee^{-i\phi}\cos\frac\theta2$ in the order of [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-5|Theorem §C8b.11.5]]. The sign of the bra ([[§C8b.11 Helicity Amplitudes in Yukawa Theory#^cau-c8b-11-1|Caution: The order of the bra in Problem Set 11]]) and the sign of the spinors of $k'$ compensate: its $\mathcal M_{RR;LL} = 2g^2$ agrees with [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-8|Theorem §C8b.11.8]]. Its part (f1) writes the two diagram factors as $-1$ and $1$; with its spinors they are $-e^{-2i\phi}$ and $e^{-2i\phi}$, so the values hold at $\phi = 0$, and at any $\phi$ up to the common phase $e^{-2i\phi}$.
+> 2. *Part (f).* The statement asks for $\mathcal M_{RR;LL}$ and $\mathcal M_{LR;LR}$; the second amplitude of the official solution, its "(f2)", is $\mathcal M_{LR;RL}$ ($t$-channel only), $= -g^2$. In the official conventions $\mathcal M_{LR;LR} = -g^2$ as well, as in [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-8|Theorem §C8b.11.8]]; $\mathcal M_{LR;RL} = -g^2$ is in [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-9|Theorem §C8b.11.9]]. The moduli and the average $3g^4$ are the same in both conventions.
+>
+> *Source: PHY 513, Solution to Problem Set 11, Problem 1(e)–(g) (official), pp. 2–4 · all sixteen amplitudes in both conventions checked, at $\phi = 0$ and $\phi \ne 0$ (`qft-C/tools/sol8-11/verify.py`) · recorded in `qft-C/ERRATA.md`*
+
+^cau-c8b-11-2
+
 > [!theorem] Theorem §C8b.11.9: The Six Helicity Amplitudes of ff → ff in Yukawa Theory
 > In the high-energy limit, with the signs and phases of [[§C8b.11 Helicity Amplitudes in Yukawa Theory#^thm-c8b-11-8|Theorem §C8b.11.8]],
 >

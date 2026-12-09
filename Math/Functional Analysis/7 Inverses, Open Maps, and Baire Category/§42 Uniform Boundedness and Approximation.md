@@ -72,12 +72,12 @@ The main results of [[§41 The Open Mapping Theorem and Its Consequences|§41]] 
 > [!theorem] Corollary §42.3: The General Form Forces $M$ Onto
 > Let $X$ be a Banach space, $Y$ a normed linear space, and $M \in \mathcal{L}(X, Y)$ with $R(M)$ of the second category in $Y$. Then $M$ is onto. Together with Theorem [[§42 Uniform Boundedness and Approximation#^thm-42-2|§42.2]]: *if $X$ is Banach and $R(M)$ is of the second category, then $M$ is onto and open.*
 >
-> *Source: not from lecture · HW9, Problem 4*
+> *Source: not from lecture · HW9, Problem 4 (for $Y$ Banach) · filled in*
 
 ^cor-42-3
 
 > [!proof]+ Proof
-> With $Y$ a Banach space, this is the statement of HW9, Problem 4. $M(X)$ is a linear subspace of $Y$, since $M$ is linear. It contains a ball about $0$: Lemma [[§42 Uniform Boundedness and Approximation#^lem-42-1|§42.1]] gives $\delta > 0$ with $B(0, \delta) \subset M(B(0, 1)) \subset M(X)$. A linear subspace $V \subset Y$ containing $B(0, \delta)$ is all of $Y$: $0 \in V$, and for $y \neq 0$ the vector $z = \frac{\delta\, y}{2\|y\|}$ has $\|z\| = \frac{\delta}{2} < \delta$, so $z \in V$, and then
+> $M(X)$ is a linear subspace of $Y$, since $M$ is linear. It contains a ball about $0$: Lemma [[§42 Uniform Boundedness and Approximation#^lem-42-1|§42.1]] gives $\delta > 0$ with $B(0, \delta) \subset M(B(0, 1)) \subset M(X)$. A linear subspace $V \subset Y$ containing $B(0, \delta)$ is all of $Y$: $0 \in V$, and for $y \neq 0$ the vector $z = \frac{\delta\, y}{2\|y\|}$ has $\|z\| = \frac{\delta}{2} < \delta$, so $z \in V$, and then
 >
 > $$
 > y = \frac{2\|y\|}{\delta} \cdot \frac{\delta\, y}{2\|y\|} = \frac{2\|y\|}{\delta}\, z \in V ,

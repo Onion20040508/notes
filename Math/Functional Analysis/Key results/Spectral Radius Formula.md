@@ -12,8 +12,8 @@ tags: [functional-analysis, hub]
 
 ## Its proof uses
 - [[§36 Duality in Normed Spaces#^thm-36-2|Theorem §36.2: The Norm as a Maximum over the Dual]]
-- [[§49 Elementary Spectral Theory#^prop-49-7|Proposition §49.7: The Resolvent is Analytic]]
-- [[§49 Elementary Spectral Theory#^thm-49-8|Theorem §49.8: The Spectrum is Nonempty, Closed and Bounded]]
+- [[§49 Elementary Spectral Theory#^prop-49-8|Proposition §49.8: The Resolvent is Analytic]]
+- [[§49 Elementary Spectral Theory#^thm-49-9|Theorem §49.9: The Spectrum is Nonempty, Closed and Bounded]]
 - [[§50 The Spectral Radius#^lem-50-2|Lemma §50.2: Powers and the Spectrum]]
 - [[§50 The Spectral Radius#^lem-50-3|Lemma §50.3: A Contour Integral for Mⁿ]]
 

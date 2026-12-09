@@ -36,11 +36,11 @@ The proof of Step 1 below applies the Arzelà–Ascoli theorem on a compact subs
 > - Finite nets in a compact metric space: [[§51 Compact Operators#^prop-51-1|Prop. §51.1]].
 
 > [!proof]+ Proof (not given in this course)
-> The proof sketched for Theorem [[§51 Compact Operators#^thm-51-10|§51.10]] uses of $\Omega \subset \mathbb{R}^n$ only that it is a compact metric space with a countable dense subset. A compact metric space has one: by Proposition [[§51 Compact Operators#^prop-51-1|§51.1]], (2) $\Rightarrow$ (3), for each $k$ it is covered by finitely many balls of radius $\frac1k$, and the centres of all these balls, $k = 1, 2, \ldots$, form a countable dense set.
+> The proof sketched for Theorem [[§51 Compact Operators#^thm-51-10|§51.10]] uses of $\Omega \subset \mathbb{R}^n$ only that it is a compact metric space with a countable dense subset. A compact metric space $K$ has one. For each $k$ the open balls $B(y, \frac1k)$, $y \in K$, form an open cover of $K$ (Definition [[§20 Compactness and the Unit Ball#^def-20-3|§20.3]]; each ball is open, since for $z \in B(y, \frac1k)$ the ball $B(z, \frac1k - d(y, z))$ lies in $B(y, \frac1k)$, by the triangle inequality). By the definition of compactness (Definition [[§20 Compactness and the Unit Ball#^def-20-4|§20.4]]), finitely many of them, with centres in $K$, cover $K$. The centres of all these balls, $k = 1, 2, \ldots$, form a countable set, and it is dense: for $z \in K$ and $\varepsilon > 0$ take $k$ with $\frac1k < \varepsilon$; $z$ lies in one of the balls $B(y, \frac1k)$ chosen for this $k$, so $d(z, y) < \varepsilon$.
 
 ^pf-52-1
 
-*Uses:* [[§51 Compact Operators#^thm-51-10|§51.10]], [[§51 Compact Operators#^prop-51-1|§51.1]]
+*Uses:* [[§51 Compact Operators#^thm-51-10|§51.10]], [[§20 Compactness and the Unit Ball#^def-20-3|Def. §20.3]], [[§20 Compactness and the Unit Ball#^def-20-4|Def. §20.4]]
 
 > [!theorem] Lemma §52.2: The Canonical Image of a Banach Space is Closed
 > Let $X$ be a Banach space and $i : X \to X''$ the isometric embedding of Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]. Then $i(X)$ is a closed linear subspace of $X''$, and it is a Banach space with the norm of $X''$.
@@ -50,11 +50,11 @@ The proof of Step 1 below applies the Arzelà–Ascoli theorem on a compact subs
 ^lem-52-2
 
 > [!proof]+ Proof
-> $i$ is linear, so $i(X)$ is a linear subspace of $X''$. *$i(X)$ is complete.* Let $\{i(x_n)\}$ be a Cauchy sequence in $i(X)$. Since $i$ is an isometry, $\|x_n - x_m\| = \|i(x_n) - i(x_m)\|$, so $\{x_n\}$ is Cauchy in $X$, and $x_n \to x$ for some $x \in X$, as $X$ is complete. Then $\|i(x_n) - i(x)\| = \|x_n - x\| \to 0$, so $i(x_n) \to i(x) \in i(X)$. *$i(X)$ is closed:* a complete subset of a normed linear space is closed (Lemma [[§12 Completeness#^lem-12-2|§12.2]]).
+> $i$ is linear, so $i(X)$ is a linear subspace of $X''$. *$i(X)$ is complete.* Let $\{i(x_n)\}$ be a Cauchy sequence in $i(X)$. Since $i$ is an isometry, $\|x_n - x_m\| = \|i(x_n) - i(x_m)\|$, so $\{x_n\}$ is Cauchy in $X$, and $x_n \to x$ for some $x \in X$, as $X$ is complete. Then $\|i(x_n) - i(x)\| = \|x_n - x\| \to 0$, so $i(x_n) \to i(x) \in i(X)$. *$i(X)$ is closed:* a complete subset of a normed linear space is closed (Lemma [[§12 Completeness#^lem-12-2|§12.2]]). (The same argument is Step 2 of the proof of Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-9|§37.9]].)
 
 ^pf-52-2
 
-*Uses:* [[§12 Completeness#^lem-12-2|§12.2]]
+*Uses:* [[§12 Completeness#^lem-12-2|§12.2]], [[§37 Separable Duals and Reflexive Spaces#^thm-37-9|§37.9]]
 
 > [!remark]- Connections
 > - The same argument is Step 2 of the proof that $X$ is reflexive if and only if $X'$ is: [[§37 Separable Duals and Reflexive Spaces#^thm-37-9|Thm. §37.9]].
@@ -127,7 +127,7 @@ Left: Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]] as a commuting s
 ^lem-52-4
 
 > [!proof]+ Proof
-> The lecture calls this clear by the definition; it is written out here. $X_0$ is a Banach space: a Cauchy sequence in $X_0$ converges in $X$, and its limit lies in $X_0$ because $X_0$ is closed. So Definition [[§51 Compact Operators#^def-51-2|§51.2]] applies to $A|_{X_0}$. Let $\{x_n\}$ be a bounded sequence in $X_0$. It is a bounded sequence in $X$, so, $A$ being compact, there is a subsequence $\{x_{n_k}\}$ such that $\{A x_{n_k}\} = \{A|_{X_0} x_{n_k}\}$ converges in $Y$. So $A|_{X_0}$ is compact.
+> $X_0$ is a Banach space: a Cauchy sequence in $X_0$ converges in $X$, and its limit lies in $X_0$ because $X_0$ is closed. So Definition [[§51 Compact Operators#^def-51-2|§51.2]] applies to $A|_{X_0}$. Let $\{x_n\}$ be a bounded sequence in $X_0$. It is a bounded sequence in $X$, so, $A$ being compact, there is a subsequence $\{x_{n_k}\}$ such that $\{A x_{n_k}\} = \{A|_{X_0} x_{n_k}\}$ converges in $Y$. So $A|_{X_0}$ is compact.
 
 ^pf-52-4
 
@@ -145,11 +145,11 @@ Left: Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]] as a commuting s
 ^thm-52-5
 
 > [!proof]+ Proof
-> $X'$ and $Y'$ are Banach spaces (Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]), so Definition [[§51 Compact Operators#^def-51-2|§51.2]] applies to $A' \in \mathcal{L}(Y', X')$ (Proposition [[§46 The Transpose#^prop-46-5|§46.5]](1)).
+> $X'$ and $Y'$ are Banach spaces (Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]), so Definition [[§51 Compact Operators#^def-51-2|§51.2]] applies to $A' \in \mathcal{L}(Y', X')$ (Proposition [[§46 The Transpose#^prop-46-7|§46.7]](1)).
 >
 > **Step 1: $A \in \mathcal{C}(X, Y) \Rightarrow A' \in \mathcal{C}(Y', X')$.**
 >
-> *Idea.* Let $\{\ell_n\}$ be a sequence in $Y'$ with $\|\ell_n\| \le 1$. What has to be shown is that some subsequence $\{A'\ell_{n_j}\}_{j=1}^\infty$ converges in $X'$; since $X'$ is complete, it is enough that $\{A'\ell_{n_j}\}$ is Cauchy in $X'$. By the definition of the norm of $X'$ (Proposition [[§30 Boundedness and Continuity#^prop-30-1|§30.1]](a)) and of $A'$ (Definition [[§46 The Transpose#^def-46-1|§46.1]]),
+> *Idea.* Let $\{\ell_n\}$ be a sequence in $Y'$ with $\|\ell_n\| \le 1$. What has to be shown is that some subsequence $\{A'\ell_{n_j}\}_{j=1}^\infty$ converges in $X'$; since $X'$ is complete, it is enough that $\{A'\ell_{n_j}\}$ is Cauchy in $X'$. By the definition of the norm of $X'$ (Proposition [[§30 Boundedness and Continuity#^prop-30-1|§30.1]](a); the supremum over $\|x\| \le 1$ is the same as over $\|x\| = 1$, since $m(0) = 0$ and $|m(x)| = \|x\|\, |m(x/\|x\|)| \le |m(x/\|x\|)|$ for $0 < \|x\| \le 1$) and of $A'$ (Definition [[§46 The Transpose#^def-46-1|§46.1]]),
 >
 > $$
 > \|A'\ell_n - A'\ell_m\| = \sup_{\substack{x \in X \\ \|x\| \le 1}} \bigl| (A'\ell_n - A'\ell_m)(x) \bigr| = \sup_{\substack{x \in X \\ \|x\| \le 1}} |\ell_n(Ax) - \ell_m(Ax)| = \sup_{y \in A(\overline{B(0,1)})} |\ell_n(y) - \ell_m(y)| .
@@ -195,7 +195,7 @@ Left: Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]] as a commuting s
 
 ^pf-52-5
 
-*Uses:* [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§51 Compact Operators#^def-51-2|Def. §51.2]], [[§46 The Transpose#^prop-46-5|§46.5]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§46 The Transpose#^def-46-1|Def. §46.1]], [[§51 Compact Operators#^prop-51-4|§51.4]], [[§51 Compact Operators#^prop-51-1|§51.1]], [[§51 Compact Operators#^lem-51-2|§51.2]], [[§52 Schauder's Theorem#^thm-52-1|§52.1]], [[§52 Schauder's Theorem#^lem-52-2|§52.2]], [[§52 Schauder's Theorem#^lem-52-4|§52.4]], [[§52 Schauder's Theorem#^prop-52-3|§52.3]]
+*Uses:* [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§51 Compact Operators#^def-51-2|Def. §51.2]], [[§46 The Transpose#^prop-46-7|§46.7]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§46 The Transpose#^def-46-1|Def. §46.1]], [[§51 Compact Operators#^prop-51-4|§51.4]], [[§51 Compact Operators#^prop-51-1|§51.1]], [[§51 Compact Operators#^lem-51-2|§51.2]], [[§52 Schauder's Theorem#^thm-52-1|§52.1]], [[§52 Schauder's Theorem#^lem-52-2|§52.2]], [[§52 Schauder's Theorem#^lem-52-4|§52.4]], [[§52 Schauder's Theorem#^prop-52-3|§52.3]]
 
 > [!remark]- Connections
 > - Methods: [[Functional Analysis Problem-Solving Techniques#^rem-t40|Technique 40]] (Step 1), [[Functional Analysis Problem-Solving Techniques#^rem-t41|Technique 41]] (Step 2).
@@ -206,8 +206,8 @@ Left: Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]] as a commuting s
 
 Step 1 of the proof of Schauder's theorem. A compact $A$ maps the closed unit ball to a set with compact closure $K$. On $K$ the functionals $\ell_n$, $\|\ell_n\| \le 1$, are functions that are bounded by $\max_K \|y\|$ and have slopes at most $1$ (drawn schematically over a line); by the Arzelà–Ascoli theorem a subsequence converges uniformly on $K$, and uniform convergence on $K$ is convergence of $A'\ell_n$ in the norm of $X'$. (Not from lecture; figure added.)
 
-> [!example] Example §52.1: The Transpose of an Operator of Finite Rank Has Finite Rank
-> Let $X, Y$ be normed linear spaces and $A \in \mathcal{F}(X, Y)$ with $\dim R(A) = r$ (Definition [[§51 Compact Operators#^def-51-3|§51.3]]). Then $\dim R(A') \le r$. In particular, for Banach spaces $X, Y$, $A' \in \mathcal{F}(Y', X') \subset \mathcal{C}(Y', X')$, in agreement with Schauder's theorem.
+> [!example] Example §52.1: The Transpose of an Operator of Finite Rank Has the Same Rank
+> Let $X, Y$ be normed linear spaces and $A \in \mathcal{L}(X, Y)$ with $\dim R(A) = r < \infty$ (for Banach spaces $X, Y$: $A \in \mathcal{F}(X, Y)$, Definition [[§51 Compact Operators#^def-51-3|§51.3]]). Then $\dim R(A') = r$. Since $Y'$ and $X'$ are Banach spaces (Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]), $A' \in \mathcal{F}(Y', X') \subset \mathcal{C}(Y', X')$, in agreement with Schauder's theorem.
 >
 > *Source: not from lecture · filled in*
 
@@ -220,11 +220,17 @@ Step 1 of the proof of Schauder's theorem. A compact $A$ maps the closed unit ba
 > (A'\ell)(x) = \ell\Bigl( \sum_{k=1}^r c_k(x)\, e_k \Bigr) = \sum_{k=1}^r \ell(e_k)\, c_k(x) ,
 > $$
 >
-> so $A'\ell = \sum_{k=1}^r \ell(e_k)\, c_k$, a linear combination of the $r$ fixed functionals $c_1, \ldots, c_r$ (each $c_k$ lies in $X'$, since $A'\ell \in X'$ for every $\ell$ and, the functional $\sum_m a_m e_m \mapsto a_k$ on $R(A)$ is bounded, as every linear functional on a finite-dimensional normed space is (by Proposition [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]), and by Hahn–Banach (Theorem [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]]) it extends: there are $\ell_k \in Y'$ with $\ell_k(e_m) = \delta_{km}$, giving $c_k = A'\ell_k$). Hence $R(A') \subset \operatorname{span}\{c_1, \ldots, c_r\}$ and $\dim R(A') \le r$. By Proposition [[§51 Compact Operators#^prop-51-6|§51.6]], $A'$ is compact when $X, Y$ are Banach spaces.
+> so $A'\ell = \sum_{k=1}^r \ell(e_k)\, c_k$ for every $\ell \in Y'$: $R(A') \subset \operatorname{span}\{c_1, \ldots, c_r\}$. (If $r = 0$, then $A = 0$, $A' = 0$ and there is nothing more to show; let $r \ge 1$.)
+>
+> *Each $c_k$ lies in $R(A')$.* The coordinate functional $\varphi_k\bigl( \sum_{m=1}^r a_m e_m \bigr) = a_k$ is linear on the finite-dimensional normed space $R(A)$, hence bounded (Proposition [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-1|§26.1]]). By Hahn–Banach (Theorem [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]]) it extends to some $\ell_k \in Y'$, so $\ell_k(e_m) = \delta_{km}$. By the display, $A'\ell_k = \sum_{m=1}^r \ell_k(e_m)\, c_m = c_k$. So $c_k \in X'$ and $c_k \in R(A')$, and with the inclusion above, $R(A') = \operatorname{span}\{c_1, \ldots, c_r\}$.
+>
+> *The $c_k$ are linearly independent.* Since $e_m \in R(A)$, there is $x_m \in X$ with $Ax_m = e_m$; by the uniqueness of the coefficients, $c_k(x_m) = \delta_{km}$. If $\sum_{k=1}^r b_k c_k = 0$, evaluating at $x_m$ gives $b_m = 0$, for $m = 1, \ldots, r$. Hence $\dim R(A') = r$.
+>
+> $X'$ and $Y'$ are Banach spaces (Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]), so $A' \in \mathcal{F}(Y', X')$ (Definition [[§51 Compact Operators#^def-51-3|§51.3]]), and $A'$ is compact by Proposition [[§51 Compact Operators#^prop-51-6|§51.6]].
 
 ^pf-ex-52-1
 
-*Uses:* [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]], [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]], [[§51 Compact Operators#^prop-51-6|§51.6]]
+*Uses:* [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-1|§26.1]], [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]], [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§51 Compact Operators#^def-51-3|Def. §51.3]], [[§51 Compact Operators#^prop-51-6|§51.6]]
 
 > [!remark]- Connections
 > - Operators of finite rank are compact: [[§51 Compact Operators#^prop-51-6|Prop. §51.6]]; [[All Norms on a Finite-Dimensional Space Are Equivalent]].

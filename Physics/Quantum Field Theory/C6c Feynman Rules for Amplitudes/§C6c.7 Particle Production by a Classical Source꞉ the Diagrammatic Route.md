@@ -248,6 +248,16 @@ The contraction of fields with outgoing particles, in both normalizations, is [[
 
 *Uses:* [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-1|Theorem §C6c.7.1]], [[§C6c.2 Contractions with External Particles#^lem-c6c-2-1|Lemma §C6c.2.1]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-3|Theorem §C6c.7.3]], [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-5|Theorem §C6c.7.5]]
 
+> [!caution] Caution: The official solution (SOL8) in other normalizations, and two of its signs
+> The official solution of Problem 3 reaches the same $P(0)$, $P(1)$, $P(n)$ and moments. Read next to this section:
+> 1. *Normalization.* It uses the relativistic states $|k\rangle = \sqrt{2E_{\mathbf k}}\,\hat a^\dagger_{\mathbf k}|0\rangle$, so its one-particle amplitude has no $\frac{1}{\sqrt{2E_{\mathbf k}}}$ and its measure is $d\Pi_1 = \frac{d^3k}{(2\pi)^3\,2E_{\mathbf k}}$; its "$P(1, \mathbf k) = |\tilde j(k)|^2e^{-\lambda}$" is the density with respect to $d\Pi_1$, and $dP(1)$ of [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-4|Theorem §C6c.7.4]] is the same quantity times the measure ([[§C6c.2 Contractions with External Particles#^cau-c6c-2-1|§C6c.2, Caution: Two normalizations of one-particle states]]).
+> 2. *The source vertex.* Its rule assigns $-ij(x)$ to a source cross, while its own sum over $m$ lines, and the expansion of $T\exp\bigl[+i\int d^4x\,j\hat\phi_I\bigr]$, carry $+ij(x)$, the weight of [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^def-c6c-7-1|Def. §C6c.7.1]]. A vacuum diagram has an even number of crosses, so the sign does not enter $P(0)$; in an amplitude with $n$ produced particles it changes only the overall phase.
+> 3. *The one-particle amplitude.* It writes the leading amplitude as $i\tilde j^{\ast}(k)$; with the transform $\tilde j(k) = \int d^4x\,e^{ik\cdot x}j(x)$ of the problem and $\langle k|\hat\phi_I(x)|0\rangle = e^{ik\cdot x}$, the first-order amplitude is $i\tilde j(k)$, as in Step 2 of the derivation above. Only $|\tilde j(k)|^2$ enters the probabilities.
+>
+> *Source: PHY 513, Solution to Problem Set 8, Problem 3(c)–(d) (official), pp. 4–6 · checked (`qft-C/tools/sol8-11/verify.py`: the amplitude for a complex $\tilde j$, the two densities) · recorded in `qft-C/ERRATA.md`*
+
+^cau-c6c-7-1
+
 > [!theorem] Theorem §C6c.7.5: The Measure on n-Particle States
 > On the $n$-particle states $|\mathbf k_1\cdots\mathbf k_n\rangle = \hat a^\dagger_{\mathbf k_1}\cdots\hat a^\dagger_{\mathbf k_n}|0\rangle$, whose overlap is $\langle\mathbf k_1\cdots\mathbf k_n|\mathbf p_1\cdots\mathbf p_n\rangle = \sum_{\sigma\in S_n}\prod_{i=1}^n(2\pi)^3\delta^3(\mathbf k_i - \mathbf p_{\sigma(i)})$ ([[§C6c.2 Contractions with External Particles#^lem-c6c-2-3|Lemma §C6c.2.3]]), the identity is
 >
@@ -344,6 +354,22 @@ The contraction of fields with outgoing particles, in both normalizations, is [[
 > - $\bar N = \lambda$ identifies the $\lambda$ of [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-2|Theorem §C6c.7.2]] with the mean number of particles, the $\bar N$ of [[§C2b.9 Particle Production by a Classical Source#^thm-c2b-9-4|Theorem §C2b.9.4]]; mean and variance are equal, as for every Poisson distribution.
 
 ^der-c6c-7-7
+
+> [!derivation]- Derivation (second route: official solution SOL8)
+> **Step 1** (moments as derivatives). On the series of $e^\lambda$, the operator $\lambda\frac{d}{d\lambda}$ multiplies the term $\frac{\lambda^n}{n!}$ by $n$: $\lambda\frac{d}{d\lambda}\frac{\lambda^n}{n!} = n\,\frac{\lambda^n}{n!}$. Applied $k$ times it gives $n^k\frac{\lambda^n}{n!}$, and the series of $e^\lambda$ converges with all its derivatives for every $\lambda$, so it may be differentiated term by term:
+>
+> $$
+> \sum_{n\ge0}n^k\,\frac{\lambda^n}{n!} = \Bigl(\lambda\frac{d}{d\lambda}\Bigr)^ke^\lambda .
+> $$
+>
+> **Step 2** ($k = 0, 1, 2$). $\sum_nP(n) = e^{-\lambda}e^\lambda = 1$; $\bar N = e^{-\lambda}\,\lambda\frac{d}{d\lambda}e^\lambda = \lambda$; $\langle N^2\rangle = e^{-\lambda}\,\lambda\frac{d}{d\lambda}\bigl(\lambda e^\lambda\bigr) = e^{-\lambda}\,\lambda(1 + \lambda)e^\lambda = \lambda(\lambda + 1)$, so $\langle(N - \bar N)^2\rangle = \lambda(\lambda + 1) - \lambda^2 = \lambda$.
+>
+> **What the derivation shows**
+> - The index shifts of the first route are replaced by one rule for every moment: $\langle N^k\rangle = e^{-\lambda}\bigl(\lambda\frac{d}{d\lambda}\bigr)^ke^\lambda$.
+>
+> *Source: PHY 513, Solution to Problem Set 8, Problem 3(f) (official), p. 6 · checked (`qft-C/tools/sol8-11/verify.py`)*
+
+^der-c6c-7-7b
 
 *Uses:* [[§C6c.7 Particle Production by a Classical Source꞉ the Diagrammatic Route#^thm-c6c-7-6|Theorem §C6c.7.6]]
 

@@ -16,10 +16,10 @@ tags: [functional-analysis, math556]
 Recall from [[§51 Compact Operators|§51]]: an operator $A \in \mathcal{L}(X, Y)$ is of finite rank if $\dim R(A) < \infty$, and the operators of finite rank form $\mathcal{F}(X, Y)$ (Definition [[§51 Compact Operators#^def-51-3|§51.3]]). We know
 
 $$
-\mathcal{F}(X, Y) \subsetneq \mathcal{C}(X, Y) , \qquad \overline{\mathcal{F}(X, Y)} \subset \overline{\mathcal{C}(X, Y)} = \mathcal{C}(X, Y) ,
+\mathcal{F}(X, Y) \subset \mathcal{C}(X, Y) , \qquad \overline{\mathcal{F}(X, Y)} \subset \overline{\mathcal{C}(X, Y)} = \mathcal{C}(X, Y) ,
 $$
 
-with the closures taken in the norm of $\mathcal{L}(X, Y)$: operators of finite rank are compact (Proposition [[§51 Compact Operators#^prop-51-6|§51.6]]), not every compact operator has finite rank (the diagonal operator of Example [[§51 Compact Operators#^ex-51-3|§51.3]]), and $\mathcal{C}(X, Y)$ is closed (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](3)), so limits of operators of finite rank are compact (Corollary [[§51 Compact Operators#^cor-51-7|§51.7]]).
+with the closures taken in the norm of $\mathcal{L}(X, Y)$: operators of finite rank are compact (Proposition [[§51 Compact Operators#^prop-51-6|§51.6]]), and $\mathcal{C}(X, Y)$ is closed (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](3)), so limits of operators of finite rank are compact (Corollary [[§51 Compact Operators#^cor-51-7|§51.7]]). The first inclusion can be strict: for $X = Y = \ell^2$ the diagonal operator $D$ with $d_j = \frac1j$ is compact (Example [[§51 Compact Operators#^ex-51-3|§51.3]](1)), and its range contains every $e_j = D(j e_j)$, so $D$ is not of finite rank. If $X$ or $Y$ is finite-dimensional, every $A \in \mathcal{L}(X, Y)$ has finite rank, and $\mathcal{F}(X, Y) = \mathcal{C}(X, Y)$.
 
 *Question:* is $\overline{\mathcal{F}(X, Y)} = \mathcal{C}(X, Y)$, that is, is every compact operator a limit of operators of finite rank? *Answer:* not in general (Theorem [[§53 Approximation by Operators of Finite Rank#^thm-53-3|§53.3]] below), but it is when $Y$ is a Hilbert space.
 
@@ -132,7 +132,7 @@ The map $P$ is the orthogonal projection onto $Y$; the notation $P_Y$ for it is 
 
 ![[m556-53-1.svg]]
 
-The proof of Theorem [[§53 Approximation by Operators of Finite Rank#^thm-53-2|§53.2]], schematically, with the span $H_\varepsilon$ seen edge-on as a line. The precompact set $A(\overline{B(0,1)})$ (grey) is covered by finitely many balls of radius $\varepsilon$ with centres $y_1, \ldots, y_N$ (red). Their span $H_\varepsilon$ (blue) is finite-dimensional, and the orthogonal projection onto it moves a point $Ax$ no farther than twice its distance to the nearest centre, since the centre itself does not move. (Not from lecture; figure added.)
+The proof of Theorem [[§53 Approximation by Operators of Finite Rank#^thm-53-2|§53.2]], schematically, with the span $H_\varepsilon$ seen edge-on as a line. The precompact set $A(\overline{B(0,1)})$ (grey; convex and symmetric about $0$, as the image of the ball under a linear map) is covered by finitely many balls of radius $\varepsilon$ with centres $y_1, \ldots, y_N$ (red). Their span $H_\varepsilon$ (blue) is finite-dimensional, and the orthogonal projection onto it moves a point $Ax$ no farther than twice its distance to the nearest centre, since the centre itself does not move. (Not from lecture; figure added.)
 
 ![[m556-53-a1.gif|460]]
 

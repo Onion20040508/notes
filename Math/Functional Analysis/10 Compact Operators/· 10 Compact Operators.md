@@ -9,9 +9,9 @@ tags: [chapter, functional-analysis]
 
 A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not ([[§20 Compactness and the Unit Ball#^thm-20-5|Theorem §20.5]]). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. [[§51 Compact Operators|§51]] sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm, integral operators with continuous kernel, and the fact that a compact operator turns weak convergence ([[· 8 Weak Convergence|Chapter 8]]) into strong convergence. [[§52 Schauder's Theorem|§52]] proves Schauder's theorem: an operator is compact if and only if its transpose is; the way back goes through the second transpose, which extends the operator. [[§53 Approximation by Operators of Finite Rank|§53]] shows that into a Hilbert space every compact operator is a limit of operators of finite rank, by projecting onto the span of a finite net; in general Banach spaces this fails. [[§54 The Spectrum of the Transpose|§54]] shows that an operator and its transpose are invertible together, so they have the same spectrum, although the parts of the spectrum can be exchanged, as for the two shifts on $\ell^2$.
 
-**Builds on:** [[· 3 Normed Linear Spaces|3 Normed Linear Spaces]] (4), [[· 4 Infinite-Dimensional Spaces꞉ ℓᵖ, Lᵖ, and Compactness|4 Infinite-Dimensional Spaces꞉ ℓᵖ, Lᵖ, and Compactness]] (2), [[· 5 Inner Product Spaces|5 Inner Product Spaces]] (5), [[· 6 Bounded Linear Maps|6 Bounded Linear Maps]] (10), [[· 7 Inverses, Open Maps, and Baire Category|7 Inverses, Open Maps, and Baire Category]] (5), [[· 8 Weak Convergence|8 Weak Convergence]] (17), [[· 9 Spectral Theory|9 Spectral Theory]] (8)
+**Builds on:** [[· 3 Normed Linear Spaces|3 Normed Linear Spaces]] (7), [[· 4 Infinite-Dimensional Spaces꞉ ℓᵖ, Lᵖ, and Compactness|4 Infinite-Dimensional Spaces꞉ ℓᵖ, Lᵖ, and Compactness]] (5), [[· 5 Inner Product Spaces|5 Inner Product Spaces]] (6), [[· 6 Bounded Linear Maps|6 Bounded Linear Maps]] (14), [[· 7 Inverses, Open Maps, and Baire Category|7 Inverses, Open Maps, and Baire Category]] (4), [[· 8 Weak Convergence|8 Weak Convergence]] (22), [[· 9 Spectral Theory|9 Spectral Theory]] (10)
 **Used by:** —
-**Builds on (other subjects):** [[Single Variable Analysis]] (2)
+**Builds on (other subjects):** [[Single Variable Analysis]] (1)
 
 ## Sections
 - [[§51 Compact Operators]]
@@ -29,7 +29,7 @@ A matrix maps bounded sets to bounded sets of a finite-dimensional space, and th
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§51 Compact Operators#^prop-51-1|Proposition §51.1: Criteria for Precompactness]]: 11 later results
+- [[§51 Compact Operators#^prop-51-1|Proposition §51.1: Criteria for Precompactness]]: 10 later results
 - [[§51 Compact Operators#^prop-51-4|Proposition §51.4: Compactness through the Image of the Unit Ball]]: 10 later results
 - [[§51 Compact Operators#^lem-51-2|Lemma §51.2: Precompact Sets are Bounded]]: 9 later results
 - [[Properties of Compact Operators|Proposition §51.5: Properties of Compact Operators]]: 6 later results

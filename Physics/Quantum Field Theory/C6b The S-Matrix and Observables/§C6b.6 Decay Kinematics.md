@@ -219,6 +219,8 @@ The decay formula of [[§C6b.5 Decay Widths#^thm-c6b-5-6|Theorem §C6b.5.6]] nee
 >
 > the same from [[§C6b.6 Decay Kinematics#^thm-c6b-6-3|Theorem §C6b.6.3]]: $\frac12\frac{4\mu^2}{16\pi M}\beta$. $[\mu] = 1$ ($[\Phi\phi^2] = 3$), $[\Gamma] = 2 - 1 = 1$.
 >
+> *Second route (official solution SOL8):* the factor $\frac12$ of Step 6 is taken in the phase space instead: $\mathbf p_1$ is integrated over half of the solid angle, $d^3p_1 \to 2\pi p_1^2\,dp_1$, which counts each final state once (as in [[§C6b.4 Two-Body Scattering Kinematics#^thm-c6b-4-6|Theorem §C6b.4.6]], half the sphere). Then $\int d\Pi_2 = \frac{1}{16\pi}\sqrt{1 - \frac{4m^2}{M^2}}$ and $\Gamma = \frac{1}{2M}\cdot4\mu^2\cdot\frac{1}{16\pi}\sqrt{1 - \frac{4m^2}{M^2}}$, the same width. (The official text calls the $2\pi$ "only $2\pi$ of azimuthal angle"; it is half of the full solid angle $4\pi$. Checked, `qft-C/tools/sol8-11/verify.py`.)
+>
 > *Source: PHY 513, Problem Set 8, Problem 4 (= PS Problem 4.2; the user's solution, Steps 1–8 as written there) · Yu §6.5.5, eq. (6.385)*
 
 ^ex-c6b-6-1
