@@ -30,6 +30,8 @@ The lecture sketched the proof in two steps and stated the key lemma; the detail
 
 The word is used only for this proof; it is not a standard term. The integral is always defined, since $\omega$ has compact support ([[§90 Integration of Forms on Oriented Manifolds|§90]]). The primitive $\eta$ is required to have compact support too, and this is the point: the Poincaré lemma (Corollary [[§88 Homotopy Invariance of De Rham Cohomology#^cor-88-9|§88.9]]) makes every top-degree form on a ball exact, but its primitive need not have compact support. The hypothesis $\int_W \omega = 0$ cannot be dropped: if $\omega = d\eta$ with $\eta$ compactly supported, then $\int_W \omega = 0$ by Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-3|§93.3]]. In Lee's language, $W$ is good when integration is injective on the compactly supported cohomology $H^m_c(W)$ (Lee, Chapter 17, *Compactly Supported Cohomology*). The end result of the section is that every connected oriented manifold is good (Theorem [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8|§94.8]]).
 
+Lecture 39 recalled the definition for an oriented manifold $W$ of dimension $m$ without the word connected: $W$ is (temporarily) called good if, for every $\omega \in \Omega^m_0(W)$, $\int_W \omega = 0$ implies $\omega = d\eta$ for some $\eta \in \Omega^{m-1}_0(W)$. Read that way, connectedness is a consequence rather than a hypothesis, and the lecture stated the main theorem in the form: an oriented manifold is good if and only if it is connected (Theorem [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-9|§94.9]]). Its corollary is the injectivity of $\int_M$ on $H^m(M)$ (Corollary [[§94 Injectivity of the Integral on Top-Degree Cohomology#^cor-94-10|§94.10]]), and the key lemma is Lemma [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6|§94.6]], proved in Lecture 39.
+
 > [!theorem] Lemma §94.1: Goodness Passes along Diffeomorphisms
 > Let $W$ and $W'$ be oriented, connected manifolds and $F : W' \to W$ a diffeomorphism that is orientation preserving, or orientation reversing (Definition [[§92 Orientation-Preserving Maps#^def-92-2|§92.2]]). If $W$ is good, then $W'$ is good.
 >
@@ -193,38 +195,44 @@ The key step is a lemma on unions.
 > [!theorem] Lemma §94.6: A Union of Two Overlapping Good Sets Is Good
 > Let $W$ be an oriented manifold, and $A, B \subseteq W$ open, connected and good, with $A \cap B \neq \varnothing$. Then $A \cup B$ is good.
 >
-> *Source: Lecture 38 · filled in*
+> *Source: Lecture 38 · Lecture 39*
 >
 > *Lee: Theorem 17.30 (the inductive step of the proof)*
 
 ^lem-94-6
 
 > [!proof]+ Proof
-> *(The lecture stated the lemma and named the tool, a partition of unity; the argument is filled in, following Lee.)* $A \cup B$ is connected, as a union of two connected sets that meet. Let $\omega \in \Omega^m_0(A \cup B)$ with $\int_{A \cup B} \omega = 0$. Forms with compact support in $A$ or in $B$ are regarded as forms on $A \cup B$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]), with the same integrals (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]]).
+> *(Lecture 38 stated the lemma and named the tool, a partition of unity; Lecture 39 gave this proof, in its notation: $\psi_A, \psi_B$ for the partition of unity and $\alpha, \beta$ for the primitives. The facts about supports, the existence of $\theta$, and the extension by zero are filled in.)* $A \cup B$ is connected, as a union of two connected sets that meet. Let $\omega \in \Omega^m_0(A \cup B)$ with $\int_{A \cup B} \omega = 0$. Forms with compact support in $A$ or in $B$ are regarded as forms on $A \cup B$ (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]), with the same integrals (Lemma [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]]).
 >
-> *An auxiliary bump form in the overlap.* As in the proof of Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], a bump function with support in the domain of a positive chart that lies in the nonempty open set $A \cap B$ gives $\theta \in \Omega^m_0(A \cup B)$ with $\operatorname{supp}\theta \subseteq A \cap B$ and $\int \theta = 1$.
->
-> *Splitting $\omega$.* Let $\{\rho_A, \rho_B\}$ be a partition of unity of $A \cup B$ subordinate to $\{A, B\}$ (Theorem [[§65 Partitions of Unity#^thm-65-7|§65.7]]), so $\omega = \rho_A\omega + \rho_B\omega$. The support of $\rho_A\omega$ lies in $\operatorname{supp}\rho_A \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, so it is compact, and it lies in $A$; likewise for $\rho_B\omega$ and $B$. Let
+> *Splitting $\omega$.* Let $\{\psi_A, \psi_B\}$ be a partition of unity of $A \cup B$ subordinate to $\{A, B\}$ (Theorem [[§65 Partitions of Unity#^thm-65-7|§65.7]]):
 >
 > $$
-> c = \int_{A \cup B} \rho_A\,\omega .
+> \psi_A + \psi_B \equiv 1 , \qquad \operatorname{supp}\psi_A \subseteq A , \qquad \operatorname{supp}\psi_B \subseteq B .
 > $$
 >
-> *On $A$.* $\rho_A\omega - c\,\theta$ is compactly supported in $A$, with integral $c - c \cdot 1 = 0$. Since $A$ is good, $\rho_A\omega - c\,\theta = d\eta_A$ with $\eta_A \in \Omega^{m-1}_0(A)$.
+> Then $\omega = \psi_A\omega + \psi_B\omega$, and $\psi_A\omega \in \Omega^m_0(A)$: its support lies in $\operatorname{supp}\psi_A \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, so it is compact, and it lies in $A$. Likewise $\psi_B\omega \in \Omega^m_0(B)$.
 >
-> *On $B$.* $\rho_B\omega + c\,\theta$ is compactly supported in $B$, with integral
->
-> $$
-> \int \rho_B\,\omega + c = \int \omega - \int \rho_A\,\omega + c = 0 - c + c = 0 .
-> $$
->
-> Since $B$ is good, $\rho_B\omega + c\,\theta = d\eta_B$ with $\eta_B \in \Omega^{m-1}_0(B)$.
->
-> *Gluing.* Extended by zero, $\eta = \eta_A + \eta_B \in \Omega^{m-1}_0(A \cup B)$, and
+> *A form in the overlap.* Choose $\theta \in \Omega^m_0(A \cap B)$ with
 >
 > $$
-> d\eta = (\rho_A\omega - c\,\theta) + (\rho_B\omega + c\,\theta) = \omega .
+> \int_{A \cap B} \theta = \int_A \psi_A\,\omega .
 > $$
+>
+> *(Filled in: as in the proof of Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], a bump function with support in the domain of a positive chart that lies in the nonempty open set $A \cap B$ gives $\theta_1 \in \Omega^m_0(A \cap B)$ with $\int \theta_1 = 1$; take $\theta = c\,\theta_1$ with $c = \int_A \psi_A\omega$.)* Write
+>
+> $$
+> \omega = \underbrace{(\psi_A\omega - \theta)}_{\in\, \Omega^m_0(A)} + \underbrace{(\psi_B\omega + \theta)}_{\in\, \Omega^m_0(B)} .
+> $$
+>
+> *Integrating.* The first part has integral $\int_A \psi_A\omega - \int_{A \cap B} \theta = 0$ by the choice of $\theta$. Integrating both sides, $0 = \int \omega = 0 + \int_B (\psi_B\omega + \theta)$, so the second part has integral zero too.
+>
+> *Primitives.* Since $A$ and $B$ are good, there are $\alpha \in \Omega^{m-1}_0(A)$ and $\beta \in \Omega^{m-1}_0(B)$ with
+>
+> $$
+> \psi_A\omega - \theta = d\alpha , \qquad \psi_B\omega + \theta = d\beta .
+> $$
+>
+> Extended by zero, $\alpha + \beta \in \Omega^{m-1}_0(A \cup B)$, and $\omega = d(\alpha + \beta)$. (In the notation of Lecture 38's statement, $\theta = c\,\theta_1$ is the transfer of the integral $c$ of the $A$-part, and $\alpha$, $\beta$ were called $\eta_A$, $\eta_B$.)
 
 ^pf-94-6
 
@@ -232,7 +240,7 @@ The key step is a lemma on unions.
 
 ![[m591-95-2.svg]]
 
-*(Not from lecture; figure added.)* Lemma [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6|§94.6]]: the bump form $\theta$ (orange) in the overlap of $A$ (solid) and $B$ (dashed) carries the integral $c$ of the $A$-part of $\omega$ over to the $B$-part, so that both parts have integral zero.
+*(Figure after the board, Lecture 39; the equations are added.)* Lemma [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6|§94.6]]: the form $\theta$ (orange), supported in the overlap of $A$ (solid) and $B$ (dashed), carries the integral $\int_A \psi_A\omega$ of the $A$-part of $\omega$ over to the $B$-part, so that both parts have integral zero.
 
 The lemma is applied to a cover, taken in a suitable order.
 
@@ -282,14 +290,40 @@ The lemma is applied to a cover, taken in a suitable order.
 
 *Uses:* [[§90 Integration of Forms on Oriented Manifolds#^lem-90-6|§90.6]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^prop-94-5|§94.5]], [[§62 Sets of Measure Zero#^lem-62-3|§62.3]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-7|§94.7]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6|§94.6]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-8|§90.8]], [[§90 Integration of Forms on Oriented Manifolds#^lem-90-7|§90.7]]
 
-> [!theorem] Corollary §94.9: Integration Is Injective on Top-Degree Cohomology
+> [!theorem] Theorem §94.9: Good Means Connected
+> Let $W$ be an oriented manifold of dimension $m \ge 1$. Then $W$ has the property of Definition [[§94 Injectivity of the Integral on Top-Degree Cohomology#^def-94-1|§94.1]], for every $\omega \in \Omega^m_0(W)$,
+>
+> $$
+> \int_W \omega = 0 \quad\Longrightarrow\quad \omega = d\eta \ \text{ for some } \eta \in \Omega^{m-1}_0(W) ,
+> $$
+>
+> if and only if $W$ is connected.
+>
+> *Source: Lecture 39*
+
+^thm-94-9
+
+> [!proof]+ Proof
+> *(Lecture 39 stated the theorem; the “if” part is Theorem [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8|§94.8]], and the “only if” part is filled in.)* *If.* Theorem [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8|§94.8]]. *Only if.* Suppose $W = W_1 \sqcup W_2$ with $W_1$, $W_2$ open, disjoint and nonempty. As in the proof of Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], bump forms in positive charts give $\theta_i \in \Omega^m_0(W_i)$ with $\int \theta_i = 1$. Then $\omega = \theta_1 - \theta_2 \in \Omega^m_0(W)$ has $\int_W \omega = 0$. If $\omega = d\eta$ with $\eta \in \Omega^{m-1}_0(W)$, then $\eta|_{W_1}$ has support $\operatorname{supp}\eta \cap W_1$, a closed subset of the compact $\operatorname{supp}\eta$ ($W_1$ is closed in $W$, its complement $W_2$ being open), so $\eta|_{W_1} \in \Omega^{m-1}_0(W_1)$. By Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-3|§93.3]] on $W_1$,
+>
+> $$
+> 1 = \int_{W_1} \theta_1 = \int_{W_1} \omega|_{W_1} = \int_{W_1} d\big(\eta|_{W_1}\big) = 0 ,
+> $$
+>
+> a contradiction. So the property fails for disconnected $W$.
+
+^pf-94-9
+
+*Uses:* [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8|§94.8]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]], [[§93 Integration on Top-Degree Cohomology#^prop-93-3|§93.3]]
+
+> [!theorem] Corollary §94.10: Integration Is Injective on Top-Degree Cohomology
 > Let $M$ be a compact, connected, oriented manifold of dimension $m \ge 1$. If $\omega \in \Omega^m(M)$ and $\int_M \omega = 0$, then $\omega$ is exact. Hence $\int_M : H^m(M) \to \mathbb{R}$ is injective, and Theorem [[§83 The First Cohomology of the Circle#^thm-83-5|§83.5]] is proved.
 >
-> *Source: Lecture 38*
+> *Source: Lecture 38 · Lecture 39*
 >
 > *Lee: Theorem 17.31*
 
-^cor-94-9
+^cor-94-10
 
 > [!remark]- Connections
 > - The statement this completes: [[§83 The First Cohomology of the Circle#^thm-83-5|Thm. §83.5]]; the case of the circle, done by hand: [[§83 The First Cohomology of the Circle#^prop-83-4|Prop. §83.4]].
@@ -298,10 +332,12 @@ The lemma is applied to a cover, taken in a suitable order.
 > [!proof]+ Proof
 > Since $M$ is compact, every form on $M$ has compact support: $\Omega^k_0(M) = \Omega^k(M)$. By Theorem [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8|§94.8]], $\omega = d\eta$ with $\eta \in \Omega^{m-1}(M)$. So the kernel of $\int_M$ on $H^m(M)$ is zero. With the surjectivity (Proposition [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]]), $\int_M$ is an isomorphism.
 
-^pf-94-9
+^pf-94-10
 
 *Uses:* [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8|§94.8]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5|§93.5]]
 
 For compact $M$ the compact supports are automatic in the statement, but the proof needs them: the induction passes through open sets, which are not compact even when $M$ is.
 
 **Transcription notes (Lecture 38, injectivity).** (1) The handwritten definition of “good” reads “$\exists\, \eta \in \Omega^m_0(W)$”; the primitive of an $m$-form is an $(m-1)$-form, $\eta \in \Omega^{m-1}_0(W)$, as in the board's statement of what must be shown. (2) The handwritten case $n = 1$ reads “$\deg g(x) = \int_{-R-1}^x f(t)\, dt$”; the word is “def”: define $g(x) = \ldots$. (3) “Let $\{U_i\}$ be an open cover of $M$ be a good manifold” means an open cover of $M$ by good open sets, for example coordinate balls. (4) “$A \cap B \neq 0$” means $A \cap B \neq \varnothing$. (5) The definition was first spoken for a manifold $M$; the letter was changed to $W$, which need not be compact.
+
+**Transcription notes (Lecture 39, injectivity).** (1) The handwritten corollary reads “if $M$ is connected \& oriented, then $\int : H^m(M) \to \mathbb{R}$ is injective”; $M$ must also be compact, for $\int_M$ to be defined on all of $H^m(M)$ (Corollary [[§94 Injectivity of the Integral on Top-Degree Cohomology#^cor-94-10|§94.10]]). (2) In the proof of the key lemma, the handwritten “integrate both sides $\Rightarrow \int \psi_B\omega = 0$” should read $\int (\psi_B\omega + \theta) = 0$: it is the second part of the splitting whose integral vanishes. (3) The primitives are written $\alpha \in \Omega^{m-1}(A)$, $\beta \in \Omega^{m-1}(B)$; they have compact support, $\alpha \in \Omega^{m-1}_0(A)$ and $\beta \in \Omega^{m-1}_0(B)$, which is what goodness of $A$ and $B$ provides and what the extension by zero needs. (4) The handwritten theorem “$W$ is good iff $W$ is connected” refers to the definition recalled without the word connected (see the remark after Definition [[§94 Injectivity of the Integral on Top-Degree Cohomology#^def-94-1|§94.1]]).

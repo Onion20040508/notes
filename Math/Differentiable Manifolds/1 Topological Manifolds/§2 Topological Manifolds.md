@@ -342,7 +342,7 @@ The failure of second countability in Example [[§2 Topological Manifolds#^ex-2-
 
 The sphere $S^2$ with its hemisphere charts, and the spheres $S^n$ as topological manifolds, are collected in [[§8 Spheres|§8]].
 
-Many spaces are *not* topological manifolds (e.g. two lines crossing, a double cone, a closed disk—the last of these is a manifold *with boundary*). Such examples are treated in the homework.
+Many spaces are *not* topological manifolds (e.g. two lines crossing, a double cone, a closed disk—the last of these is a manifold *with boundary*, [[§97 Manifolds with Boundary|§97]]). Such examples are treated in the homework.
 
 ## Connectedness and Path Connectedness
 

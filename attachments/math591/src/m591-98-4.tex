@@ -1,0 +1,15 @@
+% Figure from MATH 591 notes §98 (not from lecture): a field pointing out of the boundary and a field tangent to it
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}
+\fill[gray!12] (-1.6,0) rectangle (1.6,1.4);
+\draw[thick] (-1.6,0) -- (1.6,0);
+\foreach \x in {-1.2,-0.4,0.4,1.2} { \foreach \y in {0,0.6,1.2} { \draw[->, red!70!black] (\x,\y) -- (\x,\y-0.4); } }
+\node[font=\scriptsize] at (0,-0.75) {$-\partial/\partial x^m$: no forward flow at $\partial M$};
+\end{scope}
+\begin{scope}[xshift=4.8cm]
+\fill[gray!12] (-1.6,0) rectangle (1.6,1.4);
+\draw[thick] (-1.6,0) -- (1.6,0);
+\foreach \x in {-1.3,-0.5,0.3} { \foreach \y in {0,0.6,1.2} { \draw[->, blue!70!black] (\x,\y) -- (\x+0.5,\y); } }
+\node[font=\scriptsize] at (0,-0.75) {$\partial/\partial x^1 \in \mathfrak{X}^b(M)$};
+\end{scope}
+\end{tikzpicture}

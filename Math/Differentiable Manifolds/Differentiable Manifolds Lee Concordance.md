@@ -116,6 +116,8 @@ Each row is expanded in a **Comparison with Lee** paragraph at the place indicat
 | [[§94 Injectivity of the Integral on Top-Degree Cohomology\|§94]] Injectivity of the integral on top-degree cohomology | Chapter 17, Lemma 17.27 (the case $p = n$, proved differently), Theorems 17.30 and 17.31 |
 | [[§95 The Degree of a Map\|§95]] The degree of a map | Chapter 17, *Degree Theory* (Theorem 17.35); Appendix A, Proposition A.78 (lifting) |
 | [[§96 Properties and Applications of the Degree\|§96]] Properties and applications of the degree | Chapter 17, *Degree Theory* (Proposition 17.36(a) and (c)); Chapter 16, Example 16.9 (the area of the sphere); the Gauss–Bonnet theorem and the fundamental theorem of algebra are not in Lee's text |
+| [[§97 Manifolds with Boundary\|§97]] Manifolds with boundary | Chapter 1, *Manifolds with Boundary* and *Smooth Structures on Manifolds with Boundary* (Theorem 1.46, proved differently; Theorem 1.37, not proved; Exercise 1.44); Chapter 2, Theorem 2.18; Chapter 5, Theorem 5.11 |
+| [[§98 Tangent Spaces at Boundary Points\|§98]] Tangent spaces at boundary points | Chapter 3, Lemma 3.11 and Proposition 3.12, *Velocity Vectors of Curves*; Chapter 5, Proposition 5.41; Chapter 9, *Flows and Flowouts on Manifolds with Boundary* (Theorem 9.34, stated, not proved) |
 
 ## A.4 Index from Lee to these notes
 
@@ -150,6 +152,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Problem 1-6 | [[§19 Smooth Functions and Smooth Maps#^prop-19-8\|Prop. §19.8]], [[§19 Smooth Functions and Smooth Maps#^def-19-6\|Def. §19.6]], [[§19 Smooth Functions and Smooth Maps#^cor-19-9\|Cor. §19.9]] |
 | Problem 1-7 | [[§17 Differentiable Structures#^ex-17-3\|Ex. §17.3]] |
 | Problem 1-9 | [[§9 Complex Projective Space#^def-9-1\|Def. §9.1]], [[§9 Complex Projective Space#^prop-9-1\|Prop. §9.1]], [[§9 Complex Projective Space#^prop-9-2\|Prop. §9.2]], [[§9 Complex Projective Space#^prop-9-3\|Prop. §9.3]], [[§13 Group Actions and Orbit Spaces#^ex-13-5\|Ex. §13.5]], [[§18 Projective Spaces as Smooth Manifolds#^def-18-1\|Def. §18.1]], [[§18 Projective Spaces as Smooth Manifolds#^def-18-2\|Def. §18.2]], [[§18 Projective Spaces as Smooth Manifolds#^prop-18-1\|Prop. §18.1]], [[§18 Projective Spaces as Smooth Manifolds#^thm-18-2\|Thm. §18.2]] |
+| Exercise 1.44 | [[§97 Manifolds with Boundary#^def-97-4\|Def. §97.4]], [[§97 Manifolds with Boundary#^prop-97-5\|Prop. §97.5]] |
+| Theorem 1.46 | [[§97 Manifolds with Boundary#^lem-97-2\|Lem. §97.2]], [[§97 Manifolds with Boundary#^prop-97-3\|Prop. §97.3]] |
 | Proposition 2.5 | [[§19 Smooth Functions and Smooth Maps#^prop-19-2\|Prop. §19.2]] |
 | Proposition 2.10 | [[§19 Smooth Functions and Smooth Maps#^lem-19-5\|Lem. §19.5]] |
 | Proposition 2.15 | [[§19 Smooth Functions and Smooth Maps#^prop-19-7\|Prop. §19.7]] |
@@ -168,6 +172,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 3.8 | [[§28 Derivations and the Abstract Tangent Space#^prop-28-3\|Prop. §28.3]] |
 | Proposition 3.9 | [[§28 Derivations and the Abstract Tangent Space#^lem-28-8\|Lem. §28.8]] |
 | Proposition 3.10 | [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-10\|Thm. §29.10]] |
+| Lemma 3.11 | [[§98 Tangent Spaces at Boundary Points#^prop-98-1\|Prop. §98.1]] |
+| Proposition 3.12 | [[§98 Tangent Spaces at Boundary Points#^prop-98-1\|Prop. §98.1]] |
 | Proposition 3.13 | [[§30 The Differential in Coordinates#^prop-30-5\|Prop. §30.5]], [[§30 The Differential in Coordinates#^cor-30-6\|Cor. §30.6]] |
 | Proposition 3.14 | [[§31 Tangent Vectors as Velocities of Curves#^thm-31-7\|Thm. §31.7]], [[§31 Tangent Vectors as Velocities of Curves#^cor-31-8\|Cor. §31.8]], [[§36 Submersions#^ex-36-2\|Ex. §36.2]] |
 | Proposition 3.15 | [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-8\|Thm. §29.8]] |
@@ -189,6 +195,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 5.2 | [[§41 Embeddings#^thm-41-1\|Thm. §41.1]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
 | Proposition 5.5 | [[§41 Embeddings#^prop-41-16\|Prop. §41.16]] |
 | Theorem 5.8 | [[§37 Regular Submanifolds#^def-37-2\|Def. §37.2]], [[§37 Regular Submanifolds#^def-37-3\|Def. §37.3]], [[§37 Regular Submanifolds#^prop-37-3\|Prop. §37.3]], [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
+| Theorem 5.11 | [[§97 Manifolds with Boundary#^prop-97-4\|Prop. §97.4]], [[§98 Tangent Spaces at Boundary Points#^prop-98-2\|Prop. §98.2]] |
 | Corollary 5.14 | [[§7 The Regular Value Theorem#^thm-7-6\|Thm. §7.6]], [[§20 Manifolds in Euclidean Space#^prop-20-2\|Prop. §20.2]], [[§38 The Regular Value Theorem for Manifolds#^thm-38-2\|Thm. §38.2]] |
 | Corollary 5.30 | [[§37 Regular Submanifolds#^lem-37-5\|Lem. §37.5]] |
 | Theorem 5.31 | [[§41 Embeddings#^thm-41-5\|Thm. §41.5]] |
@@ -196,6 +203,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 5.35 | [[§37 Regular Submanifolds#^prop-37-9\|Prop. §37.9]] |
 | Proposition 5.37 | [[§25 The Geometric Tangent Space#^def-25-1\|Def. §25.1]], [[§25 The Geometric Tangent Space#^cor-25-4\|Cor. §25.4]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-9\|Thm. §29.9]], [[§37 Regular Submanifolds#^prop-37-9\|Prop. §37.9]] |
 | Proposition 5.38 | [[§25 The Geometric Tangent Space#^thm-25-3\|Thm. §25.3]], [[§25 The Geometric Tangent Space#^cor-25-4\|Cor. §25.4]], [[§29 Coordinate Derivations and the Basis Theorem#^thm-29-9\|Thm. §29.9]], [[§38 The Regular Value Theorem for Manifolds#^thm-38-2\|Thm. §38.2]] |
+| Proposition 5.41 | [[§98 Tangent Spaces at Boundary Points#^def-98-1\|Def. §98.1]], [[§98 Tangent Spaces at Boundary Points#^lem-98-3\|Lem. §98.3]], [[§98 Tangent Spaces at Boundary Points#^prop-98-5\|Prop. §98.5]] |
 | Proposition 5.47 | [[§66 The Whitney Embedding Theorem#^prop-66-9\|Prop. §66.9]] |
 | Problem 5-6 | [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^def-48-5\|Def. §48.5]], [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-4\|Prop. §48.4]], [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^def-48-7\|Def. §48.7]], [[§48 The Normal Bundle of a Submanifold of Euclidean Space#^prop-48-5\|Prop. §48.5]] |
 | Exercise 6.1 | [[§62 Sets of Measure Zero#^lem-62-1\|Lem. §62.1]] |
@@ -258,6 +266,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Theorem 9.18 | [[§70 Complete Vector Fields#^thm-70-11\|Thm. §70.11]] |
 | Lemma 9.19 | [[§70 Complete Vector Fields#^thm-70-4\|Thm. §70.4]], [[§70 Complete Vector Fields#^cor-70-5\|Cor. §70.5]], [[§70 Complete Vector Fields#^lem-70-3\|Lem. §70.3]] |
 | Theorem 9.22 | [[§72 Lie Derivatives#^lem-72-5\|Lem. §72.5]] |
+| Theorem 9.34 | [[§98 Tangent Spaces at Boundary Points#^thm-98-6\|Thm. §98.6]] |
 | Lemma 9.36 | [[§72 Lie Derivatives#^lem-72-4\|Lem. §72.4]] |
 | Theorem 9.38 | [[§72 Lie Derivatives#^thm-72-6\|Thm. §72.6]] |
 | Corollary 9.39 | [[§72 Lie Derivatives#^cor-72-7\|Cor. §72.7]] |
@@ -343,7 +352,7 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Theorem 17.26 | [[§2 Topological Manifolds#^thm-2-1\|Thm. §2.1]] |
 | Lemma 17.27 | [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-2\|Lem. §94.2]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^prop-94-5\|Prop. §94.5]] |
 | Theorem 17.30 | [[§94 Injectivity of the Integral on Top-Degree Cohomology#^lem-94-6\|Lem. §94.6]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^thm-94-8\|Thm. §94.8]] |
-| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^cor-94-9\|Cor. §94.9]] |
+| Theorem 17.31 | [[§83 The First Cohomology of the Circle#^thm-83-5\|Thm. §83.5]], [[§93 Integration on Top-Degree Cohomology#^prop-93-5\|Prop. §93.5]], [[§94 Injectivity of the Integral on Top-Degree Cohomology#^cor-94-10\|Cor. §94.10]] |
 | Theorem 17.35 | [[§95 The Degree of a Map#^def-95-1\|Def. §95.1]], [[§95 The Degree of a Map#^lem-95-4\|Lem. §95.4]], [[§95 The Degree of a Map#^thm-95-6\|Thm. §95.6]], [[§95 The Degree of a Map#^lem-95-5\|Lem. §95.5]] |
 | Proposition 17.36 | [[§96 Properties and Applications of the Degree#^prop-96-2\|Prop. §96.2]], [[§96 Properties and Applications of the Degree#^prop-96-1\|Prop. §96.1]] |
 | Example 19.1 | [[§59 Related Vector Fields#^ex-59-2\|Ex. §59.2]] |

@@ -301,7 +301,7 @@ Left: a sublevel set of an exhaustion function on a surface with holes, as on th
 ^prop-66-9
 
 > [!proof]+ Proof (not given in this course)
-> Compactness: $E$ is closed ($f$ is continuous) and contained in the sublevel set $f^{-1}\big((-\infty, a]\big)$, which is compact (Definition [[§65 Partitions of Unity#^def-65-7|§65.7]]). The rest concerns manifolds with boundary, which these notes do not treat: (1) is Lee, Proposition 5.47, as used in Lee's proof of Theorem 6.15; for (2), Lee's proofs of the compact case (Lemma [[§66 The Whitney Embedding Theorem#^lem-66-1|§66.1]], with regular coordinate half-balls allowed) and of Lemma [[§66 The Whitney Embedding Theorem#^lem-66-8|§66.8]] hold for manifolds with boundary.
+> Compactness: $E$ is closed ($f$ is continuous) and contained in the sublevel set $f^{-1}\big((-\infty, a]\big)$, which is compact (Definition [[§65 Partitions of Unity#^def-65-7|§65.7]]). The rest concerns manifolds with boundary, which these notes treat only from [[§97 Manifolds with Boundary|§97]] on, and not in this generality: (1) is Lee, Proposition 5.47, as used in Lee's proof of Theorem 6.15; for (2), Lee's proofs of the compact case (Lemma [[§66 The Whitney Embedding Theorem#^lem-66-1|§66.1]], with regular coordinate half-balls allowed) and of Lemma [[§66 The Whitney Embedding Theorem#^lem-66-8|§66.8]] hold for manifolds with boundary.
 
 ^pf-66-9
 

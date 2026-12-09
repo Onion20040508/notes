@@ -5,7 +5,7 @@ chapter: 13
 section: 96
 tags: [differentiable-manifolds, math591]
 ---
-← [[§95 The Degree of a Map]] · ↑ [[· 13 Orientation and Integration]]
+← [[§95 The Degree of a Map]] · ↑ [[· 13 Orientation and Integration]] · [[§97 Manifolds with Boundary]] →
 
 *Stage: forms — The degree is unchanged by homotopies and multiplies under composition. Counting preimages of a regular value gives two applications: the Gauss–Bonnet theorem for surfaces in $\mathbb{R}^3$, by pictures, and the fundamental theorem of algebra, by way of the maps $z \mapsto z^k$ of the Riemann sphere.*
 

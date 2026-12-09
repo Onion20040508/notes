@@ -24,7 +24,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§74 The Integrand Is a Two-Form#^lem-74-1|Lemma §74.1: Properties of dx^i wedge dx^j]]: 122 later results
-- [[§75 Multilinear Algebra#^lem-75-1|Lemma §75.1: Permuting the Entries of a k-Form]]: 121 later results
-- [[§75 Multilinear Algebra#^lem-75-2|Lemma §75.2: Alternating Forms Vanish on Dependent Vectors]]: 118 later results
-- [[§75 Multilinear Algebra#^cor-75-3|Corollary §75.3: No Nonzero k-Forms of Degree above the Dimension]]: 117 later results
+- [[§74 The Integrand Is a Two-Form#^lem-74-1|Lemma §74.1: Properties of dx^i wedge dx^j]]: 123 later results
+- [[§75 Multilinear Algebra#^lem-75-1|Lemma §75.1: Permuting the Entries of a k-Form]]: 122 later results
+- [[§75 Multilinear Algebra#^lem-75-2|Lemma §75.2: Alternating Forms Vanish on Dependent Vectors]]: 119 later results
+- [[§75 Multilinear Algebra#^cor-75-3|Corollary §75.3: No Nonzero k-Forms of Degree above the Dimension]]: 118 later results

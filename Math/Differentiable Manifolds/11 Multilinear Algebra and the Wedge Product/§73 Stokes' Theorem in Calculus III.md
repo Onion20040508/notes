@@ -107,7 +107,7 @@ are two fields of vectors along $S$, tangent to $S$: $\vec r_s$ is the velocity 
 > [!remark]- Connections
 > - Calculus III: [[§136 Stokes' Theorem#^def-136-1|Calc Def. §136.1]] (the same walker); MATH 452: [[§34 Stokes' Theorem in ℝ³#^rem-34-1|452 Remark: Orientation Convention]].
 
-*(Lecture 28: the right-hand rule, or “Ampère's little guy”; Stewart, Section 16.8; MATH 452, Theorem 34.1.)* Surfaces with boundary are taken here in the sense of Calculus III; manifolds with boundary come later, with the general Stokes theorem. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
+*(Lecture 28: the right-hand rule, or “Ampère's little guy”; Stewart, Section 16.8; MATH 452, Theorem 34.1.)* Surfaces with boundary are taken here in the sense of Calculus III; manifolds with boundary are defined in [[§97 Manifolds with Boundary|§97]], for the general Stokes theorem. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
 
 > [!theorem] Lemma §73.1: The Induced Orientation Puts the Outward Direction First
 > In the setting of Definition [[§73 Stokes' Theorem in Calculus III#^def-73-6|§73.6]], let $q \in \partial S$ be a point where $\partial S$ is smooth, let $T$ be the unit tangent vector of $\partial S$ at $q$ in the direction of travel, and let $\nu$ be the unit vector tangent to $S$ at $q$, perpendicular to $T$ and pointing out of $S$. Then $\partial S$ is positively oriented at $q$ if and only if
@@ -152,7 +152,7 @@ For a region of the $(x^1, x^2)$-plane oriented by $\mathbf{n} = e_3$, the lemma
 ^pf-73-2
 
 The ingredients, all to be generalized:
-- a *surface with boundary*: manifolds with boundary will be needed;
+- a *surface with boundary*: manifolds with boundary will be needed ([[§97 Manifolds with Boundary|§97]]);
 - an *orientation*: in Calculus III a unit normal field $\mathbf{n}$ (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-3|§73.3]]);
 - the *induced orientation* on $\partial S$, by the right-hand rule (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-6|§73.6]], Lemma [[§73 Stokes' Theorem in Calculus III#^lem-73-1|§73.1]]);
 - the *integrals* on the two sides: a line integral of $\mathbf{X}$ and a surface integral of $\nabla \times \mathbf{X}$ (Definition [[§73 Stokes' Theorem in Calculus III#^def-73-5|§73.5]]);

@@ -92,7 +92,7 @@ The form $\eta$ is called a *homotopy operator* applied to $\omega$: the contrac
 
 ^def-88-1
 
-A closed interval appears here for the first time as the range of a coordinate, and $M \times [0, 1]$ is not a manifold in the sense of these notes (its points at the heights $0$ and $1$ have no neighbourhood homeomorphic to an open subset of $\mathbb{R}^{m+1}$). Definition [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-1|§88.1]] avoids manifolds with boundary by asking for an extension to an open interval.
+A closed interval appears here for the first time as the range of a coordinate, and $M \times [0, 1]$ is not a manifold in the sense of these notes (its points at the heights $0$ and $1$ have no neighbourhood homeomorphic to an open subset of $\mathbb{R}^{m+1}$). Definition [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-1|§88.1]] avoids manifolds with boundary ([[§97 Manifolds with Boundary|§97]]) by asking for an extension to an open interval; it is the same idea as smoothness on the half-space (Definition [[§97 Manifolds with Boundary#^def-97-2|§97.2]]).
 
 > [!definition] Definition §88.2: Homotopy
 > Two smooth maps $F_0, F_1 : M \to N$ are **homotopic**, written $F_0 \sim F_1$, if there is a smooth map $\Phi : M \times [0, 1] \to N$ (Definition [[§88 Homotopy Invariance of De Rham Cohomology#^def-88-1|§88.1]]) with

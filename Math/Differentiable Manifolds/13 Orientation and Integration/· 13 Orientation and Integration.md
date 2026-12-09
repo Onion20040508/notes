@@ -25,7 +25,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§91 Orientation Forms#^lem-91-1|Lemma §91.1: Orientation Forms Exist]]: 28 later results
-- [[§91 Orientation Forms#^prop-91-2|Proposition §91.2: A Nowhere-Vanishing Form Determines an Orientation]]: 28 later results
-- [[§91 Orientation Forms#^prop-91-6|Proposition §91.6: Two Classes of Bases]]: 27 later results
-- [[§92 Orientation-Preserving Maps#^lem-92-1|Lemma §92.1: Positive Bases and Positive Charts]]: 25 later results
+- [[§91 Orientation Forms#^lem-91-1|Lemma §91.1: Orientation Forms Exist]]: 29 later results
+- [[§91 Orientation Forms#^prop-91-2|Proposition §91.2: A Nowhere-Vanishing Form Determines an Orientation]]: 29 later results
+- [[§91 Orientation Forms#^prop-91-6|Proposition §91.6: Two Classes of Bases]]: 28 later results
+- [[§92 Orientation-Preserving Maps#^lem-92-1|Lemma §92.1: Positive Bases and Positive Charts]]: 26 later results

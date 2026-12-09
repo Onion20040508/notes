@@ -24,7 +24,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§56 Vector Fields#^lem-56-5|Lemma §56.5: A Smooth Function Vanishing on a Half-Line]]: 413 later results
-- [[§56 Vector Fields#^lem-56-6|Lemma §56.6: Bump Function Equal to 1 on a Closed Coordinate Ball]]: 413 later results
-- [[§56 Vector Fields#^cor-56-7|Corollary §56.7: Bump Functions Exist]]: 406 later results
-- [[§56 Vector Fields#^prop-56-1|Proposition §56.1: Vector Fields in Coordinates]]: 138 later results
+- [[§56 Vector Fields#^lem-56-5|Lemma §56.5: A Smooth Function Vanishing on a Half-Line]]: 418 later results
+- [[§56 Vector Fields#^lem-56-6|Lemma §56.6: Bump Function Equal to 1 on a Closed Coordinate Ball]]: 418 later results
+- [[§56 Vector Fields#^cor-56-7|Corollary §56.7: Bump Functions Exist]]: 411 later results
+- [[§56 Vector Fields#^prop-56-1|Proposition §56.1: Vector Fields in Coordinates]]: 139 later results

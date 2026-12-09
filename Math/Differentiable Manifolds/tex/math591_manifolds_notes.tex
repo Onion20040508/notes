@@ -291,7 +291,7 @@ The labels on the arrows are the bridges. The regular value theorem (\ref{sec:rv
 
 \emph{Parts III and IV.} The second map continues from the bundles. A section of $T^*M$ is a one-form, and a section of $TM$ is a vector field (\ref{sec:d-operator}, \ref{sec:vf-operators}); vector fields act on functions as derivations and have a bracket, and on a Lie group the left-invariant ones form its Lie algebra (\ref{sub:lie-bracket}, \ref{sec:lie-groups}). Sard's theorem (\ref{sec:sard}) says that almost every value of a smooth map is regular; with partitions of unity (\ref{sec:partitions-of-unity}) it gives the Whitney embedding theorem (\ref{sec:whitney}), and both tools return in Part~IV. A vector field is also the velocity field of a flow (\ref{sec:flows}), and differentiating along the flow is the Lie derivative (\ref{sec:lie-derivative}).
 
-Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows that the natural integrands are alternating multilinear forms (\ref{sec:stokes-calc3}--\ref{sec:multilinear}), whose product is the wedge product (\ref{sec:wedge-product}). Placed on the tangent spaces of a manifold, they are the differential forms, with the exterior derivative $d$ and the de Rham cohomology it defines (\ref{sec:forms-manifolds}--\ref{sec:de-rham}). Forms and vector fields meet in the contraction, the Lie derivative of forms and Cartan's formula (\ref{sec:contraction}--\ref{sec:cartan}), with symplectic geometry as a first application (\ref{sec:symplectic-fields}), and these give the homotopy invariance of cohomology (\ref{sec:homotopy-invariance}). Finally, top-degree forms are integrated over oriented manifolds (\ref{sec:orientability}--\ref{sec:orientation-forms}); integration identifies the top cohomology of a compact, connected, oriented manifold with $\mathbb{R}$ (\ref{sec:integration-cohomology}, \ref{sec:top-cohomology-injective}), and this defines the degree of a map, with its applications (\ref{sec:degree}, \ref{sec:degree-applications}).
+Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows that the natural integrands are alternating multilinear forms (\ref{sec:stokes-calc3}--\ref{sec:multilinear}), whose product is the wedge product (\ref{sec:wedge-product}). Placed on the tangent spaces of a manifold, they are the differential forms, with the exterior derivative $d$ and the de Rham cohomology it defines (\ref{sec:forms-manifolds}--\ref{sec:de-rham}). Forms and vector fields meet in the contraction, the Lie derivative of forms and Cartan's formula (\ref{sec:contraction}--\ref{sec:cartan}), with symplectic geometry as a first application (\ref{sec:symplectic-fields}), and these give the homotopy invariance of cohomology (\ref{sec:homotopy-invariance}). Finally, top-degree forms are integrated over oriented manifolds (\ref{sec:orientability}--\ref{sec:orientation-forms}); integration identifies the top cohomology of a compact, connected, oriented manifold with $\mathbb{R}$ (\ref{sec:integration-cohomology}, \ref{sec:top-cohomology-injective}), and this defines the degree of a map, with its applications (\ref{sec:degree}, \ref{sec:degree-applications}). Stokes' theorem needs manifolds with boundary, modelled on the half-space; at a boundary point the tangent space keeps its dimension and splits into vectors tangent to the boundary, inward and outward (\ref{sec:manifolds-boundary}, \ref{sec:tangent-boundary}).
 
 \begin{center}
 \begin{tikzpicture}[scale=0.9, transform shape]
@@ -313,6 +313,8 @@ Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows 
 \node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=5.0cm, align=center, font=\footnotesize, inner sep=4pt] (LC) at (8.1,-13.4) {\textbf{Forms and vector fields} \ref*{sec:contraction}--\ref*{sec:homotopy-invariance}\\ $\iota_\mathbf{X}$, $\mathcal{L}_\mathbf{X}$, Cartan's formula;\\ homotopy invariance};
 \node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=5.0cm, align=center, font=\footnotesize, inner sep=4pt] (OI) at (1.0,-16.1) {\textbf{Orientation and integration}\\ \ref*{sec:orientability}--\ref*{sec:integration-cohomology}: $\int_M \omega$ on oriented manifolds;\\ $\int_M d\eta{=}0$};
 \node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=5.0cm, align=center, font=\footnotesize, inner sep=4pt] (DG) at (8.1,-16.1) {\textbf{Degree} \ref*{sec:top-cohomology-injective}--\ref*{sec:degree-applications}\\ $H^m(M) \cong \mathbb{R}$; the degree of a map;\\ Gauss--Bonnet; roots of polynomials};
+\draw[gray!35, dashed] (-2.5,-17.45) -- (11.4,-17.45);
+\node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=6.2cm, align=center, font=\footnotesize, inner sep=4pt] (MB) at (4.6,-18.55) {\textbf{Manifolds with boundary} \ref*{sec:manifolds-boundary}--\ref*{sec:tangent-boundary}\\ the half-space $\mathbb{H}^m$; $\partial M$ and $\operatorname{Int}(M)$;\\ $T_pM$ at boundary points; inward vectors};
 \draw[->, thick, gray!70] (BTg) -- node[pos=0.45, font=\scriptsize, fill=white, inner sep=1.5pt] {sections of $T^*M$} (BF);
 \draw[->, thick, gray!70] (BTg.south) -- node[pos=0.6, font=\scriptsize, fill=white, inner sep=1.5pt] {sections of $TM$} (BTg.south |- LG.north);
 \draw[->, thick, gray!70] (SMg.west) -- ++(-0.35,0) |- node[pos=0.75, font=\scriptsize, fill=white, inner sep=1.5pt] {regular values} (SA.west);
@@ -330,11 +332,13 @@ Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows 
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-10.95) {Ch.~11};
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-13.4) {Ch.~12};
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-16.1) {Ch.~13};
+\node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-18.55) {Ch.~14};
+\draw[->, thick, gray!70] (OI.south) -- node[font=\scriptsize, fill=white, inner sep=1.5pt] {toward Stokes} (OI.south |- MB.north);
 \node[font=\scriptsize, gray!60!black, anchor=south east] at (11.4,-9.65) {Part III};
 \node[font=\scriptsize, gray!60!black, anchor=north east] at (11.4,-9.65) {Part IV};
 \end{tikzpicture}
 
-\textit{The second map: Parts~III and~IV, Chapters~7--13. Dashed boxes are entry points from the first map.}
+\textit{The second map: Parts~III and~IV, Chapters~7--14. Dashed boxes are entry points from the first map.}
 \end{center}
 
 The bridges of the second map. One-forms and vector fields are sections of the bundles of Chapter~6. The Lie derivative of a vector field is the bracket (Theorem~\ref{thm:lie-derivative-bracket}), which ties the dynamics of Chapter~10 to the algebra of Chapter~8. Cartan's formula $\mathcal{L}_\mathbf{X} = d\,\iota_\mathbf{X} + \iota_\mathbf{X}\, d$ (Theorem~\ref{thm:cartan}) ties the flows to the forms, and it is the reason why homotopic maps induce the same map on cohomology (Theorem~\ref{thm:homotopy-cohomology}). A special case of Stokes' theorem, $\int_M d\eta = 0$ (Proposition~\ref{prop:integral-exact-zero}), makes the integral a function on cohomology, an isomorphism in top degree (Theorem~\ref{thm:top-cohomology}). The degree, defined by integrals, is computed by counting the preimages of a regular value (Theorem~\ref{thm:degree-regular-value}), and regular values exist by Sard's theorem (Theorem~\ref{thm:sard}). Each section opens with a line placing it on these maps.
@@ -996,7 +1000,7 @@ Now let $\{U_\alpha\}_{\alpha \in A}$ be a countable basis. For each component $
 The sphere $S^2$ with its hemisphere charts, and the spheres $S^n$ as topological manifolds, are collected in Section~\ref{sec:ex-spheres}.
 
 
-Many spaces are \emph{not} topological manifolds (e.g.\ two lines crossing, a double cone, a closed disk---the last of these is a manifold \emph{with boundary}). Such examples are treated in the homework.
+Many spaces are \emph{not} topological manifolds (e.g.\ two lines crossing, a double cone, a closed disk---the last of these is a manifold \emph{with boundary}, \ref{sec:manifolds-boundary}). Such examples are treated in the homework.
 
 \subsection{Connectedness and Path Connectedness}
 
@@ -31676,7 +31680,7 @@ Let $f$ be an exhaustion function on $M$, $\dim M = m$, and let $b < a$ be regul
 \end{propbox}
 
 \begin{proof}[Proof (not given in this course)]
-Compactness: $E$ is closed ($f$ is continuous) and contained in the sublevel set $f^{-1}\big((-\infty, a]\big)$, which is compact (Definition~\ref{def:exhaustion-function}). The rest concerns manifolds with boundary, which these notes do not treat: (1) is Lee, Proposition~5.47, as used in Lee's proof of Theorem~6.15; for (2), Lee's proofs of the compact case (Lemma~\ref{lem:compact-embeds}, with regular coordinate half-balls allowed) and of Lemma~\ref{lem:proper-embedding-2m1} hold for manifolds with boundary.
+Compactness: $E$ is closed ($f$ is continuous) and contained in the sublevel set $f^{-1}\big((-\infty, a]\big)$, which is compact (Definition~\ref{def:exhaustion-function}). The rest concerns manifolds with boundary, which these notes treat only from \ref{sec:manifolds-boundary} on, and not in this generality: (1) is Lee, Proposition~5.47, as used in Lee's proof of Theorem~6.15; for (2), Lee's proofs of the compact case (Lemma~\ref{lem:compact-embeds}, with regular coordinate half-balls allowed) and of Lemma~\ref{lem:proper-embedding-2m1} hold for manifolds with boundary.
 \end{proof}
 
 \begin{propbox}[Immersions into $\mathbb{R}^{2m}$ from Any Embedding]\thmlabel{prop:immersion-from-embedding}
@@ -34836,7 +34840,7 @@ where $dS = |\vec r_s \times \vec r_t|\, ds\, dt$ is the element of surface area
 Let $S$ be a compact oriented surface with boundary in $\mathbb{R}^3$, oriented by $\mathbf{n}$, whose boundary $\partial S$ is a piecewise smooth closed curve (or a finite union of such curves). The \textbf{induced orientation} of $\partial S$ is the direction of travel along $\partial S$ in which a walker with $\mathbf{n}$ pointing from his feet to his head has the surface on his left. With this orientation, $\partial S$ is \textbf{positively oriented}.
 \end{defbox}
 
-\textit{(Lecture~28: the right-hand rule, or ``Amp\`ere's little guy''; Stewart, Section~16.8; MATH 452, Theorem~34.1.)} Surfaces with boundary are taken here in the sense of Calculus~III; manifolds with boundary come later, with the general Stokes theorem. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
+\textit{(Lecture~28: the right-hand rule, or ``Amp\`ere's little guy''; Stewart, Section~16.8; MATH 452, Theorem~34.1.)} Surfaces with boundary are taken here in the sense of Calculus~III; manifolds with boundary are defined in \ref{sec:manifolds-boundary}, for the general Stokes theorem. The walker can be traded for a formula of the kind that will generalize: put the outward direction first.
 
 \begin{lembox}[The Induced Orientation Puts the Outward Direction First]\thmlabel{lem:outward-first}
 In the setting of Definition~\ref{def:induced-boundary-orientation}, let $q \in \partial S$ be a point where $\partial S$ is smooth, let $T$ be the unit tangent vector of $\partial S$ at $q$ in the direction of travel, and let $\nu$ be the unit vector tangent to $S$ at $q$, perpendicular to $T$ and pointing out of $S$. Then $\partial S$ is positively oriented at $q$ if and only if
@@ -34870,7 +34874,7 @@ The theorem is proved in MATH 452 (Theorem~34.1: first for graphs, then for para
 
 The ingredients, all to be generalized:
 \begin{itemize}[nosep]
-\item a \emph{surface with boundary}: manifolds with boundary will be needed;
+\item a \emph{surface with boundary}: manifolds with boundary will be needed (\ref{sec:manifolds-boundary});
 \item an \emph{orientation}: in Calculus~III a unit normal field $\mathbf{n}$ (Definition~\ref{def:surface-orientation});
 \item the \emph{induced orientation} on $\partial S$, by the right-hand rule (Definition~\ref{def:induced-boundary-orientation}, Lemma~\ref{lem:outward-first});
 \item the \emph{integrals} on the two sides: a line integral of $\mathbf{X}$ and a surface integral of $\nabla \times \mathbf{X}$ (Definition~\ref{def:flux-integral});
@@ -39789,7 +39793,7 @@ Let $M$ and $N$ be manifolds. A map $\Phi : M \times [0, 1] \to N$ is \textbf{sm
 \srcline{Lecture 35}
 \end{defbox}
 
-A closed interval appears here for the first time as the range of a coordinate, and $M \times [0, 1]$ is not a manifold in the sense of these notes (its points at the heights $0$ and $1$ have no neighbourhood homeomorphic to an open subset of $\mathbb{R}^{m+1}$). Definition~\ref{def:smooth-on-closed-interval} avoids manifolds with boundary by asking for an extension to an open interval.
+A closed interval appears here for the first time as the range of a coordinate, and $M \times [0, 1]$ is not a manifold in the sense of these notes (its points at the heights $0$ and $1$ have no neighbourhood homeomorphic to an open subset of $\mathbb{R}^{m+1}$). Definition~\ref{def:smooth-on-closed-interval} avoids manifolds with boundary (\ref{sec:manifolds-boundary}) by asking for an extension to an open interval; it is the same idea as smoothness on the half-space (Definition~\ref{def:smooth-half-space}).
 
 \begin{defbox}[Homotopy]\deflabel{def:homotopy}
 Two smooth maps $F_0, F_1 : M \to N$ are \textbf{homotopic}, written $F_0 \sim F_1$, if there is a smooth map $\Phi : M \times [0, 1] \to N$ (Definition~\ref{def:smooth-on-closed-interval}) with
@@ -40983,6 +40987,8 @@ An oriented, connected manifold $W$ of dimension $m$, not necessarily compact, i
 
 The word is used only for this proof; it is not a standard term. The integral is always defined, since $\omega$ has compact support (\ref{sec:integration-forms}). The primitive $\eta$ is required to have compact support too, and this is the point: the Poincaré lemma (Corollary~\ref{cor:poincare-lemma-ball}) makes every top-degree form on a ball exact, but its primitive need not have compact support. The hypothesis $\int_W \omega = 0$ cannot be dropped: if $\omega = d\eta$ with $\eta$ compactly supported, then $\int_W \omega = 0$ by Proposition~\ref{prop:integral-exact-zero}. In Lee's language, $W$ is good when integration is injective on the compactly supported cohomology $H^m_c(W)$ (Lee, Chapter~17, \emph{Compactly Supported Cohomology}). The end result of the section is that every connected oriented manifold is good (Theorem~\ref{thm:connected-good}).
 
+Lecture~39 recalled the definition for an oriented manifold $W$ of dimension $m$ without the word connected: $W$ is (temporarily) called good if, for every $\omega \in \Omega^m_0(W)$, $\int_W \omega = 0$ implies $\omega = d\eta$ for some $\eta \in \Omega^{m-1}_0(W)$. Read that way, connectedness is a consequence rather than a hypothesis, and the lecture stated the main theorem in the form: an oriented manifold is good if and only if it is connected (Theorem~\ref{thm:good-iff-connected}). Its corollary is the injectivity of $\int_M$ on $H^m(M)$ (Corollary~\ref{cor:top-cohomology-injective}), and the key lemma is Lemma~\ref{lem:good-union}, proved in Lecture~39.
+
 \begin{lembox}[Goodness Passes along Diffeomorphisms]\thmlabel{lem:good-diffeo-invariant}
 Let $W$ and $W'$ be oriented, connected manifolds and $F : W' \to W$ a diffeomorphism that is orientation preserving, or orientation reversing (Definition~\ref{def:op-at-point}). If $W$ is good, then $W'$ is good.
 \srcline{Lecture 38 · filled in}
@@ -41114,31 +41120,34 @@ The key step is a lemma on unions.
 
 \begin{lembox}[A Union of Two Overlapping Good Sets Is Good]\thmlabel{lem:good-union}
 Let $W$ be an oriented manifold, and $A, B \subseteq W$ open, connected and good, with $A \cap B \neq \varnothing$. Then $A \cup B$ is good.
-\srcline{Lecture 38 · filled in}
+\srcline{Lecture 38 · Lecture 39}
 \leeref{Theorem 17.30 (the inductive step of the proof)}
 \end{lembox}
 
 \begin{proof}
-\textit{(The lecture stated the lemma and named the tool, a partition of unity; the argument is filled in, following Lee.)} $A \cup B$ is connected, as a union of two connected sets that meet. Let $\omega \in \Omega^m_0(A \cup B)$ with $\int_{A \cup B} \omega = 0$. Forms with compact support in $A$ or in $B$ are regarded as forms on $A \cup B$ (Lemma~\ref{lem:extension-by-zero}), with the same integrals (Lemma~\ref{lem:integral-open-subset}).
+\textit{(Lecture~38 stated the lemma and named the tool, a partition of unity; Lecture~39 gave this proof, in its notation: $\psi_A, \psi_B$ for the partition of unity and $\alpha, \beta$ for the primitives. The facts about supports, the existence of $\theta$, and the extension by zero are filled in.)} $A \cup B$ is connected, as a union of two connected sets that meet. Let $\omega \in \Omega^m_0(A \cup B)$ with $\int_{A \cup B} \omega = 0$. Forms with compact support in $A$ or in $B$ are regarded as forms on $A \cup B$ (Lemma~\ref{lem:extension-by-zero}), with the same integrals (Lemma~\ref{lem:integral-open-subset}).
 
-\emph{An auxiliary bump form in the overlap.} As in the proof of Proposition~\ref{prop:top-integral-onto}, a bump function with support in the domain of a positive chart that lies in the nonempty open set $A \cap B$ gives $\theta \in \Omega^m_0(A \cup B)$ with $\operatorname{supp}\theta \subseteq A \cap B$ and $\int \theta = 1$.
-
-\emph{Splitting $\omega$.} Let $\{\rho_A, \rho_B\}$ be a partition of unity of $A \cup B$ subordinate to $\{A, B\}$ (Theorem~\ref{thm:partition-of-unity}), so $\omega = \rho_A\omega + \rho_B\omega$. The support of $\rho_A\omega$ lies in $\operatorname{supp}\rho_A \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, so it is compact, and it lies in $A$; likewise for $\rho_B\omega$ and $B$. Let
+\emph{Splitting $\omega$.} Let $\{\psi_A, \psi_B\}$ be a partition of unity of $A \cup B$ subordinate to $\{A, B\}$ (Theorem~\ref{thm:partition-of-unity}):
 \[
-c = \int_{A \cup B} \rho_A\,\omega .
+\psi_A + \psi_B \equiv 1 , \qquad \operatorname{supp}\psi_A \subseteq A , \qquad \operatorname{supp}\psi_B \subseteq B .
 \]
-\emph{On $A$.} $\rho_A\omega - c\,\theta$ is compactly supported in $A$, with integral $c - c \cdot 1 = 0$. Since $A$ is good, $\rho_A\omega - c\,\theta = d\eta_A$ with $\eta_A \in \Omega^{m-1}_0(A)$.
+Then $\omega = \psi_A\omega + \psi_B\omega$, and $\psi_A\omega \in \Omega^m_0(A)$: its support lies in $\operatorname{supp}\psi_A \cap \operatorname{supp}\omega$, a closed subset of the compact set $\operatorname{supp}\omega$, so it is compact, and it lies in $A$. Likewise $\psi_B\omega \in \Omega^m_0(B)$.
 
-\emph{On $B$.} $\rho_B\omega + c\,\theta$ is compactly supported in $B$, with integral
+\emph{A form in the overlap.} Choose $\theta \in \Omega^m_0(A \cap B)$ with
 \[
-\int \rho_B\,\omega + c = \int \omega - \int \rho_A\,\omega + c = 0 - c + c = 0 .
+\int_{A \cap B} \theta = \int_A \psi_A\,\omega .
 \]
-Since $B$ is good, $\rho_B\omega + c\,\theta = d\eta_B$ with $\eta_B \in \Omega^{m-1}_0(B)$.
+\textit{(Filled in: as in the proof of Proposition~\ref{prop:top-integral-onto}, a bump function with support in the domain of a positive chart that lies in the nonempty open set $A \cap B$ gives $\theta_1 \in \Omega^m_0(A \cap B)$ with $\int \theta_1 = 1$; take $\theta = c\,\theta_1$ with $c = \int_A \psi_A\omega$.)} Write
+\[
+\omega = \underbrace{(\psi_A\omega - \theta)}_{\in\, \Omega^m_0(A)} + \underbrace{(\psi_B\omega + \theta)}_{\in\, \Omega^m_0(B)} .
+\]
+\emph{Integrating.} The first part has integral $\int_A \psi_A\omega - \int_{A \cap B} \theta = 0$ by the choice of $\theta$. Integrating both sides, $0 = \int \omega = 0 + \int_B (\psi_B\omega + \theta)$, so the second part has integral zero too.
 
-\emph{Gluing.} Extended by zero, $\eta = \eta_A + \eta_B \in \Omega^{m-1}_0(A \cup B)$, and
+\emph{Primitives.} Since $A$ and $B$ are good, there are $\alpha \in \Omega^{m-1}_0(A)$ and $\beta \in \Omega^{m-1}_0(B)$ with
 \[
-d\eta = (\rho_A\omega - c\,\theta) + (\rho_B\omega + c\,\theta) = \omega . \qedhere
+\psi_A\omega - \theta = d\alpha , \qquad \psi_B\omega + \theta = d\beta .
 \]
+Extended by zero, $\alpha + \beta \in \Omega^{m-1}_0(A \cup B)$, and $\omega = d(\alpha + \beta)$. (In the notation of Lecture~38's statement, $\theta = c\,\theta_1$ is the transfer of the integral $c$ of the $A$-part, and $\alpha$, $\beta$ were called $\eta_A$, $\eta_B$.)
 \end{proof}
 
 %% >>> ADDED: figure (not from lecture)
@@ -41151,10 +41160,10 @@ d\eta = (\rho_A\omega - c\,\theta) + (\rho_B\omega + c\,\theta) = \omega . \qedh
 \node[font=\scriptsize] at (-1.0,0.2) {$A$};
 \node[font=\scriptsize] at (3.3,0.3) {$B$};
 \draw[orange!85!black] (1.15,-0.17) -- (1.15,-1.15); \node[font=\scriptsize, orange!85!black, below] at (1.15,-1.15) {$\operatorname{supp}\theta \subseteq A \cap B$};
-\node[font=\scriptsize, align=left, anchor=west] at (4.3,0.1) {$\rho_A\omega - c\,\theta = d\eta_A$ \ in $A$\\[2pt] $\rho_B\omega + c\,\theta = d\eta_B$ \ in $B$\\[2pt] $\omega = d(\eta_A + \eta_B)$};
+\node[font=\scriptsize, align=left, anchor=west] at (4.3,0.1) {$\psi_A\omega - \theta = d\alpha$ \ in $A$\\[2pt] $\psi_B\omega + \theta = d\beta$ \ in $B$\\[2pt] $\omega = d(\alpha + \beta)$};
 \end{tikzpicture}
 \end{center}
-\textit{(Not from lecture; figure added.)} Lemma~\ref{lem:good-union}: the bump form $\theta$ (orange) in the overlap of $A$ (solid) and $B$ (dashed) carries the integral $c$ of the $A$-part of $\omega$ over to the $B$-part, so that both parts have integral zero.
+\textit{(Figure after the board, Lecture 39; the equations are added.)} Lemma~\ref{lem:good-union}: the form $\theta$ (orange), supported in the overlap of $A$ (solid) and $B$ (dashed), carries the integral $\int_A \psi_A\omega$ of the $A$-part of $\omega$ over to the $B$-part, so that both parts have integral zero.
 %% <<< END ADDED
 
 The lemma is applied to a cover, taken in a suitable order.
@@ -41208,9 +41217,26 @@ Every connected, oriented manifold $W$ of dimension $m \ge 1$ is good: every $\o
 \emph{$W$ is good.} Let $\omega \in \Omega^m_0(W)$ with $\int_W \omega = 0$. The compact set $\operatorname{supp}\omega$ is covered by the increasing open sets $W_k$, so $\operatorname{supp}\omega \subseteq W_k$ for some $k$. By Lemma~\ref{lem:integral-open-subset}, $\omega|_{W_k} \in \Omega^m_0(W_k)$ with integral $\int_W \omega = 0$, so $\omega|_{W_k} = d\eta$ with $\eta \in \Omega^{m-1}_0(W_k)$. Extended by zero, $\eta \in \Omega^{m-1}_0(W)$ and $d\eta = \omega$ (Lemma~\ref{lem:extension-by-zero}).
 \end{proof}
 
+\begin{thmbox}[Good Means Connected]\thmlabel{thm:good-iff-connected}
+Let $W$ be an oriented manifold of dimension $m \ge 1$. Then $W$ has the property of Definition~\ref{def:good-manifold}, for every $\omega \in \Omega^m_0(W)$,
+\[
+\int_W \omega = 0 \quad\Longrightarrow\quad \omega = d\eta \ \text{ for some } \eta \in \Omega^{m-1}_0(W) ,
+\]
+if and only if $W$ is connected.
+\srcline{Lecture 39}
+\end{thmbox}
+
+\begin{proof}
+\textit{(Lecture 39 stated the theorem; the ``if'' part is Theorem~\ref{thm:connected-good}, and the ``only if'' part is filled in.)} \emph{If.} Theorem~\ref{thm:connected-good}. \emph{Only if.} Suppose $W = W_1 \sqcup W_2$ with $W_1$, $W_2$ open, disjoint and nonempty. As in the proof of Proposition~\ref{prop:top-integral-onto}, bump forms in positive charts give $\theta_i \in \Omega^m_0(W_i)$ with $\int \theta_i = 1$. Then $\omega = \theta_1 - \theta_2 \in \Omega^m_0(W)$ has $\int_W \omega = 0$. If $\omega = d\eta$ with $\eta \in \Omega^{m-1}_0(W)$, then $\eta|_{W_1}$ has support $\operatorname{supp}\eta \cap W_1$, a closed subset of the compact $\operatorname{supp}\eta$ ($W_1$ is closed in $W$, its complement $W_2$ being open), so $\eta|_{W_1} \in \Omega^{m-1}_0(W_1)$. By Proposition~\ref{prop:integral-exact-zero} on $W_1$,
+\[
+1 = \int_{W_1} \theta_1 = \int_{W_1} \omega|_{W_1} = \int_{W_1} d\big(\eta|_{W_1}\big) = 0 ,
+\]
+a contradiction. So the property fails for disconnected $W$.
+\end{proof}
+
 \begin{corbox}[Integration Is Injective on Top-Degree Cohomology]\thmlabel{cor:top-cohomology-injective}
 Let $M$ be a compact, connected, oriented manifold of dimension $m \ge 1$. If $\omega \in \Omega^m(M)$ and $\int_M \omega = 0$, then $\omega$ is exact. Hence $\int_M : H^m(M) \to \mathbb{R}$ is injective, and Theorem~\ref{thm:top-cohomology} is proved.
-\srcline{Lecture 38}
+\srcline{Lecture 38 · Lecture 39}
 \leeref{Theorem 17.31}
 \end{corbox}
 
@@ -41221,6 +41247,8 @@ Since $M$ is compact, every form on $M$ has compact support: $\Omega^k_0(M) = \O
 For compact $M$ the compact supports are automatic in the statement, but the proof needs them: the induction passes through open sets, which are not compact even when $M$ is.
 
 \textbf{Transcription notes (Lecture 38, injectivity).} (1) The handwritten definition of ``good'' reads ``$\exists\, \eta \in \Omega^m_0(W)$''; the primitive of an $m$-form is an $(m-1)$-form, $\eta \in \Omega^{m-1}_0(W)$, as in the board's statement of what must be shown. (2) The handwritten case $n = 1$ reads ``$\deg g(x) = \int_{-R-1}^x f(t)\, dt$''; the word is ``def'': define $g(x) = \ldots$. (3) ``Let $\{U_i\}$ be an open cover of $M$ be a good manifold'' means an open cover of $M$ by good open sets, for example coordinate balls. (4) ``$A \cap B \neq 0$'' means $A \cap B \neq \varnothing$. (5) The definition was first spoken for a manifold $M$; the letter was changed to $W$, which need not be compact.
+
+\textbf{Transcription notes (Lecture 39, injectivity).} (1) The handwritten corollary reads ``if $M$ is connected \& oriented, then $\int : H^m(M) \to \mathbb{R}$ is injective''; $M$ must also be compact, for $\int_M$ to be defined on all of $H^m(M)$ (Corollary~\ref{cor:top-cohomology-injective}). (2) In the proof of the key lemma, the handwritten ``integrate both sides $\Rightarrow \int \psi_B\omega = 0$'' should read $\int (\psi_B\omega + \theta) = 0$: it is the second part of the splitting whose integral vanishes. (3) The primitives are written $\alpha \in \Omega^{m-1}(A)$, $\beta \in \Omega^{m-1}(B)$; they have compact support, $\alpha \in \Omega^{m-1}_0(A)$ and $\beta \in \Omega^{m-1}_0(B)$, which is what goodness of $A$ and $B$ provides and what the extension by zero needs. (4) The handwritten theorem ``$W$ is good iff $W$ is connected'' refers to the definition recalled without the word connected (see the remark after Definition~\ref{def:good-manifold}).
 
 % ============================================================================
 % Lecture 37 (Fri Dec 4, 2026): the degree of a map
@@ -41895,6 +41923,465 @@ On the equator $|z| = 1$, the maps $z \mapsto z^k$ and $z \mapsto \bar z^{\,k}$ 
 
 The next lecture is on Stokes' theorem, which needs manifolds with boundary.
 
+% ============================================================================
+% Lecture 39 (Wed Dec 9, 2026): manifolds with boundary
+% ============================================================================
+
+\chapter{Manifolds with Boundary}
+
+\textit{Lecture 39 and after. Stokes' theorem needs manifolds with boundary. The model space becomes the closed half-space $\mathbb{H}^m$; diffeomorphisms of its open subsets carry boundary points to boundary points, so the boundary $\partial M$ of a manifold with boundary is well defined and is a manifold of one dimension less (\ref{sec:manifolds-boundary}). At a boundary point the tangent space still has dimension $m$; it contains $T_p(\partial M)$ as a hyperplane, which separates the inward-pointing from the outward-pointing vectors, and vector fields need to be tangent to the boundary to have flows (\ref{sec:tangent-boundary}).}
+
+\section{Manifolds with Boundary}\label{sec:manifolds-boundary}
+
+\roadmark{Stage: boundary}{The model space becomes the closed half-space $\mathbb{H}^m$. Smooth maps on its open subsets are restrictions of smooth maps on open subsets of $\mathbb{R}^m$, and diffeomorphisms carry boundary points to boundary points. Copying the definition of a manifold with $\mathbb{H}^m$ in place of $\mathbb{R}^m$ gives manifolds with boundary; the boundary $\partial M$ is a manifold of one dimension less, with empty boundary, and the interior is an ordinary manifold.}
+
+\textit{(Lecture 39, after the end of the injectivity proof, \ref{sec:top-cohomology-injective}.)} Stokes' theorem, the last topic of the course, needs manifolds with boundary. The plan is to go through the theory again, from the definition of a manifold on, and check what changes when the model space $\mathbb{R}^m$ is replaced by a half-space. Almost nothing changes, except at boundary points.
+
+\begin{rembox}[Notation of Lecture 39]\label{rem:notation-lecture-39}
+\begin{itemize}[nosep]
+\item \emph{The half-space.} $\mathbb{H}^m$ is the closed upper half-space (Definition~\ref{def:half-space}), Lee's notation. It is unrelated to the quaternions $\mathbb{H}$ (Definition~\ref{def:quaternions}); with a superscript $m$, $\mathbb{H}^m$ always means the half-space. $\operatorname{Int}\mathbb{H}^m$ and $\partial\mathbb{H}^m$ are its interior and boundary as a subset of $\mathbb{R}^m$, and $\partial\mathbb{H}^m = \{x^m = 0\}$ is identified with $\mathbb{R}^{m-1}$ by dropping the last coordinate (the board writes $\partial\mathbb{H}^m = \mathbb{R}^{m-1}$).
+\item \emph{Open sets.} As on the board, $U$ denotes an open subset of $\mathbb{H}^m$ of the first kind (inside $\operatorname{Int}\mathbb{H}^m$) and $V$ one of the second kind (meeting $\partial\mathbb{H}^m$), with $V = \tilde V \cap \mathbb{H}^m$ for an open $\tilde V \subseteq \mathbb{R}^m$; for an open $V \subseteq \mathbb{H}^m$, $\partial V = V \cap \partial\mathbb{H}^m$. A tilde marks an extension to an open subset of $\mathbb{R}^m$: $\tilde V$, $\tilde F$, $\tilde f$, $\tilde\gamma$. The board's picture of the key fact calls the target of $F$ also $\tilde V$; these notes call it $V'$.
+\item \emph{The key fact.} $G = F^{-1} = (g^1, \ldots, g^m)$ is the inverse of a diffeomorphism and $g^m$ its last component; this $G$ has nothing to do with the Gauss map of \ref{sub:gauss-bonnet}.
+\item \emph{Charts.} $(U_\alpha, \varphi_\alpha)$ are the charts of an atlas, with $\alpha$ an index; in the union lemma of \ref{sec:top-cohomology-injective}, recalled at the start of the lecture, $\alpha$ and $\beta$ are instead the primitives of two forms. $\psi_A$, $\psi_B$ there are a partition of unity, not charts.
+\item \emph{Components.} A tangent vector at a boundary point is $v = \sum_i a^i\, \partial/\partial x^i|_p$ in a chart $\varphi = (x^1, \ldots, x^m)$; its last component $a^m$ decides whether it points inward, outward, or along the boundary.
+\item \emph{Fields.} Vector fields are bold, as before; $\mathfrak{X}^b(M)$ is the space of fields tangent to the boundary (Definition~\ref{def:fields-tangent-boundary}).
+\end{itemize}
+\end{rembox}
+
+\subsection{The Model Space}\label{sub:half-space}
+
+\begin{defbox}[The Half-Space]\deflabel{def:half-space}
+The (closed upper) \textbf{half-space} of dimension $m \ge 1$ is
+\[
+\mathbb{H}^m = \{ (x^1, \ldots, x^m) \in \mathbb{R}^m \mid x^m \ge 0 \} ,
+\]
+with the subspace topology. Its \textbf{interior} and \textbf{boundary}, as a subset of $\mathbb{R}^m$, are
+\[
+\operatorname{Int}\mathbb{H}^m = \{ x^m > 0 \} , \qquad \partial\mathbb{H}^m = \{ x^m = 0 \} \cong \mathbb{R}^{m-1} .
+\]
+\srcline{Lecture 39}
+\leeref{Ch.~1, \emph{Manifolds with Boundary}}
+\end{defbox}
+
+An open subset of $\mathbb{H}^m$ is of one of \emph{two kinds}:
+\begin{enumerate}[nosep]
+\item $U \subseteq \operatorname{Int}\mathbb{H}^m$: then $U$ is also open in $\mathbb{R}^m$, and nothing is new;
+\item $V = \tilde V \cap \mathbb{H}^m$ with $\tilde V \subseteq \mathbb{R}^m$ open, and $V \cap \partial\mathbb{H}^m \neq \varnothing$.
+\end{enumerate}
+Every open subset of $\mathbb{H}^m$ is $\tilde V \cap \mathbb{H}^m$ for some open $\tilde V \subseteq \mathbb{R}^m$ (subspace topology); the second kind are those that meet the boundary. For an open $V \subseteq \mathbb{H}^m$ write $\partial V = V \cap \partial\mathbb{H}^m$, an open subset of $\partial\mathbb{H}^m \cong \mathbb{R}^{m-1}$.
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}
+\fill[gray!18] (-2.2,0) rectangle (2.4,2.1);
+\fill[blue!18] (0,0) -- (1.2,0) -- (0,1.2) -- (-1.2,0) -- cycle;
+\draw[thick, blue!70!black] (1.2,0) -- (0,1.2) -- (-1.2,0);
+\draw[dashed, blue!70!black] (-1.2,0) -- (0,-1.2) -- (1.2,0);
+\draw[->, gray!70] (-2.3,0) -- (2.6,0) node[right, font=\scriptsize] {$\partial\mathbb{H}^2$};
+\draw[->, gray!70] (0,-1.4) -- (0,2.3);
+\node[font=\scriptsize, blue!70!black] at (0.2,0.45) {$V$};
+\node[font=\scriptsize, blue!70!black] at (0.75,-0.85) {$\tilde V$};
+\draw[thick, violet!80!black] (1.75,1.25) circle (0.45);
+\node[font=\scriptsize, violet!80!black] at (1.75,1.25) {$U$};
+\node[font=\scriptsize] at (-1.65,1.75) {$\mathbb{H}^2$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} The two kinds of open subsets of $\mathbb{H}^2$ (shaded). $U$ lies in the interior and is open in $\mathbb{R}^2$. $V$ (blue) meets the boundary line: it is the part in $\mathbb{H}^2$ of an open set $\tilde V$ of the plane (the diamond, dashed below the line).
+%% <<< END ADDED
+
+\begin{defbox}[Smooth Maps on Open Subsets of the Half-Space]\deflabel{def:smooth-half-space}
+Let $V \subseteq \mathbb{H}^m$ be open, of the second kind. A map $F : V \to \mathbb{R}^k$ is \textbf{smooth} if there are an open $\tilde V \subseteq \mathbb{R}^m$ with $V = \tilde V \cap \mathbb{H}^m$ and a smooth map $\tilde F : \tilde V \to \mathbb{R}^k$ with $F = \tilde F|_V$. On open sets of the first kind, smoothness has its usual meaning. A \textbf{diffeomorphism} between open subsets of $\mathbb{H}^m$ is a bijection $F$ such that $F$ and $F^{-1}$ are smooth.
+\srcline{Lecture 39}
+\leeref{Ch.~1, \emph{Smooth Structures on Manifolds with Boundary}}
+\end{defbox}
+
+So the definition of a diffeomorphism extends to open sets of the second kind. \textit{(Not from lecture.)} Lee asks for smooth extensions only near each point, not one extension on all of $V$; for maps into $\mathbb{R}^k$ the two versions agree, by gluing local extensions with a partition of unity. Only extensions near single points are used below.
+
+\begin{lembox}[Taylor Expansions at Boundary Points Are Well Defined]\thmlabel{lem:half-space-taylor}
+Let $V \subseteq \mathbb{H}^m$ be open and $f : V \to \mathbb{R}$ smooth, and let $\tilde f$ be any smooth extension of $f$ to an open subset of $\mathbb{R}^m$. Then:
+\begin{enumerate}[nosep]
+\item at every $p \in V$, all partial derivatives of $\tilde f$ at $p$ are determined by $f$: they do not depend on the extension, so $f$ has a complete, well-defined Taylor expansion at every point, the expansion of any smooth extension;
+\item the chain rule holds at every point, boundary points included, for composites of smooth maps between open subsets of half-spaces and Euclidean spaces, with the partial derivatives of (1).
+\end{enumerate}
+\srcline{Lecture 39 · proof filled in}
+\leeref{Ch.~1, \emph{Smooth Structures on Manifolds with Boundary}}
+\end{lembox}
+
+\begin{proof}
+(1) Let $\tilde f : \tilde V \to \mathbb{R}$ be an extension. On the set $\tilde V \cap \operatorname{Int}\mathbb{H}^m = V \cap \operatorname{Int}\mathbb{H}^m$, which is open in $\mathbb{R}^m$, $\tilde f = f$, so every partial derivative $\partial^\alpha \tilde f$ equals $\partial^\alpha f$ there. If $p \in \operatorname{Int}\mathbb{H}^m$ this is the claim. If $p \in \partial\mathbb{H}^m$, then $p + t e_m \in V \cap \operatorname{Int}\mathbb{H}^m$ for small $t > 0$ ($\tilde V$ is open and $p + te_m$ has last coordinate $t > 0$), and by continuity of $\partial^\alpha \tilde f$,
+\[
+\partial^\alpha \tilde f(p) = \lim_{t \to 0^+} \partial^\alpha f(p + t e_m) ,
+\]
+a limit computed from $f$ alone.
+
+(2) Let $F$ and $G$ be smooth with $G \circ F$ defined near $p$, and let $\tilde F$, $\tilde G$ be smooth extensions near $p$ and near $F(p)$. Near $p$, $\tilde G \circ \tilde F$ is a smooth extension of $G \circ F$, so by (1) the derivative of $G \circ F$ at $p$ is that of $\tilde G \circ \tilde F$, which is $\tilde G'(F(p))\, \tilde F'(p)$ by the ordinary chain rule; by (1) again, $\tilde G'(F(p))$ and $\tilde F'(p)$ are the derivatives of $G$ and $F$.
+\end{proof}
+
+\begin{lembox}[Diffeomorphism Invariance of Boundary Points]\thmlabel{lem:boundary-invariance}
+Let $F : V \to V'$ be a diffeomorphism between open subsets of $\mathbb{H}^m$. Then $F$ maps boundary points to boundary points and interior points to interior points:
+\[
+F(\partial V) = \partial V' , \qquad F(V \cap \operatorname{Int}\mathbb{H}^m) = V' \cap \operatorname{Int}\mathbb{H}^m ,
+\]
+and $F|_{\partial V} : \partial V \to \partial V'$ is a diffeomorphism of open subsets of $\mathbb{R}^{m-1}$.
+\srcline{Lecture 39}
+\leeref{Theorem 1.46 (proved differently)}
+\end{lembox}
+
+\begin{proof}
+\textit{(The chain-rule step is filled in.)} Suppose, for a contradiction, that $p \in \partial V$ and $q = F(p) \in \operatorname{Int}\mathbb{H}^m$. Let
+\[
+G = F^{-1} = (g^1, \ldots, g^m) : V' \to V .
+\]
+Since $q$ is an interior point, $V'$ contains an open ball $B \subseteq \operatorname{Int}\mathbb{H}^m$ around $q$, on which $G$ is smooth in the ordinary sense. The last component is nonnegative, $g^m \ge 0$, because $G$ maps back into the half-space; and $g^m(q) = x^m(p) = 0$. So $q$ is a minimum of $g^m$ at an interior point of $B$, and
+\[
+\nabla g^m(q) = \vec 0 .
+\]
+A whole row of the Jacobian matrix $G'(q)$ is zero, so $G'(q)$ is singular. On the other hand, let $\tilde F$ be a smooth extension of $F$ near $p$; shrinking $B$, $\tilde F \circ G = \mathrm{id}$ on $B$, and the chain rule (Lemma~\ref{lem:half-space-taylor}(2)) gives $\tilde F'(p)\, G'(q) = I$, so $G'(q)$ is invertible. This contradicts the assumption that $F$ is a diffeomorphism. Hence $F(\partial V) \subseteq \partial V'$, and applying this to $F^{-1}$ gives equality; the statement about interior points follows by taking complements, since $F$ is a bijection. Finally $F|_{\partial V}$ is the restriction to the hyperplane of the smooth map $\tilde F$ (in its first $m - 1$ components), so it is smooth, and so is its inverse $F^{-1}|_{\partial V'}$.
+\end{proof}
+
+Much of this theory can also be done in the continuous category, with homeomorphisms in place of diffeomorphisms, at the cost of considerably more point-set topology. \textit{(Not from lecture: the topological invariance of the boundary is Lee's Theorem~1.37, whose proof uses de Rham cohomology, Lee's Problem~17-9; compare the invariance of dimension, Theorem~\ref{thm:inv-dim}. Lee's proof of the smooth version, Theorem~1.46, uses the inverse function theorem instead of the minimum.)}
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[->, gray!70] (-0.5,0) -- (6.6,0) node[right, font=\scriptsize] {$\partial\mathbb{H}^m$};
+\draw[->, gray!70] (0.6,-0.2) -- (0.6,1.9);
+\draw[thick, blue!70!black] (-0.3,0) .. controls (-0.3,1.2) and (1.6,1.5) .. (2.0,0.7) .. controls (2.2,0.3) and (2.3,0.1) .. (2.3,0);
+\draw[thick, blue!70!black] (-0.3,0) -- (2.3,0);
+\fill[blue!70!black] (1.1,0) circle (1.4pt) node[below, font=\scriptsize] {$p$};
+\node[font=\scriptsize, blue!70!black] at (0.6,0.6) {$V$};
+\draw[thick, violet!80!black] (3.6,0) .. controls (3.4,0.9) and (3.9,1.3) .. (4.3,1.1) .. controls (4.8,1.6) and (5.6,1.5) .. (5.7,0.8) .. controls (5.8,0.4) and (5.8,0.1) .. (5.8,0);
+\draw[thick, violet!80!black] (3.6,0) -- (5.8,0);
+\fill[violet!80!black] (4.6,0) circle (1.4pt) node[below, font=\scriptsize] {$F(p)$};
+\node[font=\scriptsize, violet!80!black] at (5.35,1.05) {$V'$};
+\draw[->, thick] (2.1,1.5) to[bend left=25] node[above, font=\scriptsize] {$F$} (3.9,1.5);
+\draw[gray!60] (4.4,0.5) circle (1.2pt); \node[font=\tiny, gray!60!black, anchor=west] at (4.45,0.5) {$q$?};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} Lemma~\ref{lem:boundary-invariance}: a diffeomorphism $F : V \to V'$ of open subsets of $\mathbb{H}^m$ takes a boundary point $p$ to a boundary point, never to an interior point $q$; it restricts to a diffeomorphism $\partial V \cong \partial V'$.
+%% <<< END ADDED
+
+\subsection{Manifolds with Boundary}\label{sub:manifolds-boundary-def}
+
+The definition of a manifold is copied, with $\mathbb{H}^m$ in place of $\mathbb{R}^m$.
+
+\begin{defbox}[Manifold with Boundary]\deflabel{def:manifold-boundary}
+A (smooth) \textbf{manifold with boundary} of dimension $m$ is a second countable Hausdorff space $M$, locally homeomorphic to open subsets of $\mathbb{H}^m$, together with a maximal atlas $\{(U_\alpha, \varphi_\alpha)\}$ of homeomorphisms
+\[
+\varphi_\alpha : U_\alpha \to V_\alpha \subseteq \mathbb{H}^m \quad (V_\alpha \text{ open, of either kind})
+\]
+such that for all $\alpha, \beta$ the transition map $\varphi_\alpha \circ \varphi_\beta^{-1}$ is a diffeomorphism (Definition~\ref{def:smooth-half-space}).
+\srcline{Lecture 39}
+\leeref{Ch.~1, \emph{Smooth Structures on Manifolds with Boundary}}
+\end{defbox}
+
+Here the transition map is defined on $\varphi_\beta(U_\alpha \cap U_\beta)$, as in Definition~\ref{def:compatible}, and maximal atlases are as in Definition~\ref{def:maximal-atlas}. \textit{(Not from lecture.)} Every manifold is a manifold with boundary, with empty boundary: $\mathbb{R}^m$ is diffeomorphic to $\operatorname{Int}\mathbb{H}^m$ by $(x', x^m) \mapsto (x', e^{x^m})$, so charts into $\mathbb{R}^m$ become charts into $\operatorname{Int}\mathbb{H}^m$. Smooth functions and smooth maps between manifolds with boundary are defined through charts exactly as in Definitions~\ref{def:smooth-function} and~\ref{def:smooth-map}, with smoothness on open subsets of $\mathbb{H}^m$ as in Definition~\ref{def:smooth-half-space}, applied to coordinate representations.
+
+\begin{propbox}[The Boundary Is Well Defined]\thmlabel{prop:boundary-well-defined}
+Let $M$ be a manifold with boundary and $p \in M$. If one chart $\varphi = (x^1, \ldots, x^m)$ at $p$ has $x^m(p) = 0$, then every chart at $p$ does. So the \emph{boundary} of $M$,
+\[
+\partial M = \{ p \in M \mid \text{there is a smooth chart } \varphi : U \to \mathbb{H}^m,\ \varphi = (x^1, \ldots, x^m),\ p \in U,\ x^m(p) = 0 \} ,
+\]
+is a well-defined subset of $M$, and $\varphi(U \cap \partial M) = \varphi(U) \cap \partial\mathbb{H}^m$ for every chart $(U, \varphi)$.
+\srcline{Lecture 39}
+\leeref{Theorem 1.46}
+\end{propbox}
+
+\begin{proof}
+If $(U, \varphi)$ and $(U', \varphi')$ are charts at $p$, the transition map $\varphi' \circ \varphi^{-1} : \varphi(U \cap U') \to \varphi'(U \cap U')$ is a diffeomorphism of open subsets of $\mathbb{H}^m$, so by Lemma~\ref{lem:boundary-invariance} it maps $\varphi(p)$ into $\partial\mathbb{H}^m$ if and only if $\varphi(p) \in \partial\mathbb{H}^m$. The last statement is the first applied at each point of $U$.
+\end{proof}
+
+\begin{propbox}[The Boundary Is a Manifold]\thmlabel{prop:boundary-manifold}
+Let $M$ be an $m$-manifold with boundary. Restricting charts makes $\partial M$ a manifold of dimension $m - 1$: for each chart $(U, \varphi)$ of $M$ with $U \cap \partial M \neq \varnothing$, the map
+\[
+\varphi|_{U \cap \partial M} : U \cap \partial M \to \varphi(U) \cap \partial\mathbb{H}^m \subseteq \mathbb{R}^{m-1}
+\]
+is a chart, and these charts form a smooth atlas. In particular $\partial(\partial M) = \varnothing$.
+\srcline{Lecture 39}
+\leeref{Theorem 5.11}
+\end{propbox}
+
+\begin{proof}
+\textit{(The lecture gave the reason: charts map boundary points to boundary points, and restricting them to the boundary gives coordinates on the boundary; the details are filled in.)} $\partial M$ is Hausdorff and second countable as a subspace of $M$. By Proposition~\ref{prop:boundary-well-defined}, $\varphi(U \cap \partial M) = \varphi(U) \cap \partial\mathbb{H}^m$, an open subset of $\partial\mathbb{H}^m \cong \mathbb{R}^{m-1}$, and the restriction of the homeomorphism $\varphi$ is a homeomorphism onto it. The transition map between two such charts is the restriction of the transition map $\varphi' \circ \varphi^{-1}$ of $M$ to the boundary, a diffeomorphism by Lemma~\ref{lem:boundary-invariance}. So the restricted charts form a smooth atlas of dimension $m - 1$. Their images are open subsets of $\mathbb{R}^{m-1}$, not of a half-space, so no point of $\partial M$ is a boundary point of $\partial M$.
+\end{proof}
+
+\begin{rembox}[Boundaries and the Operator $d$]\label{rem:boundaries-operator-d}
+The rule $\partial(\partial M) = \varnothing$ is dual to $d \circ d = 0$ (Theorem~\ref{thm:exterior-derivative}); the duality shows up in Stokes' theorem. Which manifolds arise as boundaries of compact manifolds is a much studied topological question. \textit{(Not from lecture: the duality is between chains, with the boundary operator, and forms, with $d$, and Stokes' theorem $\int_M d\omega = \int_{\partial M} \omega$ is its statement; the second question is the subject of cobordism theory.)}
+\end{rembox}
+
+\begin{defbox}[Interior of a Manifold with Boundary]\deflabel{def:interior-manifold-boundary}
+The \textbf{interior} of a manifold with boundary $M$ is $\operatorname{Int}(M) = M \setminus \partial M$.
+\srcline{Lecture 39}
+\leeref{Exercise 1.44}
+\end{defbox}
+
+\begin{propbox}[The Interior Is a Manifold]\thmlabel{prop:interior-manifold}
+$\operatorname{Int}(M)$ is an open subset of $M$, and the charts of $M$, restricted to it, make it a manifold (without boundary) of dimension $m$.
+\srcline{Lecture 39 · proof filled in}
+\leeref{Exercise 1.44}
+\end{propbox}
+
+\begin{proof}
+By Proposition~\ref{prop:boundary-well-defined}, $U \cap \operatorname{Int}(M) = \varphi^{-1}(\operatorname{Int}\mathbb{H}^m)$ for every chart $(U, \varphi)$, an open subset of $U$; so $\operatorname{Int}(M)$ is open in $M$. The restriction of $\varphi$ to this set maps onto $\varphi(U) \cap \operatorname{Int}\mathbb{H}^m$, an open subset of $\mathbb{R}^m$, so these restrictions are charts into $\mathbb{R}^m$. Their transition maps are restrictions of transition maps of $M$ to open subsets of $\operatorname{Int}\mathbb{H}^m$, where smoothness in the sense of Definition~\ref{def:smooth-half-space} is ordinary smoothness. $\operatorname{Int}(M)$ is Hausdorff and second countable as a subspace of $M$.
+\end{proof}
+
+So the interior of a manifold with boundary is a manifold of the kind studied so far, and nothing new happens at interior points.
+
+\begin{exbox}[The Closed Interval]\exlabel{ex:closed-interval}
+$M = [0, 1]$ is a $1$-manifold with boundary, with the two charts $\varphi_0(x) = x$ on $[0, 1)$ and $\varphi_1(x) = 1 - x$ on $(0, 1]$, both onto $[0, 1)$, open in $\mathbb{H}^1 = [0, \infty)$. The transition map is $x \mapsto 1 - x$ on $(0, 1)$, a diffeomorphism. $\partial M = \{0, 1\}$, a $0$-manifold, and $\operatorname{Int}(M) = (0, 1)$. Likewise, the closed unit ball in $\mathbb{R}^m$ is an $m$-manifold with boundary $S^{m-1}$, and $\mathbb{H}^m$ itself, with the identity chart, has boundary $\partial\mathbb{H}^m$ as in Definition~\ref{def:half-space}.
+\srcline{not from lecture}
+\leeref{Ch.~1, \emph{Manifolds with Boundary}}
+\end{exbox}
+
+\textbf{Transcription notes (Lecture 39, boundary).} (1) The handwritten list of the two kinds of open sets ends ``$V = \tilde V \cap \mathbb{H}^m$, $\tilde V \subseteq \mathbb{R}^m$ open and $V \cap \partial\mathbb{H}^m = \varnothing$''; the second kind are the open sets that \emph{meet} the boundary, $V \cap \partial\mathbb{H}^m \neq \varnothing$ (those that miss it are of the first kind). (2) The statement and set-up of the key fact are from the board and the handwritten notes. (3) In the definition, ``a topological manifold'' was corrected to ``a second countable Hausdorff space, locally homeomorphic to open sets in $\mathbb{H}^m$''. (4) In the picture of the key fact, the target of $F$ is labelled $\tilde V$ on the board and $V'$ here (see the notation remark).
+
+
+\section{Tangent Spaces at Boundary Points}\label{sec:tangent-boundary}
+
+\roadmark{Stage: boundary}{At a boundary point, germs, cotangent spaces and tangent spaces are defined as before and have the full dimension $m$. Inside $T_pM$ sits the hyperplane $T_p(\partial M)$, which splits the rest into inward- and outward-pointing vectors. Two-sided curves through a boundary point have velocities tangent to the boundary; one-sided curves give the other directions. Forms and $d$ need no change, but flows of vector fields can fail at the boundary.}
+
+\textit{(Lecture 39, continued.)} At interior points nothing changes (Proposition~\ref{prop:interior-manifold}); the discussion is about boundary points. Let $M$ be an $m$-manifold with boundary and $p \in \partial M$.
+
+\subsection{Cotangent and Tangent Spaces}\label{sub:tangent-boundary-spaces}
+
+Germs of smooth functions at $p$, the algebra $C^\infty_p(M)$ and the ideal $I_p$ of germs vanishing at $p$ are defined exactly as in \ref{sec:abstract-tangent} (Definitions~\ref{def:germ} and~\ref{def:Ip}). Everything goes through as before, because smooth functions have complete Taylor expansions at boundary points too (Lemma~\ref{lem:half-space-taylor}). So the cotangent space at $p$ is defined from germs, as in Assignment~3, Problem~3 (\ref{sec:cotangent-germs}),
+\[
+T_p^*M = I_p / I_p^2 ,
+\]
+and the tangent space as the space of derivations of the germs at $p$ (Definition~\ref{def:abstract-tangent}), and the duality between the two (\ref{sec:cotangent-germs}) still holds.
+
+\begin{propbox}[Bases at a Boundary Point]\thmlabel{prop:boundary-bases}
+Let $p \in \partial M$ and let $\varphi = (x^1, \ldots, x^m)$ be a chart at $p$. Then
+\[
+dx^1|_p, \ldots, dx^m|_p \ \text{ is a basis of } T_p^*M , \qquad \frac{\partial}{\partial x^1}\Big|_p, \ldots, \frac{\partial}{\partial x^m}\Big|_p \ \text{ is a basis of } T_pM ,
+\]
+where $\partial/\partial x^i|_p[f] = \partial(f \circ \varphi^{-1})/\partial r^i\,(\varphi(p))$ as in Definition~\ref{def:coordinate-derivation}, the partial derivative being taken as in Lemma~\ref{lem:half-space-taylor}. In particular $\dim T_pM = m$, as at interior points.
+\srcline{Lecture 39 · proof filled in}
+\leeref{Lemma 3.11, Proposition 3.12}
+\end{propbox}
+
+\begin{proof}
+The proofs of the Basis Theorem (Theorem~\ref{thm:tangent-basis}) and of the basis of $I_p/I_p^2$ (Proposition~\ref{prop:ideal-basis}) use only Hadamard's lemma (Lemmas~\ref{lem:hadamard} and~\ref{lem:taylor-hadamard}) on a neighbourhood of $a = \varphi(p)$, and they go through verbatim on the half-ball $B \cap \mathbb{H}^m$, $B$ a small ball around $a$. Indeed, let $f$ be smooth near $a$ in $\mathbb{H}^m$ and $\tilde f$ a smooth extension to $B$. Hadamard's lemma for $\tilde f$ on $B$ gives
+\[
+\tilde f(r) = \tilde f(a) + \sum_{i=1}^m (r^i - a^i)\, f_i(r) \quad (r \in B), \qquad f_i(a) = \frac{\partial \tilde f}{\partial r^i}(a) ,
+\]
+and restricting to $B \cap \mathbb{H}^m$ gives the same identity for $f$, with smooth $f_i$ and $f_i(a) = \partial f/\partial r^i(a)$, independent of the extension by Lemma~\ref{lem:half-space-taylor}. (The half-ball is convex, so the segments in Hadamard's formula stay in it; this is not even needed, since the formula is applied to $\tilde f$ on $B$.) The rest of both proofs only uses this identity and the Leibniz rule.
+\end{proof}
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}
+\fill[orange!10] (0,0) .. controls (0.1,1.3) and (1.6,1.6) .. (3.0,0.9) .. controls (3.4,0.6) and (3.4,-0.6) .. (3.0,-0.9) .. controls (1.6,-1.6) and (0.1,-1.3) .. (0,0);
+\draw[thick, orange!80!black] (0,0) .. controls (0.1,1.3) and (1.6,1.6) .. (3.0,0.9) .. controls (3.4,0.6) and (3.4,-0.6) .. (3.0,-0.9) .. controls (1.6,-1.6) and (0.1,-1.3) .. (0,0);
+\draw[thick, orange!80!black] (0.05,0) ellipse (0.28 and 1.05);
+\node[font=\scriptsize, orange!80!black] at (-0.15,-1.35) {$\partial M$};
+\node[font=\scriptsize, orange!80!black] at (2.6,-0.2) {$M$};
+\draw[orange!80!black] (1.3,0.0) rectangle (1.75,0.45); \fill (1.52,0.22) circle (1.1pt);
+\end{scope}
+\begin{scope}[xshift=5.2cm, yshift=-0.6cm]
+\fill[gray!12] (-0.4,0) rectangle (3.8,1.9);
+\draw[->, gray!70] (-0.5,0) -- (4.0,0) node[right, font=\scriptsize] {$\partial\mathbb{H}^m = \mathbb{R}^{m-1}$};
+\draw[gray!70] (0,-1.0) -- (0,2.0);
+\fill (1.8,0) circle (1.4pt) node[below left, font=\scriptsize] {$p$};
+\draw[->, thick, green!50!black] (1.8,0) -- (1.8,1.1) node[right, font=\scriptsize] {$\partial/\partial x^m|_p$ \ (inward)};
+\draw[->, thick, red!70!black] (1.8,0) -- (1.8,-0.9) node[right, font=\scriptsize] {$-\partial/\partial x^m|_p$ \ (outward)};
+\draw[very thick, blue!70!black] (0.9,0) -- (2.7,0);
+\node[font=\scriptsize, blue!70!black] at (3.0,0.22) {$T_p(\partial M)$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} Left: a manifold with boundary $M$, with its boundary $\partial M$ and a chart box at an interior point. Right: in a chart at a boundary point $p$, the whole tangent space is there; $\partial/\partial x^m|_p$ and $-\partial/\partial x^m|_p$ are perfectly good tangent vectors. The hyperplane $T_p(\partial M)$ (blue) separates the inward-pointing vectors from the outward-pointing ones.
+%% <<< END ADDED
+
+\begin{propbox}[The Tangent Space of the Boundary]\thmlabel{prop:tangent-boundary-hyperplane}
+Let $p \in \partial M$ and $\iota : \partial M \hookrightarrow M$ the inclusion. Then $d\iota_p$ is injective, and its image, the tangent space $T_p(\partial M)$ regarded as a subspace of $T_pM$, is in any chart $\varphi = (x^1, \ldots, x^m)$ at $p$
+\[
+T_p(\partial M) = \Big\{ \sum_{i=1}^m a^i\, \frac{\partial}{\partial x^i}\Big|_p \ \Big|\ a^m = 0 \Big\} ,
+\]
+a hyperplane (codimension $1$). It is intrinsic: it does not depend on the chart.
+\srcline{Lecture 39 · proof filled in}
+\leeref{Theorem 5.11}
+\end{propbox}
+
+\begin{proof}
+In the chart $\varphi$ of $M$ and the restricted chart $y = (x^1, \ldots, x^{m-1})|_{\partial M}$ of $\partial M$ (Proposition~\ref{prop:boundary-manifold}), $\iota$ is $(y^1, \ldots, y^{m-1}) \mapsto (y^1, \ldots, y^{m-1}, 0)$, smooth. For $j < m$ and $f$ smooth near $p$,
+\[
+d\iota_p\Big(\frac{\partial}{\partial y^j}\Big|_p\Big)[f] = \frac{\partial}{\partial y^j}\Big|_p [f \circ \iota] = \frac{\partial (f \circ \varphi^{-1})}{\partial r^j}\big(\varphi(p)\big) = \frac{\partial}{\partial x^j}\Big|_p [f] ,
+\]
+so $d\iota_p$ maps the basis of $T_p(\partial M)$ to the first $m - 1$ vectors of the basis of $T_pM$ (Proposition~\ref{prop:boundary-bases}). Hence it is injective, with image the span of $\partial/\partial x^1|_p, \ldots, \partial/\partial x^{m-1}|_p$, the vectors with $a^m = 0$. The image of $d\iota_p$ is defined without charts.
+\end{proof}
+
+So $T_pM \setminus T_p(\partial M)$ is the union of two open half-spaces: $a^m > 0$ and $a^m < 0$.
+
+\begin{lembox}[The Sign of the Last Component Is Intrinsic]\thmlabel{lem:inward-intrinsic}
+Let $\varphi$, $\varphi'$ be charts at $p \in \partial M$, and $v \in T_pM$ with last components $a^m$ and $a'^m$ in the two charts. Then $a'^m = c\, a^m$ for a number $c > 0$. In particular $v$ is inward pointing in one chart if and only if it is in the other, and $v$ is inward pointing if and only if $-v$ is outward pointing.
+\srcline{not from lecture}
+\leeref{Proposition 5.41}
+\end{lembox}
+
+\begin{proof}
+Let $\psi = \varphi' \circ \varphi^{-1} = (y^1, \ldots, y^m)$ be the transition map and $a = \varphi(p) \in \partial\mathbb{H}^m$. The component of $v$ along $\partial/\partial x'^m$ is $v[x'^m]$, so by the chain rule
+\[
+a'^m = v[x'^m] = \sum_{j=1}^m a^j\, \frac{\partial y^m}{\partial r^j}(a) .
+\]
+Now $y^m \ge 0$, since $\psi$ takes values in $\mathbb{H}^m$, and $y^m = 0$ on $\partial\mathbb{H}^m$ near $a$ (Lemma~\ref{lem:boundary-invariance}). So $\partial y^m/\partial r^j(a) = 0$ for $j < m$, the derivatives along the hyperplane of a function vanishing on it, and
+\[
+c = \frac{\partial y^m}{\partial r^m}(a) = \lim_{t \to 0^+} \frac{y^m(a + te_m)}{t} \ge 0 .
+\]
+The last row of the invertible Jacobian matrix $\psi'(a)$ is $(0, \ldots, 0, c)$, so $c \neq 0$, and $c > 0$. Hence $a'^m = c\, a^m$.
+\end{proof}
+
+\begin{defbox}[Inward- and Outward-Pointing Vectors]\deflabel{def:inward-outward}
+Let $p \in \partial M$ and $v = \sum_i a^i\, \partial/\partial x^i|_p \in T_pM$ in a chart $\varphi = (x^1, \ldots, x^m)$ at $p$. Then $v$ is \textbf{inward pointing} if $a^m > 0$ and \textbf{outward pointing} if $a^m < 0$.
+\srcline{Lecture 39}
+\leeref{Proposition 5.41}
+\end{defbox}
+
+The two half-spaces are intrinsic: by Lemma~\ref{lem:inward-intrinsic} the sign of $a^m$ does not depend on the chart.
+
+
+\subsection{Velocities of Curves}\label{sub:boundary-curves}
+
+Tangent vectors were introduced in two ways, dynamically as velocities of curves and as operators; the description above is the operator one. Velocities describe $T_pM$ at a boundary point only in part.
+
+\begin{lembox}[Two-Sided Curves Are Tangent to the Boundary]\thmlabel{lem:two-sided-curves}
+Let $\gamma : (-\varepsilon, \varepsilon) \to M$ be a smooth curve with $\gamma(0) = p \in \partial M$. Then its velocity $\dot\gamma(0)$ lies in $T_p(\partial M)$. Conversely, every vector of $T_p(\partial M)$ is the velocity at $0$ of such a curve.
+\srcline{Lecture 39 · converse filled in}
+\end{lembox}
+
+\begin{proof}
+In a chart at $p$, write $\varphi(\gamma(t)) = (x^1(t), \ldots, x^m(t))$. The curve stays in $M$, so $x^m(t) \ge 0$, with $x^m(0) = 0$. As in the proof of Lemma~\ref{lem:boundary-invariance}, $t = 0$ is a minimum of $x^m(t)$ at an interior point of $(-\varepsilon, \varepsilon)$, so its derivative vanishes, and the last component of $\dot\gamma(0) = \sum_i \dot x^i(0)\, \partial/\partial x^i|_p$ is $\dot x^m(0) = 0$. In the model space, $\dot\gamma(0) \in T_p\mathbb{R}^{m-1}$. \textit{(Converse, filled in.)} If $v = \sum_i a^i\, \partial/\partial x^i|_p$ with $a^m = 0$, then $\varphi(p) + ta$ stays in $\varphi(U) \cap \partial\mathbb{H}^m$ for small $|t|$, since $\varphi(U) \cap \partial\mathbb{H}^m$ is open in the hyperplane, and $\gamma(t) = \varphi^{-1}(\varphi(p) + ta)$ has $\dot\gamma(0) = v$.
+\end{proof}
+
+So the velocities of two-sided smooth curves through a boundary point are exactly the vectors tangent to the boundary. To reach the other vectors, the domain of the curve has to be one-sided.
+
+\begin{defbox}[Smooth One-Sided Curve]\deflabel{def:one-sided-curve}
+Let $p \in \partial M$. A continuous map $\gamma : [0, \varepsilon) \to M$ with $\gamma(0) = p$ is a \textbf{smooth one-sided curve} if, for a chart $(U, \varphi)$ at $p$ and $\varepsilon$ small enough that $\gamma([0, \varepsilon)) \subseteq U$, the map $\varphi \circ \gamma$ has a smooth extension $\tilde\gamma : (-\varepsilon, \varepsilon) \to \mathbb{R}^m$:
+\[
+\begin{tikzcd}
+{[0, \varepsilon)} \arrow[r, "\gamma"] \arrow[d, hook] & U \arrow[d, "\varphi"] \\
+(-\varepsilon, \varepsilon) \arrow[r, "\tilde\gamma"'] & \mathbb{R}^m
+\end{tikzcd}
+\]
+Its \textbf{velocity} is $\dot\gamma(0) = \sum_i \dot{\tilde\gamma}{}^i(0)\, \partial/\partial x^i|_p$, that is, $\dot\gamma(0)[f] = \frac{d}{dt}\big|_{t = 0^+} f(\gamma(t))$, the one-sided derivative. Curves $\gamma : (-\varepsilon, 0] \to M$ are defined in the same way.
+\srcline{Lecture 39 · velocity filled in}
+\leeref{Ch.~3, \emph{Velocity Vectors of Curves}; Ch.~5, before Proposition 5.41}
+\end{defbox}
+
+\textit{(Filled in.)} The condition does not depend on the chart, since transition maps are restrictions of smooth maps on open subsets of $\mathbb{R}^m$ (Definition~\ref{def:smooth-half-space}). The velocity does not depend on the extension, since the one-sided derivative of $\varphi \circ \gamma$ at $0$ is determined by $\gamma$ (as in Lemma~\ref{lem:half-space-taylor}), and it does not depend on the chart, since $\dot\gamma(0)[f]$ is defined without one.
+
+\begin{rembox}[The Ghost Extension]\label{rem:ghost-extension}
+Smoothness at boundary points can be pictured as follows. Because diffeomorphisms of open subsets of $\mathbb{H}^m$ are defined by extensions, near a boundary point one may think of a \emph{ghost extension} of the manifold beyond its boundary: a one-sided curve is smooth when it extends smoothly into the ghost region. An open set of $\mathbb{R}^m$ beyond the boundary always exists, since open subsets of $\mathbb{H}^m$ are open in the subspace topology; but none is distinguished, and it is not part of the space: the ghost region changes with the chosen extension.
+\end{rembox}
+
+\begin{propbox}[Inward and Outward Vectors as Velocities]\thmlabel{prop:inward-velocities}
+Let $p \in \partial M$ and $v \in T_pM \setminus T_p(\partial M)$. Then $v$ is inward pointing if and only if $v = \dot\gamma(0)$ for a smooth one-sided curve $\gamma : [0, \varepsilon) \to M$ with $\gamma(0) = p$, and outward pointing if and only if $v = \dot\gamma(0)$ for one with $\gamma : (-\varepsilon, 0] \to M$.
+\srcline{Lecture 39 · proof filled in}
+\leeref{Proposition 5.41}
+\end{propbox}
+
+\begin{proof}
+Work in a chart $\varphi = (x^1, \ldots, x^m)$ at $p$, and let $a^m$ be the last component of $v$. If $v = \dot\gamma(0)$ with $\gamma : [0, \varepsilon) \to M$, then $x^m(\gamma(t)) \ge 0 = x^m(\gamma(0))$, so
+\[
+a^m = \frac{d}{dt}\Big|_{t = 0^+} x^m(\gamma(t)) = \lim_{t \to 0^+} \frac{x^m(\gamma(t))}{t} \ge 0 ,
+\]
+and $a^m \neq 0$ because $v \notin T_p(\partial M)$ (Proposition~\ref{prop:tangent-boundary-hyperplane}); so $a^m > 0$. Conversely, if $a^m > 0$, write $\varphi(U) = \tilde V \cap \mathbb{H}^m$; the points $\varphi(p) + ta$, $a = (a^1, \ldots, a^m)$, have last coordinate $ta^m \ge 0$ for $t \ge 0$, and lie in $\tilde V$ for small $t$. So $\gamma(t) = \varphi^{-1}(\varphi(p) + ta)$, $0 \le t < \varepsilon$, is a smooth one-sided curve, with extension $\tilde\gamma(t) = \varphi(p) + ta$ and velocity $v$. The outward case is the same with $t \le 0$, or follows by applying this to $-v$ and reversing time.
+\end{proof}
+
+Velocities of one-sided curves $[0, \varepsilon) \to M$ starting at $p$ are thus the vectors with $a^m \ge 0$: the inward-pointing ones, and the ones tangent to $\partial M$, from curves that run along the boundary.
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}
+\fill[gray!12] (-1.8,0) rectangle (1.8,1.8);
+\draw[thick] (-1.8,0) -- (1.8,0);
+\draw[thick] (-1.8,0) -- (-1.8,1.8); \draw[thick] (1.8,0) -- (1.8,1.8);
+\foreach \x in {-1.5,-1.1,...,1.5} \draw[gray!50] (\x,0.2) -- (\x+0.25,1.6);
+\node[font=\scriptsize] at (-1.4,1.55) {$M$};
+\node[font=\scriptsize, anchor=west] at (1.9,0) {$\partial M$};
+\fill (0.2,0) circle (1.4pt) node[below, font=\scriptsize] {$p$};
+\draw[thick, blue!70!black] (0.2,0) .. controls (0.25,0.5) and (0.55,0.9) .. (0.9,1.2);
+\draw[thick, dotted, blue!70!black] (0.2,0) .. controls (0.15,-0.35) and (0.0,-0.6) .. (-0.25,-0.75);
+\draw[->, thick, blue!70!black] (0.2,0) -- (0.32,0.6);
+\node[font=\scriptsize, blue!70!black] at (1.15,1.35) {$\gamma$};
+\node[font=\scriptsize, blue!70!black, anchor=west] at (0.05,-0.9) {$\tilde\gamma$ (ghost)};
+\end{scope}
+\begin{scope}[xshift=5.6cm]
+\fill[gray!12] (-1.8,0) rectangle (1.8,1.8);
+\draw[thick] (-1.8,0) -- (1.8,0);
+\fill (0,0) circle (1.4pt) node[below, font=\scriptsize] {$p$};
+\draw[thick, violet!80!black] (-1.3,0.7) .. controls (-0.7,0) and (0.7,0) .. (1.3,0.7);
+\draw[->, thick, violet!80!black] (0,0) -- (0.7,0);
+\node[font=\scriptsize, violet!80!black] at (1.45,0.95) {two-sided};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board; the right panel is added.)} Left: a one-sided curve $\gamma : [0, \varepsilon) \to M$ leaving the boundary point $p$, with its velocity, an inward-pointing vector; the dotted part is a smooth extension into the ``ghost'' region. Right: a two-sided curve through $p$ stays in $M$ on both sides, so it touches $\partial M$ there and its velocity is tangent to the boundary (Lemma~\ref{lem:two-sided-curves}).
+%% <<< END ADDED
+
+\subsection{Forms and Vector Fields}\label{sub:boundary-forms-fields}
+
+Differential forms need no change, though identities that involve flows, such as Cartan's formula, need care. Forms, the wedge product, pullbacks and the exterior derivative are defined pointwise and in charts as before, with the bases of Proposition~\ref{prop:boundary-bases} at boundary points. Vector fields are also defined as before (Definition~\ref{def:vector-field}), but flows change: a field that points out of $M$ at a boundary point cannot be followed forward, since there is no part of $M$ beyond the boundary to flow into.
+
+\begin{exbox}[No Flow Box at the Boundary]\exlabel{ex:no-flow-box-boundary}
+On $M = \mathbb{H}^1 = [0, \infty)$, let $\mathbf{X} = -\,d/dx$, outward pointing at $0$. An integral curve $\gamma : (-\varepsilon, \varepsilon) \to M$ with $\gamma(0) = 0$ would satisfy $\dot\gamma = -1$, so $\gamma(t) = -t$, which leaves $M$ for $t > 0$. So there is no integral curve through $0$ on any interval $(-\varepsilon, \varepsilon)$, and no flow box at $0$ (Definition~\ref{def:flow-box}); likewise for $\mathbf{X} = d/dx$, which cannot be followed backward. Flow boxes exist at interior points (Lemma~\ref{lem:flow-box} on $\operatorname{Int}(M)$), but in general not at boundary points.
+\srcline{Lecture 39 · filled in}
+\end{exbox}
+
+A distinguished class of fields is the following.
+
+\begin{defbox}[Fields Tangent to the Boundary]\deflabel{def:fields-tangent-boundary}
+A vector field $\mathbf{X}$ on a manifold with boundary $M$ is \textbf{tangent to the boundary} if $\mathbf{X}_p \in T_p(\partial M)$ for every $p \in \partial M$. They form the space
+\[
+\mathfrak{X}^b(M) = \{ \mathbf{X} \in \mathfrak{X}(M) \mid \mathbf{X} \text{ is tangent to } \partial M \} .
+\]
+\srcline{Lecture 39}
+\end{defbox}
+
+\begin{thmbox}[Fields Tangent to the Boundary Have Flows]\thmlabel{thm:boundary-tangent-flow}
+Let $M$ be a manifold with boundary and $\mathbf{X} \in \mathfrak{X}^b(M)$. Then the conclusions of Theorem~\ref{thm:maximal-flow} hold for $\mathbf{X}$: it has a maximal flow, defined on an open subset of $\mathbb{R} \times M$ containing $\{0\} \times M$; in particular every point of $M$, boundary points included, has a flow box. Integral curves through boundary points may run along the boundary.
+\srcline{Lecture 39 · stated, not proved}
+\leeref{Theorem 9.34}
+\end{thmbox}
+
+\begin{proof}[Proof (not given in this course)]
+Lee proves it by doubling $M$ along its boundary, extending $\mathbf{X}$ to the double, and restricting the flow of the extension, which preserves $M$ because $\mathbf{X}$ is tangent to $\partial M$.
+\end{proof}
+
+\begin{exbox}[A Field Tangent to the Boundary]\exlabel{ex:field-tangent-boundary}
+On $\mathbb{H}^m$ the field $\partial/\partial x^1$ is tangent to the boundary, and its flow $\varphi_t(x) = x + te_1$ is defined for all $t$ and preserves $\mathbb{H}^m$ and $\partial\mathbb{H}^m$. Integral curves through boundary points run along $\partial\mathbb{H}^m$.
+\srcline{not from lecture}
+\end{exbox}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}
+\fill[gray!12] (-1.6,0) rectangle (1.6,1.4);
+\draw[thick] (-1.6,0) -- (1.6,0);
+\foreach \x in {-1.2,-0.4,0.4,1.2} { \foreach \y in {0,0.6,1.2} { \draw[->, red!70!black] (\x,\y) -- (\x,\y-0.4); } }
+\node[font=\scriptsize] at (0,-0.75) {$-\partial/\partial x^m$: no forward flow at $\partial M$};
+\end{scope}
+\begin{scope}[xshift=4.8cm]
+\fill[gray!12] (-1.6,0) rectangle (1.6,1.4);
+\draw[thick] (-1.6,0) -- (1.6,0);
+\foreach \x in {-1.3,-0.5,0.3} { \foreach \y in {0,0.6,1.2} { \draw[->, blue!70!black] (\x,\y) -- (\x+0.5,\y); } }
+\node[font=\scriptsize] at (0,-0.75) {$\partial/\partial x^1 \in \mathfrak{X}^b(M)$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\textit{(Not from lecture; figure added.)} Left: a field pointing out of $M$ along the boundary; its integral curves through boundary points leave $M$ at once (Example~\ref{ex:no-flow-box-boundary}). Right: a field tangent to the boundary; its trajectories through boundary points run along $\partial M$.
+%% <<< END ADDED
+
+The last topic of the course, Stokes' theorem and its applications, uses this setting.
+
+\textbf{Transcription notes (Lecture 39, tangent spaces).} (1) The handwritten cotangent space reads $T_p^*M = I_p^2/I_p$; it is the quotient $I_p/I_p^2$ (Definition~\ref{def:Ip-quotient}), with $I_p = \{[f] \mid f(p) = 0\}$. (2) The handwritten notes write the velocity of a two-sided curve as $\dot\gamma(0) \in T_p\mathbb{R}^{m-1}$: tangent to $\partial\mathbb{H}^m = \mathbb{R}^{m-1}$, i.e.\ with last component $0$. (3) ``Inward pointing vectors in $T_pM$: velocities of such $\gamma : [0, \varepsilon) \to M$'': the velocities of such curves are the inward-pointing vectors together with the vectors tangent to $\partial M$ (curves along the boundary); the inward-pointing vectors are those velocities that are not tangent to $\partial M$, which is how Lee defines them (Proposition~\ref{prop:inward-velocities}).
+
+
 \appendix
 \bookmarksetup{startatroot}
 \addtocontents{toc}{\protect\addvspace{2.25em}}
@@ -42020,6 +42507,8 @@ Linear algebra & The toolkit of \ref{sec:vector-spaces}, including the pairing t
 \ref{sec:top-cohomology-injective}\ Injectivity of the integral on top-degree cohomology & Chapter 17, Lemma 17.27 (the case $p = n$, proved differently), Theorems 17.30 and 17.31 \\
 \ref{sec:degree}\ The degree of a map & Chapter 17, \emph{Degree Theory} (Theorem 17.35); Appendix A, Proposition A.78 (lifting) \\
 \ref{sec:degree-applications}\ Properties and applications of the degree & Chapter 17, \emph{Degree Theory} (Proposition 17.36(a) and (c)); Chapter 16, Example 16.9 (the area of the sphere); the Gauss--Bonnet theorem and the fundamental theorem of algebra are not in Lee's text \\
+\ref{sec:manifolds-boundary}\ Manifolds with boundary & Chapter 1, \emph{Manifolds with Boundary} and \emph{Smooth Structures on Manifolds with Boundary} (Theorem 1.46, proved differently; Theorem 1.37, not proved; Exercise 1.44); Chapter 2, Theorem 2.18; Chapter 5, Theorem 5.11 \\
+\ref{sec:tangent-boundary}\ Tangent spaces at boundary points & Chapter 3, Lemma 3.11 and Proposition 3.12, \emph{Velocity Vectors of Curves}; Chapter 5, Proposition 5.41; Chapter 9, \emph{Flows and Flowouts on Manifolds with Boundary} (Theorem 9.34, stated, not proved) \\
 \bottomrule
 \end{longtable}
 
@@ -42061,6 +42550,8 @@ Problem 1-2 & Ex.~\ref{ex:rdisc-times-r}, Prop.~\ref{prop:conditions-independent
 Problem 1-6 & Prop.~\ref{prop:transport-structure}, Def.~\ref{def:transported}, Cor.~\ref{cor:single-chart-Rn} \\
 Problem 1-7 & Ex.~\ref{ex:circle-stereo} \\
 Problem 1-9 & Def.~\ref{def:cpn}, Prop.~\ref{prop:cpn}, Prop.~\ref{prop:cpn-compact}, Prop.~\ref{prop:cpn-lines}, Ex.~\ref{ex:cpn-orbit}, Def.~\ref{def:homogeneous-coords}, Def.~\ref{def:cpn-charts}, Prop.~\ref{prop:cpn-chart}, Thm.~\ref{thm:cpn-atlas} \\
+Exercise 1.44 & Def.~\ref{def:interior-manifold-boundary}, Prop.~\ref{prop:interior-manifold} \\
+Theorem 1.46 & Lem.~\ref{lem:boundary-invariance}, Prop.~\ref{prop:boundary-well-defined} \\
 Proposition 2.5 & Prop.~\ref{prop:smooth-map-charts} \\
 Proposition 2.10 & Lem.~\ref{lem:composition-smooth} \\
 Proposition 2.15 & Prop.~\ref{prop:diffeomorphic-equivalence} \\
@@ -42079,6 +42570,8 @@ Proposition 3.6 & Thm.~\ref{prop:pushforward-functorial}, Cor.~\ref{lem:germs-di
 Proposition 3.8 & Prop.~\ref{prop:germ-global} \\
 Proposition 3.9 & Lem.~\ref{lem:germs-local} \\
 Proposition 3.10 & Thm.~\ref{thm:tangent-dimension} \\
+Lemma 3.11 & Prop.~\ref{prop:boundary-bases} \\
+Proposition 3.12 & Prop.~\ref{prop:boundary-bases} \\
 Proposition 3.13 & Prop.~\ref{prop:differential-agree}, Cor.~\ref{cor:tangent-vs} \\
 Proposition 3.14 & Thm.~\ref{thm:tangent-product}, Cor.~\ref{cor:tangent-product-coords}, Ex.~\ref{ex:product-projection-submersion} \\
 Proposition 3.15 & Thm.~\ref{thm:tangent-basis} \\
@@ -42100,6 +42593,7 @@ Proposition 4.33 & Prop.~\ref{prop:circle-lift} \\
 Proposition 5.2 & Thm.~\ref{thm:embedding-image}, Thm.~\ref{thm:submanifold-iff-embedding} \\
 Proposition 5.5 & Prop.~\ref{prop:proper-iff-closed} \\
 Theorem 5.8 & Def.~\ref{def:submanifold}, Def.~\ref{def:adapted-chart}, Prop.~\ref{prop:submanifold-structure}, Thm.~\ref{thm:submanifold-iff-embedding} \\
+Theorem 5.11 & Prop.~\ref{prop:boundary-manifold}, Prop.~\ref{prop:tangent-boundary-hyperplane} \\
 Corollary 5.14 & Thm.~\ref{thm:regular-value}, Prop.~\ref{prop:level-set-smooth}, Thm.~\ref{thm:rvt-manifolds} \\
 Corollary 5.30 & Lem.~\ref{lem:maps-into-submanifold} \\
 Theorem 5.31 & Thm.~\ref{thm:submanifold-iff-embedding} \\
@@ -42107,6 +42601,7 @@ Lemma 5.34 & Prop.~\ref{prop:function-extension}, Lem.~\ref{lem:local-function-e
 Proposition 5.35 & Prop.~\ref{prop:submanifold-tangent} \\
 Proposition 5.37 & Def.~\ref{def:geometric-tangent}, Cor.~\ref{cor:tangent-three}, Thm.~\ref{thm:ambient-abstract}, Prop.~\ref{prop:submanifold-tangent} \\
 Proposition 5.38 & Thm.~\ref{thm:tangent-kernel}, Cor.~\ref{cor:tangent-three}, Thm.~\ref{thm:ambient-abstract}, Thm.~\ref{thm:rvt-manifolds} \\
+Proposition 5.41 & Def.~\ref{def:inward-outward}, Lem.~\ref{lem:inward-intrinsic}, Prop.~\ref{prop:inward-velocities} \\
 Proposition 5.47 & Prop.~\ref{prop:whitney-slices} \\
 Problem 5-6 & Def.~\ref{def:geo-tangent-bundle}, Prop.~\ref{prop:geo-tangent-bundle-submanifold}, Def.~\ref{def:unit-tangent-bundle}, Prop.~\ref{prop:unit-tangent-bundle} \\
 Exercise 6.1 & Lem.~\ref{lem:measure-zero-basic} \\
@@ -42169,6 +42664,7 @@ Corollary 9.17 & Thm.~\ref{thm:compact-complete} \\
 Theorem 9.18 & Thm.~\ref{thm:left-invariant-complete} \\
 Lemma 9.19 & Thm.~\ref{thm:escape-lemma}, Cor.~\ref{cor:escape-tail}, Lem.~\ref{lem:uniform-time-compact} \\
 Theorem 9.22 & Lem.~\ref{lem:straightening} \\
+Theorem 9.34 & Thm.~\ref{thm:boundary-tangent-flow} \\
 Lemma 9.36 & Lem.~\ref{lem:lie-derivative-smooth} \\
 Theorem 9.38 & Thm.~\ref{thm:lie-derivative-bracket} \\
 Corollary 9.39 & Cor.~\ref{cor:lie-derivative-properties} \\
