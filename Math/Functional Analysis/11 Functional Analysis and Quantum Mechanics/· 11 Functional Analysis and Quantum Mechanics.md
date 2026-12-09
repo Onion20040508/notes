@@ -9,19 +9,19 @@ tags: [chapter, functional-analysis, companion]
 
 This chapter is a companion to the course, not part of it: nothing here was covered in lecture. Its purpose is to translate the formalism of quantum mechanics — kets and bras, “inserting a complete set of states,” position eigenstates — into the results of the preceding chapters, and to say precisely which physics statements are theorems, which need reinterpretation, and which are false as usually stated. It is written to grow: each new part of the course (operators, adjoints, spectral theory) will add a section here.
 
-**Builds on:** [[· 3 Normed Linear Spaces|3 Normed Linear Spaces]] (3), [[· 4 Infinite-Dimensional Spaces꞉ ℓᵖ, Lᵖ, and Compactness|4 Infinite-Dimensional Spaces꞉ ℓᵖ, Lᵖ, and Compactness]] (1), [[· 5 Inner Product Spaces|5 Inner Product Spaces]] (32), [[· 6 Bounded Linear Maps|6 Bounded Linear Maps]] (2), [[· 8 Weak Convergence|8 Weak Convergence]] (2)
+**Builds on:** [[· 3 Normed Linear Spaces|3 Normed Linear Spaces]] (3), [[· 4 Infinite-Dimensional Spaces꞉ ℓᵖ, Lᵖ, and Compactness|4 Infinite-Dimensional Spaces꞉ ℓᵖ, Lᵖ, and Compactness]] (1), [[· 5 Inner Product Spaces|5 Inner Product Spaces]] (33), [[· 6 Bounded Linear Maps|6 Bounded Linear Maps]] (2), [[· 8 Weak Convergence|8 Weak Convergence]] (2)
 **Used by:** —
 **Builds on (other subjects):** [[Linear Algebra]] (1), [[Measure Theory]] (3)
 
 ## Sections
-- [[§55 Bras, Kets, and the Riesz Map]]
-- [[§56 The Completeness Relation]]
-- [[§57 Position Eigenstates and Continuous Resolutions]]
-- [[§58 Bound States Need Not Be Complete꞉ Hydrogen]]
+- [[§57 Bras, Kets, and the Riesz Map]]
+- [[§58 The Completeness Relation]]
+- [[§59 Position Eigenstates and Continuous Resolutions]]
+- [[§60 Bound States Need Not Be Complete꞉ Hydrogen]]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§56 The Completeness Relation#^prop-56-1|Proposition §56.1: Finite Sums of Outer Products are Projections]]: 1 later result
-- [[§56 The Completeness Relation#^thm-56-2|Theorem §56.2: The Completeness Relation]]: 1 later result
-- [[§57 Position Eigenstates and Continuous Resolutions#^prop-57-1|Proposition §57.1: Orthonormal Sets in Separable Spaces are Countable]]: 1 later result
-- [[§58 Bound States Need Not Be Complete꞉ Hydrogen#^thm-58-1|Theorem §58.1: Spectrum of the Hydrogen Atom]]: 1 later result
+- [[§58 The Completeness Relation#^prop-58-1|Proposition §58.1: Finite Sums of Outer Products are Projections]]: 1 later result
+- [[§58 The Completeness Relation#^thm-58-2|Theorem §58.2: The Completeness Relation]]: 1 later result
+- [[§59 Position Eigenstates and Continuous Resolutions#^prop-59-1|Proposition §59.1: Orthonormal Sets in Separable Spaces are Countable]]: 1 later result
+- [[§60 Bound States Need Not Be Complete꞉ Hydrogen#^thm-60-1|Theorem §60.1: Spectrum of the Hydrogen Atom]]: 1 later result

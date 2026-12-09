@@ -212,7 +212,7 @@ Banach's theorem (Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]]) follows at o
 
 ^pf-41-3
 
-*Uses:* [[§30 Boundedness and Continuity#^prop-30-2|§30.2]], [[§39 Solving Mx = y#^thm-39-2|§39.2]]
+*Uses:* [[§39 Solving Mx = y#^thm-39-2|§39.2]], [[§30 Boundedness and Continuity#^prop-30-2|§30.2]]
 
 In other words, if both norms are complete and one of them is stronger than the other, then they are equivalent: two complete norms cannot be strictly comparable. (Compare Theorem [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]: in finite dimensions all norms are equivalent, with no assumption. Lax states the theorem for two complete norms that are *compatible*, that is, a sequence converging in both norms has the same limit in both; comparability implies compatibility. He proves it from the closed graph theorem, the reverse of the order here.)
 

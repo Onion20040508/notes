@@ -2,14 +2,14 @@
 type: section
 subject: "[[Functional Analysis]]"
 chapter: 9
-section: 48
+section: 49
 tags: [functional-analysis, math556]
 ---
-← [[§47 Weak and Strong Analyticity]] · ↑ [[· 9 Spectral Theory]] · [[§49 Elementary Spectral Theory]] →
+← [[§48 Weak and Strong Analyticity]] · ↑ [[· 9 Spectral Theory]] · [[§50 Elementary Spectral Theory]] →
 
 *Stage: maps — Thread: invertibility. $\lambda I - M$ can fail to be invertible by not being one-to-one, by having a dense range that is not everything, or by having a range that is not dense: point, continuous and residual spectrum.*
 
-*Lecture 21 (Tue Nov 17), second part. Source: the handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The definitions were checked against Lax §17.1, §20.1 and §32.1; the division of the spectrum into three parts and the two examples of [[§48 The Resolvent and the Spectrum|§48]] follow the lecture, and Lax does not use this division.*
+*Lecture 21 (Tue Nov 17), second part. Source: the handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The definitions were checked against Lax §17.1, §20.1 and §32.1; the division of the spectrum into three parts and the two examples of [[§49 The Resolvent and the Spectrum|§49]] follow the lecture, and Lax does not use this division.*
 
 ## Eigenvalues of Matrices
 
@@ -19,9 +19,9 @@ Let $A$ be an $n \times n$ matrix, acting as $A : \mathbb{R}^n \to \mathbb{R}^n$
 2. $\lambda I - A$ is not one-to-one;
 3. $\lambda I - A$ is not onto.
 
-(1) $\Leftrightarrow$ (2): $A x_0 = \lambda x_0$ means $(\lambda I - A) x_0 = 0$, and a linear map is one-to-one exactly when its null space is $\{0\}$. (2) $\Leftrightarrow$ (3): for a linear map of $\mathbb{R}^n$ to itself the dimensions of the null space and of the range add up to $n$ ([[§8 Null Spaces and Ranges#^ladr-3-21|LADR 3.21]]), so the null space is $\{0\}$ exactly when the range is all of $\mathbb{R}^n$. In infinite dimensions (2) and (3) are no longer equivalent. On $\ell^2$ the right shift $S$ (Example [[§45 Convergence of Operators#^ex-45-2|§45.2]]) is one-to-one, since $\|Sa\| = \|a\|$ (part (2) of that example), and not onto, since every $Sa$ has first entry $0$, so $(1, 0, 0, \ldots) \notin R(S)$. The left shift $T$ (Example [[§45 Convergence of Operators#^ex-45-1|§45.1]]) is onto, since $T(Sa) = a$ for every $a \in \ell^2$, and not one-to-one, since $T(1, 0, 0, \ldots) = 0$. (Example [[§49 Elementary Spectral Theory#^ex-49-1|§49.1]] in [[§49 Elementary Spectral Theory|§49]] returns to this.) This is why the eigenvalues have to be replaced by a larger set.
+(1) $\Leftrightarrow$ (2): $A x_0 = \lambda x_0$ means $(\lambda I - A) x_0 = 0$, and a linear map is one-to-one exactly when its null space is $\{0\}$. (2) $\Leftrightarrow$ (3): for a linear map of $\mathbb{R}^n$ to itself the dimensions of the null space and of the range add up to $n$ ([[§8 Null Spaces and Ranges#^ladr-3-21|LADR 3.21]]), so the null space is $\{0\}$ exactly when the range is all of $\mathbb{R}^n$. In infinite dimensions (2) and (3) are no longer equivalent. On $\ell^2$ the right shift $S$ (Example [[§46 Convergence of Operators#^ex-46-2|§46.2]]) is one-to-one, since $\|Sa\| = \|a\|$ (part (2) of that example), and not onto, since every $Sa$ has first entry $0$, so $(1, 0, 0, \ldots) \notin R(S)$. The left shift $T$ (Example [[§46 Convergence of Operators#^ex-46-1|§46.1]]) is onto, since $T(Sa) = a$ for every $a \in \ell^2$, and not one-to-one, since $T(1, 0, 0, \ldots) = 0$. (Example [[§50 Elementary Spectral Theory#^ex-50-1|§50.1]] in [[§50 Elementary Spectral Theory|§50]] returns to this.) This is why the eigenvalues have to be replaced by a larger set.
 
-> [!example] Example §48.1: Eigenvalues and Stability
+> [!example] Example §49.1: Eigenvalues and Stability
 > Let $A = (\lambda_0)$ be a $1 \times 1$ matrix, $\lambda_0 \in \mathbb{R}$, and consider the differential equation
 >
 > $$
@@ -39,7 +39,7 @@ Let $A$ be an $n \times n$ matrix, acting as $A : \mathbb{R}^n \to \mathbb{R}^n$
 >
 > The solutions $x(0)\, e^{\lambda_0 t}$ for the three signs of $\lambda_0$. (Not from lecture; figure added.)
 
-^ex-48-1
+^ex-49-1
 
 > [!remark]- Connections
 > - Equilibrium solutions and their stability for $x' = Ax$: [[§37 Homogeneous Linear Systems with Constant Coefficients#^def-37-2|ODE Def. §37.2]]; the scalar equation $y' = ry$: [[§9 Autonomous Differential Equations and Population Dynamics#^def-9-2|ODE Def. §9.2]].
@@ -53,7 +53,7 @@ Throughout this section $X$ is a Banach space over $\mathbb{C}$, and $M$ is one 
 
 Case (a) is contained in case (b), since continuous maps are closed (Example [[§39 Solving Mx = y#^ex-39-1|§39.1]]). The lecture states the definitions for (a) and notes that they apply to (b) as well. For $\lambda \in \mathbb{C}$, $\lambda I - M$ denotes the linear map $D(M) \to X$, $x \mapsto \lambda x - Mx$, where $I$ is the identity.
 
-> [!definition] Definition §48.1: Resolvent Set
+> [!definition] Definition §49.1: Resolvent Set
 > Let $X$ be a Banach space over $\mathbb{C}$ and $M \in \mathcal{L}(X, X)$ (or $M : D(M) \to X$ a closed linear map with $D(M) \subset X$). A number $\lambda \in \mathbb{C}$ belongs to $\rho(M)$ if $\lambda I - M$ is **invertible**, that is, if $\lambda I - M : X \to X$ (in the closed case, $\lambda I - M : D(M) \to X$) is one-to-one and onto:
 >
 > $$
@@ -64,7 +64,7 @@ Case (a) is contained in case (b), since continuous maps are closed (Example [[�
 >
 > *Lax: §17.1, definition after Thm 2 (for an element of a Banach algebra); §20.1, opening paragraph; §32.1, definition before Thm 5 (unbounded operators in a Hilbert space)*
 
-^def-48-1
+^def-49-1
 
 > [!remark]- Connections
 > - In finite dimensions: invertible means injective and surjective, [[§10 Invertibility and Isomorphisms#^ladr-3-63|LADR 3.63]], and there the two are equivalent, [[§10 Invertibility and Isomorphisms#^ladr-3-65|LADR 3.65]].
@@ -72,7 +72,7 @@ Case (a) is contained in case (b), since continuous maps are closed (Example [[�
 
 For $\lambda \in \rho(M)$ the inverse map $(\lambda I - M)^{-1} : X \to X$ exists and is linear. The definition does not ask the inverse to be bounded. It is bounded automatically; for a closed map this is the check that the lecture asks for, and the next lemma prepares it.
 
-> [!theorem] Lemma §48.1: Closed Maps: $\lambda I - T$ and $T^{-1}$ are Closed
+> [!theorem] Lemma §49.1: Closed Maps: $\lambda I - T$ and $T^{-1}$ are Closed
 > Let $X$ be a normed linear space over $\mathbb{C}$ and $T : D(T) \to X$ a closed linear map with $D(T) \subset X$.
 >
 > 1. For every $\lambda \in \mathbb{C}$ the map $\lambda I - T : D(T) \to X$ is closed.
@@ -80,7 +80,7 @@ For $\lambda \in \rho(M)$ the inverse map $(\lambda I - M)^{-1} : X \to X$ exist
 >
 > *Source: not from lecture · filled in*
 
-^lem-48-1
+^lem-49-1
 
 > [!proof]+ Proof
 > (1) Let $x_n \in D(T)$ with $x_n \to x$ in $X$ and $(\lambda I - T) x_n \to y$ in $X$. Then
@@ -93,11 +93,11 @@ For $\lambda \in \rho(M)$ the inverse map $(\lambda I - M)^{-1} : X \to X$ exist
 >
 > (2) $T^{-1}$ is linear: if $y_1 = Tx_1$ and $y_2 = Tx_2$, then $T(c_1 x_1 + c_2 x_2) = c_1 y_1 + c_2 y_2$, so $T^{-1}(c_1 y_1 + c_2 y_2) = c_1 x_1 + c_2 x_2$. Let $y_n \in R(T)$ with $y_n \to y$ in $X$ and $T^{-1} y_n \to x$ in $X$. Put $x_n = T^{-1} y_n \in D(T)$. Then $x_n \to x$ and $T x_n = y_n \to y$. Since $T$ is closed, $x \in D(T)$ and $Tx = y$. Hence $y \in R(T)$ and $T^{-1} y = x$, which is what Definition [[§39 Solving Mx = y#^def-39-5|§39.5]] asks of $T^{-1}$. (In terms of graphs: the graph of $T^{-1}$ is the graph of $T$ with the two components exchanged, and exchanging the components maps closed sets of $X \times X$ to closed sets.)
 
-^pf-48-1
+^pf-49-1
 
 *Uses:* [[§39 Solving Mx = y#^def-39-5|Def. §39.5]]
 
-> [!theorem] Proposition §48.2: The Inverse of $\lambda I - M$ is Bounded
+> [!theorem] Proposition §49.2: The Inverse of $\lambda I - M$ is Bounded
 > Let $X$ be a Banach space over $\mathbb{C}$, let $M \in \mathcal{L}(X, X)$ or $M : D(M) \to X$ a closed linear map with $D(M) \subset X$, and let $\lambda \in \rho(M)$. Then
 >
 > $$
@@ -106,22 +106,22 @@ For $\lambda \in \rho(M)$ the inverse map $(\lambda I - M)^{-1} : X \to X$ exist
 >
 > *Lax: §20.1, opening paragraph (for $M \in \mathcal{L}(X, X)$)*
 
-^prop-48-2
+^prop-49-2
 
 > [!proof]+ Proof
 > *$M \in \mathcal{L}(X, X)$.* Then $\lambda I - M \in \mathcal{L}(X, X)$, since $\mathcal{L}(X, X)$ is a linear space (Theorem [[§30 Boundedness and Continuity#^thm-30-8|§30.8]]). By assumption $\lambda I - M : X \to X$ is one-to-one and onto, and $X$ is a Banach space. By Banach's inverse mapping theorem (Theorem [[§39 Solving Mx = y#^thm-39-2|§39.2]]), which is a consequence of the open mapping theorem (Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-2|§41.2]]), $(\lambda I - M)^{-1}$ is a bounded linear map.
 >
-> *$M$ closed.* By Lemma [[§48 The Resolvent and the Spectrum#^lem-48-1|§48.1]](1), $\lambda I - M : D(M) \to X$ is a closed linear map. It is one-to-one, so by Lemma [[§48 The Resolvent and the Spectrum#^lem-48-1|§48.1]](2) its inverse $(\lambda I - M)^{-1}$ is a closed linear map with domain $R(\lambda I - M)$, and $R(\lambda I - M) = X$ because $\lambda I - M$ is onto. A closed linear map that is defined on all of the Banach space $X$, with values in the Banach space $X$, is bounded by the closed graph theorem (Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-4|§41.4]]). So $(\lambda I - M)^{-1} \in \mathcal{L}(X, X)$; its values lie in $D(M)$.
+> *$M$ closed.* By Lemma [[§49 The Resolvent and the Spectrum#^lem-49-1|§49.1]](1), $\lambda I - M : D(M) \to X$ is a closed linear map. It is one-to-one, so by Lemma [[§49 The Resolvent and the Spectrum#^lem-49-1|§49.1]](2) its inverse $(\lambda I - M)^{-1}$ is a closed linear map with domain $R(\lambda I - M)$, and $R(\lambda I - M) = X$ because $\lambda I - M$ is onto. A closed linear map that is defined on all of the Banach space $X$, with values in the Banach space $X$, is bounded by the closed graph theorem (Theorem [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-4|§41.4]]). So $(\lambda I - M)^{-1} \in \mathcal{L}(X, X)$; its values lie in $D(M)$.
 
-^pf-48-2
+^pf-49-2
 
-*Uses:* [[§30 Boundedness and Continuity#^thm-30-8|§30.8]], [[§39 Solving Mx = y#^thm-39-2|§39.2]], [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-2|§41.2]], [[§48 The Resolvent and the Spectrum#^lem-48-1|§48.1]], [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-4|§41.4]]
+*Uses:* [[§30 Boundedness and Continuity#^thm-30-8|§30.8]], [[§39 Solving Mx = y#^thm-39-2|§39.2]], [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-2|§41.2]], [[§49 The Resolvent and the Spectrum#^lem-49-1|§49.1]], [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-4|§41.4]]
 
 > [!remark]- Connections
 > - Tools: [[Banach's Inverse Mapping Theorem]] (bounded $M$), [[Closed Graph Theorem]] (closed $M$).
 
-> [!definition] Definition §48.2: Resolvent
-> Let $X$ and $M$ be as in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]]. For $\lambda \in \rho(M)$ put
+> [!definition] Definition §49.2: Resolvent
+> Let $X$ and $M$ be as in Definition [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]]. For $\lambda \in \rho(M)$ put
 >
 > $$
 > R(\lambda; M) = (\lambda I - M)^{-1} \in \mathcal{L}(X, X) .
@@ -131,15 +131,15 @@ For $\lambda \in \rho(M)$ the inverse map $(\lambda I - M)^{-1} : X \to X$ exist
 >
 > *Lax: §17.1, Thm 3(ii)*
 
-^def-48-2
+^def-49-2
 
 > [!remark]- Connections
-> - The resolvent is the function to which [[Dunford's Theorem]] and the analytic functions of [[§47 Weak and Strong Analyticity|§47]] are applied.
+> - The resolvent is the function to which [[Dunford's Theorem]] and the analytic functions of [[§48 Weak and Strong Analyticity|§48]] are applied.
 
-By Proposition [[§48 The Resolvent and the Spectrum#^prop-48-2|§48.2]] the resolvent indeed takes its values in $\mathcal{L}(X, X)$. (The letter $R$ also denotes ranges, as in $R(\lambda I - M)$; the resolvent is always written with the two arguments $\lambda; M$.)
+By Proposition [[§49 The Resolvent and the Spectrum#^prop-49-2|§49.2]] the resolvent indeed takes its values in $\mathcal{L}(X, X)$. (The letter $R$ also denotes ranges, as in $R(\lambda I - M)$; the resolvent is always written with the two arguments $\lambda; M$.)
 
-> [!definition] Definition §48.3: Spectrum
-> Let $X$ and $M$ be as in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]]. The **spectrum** of $M$ is the complement of the resolvent set,
+> [!definition] Definition §49.3: Spectrum
+> Let $X$ and $M$ be as in Definition [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]]. The **spectrum** of $M$ is the complement of the resolvent set,
 >
 > $$
 > \sigma(M) = \mathbb{C} \setminus \rho(M) = \{ \lambda \in \mathbb{C} : \lambda I - M \text{ is not invertible} \} .
@@ -147,25 +147,25 @@ By Proposition [[§48 The Resolvent and the Spectrum#^prop-48-2|§48.2]] the res
 >
 > *Lax: §17.1, definition after Thm 2; §32.3 (unbounded operators)*
 
-^def-48-3
+^def-49-3
 
 > [!remark] Remark: Invertible in $\mathcal{L}(X, X)$
-> Lax defines the resolvent set and the spectrum in his Chapter 17 for an element $M$ of a Banach algebra, where “invertible” means that there is an element $N$ of the algebra with $NM = MN = I$. For the algebra $\mathcal{L}(X, X)$ this agrees with the definition above. If such an $N \in \mathcal{L}(X, X)$ exists for $\lambda I - M$, then $\lambda I - M$ is one-to-one (apply $N$ to $(\lambda I - M)x = 0$) and onto ($y = (\lambda I - M)(Ny)$). Conversely, if $\lambda I - M$ is one-to-one and onto, then $N = (\lambda I - M)^{-1}$ belongs to $\mathcal{L}(X, X)$ by Proposition [[§48 The Resolvent and the Spectrum#^prop-48-2|§48.2]]. Lax makes the same point at the beginning of his §20.1.
+> Lax defines the resolvent set and the spectrum in his Chapter 17 for an element $M$ of a Banach algebra, where “invertible” means that there is an element $N$ of the algebra with $NM = MN = I$. For the algebra $\mathcal{L}(X, X)$ this agrees with the definition above. If such an $N \in \mathcal{L}(X, X)$ exists for $\lambda I - M$, then $\lambda I - M$ is one-to-one (apply $N$ to $(\lambda I - M)x = 0$) and onto ($y = (\lambda I - M)(Ny)$). Conversely, if $\lambda I - M$ is one-to-one and onto, then $N = (\lambda I - M)^{-1}$ belongs to $\mathcal{L}(X, X)$ by Proposition [[§49 The Resolvent and the Spectrum#^prop-49-2|§49.2]]. Lax makes the same point at the beginning of his §20.1.
 
-^rem-48-1
+^rem-49-1
 
-> [!theorem] Lemma §48.3: Approximate Solutions of $Mx = \lambda x$ Force $\lambda \in \sigma(M)$
-> Let $X$ and $M$ be as in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]], and $\lambda \in \mathbb{C}$.
+> [!theorem] Lemma §49.3: Approximate Solutions of $Mx = \lambda x$ Force $\lambda \in \sigma(M)$
+> Let $X$ and $M$ be as in Definition [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]], and $\lambda \in \mathbb{C}$.
 >
 > 1. If $\lambda \in \rho(M)$, then $\|x\| \le \|R(\lambda; M)\|\, \|(\lambda I - M) x\|$ for every $x \in D(M)$.
 > 2. If there are $x_n \in D(M)$, $n = 1, 2, \ldots$, with $\|x_n\| = 1$ and $\|(\lambda I - M) x_n\| \to 0$ as $n \to \infty$, then $\lambda \in \sigma(M)$.
 >
 > *Source: not from lecture · filled in*
 
-^lem-48-3
+^lem-49-3
 
 > [!proof]+ Proof
-> (1) Let $\lambda \in \rho(M)$ and $x \in D(M)$. By Definition [[§48 The Resolvent and the Spectrum#^def-48-2|§48.2]], $R(\lambda; M) = (\lambda I - M)^{-1}$ is the inverse of the one-to-one and onto map $\lambda I - M : D(M) \to X$, so $R(\lambda; M) (\lambda I - M) x = x$. By Proposition [[§48 The Resolvent and the Spectrum#^prop-48-2|§48.2]], $R(\lambda; M) \in \mathcal{L}(X, X)$. If $X = \{0\}$, then $x = 0$ and (1) holds trivially. Otherwise Proposition [[§30 Boundedness and Continuity#^prop-30-1|§30.1]](b), applied to $R(\lambda; M)$ and the vector $(\lambda I - M) x$, gives
+> (1) Let $\lambda \in \rho(M)$ and $x \in D(M)$. By Definition [[§49 The Resolvent and the Spectrum#^def-49-2|§49.2]], $R(\lambda; M) = (\lambda I - M)^{-1}$ is the inverse of the one-to-one and onto map $\lambda I - M : D(M) \to X$, so $R(\lambda; M) (\lambda I - M) x = x$. By Proposition [[§49 The Resolvent and the Spectrum#^prop-49-2|§49.2]], $R(\lambda; M) \in \mathcal{L}(X, X)$. If $X = \{0\}$, then $x = 0$ and (1) holds trivially. Otherwise Proposition [[§30 Boundedness and Continuity#^prop-30-1|§30.1]](b), applied to $R(\lambda; M)$ and the vector $(\lambda I - M) x$, gives
 >
 > $$
 > \|x\| = \|R(\lambda; M) (\lambda I - M) x\| \le \|R(\lambda; M)\|\, \|(\lambda I - M) x\| .
@@ -177,18 +177,18 @@ By Proposition [[§48 The Resolvent and the Spectrum#^prop-48-2|§48.2]] the res
 > 1 = \|x_n\| \le \|R(\lambda; M)\|\, \|(\lambda I - M) x_n\| \longrightarrow 0 \qquad (n \to \infty) ,
 > $$
 >
-> which is impossible. Hence $\lambda \notin \rho(M)$, that is, $\lambda \in \sigma(M)$ by Definition [[§48 The Resolvent and the Spectrum#^def-48-3|§48.3]].
+> which is impossible. Hence $\lambda \notin \rho(M)$, that is, $\lambda \in \sigma(M)$ by Definition [[§49 The Resolvent and the Spectrum#^def-49-3|§49.3]].
 
-^pf-48-3
+^pf-49-3
 
-*Uses:* [[§48 The Resolvent and the Spectrum#^def-48-2|Def. §48.2]], [[§48 The Resolvent and the Spectrum#^prop-48-2|§48.2]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§48 The Resolvent and the Spectrum#^def-48-3|Def. §48.3]]
+*Uses:* [[§49 The Resolvent and the Spectrum#^def-49-2|Def. §49.2]], [[§49 The Resolvent and the Spectrum#^prop-49-2|§49.2]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§49 The Resolvent and the Spectrum#^def-49-3|Def. §49.3]]
 
 ## Classifying the Spectrum
 
 Let $\lambda \in \sigma(M)$, so that $\lambda I - M : D(M) \to X$ is not invertible. Either $\lambda I - M$ is not one-to-one; or it is one-to-one and not onto, and then its range may or may not be dense in $X$. The spectrum is divided accordingly.
 
-> [!definition] Definition §48.4: Eigenvalue and Eigenvector
-> Let $X$ and $M$ be as in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]], and $\lambda \in \mathbb{C}$. If there is $x_0 \in D(M)$, $x_0 \neq 0$, such that
+> [!definition] Definition §49.4: Eigenvalue and Eigenvector
+> Let $X$ and $M$ be as in Definition [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]], and $\lambda \in \mathbb{C}$. If there is $x_0 \in D(M)$, $x_0 \neq 0$, such that
 >
 > $$
 > (\lambda I - M) x_0 = 0 , \qquad \text{that is,} \qquad M x_0 = \lambda x_0 ,
@@ -198,13 +198,13 @@ Let $\lambda \in \sigma(M)$, so that $\lambda I - M : D(M) \to X$ is not inverti
 >
 > *Lax: §20.1, after Corollary 1 of Thm 3*
 
-^def-48-4
+^def-49-4
 
 > [!remark]- Connections
 > - In finite dimensions: eigenvalue [[§14 Invariant Subspaces#^ladr-5-5|LADR 5.5]], equivalent conditions [[§14 Invariant Subspaces#^ladr-5-7|LADR 5.7]], eigenvector [[§14 Invariant Subspaces#^ladr-5-8|LADR 5.8]].
 
-> [!definition] Definition §48.5: Point Spectrum
-> Let $X$ and $M$ be as in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]]. The **point spectrum** of $M$ is the set of its eigenvalues (Definition [[§48 The Resolvent and the Spectrum#^def-48-4|§48.4]]),
+> [!definition] Definition §49.5: Point Spectrum
+> Let $X$ and $M$ be as in Definition [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]]. The **point spectrum** of $M$ is the set of its eigenvalues (Definition [[§49 The Resolvent and the Spectrum#^def-49-4|§49.4]]),
 >
 > $$
 > \sigma_p(M) = \{ \text{eigenvalues of } M \} .
@@ -212,30 +212,30 @@ Let $\lambda \in \sigma(M)$, so that $\lambda I - M : D(M) \to X$ is not inverti
 >
 > Equivalently, $\lambda \in \sigma_p(M)$ if and only if $\lambda I - M$ is not one-to-one.
 
-^def-48-5
+^def-49-5
 
 (A linear map is one-to-one exactly when its null space is $\{0\}$, and the eigenvectors for $\lambda$ are the nonzero elements of the null space of $\lambda I - M$.)
 
-> [!definition] Definition §48.6: Continuous Spectrum
-> Let $X$ and $M$ be as in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]]. A number $\lambda \in \mathbb{C}$ belongs to the **continuous spectrum** $\sigma_c(M)$ of $M$ if $\lambda I - M$ is one-to-one but not onto, and its range is dense in $X$:
+> [!definition] Definition §49.6: Continuous Spectrum
+> Let $X$ and $M$ be as in Definition [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]]. A number $\lambda \in \mathbb{C}$ belongs to the **continuous spectrum** $\sigma_c(M)$ of $M$ if $\lambda I - M$ is one-to-one but not onto, and its range is dense in $X$:
 >
 > $$
 > R(\lambda I - M) \neq X \qquad \text{but} \qquad \overline{R(\lambda I - M)} = X .
 > $$
 
-^def-48-6
+^def-49-6
 
-> [!definition] Definition §48.7: Residual Spectrum
-> Let $X$ and $M$ be as in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]]. A number $\lambda \in \mathbb{C}$ belongs to the **residual spectrum** $\sigma_r(M)$ of $M$ if $\lambda I - M$ is one-to-one and its range is not dense in $X$:
+> [!definition] Definition §49.7: Residual Spectrum
+> Let $X$ and $M$ be as in Definition [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]]. A number $\lambda \in \mathbb{C}$ belongs to the **residual spectrum** $\sigma_r(M)$ of $M$ if $\lambda I - M$ is one-to-one and its range is not dense in $X$:
 >
 > $$
 > \overline{R(\lambda I - M)} \subsetneq X .
 > $$
 
-^def-48-7
+^def-49-7
 
-> [!theorem] Proposition §48.4: The Three Parts of the Spectrum
-> Let $X$ and $M$ be as in Definition [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]]. Then
+> [!theorem] Proposition §49.4: The Three Parts of the Spectrum
+> Let $X$ and $M$ be as in Definition [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]]. Then
 >
 > $$
 > \sigma(M) = \sigma_p(M) \cup \sigma_c(M) \cup \sigma_r(M) ,
@@ -243,7 +243,7 @@ Let $\lambda \in \sigma(M)$, so that $\lambda I - M : D(M) \to X$ is not inverti
 >
 > and the three sets $\sigma_p(M)$, $\sigma_c(M)$, $\sigma_r(M)$ are pairwise disjoint.
 
-^prop-48-4
+^prop-49-4
 
 > [!proof]+ Proof
 > Let $\lambda \in \mathbb{C}$ and $T = \lambda I - M : D(M) \to X$. Exactly one of the following four cases holds:
@@ -253,17 +253,17 @@ Let $\lambda \in \sigma(M)$, so that $\lambda I - M : D(M) \to X$ is not inverti
 > - (iii) $T$ is one-to-one, $R(T) \neq X$ and $\overline{R(T)} = X$;
 > - (iv) $T$ is one-to-one and $\overline{R(T)} \neq X$.
 >
-> Indeed, if $T$ is one-to-one, then either $\overline{R(T)} \neq X$, which is (iv), or $\overline{R(T)} = X$, and then either $R(T) = X$ or $R(T) \neq X$; in case (iv) also $R(T) \neq X$, because $R(T) \subset \overline{R(T)}$. By Definitions [[§48 The Resolvent and the Spectrum#^def-48-1|§48.1]], [[§48 The Resolvent and the Spectrum#^def-48-5|§48.5]], [[§48 The Resolvent and the Spectrum#^def-48-6|§48.6]] and [[§48 The Resolvent and the Spectrum#^def-48-7|§48.7]], the four cases are $\lambda \in \sigma_p(M)$, $\lambda \in \rho(M)$, $\lambda \in \sigma_c(M)$ and $\lambda \in \sigma_r(M)$, in this order. So $\mathbb{C}$ is the disjoint union of $\rho(M)$, $\sigma_p(M)$, $\sigma_c(M)$ and $\sigma_r(M)$, and $\sigma(M) = \mathbb{C} \setminus \rho(M)$ (Definition [[§48 The Resolvent and the Spectrum#^def-48-3|§48.3]]) is the disjoint union of the last three.
+> Indeed, if $T$ is one-to-one, then either $\overline{R(T)} \neq X$, which is (iv), or $\overline{R(T)} = X$, and then either $R(T) = X$ or $R(T) \neq X$; in case (iv) also $R(T) \neq X$, because $R(T) \subset \overline{R(T)}$. By Definitions [[§49 The Resolvent and the Spectrum#^def-49-1|§49.1]], [[§49 The Resolvent and the Spectrum#^def-49-5|§49.5]], [[§49 The Resolvent and the Spectrum#^def-49-6|§49.6]] and [[§49 The Resolvent and the Spectrum#^def-49-7|§49.7]], the four cases are $\lambda \in \sigma_p(M)$, $\lambda \in \rho(M)$, $\lambda \in \sigma_c(M)$ and $\lambda \in \sigma_r(M)$, in this order. So $\mathbb{C}$ is the disjoint union of $\rho(M)$, $\sigma_p(M)$, $\sigma_c(M)$ and $\sigma_r(M)$, and $\sigma(M) = \mathbb{C} \setminus \rho(M)$ (Definition [[§49 The Resolvent and the Spectrum#^def-49-3|§49.3]]) is the disjoint union of the last three.
 
-^pf-48-4
+^pf-49-4
 
-*Uses:* [[§48 The Resolvent and the Spectrum#^def-48-1|Def. §48.1]], [[§48 The Resolvent and the Spectrum#^def-48-5|Def. §48.5]], [[§48 The Resolvent and the Spectrum#^def-48-6|Def. §48.6]], [[§48 The Resolvent and the Spectrum#^def-48-7|Def. §48.7]], [[§48 The Resolvent and the Spectrum#^def-48-3|Def. §48.3]]
+*Uses:* [[§49 The Resolvent and the Spectrum#^def-49-1|Def. §49.1]], [[§49 The Resolvent and the Spectrum#^def-49-5|Def. §49.5]], [[§49 The Resolvent and the Spectrum#^def-49-6|Def. §49.6]], [[§49 The Resolvent and the Spectrum#^def-49-7|Def. §49.7]], [[§49 The Resolvent and the Spectrum#^def-49-3|Def. §49.3]]
 
 ![[m556-48-2.svg]]
 
 Where a number $\lambda \in \mathbb{C}$ falls: three questions about the map $\lambda I - M$ sort $\mathbb{C}$ into the resolvent set (blue) and the three parts of the spectrum (red). (Not from lecture; figure added.)
 
-> [!example] Example §48.2: The Spectrum of a Matrix
+> [!example] Example §49.2: The Spectrum of a Matrix
 > Let $X = \mathbb{C}^n$ and let $A$ be an $n \times n$ matrix with complex entries, acting by $x \mapsto Ax$. A linear map of $\mathbb{C}^n$ to itself is one-to-one if and only if it is onto (as for $\mathbb{R}^n$ at the beginning of this section). So if $\lambda I - A$ is one-to-one, then $\lambda \in \rho(A)$: the cases of $\sigma_c$ and $\sigma_r$ do not occur, and
 >
 > $$
@@ -274,7 +274,7 @@ Where a number $\lambda \in \mathbb{C}$ falls: three questions about the map $\l
 >
 > *Source: not from lecture · filled in*
 
-^ex-48-2
+^ex-49-2
 
 > [!remark]- Connections
 > - Every operator on a finite-dimensional complex space has an eigenvalue: [[§15 The Minimal Polynomial#^ladr-5-19|LADR 5.19]].
@@ -282,24 +282,24 @@ Where a number $\lambda \in \mathbb{C}$ falls: three questions about the map $\l
 > [!remark] Remark: Other Uses of the Names
 > Lax does not divide the spectrum in this way. At the beginning of §20.1 he only distinguishes the two ways in which a map can fail to be invertible, (a) not one-to-one and (b) not onto; at the end of §20.1 (after Corollary 1 of Thm 3) he remarks that in an infinite-dimensional space (b) can hold without (a), so that a point of the spectrum need not be an eigenvalue. The “absolutely continuous, singular and point spectra” of his §31.4 are a different division: there a symmetric operator on a Hilbert space is decomposed according to the Lebesgue decomposition of its spectral measures. The two uses of the words “point” and “continuous” should not be identified.
 
-^rem-48-2
+^rem-49-2
 
 ## Multiplication by $t$: Two Examples
 
-In finite dimensions only the point spectrum occurs (Example [[§48 The Resolvent and the Spectrum#^ex-48-2|§48.2]]). The next two examples show that the other two parts occur for one of the simplest operators, multiplication by the variable: on $C[0,1]$ its spectrum is purely residual, and on $L^2[0,1]$ it is purely continuous. In both examples the functions are complex-valued, and
+In finite dimensions only the point spectrum occurs (Example [[§49 The Resolvent and the Spectrum#^ex-49-2|§49.2]]). The next two examples show that the other two parts occur for one of the simplest operators, multiplication by the variable: on $C[0,1]$ its spectrum is purely residual, and on $L^2[0,1]$ it is purely continuous. In both examples the functions are complex-valued, and
 
 $$
 (Mf)(t) = t f(t) , \qquad \bigl( (\lambda I - M) f \bigr)(t) = \lambda f(t) - t f(t) = (\lambda - t) f(t) \qquad (t \in [0,1],\ \lambda \in \mathbb{C}) .
 $$
 
-> [!example] Example §48.3: Multiplication by $t$ on $C[0,1]$
+> [!example] Example §49.3: Multiplication by $t$ on $C[0,1]$
 > Let $X = C[0,1]$ with the norm $\|f\| = \max_{t \in [0,1]} |f(t)|$, and let $M f(t) = t f(t)$. Then $M : C[0,1] \to C[0,1]$, $M \in \mathcal{L}(C[0,1], C[0,1])$ with $\|M\| \le 1$, and
 >
 > $$
 > \rho(M) = \mathbb{C} \setminus [0,1] , \qquad \sigma(M) = [0,1] = \sigma_r(M) , \qquad \sigma_p(M) = \sigma_c(M) = \varnothing .
 > $$
 
-^ex-48-3
+^ex-49-3
 
 > [!proof]+ Proof
 > **$M$ is bounded.** For $f \in C[0,1]$ the function $t f(t)$ is continuous, and $|t f(t)| \le |f(t)| \le \|f\|$ for $t \in [0,1]$. So $\|Mf\| \le \|f\|$, and $\|M\| \le 1$ (Proposition [[§30 Boundedness and Continuity#^prop-30-1|§30.1]](c)). (In fact $\|M\| = 1$: for $f \equiv 1$, $\|Mf\| = \max_t t = 1$.)
@@ -328,26 +328,26 @@ $$
 > \overline{R(\lambda_0 I - M)} \subset \{ g \in C[0,1] : g(\lambda_0) = 0 \} \subsetneq C[0,1] .
 > $$
 >
-> By Definition [[§48 The Resolvent and the Spectrum#^def-48-7|§48.7]], $\lambda_0 \in \sigma_r(M)$.
+> By Definition [[§49 The Resolvent and the Spectrum#^def-49-7|§49.7]], $\lambda_0 \in \sigma_r(M)$.
 >
-> **Conclusion.** $\mathbb{C} \setminus [0,1] \subset \rho(M)$ and $[0,1] \subset \sigma_r(M) \subset \sigma(M) = \mathbb{C} \setminus \rho(M)$. Hence $\rho(M) = \mathbb{C} \setminus [0,1]$ and $\sigma_r(M) = [0,1] = \sigma(M)$; by Proposition [[§48 The Resolvent and the Spectrum#^prop-48-4|§48.4]], $\sigma_p(M)$ and $\sigma_c(M)$ are empty.
+> **Conclusion.** $\mathbb{C} \setminus [0,1] \subset \rho(M)$ and $[0,1] \subset \sigma_r(M) \subset \sigma(M) = \mathbb{C} \setminus \rho(M)$. Hence $\rho(M) = \mathbb{C} \setminus [0,1]$ and $\sigma_r(M) = [0,1] = \sigma(M)$; by Proposition [[§49 The Resolvent and the Spectrum#^prop-49-4|§49.4]], $\sigma_p(M)$ and $\sigma_c(M)$ are empty.
 
-^pf-ex-48-3
+^pf-ex-49-3
 
-*Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§11 Normed Linear Spaces#^def-11-7|Def. §11.7]], [[§48 The Resolvent and the Spectrum#^def-48-7|Def. §48.7]], [[§48 The Resolvent and the Spectrum#^prop-48-4|§48.4]]
+*Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§11 Normed Linear Spaces#^def-11-7|Def. §11.7]], [[§49 The Resolvent and the Spectrum#^def-49-7|Def. §49.7]], [[§49 The Resolvent and the Spectrum#^prop-49-4|§49.4]]
 
 ![[m556-48-3.svg]]
 
 Why the range is not dense in $C[0,1]$: every $g$ in the range vanishes at $\lambda_0$, so $\|1 - g\| \ge |1 - g(\lambda_0)| = 1$, however narrow the notch of $g$ at $\lambda_0$ is. In the maximum norm the constant $1$ stays at distance $1$ from the range. (Not from lecture; figure added.)
 
-> [!example] Example §48.4: Multiplication by $t$ on $L^2[0,1]$
+> [!example] Example §49.4: Multiplication by $t$ on $L^2[0,1]$
 > Let $X = L^2[0,1]$ and $M f(t) = t f(t)$. Then $M : L^2[0,1] \to L^2[0,1]$, $M \in \mathcal{L}(L^2[0,1], L^2[0,1])$ with $\|M\| \le 1$, and
 >
 > $$
 > \rho(M) = \mathbb{C} \setminus [0,1] , \qquad \sigma(M) = [0,1] = \sigma_c(M) , \qquad \sigma_p(M) = \sigma_r(M) = \varnothing .
 > $$
 
-^ex-48-4
+^ex-49-4
 
 > [!proof]+ Proof
 > **$M$ is bounded.** If $f = \tilde f$ almost everywhere, then $t f(t) = t \tilde f(t)$ almost everywhere, so $M$ is defined on the elements of $L^2[0,1]$. Since $|t f(t)| \le |f(t)|$ on $[0,1]$, $\|Mf\|_{L^2} \le \|f\|_{L^2}$, so $M \in \mathcal{L}(L^2[0,1], L^2[0,1])$ with $\|M\| \le 1$.
@@ -400,23 +400,23 @@ Why the range is not dense in $C[0,1]$: every $g$ in the range vanishes at $\lam
 > \int \frac{dt}{|\lambda_0 - t|^2} = \int_0^{1/2} \frac{ds}{s^2} = \lim_{a \to 0^+} \Bigl( \frac1a - 2 \Bigr) = \infty .
 > $$
 >
-> So no $f \in L^2[0,1]$ solves $(\lambda_0 I - M) f = 1$: the constant $1$ is not in $R(\lambda_0 I - M)$. By Definition [[§48 The Resolvent and the Spectrum#^def-48-6|§48.6]], $\lambda_0 \in \sigma_c(M)$.
+> So no $f \in L^2[0,1]$ solves $(\lambda_0 I - M) f = 1$: the constant $1$ is not in $R(\lambda_0 I - M)$. By Definition [[§49 The Resolvent and the Spectrum#^def-49-6|§49.6]], $\lambda_0 \in \sigma_c(M)$.
 >
-> **Conclusion.** $\mathbb{C} \setminus [0,1] \subset \rho(M)$ and $[0,1] \subset \sigma_c(M) \subset \sigma(M)$. Hence $\rho(M) = \mathbb{C} \setminus [0,1]$ and $\sigma(M) = \sigma_c(M) = [0,1]$; by Proposition [[§48 The Resolvent and the Spectrum#^prop-48-4|§48.4]], $\sigma_p(M)$ and $\sigma_r(M)$ are empty.
+> **Conclusion.** $\mathbb{C} \setminus [0,1] \subset \rho(M)$ and $[0,1] \subset \sigma_c(M) \subset \sigma(M)$. Hence $\rho(M) = \mathbb{C} \setminus [0,1]$ and $\sigma(M) = \sigma_c(M) = [0,1]$; by Proposition [[§49 The Resolvent and the Spectrum#^prop-49-4|§49.4]], $\sigma_p(M)$ and $\sigma_r(M)$ are empty.
 
-^pf-ex-48-4
+^pf-ex-49-4
 
-*Uses:* [[§48 The Resolvent and the Spectrum#^def-48-6|Def. §48.6]], [[§48 The Resolvent and the Spectrum#^prop-48-4|§48.4]]
+*Uses:* [[§49 The Resolvent and the Spectrum#^def-49-6|Def. §49.6]], [[§49 The Resolvent and the Spectrum#^prop-49-4|§49.4]]
 
 > [!remark]- Connections
 > - Method: [[Functional Analysis Problem-Solving Techniques#^rem-t34|Technique 34]] (cut off near the singularity).
-> - The same operator on $L^2(\mathbb{R})$ has no eigenvectors: [[§57 Position Eigenstates and Continuous Resolutions#^prop-57-3|Prop. §57.3]].
+> - The same operator on $L^2(\mathbb{R})$ has no eigenvectors: [[§59 Position Eigenstates and Continuous Resolutions#^prop-59-3|Prop. §59.3]].
 
 ![[m556-48-5.svg]]
 
 The spectrum of multiplication by $t$ is the interval $[0,1]$ of the values of $t$, both on $C[0,1]$ and on $L^2[0,1]$. For $\lambda$ off the interval, $d = \operatorname{dist}(\lambda, [0,1])$ is the smallest value of $|\lambda - t|$, and the inverse is division by $\lambda - t$, of norm at most $\frac1d$. (Not from lecture; figure added.)
 
-> [!theorem] Proposition §48.5: Approximate Eigenvectors of Multiplication by $t$
+> [!theorem] Proposition §49.5: Approximate Eigenvectors of Multiplication by $t$
 > Let $M f(t) = t f(t)$ on $L^2[0,1]$ and $\lambda_0 \in [0,1]$. For $0 < \varepsilon \le \frac12$ let $J_\varepsilon = [0,1] \cap [\lambda_0 - \varepsilon, \lambda_0 + \varepsilon]$, an interval of length $|J_\varepsilon| \ge \varepsilon$, and
 >
 > $$
@@ -427,7 +427,7 @@ The spectrum of multiplication by $t$ is the interval $[0,1]$ of the values of $
 >
 > *Source: not from lecture · filled in*
 
-^prop-48-5
+^prop-49-5
 
 > [!proof]+ Proof
 > $\|\varphi_\varepsilon\|_{L^2}^2 = \frac{1}{|J_\varepsilon|} \int_{J_\varepsilon} dt = 1$. On $J_\varepsilon$, $|\lambda_0 - t| \le \varepsilon$, so
@@ -438,24 +438,24 @@ The spectrum of multiplication by $t$ is the interval $[0,1]$ of the values of $
 >
 > If $\|f\|_{L^2} \le c\, \|(\lambda_0 I - M) f\|_{L^2}$ held for all $f$, then $f = \varphi_\varepsilon$ would give $1 \le c\, \varepsilon$ for every $\varepsilon \in (0, \frac12]$, which is false for $\varepsilon < \frac1c$.
 
-^pf-48-5
+^pf-49-5
 
 > [!remark] Remark: Reading the Approximate Eigenvectors
-> The functions $\varphi_\varepsilon$ are unit vectors with $M \varphi_\varepsilon - \lambda_0 \varphi_\varepsilon \to 0$: they satisfy the eigenvalue equation up to an error that tends to $0$, although no eigenvector exists. Through Lemma [[§48 The Resolvent and the Spectrum#^lem-48-3|§48.3]](2), applied to $x_n = \varphi_{1/(2n)}$, the proposition gives a second reason why $\lambda_0 \in \sigma(M)$, without looking at the range: the bound that the proposition excludes is the bound $\|f\| \le \|R(\lambda_0; M)\|\, \|(\lambda_0 I - M) f\|$ that Lemma [[§48 The Resolvent and the Spectrum#^lem-48-3|§48.3]](1) gives for $\lambda_0 \in \rho(M)$.
+> The functions $\varphi_\varepsilon$ are unit vectors with $M \varphi_\varepsilon - \lambda_0 \varphi_\varepsilon \to 0$: they satisfy the eigenvalue equation up to an error that tends to $0$, although no eigenvector exists. Through Lemma [[§49 The Resolvent and the Spectrum#^lem-49-3|§49.3]](2), applied to $x_n = \varphi_{1/(2n)}$, the proposition gives a second reason why $\lambda_0 \in \sigma(M)$, without looking at the range: the bound that the proposition excludes is the bound $\|f\| \le \|R(\lambda_0; M)\|\, \|(\lambda_0 I - M) f\|$ that Lemma [[§49 The Resolvent and the Spectrum#^lem-49-3|§49.3]](1) gives for $\lambda_0 \in \rho(M)$.
 
-^rem-48-3
+^rem-49-3
 
 > [!remark] Remark: What the Examples Show
-> In both examples $\sigma_p(M) = \varnothing$: multiplication by $t$ has no eigenvectors, yet its spectrum is the whole interval of the values of $t$. The spectrum, not the set of eigenvalues, is the right generalization of the eigenvalues of a matrix. Which part of the spectrum the interval $[0,1]$ is depends on the space. In $C[0,1]$ every function in the range vanishes at $\lambda_0$; this is a closed condition, and the range is far from dense. In $L^2[0,1]$ a single point does not matter, and the range is dense. In both cases $\sigma(M)$ is a nonempty, closed and bounded set, as it is for every bounded operator on a Banach space $X \neq \{0\}$ over $\mathbb{C}$ (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]]). Lax's Chapter 20 computes the spectra of further operators: shifts (§20.2), Volterra integral operators (§20.3) and the Fourier transform (§20.4).
+> In both examples $\sigma_p(M) = \varnothing$: multiplication by $t$ has no eigenvectors, yet its spectrum is the whole interval of the values of $t$. The spectrum, not the set of eigenvalues, is the right generalization of the eigenvalues of a matrix. Which part of the spectrum the interval $[0,1]$ is depends on the space. In $C[0,1]$ every function in the range vanishes at $\lambda_0$; this is a closed condition, and the range is far from dense. In $L^2[0,1]$ a single point does not matter, and the range is dense. In both cases $\sigma(M)$ is a nonempty, closed and bounded set, as it is for every bounded operator on a Banach space $X \neq \{0\}$ over $\mathbb{C}$ (Theorem [[§50 Elementary Spectral Theory#^thm-50-9|§50.9]]). Lax's Chapter 20 computes the spectra of further operators: shifts (§20.2), Volterra integral operators (§20.3) and the Fourier transform (§20.4).
 
-^rem-48-4
+^rem-49-4
 
 > [!remark] Remark: The Position Operator
-> In quantum mechanics multiplication by the coordinate on $L^2$ is the position operator ([[§57 Position Eigenstates and Continuous Resolutions|§57]], there on $L^2(\mathbb{R})$). Proposition [[§57 Position Eigenstates and Continuous Resolutions#^prop-57-3|§57.3]] of that section is the statement $\sigma_p(M) = \varnothing$. Example [[§48 The Resolvent and the Spectrum#^ex-48-4|§48.4]] says where the “position eigenvalues” of physics are: every $\lambda_0$ in the interval belongs to the spectrum, as a point of the continuous spectrum and not as an eigenvalue. The “eigenfunction” $\delta(t - \lambda_0)$ of the physics texts is not an element of $L^2$; what exists in $L^2$ are the approximate eigenvectors $\varphi_\varepsilon$ of Proposition [[§48 The Resolvent and the Spectrum#^prop-48-5|§48.5]], wave packets concentrated within $\varepsilon$ of $\lambda_0$.
+> In quantum mechanics multiplication by the coordinate on $L^2$ is the position operator ([[§59 Position Eigenstates and Continuous Resolutions|§59]], there on $L^2(\mathbb{R})$). Proposition [[§59 Position Eigenstates and Continuous Resolutions#^prop-59-3|§59.3]] of that section is the statement $\sigma_p(M) = \varnothing$. Example [[§49 The Resolvent and the Spectrum#^ex-49-4|§49.4]] says where the “position eigenvalues” of physics are: every $\lambda_0$ in the interval belongs to the spectrum, as a point of the continuous spectrum and not as an eigenvalue. The “eigenfunction” $\delta(t - \lambda_0)$ of the physics texts is not an element of $L^2$; what exists in $L^2$ are the approximate eigenvectors $\varphi_\varepsilon$ of Proposition [[§49 The Resolvent and the Spectrum#^prop-49-5|§49.5]], wave packets concentrated within $\varepsilon$ of $\lambda_0$.
 
-^rem-48-5
+^rem-49-5
 
 > [!remark]- Connections
-> - Companion chapter: [[§57 Position Eigenstates and Continuous Resolutions|§57]] (position has no eigenvectors; the spectral projections of position).
+> - Companion chapter: [[§59 Position Eigenstates and Continuous Resolutions|§59]] (position has no eigenvectors; the spectral projections of position).
 > - Physics: position eigenkets and continuous spectra, [[§C2.1 Continuous Spectra and Position Eigenkets]].
 

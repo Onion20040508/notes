@@ -131,7 +131,7 @@ tags: [functional-analysis, math556]
 
 ^pf-23-2
 
-*Uses:* [[§22 Definition and Examples#^def-22-1|Def. §22.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§11 Normed Linear Spaces#^def-11-1|Def. §11.1]]
+*Uses:* [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§22 Definition and Examples#^def-22-1|Def. §22.1]], [[§11 Normed Linear Spaces#^def-11-1|Def. §11.1]]
 
 > [!remark]- Connections
 > - The finite-dimensional home: [[§20 Inner Products and Norms#^ladr-6-7|LADR 6.7]], [[§20 Inner Products and Norms#^ladr-6-9|LADR 6.9]], [[Triangle inequality|LADR 6.17]].

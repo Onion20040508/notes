@@ -23,7 +23,7 @@ tags: [functional-analysis, math556]
 ^def-31-1
 
 > [!remark]- Connections
-> - The same space is recalled in the companion chapter, with the norm as the smallest admissible constant (Proposition [[§30 Boundedness and Continuity#^prop-30-1|§30.1]]): [[§55 Bras, Kets, and the Riesz Map|§55]]; the other special case of [[§30 Boundedness and Continuity#^def-30-4|Def. §30.4]] used there, bounded operators on $H$ ([[§30 Boundedness and Continuity#^def-30-2|Def. §30.2]]): [[§56 The Completeness Relation|§56]].
+> - The same space is recalled in the companion chapter, with the norm as the smallest admissible constant (Proposition [[§30 Boundedness and Continuity#^prop-30-1|§30.1]]): [[§57 Bras, Kets, and the Riesz Map|§57]]; the other special case of [[§30 Boundedness and Continuity#^def-30-4|Def. §30.4]] used there, bounded operators on $H$ ([[§30 Boundedness and Continuity#^def-30-2|Def. §30.2]]): [[§58 The Completeness Relation|§58]].
 > - The algebraic dual in finite dimensions: [[§12 Duality#^ladr-3-108|LADR 3.108]], [[§12 Duality#^ladr-3-109|LADR 3.109]], [[§12 Duality#^ladr-3-110|LADR 3.110]]; [[§21 Linear Algebra Toolkit#^def-21-1|591 Def. §21.1]].
 
 > [!theorem] Corollary §31.1: The Dual is Always a Banach Space
@@ -68,10 +68,10 @@ tags: [functional-analysis, math556]
 
 ^pf-31-2
 
-*Uses:* [[§22 Definition and Examples#^def-22-1|Def. §22.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§31 Dual Spaces#^def-31-1|Def. §31.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]]
+*Uses:* [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]], [[§22 Definition and Examples#^def-22-1|Def. §22.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§31 Dual Spaces#^def-31-1|Def. §31.1]]
 
 > [!remark]- Connections
-> - This course's first statement, without norms: [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]]; the companion chapter's isometric Riesz map: [[§55 Bras, Kets, and the Riesz Map#^thm-55-1|§55.1]].
+> - This course's first statement, without norms: [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]]; the companion chapter's isometric Riesz map: [[§57 Bras, Kets, and the Riesz Map#^thm-57-1|§57.1]].
 > - Finite-dimensional home: [[Riesz representation theorem]] ([[§21 Orthonormal Bases#^ladr-6-42|LADR 6.42]]).
 
 > [!theorem] Corollary §31.3: The Riesz Map: $H' \cong H$
@@ -90,10 +90,10 @@ tags: [functional-analysis, math556]
 *Uses:* [[§31 Dual Spaces#^thm-31-2|§31.2]], [[§22 Definition and Examples#^def-22-1|Def. §22.1]]
 
 > [!remark]- Connections
-> - The same map in the companion chapter, in bra–ket notation: [[§55 Bras, Kets, and the Riesz Map#^thm-55-1|§55.1]].
+> - The same map in the companion chapter, in bra–ket notation: [[§57 Bras, Kets, and the Riesz Map#^thm-57-1|§57.1]].
 
 > [!remark] Remark
-> $R$ is an isometry, so the dual of a Hilbert space can be identified with the space itself, $H' = H$, through the Riesz representation. Over $\mathbb{C}$ the identification is conjugate-linear, which is harmless for norms and distances: $\|R(a) - R(b)\| = \|R(a - b)\| = \|a - b\|$. The companion chapter writes the same map in bra–ket notation (Theorem [[§55 Bras, Kets, and the Riesz Map#^thm-55-1|§55.1]]).
+> $R$ is an isometry, so the dual of a Hilbert space can be identified with the space itself, $H' = H$, through the Riesz representation. Over $\mathbb{C}$ the identification is conjugate-linear, which is harmless for norms and distances: $\|R(a) - R(b)\| = \|R(a - b)\| = \|a - b\|$. The companion chapter writes the same map in bra–ket notation (Theorem [[§57 Bras, Kets, and the Riesz Map#^thm-57-1|§57.1]]).
 
 ^rem-31-2
 
@@ -223,7 +223,7 @@ A dual norm computed by hand on a space that is not a Hilbert space. The space i
 
 ^pf-ex-31-2
 
-*Uses:* [[§19 The Function Spaces Lᵖ(Ω)#^lem-19-6|Lem. §19.6]]
+*Uses:* [[§19 The Function Spaces Lᵖ(Ω)#^lem-19-6|§19.6]], [[§19 The Function Spaces Lᵖ(Ω)#^lem-19-6|Lem. §19.6]]
 
 ## Null Spaces of Linear Functionals
 
@@ -278,7 +278,7 @@ Lemmas [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^l
 
 ^pf-31-7
 
-*Uses:* [[§31 Dual Spaces#^def-31-1|Def. §31.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Def. §26.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]], [[§11 Normed Linear Spaces#^def-11-6|Def. §11.6]], [[§11 Normed Linear Spaces#^def-11-4|Def. §11.4]], [[§11 Normed Linear Spaces#^def-11-1|Def. §11.1]]
+*Uses:* [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]], [[§31 Dual Spaces#^def-31-1|Def. §31.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Def. §26.1]], [[§11 Normed Linear Spaces#^def-11-6|Def. §11.6]], [[§11 Normed Linear Spaces#^def-11-4|Def. §11.4]], [[§11 Normed Linear Spaces#^def-11-1|Def. §11.1]]
 
 > [!remark]- Connections
 > - The Hilbert-space (⇒) direction: [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^lem-26-3|§26.3]]; “continuous iff bounded”: [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]] for functionals, [[§30 Boundedness and Continuity#^prop-30-2|§30.2]] for maps.

@@ -2,16 +2,16 @@
 type: section
 subject: "[[Functional Analysis]]"
 chapter: 9
-section: 47
+section: 48
 tags: [functional-analysis, math556]
 ---
-← [[§46 The Transpose]] · ↑ [[· 9 Spectral Theory]] · [[§48 The Resolvent and the Spectrum]] →
+← [[§47 The Transpose]] · ↑ [[· 9 Spectral Theory]] · [[§49 The Resolvent and the Spectrum]] →
 
 *Stage: maps — Thread: functionals. A Banach-space-valued function of a complex variable is analytic as soon as every bounded linear functional of it is (Dunford): Cauchy's integral formula for each functional, then the uniform boundedness principle.*
 
 *Lecture 21 (Tue Nov 17), first part. Source: the handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax §11.4.*
 
-The next section studies $(\lambda I - M)^{-1}$ as a function of the complex number $\lambda$; its values are bounded linear maps, elements of the Banach space $\mathcal{L}(X, X)$. To use complex analysis for such a function one has to say what “analytic” means when the values lie in a Banach space. As for convergence ([[§43 Weak and Weak-Star Convergence|§43]]), there are two candidates: one uses the norm, the other tests with bounded linear functionals. For convergence the two notions differ. For analyticity they agree, and this is the theorem of this section.
+The next section studies $(\lambda I - M)^{-1}$ as a function of the complex number $\lambda$; its values are bounded linear maps, elements of the Banach space $\mathcal{L}(X, X)$. To use complex analysis for such a function one has to say what “analytic” means when the values lie in a Banach space. As for convergence ([[§43 Weak Convergence|§43]]), there are two candidates: one uses the norm, the other tests with bounded linear functionals. For convergence the two notions differ. For analyticity they agree, and this is the theorem of this section.
 
 ## Analytic Functions with Values in a Banach Space
 
@@ -23,7 +23,7 @@ $$
 
 exists at every $z_0 \in D$.
 
-> [!definition] Definition §47.1: Strongly Analytic Function
+> [!definition] Definition §48.1: Strongly Analytic Function
 > Let $D \subset \mathbb{C}$ be open, let $X$ be a Banach space over $\mathbb{C}$, and let $f : D \to X$ be a Banach-space-valued function. $f$ is **analytic** on $D$, or **strongly analytic** on $D$, if for every fixed $z_0 \in D$ the limit
 >
 > $$
@@ -40,25 +40,25 @@ exists at every $z_0 \in D$.
 >
 > *Lax: §11.4, first definition*
 
-^def-47-1
+^def-48-1
 
 > [!remark]- Connections
 > - The scalar case: [[§25 Analytic Functions#^def-25-1|analytic function]], [[§19 Derivatives#^def-19-1|derivative]] (Complex Variables).
-> - The same two-way test for sequences: strong and weak convergence, [[§43 Weak and Weak-Star Convergence#^def-43-1|Def. §43.1]].
+> - The same two-way test for sequences: strong and weak convergence, [[§43 Weak Convergence#^def-43-1|Def. §43.1]].
 
-> [!definition] Definition §47.2: Weakly Analytic Function
+> [!definition] Definition §48.2: Weakly Analytic Function
 > Let $D \subset \mathbb{C}$ be open, let $X$ be a Banach space over $\mathbb{C}$, and let $f : D \to X$ be given. For every $\ell \in X' = \mathcal{L}(X, \mathbb{C})$ the composition $z \mapsto \ell(f(z))$ is a function from $D$ to $\mathbb{C}$. $f$ is **weakly analytic** on $D$ if for every $\ell \in X'$ the function $\ell(f(z))$ is analytic on $D$.
 >
 > *Lax: §11.4, second definition*
 
-^def-47-2
+^def-48-2
 
 > [!remark] Remark: Strong and Weak as for Convergence
-> The two definitions stand to each other as strong and weak convergence do (Definition [[§43 Weak and Weak-Star Convergence#^def-43-1|§43.1]]): the strong notion asks the difference quotients to converge in the norm of $X$, the weak notion only asks the numbers $\ell\bigl( \frac{f(z_0 + h) - f(z_0)}{h} \bigr)$ to converge, for each $\ell$ separately, and it does not ask the limits to come from one vector of $X$. For sequences the weak notion is strictly weaker in infinite dimensions (Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]]). For analyticity there is no gap (Theorem [[§47 Weak and Strong Analyticity#^thm-47-3|§47.3]]); Lax calls this a surprising result.
+> The two definitions stand to each other as strong and weak convergence do (Definition [[§43 Weak Convergence#^def-43-1|§43.1]]): the strong notion asks the difference quotients to converge in the norm of $X$, the weak notion only asks the numbers $\ell\bigl( \frac{f(z_0 + h) - f(z_0)}{h} \bigr)$ to converge, for each $\ell$ separately, and it does not ask the limits to come from one vector of $X$. For sequences the weak notion is strictly weaker in infinite dimensions (Example [[§43 Weak Convergence#^ex-43-1|§43.1]]). For analyticity there is no gap (Theorem [[§48 Weak and Strong Analyticity#^thm-48-3|§48.3]]); Lax calls this a surprising result.
 
-^rem-47-1
+^rem-48-1
 
-> [!example] Example §47.1: A Power Series with Values in $\ell^2$
+> [!example] Example §48.1: A Power Series with Values in $\ell^2$
 > Let $D = \{ z \in \mathbb{C} : |z| < 1 \}$, $X = \ell^2$ over $\mathbb{C}$ with entries numbered from $0$, and
 >
 > $$
@@ -100,25 +100,25 @@ exists at every $z_0 \in D$.
 >
 > where the series converges by the ratio test, since $r < 1$. Hence the difference quotients converge to $g(z)$ in the norm of $\ell^2$ as $h \to 0$.
 >
-> The weak check (2) takes two lines, because it only uses the theory of scalar power series; the strong check (3) needs an estimate that is uniform in the entries. Dunford's theorem (Theorem [[§47 Weak and Strong Analyticity#^thm-47-3|§47.3]]) says that (2) alone already gives (3).
+> The weak check (2) takes two lines, because it only uses the theory of scalar power series; the strong check (3) needs an estimate that is uniform in the entries. Dunford's theorem (Theorem [[§48 Weak and Strong Analyticity#^thm-48-3|§48.3]]) says that (2) alone already gives (3).
 >
 > *Source: not from lecture · filled in*
 
-^ex-47-1
+^ex-48-1
 
 > [!remark]- Connections
-> - Weak and strong convergence do differ in $\ell^2$: [[§43 Weak and Weak-Star Convergence#^ex-43-1|Ex. §43.1]] ($e_n \rightharpoonup 0$).
+> - Weak and strong convergence do differ in $\ell^2$: [[§43 Weak Convergence#^ex-43-1|Ex. §43.1]] ($e_n \rightharpoonup 0$).
 > - Scalar power series: [[§71★ Integration and Differentiation of Power Series]] (Complex Variables).
 
 ## Strong Analyticity Implies Weak Analyticity
 
-> [!theorem] Proposition §47.1: Strongly Analytic Functions are Weakly Analytic
-> Let $D \subset \mathbb{C}$ be open, $X$ a Banach space over $\mathbb{C}$, and $f : D \to X$ strongly analytic on $D$ (Definition [[§47 Weak and Strong Analyticity#^def-47-1|§47.1]]). Then $f$ is weakly analytic on $D$ (Definition [[§47 Weak and Strong Analyticity#^def-47-2|§47.2]]), and for every $\ell \in X'$ and every $z_0 \in D$ the derivative of the scalar function $\ell(f(z))$ at $z_0$ is $\ell(f'(z_0))$.
+> [!theorem] Proposition §48.1: Strongly Analytic Functions are Weakly Analytic
+> Let $D \subset \mathbb{C}$ be open, $X$ a Banach space over $\mathbb{C}$, and $f : D \to X$ strongly analytic on $D$ (Definition [[§48 Weak and Strong Analyticity#^def-48-1|§48.1]]). Then $f$ is weakly analytic on $D$ (Definition [[§48 Weak and Strong Analyticity#^def-48-2|§48.2]]), and for every $\ell \in X'$ and every $z_0 \in D$ the derivative of the scalar function $\ell(f(z))$ at $z_0$ is $\ell(f'(z_0))$.
 
-^prop-47-1
+^prop-48-1
 
 > [!proof]+ Proof
-> Let $\ell \in X'$ and $z_0 \in D$, and let $g(z_0) = f'(z_0)$ be the limit in Definition [[§47 Weak and Strong Analyticity#^def-47-1|§47.1]]. Since $\ell$ is linear,
+> Let $\ell \in X'$ and $z_0 \in D$, and let $g(z_0) = f'(z_0)$ be the limit in Definition [[§48 Weak and Strong Analyticity#^def-48-1|§48.1]]. Since $\ell$ is linear,
 >
 > $$
 > \frac{\ell(f(z_0 + h)) - \ell(f(z_0))}{h} = \ell\Bigl( \frac{f(z_0 + h) - f(z_0)}{h} \Bigr) .
@@ -126,9 +126,9 @@ exists at every $z_0 \in D$.
 >
 > Since $\ell \in X'$ is continuous (Proposition [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]]) and the argument on the right converges to $g(z_0)$ in $X$ as $h \to 0$, the right side converges to $\ell(g(z_0))$. Explicitly, $\bigl| \ell\bigl( \frac{f(z_0 + h) - f(z_0)}{h} \bigr) - \ell(g(z_0)) \bigr| \le \|\ell\|\, \bigl\| \frac{f(z_0 + h) - f(z_0)}{h} - g(z_0) \bigr\| \to 0$. So the limit defining the derivative of $\ell(f(z))$ at $z_0$ exists and equals $\ell(g(z_0))$. As $z_0 \in D$ and $\ell \in X'$ were arbitrary, $f$ is weakly analytic.
 
-^pf-47-1
+^pf-48-1
 
-*Uses:* [[§47 Weak and Strong Analyticity#^def-47-1|Def. §47.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]]
+*Uses:* [[§48 Weak and Strong Analyticity#^def-48-1|Def. §48.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]]
 
 ## Dunford's Theorem
 
@@ -145,7 +145,7 @@ $$
 
 The proof also uses that a family of vectors whose mutual distances become small has a limit, in the following form.
 
-> [!theorem] Lemma §47.2: A Cauchy Criterion for Limits as $h \to 0$
+> [!theorem] Lemma §48.2: A Cauchy Criterion for Limits as $h \to 0$
 > Let $X$ be a Banach space, $r > 0$, and let $q_h \in X$ be given for every $h \in \mathbb{C}$ with $0 < |h| < r$. Assume that for every $\varepsilon > 0$ there is $\delta \in (0, r]$ such that
 >
 > $$
@@ -156,7 +156,7 @@ The proof also uses that a family of vectors whose mutual distances become small
 >
 > *Source: not from lecture · filled in*
 
-^lem-47-2
+^lem-48-2
 
 > [!proof]+ Proof
 > For $n = 1, 2, \ldots$ let $h_n = \frac{r}{n+1}$, so that $0 < h_n \le \frac{r}{2} < r$ and $h_n \to 0$. *The sequence $\{q_{h_n}\}$ is Cauchy:* given $\varepsilon > 0$, take $\delta$ as in the assumption and $N$ with $h_n < \delta$ for all $n > N$; then $\|q_{h_n} - q_{h_m}\| < \varepsilon$ for all $n, m > N$. Since $X$ is complete, there is $g \in X$ with $q_{h_n} \to g$.
@@ -167,14 +167,14 @@ The proof also uses that a family of vectors whose mutual distances become small
 > \|q_h - g\| \le \|q_h - q_{h_n}\| + \|q_{h_n} - g\| < 2\varepsilon .
 > $$
 
-^pf-47-2
+^pf-48-2
 
-> [!theorem] Theorem §47.3: Dunford's Theorem
-> Let $D \subset \mathbb{C}$ be open and $X$ a Banach space over $\mathbb{C}$. If $f : D \to X$ is weakly analytic on $D$, then $f$ is strongly analytic on $D$. Together with Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]: weak and strong analyticity are equivalent.
+> [!theorem] Theorem §48.3: Dunford's Theorem
+> Let $D \subset \mathbb{C}$ be open and $X$ a Banach space over $\mathbb{C}$. If $f : D \to X$ is weakly analytic on $D$, then $f$ is strongly analytic on $D$. Together with Proposition [[§48 Weak and Strong Analyticity#^prop-48-1|§48.1]]: weak and strong analyticity are equivalent.
 >
 > *Lax: §11.4, Thm 4*
 
-^thm-47-3
+^thm-48-3
 
 > [!proof]+ Proof
 > Assume $f : D \to X$ is weakly analytic on $D$, and fix $z_0 \in D$. Since $D$ is open, there is $r_0 > 0$ such that $\overline{B(z_0, r_0)} \subset D$. For $h \in \mathbb{C}$ with $0 < |h| < r_0$ write
@@ -189,7 +189,7 @@ The proof also uses that a family of vectors whose mutual distances become small
 > \|q_h - q_k\| = \Bigl\| \frac{f(z_0 + h) - f(z_0)}{h} - \frac{f(z_0 + k) - f(z_0)}{k} \Bigr\| < \varepsilon .
 > $$
 >
-> Then Lemma [[§47 Weak and Strong Analyticity#^lem-47-2|§47.2]] gives the limit $\lim_{h \to 0} q_h$ in $X$, which is what Definition [[§47 Weak and Strong Analyticity#^def-47-1|§47.1]] asks for at $z_0$.
+> Then Lemma [[§48 Weak and Strong Analyticity#^lem-48-2|§48.2]] gives the limit $\lim_{h \to 0} q_h$ in $X$, which is what Definition [[§48 Weak and Strong Analyticity#^def-48-1|§48.1]] asks for at $z_0$.
 >
 > **Step 1: Cauchy's integral formula for $\ell(f)$.** Let $\ell \in X' = \mathcal{L}(X, \mathbb{C})$ be given. By assumption $\ell(f(z))$ is analytic on $D$. Let $C = \{ \zeta : |\zeta - z_0| = r_0 \}$, traversed counterclockwise. By Cauchy's integral formula (fact (2) above), for every $z \in B(z_0, r_0) = \{ |z - z_0| < r_0 \}$,
 >
@@ -284,36 +284,36 @@ The proof also uses that a family of vectors whose mutual distances become small
 > \delta = \min\Bigl( \frac{r_0}{2},\ \frac{\varepsilon}{2M} \Bigr) .
 > $$
 >
-> Then for all $h, k$ with $0 < |h| < \delta$ and $0 < |k| < \delta$: $|h| + |k| < \frac{\varepsilon}{M}$, so $\|q_h - q_k\| < \varepsilon$. This is the Cauchy property stated at the beginning, and Lemma [[§47 Weak and Strong Analyticity#^lem-47-2|§47.2]] (with $r = \frac{r_0}{2}$) gives $g(z_0) \in X$ with $\lim_{h \to 0} q_h = g(z_0)$. Since $z_0 \in D$ was arbitrary, $f$ is strongly analytic on $D$.
+> Then for all $h, k$ with $0 < |h| < \delta$ and $0 < |k| < \delta$: $|h| + |k| < \frac{\varepsilon}{M}$, so $\|q_h - q_k\| < \varepsilon$. This is the Cauchy property stated at the beginning, and Lemma [[§48 Weak and Strong Analyticity#^lem-48-2|§48.2]] (with $r = \frac{r_0}{2}$) gives $g(z_0) \in X$ with $\lim_{h \to 0} q_h = g(z_0)$. Since $z_0 \in D$ was arbitrary, $f$ is strongly analytic on $D$.
 
-^pf-47-3
+^pf-48-3
 
-*Uses:* [[§47 Weak and Strong Analyticity#^lem-47-2|§47.2]], [[§47 Weak and Strong Analyticity#^def-47-1|Def. §47.1]], [[§42 Uniform Boundedness and Approximation#^thm-42-6|§42.6]], [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]
+*Uses:* [[§48 Weak and Strong Analyticity#^lem-48-2|§48.2]], [[§48 Weak and Strong Analyticity#^def-48-1|Def. §48.1]], [[§42 Uniform Boundedness and Approximation#^thm-42-6|§42.6]], [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]
 
 > [!remark]- Connections
 > - Tools from complex analysis: [[Cauchy Integral Formula]], [[ML-Inequality]].
 > - Tools from this course: [[Uniform Boundedness Principle]] on $X'$; the canonical embedding $X \to X''$, [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|Prop. §37.5]].
-> - Same method (vectors as functionals on the dual): [[Functional Analysis Problem-Solving Techniques#^rem-t29|Technique 29]]; weakly convergent sequences are bounded, [[§43 Weak and Weak-Star Convergence#^thm-43-6|Thm. §43.6]].
-> - Used for the resolvent: [[§48 The Resolvent and the Spectrum#^def-48-2|Def. §48.2]].
+> - Same method (vectors as functionals on the dual): [[Functional Analysis Problem-Solving Techniques#^rem-t29|Technique 29]]; weakly convergent sequences are bounded, [[§43 Weak Convergence#^thm-43-6|Thm. §43.6]].
+> - Used for the resolvent: [[§49 The Resolvent and the Spectrum#^def-49-2|Def. §49.2]].
 
 > [!remark] Remark: The Length of the Circle
 > In the notes of the lecture the bound of Step 3 is written with the factor $2\pi$ for the length of $C$, which gives $M(\ell) = \frac{8}{r_0^3} \sup_C |\ell(f)|$. The circle of radius $r_0$ has length $2\pi r_0$, which gives the value $\frac{8}{r_0^2} \sup_C |\ell(f)|$ used above. The proof only uses that $M(\ell)$ is finite and does not depend on $h$ and $k$, so nothing else changes.
 
-^rem-47-2
+^rem-48-2
 
 ![[m556-47-3.svg]]
 
 The proof of Dunford's theorem at a glance, with $q_h$ the difference quotient and $x_{h,k} = (q_h - q_k)/(h - k)$. Complex analysis is used only for the scalar functions $\ell(f(z))$; the uniform boundedness principle turns the bounds $M(\ell)$, one for each functional, into a single bound in the norm of $X$. (Not from lecture; figure added.)
 
 > [!remark] Remark: Where Completeness Enters
-> The uniform boundedness principle is applied on $X'$, which is complete for every normed space $X$; so Steps 1–4 and the Lipschitz estimate $\|q_h - q_k\| \le M |h - k|$ of Step 5 hold for a weakly analytic function with values in any normed linear space. The completeness of $X$ is used only at the very end, in Lemma [[§47 Weak and Strong Analyticity#^lem-47-2|§47.2]], to turn the Cauchy property into a limit. This is the method “view vectors as functionals on the dual” (Technique 29 in the Problem-Solving Techniques), as in the proof that weakly convergent sequences are bounded (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]).
+> The uniform boundedness principle is applied on $X'$, which is complete for every normed space $X$; so Steps 1–4 and the Lipschitz estimate $\|q_h - q_k\| \le M |h - k|$ of Step 5 hold for a weakly analytic function with values in any normed linear space. The completeness of $X$ is used only at the very end, in Lemma [[§48 Weak and Strong Analyticity#^lem-48-2|§48.2]], to turn the Cauchy property into a limit. This is the method “view vectors as functionals on the dual” (Technique 29 in the Problem-Solving Techniques), as in the proof that weakly convergent sequences are bounded (Theorem [[§43 Weak Convergence#^thm-43-6|§43.6]]).
 
-^rem-47-3
+^rem-48-3
 
 > [!remark] Remark: Where Each Direction is Used
-> Dunford's theorem says that the analyticity of a vector-valued function can be checked one functional at a time, where all of scalar complex analysis is available. In these notes it is not needed for the main example, the resolvent $\lambda \mapsto (\lambda I - M)^{-1}$ of [[§48 The Resolvent and the Spectrum|§48]], a function with values in the Banach space $\mathcal{L}(X, X)$: its analyticity on the resolvent set is proved directly in the norm of $\mathcal{L}(X, X)$, from the resolvent identity (Proposition [[§49 Elementary Spectral Theory#^prop-49-8|§49.8]]). The direction that is used later is the easy one, strong $\Rightarrow$ weak (Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]): a strongly analytic function can be studied through the scalar functions $\ell(f(z))$. This is how Liouville's theorem is applied to the resolvent to show that the spectrum is not empty (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]], Lecture 22). Lax returns to the notion in his Chapter 17: there the resolvent is shown to be analytic by its power series (§17.1, Thm 3), and the Cauchy integral theorem for analytic functions with values in a Banach space is used to show that the spectrum is not empty (§17.1, Thm 4).
+> Dunford's theorem says that the analyticity of a vector-valued function can be checked one functional at a time, where all of scalar complex analysis is available. In these notes it is not needed for the main example, the resolvent $\lambda \mapsto (\lambda I - M)^{-1}$ of [[§49 The Resolvent and the Spectrum|§49]], a function with values in the Banach space $\mathcal{L}(X, X)$: its analyticity on the resolvent set is proved directly in the norm of $\mathcal{L}(X, X)$, from the resolvent identity (Proposition [[§50 Elementary Spectral Theory#^prop-50-8|§50.8]]). The direction that is used later is the easy one, strong $\Rightarrow$ weak (Proposition [[§48 Weak and Strong Analyticity#^prop-48-1|§48.1]]): a strongly analytic function can be studied through the scalar functions $\ell(f(z))$. This is how Liouville's theorem is applied to the resolvent to show that the spectrum is not empty (Theorem [[§50 Elementary Spectral Theory#^thm-50-9|§50.9]], Lecture 22). Lax returns to the notion in his Chapter 17: there the resolvent is shown to be analytic by its power series (§17.1, Thm 3), and the Cauchy integral theorem for analytic functions with values in a Banach space is used to show that the spectrum is not empty (§17.1, Thm 4).
 
-^rem-47-4
+^rem-48-4
 
 > [!remark]- Connections
 > - The scalar theorems that carry over once a function is known to be analytic: [[Cauchy–Goursat Theorem]], [[Liouville's Theorem]] (Complex Variables).
@@ -322,7 +322,7 @@ The proof of Dunford's theorem at a glance, with $q_h$ the difference quotient a
 
 In the proof of Dunford's theorem every contour integral was the integral of a scalar function $\ell(f(\zeta))$. The integral of $f$ itself, with values in $X$, is defined by Riemann sums, as for scalar functions; completeness of $X$ makes the sums converge.
 
-> [!definition] Definition §47.3: Riemann Integral of a Continuous Vector-Valued Function
+> [!definition] Definition §48.3: Riemann Integral of a Continuous Vector-Valued Function
 > Let $X$ be a Banach space and $g : [a, b] \to X$ continuous. A **tagged partition** $P$ of $[a, b]$ is $a = t_0 < t_1 < \cdots < t_N = b$ together with points $\xi_k \in [t_{k-1}, t_k]$; its mesh is $|P| = \max_k (t_k - t_{k-1})$, and its Riemann sum is
 >
 > $$
@@ -333,9 +333,9 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > *Source: not from lecture · filled in*
 
-^def-47-3
+^def-48-3
 
-> [!theorem] Lemma §47.4: The Integral Exists and Commutes with Functionals
+> [!theorem] Lemma §48.4: The Integral Exists and Commutes with Functionals
 > Let $X$ be a Banach space and $g : [a, b] \to X$ continuous. Then $\int_a^b g(t)\, dt$ exists, and
 >
 > 1. $\ell\bigl( \int_a^b g(t)\, dt \bigr) = \int_a^b \ell(g(t))\, dt$ for every $\ell \in X'$;
@@ -343,7 +343,7 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > *Source: not from lecture · filled in*
 
-^lem-47-4
+^lem-48-4
 
 > [!proof]+ Proof
 > **Step 1: $g$ is uniformly continuous.** Let $\varepsilon > 0$. If no $\delta > 0$ gave $\|g(s) - g(t)\| < \varepsilon$ for all $|s - t| < \delta$, there would be $s_n, t_n$ with $|s_n - t_n| < \frac1n$ and $\|g(s_n) - g(t_n)\| \ge \varepsilon$. By Bolzano–Weierstrass a subsequence $s_{n_k}$ converges to some $s \in [a, b]$, and then $t_{n_k} \to s$ as well; by continuity of $g$ at $s$, $\|g(s_{n_k}) - g(t_{n_k})\| \le \|g(s_{n_k}) - g(s)\| + \|g(s) - g(t_{n_k})\| \to 0$, a contradiction.
@@ -362,23 +362,23 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > (2) $t \mapsto \|g(t)\|$ is continuous on $[a, b]$, so it has a maximum $m$; $\|S(g, P)\| \le \sum_k \|g(\xi_k)\| (t_k - t_{k-1}) \le m (b - a)$, and the bound passes to the limit (continuity of the norm).
 
-^pf-47-4
+^pf-48-4
 
-> [!definition] Definition §47.4: Contour Integral of a Vector-Valued Function
+> [!definition] Definition §48.4: Contour Integral of a Vector-Valued Function
 > Let $X$ be a Banach space over $\mathbb{C}$, $C$ a piecewise $C^1$ curve in $\mathbb{C}$, parametrized by a continuous $\gamma : [a, b] \to \mathbb{C}$ that is continuously differentiable on each $[s_{j-1}, s_j]$ for some $a = s_0 < \cdots < s_m = b$, and $f$ continuous on $C$ with values in $X$. Then
 >
 > $$
 > \int_C f(z)\, dz = \sum_{j=1}^m \int_{s_{j-1}}^{s_j} f(\gamma(t))\, \gamma'(t)\, dt ,
 > $$
 >
-> each integral being that of Definition [[§47 Weak and Strong Analyticity#^def-47-3|§47.3]] (its integrand is continuous). For a closed curve one writes $\oint_C$.
+> each integral being that of Definition [[§48 Weak and Strong Analyticity#^def-48-3|§48.3]] (its integrand is continuous). For a closed curve one writes $\oint_C$.
 >
 > *Source: not from lecture · filled in*
 
-^def-47-4
+^def-48-4
 
-> [!theorem] Corollary §47.5: Functionals Commute with Contour Integrals
-> Let $X$, $C$, $\gamma$ and $f$ be as in Definition [[§47 Weak and Strong Analyticity#^def-47-4|§47.4]]. Then
+> [!theorem] Corollary §48.5: Functionals Commute with Contour Integrals
+> Let $X$, $C$, $\gamma$ and $f$ be as in Definition [[§48 Weak and Strong Analyticity#^def-48-4|§48.4]]. Then
 >
 > $$
 > \ell\Bigl( \int_C f(z)\, dz \Bigr) = \int_C \ell(f(z))\, dz \qquad \text{for every } \ell \in X' .
@@ -386,10 +386,10 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > *Source: not from lecture · filled in*
 
-^cor-47-5
+^cor-48-5
 
 > [!proof]+ Proof
-> Let $\ell \in X'$. For $j = 1, \ldots, m$ the function $g_j(t) = f(\gamma(t))\, \gamma'(t)$ is continuous on $[s_{j-1}, s_j]$ with values in $X$, so Lemma [[§47 Weak and Strong Analyticity#^lem-47-4|§47.4]](1) gives $\ell\bigl( \int_{s_{j-1}}^{s_j} g_j(t)\, dt \bigr) = \int_{s_{j-1}}^{s_j} \ell(g_j(t))\, dt$. Since $\ell$ is linear over $\mathbb{C}$ and $\gamma'(t) \in \mathbb{C}$, $\ell(g_j(t)) = \ell(f(\gamma(t)))\, \gamma'(t)$. Summing over $j$ and using the linearity of $\ell$ once more,
+> Let $\ell \in X'$. For $j = 1, \ldots, m$ the function $g_j(t) = f(\gamma(t))\, \gamma'(t)$ is continuous on $[s_{j-1}, s_j]$ with values in $X$, so Lemma [[§48 Weak and Strong Analyticity#^lem-48-4|§48.4]](1) gives $\ell\bigl( \int_{s_{j-1}}^{s_j} g_j(t)\, dt \bigr) = \int_{s_{j-1}}^{s_j} \ell(g_j(t))\, dt$. Since $\ell$ is linear over $\mathbb{C}$ and $\gamma'(t) \in \mathbb{C}$, $\ell(g_j(t)) = \ell(f(\gamma(t)))\, \gamma'(t)$. Summing over $j$ and using the linearity of $\ell$ once more,
 >
 > $$
 > \ell\Bigl( \int_C f(z)\, dz \Bigr) = \sum_{j=1}^m \ell\Bigl( \int_{s_{j-1}}^{s_j} g_j(t)\, dt \Bigr) = \sum_{j=1}^m \int_{s_{j-1}}^{s_j} \ell(f(\gamma(t)))\, \gamma'(t)\, dt = \int_C \ell(f(z))\, dz ,
@@ -397,12 +397,12 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > where the last sum is the contour integral of the scalar function $\ell \circ f$, which is continuous on $C$ because $\ell$ is continuous.
 
-^pf-47-5
+^pf-48-5
 
-*Uses:* [[§47 Weak and Strong Analyticity#^lem-47-4|§47.4]]
+*Uses:* [[§48 Weak and Strong Analyticity#^lem-48-4|§48.4]]
 
-> [!theorem] Proposition §47.6: Cauchy's Theorem for Vector-Valued Analytic Functions
-> Let $D \subset \mathbb{C}$ be open, $X$ a Banach space over $\mathbb{C}$, $f : D \to X$ analytic (Definition [[§47 Weak and Strong Analyticity#^def-47-1|§47.1]]), and $C$ a closed piecewise $C^1$ curve in $D$ such that $\oint_C \varphi(z)\, dz = 0$ for every analytic $\varphi : D \to \mathbb{C}$ (by Cauchy's theorem of complex analysis this holds for every such $C$ when $D$ is simply connected, e.g. a disk). Then
+> [!theorem] Proposition §48.6: Cauchy's Theorem for Vector-Valued Analytic Functions
+> Let $D \subset \mathbb{C}$ be open, $X$ a Banach space over $\mathbb{C}$, $f : D \to X$ analytic (Definition [[§48 Weak and Strong Analyticity#^def-48-1|§48.1]]), and $C$ a closed piecewise $C^1$ curve in $D$ such that $\oint_C \varphi(z)\, dz = 0$ for every analytic $\varphi : D \to \mathbb{C}$ (by Cauchy's theorem of complex analysis this holds for every such $C$ when $D$ is simply connected, e.g. a disk). Then
 >
 > $$
 > \oint_C f(z)\, dz = 0 .
@@ -410,12 +410,12 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > *Source: HW12, Problem 4 · filled in*
 
-^prop-47-6
+^prop-48-6
 
 > [!proof]+ Proof
 > *$f$ is continuous*, so that the integral is defined: for $z_0 \in D$ and small $h \neq 0$, $f(z_0 + h) - f(z_0) = h\, q_h$ with $q_h = \frac{f(z_0 + h) - f(z_0)}{h} \to f'(z_0)$, so $\|q_h\|$ stays bounded as $h \to 0$ and $\|f(z_0 + h) - f(z_0)\| = |h|\, \|q_h\| \to 0$.
 >
-> Let $w = \oint_C f(z)\, dz$ and $\ell \in X'$. By Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], $\ell \circ f$ is analytic on $D$, so by Corollary [[§47 Weak and Strong Analyticity#^cor-47-5|§47.5]] and the hypothesis on $C$,
+> Let $w = \oint_C f(z)\, dz$ and $\ell \in X'$. By Proposition [[§48 Weak and Strong Analyticity#^prop-48-1|§48.1]], $\ell \circ f$ is analytic on $D$, so by Corollary [[§48 Weak and Strong Analyticity#^cor-48-5|§48.5]] and the hypothesis on $C$,
 >
 > $$
 > \ell(w) = \oint_C \ell(f(z))\, dz = 0 .
@@ -423,13 +423,13 @@ In the proof of Dunford's theorem every contour integral was the integral of a s
 >
 > As this holds for every $\ell \in X'$, $w = 0$ (Corollary [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]]).
 
-^pf-47-6
+^pf-48-6
 
-*Uses:* [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]], [[§47 Weak and Strong Analyticity#^cor-47-5|§47.5]], [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]]
+*Uses:* [[§48 Weak and Strong Analyticity#^prop-48-1|§48.1]], [[§48 Weak and Strong Analyticity#^cor-48-5|§48.5]], [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]]
 
-The homework's hint, the equivalence of strong and weak analyticity, is used only in the direction strong $\Rightarrow$ weak (Proposition [[§47 Weak and Strong Analyticity#^prop-47-1|§47.1]]); Dunford's theorem is not needed. The homework states the result for any closed curve in a domain $D$; for a domain that is not simply connected this is false, already for $X = \mathbb{C}$, and the hypothesis on $C$ in the proposition is what the proof uses.
+The homework's hint, the equivalence of strong and weak analyticity, is used only in the direction strong $\Rightarrow$ weak (Proposition [[§48 Weak and Strong Analyticity#^prop-48-1|§48.1]]); Dunford's theorem is not needed. The homework states the result for any closed curve in a domain $D$; for a domain that is not simply connected this is false, already for $X = \mathbb{C}$, and the hypothesis on $C$ in the proposition is what the proof uses.
 
-> [!example] Example §47.2: A Closed Curve Around a Hole
+> [!example] Example §48.2: A Closed Curve Around a Hole
 > Let $X$ be a Banach space over $\mathbb{C}$, $x_0 \in X$, $x_0 \neq 0$, $D = \mathbb{C} \setminus \{0\}$ and $f(z) = \frac{x_0}{z}$. Then $f$ is analytic on $D$, and for the unit circle $C$, $\gamma(t) = e^{it}$, $t \in [0, 2\pi]$,
 >
 > $$
@@ -438,9 +438,9 @@ The homework's hint, the equivalence of strong and weak analyticity, is used onl
 >
 > *Source: not from lecture · filled in*
 
-^ex-47-2
+^ex-48-2
 
 > [!proof]+ Proof
 > $\frac{f(z + h) - f(z)}{h} = \frac{x_0}{h} \bigl( \frac{1}{z + h} - \frac1z \bigr) = -\frac{x_0}{z(z + h)} \to -\frac{x_0}{z^2}$ in $X$ as $h \to 0$, so $f$ is analytic on $D$. The integrand is $f(\gamma(t))\gamma'(t) = x_0\, e^{-it}\, i e^{it} = i x_0$, a constant vector, whose Riemann sums are all $i x_0 \cdot 2\pi$. So $\oint_C f(z)\, dz = 2\pi i\, x_0$.
 
-^pf-ex-47-2
+^pf-ex-48-2

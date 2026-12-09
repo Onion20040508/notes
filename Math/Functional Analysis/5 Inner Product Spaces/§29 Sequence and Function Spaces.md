@@ -219,11 +219,11 @@ $L^2(\Omega)$ carries the integral inner product and is a Hilbert space. $C_c(\m
 
 ^pf-29-5
 
-*Uses:* [[§19 The Function Spaces Lᵖ(Ω)#^def-19-1|Def. §19.1]], [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-4|§19.4]], [[§35 Lᵖ as a Banach Space#^thm-35-12|551 §35.12]], [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-2|§19.2]], [[Minkowski's Inequality|551 §35.2]], [[Countable Union of Countable Sets is Countable|551 §3.1]], [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Def. §28.1]]
+*Uses:* [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-4|§19.4]], [[§19 The Function Spaces Lᵖ(Ω)#^def-19-1|Def. §19.1]], [[§35 Lᵖ as a Banach Space#^thm-35-12|551 §35.12]], [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-2|§19.2]], [[Minkowski's Inequality|551 §35.2]], [[Countable Union of Countable Sets is Countable|551 §3.1]], [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Def. §28.1]]
 
 > [!remark]- Connections
 > - Vault home: [[§35 Lᵖ as a Banach Space#^cor-35-13|551 §35.13]], via density of step functions and of $C_c$ in $L^p$, [[§35 Lᵖ as a Banach Space#^thm-35-12|551 §35.12]] (its (iii) is the compactly supported density used in Step 1).
-> - The companion chapter's case $L^2(\mathbb{R}^n)$: [[§57 Position Eigenstates and Continuous Resolutions#^thm-57-2|§57.2]].
+> - The companion chapter's case $L^2(\mathbb{R}^n)$: [[§59 Position Eigenstates and Continuous Resolutions#^thm-59-2|§59.2]].
 
 ![[m556-20-4.svg]]
 *Step 2 and Step 3 for $n = 1$: a continuous $g$ and the step function $\varphi$ on dyadic intervals with rational heights.*
@@ -285,7 +285,7 @@ In $L^2[-1,1]$ the even and the odd functions are closed subspaces, each the ort
 
 ![[§25 Projection and Orthogonal Decomposition#^prop-25-9]]
 
-*Chain:* [[§56 The Completeness Relation#^ex-56-1|Chapter 11 (parity)]] →
+*Chain:* [[§58 The Completeness Relation#^ex-58-1|Chapter 11 (parity)]] →
 
 ## The Fourier Basis
 
@@ -295,4 +295,4 @@ The functions $e^{inx}/\sqrt{2\pi}$, $n \in \mathbb{Z}$, form an orthonormal bas
 
 ![[§27 Orthonormal Sets and Bases#^cor-27-12]]
 
-*Chain:* [[§30 Boundedness and Continuity#^ex-30-2|Chapter 6 (the Fourier transform)]] · [[§56 The Completeness Relation#^ex-56-2|Chapter 11 (a particle on a ring)]] →
+*Chain:* [[§30 Boundedness and Continuity#^ex-30-2|Chapter 6 (the Fourier transform)]] · [[§58 The Completeness Relation#^ex-58-2|Chapter 11 (a particle on a ring)]] →

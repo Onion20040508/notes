@@ -18,10 +18,10 @@ tags: [functional-analysis, hub]
 ## Used in (Functional Analysis)
 - [[§41 The Open Mapping Theorem and Its Consequences#^thm-41-3|Theorem §41.3: Equivalent Norm Theorem]]
 - [[§42 Uniform Boundedness and Approximation#^thm-42-9|Theorem §42.9: Lax Equivalence Theorem]]
-- [[§48 The Resolvent and the Spectrum#^prop-48-2|Proposition §48.2: The Inverse of lambda I − M is Bounded]]
-- [[§50 The Spectral Radius#^ex-50-2|Example §50.2: The Spectrum of the Left Shift on ell²]]
-- [[§51 Compact Operators#^cor-51-8|Corollary §51.8: A Compact Operator on an Infinite-Dimensional Space Has No Bounded Inverse]]
-- [[§54 The Spectrum of the Transpose#^prop-54-2|Proposition §54.2: M is Invertible if and only if M' is]]
+- [[§49 The Resolvent and the Spectrum#^prop-49-2|Proposition §49.2: The Inverse of lambda I − M is Bounded]]
+- [[§51 The Spectral Radius#^ex-51-2|Example §51.2: The Spectrum of the Left Shift on ell²]]
+- [[§52 Compact Operators#^cor-52-8|Corollary §52.8: A Compact Operator on an Infinite-Dimensional Space Has No Bounded Inverse]]
+- [[§56 The Spectrum of the Transpose#^prop-56-2|Proposition §56.2: M is Invertible if and only if M' is]]
 
 ## Connections
 - **How.** It is the [[Open Mapping Theorem]] read for a bijection: $M$ open means $M^{-1}$ pulls open sets back to open sets, which is continuity ([[§39 Solving Mx = y#^lem-39-3|§39.3]]), and continuous means bounded ([[Bounded Linear Maps Are Continuous]]). The theorem is stated in Lecture 15 and proved in Lecture 16 ([[§41 The Open Mapping Theorem and Its Consequences#^pf-39-2|proof in §41]]).

@@ -31,16 +31,16 @@ For $1 \le p \le \infty$, $\ell^p$ is the space of sequences $a = (a_1, a_2, \ld
 - The dual of $\ell^p$ is $\ell^{p'}$ for $1 \le p < \infty$ ([[§36 Duality in Normed Spaces#^thm-36-4|§36]])
 - $(\ell^\infty)'$ is larger than $\ell^1$ ([[§36 Duality in Normed Spaces#^ex-36-2|§36]])
 - $\ell^p$ is reflexive for $1 < p < \infty$ ([[§37 Separable Duals and Reflexive Spaces#^ex-37-4|§37]])
-- Powers of the left shift on $\ell^2$ converge strongly but not uniformly ([[§45 Convergence of Operators#^ex-45-1|§45]])
-- Powers of the right shift on $\ell^2$ converge weakly but not strongly ([[§45 Convergence of Operators#^ex-45-2|§45]])
-- A power series with values in $\ell^2$ is analytic, weakly and strongly ([[§47 Weak and Strong Analyticity#^ex-47-1|§47]])
-- The shifts on $\ell^2$ have only one-sided inverses ([[§49 Elementary Spectral Theory#^ex-49-1|§49]])
-- The spectrum of the left shift on $\ell^2$: a disk of eigenvalues, a circle of continuous spectrum ([[§50 The Spectral Radius#^ex-50-2|§50]])
-- A diagonal operator on $\ell^2$ is compact exactly when its entries tend to $0$ ([[§51 Compact Operators#^ex-51-3|§51]])
-- The spectrum of the right shift on $\ell^2$: the same disk as for the left shift, but residual spectrum inside and no eigenvalues ([[§54 The Spectrum of the Transpose#^ex-54-1|§54]])
-- The transpose of the right shift on $\ell^1$ is the left shift on $\ell^\infty$; a diagonal operator on $\ell^2$ is its own transpose ([[§46 The Transpose#^ex-46-1|§46]])
-- The coordinate projections on $\ell^2$ are compact and converge strongly to the identity, which is not compact ([[§51 Compact Operators#^ex-51-4|§51]])
-- The bilateral shift on $\ell^2(\mathbb{Z})$ has the unit circle as its spectrum ([[§54 The Spectrum of the Transpose#^ex-54-2|§54]])
+- Powers of the left shift on $\ell^2$ converge strongly but not uniformly ([[§46 Convergence of Operators#^ex-46-1|§46]])
+- Powers of the right shift on $\ell^2$ converge weakly but not strongly ([[§46 Convergence of Operators#^ex-46-2|§46]])
+- A power series with values in $\ell^2$ is analytic, weakly and strongly ([[§48 Weak and Strong Analyticity#^ex-48-1|§48]])
+- The shifts on $\ell^2$ have only one-sided inverses ([[§50 Elementary Spectral Theory#^ex-50-1|§50]])
+- The spectrum of the left shift on $\ell^2$: a disk of eigenvalues, a circle of continuous spectrum ([[§51 The Spectral Radius#^ex-51-2|§51]])
+- A diagonal operator on $\ell^2$ is compact exactly when its entries tend to $0$ ([[§52 Compact Operators#^ex-52-3|§52]])
+- The spectrum of the right shift on $\ell^2$: the same disk as for the left shift, but residual spectrum inside and no eigenvalues ([[§56 The Spectrum of the Transpose#^ex-56-1|§56]])
+- The transpose of the right shift on $\ell^1$ is the left shift on $\ell^\infty$; a diagonal operator on $\ell^2$ is its own transpose ([[§47 The Transpose#^ex-47-1|§47]])
+- The coordinate projections on $\ell^2$ are compact and converge strongly to the identity, which is not compact ([[§52 Compact Operators#^ex-52-4|§52]])
+- The bilateral shift on $\ell^2(\mathbb{Z})$ has the unit circle as its spectrum ([[§56 The Spectrum of the Transpose#^ex-56-2|§56]])
 
 ## The completion is complete by the plan of the $\ell^p$ proof, with a diagonal candidate
 ![[§13 The Completion of a Normed Space#^rem-13-2]]
@@ -114,31 +114,31 @@ For $1 \le p \le \infty$, $\ell^p$ is the space of sequences $a = (a_1, a_2, \ld
 ![[§37 Separable Duals and Reflexive Spaces#^ex-37-4]]
 
 ## Powers of the left shift on $\ell^2$ converge strongly but not uniformly
-![[§45 Convergence of Operators#^ex-45-1]]
+![[§46 Convergence of Operators#^ex-46-1]]
 
 ## Powers of the right shift on $\ell^2$ converge weakly but not strongly
-![[§45 Convergence of Operators#^ex-45-2]]
+![[§46 Convergence of Operators#^ex-46-2]]
 
 ## A power series with values in $\ell^2$ is analytic, weakly and strongly
-![[§47 Weak and Strong Analyticity#^ex-47-1]]
+![[§48 Weak and Strong Analyticity#^ex-48-1]]
 
 ## The shifts on $\ell^2$ have only one-sided inverses
-![[§49 Elementary Spectral Theory#^ex-49-1]]
+![[§50 Elementary Spectral Theory#^ex-50-1]]
 
 ## The spectrum of the left shift on $\ell^2$: a disk of eigenvalues, a circle of continuous spectrum
-![[§50 The Spectral Radius#^ex-50-2]]
+![[§51 The Spectral Radius#^ex-51-2]]
 
 ## A diagonal operator on $\ell^2$ is compact exactly when its entries tend to $0$
-![[§51 Compact Operators#^ex-51-3]]
+![[§52 Compact Operators#^ex-52-3]]
 
 ## The spectrum of the right shift on $\ell^2$: the same disk as for the left shift, but residual spectrum inside and no eigenvalues
-![[§54 The Spectrum of the Transpose#^ex-54-1]]
+![[§56 The Spectrum of the Transpose#^ex-56-1]]
 
 ## The transpose of the right shift on $\ell^1$ is the left shift on $\ell^\infty$; a diagonal operator on $\ell^2$ is its own transpose
-![[§46 The Transpose#^ex-46-1]]
+![[§47 The Transpose#^ex-47-1]]
 
 ## The coordinate projections on $\ell^2$ are compact and converge strongly to the identity, which is not compact
-![[§51 Compact Operators#^ex-51-4]]
+![[§52 Compact Operators#^ex-52-4]]
 
 ## The bilateral shift on $\ell^2(\mathbb{Z})$ has the unit circle as its spectrum
-![[§54 The Spectrum of the Transpose#^ex-54-2]]
+![[§56 The Spectrum of the Transpose#^ex-56-2]]

@@ -160,7 +160,7 @@ The Radon–Nikodym theorem, whose measure-theoretic proof is difficult, follows
 
 ^pf-35-1
 
-*Uses:* [[§35 Measures and the Radon–Nikodym Theorem#^def-35-4|Def. §35.4]], [[§35 Measures and the Radon–Nikodym Theorem#^def-35-5|Def. §35.5]], [[§35 Measures and the Radon–Nikodym Theorem#^rem-35-1|Remark §35 (facts assumed)]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Def. §26.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]], [[§13 Approximation and Continuity of Measure#^prop-13-4|551 §13.4]], [[§20 The Lebesgue Integral for Simple Functions#^thm-20-7|551 §20.7]]
+*Uses:* [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]], [[§35 Measures and the Radon–Nikodym Theorem#^def-35-4|Def. §35.4]], [[§35 Measures and the Radon–Nikodym Theorem#^def-35-5|Def. §35.5]], [[§35 Measures and the Radon–Nikodym Theorem#^rem-35-1|Remark §35 (facts assumed)]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Def. §26.1]], [[§13 Approximation and Continuity of Measure#^prop-13-4|551 §13.4]], [[§20 The Lebesgue Integral for Simple Functions#^thm-20-7|551 §20.7]]
 
 > [!remark]- Connections
 > - The converse direction: every non-negative measurable density defines a measure, [[§21 Consequences of the Monotone Convergence Theorem#^def-21-1|551 Def. §21.1]], and that measure is absolutely continuous with respect to Lebesgue measure (its integral over a null set vanishes, [[§21 Consequences of the Monotone Convergence Theorem#^prop-21-2|551 §21.2]]).

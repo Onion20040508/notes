@@ -76,7 +76,7 @@ Throughout, a *bounded domain* is a bounded open set $\Omega \subset \mathbb{R}^
 
 ^pf-34-1
 
-*Uses:* [[§34 Weak Solutions of the Dirichlet Problem#^def-34-1|Def. §34.1]], [[§28 The Divergence Theorem in Higher Dimensions and Green's Identities#^thm-28-1|452 §28.1]], [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-2|§33.2]]
+*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-2|§33.2]], [[§34 Weak Solutions of the Dirichlet Problem#^def-34-1|Def. §34.1]], [[§28 The Divergence Theorem in Higher Dimensions and Green's Identities#^thm-28-1|452 §28.1]]
 
 > [!remark]- Connections
 > - The identity in the proof with the boundary term kept is [[§28 The Divergence Theorem in Higher Dimensions and Green's Identities#^thm-28-2|Green's first identity, 452 §28.2]].
@@ -126,7 +126,7 @@ Throughout, a *bounded domain* is a bounded open set $\Omega \subset \mathbb{R}^
 
 ^pf-34-2
 
-*Uses:* [[§16 Means and Young's Inequality#^prop-16-1|§16.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-9|Def. §33.9]]
+*Uses:* [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-9|Def. §33.9]], [[§16 Means and Young's Inequality#^prop-16-1|§16.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]]
 
 > [!theorem] Theorem §34.3: Existence and Uniqueness of Weak Solutions
 > Let $\Omega \subset \mathbb{R}^n$ be a bounded domain and $f \in L^2(\Omega)$. Then $(D)$ has a unique weak solution $u \in H^1_0(\Omega)$.
@@ -178,7 +178,7 @@ Throughout, a *bounded domain* is a bounded open set $\Omega \subset \mathbb{R}^
 
 ^pf-34-3
 
-*Uses:* [[§34 Weak Solutions of the Dirichlet Problem#^def-34-3|Def. §34.3]], [[§33 Sobolev Spaces and Weak Derivatives#^prop-33-9|§33.9]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-1|Def. §32.1]], [[§16 Means and Young's Inequality#^prop-16-1|§16.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-3|Def. §32.3]], [[§33 Sobolev Spaces and Weak Derivatives#^cor-33-12|§33.12]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Def. §26.1]], [[§31 Dual Spaces#^def-31-1|Def. §31.1]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-2|§32.2]]
+*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^prop-33-9|§33.9]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-3|Def. §32.3]], [[§33 Sobolev Spaces and Weak Derivatives#^cor-33-12|§33.12]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-2|§32.2]], [[§34 Weak Solutions of the Dirichlet Problem#^def-34-3|Def. §34.3]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-1|Def. §32.1]], [[§16 Means and Young's Inequality#^prop-16-1|§16.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Def. §26.1]], [[§31 Dual Spaces#^def-31-1|Def. §31.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]]
 
 > [!remark]- Connections
 > - Used in Electromagnetism for the existence of the Dirichlet Green function of a bounded region: [[§C7.3 Green Functions for Poisson’s Equation#^rem-c7-3-1|EM ★ Remark: Existence of the Dirichlet Green function]]; the symmetric form $B$ is the Dirichlet energy of [[§C6.4★ The Complex Potential and the Variational Principle#^thm-c6-4-3|Dirichlet's principle, EM Theorem §C6.4.3]].
@@ -250,7 +250,7 @@ The same method works for a whole class of equations, the *elliptic* ones, in wh
 
 ^pf-34-4
 
-*Uses:* [[§34 Weak Solutions of the Dirichlet Problem#^def-34-5|Def. §34.5]], [[§34 Weak Solutions of the Dirichlet Problem#^def-34-4|Def. §34.4]], [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-2|§33.2]]
+*Uses:* [[§34 Weak Solutions of the Dirichlet Problem#^prop-34-1|§34.1]], [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-2|§33.2]], [[§34 Weak Solutions of the Dirichlet Problem#^def-34-5|Def. §34.5]], [[§34 Weak Solutions of the Dirichlet Problem#^def-34-4|Def. §34.4]]
 
 > [!definition] Definition §34.7: Weak Solution of $(E)$
 > Let $f \in L^2(\Omega)$. A function $u \in H^1_0(\Omega)$ is a **weak solution** of $(E)$ if
@@ -273,4 +273,4 @@ The same method works for a whole class of equations, the *elliptic* ones, in wh
 
 ^pf-34-5
 
-*Uses:* [[§34 Weak Solutions of the Dirichlet Problem#^def-34-4|Def. §34.4]], [[§34 Weak Solutions of the Dirichlet Problem#^def-34-7|Def. §34.7]], [[§34 Weak Solutions of the Dirichlet Problem#^prop-34-4|§34.4]], [[§34 Weak Solutions of the Dirichlet Problem#^thm-34-3|§34.3]], [[§33 Sobolev Spaces and Weak Derivatives#^prop-33-9|§33.9]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-1|Def. §32.1]], [[§16 Means and Young's Inequality#^prop-16-1|§16.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§33 Sobolev Spaces and Weak Derivatives#^cor-33-12|§33.12]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-2|§32.2]]
+*Uses:* [[§34 Weak Solutions of the Dirichlet Problem#^prop-34-4|§34.4]], [[§34 Weak Solutions of the Dirichlet Problem#^def-34-4|Def. §34.4]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-2|§32.2]], [[§34 Weak Solutions of the Dirichlet Problem#^def-34-7|Def. §34.7]], [[§34 Weak Solutions of the Dirichlet Problem#^thm-34-3|§34.3]], [[§33 Sobolev Spaces and Weak Derivatives#^prop-33-9|§33.9]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-1|Def. §32.1]], [[§16 Means and Young's Inequality#^prop-16-1|§16.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§33 Sobolev Spaces and Weak Derivatives#^cor-33-12|§33.12]]

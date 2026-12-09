@@ -186,7 +186,7 @@ Geometrically, $\sum_j (x, e_j) e_j$ is the orthogonal projection of $x$ onto $\
 
 ^pf-27-5
 
-*Uses:* [[§27 Orthonormal Sets and Bases#^prop-27-4|§27.4]], [[§27 Orthonormal Sets and Bases#^def-27-4|Def. §27.4]], [[§27 Orthonormal Sets and Bases#^lem-27-2|§27.2]], [[§27 Orthonormal Sets and Bases#^lem-27-3|§27.3]]
+*Uses:* [[§27 Orthonormal Sets and Bases#^lem-27-2|§27.2]], [[§27 Orthonormal Sets and Bases#^lem-27-3|§27.3]], [[§27 Orthonormal Sets and Bases#^prop-27-4|§27.4]], [[§27 Orthonormal Sets and Bases#^def-27-4|Def. §27.4]]
 
 > [!remark]- Connections
 > - Finite-dimensional home: [[§21 Orthonormal Bases#^ladr-6-26|LADR 6.26]].
@@ -227,7 +227,7 @@ Geometrically, $\sum_j (x, e_j) e_j$ is the orthogonal projection of $x$ onto $\
 
 ^pf-27-6
 
-*Uses:* [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]], [[§27 Orthonormal Sets and Bases#^lem-27-1|§27.1]], [[§27 Orthonormal Sets and Bases#^thm-27-5|§27.5]], [[§11 Normed Linear Spaces#^prop-11-4|§11.4]]
+*Uses:* [[§27 Orthonormal Sets and Bases#^lem-27-1|§27.1]], [[§27 Orthonormal Sets and Bases#^thm-27-5|§27.5]], [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]], [[§11 Normed Linear Spaces#^prop-11-4|§11.4]]
 
 > [!remark] Remark
 > Completeness of $H$ is used exactly once, to turn the Cauchy sequence of partial sums into a limit; everything before it (countable support, Bessel) holds in any inner product space. The independence of the enumeration was not addressed in lecture, but it is needed for the notation $\sum_{\alpha \in \Lambda}$ to mean anything: a series of vectors, like a conditionally convergent series of numbers, could in principle depend on the order of summation. Orthogonality prevents this.
@@ -250,7 +250,7 @@ Geometrically, $\sum_j (x, e_j) e_j$ is the orthogonal projection of $x$ onto $\
 
 ^pf-27-7
 
-*Uses:* [[§27 Orthonormal Sets and Bases#^prop-27-6|§27.6]], [[§25 Projection and Orthogonal Decomposition#^lem-25-1|§25.1]], [[§27 Orthonormal Sets and Bases#^lem-27-1|§27.1]], [[§11 Normed Linear Spaces#^prop-11-4|§11.4]], [[§27 Orthonormal Sets and Bases#^def-27-4|Def. §27.4]]
+*Uses:* [[§27 Orthonormal Sets and Bases#^prop-27-6|§27.6]], [[§25 Projection and Orthogonal Decomposition#^lem-25-1|§25.1]], [[§27 Orthonormal Sets and Bases#^lem-27-1|§27.1]], [[§27 Orthonormal Sets and Bases#^def-27-4|Def. §27.4]], [[§11 Normed Linear Spaces#^prop-11-4|§11.4]]
 
 > [!remark]- Connections
 > - Computational version: [[§30 Expansion in Series of Eigenfunctions#^prop-30-1|341 Prop. §30.1]] (the coefficients of an eigenfunction expansion, found by taking the weighted inner product with $\phi_m$ term by term).
@@ -305,7 +305,7 @@ Geometrically, $\sum_j (x, e_j) e_j$ is the orthogonal projection of $x$ onto $\
 
 > [!remark]- Connections
 > - Finite-dimensional home (expansion and Parseval in an orthonormal basis): [[§21 Orthonormal Bases#^ladr-6-30|LADR 6.30]].
-> - Restated in Dirac notation as the completeness relation: [[§56 The Completeness Relation#^thm-56-2|§56.2]], [[§56 The Completeness Relation#^cor-56-4|§56.4]].
+> - Restated in Dirac notation as the completeness relation: [[§58 The Completeness Relation#^thm-58-2|§58.2]], [[§58 The Completeness Relation#^cor-58-4|§58.4]].
 > - Used in Electromagnetism: the completeness of the Legendre polynomials in $L^2[-1, 1]$, which justifies expanding boundary potentials in Legendre series — [[§B3.4 Separation of Variables in Spherical Coordinates#^thm-b3-4-2|EM Theorem §B3.4.2]]. At level C: orthonormality, completeness and closure of the separated eigenfunctions of electrostatics — [[§C6.2 Separation in Cartesian and Spherical Coordinates#^thm-c6-2-1|EM Theorem §C6.2.1]].
 > - Computational version: the finite expansion with the same coefficients, [[§51 Orthogonal Sets#^thm-51-2|235 Thm. §51.2]]; why the 235 lectures’ “basis” of harmonics is one only in this series sense, [[§31 Linearly Independent Sets; Bases#^rem-31-4|235 Remark in §31: Bases with Infinitely Many Elements]].
 > - Computational version: Parseval's equality for Fourier series, [[§15★ Mean Error and Convergence in Mean#^thm-15-4|341 Thm. §15.4]] (used to sum series such as $\sum1/n^4$), and for normalized eigenfunctions, [[§30 Expansion in Series of Eigenfunctions#^rem-30-1|341 Remark in §30: Normalized Eigenfunctions and Parseval's Identity]].
@@ -329,7 +329,7 @@ Geometrically, $\sum_j (x, e_j) e_j$ is the orthogonal projection of $x$ onto $\
 
 ^pf-27-9
 
-*Uses:* [[§11 Normed Linear Spaces#^def-11-9|Def. §11.9]], [[§25 Projection and Orthogonal Decomposition#^lem-25-6|§25.6]], [[§25 Projection and Orthogonal Decomposition#^def-25-1|Def. §25.1]], [[§25 Projection and Orthogonal Decomposition#^def-25-2|Def. §25.2]], [[§25 Projection and Orthogonal Decomposition#^lem-25-1|§25.1]], [[§25 Projection and Orthogonal Decomposition#^thm-25-4|§25.4]], [[§27 Orthonormal Sets and Bases#^def-27-2|Def. §27.2]], [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]]
+*Uses:* [[§11 Normed Linear Spaces#^def-11-9|Def. §11.9]], [[§25 Projection and Orthogonal Decomposition#^lem-25-6|§25.6]], [[§25 Projection and Orthogonal Decomposition#^lem-25-1|§25.1]], [[§25 Projection and Orthogonal Decomposition#^thm-25-4|§25.4]], [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]], [[§25 Projection and Orthogonal Decomposition#^def-25-1|Def. §25.1]], [[§25 Projection and Orthogonal Decomposition#^def-25-2|Def. §25.2]], [[§27 Orthonormal Sets and Bases#^def-27-2|Def. §27.2]]
 
 > [!remark]- Connections
 > - The same two steps proved earlier for arbitrary sets: $E^\perp = Y^\perp$ is [[§25 Projection and Orthogonal Decomposition#^lem-25-6|§25.6]], and $\overline{\operatorname{span}}\,E = (E^\perp)^\perp$ is [[§25 Projection and Orthogonal Decomposition#^thm-25-7|§25.7]].
@@ -357,7 +357,7 @@ Geometrically, $\sum_j (x, e_j) e_j$ is the orthogonal projection of $x$ onto $\
 
 ^pf-27-10
 
-*Uses:* [[§27 Orthonormal Sets and Bases#^def-27-2|Def. §27.2]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]]
+*Uses:* [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]], [[§27 Orthonormal Sets and Bases#^def-27-2|Def. §27.2]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]]
 
 > [!remark] Remark
 > The proof never uses that the $f_n$ are orthonormal beyond making completeness of $\{f_n\}$ a meaningful notion; the mechanism is that $x \perp f_n$ makes each coefficient $(x, e_n)$ small, and Parseval turns “all coefficients small in $\ell^2$” into “$\|x\|$ smaller than itself”. Some hypothesis of this kind is needed: the shifted standard basis of $\ell^2$ is orthonormal but not complete, and it is far from the standard basis (Example [[§27 Orthonormal Sets and Bases#^ex-27-2|§27.2]]).
@@ -406,7 +406,7 @@ Geometrically, $\sum_j (x, e_j) e_j$ is the orthogonal projection of $x$ onto $\
 
 ^pf-27-11
 
-*Uses:* [[§27 Orthonormal Sets and Bases#^def-27-1|Def. §27.1]], [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]]
+*Uses:* [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]], [[§27 Orthonormal Sets and Bases#^def-27-1|Def. §27.1]]
 
 Read through Theorem [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]], Theorem [[§27 Orthonormal Sets and Bases#^thm-27-11|§27.11]] is the theory of Fourier series in $L^2$:
 
@@ -434,7 +434,7 @@ Read through Theorem [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]], Theor
 
 > [!remark]- Connections
 > - The real trigonometric orthonormal list on $[-\pi, \pi]$ in finite dimensions: [[§21 Orthonormal Bases#^ladr-6-23|LADR 6.23]](d).
-> - Used for the particle on a ring: [[§56 The Completeness Relation#^ex-56-2|Ex. §56.2]].
+> - Used for the particle on a ring: [[§58 The Completeness Relation#^ex-58-2|Ex. §58.2]].
 > - Used in Quantum Mechanics: the completeness of the infinite-well states, proved from this basis — [[§B1.3 Stationary States and Expansion in Energy Eigenstates#^thm-b1-3-3|QM Theorem §B1.3.3]].
 > - The density step it needs (continuous functions vanishing at the endpoints are dense in $L^2[0,2\pi]$) follows from [[§35 Lᵖ as a Banach Space#^thm-35-12|551 Thm. §35.12]](iii) by cutting the approximant off near the endpoints.
 > - Computational version, real form on C[0, 2π]: orthogonality of the trigonometric system [[§57 Applications of Inner Product Spaces#^prop-57-2|235 Prop. §57.2]], the coefficient formulas [[§57 Applications of Inner Product Spaces#^thm-57-3|235 Thm. §57.3]], and convergence in the mean [[§57 Applications of Inner Product Spaces#^thm-57-4|235 Thm. §57.4]], with worked Fourier approximations.

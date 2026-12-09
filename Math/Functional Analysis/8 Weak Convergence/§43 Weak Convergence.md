@@ -5,9 +5,9 @@ chapter: 8
 section: 43
 tags: [functional-analysis, math556]
 ---
-← [[§42 Uniform Boundedness and Approximation]] · ↑ [[· 8 Weak Convergence]] · [[§44 Weak Sequential Compactness]] →
+← [[§42 Uniform Boundedness and Approximation]] · ↑ [[· 8 Weak Convergence]] · [[§44 Weak-Star Convergence]] →
 
-*Stage: maps — Thread: functionals. Convergence tested against $X'$ (weak) or against $X$ (weak-$\ast$); Banach–Steinhaus gives the working criteria, Hahn–Banach the uniqueness, the norm bound and Mazur's theorem.*
+*Stage: maps — Thread: functionals. Convergence tested against $X'$; Banach–Steinhaus gives the working criteria, Hahn–Banach the uniqueness, the norm bound and Mazur's theorem.*
 
 *Lecture 18 (Thu Nov 5). Sources: the handwritten notes of the lecture and the Otter.ai transcript. The order is the lecture's, except that the hyperplane separation theorem in normed spaces now precedes Mazur's theorem, whose proof uses it.*
 
@@ -84,7 +84,7 @@ If a sequence could converge weakly to two different limits, the notion would ma
 ^prop-43-2
 
 > [!proof]+ Proof
-> ($\Leftarrow$) is Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1), which holds in every normed linear space.
+> ($\Leftarrow$) is Proposition [[§43 Weak Convergence#^prop-43-1|§43.1]](1), which holds in every normed linear space.
 >
 > ($\Rightarrow$) If $X = \{0\}$ there is nothing to prove. Otherwise let $e_1, \ldots, e_d$ be a basis of $X$. Every $x \in X$ has a unique expansion
 >
@@ -102,11 +102,11 @@ If a sequence could converge weakly to two different limits, the notion would ma
 
 ^pf-43-2
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-1|§26.1]]
+*Uses:* [[§43 Weak Convergence#^prop-43-1|§43.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-1|§26.1]]
 
 > [!remark]- Connections
 > - Linear functionals on a finite-dimensional normed space are bounded: [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-1|Prop. §26.1]]; all norms there are equivalent: [[All Norms on a Finite-Dimensional Space Are Equivalent]].
-> - In infinite dimensions the two notions differ: [[§43 Weak and Weak-Star Convergence#^ex-43-1|Ex. §43.1]].
+> - In infinite dimensions the two notions differ: [[§43 Weak Convergence#^ex-43-1|Ex. §43.1]].
 
 In a finite-dimensional space, testing with the $d$ coordinate functionals already controls the norm. In infinite dimensions no finite set of functionals does, and weak convergence is a new notion; the examples of the next subsection show sequences that converge weakly and not strongly.
 
@@ -115,7 +115,7 @@ In a finite-dimensional space, testing with the $d$ coordinate functionals alrea
 > [!example] Example §43.1: Weak but Not Strong Convergence in $\ell^2$
 > In $\ell^2 = \{ a = (a_1, a_2, \ldots) : \sum_{j=1}^\infty |a_j|^2 < \infty \}$ let $e_n = (0, \ldots, 0, 1, 0, \ldots)$, with $1$ in the $n$-th place; $\|e_n\|_{\ell^2} = 1$. Claim: $e_n \rightharpoonup 0$ in $\ell^2$, but $\{e_n\}$ does not converge strongly.
 >
-> Indeed, $(\ell^2)' = \ell^2$: every $\ell \in (\ell^2)'$ is $\ell(x) = (x, a)$ for some $a = (a_1, a_2, \ldots) \in \ell^2$ ([[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|Riesz representation]], Theorem [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]](2); see Example [[§31 Dual Spaces#^ex-31-1|§31.1]]). Then $(e_n, a) = \overline{a_n}$, and $\sum_n |a_n|^2 < \infty$ forces $a_n \to 0$ as $n \to \infty$ (the terms of a convergent series tend to $0$). So $\ell(e_n) \to 0 = \ell(0)$. If $\{e_n\}$ converged strongly to some $x$, then by Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]] it would also converge weakly to $x$, so $x = 0$ by uniqueness; but $\|e_n - 0\| = 1$ for all $n$.
+> Indeed, $(\ell^2)' = \ell^2$: every $\ell \in (\ell^2)'$ is $\ell(x) = (x, a)$ for some $a = (a_1, a_2, \ldots) \in \ell^2$ ([[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|Riesz representation]], Theorem [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]](2); see Example [[§31 Dual Spaces#^ex-31-1|§31.1]]). Then $(e_n, a) = \overline{a_n}$, and $\sum_n |a_n|^2 < \infty$ forces $a_n \to 0$ as $n \to \infty$ (the terms of a convergent series tend to $0$). So $\ell(e_n) \to 0 = \ell(0)$. If $\{e_n\}$ converged strongly to some $x$, then by Proposition [[§43 Weak Convergence#^prop-43-1|§43.1]] it would also converge weakly to $x$, so $x = 0$ by uniqueness; but $\|e_n - 0\| = 1$ for all $n$.
 >
 > *Lax: Ch. 10, Example 1 (left as an exercise there)*
 
@@ -145,7 +145,7 @@ The same holds in any Hilbert space, by an abstract argument.
 
 > [!example] Example §43.2: $\sin(mx) \rightharpoonup 0$ in $L^2[0, 2\pi]$
 > In $L^2([0, 2\pi])$ the functions $f_m(x) = \frac{1}{\sqrt\pi} \sin(mx)$, $m = 1, 2, \ldots$, form an orthonormal set.
-> (For $m, k \ge 1$, $\int_0^{2\pi} \sin(mx) \sin(kx)\, dx = \frac12 \int_0^{2\pi} \bigl( \cos((m-k)x) - \cos((m+k)x) \bigr) dx$, which is $0$ for $m \neq k$ and $\pi$ for $m = k$.) By Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-3|§43.3]], for every $g \in L^2([0, 2\pi])$
+> (For $m, k \ge 1$, $\int_0^{2\pi} \sin(mx) \sin(kx)\, dx = \frac12 \int_0^{2\pi} \bigl( \cos((m-k)x) - \cos((m+k)x) \bigr) dx$, which is $0$ for $m \neq k$ and $\pi$ for $m = k$.) By Proposition [[§43 Weak Convergence#^prop-43-3|§43.3]], for every $g \in L^2([0, 2\pi])$
 >
 > $$
 > \lim_{m \to \infty} \int_0^{2\pi} \sin(mx)\, g(x)\, dx = 0 ,
@@ -185,11 +185,11 @@ Why $\sin(mx) \rightharpoonup 0$: the product $g(x) \sin(mx)$ for the test funct
 > |\delta_t(y)| = |y(t)| \le \max_{s \in [a,b]} |y(s)| = \|y\| \qquad \text{for all } y \in C[a,b] .
 > $$
 >
-> So $\delta_t \in (C[a,b])'$, with $\|\delta_t\| \le 1$. By the definition of weak convergence (Definition [[§43 Weak and Weak-Star Convergence#^def-43-1|§43.1]]), applied to $\ell = \delta_t$, $x_n(t) = \delta_t(x_n) \to \delta_t(x) = x(t)$.
+> So $\delta_t \in (C[a,b])'$, with $\|\delta_t\| \le 1$. By the definition of weak convergence (Definition [[§43 Weak Convergence#^def-43-1|§43.1]]), applied to $\ell = \delta_t$, $x_n(t) = \delta_t(x_n) \to \delta_t(x) = x(t)$.
 
 ^pf-43-4
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^def-43-1|Def. §43.1]]
+*Uses:* [[§43 Weak Convergence#^def-43-1|Def. §43.1]]
 
 Strong convergence in $C[a,b]$ is uniform convergence. Weak convergence lies between uniform and pointwise convergence: it implies pointwise convergence, with the evaluations $\delta_t$ as test functionals. The proposition can be used to show that a sequence has no weak limit.
 
@@ -200,7 +200,7 @@ Strong convergence in $C[a,b]$ is uniform convergence. Weak convergence lies bet
 > \lim_{n \to \infty} x_n(t) = \begin{cases} 0, & 0 \le t < 1, \\ 1, & t = 1 . \end{cases}
 > $$
 >
-> If $x_n \rightharpoonup x$ for some $x \in C[0,1]$, then by Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-4|§43.4]] $x(t) = 0$ for $t < 1$ and $x(1) = 1$, which is not a continuous function. So $\{x_n\}$ does not converge weakly in $C[0,1]$. The same argument applies to every subsequence $\{t^{n_k}\}$, which has the same pointwise limit: the bounded sequence $\{t^n\}$ has no weakly convergent subsequence in $C[0,1]$.
+> If $x_n \rightharpoonup x$ for some $x \in C[0,1]$, then by Proposition [[§43 Weak Convergence#^prop-43-4|§43.4]] $x(t) = 0$ for $t < 1$ and $x(1) = 1$, which is not a continuous function. So $\{x_n\}$ does not converge weakly in $C[0,1]$. The same argument applies to every subsequence $\{t^{n_k}\}$, which has the same pointwise limit: the bounded sequence $\{t^n\}$ has no weakly convergent subsequence in $C[0,1]$.
 >
 > *Source: not from lecture · filled in*
 
@@ -241,7 +241,7 @@ Strong convergence in $C[a,b]$ is uniform convergence. Weak convergence lies bet
 ^thm-43-6
 
 > [!proof]+ Proof
-> *Bounded:* this is part (1) of Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-5|§43.5]], i.e. the uniform boundedness principle applied to the $x_n \in \mathcal{L}(X', \mathbb{F})$, which are pointwise bounded because each $\{\ell(x_n)\}$ converges. Just as every convergent sequence is bounded, every weakly convergent sequence is bounded.
+> *Bounded:* this is part (1) of Theorem [[§43 Weak Convergence#^thm-43-5|§43.5]], i.e. the uniform boundedness principle applied to the $x_n \in \mathcal{L}(X', \mathbb{F})$, which are pointwise bounded because each $\{\ell(x_n)\}$ converges. Just as every convergent sequence is bounded, every weakly convergent sequence is bounded.
 >
 > *The norm bound.* Since $x_n \rightharpoonup x_0$, for every $\ell \in X'$ we have $\ell(x_0) = \lim_n \ell(x_n)$, hence $|\ell(x_0)| = \lim_n |\ell(x_n)|$. Also $|\ell(x_n)| \le \|\ell\|\, \|x_n\|$. Take the $\liminf$ on both sides: the left side has a limit, equal to $|\ell(x_0)|$; the right side may not have a limit, but the $\liminf$ always makes sense. So
 >
@@ -257,9 +257,9 @@ Strong convergence in $C[a,b]$ is uniform convergence. Weak convergence lies bet
 
 ^pf-43-6
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^thm-43-5|§43.5]], [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]]
+*Uses:* [[§43 Weak Convergence#^thm-43-5|§43.5]], [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]]
 
-In Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]], $\|e_n\| = 1$ for all $n$ while the weak limit $0$ has norm $0$: the inequality can be strict. Norm can be lost in a weak limit, but not gained.
+In Example [[§43 Weak Convergence#^ex-43-1|§43.1]], $\|e_n\| = 1$ for all $n$ while the weak limit $0$ has norm $0$: the inequality can be strict. Norm can be lost in a weak limit, but not gained.
 
 > [!theorem] Proposition §43.7: Weak Convergence and Convergence of the Norms in a Hilbert Space
 > Let $H$ be a Hilbert space, $\{x_n\}_{n=1}^\infty \subset H$ and $x_0 \in H$. Then $x_n \to x_0$ strongly if and only if
@@ -273,7 +273,7 @@ In Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]], $\|e_n\| = 1
 ^prop-43-7
 
 > [!proof]+ Proof
-> ($\Rightarrow$) Assume $\|x_n - x_0\| \to 0$. Then $x_n \rightharpoonup x_0$ by Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](1), and by the reverse triangle inequality $\bigl| \|x_n\| - \|x_0\| \bigr| \le \|x_n - x_0\| \to 0$.
+> ($\Rightarrow$) Assume $\|x_n - x_0\| \to 0$. Then $x_n \rightharpoonup x_0$ by Proposition [[§43 Weak Convergence#^prop-43-1|§43.1]](1), and by the reverse triangle inequality $\bigl| \|x_n\| - \|x_0\| \bigr| \le \|x_n - x_0\| \to 0$.
 >
 > ($\Leftarrow$) Assume $\|x_n\| \to \|x_0\|$ and $x_n \rightharpoonup x_0$. Expanding the square of the norm with the inner product,
 >
@@ -295,13 +295,13 @@ In Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]], $\|e_n\| = 1
 
 ^pf-43-7
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]]
+*Uses:* [[§43 Weak Convergence#^prop-43-1|§43.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]]
 
 > [!remark]- Connections
 > - The functional $x \mapsto (x, x_0)$: [[Riesz Representation Theorem (Hilbert spaces)]].
-> - The norm of a weak limit in general: [[§43 Weak and Weak-Star Convergence#^thm-43-6|Thm. §43.6]].
+> - The norm of a weak limit in general: [[§43 Weak Convergence#^thm-43-6|Thm. §43.6]].
 
-So in a Hilbert space the only thing that separates weak from strong convergence is a loss of norm in the limit: by Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]], $\|x_0\| \le \liminf_n \|x_n\|$ always, and the convergence is strong exactly when no norm is lost, $\|x_n\| \to \|x_0\|$. For $e_n \rightharpoonup 0$ in $\ell^2$ the norms are $1$ and the norm of the limit is $0$. The proof does not use the completeness of $H$; it holds in every inner product space.
+So in a Hilbert space the only thing that separates weak from strong convergence is a loss of norm in the limit: by Theorem [[§43 Weak Convergence#^thm-43-6|§43.6]], $\|x_0\| \le \liminf_n \|x_n\|$ always, and the convergence is strong exactly when no norm is lost, $\|x_n\| \to \|x_0\|$. For $e_n \rightharpoonup 0$ in $\ell^2$ the norms are $1$ and the norm of the limit is $0$. The proof does not use the completeness of $H$; it holds in every inner product space.
 
 ## Mazur's Theorem
 
@@ -359,7 +359,7 @@ It is important that $\ell$ is *bounded*, and that $K$ is *closed* and convex. T
 ^cor-43-9
 
 > [!proof]+ Proof
-> Regard $X$ as a real normed space $X_{\mathbb{R}}$ (the same vectors and norm, with scalars restricted to $\mathbb{R}$). $K$ is still closed (the norm is the same) and convex (convexity only uses real coefficients $t \in [0,1]$), and $x_0 \notin K$. Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-8|§43.8]] gives $a \in \mathbb{R}$ and a real-linear bounded $\ell_r : X \to \mathbb{R}$ with $\ell_r(x_0) > a > \ell_r(x)$ for all $x \in K$. Define, as in the complex Hahn–Banach theorem (Theorem [[§9 The Complex Hahn–Banach Theorem#^thm-9-2|§9.2]]),
+> Regard $X$ as a real normed space $X_{\mathbb{R}}$ (the same vectors and norm, with scalars restricted to $\mathbb{R}$). $K$ is still closed (the norm is the same) and convex (convexity only uses real coefficients $t \in [0,1]$), and $x_0 \notin K$. Theorem [[§43 Weak Convergence#^thm-43-8|§43.8]] gives $a \in \mathbb{R}$ and a real-linear bounded $\ell_r : X \to \mathbb{R}$ with $\ell_r(x_0) > a > \ell_r(x)$ for all $x \in K$. Define, as in the complex Hahn–Banach theorem (Theorem [[§9 The Complex Hahn–Banach Theorem#^thm-9-2|§9.2]]),
 >
 > $$
 > \ell(x) = \ell_r(x) - i\, \ell_r(ix) .
@@ -375,9 +375,9 @@ It is important that $\ell$ is *bounded*, and that $K$ is *closed* and convex. T
 
 ^pf-43-9
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^thm-43-8|§43.8]], [[§9 The Complex Hahn–Banach Theorem#^thm-9-2|§9.2]]
+*Uses:* [[§43 Weak Convergence#^thm-43-8|§43.8]], [[§9 The Complex Hahn–Banach Theorem#^thm-9-2|§9.2]]
 
-Mazur's theorem below holds for real and complex scalars; for $\mathbb{F} = \mathbb{C}$ its proof uses this corollary in place of Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-8|§43.8]].
+Mazur's theorem below holds for real and complex scalars; for $\mathbb{F} = \mathbb{C}$ its proof uses this corollary in place of Theorem [[§43 Weak Convergence#^thm-43-8|§43.8]].
 
 Mazur's theorem is about the closed convex hull of a sequence. Convex sets and the convex hull (Definitions [[§3 Linear Maps, Convexity, and Linear Functionals#^def-3-3|§3.3]] and [[§3 Linear Maps, Convexity, and Linear Functionals#^def-3-4|§3.4]]) are defined for real linear spaces. They use only real coefficients $a \in [0, 1]$, so they apply verbatim to a complex linear space regarded as a real one, and Proposition [[§3 Linear Maps, Convexity, and Linear Functionals#^prop-3-2|§3.2]] holds there unchanged. In this sense they are used below for $X$ over $\mathbb{F} = \mathbb{R}$ or $\mathbb{C}$.
 
@@ -403,7 +403,7 @@ Mazur's theorem is about the closed convex hull of a sequence. Convex sets and t
 ^lem-43-10
 
 > [!proof]+ Proof
-> (1) We show by induction on $j \ge 1$: every convex combination (Definition [[§43 Weak and Weak-Star Convergence#^def-43-2|§43.2]]) of $j$ points of $K$ lies in $K$. For $j = 1$ the only coefficient is $\lambda_1 = 1$, and the combination is the point $s_1 \in K$. Assume the claim for $j$, and let $z = \sum_{k=1}^{j+1} \lambda_k s_k$ with $s_k \in K$, $\lambda_k \ge 0$ and $\sum_{k=1}^{j+1} \lambda_k = 1$. If $\lambda_{j+1} = 1$, then $\lambda_1 = \cdots = \lambda_j = 0$ and $z = s_{j+1} \in K$. Otherwise $\mu = \sum_{k=1}^j \lambda_k = 1 - \lambda_{j+1}$ satisfies $0 < \mu \le 1$, and
+> (1) We show by induction on $j \ge 1$: every convex combination (Definition [[§43 Weak Convergence#^def-43-2|§43.2]]) of $j$ points of $K$ lies in $K$. For $j = 1$ the only coefficient is $\lambda_1 = 1$, and the combination is the point $s_1 \in K$. Assume the claim for $j$, and let $z = \sum_{k=1}^{j+1} \lambda_k s_k$ with $s_k \in K$, $\lambda_k \ge 0$ and $\sum_{k=1}^{j+1} \lambda_k = 1$. If $\lambda_{j+1} = 1$, then $\lambda_1 = \cdots = \lambda_j = 0$ and $z = s_{j+1} \in K$. Otherwise $\mu = \sum_{k=1}^j \lambda_k = 1 - \lambda_{j+1}$ satisfies $0 < \mu \le 1$, and
 >
 > $$
 > z = \mu\, w + (1 - \mu)\, s_{j+1} , \qquad w = \sum_{k=1}^j \frac{\lambda_k}{\mu}\, s_k .
@@ -425,7 +425,7 @@ Mazur's theorem is about the closed convex hull of a sequence. Convex sets and t
 
 ^pf-43-10
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^def-43-2|Def. §43.2]], [[§3 Linear Maps, Convexity, and Linear Functionals#^def-3-3|Def. §3.3]], [[§3 Linear Maps, Convexity, and Linear Functionals#^def-3-4|Def. §3.4]], [[§3 Linear Maps, Convexity, and Linear Functionals#^prop-3-2|§3.2]]
+*Uses:* [[§43 Weak Convergence#^def-43-2|Def. §43.2]], [[§3 Linear Maps, Convexity, and Linear Functionals#^def-3-3|Def. §3.3]], [[§3 Linear Maps, Convexity, and Linear Functionals#^def-3-4|Def. §3.4]], [[§3 Linear Maps, Convexity, and Linear Functionals#^prop-3-2|§3.2]]
 
 > [!definition] Definition §43.3: Closed Convex Hull
 > Let $X$ be a normed linear space over $\mathbb{F}$ and $S \subset X$. The **closed convex hull** of $S$ is the closure (Definition [[§11 Normed Linear Spaces#^def-11-7|§11.7]]) of the convex hull of $S$.
@@ -445,7 +445,7 @@ Mazur's theorem is about the closed convex hull of a sequence. Convex sets and t
 ^lem-43-11
 
 > [!proof]+ Proof
-> Let $C$ be the convex hull of $S$, so $K = \overline{C}$ (Definition [[§43 Weak and Weak-Star Convergence#^def-43-3|§43.3]]).
+> Let $C$ be the convex hull of $S$, so $K = \overline{C}$ (Definition [[§43 Weak Convergence#^def-43-3|§43.3]]).
 >
 > (1) *Closed, and contains $S$.* $S \subset C$ by Proposition [[§3 Linear Maps, Convexity, and Linear Functionals#^prop-3-2|§3.2]], and $C \subset \overline{C}$ with $\overline{C}$ closed by Proposition [[§11 Normed Linear Spaces#^prop-11-7|§11.7]](a).
 >
@@ -459,11 +459,11 @@ Mazur's theorem is about the closed convex hull of a sequence. Convex sets and t
 >
 > *Smallest.* Let $T$ be closed and convex with $S \subset T$. By Proposition [[§3 Linear Maps, Convexity, and Linear Functionals#^prop-3-2|§3.2]], $C$ is the intersection of all convex sets containing $S$, so $C \subset T$. By Proposition [[§11 Normed Linear Spaces#^prop-11-7|§11.7]](c), $K = \overline{C} \subset T$.
 >
-> (2) By Lemma [[§43 Weak and Weak-Star Convergence#^lem-43-10|§43.10]](2), $C$ is the set of convex combinations of finitely many points of $S$. If $x \in K$, then $x = \lim_k c_k$ with $c_k \in C$ (Definition [[§11 Normed Linear Spaces#^def-11-7|§11.7]]), so for every $\varepsilon > 0$ some $c_k$ has $\|x - c_k\| < \varepsilon$. Conversely, if the condition holds, choose for each $k \in \mathbb{N}$ some $c_k \in C$ with $\|x - c_k\| < \frac1k$. Then $c_k \to x$, and $x \in \overline{C} = K$ by Definition [[§11 Normed Linear Spaces#^def-11-7|§11.7]].
+> (2) By Lemma [[§43 Weak Convergence#^lem-43-10|§43.10]](2), $C$ is the set of convex combinations of finitely many points of $S$. If $x \in K$, then $x = \lim_k c_k$ with $c_k \in C$ (Definition [[§11 Normed Linear Spaces#^def-11-7|§11.7]]), so for every $\varepsilon > 0$ some $c_k$ has $\|x - c_k\| < \varepsilon$. Conversely, if the condition holds, choose for each $k \in \mathbb{N}$ some $c_k \in C$ with $\|x - c_k\| < \frac1k$. Then $c_k \to x$, and $x \in \overline{C} = K$ by Definition [[§11 Normed Linear Spaces#^def-11-7|§11.7]].
 
 ^pf-43-11
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^def-43-3|Def. §43.3]], [[§3 Linear Maps, Convexity, and Linear Functionals#^prop-3-2|§3.2]], [[§11 Normed Linear Spaces#^prop-11-7|§11.7]], [[§11 Normed Linear Spaces#^def-11-7|Def. §11.7]], [[§43 Weak and Weak-Star Convergence#^lem-43-10|§43.10]]
+*Uses:* [[§43 Weak Convergence#^def-43-3|Def. §43.3]], [[§3 Linear Maps, Convexity, and Linear Functionals#^prop-3-2|§3.2]], [[§11 Normed Linear Spaces#^prop-11-7|§11.7]], [[§11 Normed Linear Spaces#^def-11-7|Def. §11.7]], [[§43 Weak Convergence#^lem-43-10|§43.10]]
 
 > [!theorem] Theorem §43.12: Mazur's Theorem
 > Let $X$ be a normed linear space, $\{x_n\}_{n=1}^\infty \subset X$, $x_0 \in X$, and $x_n \rightharpoonup x_0$ in $X$. Then $x_0$ belongs to the closed convex hull of $\{x_n\}_{n=1}^\infty$. That is, for every $\varepsilon > 0$ there are finitely many terms $x_1, \ldots, x_j$ of the sequence and $\lambda_k \ge 0$, $k = 1, \ldots, j$, with $\sum_{k=1}^j \lambda_k = 1$, such that
@@ -477,43 +477,43 @@ Mazur's theorem is about the closed convex hull of a sequence. Convex sets and t
 ^thm-43-12
 
 > [!proof]+ Proof of Mazur's theorem
-> Let $K$ be the closed convex hull of $\{x_n\}$ (Definition [[§43 Weak and Weak-Star Convergence#^def-43-3|§43.3]]). By Lemma [[§43 Weak and Weak-Star Convergence#^lem-43-11|§43.11]](1), $K$ is closed and convex and contains every $x_n$. Assume, to reach a contradiction, that $x_0 \notin K$. If $\mathbb{F} = \mathbb{R}$, the hyperplane separation theorem (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-8|§43.8]]) gives $\ell \in X'$ and $a \in \mathbb{R}$ with $\ell(x_0) > a > \ell(x)$ for all $x \in K$; if $\mathbb{F} = \mathbb{C}$, Corollary [[§43 Weak and Weak-Star Convergence#^cor-43-9|§43.9]] gives the same with $\operatorname{Re} \ell$ in place of $\ell$. Since $\operatorname{Re} \ell = \ell$ when $\mathbb{F} = \mathbb{R}$, in both cases
+> Let $K$ be the closed convex hull of $\{x_n\}$ (Definition [[§43 Weak Convergence#^def-43-3|§43.3]]). By Lemma [[§43 Weak Convergence#^lem-43-11|§43.11]](1), $K$ is closed and convex and contains every $x_n$. Assume, to reach a contradiction, that $x_0 \notin K$. If $\mathbb{F} = \mathbb{R}$, the hyperplane separation theorem (Theorem [[§43 Weak Convergence#^thm-43-8|§43.8]]) gives $\ell \in X'$ and $a \in \mathbb{R}$ with $\ell(x_0) > a > \ell(x)$ for all $x \in K$; if $\mathbb{F} = \mathbb{C}$, Corollary [[§43 Weak Convergence#^cor-43-9|§43.9]] gives the same with $\operatorname{Re} \ell$ in place of $\ell$. Since $\operatorname{Re} \ell = \ell$ when $\mathbb{F} = \mathbb{R}$, in both cases
 >
 > $$
 > \operatorname{Re} \ell(x_0) > a \qquad \text{and} \qquad \operatorname{Re} \ell(x_n) < a \quad \text{for all } n ,
 > $$
 >
-> since every $x_n \in K$. But $x_n \rightharpoonup x_0$ gives $\ell(x_n) \to \ell(x_0)$ (Definition [[§43 Weak and Weak-Star Convergence#^def-43-1|§43.1]]), hence $\operatorname{Re} \ell(x_n) \to \operatorname{Re} \ell(x_0)$, because $|\operatorname{Re} z - \operatorname{Re} w| \le |z - w|$ for complex numbers $z, w$. A sequence of real numbers all strictly less than $a$ cannot converge to a number strictly bigger than $a$: the limit would satisfy $\operatorname{Re} \ell(x_0) \le a$. This is a contradiction, so $x_0 \in K$.
+> since every $x_n \in K$. But $x_n \rightharpoonup x_0$ gives $\ell(x_n) \to \ell(x_0)$ (Definition [[§43 Weak Convergence#^def-43-1|§43.1]]), hence $\operatorname{Re} \ell(x_n) \to \operatorname{Re} \ell(x_0)$, because $|\operatorname{Re} z - \operatorname{Re} w| \le |z - w|$ for complex numbers $z, w$. A sequence of real numbers all strictly less than $a$ cannot converge to a number strictly bigger than $a$: the limit would satisfy $\operatorname{Re} \ell(x_0) \le a$. This is a contradiction, so $x_0 \in K$.
 >
-> *The second formulation.* By Lemma [[§43 Weak and Weak-Star Convergence#^lem-43-11|§43.11]](2), $x_0 \in K$ means: for every $\varepsilon > 0$ there is a convex combination $\sum_{i=1}^m \mu_i x_{n_i}$ of finitely many terms of the sequence with $\bigl\| x_0 - \sum_{i=1}^m \mu_i x_{n_i} \bigr\| < \varepsilon$. Put $j = \max_i n_i$ and, for $k = 1, \ldots, j$, let $\lambda_k$ be the sum of the $\mu_i$ with $n_i = k$ ($\lambda_k = 0$ if there is none). Then $\lambda_k \ge 0$, $\sum_{k=1}^j \lambda_k = \sum_{i=1}^m \mu_i = 1$ and $\sum_{k=1}^j \lambda_k x_k = \sum_{i=1}^m \mu_i x_{n_i}$, which is the form in the statement.
+> *The second formulation.* By Lemma [[§43 Weak Convergence#^lem-43-11|§43.11]](2), $x_0 \in K$ means: for every $\varepsilon > 0$ there is a convex combination $\sum_{i=1}^m \mu_i x_{n_i}$ of finitely many terms of the sequence with $\bigl\| x_0 - \sum_{i=1}^m \mu_i x_{n_i} \bigr\| < \varepsilon$. Put $j = \max_i n_i$ and, for $k = 1, \ldots, j$, let $\lambda_k$ be the sum of the $\mu_i$ with $n_i = k$ ($\lambda_k = 0$ if there is none). Then $\lambda_k \ge 0$, $\sum_{k=1}^j \lambda_k = \sum_{i=1}^m \mu_i = 1$ and $\sum_{k=1}^j \lambda_k x_k = \sum_{i=1}^m \mu_i x_{n_i}$, which is the form in the statement.
 
 ^pf-43-12
 
-*Uses:* [[§43 Weak and Weak-Star Convergence#^def-43-3|Def. §43.3]], [[§43 Weak and Weak-Star Convergence#^lem-43-11|§43.11]], [[§43 Weak and Weak-Star Convergence#^thm-43-8|§43.8]], [[§43 Weak and Weak-Star Convergence#^cor-43-9|§43.9]], [[§43 Weak and Weak-Star Convergence#^def-43-1|Def. §43.1]]
+*Uses:* [[§43 Weak Convergence#^def-43-3|Def. §43.3]], [[§43 Weak Convergence#^lem-43-11|§43.11]], [[§43 Weak Convergence#^thm-43-8|§43.8]], [[§43 Weak Convergence#^cor-43-9|§43.9]], [[§43 Weak Convergence#^def-43-1|Def. §43.1]]
 
 In other words, the weak limit can be approximated in norm by convex combinations of the terms of the sequence.
-(By Lemma [[§43 Weak and Weak-Star Convergence#^lem-43-10|§43.10]](2) the convex hull of $\{x_n\}$ consists of the finite convex combinations of the $x_n$; part (1) of that lemma, proved by induction on the number of terms, says that a convex set contains every finite convex combination of its points. By Lemma [[§43 Weak and Weak-Star Convergence#^lem-43-11|§43.11]](2), $x_0$ lies in the closed convex hull exactly when every ball about $x_0$ contains such a combination.)
+(By Lemma [[§43 Weak Convergence#^lem-43-10|§43.10]](2) the convex hull of $\{x_n\}$ consists of the finite convex combinations of the $x_n$; part (1) of that lemma, proved by induction on the number of terms, says that a convex set contains every finite convex combination of its points. By Lemma [[§43 Weak Convergence#^lem-43-11|§43.11]](2), $x_0$ lies in the closed convex hull exactly when every ball about $x_0$ contains such a combination.)
 
 ![[m556-43-4.svg]]
 
-Mazur's theorem for $e_n \rightharpoonup 0$ in $\ell^2$ (Example [[§43 Weak and Weak-Star Convergence#^ex-43-1|§43.1]]): no $e_n$ comes near $0$, since $\|e_n\| = 1$, but the convex combinations $\frac1N (e_1 + \cdots + e_N)$, with $N$ entries $\frac1N$, have norm $\bigl( N \cdot \frac{1}{N^2} \bigr)^{1/2} = \frac{1}{\sqrt N} \to 0$. Spreading the mass over many orthogonal directions is what the weak limit sees; it also shows the strict inequality $\|0\| < \liminf \|e_n\| = 1$ of Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]].
+Mazur's theorem for $e_n \rightharpoonup 0$ in $\ell^2$ (Example [[§43 Weak Convergence#^ex-43-1|§43.1]]): no $e_n$ comes near $0$, since $\|e_n\| = 1$, but the convex combinations $\frac1N (e_1 + \cdots + e_N)$, with $N$ entries $\frac1N$, have norm $\bigl( N \cdot \frac{1}{N^2} \bigr)^{1/2} = \frac{1}{\sqrt N} \to 0$. Spreading the mass over many orthogonal directions is what the weak limit sees; it also shows the strict inequality $\|0\| < \liminf \|e_n\| = 1$ of Theorem [[§43 Weak Convergence#^thm-43-6|§43.6]].
 
 ## $\sin(mx)$ in $L^p$
 
 > [!example] Example §43.4: $\sin(mx) \rightharpoonup 0$ in $L^p[0, 2\pi]$ for $1 < p < \infty$
-> We know $\sin(mx) \rightharpoonup 0$ in $L^2([0, 2\pi])$ (Example [[§43 Weak and Weak-Star Convergence#^ex-43-2|§43.2]]). Since $|\sin(mx)| \le 1$, also $\sin(mx) \in L^p([0, 2\pi])$ for $1 \le p < \infty$. In fact $\sin(mx) \rightharpoonup 0$ in $L^p([0, 2\pi])$ for every $1 < p < \infty$. (The case $p = 1$ needs a different argument and is Example [[§43 Weak and Weak-Star Convergence#^ex-43-5|§43.5]].)
+> We know $\sin(mx) \rightharpoonup 0$ in $L^2([0, 2\pi])$ (Example [[§43 Weak Convergence#^ex-43-2|§43.2]]). Since $|\sin(mx)| \le 1$, also $\sin(mx) \in L^p([0, 2\pi])$ for $1 \le p < \infty$. In fact $\sin(mx) \rightharpoonup 0$ in $L^p([0, 2\pi])$ for every $1 < p < \infty$. (The case $p = 1$ needs a different argument and is Example [[§43 Weak Convergence#^ex-43-5|§43.5]].)
 >
-> Recall $(L^p)' = L^{p'}$ with $\frac1p + \frac1{p'} = 1$, so $1 < p' < \infty$ (Theorem [[§31 Dual Spaces#^thm-31-4|§31.4]]). We check the two conditions of Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-5|§43.5]].
+> Recall $(L^p)' = L^{p'}$ with $\frac1p + \frac1{p'} = 1$, so $1 < p' < \infty$ (Theorem [[§31 Dual Spaces#^thm-31-4|§31.4]]). We check the two conditions of Theorem [[§43 Weak Convergence#^thm-43-5|§43.5]].
 >
 > 1. *Bounded:* $\sup_m \|\sin(mx)\|_{L^p([0, 2\pi])} \le \bigl( \int_0^{2\pi} 1\, dx \bigr)^{1/p} = (2\pi)^{1/p} < \infty$.
 > 2. *Convergence on a dense set:* for every $g \in L^2([0, 2\pi])$, $\int_0^{2\pi} g(x) \sin(mx)\, dx \to 0$ as $m \to \infty$. Continuous functions are in $L^2$, so for all $g \in C[0, 2\pi]$, $\int_0^{2\pi} g(x) \sin(mx)\, dx \to 0$. And $C[0, 2\pi]$ is dense in $L^{p'}([0, 2\pi])$, because $p' < \infty$: it contains $C_c^\infty((0, 2\pi))$, which is dense by Theorem [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-4|§19.4]] (the endpoints have measure zero, so $L^{p'}([0, 2\pi]) = L^{p'}((0, 2\pi))$).
 >
-> By Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-5|§43.5]], $\sin(mx) \rightharpoonup 0$ in $L^p([0, 2\pi])$.
+> By Theorem [[§43 Weak Convergence#^thm-43-5|§43.5]], $\sin(mx) \rightharpoonup 0$ in $L^p([0, 2\pi])$.
 
 ^ex-43-4
 
 > [!example] Example §43.5: $\sin(mx) \rightharpoonup 0$ in $L^1[0, 2\pi]$
-> Also $\sin(mx) \rightharpoonup 0$ in $L^1([0, 2\pi])$. Here $(L^1)' = L^\infty$, and continuous functions are not dense in $L^\infty$ (Proposition [[§19 The Function Spaces Lᵖ(Ω)#^prop-19-5|§19.5]]), so the argument of Example [[§43 Weak and Weak-Star Convergence#^ex-43-4|§43.4]] does not apply; one has to test against $L^\infty$ functions.
+> Also $\sin(mx) \rightharpoonup 0$ in $L^1([0, 2\pi])$. Here $(L^1)' = L^\infty$, and continuous functions are not dense in $L^\infty$ (Proposition [[§19 The Function Spaces Lᵖ(Ω)#^prop-19-5|§19.5]]), so the argument of Example [[§43 Weak Convergence#^ex-43-4|§43.4]] does not apply; one has to test against $L^\infty$ functions.
 >
 > Let $\ell \in (L^1([0, 2\pi]))'$. By Theorem [[§31 Dual Spaces#^thm-31-4|§31.4]] with $p = 1$ there is $g \in L^\infty([0, 2\pi])$ with $\ell(f) = \int_0^{2\pi} f(x)\, g(x)\, dx$ for all $f \in L^1([0, 2\pi])$. Since $|g(x)| \le \|g\|_{L^\infty}$ for almost every $x$ and the interval has finite length,
 >
@@ -521,7 +521,7 @@ Mazur's theorem for $e_n \rightharpoonup 0$ in $\ell^2$ (Example [[§43 Weak and
 > \int_0^{2\pi} |g(x)|^2\, dx \le 2\pi\, \|g\|_{L^\infty}^2 < \infty ,
 > $$
 >
-> so $g \in L^2([0, 2\pi])$. By Example [[§43 Weak and Weak-Star Convergence#^ex-43-2|§43.2]],
+> so $g \in L^2([0, 2\pi])$. By Example [[§43 Weak Convergence#^ex-43-2|§43.2]],
 >
 > $$
 > \ell(\sin(mx)) = \int_0^{2\pi} \sin(mx)\, g(x)\, dx \longrightarrow 0 = \ell(0) \qquad (m \to \infty) .
@@ -536,13 +536,13 @@ Mazur's theorem for $e_n \rightharpoonup 0$ in $\ell^2$ (Example [[§43 Weak and
 > [!example] Example §43.6: Weak Limits Do Not Respect Products
 > Let $\{f_n\} \subset L^{p_1}([a,b])$ and $\{g_n\} \subset L^{p_2}([a,b])$, where $\frac1{p_1} + \frac1{p_2} \le 1$, and define $p \ge 1$ by $\frac1p = \frac1{p_1} + \frac1{p_2}$. Then Hölder gives $f_n g_n \in L^p([a,b])$ (apply Theorem [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-1|§19.1]] to $|f_n|^p$ and $|g_n|^p$ with the conjugate exponents $\frac{p_1}{p}$ and $\frac{p_2}{p}$). Assume $f_n \rightharpoonup f_0$ in $L^{p_1}$ and $g_n \rightharpoonup g_0$ in $L^{p_2}$. Then $f_n g_n \rightharpoonup f_0 g_0$ in $L^p$ can fail: weak limits are not closed under nonlinearity; for instance $f_n \rightharpoonup f$ does not imply $f_n^2 \rightharpoonup f^2$.
 >
-> *The example.* Take $[a, b] = [0, 2\pi]$, $p_1 = p_2 = 2$, so $p = 1$, and $f_n(x) = g_n(x) = \sin(nx)$. By Example [[§43 Weak and Weak-Star Convergence#^ex-43-2|§43.2]], $f_n \rightharpoonup 0$ and $g_n \rightharpoonup 0$ in $L^2([0, 2\pi])$, so $f_0 = g_0 = 0$ and $f_0 g_0 = 0$. The product is
+> *The example.* Take $[a, b] = [0, 2\pi]$, $p_1 = p_2 = 2$, so $p = 1$, and $f_n(x) = g_n(x) = \sin(nx)$. By Example [[§43 Weak Convergence#^ex-43-2|§43.2]], $f_n \rightharpoonup 0$ and $g_n \rightharpoonup 0$ in $L^2([0, 2\pi])$, so $f_0 = g_0 = 0$ and $f_0 g_0 = 0$. The product is
 >
 > $$
 > f_n(x)\, g_n(x) = \sin^2(nx) = \tfrac12 - \tfrac12 \cos(2nx) .
 > $$
 >
-> *Claim: $\sin^2(nx) \rightharpoonup \frac12$ in $L^1([0, 2\pi])$,* where $\frac12$ is the constant function. Let $\ell \in (L^1([0, 2\pi]))'$. As in Example [[§43 Weak and Weak-Star Convergence#^ex-43-5|§43.5]], $\ell(f) = \int_0^{2\pi} f(x)\, g(x)\, dx$ for some $g \in L^\infty([0, 2\pi]) \subset L^2([0, 2\pi])$. The functions $\frac{1}{\sqrt\pi} \cos(kx)$, $k = 1, 2, \ldots$, form an orthonormal set in $L^2([0, 2\pi])$: for $k, j \ge 1$, $\int_0^{2\pi} \cos(kx) \cos(jx)\, dx = \frac12 \int_0^{2\pi} \bigl( \cos((k-j)x) + \cos((k+j)x) \bigr) dx$, which is $0$ for $k \neq j$ and $\pi$ for $k = j$. By Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-3|§43.3]], applied as in Example [[§43 Weak and Weak-Star Convergence#^ex-43-2|§43.2]], $\int_0^{2\pi} \cos(kx)\, g(x)\, dx \to 0$ as $k \to \infty$, in particular along $k = 2n$. Hence
+> *Claim: $\sin^2(nx) \rightharpoonup \frac12$ in $L^1([0, 2\pi])$,* where $\frac12$ is the constant function. Let $\ell \in (L^1([0, 2\pi]))'$. As in Example [[§43 Weak Convergence#^ex-43-5|§43.5]], $\ell(f) = \int_0^{2\pi} f(x)\, g(x)\, dx$ for some $g \in L^\infty([0, 2\pi]) \subset L^2([0, 2\pi])$. The functions $\frac{1}{\sqrt\pi} \cos(kx)$, $k = 1, 2, \ldots$, form an orthonormal set in $L^2([0, 2\pi])$: for $k, j \ge 1$, $\int_0^{2\pi} \cos(kx) \cos(jx)\, dx = \frac12 \int_0^{2\pi} \bigl( \cos((k-j)x) + \cos((k+j)x) \bigr) dx$, which is $0$ for $k \neq j$ and $\pi$ for $k = j$. By Proposition [[§43 Weak Convergence#^prop-43-3|§43.3]], applied as in Example [[§43 Weak Convergence#^ex-43-2|§43.2]], $\int_0^{2\pi} \cos(kx)\, g(x)\, dx \to 0$ as $k \to \infty$, in particular along $k = 2n$. Hence
 >
 > $$
 > \ell(\sin^2(nx)) = \tfrac12 \int_0^{2\pi} g(x)\, dx - \tfrac12 \int_0^{2\pi} \cos(2nx)\, g(x)\, dx \longrightarrow \tfrac12 \int_0^{2\pi} g(x)\, dx = \ell\bigl(\tfrac12\bigr) \qquad (n \to \infty) .
@@ -550,141 +550,10 @@ Mazur's theorem for $e_n \rightharpoonup 0$ in $\ell^2$ (Example [[§43 Weak and
 >
 > As $\ell$ is arbitrary, the claim follows.
 >
-> *Conclusion.* The constant function $\frac12$ is not the zero element of $L^1([0, 2\pi])$, and weak limits are unique (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-1|§43.1]](2)). So $f_n g_n$ does not converge weakly to $f_0 g_0 = 0$ in $L^1([0, 2\pi])$, although $f_n \rightharpoonup f_0$ and $g_n \rightharpoonup g_0$ in $L^2([0, 2\pi])$. The same computation shows that $f_n \rightharpoonup 0$ does not imply $f_n^2 \rightharpoonup 0^2$.
+> *Conclusion.* The constant function $\frac12$ is not the zero element of $L^1([0, 2\pi])$, and weak limits are unique (Proposition [[§43 Weak Convergence#^prop-43-1|§43.1]](2)). So $f_n g_n$ does not converge weakly to $f_0 g_0 = 0$ in $L^1([0, 2\pi])$, although $f_n \rightharpoonup f_0$ and $g_n \rightharpoonup g_0$ in $L^2([0, 2\pi])$. The same computation shows that $f_n \rightharpoonup 0$ does not imply $f_n^2 \rightharpoonup 0^2$.
 >
 > *Source: question in class · HW10, Problem 2 · filled in*
 
 ^ex-43-6
 
 Weak limits are useful but limited. A bounded sequence in infinite dimensions need not have a convergent subsequence; under certain circumstances it will have a weakly convergent one, but weak convergence does not commute with nonlinear operations.
-
-## Weak-$\ast$ Convergence
-
-A bounded sequence need not have a weakly convergent subsequence (Example [[§43 Weak and Weak-Star Convergence#^ex-43-3|§43.3]]); [[§44 Weak Sequential Compactness|§44]] shows that it has one in a reflexive space. The way there goes through a still weaker notion of convergence, on dual spaces.
-
-> [!definition] Definition §43.4: Weak-$\ast$ Convergence
-> Let $X$ be a normed linear space and let $\{\ell_n\}_{n=1}^\infty$ and $\ell_0$ be in $X'$. We say $\ell_n$ **converges to $\ell_0$ in the weak-$\ast$ sense**, and write $\mathop{\mathrm{w}^{\ast}\text{-}\mathrm{lim}}_{n \to \infty} \ell_n = \ell_0$ or $\ell_n \overset{\ast}{\rightharpoonup} \ell_0$, if for every $x \in X$
->
-> $$
-> \lim_{n \to \infty} \ell_n(x) = \ell_0(x) .
-> $$
->
-> *Lax: §10.3, definition (there $X$ is a Banach space)*
-
-^def-43-4
-
-On $X'$ two notions are available: weak convergence ($X'$ is a normed space, test against $(X')' = X''$) and weak-$\ast$ convergence (test against $X$).
-
-> [!theorem] Proposition §43.13: Weak Implies Weak-$\ast$
-> Let $X$ be a normed linear space, and $\{\ell_n\}_{n=1}^\infty$, $\ell_0$ in $X'$.
->
-> 1. If $\ell_n \rightharpoonup \ell_0$ in $X'$, then $\ell_n \overset{\ast}{\rightharpoonup} \ell_0$ in $X'$. So weak-$\ast$ is the weaker notion.
-> 2. *(Not from lecture.)* If $X$ is reflexive (Definition [[§37 Separable Duals and Reflexive Spaces#^def-37-1|§37.1]]), the two notions coincide.
->
-> *Lax: §10.3, Remark 1 (part (2))*
-
-^prop-43-13
-
-> [!proof]+ Proof
-> (1) Since $X \subset X''$, isometrically embedded by $i(x)(\ell) = \ell(x)$ (Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]), each $x \in X$ gives the test element $i(x) \in X''$, and weak convergence in $X'$ gives
->
-> $$
-> \ell_n(x) = i(x)(\ell_n) \longrightarrow i(x)(\ell_0) = \ell_0(x) .
-> $$
->
-> As $x \in X$ is arbitrary, $\ell_n \overset{\ast}{\rightharpoonup} \ell_0$. Weak convergence tests against every element of $X''$, weak-$\ast$ only against those in $X$.
->
-> (2) If $X$ is reflexive, every element of $X''$ is in $X$: for $\eta \in X''$ there is $x \in X$ with $\eta = i(x)$. So if $\ell_n \overset{\ast}{\rightharpoonup} \ell_0$, then $\eta(\ell_n) = \ell_n(x) \to \ell_0(x) = \eta(\ell_0)$ for every $\eta \in X''$, i.e. $\ell_n \rightharpoonup \ell_0$. With (1), the two notions coincide.
-
-^pf-43-13
-
-*Uses:* [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]], [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]]
-
-> [!example] Example §43.7: Weak-$\ast$ but Not Weak
-> $\ell_n \overset{\ast}{\rightharpoonup} \ell_0$ does not imply $\ell_n \rightharpoonup \ell_0$. Let $\ell^\infty_0 = c_0 = \{ (a_1, a_2, \ldots) : \lim_n a_n = 0 \}$ (Definition [[§29 Sequence and Function Spaces#^def-29-1|§29.1]]). Then $(c_0)' = \ell^1$ (Proposition [[§36 Duality in Normed Spaces#^prop-36-8|§36.8]]) and $(\ell^1)' = \ell^\infty$ (Theorem [[§36 Duality in Normed Spaces#^thm-36-4|§36.4]]). Consider $e_n = (0, \ldots, 0, 1, 0, \ldots) \in \ell^1$.
-> - $e_n \overset{\ast}{\rightharpoonup} 0$ in $\ell^1 = (c_0)'$: for every $a = (a_1, a_2, \ldots) \in c_0$, $\langle a, e_n \rangle = a_n \to 0$.
-> - $e_n \not\rightharpoonup 0$ in $\ell^1$: for $a = (a_1, a_2, \ldots) \in \ell^\infty = (\ell^1)'$, $\langle e_n, a \rangle = a_n$, which need not converge, since $a$ is only bounded.
->
-> For instance $a = (1, 1, 1, \ldots)$ gives $\langle e_n, a \rangle = 1 \not\to 0$, and $a = (1, -1, 1, -1, \ldots)$ gives a sequence with no limit at all, so $\{e_n\}$ has no weak limit in $\ell^1$ (any weak limit would also be a weak-$\ast$ limit by Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-13|§43.13]], hence $0$, since a weak-$\ast$ limit is a pointwise limit and therefore unique). (The pairings are the bar-free ones, $\langle x, b \rangle = \sum_j x_j b_j$, of Corollary [[§36 Duality in Normed Spaces#^cor-36-5|§36.5]].)
->
-> *(Not from lecture.)* Lax's example (§10.3, Example 5) is of the same kind. Let $X = C[-1, 1]$, real-valued, with the maximum norm, and for $h \in X$ let
->
-> $$
-> m_n(h) = \frac{n}{2} \int_{-1/n}^{1/n} h(t)\, dt , \qquad \delta_0(h) = h(0) .
-> $$
->
-> Then $|m_n(h)| \le \frac{n}{2} \cdot \frac{2}{n}\, \|h\| = \|h\|$, so $m_n \in X'$; and $|m_n(h) - h(0)| = \bigl| \frac{n}{2} \int_{-1/n}^{1/n} \bigl( h(t) - h(0) \bigr)\, dt \bigr| \le \max_{|t| \le 1/n} |h(t) - h(0)| \to 0$ by the continuity of $h$ at $0$. So $m_n \overset{\ast}{\rightharpoonup} \delta_0$. But $\{m_n\}$ has no weak limit in $X'$. A weak limit would also be a weak-$\ast$ limit (Proposition [[§43 Weak and Weak-Star Convergence#^prop-43-13|§43.13]](1)), hence equal to $\delta_0$, and then Mazur's theorem (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-12|§43.12]], in the normed space $X'$) would give a convex combination $c = \sum_{k=1}^N \lambda_k m_k$ with $\|\delta_0 - c\| < \frac34$. No such $c$ exists: given $N$ and $c$, the tent function $h(t) = \max\{0, 1 - 2N|t|\}$ lies in $X$, has $\|h\| = h(0) = 1$, satisfies $0 \le h \le 1$, and vanishes outside $[-\frac{1}{2N}, \frac{1}{2N}]$, with $\int_{-1}^1 h(t)\, dt = \frac{1}{2N}$. So $0 \le m_k(h) \le \frac{k}{2} \cdot \frac{1}{2N} \le \frac14$ for $k \le N$, hence $0 \le c(h) \le \frac14$, and
->
-> $$
-> \|\delta_0 - c\| \ge |\delta_0(h) - c(h)| = 1 - c(h) \ge \tfrac34 .
-> $$
->
-> Lax argues instead with a bounded discontinuous test function $g$, which acts on $X'$, the signed Borel measures on $[-1, 1]$ (Lax, Ch. 8, Thm 14, not proved in these notes), by $\mu \mapsto \int g\, d\mu$. A jump of $g$ at $0$ is not enough, since $m_n(g) \to \frac12 \bigl( g(0^+) + g(0^-) \bigr)$: for $g(t) = \operatorname{sign} t$, with $g(0) = 0$, $m_n(g) = 0 = g(0)$ for every $n$. The function $g = \chi_{(0, 1]}$ works: $m_n(g) = \frac12$ for every $n$, while $g(0) = 0$.
-
-^ex-43-7
-
-![[m556-43-5.svg]]
-
-The same sequence $e_n \in \ell^1$ seen by two families of test vectors. Weak-$\ast$ convergence tests only against $c_0$ (left): the pairings are the entries $a_n$ of a null sequence, so they tend to $0$. Weak convergence must also pass the tests by $\ell^\infty = (\ell^1)'$ (right), and a bounded sequence that does not converge defeats it.
-
-As for weak convergence, Banach–Steinhaus gives a criterion, and the norm of the limit is controlled.
-
-> [!theorem] Theorem §43.14: Criterion for Weak-$\ast$ Convergence
-> Let $X$ be a Banach space, $\{\ell_n\}_{n=1}^\infty \subset X'$ and $\ell_0 \in X'$. Then $\ell_n \overset{\ast}{\rightharpoonup} \ell_0$ in $X'$ if and only if
->
-> 1. $\sup_n \|\ell_n\| < \infty$, and
-> 2. $\lim_{n \to \infty} \ell_n(x) = \ell_0(x)$ for all $x \in D$, where $D$ is a dense subset of $X$.
-
-^thm-43-14
-
-> [!proof]+ Proof
-> Banach–Steinhaus (Theorem [[§42 Uniform Boundedness and Approximation#^thm-42-7|§42.7]]) for the bounded linear maps $\ell_n, \ell_0 : X \to \mathbb{F}$: pointwise convergence on $X$ holds if and only if the $\ell_n$ are uniformly bounded and converge on a dense subset.
-
-^pf-43-14
-
-*Uses:* [[§42 Uniform Boundedness and Approximation#^thm-42-7|§42.7]]
-
-> [!remark] Remark: The Weak-$\ast$ Criteria Need $X$ Complete
-> In the lecture the theorem above, and the next one, were stated for a normed linear space $X$; Lax (§10.3) assumes $X$ Banach from the start. Banach–Steinhaus, however, needs the domain of the maps to be complete, and here the domain is $X$ (in Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-5|§43.5]] the domain was $X'$, which is always complete). The direction ($\Leftarrow$) holds for any normed $X$ (the $\varepsilon/2$ argument does not use completeness), but ($\Rightarrow$), weak-$\ast$ convergent implies bounded, can fail (Example [[§43 Weak and Weak-Star Convergence#^ex-43-8|§43.8]]). So in both theorems $X$ is assumed to be a Banach space; the bound $\|\ell_0\| \le \liminf \|\ell_n\|$ holds for any normed $X$.
-
-^rem-43-1
-
-> [!example] Example §43.8: An Unbounded Weak-$\ast$ Null Sequence on $c_{00}$
-> Let $X = c_{00}$, the finitely supported sequences with the maximum norm (not complete, Example [[§42 Uniform Boundedness and Approximation#^ex-42-2|§42.2]]), and $\ell_n(x) = n\, x_n$. These are the functionals $A_n$ of Example [[§42 Uniform Boundedness and Approximation#^ex-42-2|§42.2]], so $\ell_n \in X'$ with $\|\ell_n\| = n$.
->
-> 1. *$\ell_n \overset{\ast}{\rightharpoonup} 0$.* For each $x \in c_{00}$, $\ell_n(x) = 0$ once $n$ exceeds the support of $x$, so $\ell_n(x) \to 0$.
-> 2. *Not bounded.* $\sup_n \|\ell_n\| = \sup_n n = \infty$.
->
-> So for the normed space $c_{00}$ the direction ($\Rightarrow$) of Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-14|§43.14]] fails, and so does the boundedness in Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-15|§43.15]].
->
-> *Source: not from lecture*
-
-^ex-43-8
-
-> [!theorem] Theorem §43.15: The Norm of a Weak-$\ast$ Limit
-> Let $X$ be a Banach space, $\{\ell_n\}_{n=1}^\infty \subset X'$, $\ell_0 \in X'$, and assume $\ell_n \overset{\ast}{\rightharpoonup} \ell_0$ in $X'$. Then $\sup_n \|\ell_n\| < \infty$, and
->
-> $$
-> \|\ell_0\| \le \liminf_{n \to \infty} \|\ell_n\| .
-> $$
->
-> *Lax: §10.3, Thm 11 (bounded) and Exercise 6 (the norm bound)*
-
-^thm-43-15
-
-> [!proof]+ Proof
-> *Bounded:* for each $x \in X$ the sequence $\{\ell_n(x)\}$ converges, so it is bounded: $\sup_n |\ell_n(x)| < \infty$. Since $X$ is a Banach space, the uniform boundedness principle (Theorem [[§42 Uniform Boundedness and Approximation#^thm-42-6|§42.6]]), applied to the family $\{\ell_n\} \subset \mathcal{L}(X, \mathbb{F})$, gives $\sup_n \|\ell_n\| < \infty$.
->
-> *The norm bound.* The proof is almost the same as that of Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]], but now the norm of $\ell_0$ is computed by its definition, without Hahn–Banach:
->
-> $$
-> \|\ell_0\| = \sup_{x \in X,\ \|x\| \le 1} |\ell_0(x)| , \qquad \ell_0(x) = \lim_{n \to \infty} \ell_n(x) .
-> $$
->
-> For $\|x\| \le 1$, $|\ell_0(x)| = \lim_n |\ell_n(x)| = \liminf_n |\ell_n(x)| \le \liminf_n \|\ell_n\|\, \|x\| \le \liminf_n \|\ell_n\|$. Take the supremum over $\|x\| \le 1$.
-
-^pf-43-15
-
-*Uses:* [[§42 Uniform Boundedness and Approximation#^thm-42-6|§42.6]], [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]
-
-The remaining question is under what conditions a bounded sequence has a weak-$\ast$ convergent subsequence; it is taken up in [[§44 Weak Sequential Compactness|§44]].

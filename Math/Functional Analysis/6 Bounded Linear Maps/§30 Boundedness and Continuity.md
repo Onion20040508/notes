@@ -38,7 +38,7 @@ Throughout, $(X, \|\cdot\|_X)$ and $(Y, \|\cdot\|_Y)$ are normed linear spaces o
 ^def-30-2
 
 > [!remark]- Connections
-> - The case $Y = \mathbb{F}$: [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Def. §26.1]]; the case $X = Y = H$, the bounded operators on a Hilbert space $H$ of the companion chapter: [[§56 The Completeness Relation|§56]].
+> - The case $Y = \mathbb{F}$: [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Def. §26.1]]; the case $X = Y = H$, the bounded operators on a Hilbert space $H$ of the companion chapter: [[§58 The Completeness Relation|§58]].
 
 > [!definition] Definition §30.3: Operator Norm
 > For a bounded $T : X \to Y$ (Definition [[§30 Boundedness and Continuity#^def-30-2|§30.2]]), and $X \neq \{0\}$, its **norm** is
@@ -55,7 +55,7 @@ Throughout, $(X, \|\cdot\|_X)$ and $(Y, \|\cdot\|_Y)$ are normed linear spaces o
 
 > [!remark]- Connections
 > - Finite-dimensional home (where the sup is a max): [[§28 Consequences of Singular Value Decomposition#^ladr-7-86|LADR 7.86]].
-> - The case $Y = \mathbb{F}$ is the dual norm, [[§31 Dual Spaces#^def-31-1|Def. §31.1]]; the case $X = Y = H$, the operator norm of a bounded operator on $H$ in the companion chapter: [[§56 The Completeness Relation|§56]].
+> - The case $Y = \mathbb{F}$ is the dual norm, [[§31 Dual Spaces#^def-31-1|Def. §31.1]]; the case $X = Y = H$, the operator norm of a bounded operator on $H$ in the companion chapter: [[§58 The Completeness Relation|§58]].
 
 > [!theorem] Proposition §30.1: The Operator Norm
 > Let $T : X \to Y$ be a bounded linear map, $X \neq \{0\}$. Then
@@ -87,7 +87,7 @@ Throughout, $(X, \|\cdot\|_X)$ and $(Y, \|\cdot\|_Y)$ are normed linear spaces o
 
 > [!remark]- Connections
 > - Finite-dimensional home: [[§28 Consequences of Singular Value Decomposition#^ladr-7-88|LADR 7.88]].
-> - Parts (b) and (c) applied to the dual norm in the companion chapter (the norm is the smallest admissible constant): [[§55 Bras, Kets, and the Riesz Map|§55]].
+> - Parts (b) and (c) applied to the dual norm in the companion chapter (the norm is the smallest admissible constant): [[§57 Bras, Kets, and the Riesz Map|§57]].
 
 > [!theorem] Proposition §30.2: Continuous if and only if Bounded
 > A linear map $T : X \to Y$ between normed linear spaces is continuous if and only if it is bounded.
@@ -154,7 +154,7 @@ The proof of ($\Rightarrow$): an unbounded $T$ sends the sequence $y_n \to 0$ to
 *Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]]
 
 > [!remark] Remark
-> For $Y = \mathbb{F}$ this is Proposition [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]] on linear functionals, and $\|T\|$ is then the dual norm of Definition [[§31 Dual Spaces#^def-31-1|§31.1]]. The bounded operators on a Hilbert space $H$ of the companion chapter ([[§56 The Completeness Relation|§56]]) are the case $X = Y = H$. A bounded linear map is even Lipschitz continuous, uniformly on all of $X$ (Corollary [[§30 Boundedness and Continuity#^cor-30-3|§30.3]]).
+> For $Y = \mathbb{F}$ this is Proposition [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^prop-26-2|§26.2]] on linear functionals, and $\|T\|$ is then the dual norm of Definition [[§31 Dual Spaces#^def-31-1|§31.1]]. The bounded operators on a Hilbert space $H$ of the companion chapter ([[§58 The Completeness Relation|§58]]) are the case $X = Y = H$. A bounded linear map is even Lipschitz continuous, uniformly on all of $X$ (Corollary [[§30 Boundedness and Continuity#^cor-30-3|§30.3]]).
 
 ^rem-30-1
 
@@ -216,7 +216,7 @@ The completeness of $C^m(\overline{\Omega})$ in this norm is not needed for Exam
 
 ^pf-30-4
 
-*Uses:* [[§30 Boundedness and Continuity#^ex-30-1|Ex. §30.1]], [[§12 Completeness#^thm-12-1|§12.1]], [[§34 Fundamental Theorem of Calculus#^thm-34-1|451 §34.1]], [[§34 Fundamental Theorem of Calculus#^thm-34-4|451 §34.4]]
+*Uses:* [[§12 Completeness#^thm-12-1|§12.1]], [[§30 Boundedness and Continuity#^ex-30-1|Ex. §30.1]], [[§34 Fundamental Theorem of Calculus#^thm-34-1|451 §34.1]], [[§34 Fundamental Theorem of Calculus#^thm-34-4|451 §34.4]]
 
 > [!theorem] Proposition §30.5: Differentiation is Unbounded in the Maximum Norm
 > Let $\Omega \subset \mathbb{R}^n$ be bounded, open and nonempty, and let $C^\infty(\overline{\Omega}) = \bigcap_{m \ge 0} C^m(\overline{\Omega})$, with $C^m(\overline{\Omega})$ as in Example [[§30 Boundedness and Continuity#^ex-30-1|§30.1]]. Give $C^\infty(\overline{\Omega})$ the norm $\|f\| = \max_{x \in \overline{\Omega}} |f(x)|$ (a norm under which $C^\infty(\overline{\Omega})$ is not complete). Then $Tf = \partial_{x_1} f$ is a linear map $C^\infty(\overline{\Omega}) \to C^\infty(\overline{\Omega})$ that is *not* bounded: there is no $M$ with $\max_{\overline{\Omega}} |\partial_{x_1} f| \le M \max_{\overline{\Omega}} |f|$ for all $f$.
@@ -334,7 +334,7 @@ The same happens in one variable with only one derivative available, which is th
 
 > [!remark]- Connections
 > - Finite-dimensional home (all linear maps, same operations): [[§7 Vector Space of Linear Maps#^ladr-3-5|LADR 3.5]].
-> - The dual space $X' = \mathcal{L}(X, \mathbb{F})$: [[§31 Dual Spaces#^def-31-1|Def. §31.1]], recalled in the companion chapter, [[§55 Bras, Kets, and the Riesz Map|§55]].
+> - The dual space $X' = \mathcal{L}(X, \mathbb{F})$: [[§31 Dual Spaces#^def-31-1|Def. §31.1]], recalled in the companion chapter, [[§57 Bras, Kets, and the Riesz Map|§57]].
 
 > [!theorem] Theorem §30.8: $\mathcal{L}(X, Y)$ is a Normed Linear Space
 > Let $X$ and $Y$ be normed linear spaces.
@@ -367,7 +367,7 @@ The same happens in one variable with only one derivative available, which is th
 
 ^pf-30-8
 
-*Uses:* [[§12 Completeness#^pf-12-1|§12.1 (Part 1 of the proof)]], [[§1 Linear Spaces#^def-1-1|Def. §1.1]], [[§1 Linear Spaces#^def-1-2|Def. §1.2]], [[§11 Normed Linear Spaces#^def-11-1|Def. §11.1]], [[§30 Boundedness and Continuity#^def-30-1|Def. §30.1]], [[§30 Boundedness and Continuity#^def-30-2|Def. §30.2]], [[§30 Boundedness and Continuity#^def-30-3|Def. §30.3]], [[§30 Boundedness and Continuity#^def-30-4|Def. §30.4]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]]
+*Uses:* [[§12 Completeness#^thm-12-1|§12.1]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§12 Completeness#^pf-12-1|§12.1 (Part 1 of the proof)]], [[§1 Linear Spaces#^def-1-1|Def. §1.1]], [[§1 Linear Spaces#^def-1-2|Def. §1.2]], [[§11 Normed Linear Spaces#^def-11-1|Def. §11.1]], [[§30 Boundedness and Continuity#^def-30-1|Def. §30.1]], [[§30 Boundedness and Continuity#^def-30-2|Def. §30.2]], [[§30 Boundedness and Continuity#^def-30-3|Def. §30.3]], [[§30 Boundedness and Continuity#^def-30-4|Def. §30.4]]
 
 > [!proof]+ Proof of (2)
 > (Lecture 10.) Assume $Y$ is complete, and let $\{T_n\}$ be a Cauchy sequence in $\mathcal{L}(X, Y)$: for every $\varepsilon > 0$ there is $N$ with $\|T_n - T_k\| < \varepsilon$ for all $n, k \ge N$.
@@ -408,7 +408,7 @@ The same happens in one variable with only one derivative available, which is th
 
 > [!remark]- Connections
 > - Finite-dimensional home of the norm properties: [[§28 Consequences of Singular Value Decomposition#^ladr-7-87|LADR 7.87]].
-> - Banach spaces: [[§12 Completeness#^def-12-2|Def. §12.2]]; the special case $Y = \mathbb{F}$, the dual space: [[§31 Dual Spaces#^def-31-1|Def. §31.1]], recalled in the companion chapter, [[§55 Bras, Kets, and the Riesz Map|§55]].
+> - Banach spaces: [[§12 Completeness#^def-12-2|Def. §12.2]]; the special case $Y = \mathbb{F}$, the dual space: [[§31 Dual Spaces#^def-31-1|Def. §31.1]], recalled in the companion chapter, [[§57 Bras, Kets, and the Riesz Map|§57]].
 > - Part (2) with $Y = \mathbb{F}$: the dual is always a Banach space, [[§31 Dual Spaces#^cor-31-1|§31.1]].
 > - Used in ODEs: since $\|\mathbf{A}^k\| \le \|\mathbf{A}\|^k$, the series $e^{\mathbf{A}t} = \sum_k \mathbf{A}^kt^k/k!$ converges absolutely in the Banach space of $n \times n$ matrices; the matrix exponential is [[§39★ Fundamental Matrices#^thm-39-3|331 Thm. §39.3]].
 

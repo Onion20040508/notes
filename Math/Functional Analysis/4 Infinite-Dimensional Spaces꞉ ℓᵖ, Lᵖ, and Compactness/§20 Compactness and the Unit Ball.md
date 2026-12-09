@@ -139,7 +139,7 @@ Without an inner product there is no notion of perpendicularity, so one cannot a
 
 ^pf-20-2
 
-*Uses:* [[§11 Normed Linear Spaces#^def-11-1|Def. §11.1]], [[§11 Normed Linear Spaces#^def-11-6|Def. §11.6]], [[§1 Linear Spaces#^def-1-2|Def. §1.2]]
+*Uses:* [[§11 Normed Linear Spaces#^def-11-6|Def. §11.6]], [[§20 Compactness and the Unit Ball#^cor-20-3|§20.3]], [[§11 Normed Linear Spaces#^def-11-1|Def. §11.1]], [[§1 Linear Spaces#^def-1-2|Def. §1.2]]
 
 ![[m556-15-1.svg]]
 *The picture drawn in Lecture 6, for $Y$ a line in $\mathbb{R}^2$: $y_0$ is only an almost-closest point, $d \le a = \|x_0 - y_0\| < 2d$, and $z = (x_0 - y_0)/a$ is the unit vector in the same direction. Every point of $Y$ is at distance at least $d/a > \tfrac12$ from $z$; here $z$ lies above the dashed line.*
@@ -275,7 +275,7 @@ Without an inner product there is no notion of perpendicularity, so one cannot a
 
 ^pf-20-5
 
-*Uses:* [[§20 Compactness and the Unit Ball#^def-20-1|Def. §20.1]], [[§11 Normed Linear Spaces#^prop-11-6|§11.6]], [[§1 Linear Spaces#^def-1-5|Def. §1.5]], [[§14 New Normed Spaces from Old#^cor-14-6|§14.6]], [[§20 Compactness and the Unit Ball#^lem-20-2|§20.2]]
+*Uses:* [[§14 New Normed Spaces from Old#^cor-14-6|§14.6]], [[§20 Compactness and the Unit Ball#^lem-20-2|§20.2]], [[§20 Compactness and the Unit Ball#^def-20-1|Def. §20.1]], [[§11 Normed Linear Spaces#^prop-11-6|§11.6]], [[§1 Linear Spaces#^def-1-5|Def. §1.5]]
 
 > [!remark]- Connections
 > - The finite-dimensional contrast: [[§20 Compactness and the Unit Ball#^ex-20-1|Ex. §20.1]], resting on [[Heine–Borel Theorem|Heine–Borel]] / [[Bolzano–Weierstrass Theorem|Bolzano–Weierstrass]].

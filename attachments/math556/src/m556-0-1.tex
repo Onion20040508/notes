@@ -1,36 +1,53 @@
-% Roadmap figure from the MATH 556 notes (front matter). Compile with the notes preamble.
+% Roadmap figure from the MATH 556 notes (front matter). Compile with the notes preamble. Updated 2026-12-09 (four stages, six threads).
 \begin{tikzpicture}[>=stealth, x=1cm, y=1cm,
-    box/.style={draw=gray!60, rounded corners=2pt, fill=white, text width=3.9cm, align=center, font=\footnotesize, inner sep=3pt, minimum height=1.05cm},
-    lab/.style={font=\footnotesize\bfseries, text width=2.4cm, align=left},
-    hd/.style={font=\footnotesize\bfseries, align=center, text width=3.9cm}]
-    \node[hd] at (3.3,1.1) {Algebra\\ \normalfont Chapters 1--2};
-    \node[hd] at (7.7,1.1) {Norms\\ \normalfont Chapters 3--4};
-    \node[hd] at (12.1,1.1) {Inner products\\ \normalfont Chapter 5};
+    box/.style={draw=gray!60, rounded corners=2pt, fill=white, text width=3.05cm, align=center, font=\scriptsize, inner sep=2.5pt, minimum height=1.25cm},
+    lab/.style={font=\scriptsize\bfseries, text width=2.0cm, align=left},
+    box4/.style={box, text width=3.65cm},
+    hd/.style={font=\scriptsize\bfseries, align=center, text width=3.05cm}]
+    \node[hd] at (2.55,1.2) {Algebra\\ \normalfont Chapters 1--2};
+    \node[hd] at (6.0,1.2) {Norms\\ \normalfont Chapters 3--4};
+    \node[hd] at (9.45,1.2) {Inner products\\ \normalfont Chapter 5};
+    \node[hd, text width=3.65cm] at (13.2,1.2) {Maps\\ \normalfont Chapters 6--10};
     % functionals
-    \node[lab] at (0,0) {Functionals};
-    \node[box] (f1) at (3.3,0) {linear functionals (\S3);\\ Hahn--Banach (Thm~5.2)};
-    \node[box] (f2) at (7.7,0) {a norm is an admissible $p$ (Prop~11.1)};
-    \node[box] (f3) at (12.1,0) {Riesz representation (Thm~26.4)};
+    \node[lab] at (-0.3,0) {Functionals};
+    \node[box] (f1) at (2.55,0) {linear functionals (§3); Hahn--Banach (Thm~5.3)};
+    \node[box] (f2) at (6.0,0) {a norm is an admissible $p$ (Prop~11.1)};
+    \node[box] (f3) at (9.45,0) {Riesz representation (Thm~26.5)};
+    \node[box4] (f4) at (13.2,0) {dual spaces (§31), reflexivity (§37); weak convergence (§43); the transpose (Def~47.1)};
+    % compactness
+    \node[lab] at (-0.3,-2.05) {Compactness};
+    \node[box] (m2) at (6.0,-2.05) {unit ball not compact (Thm~20.5)};
+    \node[box4] (m4) at (13.2,-2.05) {Helly, Eberlein (Thms~45.1, 45.4); compact operators (Def~52.2); Schauder (Thm~54.4)};
     % convexity
-    \node[lab] at (0,-2.0) {Convexity};
-    \node[box] (c1) at (3.3,-2.0) {gauge (\S7);\\ separation (Thm~8.1)};
-    \node[box] (c2) at (7.7,-2.0) {norm $=$ gauge of its unit ball (Prop~11.1)};
-    \node[box] (c3) at (12.1,-2.0) {closest point in a closed convex set (Thm~25.2)};
+    \node[lab] at (-0.3,-4.1) {Convexity};
+    \node[box] (c1) at (2.55,-4.1) {gauge (§7); separation (Thm~8.1)};
+    \node[box] (c2) at (6.0,-4.1) {norm $=$ gauge of its unit ball (Prop~11.1)};
+    \node[box] (c3) at (9.45,-4.1) {closest point in a closed convex set (Thm~25.2)};
+    \node[box4] (c4) at (13.2,-4.1) {separation in normed spaces (Thm~43.8); Mazur (Thm~43.12); closest points (Thm~45.11)};
     % completeness
-    \node[lab] at (0,-4.0) {Completeness};
-    \node[box, draw=gray!30, text=gray] (k1) at (3.3,-4.0) {no limits yet};
-    \node[box] (k2) at (7.7,-4.0) {completion (Thm~13.1); $\ell^p$, $L^p$ Banach (Thms~18.5, 19.3)};
-    \node[box] (k3) at (12.1,-4.0) {orthogonal decomposition (Thm~25.4); expansions converge (Prop~27.6)};
+    \node[lab] at (-0.3,-6.15) {Completeness};
+    \node[box, draw=gray!30, text=gray] (k1) at (2.55,-6.15) {no limits yet};
+    \node[box] (k2) at (6.0,-6.15) {completion (Thm~13.1); $\ell^p$, $L^p$ Banach (Thms~18.5, 19.3)};
+    \node[box] (k3) at (9.45,-6.15) {orthogonal decomposition (Thm~25.4); expansions converge (Prop~27.6)};
+    \node[box4] (k4) at (13.2,-6.15) {Baire (Thm~40.4); open mapping, closed graph, uniform boundedness (Thms~41.2, 41.4, 42.6)};
+    % invertibility
+    \node[lab] at (-0.3,-8.2) {Invertibility};
+    \node[box4] (i4) at (13.2,-8.2) {inverse mapping (Thm~39.2); spectrum, spectral radius (Thms~50.9, 51.4); $\sigma(M') = \sigma(M)$ (Thm~56.4)};
     % dimension
-    \node[lab] at (0,-6.0) {Dimension};
-    \node[box] (d1) at (3.3,-6.0) {only finite sums (\S1.4)};
-    \node[box] (d2) at (7.7,-6.0) {all norms equivalent in finite dim.\ (Thm~14.3); unit ball not compact (Thm~20.5)};
-    \node[box] (d3) at (12.1,-6.0) {Bessel, Parseval, orthonormal bases (Thm~27.8)};
+    \node[lab] at (-0.3,-10.25) {Dimension};
+    \node[box] (d1) at (2.55,-10.25) {only finite sums (§1.4)};
+    \node[box] (d2) at (6.0,-10.25) {all norms equivalent in finite dimensions (Thm~14.4)};
+    \node[box] (d3) at (9.45,-10.25) {Bessel, Parseval, orthonormal bases (Thm~27.8)};
+    \node[box4] (d4) at (13.2,-10.25) {finite rank (Def~52.3); into $H$, compact $=$ limits of finite rank (Thm~55.2)};
     % arrows along threads
-    \foreach \a/\b in {f1/f2, f2/f3, c1/c2, c2/c3, k2/k3, d1/d2, d2/d3} \draw[->, thick, gray] (\a) -- (\b);
+    \foreach \a/\b in {f1/f2, f2/f3, f3/f4, m2/m4, c1/c2, c2/c3, c3/c4, k2/k3, k3/k4, d1/d2, d2/d3, d3/d4} \draw[->, thick, gray] (\a) -- (\b);
     \draw[->, thick, gray!40, dashed] (k1) -- (k2);
     % meeting points
     \draw[->, red!75!black, dashed] (f1) -- (c1);
     \draw[->, red!75!black, dashed] (k3) -- (c3);
     \draw[->, red!75!black, dashed] (c3) -- (f3);
+    \draw[->, red!75!black, dashed] (f4) -- (m4);
+    \draw[->, red!75!black, dashed] (k4) -- (i4);
+    \draw[->, red!75!black, dashed] (f4.east) to[out=-10, in=10, looseness=0.55] (i4.east);
+    \draw[->, red!75!black, dashed] (d4.east) to[out=10, in=-10, looseness=0.7] (m4.east);
 \end{tikzpicture}

@@ -17,9 +17,9 @@ tags: [functional-analysis, hub]
 ## Used in (Functional Analysis)
 - [[§37 Separable Duals and Reflexive Spaces#^cor-37-4|Corollary §37.4: The Duals of ℓ^∞ and L^∞]]
 - [[§37 Separable Duals and Reflexive Spaces#^ex-37-5|Example §37.5: C[0,1] is Not Reflexive]]
-- [[§37 Separable Duals and Reflexive Spaces#^cor-37-7|Corollary §37.7: Separability of X and X' for Reflexive X]]
+- [[§37 Separable Duals and Reflexive Spaces#^cor-37-9|Corollary §37.9: Separability of X and X' for Reflexive X]]
 
 ## Connections
 - The converse fails: $\ell^1$ is separable, $(\ell^1)' = \ell^\infty$ is not ([[§37 Separable Duals and Reflexive Spaces#^ex-37-1|Ex. §37.1]]).
-- Consequences: $(\ell^\infty)'$ and $(L^\infty)'$ are not separable ([[§37 Separable Duals and Reflexive Spaces#^cor-37-4|Corollary §37.4]]); $C[0,1]$, $\ell^1$, $c_0$ are not reflexive ([[§37 Separable Duals and Reflexive Spaces#^ex-37-5|Example §37.5]], [[§37 Separable Duals and Reflexive Spaces#^cor-37-7|Corollary §37.7]]).
+- Consequences: $(\ell^\infty)'$ and $(L^\infty)'$ are not separable ([[§37 Separable Duals and Reflexive Spaces#^cor-37-4|Corollary §37.4]]); $C[0,1]$, $\ell^1$, $c_0$ are not reflexive ([[§37 Separable Duals and Reflexive Spaces#^ex-37-5|Example §37.5]], [[§37 Separable Duals and Reflexive Spaces#^cor-37-9|Corollary §37.9]]).
 - Non-separability itself comes from an uncountable separated family ([[Functional Analysis Problem-Solving Techniques#^rem-t16|Technique 16]]); Step 1 of the proof is [[Functional Analysis Problem-Solving Techniques#^rem-t23|Technique 23]].

@@ -105,7 +105,7 @@ tags: [functional-analysis, math556]
 
 ^pf-33-1
 
-*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^def-33-3|Def. §33.3]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-4|Def. §33.4]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-5|Def. §33.5]], [[§20 Compactness and the Unit Ball#^def-20-2|Def. §20.2]], [[§11 Normed Linear Spaces#^def-11-10|Def. §11.10]], [[§18 Compact Spaces#^thm-18-3|590 §18.3]]
+*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^def-33-3|Def. §33.3]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-4|Def. §33.4]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-5|Def. §33.5]], [[§20 Compactness and the Unit Ball#^def-20-2|Def. §20.2]], [[§11 Normed Linear Spaces#^def-11-10|Def. §11.10]], [[§18 Compact Spaces#^thm-18-3|590 §18.3]], [[§20 Compactness and the Unit Ball#^def-20-4|Def. §20.4]]
 
 ![[m556-33-3.svg]]
 *A test function lives strictly inside $\Omega$: its support stays a positive distance away from the boundary, so extending it by $0$ creates no corner and no jump.*
@@ -151,7 +151,7 @@ tags: [functional-analysis, math556]
 
 ^pf-33-3
 
-*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-2|§33.2]], [[§19 The Function Spaces Lᵖ(Ω)#^def-19-1|Def. §19.1]], [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-1|§19.1]]
+*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-2|§33.2]], [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-1|§19.1]], [[§19 The Function Spaces Lᵖ(Ω)#^def-19-1|Def. §19.1]]
 
 > [!remark] Remark: Hölder, not Dominated Convergence
 > The question is which theorem justifies the limit. The [[§23 The Dominated Convergence Theorem#^thm-23-3|dominated convergence theorem]] needs pointwise a.e. convergence, and $g_n \to f$ in $L^p$ does not give that (only a subsequence converges a.e.). [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-1|Hölder's inequality]] needs only convergence in $L^p$ and a fixed partner in $L^{p'}$, which the test function supplies.
@@ -193,6 +193,8 @@ tags: [functional-analysis, math556]
 
 ^pf-33-4
 
+*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-5|§33.5]], [[§33 Sobolev Spaces and Weak Derivatives#^cor-33-7|§33.7]]
+
 > [!theorem] Lemma §33.5: Weak Derivatives are Unique
 > Let $\Omega \subset \mathbb{R}^n$ be open, $1 \le p \le \infty$, and $f \in L^p(\Omega)$. If $f_j$ and $\tilde f_j$ are both weak derivatives of $f$ in the $x_j$-direction (Definition [[§33 Sobolev Spaces and Weak Derivatives#^def-33-6|§33.6]]), then $f_j = \tilde f_j$ a.e.
 
@@ -203,7 +205,7 @@ tags: [functional-analysis, math556]
 
 ^pf-33-5
 
-*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^def-33-6|Def. §33.6]], [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-1|§19.1]], [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-4|§33.4]]
+*Uses:* [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-1|§19.1]], [[§33 Sobolev Spaces and Weak Derivatives#^lem-33-4|§33.4]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-6|Def. §33.6]]
 
 > [!theorem] Lemma §33.6: Classical Derivatives are Weak Derivatives
 > Let $\Omega \subset \mathbb{R}^n$ be open, $1 \le p \le \infty$, and $f \in L^p(\Omega)$. If $f \in C^1(\Omega)$ and its classical derivative $\partial_{x_j} f$ lies in $L^p(\Omega)$, then the classical derivative is the weak derivative of $f$ in the $x_j$-direction.
@@ -381,7 +383,7 @@ tags: [functional-analysis, math556]
 
 ^pf-33-9
 
-*Uses:* [[§16 Means and Young's Inequality#^prop-16-1|§16.1]], [[§14 New Normed Spaces from Old#^def-14-1|Def. §14.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^ex-23-3|Ex. §23.3]], [[§24 The Parallelogram Law and Jordan–von Neumann#^prop-24-1|§24.1]], [[§13 The Completion of a Normed Space#^thm-13-1|§13.1]], [[§24 The Parallelogram Law and Jordan–von Neumann#^thm-24-2|§24.2]], [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]]
+*Uses:* [[§23 Cauchy–Schwarz and the Induced Norm#^ex-23-3|Ex. §23.3]], [[§13 The Completion of a Normed Space#^thm-13-1|§13.1]], [[§24 The Parallelogram Law and Jordan–von Neumann#^thm-24-2|§24.2]], [[§16 Means and Young's Inequality#^prop-16-1|§16.1]], [[§14 New Normed Spaces from Old#^def-14-1|Def. §14.1]], [[§24 The Parallelogram Law and Jordan–von Neumann#^prop-24-1|§24.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]]
 
 > [!theorem] Proposition §33.10: Elements of $H^1_0(\Omega)$ are Functions
 > Let $\Omega \subset \mathbb{R}^n$ be bounded and open, and let an element of $H^1_0(\Omega)$ be represented by a sequence $\{g_n\} \subset C_c^\infty(\Omega)$ that is Cauchy in the norm $\|\cdot\|_{W^{1,2}(\Omega)}$ (Definition [[§33 Sobolev Spaces and Weak Derivatives#^def-33-9|§33.9]]). Then:
@@ -475,7 +477,7 @@ tags: [functional-analysis, math556]
 
 ^pf-33-11
 
-*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^def-33-5|Def. §33.5]], [[§33 Sobolev Spaces and Weak Derivatives#^prop-33-1|§33.1]], [[§34 Fundamental Theorem of Calculus#^thm-34-1|451 §34.1]], [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-1|§19.1]], [[§25 Invariance Properties and Fubini's Theorem#^thm-25-6|551 §25.6]]
+*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^prop-33-1|§33.1]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-5|Def. §33.5]], [[§34 Fundamental Theorem of Calculus#^thm-34-1|451 §34.1]], [[§19 The Function Spaces Lᵖ(Ω)#^thm-19-1|§19.1]], [[§25 Invariance Properties and Fubini's Theorem#^thm-25-6|551 §25.6]]
 
 ![[m556-33-2.svg]]
 *The proof in one picture: $f$ vanishes on the left face of the box, so its value at $x$ is the integral of $\partial_{x_1} f$ along the horizontal segment that reaches $x$, and Cauchy–Schwarz turns the length $2L$ of that segment into the constant. The constant depends only on the width of $\Omega$ in one direction. The principle: a function that is zero somewhere can be controlled by its gradient.*
@@ -506,7 +508,7 @@ tags: [functional-analysis, math556]
 
 ^pf-33-12
 
-*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^thm-33-11|§33.11]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-9|Def. §33.9]], [[§33 Sobolev Spaces and Weak Derivatives#^prop-33-3|§33.3]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-6|Def. §33.6]], [[§11 Normed Linear Spaces#^lem-11-3|§11.3]], [[§9 Limit Theorems for Sequences#^prop-9-5|451 §9.5]]
+*Uses:* [[§33 Sobolev Spaces and Weak Derivatives#^thm-33-11|§33.11]], [[§33 Sobolev Spaces and Weak Derivatives#^prop-33-3|§33.3]], [[§11 Normed Linear Spaces#^lem-11-3|§11.3]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-9|Def. §33.9]], [[§33 Sobolev Spaces and Weak Derivatives#^def-33-6|Def. §33.6]], [[§9 Limit Theorems for Sequences#^prop-9-5|451 §9.5]], [[§11 Normed Linear Spaces#^def-11-5|Def. §11.5]]
 
 > [!remark] Remark: Triangle Inequality, Not Inner Product
 > The fact $\|g_n\|_{L^2} \to \|f\|_{L^2}$ follows from continuity of the inner product (Lemma [[§25 Projection and Orthogonal Decomposition#^lem-25-1|§25.1]]), since $L^2$ is an [[§22 Definition and Examples#^def-22-1|inner product space]]; but it is more general: in any [[§11 Normed Linear Spaces#^def-11-1|normed space]] $x_n \to x$ implies $\|x_n\| \to \|x\|$, by the reverse triangle inequality (Proposition [[§11 Normed Linear Spaces#^prop-11-4|§11.4]]). The whole argument is a standard technique: to prove an inequality on a space, prove it on a [[§11 Normed Linear Spaces#^def-11-8|dense subset]], then take limits ([[Functional Analysis Problem-Solving Techniques#^rem-t19|Technique 19]]).

@@ -32,7 +32,7 @@ On $\mathbb{R}^n$ every linear functional is $x \mapsto a \cdot x$ ([[§3 Linear
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[Zorn's Lemma|Theorem §6.2: Zorn's Lemma]]: 73 later results
-- [[Hahn–Banach Theorem|Theorem §5.3: Hahn–Banach]]: 67 later results
-- [[One-Step Extension Lemma|Lemma §6.1: One-Step Extension]]: 67 later results
-- [[§9 The Complex Hahn–Banach Theorem#^lem-9-1|Lemma §9.1: Consequences of Complex Homogeneity]]: 63 later results
+- [[Zorn's Lemma|Theorem §6.2: Zorn's Lemma]]: 74 later results
+- [[Hahn–Banach Theorem|Theorem §5.3: Hahn–Banach]]: 68 later results
+- [[One-Step Extension Lemma|Lemma §6.1: One-Step Extension]]: 68 later results
+- [[§9 The Complex Hahn–Banach Theorem#^lem-9-1|Lemma §9.1: Consequences of Complex Homogeneity]]: 64 later results

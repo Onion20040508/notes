@@ -96,7 +96,7 @@ The theorem below is the infinite-dimensional version. The naive route — expan
 
 ^pf-32-1
 
-*Uses:* [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-1|Def. §32.1]], [[§31 Dual Spaces#^thm-31-2|§31.2]], [[§22 Definition and Examples#^def-22-1|Def. §22.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§30 Boundedness and Continuity#^def-30-2|Def. §30.2]], [[§30 Boundedness and Continuity#^def-30-3|Def. §30.3]], [[§30 Boundedness and Continuity#^prop-30-1|§30.1]]
+*Uses:* [[§30 Boundedness and Continuity#^prop-30-1|§30.1]], [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-1|Def. §32.1]], [[§31 Dual Spaces#^thm-31-2|§31.2]], [[§22 Definition and Examples#^def-22-1|Def. §22.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§30 Boundedness and Continuity#^def-30-2|Def. §30.2]], [[§30 Boundedness and Continuity#^def-30-3|Def. §30.3]]
 
 > [!definition] Definition §32.3: Coercive Form
 > Let $X$ be a normed linear space over $\mathbb{F}$. A sesquilinear form $B : X \times X \to \mathbb{F}$ (Definition [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^def-32-1|§32.1]]) is **coercive** if there is $\beta > 0$ with
@@ -163,7 +163,7 @@ The theorem below is the infinite-dimensional version. The naive route — expan
 
 ^pf-32-2
 
-*Uses:* [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-1|§32.1]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]], [[§30 Boundedness and Continuity#^prop-30-2|§30.2]], [[§25 Projection and Orthogonal Decomposition#^thm-25-4|§25.4]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]]
+*Uses:* [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-1|§32.1]], [[§30 Boundedness and Continuity#^prop-30-2|§30.2]], [[§25 Projection and Orthogonal Decomposition#^thm-25-4|§25.4]], [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|§26.5]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]]
 
 > [!remark] Remark: Where Coercivity is Used
 > Coercivity enters twice, in two different roles. In Step 1 it is combined with Cauchy–Schwarz to give the lower bound $\|Ax\| \ge \beta\|x\|$, which makes $A$ one-to-one *and* makes its range closed (Step 2): a map bounded below sends non-Cauchy sequences to non-Cauchy sequences. In Step 3 it is used on the diagonal, $B(y_0, y_0)$, to kill the orthogonal complement of the range. Neither step uses symmetry of $B$, which is the point of the theorem. The pattern “one-to-one with a lower bound, closed range, dense range” is the standard way to prove that a bounded operator on a Hilbert space is invertible.
@@ -221,4 +221,4 @@ The theorem below is the infinite-dimensional version. The naive route — expan
 
 ^pf-32-4
 
-*Uses:* [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^lem-32-3|§32.3]], [[§22 Definition and Examples#^def-22-1|Def. §22.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-2|§23.2]], [[§14 New Normed Spaces from Old#^def-14-1|Def. §14.1]], [[§14 New Normed Spaces from Old#^prop-14-1|§14.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]], [[§31 Dual Spaces#^def-31-1|Def. §31.1]], [[§31 Dual Spaces#^thm-31-2|§31.2]]
+*Uses:* [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^lem-32-3|§32.3]], [[§14 New Normed Spaces from Old#^prop-14-1|§14.1]], [[§22 Definition and Examples#^def-22-1|Def. §22.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-2|§23.2]], [[§14 New Normed Spaces from Old#^def-14-1|Def. §14.1]], [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]], [[§31 Dual Spaces#^def-31-1|Def. §31.1]], [[§31 Dual Spaces#^thm-31-2|§31.2]]

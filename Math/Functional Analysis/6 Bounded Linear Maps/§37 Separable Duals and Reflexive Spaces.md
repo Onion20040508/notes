@@ -121,7 +121,7 @@ Recall that a normed linear space $X$ is **separable** if it has a countable den
 
 ^pf-37-3
 
-*Uses:* [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Def. §28.1]], [[§37 Separable Duals and Reflexive Spaces#^cor-37-2|§37.2]]
+*Uses:* [[§37 Separable Duals and Reflexive Spaces#^cor-37-2|§37.2]], [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Def. §28.1]]
 
 > [!example] Example §37.1: A Separable Space with a Non-Separable Dual
 > The converse of Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]] is false: $\ell^1$ is [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|separable]], while $(\ell^1)' = \ell^\infty$ is not. A separable dual forces a separable space, not conversely.
@@ -141,7 +141,7 @@ Recall that a normed linear space $X$ is **separable** if it has a countable den
 
 ^pf-37-4
 
-*Uses:* [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]], [[§29 Sequence and Function Spaces#^prop-29-4|§29.4]], [[§29 Sequence and Function Spaces#^prop-29-6|§29.6]], [[§29 Sequence and Function Spaces#^prop-29-1|§29.1]], [[§29 Sequence and Function Spaces#^prop-29-5|§29.5]], [[§13 The Completion of a Normed Space#^def-13-2|Def. §13.2]]
+*Uses:* [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]], [[§29 Sequence and Function Spaces#^prop-29-4|§29.4]], [[§29 Sequence and Function Spaces#^prop-29-6|§29.6]], [[§29 Sequence and Function Spaces#^prop-29-1|§29.1]], [[§29 Sequence and Function Spaces#^prop-29-5|§29.5]], [[§13 The Completion of a Normed Space#^def-13-2|Def. §13.2]], [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Def. §28.1]]
 
 > [!remark] Remark: Every Identification is Ruled Out
 > This is stronger than Example [[§36 Duality in Normed Spaces#^ex-36-2|§36.2]], which only showed that the particular map $a \mapsto \ell_a$, $\ell^1 \to (\ell^\infty)'$, is not onto. The corollary rules out *every* identification of $(\ell^\infty)'$ with $\ell^1$ as normed spaces, by a property ([[§28 Existence of Orthonormal Bases and Separability#^def-28-1|separability]]) that any such identification would preserve.
@@ -188,6 +188,23 @@ the **second dual** of $X$. Every $x_0 \in X$ gives an element of $X''$ by evalu
 
 *Uses:* [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]]
 
+> [!theorem] Lemma §37.6: The Canonical Image of a Banach Space is Closed
+> Let $X$ be a Banach space and $i : X \to X''$ the isometric embedding of Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]. Then $i(X)$ is a closed linear subspace of $X''$, and it is a Banach space with the norm of $X''$.
+>
+> *Source: not from lecture · filled in*
+
+^lem-37-6
+
+> [!proof]+ Proof
+> $i$ is linear, so $i(X)$ is a linear subspace of $X''$. *$i(X)$ is complete.* Let $\{i(x_n)\}$ be a Cauchy sequence in $i(X)$. Since $i$ is an isometry, $\|x_n - x_m\| = \|i(x_n) - i(x_m)\|$, so $\{x_n\}$ is Cauchy in $X$, and $x_n \to x$ for some $x \in X$, as $X$ is complete. Then $\|i(x_n) - i(x)\| = \|x_n - x\| \to 0$, so $i(x_n) \to i(x) \in i(X)$. *$i(X)$ is closed:* a complete subset of a normed linear space is closed (Lemma [[§12 Completeness#^lem-12-2|§12.2]]).
+
+^pf-37-6
+
+*Uses:* [[§12 Completeness#^lem-12-2|§12.2]], [[§37 Separable Duals and Reflexive Spaces#^thm-37-11|§37.11]]
+
+> [!remark]- Connections
+> - The same argument is Step 2 of the proof that $X$ is reflexive if and only if $X'$ is: [[§37 Separable Duals and Reflexive Spaces#^thm-37-11|Thm. §37.11]].
+
 > [!example] Example §37.2: Hilbert Space: $\langle x, \ell \rangle$ from Both Sides
 > Let $X = H$ be a Hilbert space. Each $\ell \in H'$ is $\ell(x) = (x, a) = \langle x, \ell \rangle$ for some $a \in H$, with $\|\ell\| = \|a\|$ (Theorem [[§31 Dual Spaces#^thm-31-2|§31.2]]). For $x_0 \in H$, $i(x_0)$ is the functional $\ell \mapsto \ell(x_0) = \langle x_0, \ell \rangle$ on $H'$: in the pairing $\langle x, \ell \rangle$, fixing $\ell$ gives an element of $X'$, and fixing $x$ gives an element of $X''$.
 
@@ -198,15 +215,15 @@ the **second dual** of $X$. Every $x_0 \in X$ gives an element of $X''$ by evalu
 
 ^def-37-1
 
-> [!theorem] Proposition §37.6: A Reflexive Space is a Banach Space
+> [!theorem] Proposition §37.7: A Reflexive Space is a Banach Space
 > If $X$ is [[§37 Separable Duals and Reflexive Spaces#^def-37-1|reflexive]], then $X$ is complete.
 
-^prop-37-6
+^prop-37-7
 
 > [!proof]+ Proof
 > *(Stated in lecture without proof; filled in.)* Let $\{x_n\}$ be Cauchy in $X$. Since $i$ is an isometry, $\|i(x_n) - i(x_m)\| = \|x_n - x_m\|$, so $\{i(x_n)\}$ is Cauchy in $X''$, which is a Banach space; let $\eta = \lim_n i(x_n)$. As $i$ is onto, $\eta = i(x)$ for some $x \in X$, and $\|x_n - x\| = \|i(x_n) - i(x)\| \to 0$.
 
-^pf-37-6
+^pf-37-7
 
 *Uses:* [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]], [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]], [[§31 Dual Spaces#^cor-31-1|§31.1]]
 
@@ -233,6 +250,24 @@ the **second dual** of $X$. Every $x_0 \in X$ gives an element of $X''$ by evalu
 ^pf-ex-37-3
 
 *Uses:* [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]], [[§31 Dual Spaces#^cor-31-3|§31.3]], [[§31 Dual Spaces#^thm-31-2|§31.2]]
+
+> [!theorem] Lemma §37.8: Finite-Dimensional Normed Spaces are Reflexive
+> Let $X$ be a finite-dimensional normed linear space. Then $X$ is reflexive.
+>
+> *Source: not from lecture*
+
+^lem-37-8
+
+> [!proof]+ Proof
+> If $X = \{0\}$, then $X' = \{0\}$ and $X'' = \{0\}$, and $i$ is onto. Let $n = \dim X \ge 1$ and let $e_1, \ldots, e_n$ be a basis of $X$.
+>
+> *$\dim X' = n$.* Every linear functional on $X$ is bounded (Proposition [[§30 Boundedness and Continuity#^prop-30-7|§30.7]]), so $X'$ consists of all linear functionals on $X$. For $k = 1, \ldots, n$ let $\varepsilon_k$ be the $k$-th coordinate functional, $\varepsilon_k\bigl( \sum_{i=1}^n a_i e_i \bigr) = a_k$. Every linear $\ell$ satisfies $\ell\bigl( \sum_i a_i e_i \bigr) = \sum_i a_i\, \ell(e_i)$, i.e. $\ell = \sum_{k=1}^n \ell(e_k)\, \varepsilon_k$; so the $\varepsilon_k$ span $X'$. They are linearly independent: if $\sum_k c_k \varepsilon_k = 0$, evaluating at $e_i$ gives $c_i = 0$. So $\varepsilon_1, \ldots, \varepsilon_n$ is a basis of $X'$.
+>
+> *$i$ is onto.* Applying the previous step to the $n$-dimensional normed linear space $X'$ gives $\dim X'' = n$. The canonical embedding $i : X \to X''$ is linear and an isometry (Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]), hence one-to-one (Lemma [[§13 The Completion of a Normed Space#^lem-13-2|§13.2]](2)). So $i(e_1), \ldots, i(e_n)$ are linearly independent in $X''$: if $\sum_k c_k\, i(e_k) = i\bigl( \sum_k c_k e_k \bigr) = 0$, then $\sum_k c_k e_k = 0$ and all $c_k = 0$. Being $n$ linearly independent vectors in a space of dimension $n$, they span $X''$. So $i$ is onto, and $X$ is reflexive (Definition [[§37 Separable Duals and Reflexive Spaces#^def-37-1|§37.1]]).
+
+^pf-37-8
+
+*Uses:* [[§30 Boundedness and Continuity#^prop-30-7|§30.7]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]], [[§13 The Completion of a Normed Space#^lem-13-2|§13.2]], [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]]
 
 > [!example] Example §37.4: $\ell^p$ is Reflexive for $1 < p < \infty$
 > Let $1 < p < \infty$. Since $(\ell^p)' = \ell^{p'}$ with $1 < p' < \infty$ as well,
@@ -288,31 +323,31 @@ the **second dual** of $X$. Every $x_0 \in X$ gives an element of $X''$ by evalu
 
 ^pf-ex-37-5
 
-*Uses:* [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]], [[§27 Weierstrass's Approximation Theorem (Not Covered)|451 §27 (Weierstrass approximation)]], [[§37 Separable Duals and Reflexive Spaces#^cor-37-4|§37.4]], [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]], [[§29 Sequence and Function Spaces#^prop-29-4|§29.4]]
+*Uses:* [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]], [[§37 Separable Duals and Reflexive Spaces#^cor-37-4|§37.4]], [[§29 Sequence and Function Spaces#^prop-29-4|§29.4]], [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]], [[§27 Weierstrass's Approximation Theorem (Not Covered)|451 §27 (Weierstrass approximation)]], [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Def. §28.1]]
 
 ![[m556-37-2.svg]]
 
 Why $\|\ell_s - \ell_t\| = 2$: the function $f$ (blue) has $\|f\|_\infty = 1$, equals $1$ up to $s$ and $-1$ from $t$ on, so $(\ell_s - \ell_t)(f) = f(s) - f(t) = 2$ (red). However close $s$ and $t$ are, $f$ can drop from $1$ to $-1$ between them, so the uncountably many point evaluations stay at mutual distance $2$.
 
-> [!theorem] Corollary §37.7: Separability of $X$ and $X'$ for Reflexive $X$
+> [!theorem] Corollary §37.9: Separability of $X$ and $X'$ for Reflexive $X$
 > Let $X$ be [[§37 Separable Duals and Reflexive Spaces#^def-37-1|reflexive]]. Then $X$ is [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|separable]] if and only if $X'$ is separable. In particular $\ell^1$ is not reflexive.
 
-^cor-37-7
+^cor-37-9
 
 > [!proof]+ Proof
 > If $X'$ is [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|separable]], so is $X$ (Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]]; reflexivity is not needed). If $X$ is separable, then $X'' = i(X)$ is separable, being isometrically isomorphic to $X$, and Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]] applied to the normed space $X'$ shows that $X'$ is separable. For $\ell^1$: it is separable, but its dual is isometrically isomorphic to $\ell^\infty$ (Theorem [[§36 Duality in Normed Spaces#^thm-36-4|§36.4]], with the bar-free pairing of Corollary [[§36 Duality in Normed Spaces#^cor-36-5|§36.5]]), which is not separable; so $\ell^1$ is not reflexive. The proof of Example [[§37 Separable Duals and Reflexive Spaces#^ex-37-5|§37.5]] is this argument for $X = C[0,1]$. A variant of the argument shows that $c_0$ is not reflexive (Example [[§37 Separable Duals and Reflexive Spaces#^ex-37-6|§37.6]]); there the corollary itself gives nothing.
 
-^pf-37-7
+^pf-37-9
 
-*Uses:* [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]], [[§36 Duality in Normed Spaces#^thm-36-4|§36.4]], [[§36 Duality in Normed Spaces#^cor-36-5|§36.5]], [[§37 Separable Duals and Reflexive Spaces#^ex-37-5|Ex. §37.5]], [[§37 Separable Duals and Reflexive Spaces#^ex-37-6|Ex. §37.6]]
+*Uses:* [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]], [[§36 Duality in Normed Spaces#^thm-36-4|§36.4]], [[§36 Duality in Normed Spaces#^cor-36-5|§36.5]], [[§37 Separable Duals and Reflexive Spaces#^ex-37-5|Ex. §37.5]], [[§37 Separable Duals and Reflexive Spaces#^ex-37-6|Ex. §37.6]], [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|Def. §28.1]]
 
 > [!example] Example §37.6: $c_0$ is Not Reflexive
-> The space $c_0$ (Definition [[§29 Sequence and Function Spaces#^def-29-1|§29.1]]) is not [[§37 Separable Duals and Reflexive Spaces#^def-37-1|reflexive]]. Corollary [[§37 Separable Duals and Reflexive Spaces#^cor-37-7|§37.7]] itself gives nothing here, since $c_0$ and $(c_0)'$ are both [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|separable]], $(c_0)'$ being isometrically isomorphic to $\ell^1$ (Proposition [[§36 Duality in Normed Spaces#^prop-36-8|§36.8]]); the obstruction sits one dual higher, in $(c_0)''$.
+> The space $c_0$ (Definition [[§29 Sequence and Function Spaces#^def-29-1|§29.1]]) is not [[§37 Separable Duals and Reflexive Spaces#^def-37-1|reflexive]]. Corollary [[§37 Separable Duals and Reflexive Spaces#^cor-37-9|§37.9]] itself gives nothing here, since $c_0$ and $(c_0)'$ are both [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|separable]], $(c_0)'$ being isometrically isomorphic to $\ell^1$ (Proposition [[§36 Duality in Normed Spaces#^prop-36-8|§36.8]]); the obstruction sits one dual higher, in $(c_0)''$.
 
 ^ex-37-6
 
 > [!proof]+ Proof
-> *(Not from lecture.)* A variant of the argument in the proof of Corollary [[§37 Separable Duals and Reflexive Spaces#^cor-37-7|§37.7]].
+> *(Not from lecture.)* A variant of the argument in the proof of Corollary [[§37 Separable Duals and Reflexive Spaces#^cor-37-9|§37.9]].
 >
 > **Step 1: $(c_0)''$ is isometrically isomorphic to $\ell^\infty$.** By Proposition [[§36 Duality in Normed Spaces#^prop-36-8|§36.8]] there is a linear, one-to-one, onto, norm-preserving map $T : \ell^1 \to (c_0)'$. For $\eta \in (c_0)''$ put $S(\eta) = \eta \circ T : \ell^1 \to \mathbb{F}$. It is linear, as a composition of linear maps, and
 >
@@ -344,7 +379,7 @@ Why $\|\ell_s - \ell_t\| = 2$: the function $f$ (blue) has $\|f\|_\infty = 1$, e
 
 ^pf-ex-37-6
 
-*Uses:* [[§37 Separable Duals and Reflexive Spaces#^cor-37-7|§37.7]], [[§36 Duality in Normed Spaces#^prop-36-8|§36.8]], [[§36 Duality in Normed Spaces#^cor-36-5|§36.5]], [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]], [[§29 Sequence and Function Spaces#^prop-29-2|§29.2]], [[§29 Sequence and Function Spaces#^prop-29-4|§29.4]]
+*Uses:* [[§37 Separable Duals and Reflexive Spaces#^cor-37-9|§37.9]], [[§36 Duality in Normed Spaces#^prop-36-8|§36.8]], [[§36 Duality in Normed Spaces#^cor-36-5|§36.5]], [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]], [[§29 Sequence and Function Spaces#^prop-29-2|§29.2]], [[§29 Sequence and Function Spaces#^prop-29-4|§29.4]]
 
 ![[m556-37-3.svg]]
 
@@ -352,10 +387,10 @@ Why $\|\ell_s - \ell_t\| = 2$: the function $f$ (blue) has $\|f\|_\infty = 1$, e
 
 ## Closed Subspaces of Reflexive Spaces
 
-> [!theorem] Theorem §37.8: Closed Subspaces of Reflexive Spaces are Reflexive
+> [!theorem] Theorem §37.10: Closed Subspaces of Reflexive Spaces are Reflexive
 > Let $X$ be a [[§37 Separable Duals and Reflexive Spaces#^def-37-1|reflexive]] Banach space and $Y$ a closed linear subspace of $X$. Then $Y$ is reflexive.
 
-^thm-37-8
+^thm-37-10
 
 > [!proof]+ Proof
 > Assume $X = X''$; we want $Y = Y''$. That is, we want: for every $\eta_0 \in (Y')'$ there is $y_0 \in Y$ with
@@ -403,9 +438,9 @@ Why $\|\ell_s - \ell_t\| = 2$: the function $f$ (blue) has $\|f\|_\infty = 1$, e
 >
 > So $y_0 = x_0$ works, and $Y$ is reflexive.
 
-^pf-37-8
+^pf-37-10
 
-*Uses:* [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]], [[§36 Duality in Normed Spaces#^def-36-1|Def. §36.1]], [[§37 Separable Duals and Reflexive Spaces#^cor-37-2|§37.2]], [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]]
+*Uses:* [[§31 Dual Spaces#^cor-31-3|§31.3]], [[§37 Separable Duals and Reflexive Spaces#^cor-37-2|§37.2]], [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]], [[§37 Separable Duals and Reflexive Spaces#^def-37-1|Def. §37.1]], [[§36 Duality in Normed Spaces#^def-36-1|Def. §36.1]]
 
 ![[m556-37-4.svg]]
 
@@ -416,12 +451,12 @@ The proof in one diagram: $\eta_0 \in Y''$ is pulled back along the restriction 
 
 ^rem-37-5
 
-> [!theorem] Theorem §37.9: $X$ is Reflexive if and only if $X'$ is
+> [!theorem] Theorem §37.11: $X$ is Reflexive if and only if $X'$ is
 > Let $X$ be a Banach space. Then $X$ is [[§37 Separable Duals and Reflexive Spaces#^def-37-1|reflexive]] if and only if $X'$ is reflexive.
 >
 > *Source: HW8, Problem 3*
 
-^thm-37-9
+^thm-37-11
 
 > [!proof]+ Proof
 > (HW8, Problem 3; the proof follows Lecture 18.) The key point of the proof is that $X$ sits inside $X''$ as a *closed* subspace.
@@ -435,18 +470,18 @@ The proof in one diagram: $\eta_0 \in Y''$ is pulled back along the restriction 
 >
 > So $\Phi$ is evaluation at $\ell$ on $X''$, i.e. $\Phi = i_{X'}(\ell)$, where $i_{X'} : X' \to (X')''$ is the canonical map of $X'$. Hence $i_{X'}$ is onto, and $X'$ is reflexive.
 >
-> **($\Leftarrow$)** Assume $X'$ is reflexive. *Step 1:* $X''$ is reflexive, by the direction ($\Rightarrow$) just proved, applied to the Banach space $X'$ (in place of $X$; $X'$ is complete by Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]): $X'$ reflexive implies $(X')' = X''$ reflexive. *Step 2:* $X \subset X''$, isometrically (Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]). Since $X$ is a Banach space, $X$ is a closed linear subspace of $X''$: if $i(x_n) \to \eta$ in $X''$, then $\{i(x_n)\}$ is Cauchy in $X''$, hence $\{x_n\}$ is Cauchy in $X$ (the two spaces are isometric), so $x_n \to x$ for some $x \in X$, and $\eta = i(x)$ (since $\|i(x_n) - i(x)\| = \|x_n - x\| \to 0$ and limits are unique). *Step 3:* by Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-8|§37.8]], a closed linear subspace of a reflexive Banach space is reflexive; so $X$ is reflexive.
+> **($\Leftarrow$)** Assume $X'$ is reflexive. *Step 1:* $X''$ is reflexive, by the direction ($\Rightarrow$) just proved, applied to the Banach space $X'$ (in place of $X$; $X'$ is complete by Corollary [[§31 Dual Spaces#^cor-31-1|§31.1]]): $X'$ reflexive implies $(X')' = X''$ reflexive. *Step 2:* $X \subset X''$, isometrically (Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]]), and since $X$ is a Banach space, $i(X)$ is a closed linear subspace of $X''$ (Lemma [[§37 Separable Duals and Reflexive Spaces#^lem-37-6|§37.6]]). *Step 3:* by Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-10|§37.10]], a closed linear subspace of a reflexive Banach space is reflexive; so $X$ is reflexive.
 > (Precisely, the theorem makes $i(X)$ reflexive, and reflexivity passes along an isometric isomorphism $T : X \to Z$: given $\eta \in X''$, define $\zeta$ by $\zeta(m) = \eta(m \circ T)$ for $m \in Z'$; it is linear in $m$, and $|\zeta(m)| \le \|\eta\|\, \|m \circ T\| \le \|\eta\|\, \|m\|$ because $\|T\| = 1$, so $\zeta \in Z''$; if $\zeta = i_Z(z)$, then for every $\ell \in X'$, writing $\ell = (\ell \circ T^{-1}) \circ T$, $\eta(\ell) = \zeta(\ell \circ T^{-1}) = \ell(T^{-1} z)$, so $\eta = i_X(T^{-1} z)$.)
 
-^pf-37-9
+^pf-37-11
 
-*Uses:* [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]], [[§37 Separable Duals and Reflexive Spaces#^thm-37-8|§37.8]]
+*Uses:* [[§31 Dual Spaces#^cor-31-1|§31.1]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-5|§37.5]], [[§37 Separable Duals and Reflexive Spaces#^lem-37-6|§37.6]], [[§37 Separable Duals and Reflexive Spaces#^thm-37-10|§37.10]]
 
 ## Distance in the Dual
 
 The distance formula (Theorem [[§36 Duality in Normed Spaces#^thm-36-10|§36.10]]) computes the distance from a vector to a subspace $Y$ by functionals in $Y^\perp$. The dual statement computes the distance from a functional to $Y^\perp$ by vectors in $Y$.
 
-> [!theorem] Proposition §37.10: Distance from a Functional to $Y^\perp$
+> [!theorem] Proposition §37.12: Distance from a Functional to $Y^\perp$
 > Let $X$ be a normed linear space and $Y$ a linear subspace. Then for every $\ell \in X'$,
 >
 > $$
@@ -455,7 +490,7 @@ The distance formula (Theorem [[§36 Duality in Normed Spaces#^thm-36-10|§36.10
 >
 > the norm $\|\ell|_Y\|_Y$ of the restriction $\ell|_Y \in Y'$ (for $Y = \{0\}$ the supremum is over the empty set and is read as $0$). Compare $\displaystyle \inf_{y \in Y} \|z - y\| = \max_{\substack{\ell \in Y^\perp \\ \|\ell\| \le 1}} |\ell(z)|$: now the minimum is attained on the side of the dual.
 
-^prop-37-10
+^prop-37-12
 
 > [!proof]+ Proof
 > (If $Y = \{0\}$, read the right side as $\|\ell|_Y\|_Y = 0$; then $Y^\perp = X'$ and $m = \ell$ gives $0$. Assume $Y \neq \{0\}$.)
@@ -487,26 +522,26 @@ The distance formula (Theorem [[§36 Duality in Normed Spaces#^thm-36-10|§36.10
 >
 > With Step 1, the infimum equals the supremum and is attained at $m_0$.
 
-^pf-37-10
+^pf-37-12
 
-*Uses:* [[§36 Duality in Normed Spaces#^def-36-1|Def. §36.1]], [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]]
+*Uses:* [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]], [[§36 Duality in Normed Spaces#^def-36-1|Def. §36.1]]
 
 ![[m556-37-5.svg]]
 
 The distance from $\ell$ to $Y^\perp$, drawn in $X'$: the smallest ball about $\ell$ (red, drawn square as for a maximum norm) that meets $Y^\perp$ (blue) has radius $\|\ell|_Y\|_Y$, and it does meet $Y^\perp$, so the minimum is attained. The points of contact (orange) are exactly the $m_0 = \ell - \ell_1$ with $\ell_1$ a norm-preserving extension of $\ell|_Y$; extensions need not be unique, and neither need the closest point, unlike the projection in a Hilbert space.
 
-> [!theorem] Corollary §37.11: The Dual of a Subspace: $Y' \cong X'/Y^\perp$
+> [!theorem] Corollary §37.13: The Dual of a Subspace: $Y' \cong X'/Y^\perp$
 > Let $X$ be a normed linear space and $Y$ a linear subspace. Then $[\ell] \mapsto \ell|_Y$ is an isometric isomorphism of $X'/Y^\perp$ onto $Y'$. In particular $Y'$ is isometrically isomorphic to $X'/Y^\perp$.
 >
 > *Source: HW8, Problem 2*
 
-^cor-37-11
+^cor-37-13
 
 > [!proof]+ Proof
-> *(Not from lecture; the statement is HW8, Problem 2.)* $Y^\perp$ is a closed subspace of $X'$ (Proposition [[§36 Duality in Normed Spaces#^prop-36-12|§36.12]]), so $X'/Y^\perp$ carries the quotient norm $\|[\ell]\| = \inf_{m \in Y^\perp} \|\ell - m\|$ (Theorem [[§14 New Normed Spaces from Old#^thm-14-9|§14.9]]). Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-10|§37.10]] says $\|[\ell]\| = \|\ell|_Y\|_Y$. Two functionals have the same restriction to $Y$ exactly when they differ by an element of $Y^\perp$: $\ell|_Y = \ell'|_Y$ if and only if $(\ell - \ell')(y) = 0$ for all $y \in Y$, i.e. $[\ell] = [\ell']$. The direction “$\Leftarrow$” makes $\Phi([\ell]) = \ell|_Y$ well defined, and “$\Rightarrow$” makes it one-to-one. $\Phi$ is linear, since $(c\ell + c'\ell')|_Y = c\, \ell|_Y + c'\, \ell'|_Y$, and norm-preserving by the formula above. It is onto by Hahn–Banach (Theorem [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]]): every $\ell_0 \in Y'$ extends to some $\ell \in X'$, and then $\Phi([\ell]) = \ell_0$.
+> *(Not from lecture; the statement is HW8, Problem 2.)* $Y^\perp$ is a closed subspace of $X'$ (Proposition [[§36 Duality in Normed Spaces#^prop-36-12|§36.12]]), so $X'/Y^\perp$ carries the quotient norm $\|[\ell]\| = \inf_{m \in Y^\perp} \|\ell - m\|$ (Theorem [[§14 New Normed Spaces from Old#^thm-14-9|§14.9]]). Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-12|§37.12]] says $\|[\ell]\| = \|\ell|_Y\|_Y$. Two functionals have the same restriction to $Y$ exactly when they differ by an element of $Y^\perp$: $\ell|_Y = \ell'|_Y$ if and only if $(\ell - \ell')(y) = 0$ for all $y \in Y$, i.e. $[\ell] = [\ell']$. The direction “$\Leftarrow$” makes $\Phi([\ell]) = \ell|_Y$ well defined, and “$\Rightarrow$” makes it one-to-one. $\Phi$ is linear, since $(c\ell + c'\ell')|_Y = c\, \ell|_Y + c'\, \ell'|_Y$, and norm-preserving by the formula above. It is onto by Hahn–Banach (Theorem [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]]): every $\ell_0 \in Y'$ extends to some $\ell \in X'$, and then $\Phi([\ell]) = \ell_0$.
 
-^pf-37-11
+^pf-37-13
 
-*Uses:* [[§36 Duality in Normed Spaces#^def-36-1|Def. §36.1]], [[§36 Duality in Normed Spaces#^prop-36-12|§36.12]], [[§14 New Normed Spaces from Old#^thm-14-9|§14.9]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-10|§37.10]], [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]]
+*Uses:* [[§36 Duality in Normed Spaces#^prop-36-12|§36.12]], [[§14 New Normed Spaces from Old#^thm-14-9|§14.9]], [[§37 Separable Duals and Reflexive Spaces#^prop-37-12|§37.12]], [[§36 Duality in Normed Spaces#^thm-36-1|§36.1]], [[§36 Duality in Normed Spaces#^def-36-1|Def. §36.1]]
 
 The dual of a subspace is a quotient of the dual, just as the dual of a quotient is a subspace of the dual (Theorem [[§36 Duality in Normed Spaces#^thm-36-13|§36.13]]).

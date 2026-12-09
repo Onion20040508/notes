@@ -289,9 +289,9 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 > - A bounded functional on $\ell^p$ is determined by its values on the dense set of finite sequences (Theorem [[§36 Duality in Normed Spaces#^thm-36-4|§36.4]], Step 3); the same fails in $\ell^\infty$ (Example [[§36 Duality in Normed Spaces#^ex-36-2|§36.2]]).
 > - The finite sequences are dense in $c_0$, so a bounded functional on $c_0$ is determined by its values on them (Proposition [[§36 Duality in Normed Spaces#^prop-36-8|§36.8]]); in the space of convergent sequences they are not dense, and the functional $\lim$ is the extra coordinate (HW6 P2, Proposition [[§36 Duality in Normed Spaces#^prop-36-9|§36.9]]).
 > - Banach–Steinhaus, ($\Leftarrow$) (Lecture 17, Theorem [[§42 Uniform Boundedness and Approximation#^thm-42-7|§42.7]]): convergence on a dense set plus a uniform bound $\sup_n \|A_n\| < \infty$ gives convergence everywhere, by an $\varepsilon/2$ argument.
-> - $\sin(mx) \rightharpoonup 0$ in $L^p$, $1 < p < \infty$ (Lecture 18, Example [[§43 Weak and Weak-Star Convergence#^ex-43-4|§43.4]]): test only against continuous $g$, dense in $L^{p'}$, plus a uniform bound.
-> - The criteria for weak and weak-$\ast$ convergence (Lecture 18, Theorems [[§43 Weak and Weak-Star Convergence#^thm-43-5|§43.5]] and [[§43 Weak and Weak-Star Convergence#^thm-43-14|§43.14]]): convergence on a dense subset of $X'$, respectively of $X$, plus a uniform bound on the norms, gives convergence on the whole space; both are Banach–Steinhaus, applied on $X'$, respectively on $X$.
-> - Helly's theorem, Step 2 (Lecture 19, Theorem [[§44 Weak Sequential Compactness#^thm-44-1|§44.1]]): a bounded sequence of functionals that converges at every point of a countable dense set converges at every point, by an $\varepsilon/2$ argument with the bound $2M\|x_0 - y\|$.
+> - $\sin(mx) \rightharpoonup 0$ in $L^p$, $1 < p < \infty$ (Lecture 18, Example [[§43 Weak Convergence#^ex-43-4|§43.4]]): test only against continuous $g$, dense in $L^{p'}$, plus a uniform bound.
+> - The criteria for weak and weak-$\ast$ convergence (Lecture 18, Theorems [[§43 Weak Convergence#^thm-43-5|§43.5]] and [[§44 Weak-Star Convergence#^thm-44-2|§44.2]]): convergence on a dense subset of $X'$, respectively of $X$, plus a uniform bound on the norms, gives convergence on the whole space; both are Banach–Steinhaus, applied on $X'$, respectively on $X$.
+> - Helly's theorem, Step 2 (Lecture 19, Theorem [[§45 Weak Sequential Compactness#^thm-45-1|§45.1]]): a bounded sequence of functionals that converges at every point of a countable dense set converges at every point, by an $\varepsilon/2$ argument with the bound $2M\|x_0 - y\|$.
 
 ^ex-t19
 
@@ -331,9 +331,9 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 > - $\|y\| = \max_{\|\ell\| \le 1} |\ell(y)|$ (Theorem [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]]): $\ell_0(c\, y_0) = c\, \|y_0\|$ on $\operatorname{span}\{y_0\}$.
 > - The distance formula (Theorem [[§36 Duality in Normed Spaces#^thm-36-10|§36.10]]): $\ell(c\, z_0 + y) = c\, m$ on $\operatorname{span}\{z_0, Y\}$.
 > - $(\ell^\infty)' \neq \ell^1$ (Example [[§36 Duality in Normed Spaces#^ex-36-2|§36.2]]): $\lambda(x) = \lim x_j$ on the convergent sequences.
-> - Distance from a functional to $Y^\perp$ (Lecture 14, Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-10|§37.10]]): extend $\ell|_Y$ with the same norm.
-> - Closed subspaces of reflexive spaces (Lecture 14, Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-8|§37.8]], Step 2): extending makes the restriction map $X' \to Y'$ onto.
-> - The dual of a subspace, $Y' \cong X'/Y^\perp$ (HW8 P2, Corollary [[§37 Separable Duals and Reflexive Spaces#^cor-37-11|§37.11]]): the map $[\ell] \mapsto \ell|_Y$ is onto $Y'$ because every $\ell_0 \in Y'$ extends to some $\ell \in X'$.
+> - Distance from a functional to $Y^\perp$ (Lecture 14, Proposition [[§37 Separable Duals and Reflexive Spaces#^prop-37-12|§37.12]]): extend $\ell|_Y$ with the same norm.
+> - Closed subspaces of reflexive spaces (Lecture 14, Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-10|§37.10]], Step 2): extending makes the restriction map $X' \to Y'$ onto.
+> - The dual of a subspace, $Y' \cong X'/Y^\perp$ (HW8 P2, Corollary [[§37 Separable Duals and Reflexive Spaces#^cor-37-13|§37.13]]): the map $[\ell] \mapsto \ell|_Y$ is onto $Y'$ because every $\ell_0 \in Y'$ extends to some $\ell \in X'$.
 
 ^ex-t22
 
@@ -346,7 +346,7 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 
 > [!example] Example T23: Applications (Lecture 14)
 > - $X'$ separable $\Rightarrow$ $X$ separable (Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-3|§37.3]], Step 1): a functional vanishing on all $z_j$ is a limit of $\ell_{j_k}$ with $\tfrac12\|\ell_{j_k}\| \le \|\ell_{j_k} - \ell\|$, hence $0$.
-> - Closed subspaces of reflexive spaces (Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-8|§37.8]], Step 1): $x_0 \in Y$ because every $\ell \in Y^\perp$ (the [[§36 Duality in Normed Spaces#^def-36-1|annihilator]] of $Y$) kills it.
+> - Closed subspaces of reflexive spaces (Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-10|§37.10]], Step 1): $x_0 \in Y$ because every $\ell \in Y^\perp$ (the [[§36 Duality in Normed Spaces#^def-36-1|annihilator]] of $Y$) kills it.
 
 ^ex-t23
 
@@ -360,7 +360,7 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 > [!example] Example T24: Applications (Lecture 15, HW7–HW9)
 > - The induced map $M_0 : X/N(M) \to R(M)$ (Lecture 15, Theorem [[§39 Solving Mx = y#^thm-39-1|§39.1]]), with $\|M_0\| = \|M\|$.
 > - The closed range criterion (HW9 P3, Proposition [[§41 The Open Mapping Theorem and Its Consequences#^prop-41-5|§41.5]]): since $d(x, N(M))$ is the quotient norm of $[x]$ in $X/N(M)$, the inequality $d(x, N(M)) \le a\, \|Mx\|$ says $\|[x]\| \le a\, \|M_0 [x]\|$, that is, the inverse of $M_0$ is bounded on $R(M)$.
-> - The dual of a subspace, $Y' \cong X'/Y^\perp$ (HW8 P2, Corollary [[§37 Separable Duals and Reflexive Spaces#^cor-37-11|§37.11]]): the restriction map $\ell \mapsto \ell|_Y$ has null space $Y^\perp$, and the chain $\ell|_Y = \ell'|_Y \iff \ell - \ell' \in Y^\perp \iff [\ell] = [\ell']$ makes the induced map on $X'/Y^\perp$ well defined and one-to-one.
+> - The dual of a subspace, $Y' \cong X'/Y^\perp$ (HW8 P2, Corollary [[§37 Separable Duals and Reflexive Spaces#^cor-37-13|§37.13]]): the restriction map $\ell \mapsto \ell|_Y$ has null space $Y^\perp$, and the chain $\ell|_Y = \ell'|_Y \iff \ell - \ell' \in Y^\perp \iff [\ell] = [\ell']$ makes the induced map on $X'/Y^\perp$ well defined and one-to-one.
 > - The dual of a quotient, $(X/Y)' \cong Y^\perp$ (HW7, Theorem [[§36 Duality in Normed Spaces#^thm-36-13|§36.13]]), in the other direction: a functional on $X$ that vanishes on $Y$ is constant on each class $[x]$, so it defines a functional on $X/Y$.
 
 ^ex-t24
@@ -431,10 +431,10 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t29
 
 > [!example] Example T29: Applications (Lecture 18)
-> - Criterion for weak convergence (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-5|§43.5]]).
-> - Weakly convergent sequences are bounded (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-6|§43.6]]).
-> - $X$ reflexive $\iff$ $X'$ reflexive (Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-9|§37.9]]): $X$ is a closed subspace of $X''$.
-> - Dunford's theorem (Lecture 21, Theorem [[§47 Weak and Strong Analyticity#^thm-47-3|§47.3]]): the vectors $x_{h,k}$, the differences of difference quotients divided by $h - k$, are pointwise bounded on $X'$ by Cauchy's integral formula, hence bounded in norm.
+> - Criterion for weak convergence (Theorem [[§43 Weak Convergence#^thm-43-5|§43.5]]).
+> - Weakly convergent sequences are bounded (Theorem [[§43 Weak Convergence#^thm-43-6|§43.6]]).
+> - $X$ reflexive $\iff$ $X'$ reflexive (Theorem [[§37 Separable Duals and Reflexive Spaces#^thm-37-11|§37.11]]): $X$ is a closed subspace of $X''$.
+> - Dunford's theorem (Lecture 21, Theorem [[§48 Weak and Strong Analyticity#^thm-48-3|§48.3]]): the vectors $x_{h,k}$, the differences of difference quotients divided by $h - k$, are pointwise bounded on $X'$ by Cauchy's integral formula, hence bounded in norm.
 
 ^ex-t29
 
@@ -446,7 +446,7 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t30
 
 > [!example] Example T30: Application (Lecture 18)
-> Hyperplane separation in a normed space (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-8|§43.8]]), from Theorem [[§8 The Hyperplane Separation Theorem#^thm-8-1|§8.1]]; and through it Mazur's theorem (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-12|§43.12]]).
+> Hyperplane separation in a normed space (Theorem [[§43 Weak Convergence#^thm-43-8|§43.8]]), from Theorem [[§8 The Hyperplane Separation Theorem#^thm-8-1|§8.1]]; and through it Mazur's theorem (Theorem [[§43 Weak Convergence#^thm-43-12|§43.12]]).
 
 ^ex-t30
 
@@ -458,23 +458,23 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t31
 
 > [!example] Example T31: Applications (Lectures 19 and 24)
-> - Helly's theorem, Step 1 (Theorem [[§44 Weak Sequential Compactness#^thm-44-1|§44.1]]): a bounded sequence of functionals has a subsequence that converges at every point of a countable dense set; a uniform bound then extends the convergence to the whole space (Technique 19).
-> - Eberlein's theorem (Theorem [[§44 Weak Sequential Compactness#^thm-44-4|§44.4]]) uses the diagonal process through Helly's theorem, after passing to the closed linear span of the sequence to make the space separable (Lemma [[§44 Weak Sequential Compactness#^lem-44-3|§44.3]]).
-> - A set that has a finite cover by balls of radius $\varepsilon$ for every $\varepsilon > 0$ is precompact (Proposition [[§51 Compact Operators#^prop-51-1|§51.1]], (3) $\Rightarrow$ (1)): the $k$-th subsequence lies in one ball of radius $\frac1k$, and the diagonal sequence is Cauchy. The standard proof of the Arzelà–Ascoli theorem (Theorem [[§51 Compact Operators#^thm-51-10|§51.10]]), not given in this course, uses the same process.
+> - Helly's theorem, Step 1 (Theorem [[§45 Weak Sequential Compactness#^thm-45-1|§45.1]]): a bounded sequence of functionals has a subsequence that converges at every point of a countable dense set; a uniform bound then extends the convergence to the whole space (Technique 19).
+> - Eberlein's theorem (Theorem [[§45 Weak Sequential Compactness#^thm-45-4|§45.4]]) uses the diagonal process through Helly's theorem, after passing to the closed linear span of the sequence to make the space separable (Lemma [[§45 Weak Sequential Compactness#^lem-45-3|§45.3]]).
+> - A set that has a finite cover by balls of radius $\varepsilon$ for every $\varepsilon > 0$ is precompact (Proposition [[§52 Compact Operators#^prop-52-1|§52.1]], (3) $\Rightarrow$ (1)): the $k$-th subsequence lies in one ball of radius $\frac1k$, and the diagonal sequence is Cauchy. The standard proof of the Arzelà–Ascoli theorem (Theorem [[§53 Integral Operators, Weak Convergence and Compact Embeddings#^thm-53-1|§53.1]]), not given in this course, uses the same process.
 
 ^ex-t31
 
 ## Technique 32: Minimizing Sequence, Weak Limit, Norm Bound
 
 > [!remark] Remark: Strategy
-> To show that the infimum of a norm over a closed convex set is attained when a minimizing sequence cannot be shown to be Cauchy: (1) take a minimizing sequence; it is bounded; (2) extract a weakly convergent subsequence, by Eberlein's theorem in a reflexive space; (3) the weak limit stays in the set, by Mazur's theorem; (4) the norm of a weak limit is at most the $\liminf$ of the norms, so the limit attains the infimum. In a Hilbert space step (2) is replaced by the parallelogram law, which makes the minimizing sequence Cauchy and also gives uniqueness. In the dual of a separable Banach space, Helly's theorem (Theorem [[§44 Weak Sequential Compactness#^thm-44-1|§44.1]]) gives a weak-$\ast$ convergent subsequence in step (2), and step (4) holds for weak-$\ast$ limits (Theorem [[§43 Weak and Weak-Star Convergence#^thm-43-15|§43.15]]). Step (3) then fails in general: Mazur's theorem is about weak limits, and the set must contain the weak-$\ast$ limits of its sequences, which a norm-closed convex set need not do (Example [[§44 Weak Sequential Compactness#^ex-44-1|§44.1]]).
+> To show that the infimum of a norm over a closed convex set is attained when a minimizing sequence cannot be shown to be Cauchy: (1) take a minimizing sequence; it is bounded; (2) extract a weakly convergent subsequence, by Eberlein's theorem in a reflexive space; (3) the weak limit stays in the set, by Mazur's theorem; (4) the norm of a weak limit is at most the $\liminf$ of the norms, so the limit attains the infimum. In a Hilbert space step (2) is replaced by the parallelogram law, which makes the minimizing sequence Cauchy and also gives uniqueness. In the dual of a separable Banach space, Helly's theorem (Theorem [[§45 Weak Sequential Compactness#^thm-45-1|§45.1]]) gives a weak-$\ast$ convergent subsequence in step (2), and step (4) holds for weak-$\ast$ limits (Theorem [[§44 Weak-Star Convergence#^thm-44-3|§44.3]]). Step (3) then fails in general: Mazur's theorem is about weak limits, and the set must contain the weak-$\ast$ limits of its sequences, which a norm-closed convex set need not do (Example [[§45 Weak Sequential Compactness#^ex-45-1|§45.1]]).
 
 ^rem-t32
 
 > [!example] Example T32: Applications (Lecture 19, HW11)
-> - The closest point in a closed convex subset of a reflexive space (Theorem [[§44 Weak Sequential Compactness#^thm-44-11|§44.11]]); compare the Hilbert space proof (Theorem [[§25 Projection and Orthogonal Decomposition#^thm-25-2|§25.2]]).
-> - Without reflexivity step (2) fails and so does the conclusion (Example [[§44 Weak Sequential Compactness#^ex-44-4|§44.4]]); without the parallelogram law uniqueness can fail (Example [[§44 Weak Sequential Compactness#^ex-44-3|§44.3]]).
-> - For $\ell$ a bounded functional on a reflexive Banach space, $\operatorname{Re} \ell$ attains its maximum and its minimum on a nonempty bounded closed convex set (HW11, Proposition [[§44 Weak Sequential Compactness#^prop-44-13|§44.13]]): steps (1)–(3) with a maximizing sequence, and step (4) replaced by $\ell(x_{n_k}) \to \ell(x_+)$, the definition of weak convergence. Without reflexivity the maximum need not be attained (Example [[§31 Dual Spaces#^ex-31-2|§31.2]]).
+> - The closest point in a closed convex subset of a reflexive space (Theorem [[§45 Weak Sequential Compactness#^thm-45-11|§45.11]]); compare the Hilbert space proof (Theorem [[§25 Projection and Orthogonal Decomposition#^thm-25-2|§25.2]]).
+> - Without reflexivity step (2) fails and so does the conclusion (Example [[§45 Weak Sequential Compactness#^ex-45-4|§45.4]]); without the parallelogram law uniqueness can fail (Example [[§45 Weak Sequential Compactness#^ex-45-3|§45.3]]).
+> - For $\ell$ a bounded functional on a reflexive Banach space, $\operatorname{Re} \ell$ attains its maximum and its minimum on a nonempty bounded closed convex set (HW11, Proposition [[§45 Weak Sequential Compactness#^prop-45-12|§45.12]]): steps (1)–(3) with a maximizing sequence, and step (4) replaced by $\ell(x_{n_k}) \to \ell(x_+)$, the definition of weak convergence. Without reflexivity the maximum need not be attained (Example [[§31 Dual Spaces#^ex-31-2|§31.2]]).
 
 ^ex-t32
 
@@ -486,27 +486,27 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t33
 
 > [!example] Example T33: Applications (Lectures 20 and 25, HW11–12)
-> - $\|M'\| = \|M\|$ (Proposition [[§46 The Transpose#^prop-46-7|§46.7]](1)): exchange $\sup_{\|x\| = 1}$ and $\sup_{\|\ell\| = 1}$.
-> - $N(M') = R(M)^\perp$ and $N(M) = {}^\perp R(M')$ (Theorem [[§46 The Transpose#^thm-46-9|§46.9]]); the second half needs functionals that separate points.
-> - $(NM)' = M'N'$ (Proposition [[§46 The Transpose#^prop-46-13|§46.13]](2)).
-> - Weak convergence passes to transposes when $X$ is reflexive (Proposition [[§46 The Transpose#^prop-46-12|§46.12]]): test with $\eta = i(x)$.
-> - The transpose of a Hilbert–Schmidt operator (Proposition [[§46 The Transpose#^prop-46-5|§46.5]]): in $L^2$ the pairing is an integral, and moving the operator across is exchanging the order of integration.
-> - Transposes of the right shift on $\ell^1$ and of a diagonal operator on $\ell^2$ (HW11, Example [[§46 The Transpose#^ex-46-1|§46.1]]), and of the one-sided shifts on $\ell^2$, $L'J = JS$ (HW12, Example [[§54 The Spectrum of the Transpose#^ex-54-1|§54.1]](2)): evaluate both sides at $x$ and rewrite the sum, shifting the index of summation for the shifts.
-> - $(M')^{-1} = (M^{-1})'$ (HW12, Lemma [[§54 The Spectrum of the Transpose#^lem-54-1|§54.1]]): transpose $M M^{-1} = I_Y$ and $M^{-1} M = I_X$ with $(NM)' = M'N'$.
-> - The second transpose extends the operator, $j(Tx) = T''(i(x))$ (Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]]): the defining identity of the transpose, read in two pairings.
+> - $\|M'\| = \|M\|$ (Proposition [[§47 The Transpose#^prop-47-7|§47.7]](1)): exchange $\sup_{\|x\| = 1}$ and $\sup_{\|\ell\| = 1}$.
+> - $N(M') = R(M)^\perp$ and $N(M) = {}^\perp R(M')$ (Theorem [[§47 The Transpose#^thm-47-9|§47.9]]); the second half needs functionals that separate points.
+> - $(NM)' = M'N'$ (Proposition [[§47 The Transpose#^prop-47-13|§47.13]](2)).
+> - Weak convergence passes to transposes when $X$ is reflexive (Proposition [[§47 The Transpose#^prop-47-12|§47.12]]): test with $\eta = i(x)$.
+> - The transpose of a Hilbert–Schmidt operator (Proposition [[§47 The Transpose#^prop-47-5|§47.5]]): in $L^2$ the pairing is an integral, and moving the operator across is exchanging the order of integration.
+> - Transposes of the right shift on $\ell^1$ and of a diagonal operator on $\ell^2$ (HW11, Example [[§47 The Transpose#^ex-47-1|§47.1]]), and of the one-sided shifts on $\ell^2$, $L'J = JS$ (HW12, Example [[§56 The Spectrum of the Transpose#^ex-56-1|§56.1]](2)): evaluate both sides at $x$ and rewrite the sum, shifting the index of summation for the shifts.
+> - $(M')^{-1} = (M^{-1})'$ (HW12, Lemma [[§56 The Spectrum of the Transpose#^lem-56-1|§56.1]]): transpose $M M^{-1} = I_Y$ and $M^{-1} M = I_X$ with $(NM)' = M'N'$.
+> - The second transpose extends the operator, $j(Tx) = T''(i(x))$ (Proposition [[§54 Schauder's Theorem#^prop-54-2|§54.2]]): the defining identity of the transpose, read in two pairings.
 
 ^ex-t33
 
 ## Technique 34: Cut Off Near the Singularity
 
 > [!remark] Remark: Strategy
-> To show that the range of an operator such as $f \mapsto (\lambda_0 - t) f$ is dense, approximate a target $g$ by $g_\varepsilon$, equal to $g$ away from the bad set $\{ |t - \lambda_0| \le \varepsilon \}$ and $0$ on it. Removing a set of small measure costs little in $L^p$ for $p < \infty$, and away from the singularity the equation can be solved, with the bound $\frac{1}{\varepsilon}$. In the maximum norm the method fails: a set of small measure is not small for $\max |\cdot|$. There the range is in fact not dense, for another reason: every function in it vanishes at $\lambda_0$, a closed condition (Example [[§48 The Resolvent and the Spectrum#^ex-48-3|§48.3]]). So the same operator has a dense range in $L^2[0,1]$ and not in $C[0,1]$.
+> To show that the range of an operator such as $f \mapsto (\lambda_0 - t) f$ is dense, approximate a target $g$ by $g_\varepsilon$, equal to $g$ away from the bad set $\{ |t - \lambda_0| \le \varepsilon \}$ and $0$ on it. Removing a set of small measure costs little in $L^p$ for $p < \infty$, and away from the singularity the equation can be solved, with the bound $\frac{1}{\varepsilon}$. In the maximum norm the method fails: a set of small measure is not small for $\max |\cdot|$. There the range is in fact not dense, for another reason: every function in it vanishes at $\lambda_0$, a closed condition (Example [[§49 The Resolvent and the Spectrum#^ex-49-3|§49.3]]). So the same operator has a dense range in $L^2[0,1]$ and not in $C[0,1]$.
 
 ^rem-t34
 
 > [!example] Example T34: Applications (Lecture 21)
-> - $\sigma(M) = \sigma_c(M)$ for multiplication by $t$ on $L^2[0,1]$ (Example [[§48 The Resolvent and the Spectrum#^ex-48-4|§48.4]]); contrast Example [[§48 The Resolvent and the Spectrum#^ex-48-3|§48.3]], where every function in the range vanishes at $\lambda_0$.
-> - The piece that the cut-off removes, normalized, gives approximate eigenvectors (Proposition [[§48 The Resolvent and the Spectrum#^prop-48-5|§48.5]]): $\varphi_\varepsilon$ is concentrated on the bad set, where $|t - \lambda_0| \le \varepsilon$, so $\|\varphi_\varepsilon\| = 1$ and $\|(\lambda_0 I - M)\varphi_\varepsilon\| \le \varepsilon$.
+> - $\sigma(M) = \sigma_c(M)$ for multiplication by $t$ on $L^2[0,1]$ (Example [[§49 The Resolvent and the Spectrum#^ex-49-4|§49.4]]); contrast Example [[§49 The Resolvent and the Spectrum#^ex-49-3|§49.3]], where every function in the range vanishes at $\lambda_0$.
+> - The piece that the cut-off removes, normalized, gives approximate eigenvectors (Proposition [[§49 The Resolvent and the Spectrum#^prop-49-5|§49.5]]): $\varphi_\varepsilon$ is concentrated on the bad set, where $|t - \lambda_0| \le \varepsilon$, so $\|\varphi_\varepsilon\| = 1$ and $\|(\lambda_0 I - M)\varphi_\varepsilon\| \le \varepsilon$.
 
 ^ex-t34
 
@@ -518,11 +518,11 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t35
 
 > [!example] Example T35: Applications (Lectures 22–23, HW12)
-> - $\rho(M)$ is open and contains $|\lambda| > \|M\|$ (Proposition [[§49 Elementary Spectral Theory#^prop-49-6|§49.6]]).
-> - The local bound $\|(zI - M)^{-1}\| < 2\, \|(\lambda_0 I - M)^{-1}\|$ in the proof that the resolvent is analytic (Proposition [[§49 Elementary Spectral Theory#^prop-49-8|§49.8]]).
-> - The decay $\|(zI - M)^{-1}\| \le 1 / (|z| - \|M\|)$ used for Liouville's theorem (Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]]).
-> - The series $(\lambda I - M)^{-1} = \sum_n M^n / \lambda^{n+1}$ for $|\lambda| > \|M\|$, uniformly convergent on circles (Lemma [[§50 The Spectral Radius#^lem-50-1|§50.1]]); it converges for $|\lambda| > |\sigma(M)|$ and diverges for $0 < |\lambda| < |\sigma(M)|$ (HW12, Corollary [[§50 The Spectral Radius#^cor-50-6|§50.6]]).
-> - The bilateral shift (HW12, Example [[§54 The Spectrum of the Transpose#^ex-54-2|§54.2]]): for $|\lambda| < 1$, $\lambda I - R = -R(I - \lambda L)$ with $R$ invertible and $\|\lambda L\| < 1$, so $\lambda \in \rho(R)$ (Lemma [[§49 Elementary Spectral Theory#^lem-49-3|§49.3]]).
+> - $\rho(M)$ is open and contains $|\lambda| > \|M\|$ (Proposition [[§50 Elementary Spectral Theory#^prop-50-6|§50.6]]).
+> - The local bound $\|(zI - M)^{-1}\| < 2\, \|(\lambda_0 I - M)^{-1}\|$ in the proof that the resolvent is analytic (Proposition [[§50 Elementary Spectral Theory#^prop-50-8|§50.8]]).
+> - The decay $\|(zI - M)^{-1}\| \le 1 / (|z| - \|M\|)$ used for Liouville's theorem (Theorem [[§50 Elementary Spectral Theory#^thm-50-9|§50.9]]).
+> - The series $(\lambda I - M)^{-1} = \sum_n M^n / \lambda^{n+1}$ for $|\lambda| > \|M\|$, uniformly convergent on circles (Lemma [[§51 The Spectral Radius#^lem-51-1|§51.1]]); it converges for $|\lambda| > |\sigma(M)|$ and diverges for $0 < |\lambda| < |\sigma(M)|$ (HW12, Corollary [[§51 The Spectral Radius#^cor-51-6|§51.6]]).
+> - The bilateral shift (HW12, Example [[§56 The Spectrum of the Transpose#^ex-56-2|§56.2]]): for $|\lambda| < 1$, $\lambda I - R = -R(I - \lambda L)$ with $R$ invertible and $\|\lambda L\| < 1$, so $\lambda \in \rho(R)$ (Lemma [[§50 Elementary Spectral Theory#^lem-50-3|§50.3]]).
 
 ^ex-t35
 
@@ -534,23 +534,23 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t36
 
 > [!example] Example T36: Applications (Lectures 21–23, HW12)
-> - $\sigma(M) \neq \varnothing$ (Lecture 22, Theorem [[§49 Elementary Spectral Theory#^thm-49-9|§49.9]]): Liouville's theorem for $\ell\bigl( (zI - M)^{-1} \bigr)$, then Corollary [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]].
-> - Dunford's theorem (Lecture 21, Theorem [[§47 Weak and Strong Analyticity#^thm-47-3|§47.3]]): Cauchy's integral formula for $\ell(f(z))$; there the return to vectors is the uniform boundedness principle (Technique 29).
-> - The spectral radius formula (Lecture 23, Lemma [[§50 The Spectral Radius#^lem-50-3|§50.3]] and Theorem [[§50 The Spectral Radius#^thm-50-4|§50.4]]): term-by-term integration and deformation of the contour for $\ell\bigl( (\zeta I - M)^{-1} \bigr) \zeta^n$; the return to operators is Theorem [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]], which turns the bound $|\ell(M^k)| \le \|\ell\|\, c\, r^{k+1}$ for all $\ell$ into $\|M^k\| \le c\, r^{k+1}$.
-> - Cauchy's theorem for vector-valued analytic functions (HW12, Proposition [[§47 Weak and Strong Analyticity#^prop-47-6|§47.6]]): $\ell\bigl( \oint_C f(z)\, dz \bigr) = \oint_C \ell(f(z))\, dz$ (Definition [[§47 Weak and Strong Analyticity#^def-47-4|§47.4]]), which is $0$ for every $\ell \in X'$ by Cauchy's theorem for the analytic function $\ell \circ f$; then Corollary [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]].
+> - $\sigma(M) \neq \varnothing$ (Lecture 22, Theorem [[§50 Elementary Spectral Theory#^thm-50-9|§50.9]]): Liouville's theorem for $\ell\bigl( (zI - M)^{-1} \bigr)$, then Corollary [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]].
+> - Dunford's theorem (Lecture 21, Theorem [[§48 Weak and Strong Analyticity#^thm-48-3|§48.3]]): Cauchy's integral formula for $\ell(f(z))$; there the return to vectors is the uniform boundedness principle (Technique 29).
+> - The spectral radius formula (Lecture 23, Lemma [[§51 The Spectral Radius#^lem-51-3|§51.3]] and Theorem [[§51 The Spectral Radius#^thm-51-4|§51.4]]): term-by-term integration and deformation of the contour for $\ell\bigl( (\zeta I - M)^{-1} \bigr) \zeta^n$; the return to operators is Theorem [[§36 Duality in Normed Spaces#^thm-36-2|§36.2]], which turns the bound $|\ell(M^k)| \le \|\ell\|\, c\, r^{k+1}$ for all $\ell$ into $\|M^k\| \le c\, r^{k+1}$.
+> - Cauchy's theorem for vector-valued analytic functions (HW12, Proposition [[§48 Weak and Strong Analyticity#^prop-48-6|§48.6]]): $\ell\bigl( \oint_C f(z)\, dz \bigr) = \oint_C \ell(f(z))\, dz$ (Definition [[§48 Weak and Strong Analyticity#^def-48-4|§48.4]]), which is $0$ for every $\ell \in X'$ by Cauchy's theorem for the analytic function $\ell \circ f$; then Corollary [[§36 Duality in Normed Spaces#^cor-36-3|§36.3]].
 
 ^ex-t36
 
 ## Technique 37: Factor and Use Commuting Factors
 
 > [!remark] Remark: Strategy
-> Polynomials in one operator $M$ multiply like polynomials in a number, and they commute with one another. To pass information between $M$ and a polynomial $p(M)$, factor as for numbers, for instance $\lambda^n I - M^n = (\lambda I - M)(\lambda^{n-1} I + \lambda^{n-2} M + \cdots + M^{n-1})$, and use that commuting factors of an invertible product are invertible (Lemma [[§49 Elementary Spectral Theory#^lem-49-2|§49.2]](3)). Commutativity is the point: without it a factor of an invertible product need not be invertible (Example [[§49 Elementary Spectral Theory#^ex-49-1|§49.1]]).
+> Polynomials in one operator $M$ multiply like polynomials in a number, and they commute with one another. To pass information between $M$ and a polynomial $p(M)$, factor as for numbers, for instance $\lambda^n I - M^n = (\lambda I - M)(\lambda^{n-1} I + \lambda^{n-2} M + \cdots + M^{n-1})$, and use that commuting factors of an invertible product are invertible (Lemma [[§50 Elementary Spectral Theory#^lem-50-2|§50.2]](3)). Commutativity is the point: without it a factor of an invertible product need not be invertible (Example [[§50 Elementary Spectral Theory#^ex-50-1|§50.1]]).
 
 ^rem-t37
 
 > [!example] Example T37: Applications (Lectures 22–23)
-> - $\lambda \in \sigma(M) \Rightarrow \lambda^n \in \sigma(M^n)$ (Lemma [[§50 The Spectral Radius#^lem-50-2|§50.2]]), the first half of the spectral radius formula.
-> - The resolvents $(\lambda I - M)^{-1}$ and $(\mu I - M)^{-1}$ commute (Lemma [[§49 Elementary Spectral Theory#^lem-49-7|§49.7]](2)): $\lambda I - M$ and $\mu I - M$ commute as polynomials in $M$, and taking inverses with $(MN)^{-1} = N^{-1}M^{-1}$ (Lemma [[§49 Elementary Spectral Theory#^lem-49-2|§49.2]](2)) gives the claim; here no factor has to be shown invertible.
+> - $\lambda \in \sigma(M) \Rightarrow \lambda^n \in \sigma(M^n)$ (Lemma [[§51 The Spectral Radius#^lem-51-2|§51.2]]), the first half of the spectral radius formula.
+> - The resolvents $(\lambda I - M)^{-1}$ and $(\mu I - M)^{-1}$ commute (Lemma [[§50 Elementary Spectral Theory#^lem-50-7|§50.7]](2)): $\lambda I - M$ and $\mu I - M$ commute as polynomials in $M$, and taking inverses with $(MN)^{-1} = N^{-1}M^{-1}$ (Lemma [[§50 Elementary Spectral Theory#^lem-50-2|§50.2]](2)) gives the claim; here no factor has to be shown invertible.
 
 ^ex-t37
 
@@ -562,7 +562,7 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t38
 
 > [!example] Example T38: Applications (Lecture 24)
-> - A compact operator maps a weakly convergent sequence to a strongly convergent one (Proposition [[§51 Compact Operators#^prop-51-12|§51.12]]): the subsequences of $\{A x_n\}$ have strongly convergent subsequences, and their limits are $A x_0$ because $A x_n \rightharpoonup A x_0$ and weak limits are unique.
+> - A compact operator maps a weakly convergent sequence to a strongly convergent one (Proposition [[§53 Integral Operators, Weak Convergence and Compact Embeddings#^prop-53-3|§53.3]]): the subsequences of $\{A x_n\}$ have strongly convergent subsequences, and their limits are $A x_0$ because $A x_n \rightharpoonup A x_0$ and weak limits are unique.
 
 ^ex-t38
 
@@ -574,35 +574,35 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t39
 
 > [!example] Example T39: Applications (Lecture 24, HW13)
-> - The compact operators are closed in $\mathcal{L}(X, Y)$ (Proposition [[§51 Compact Operators#^prop-51-5|§51.5]](3)).
-> - Limits of operators of finite rank are compact (Corollary [[§51 Compact Operators#^cor-51-7|§51.7]]); the diagonal operator with $d_j \to 0$ (Example [[§51 Compact Operators#^ex-51-3|§51.3]]).
-> - Precompact sets are bounded (Lemma [[§51 Compact Operators#^lem-51-2|§51.2]]): a single net, with $\varepsilon = 1$, already bounds the set; no approximation is needed.
-> - The approximation must be in the operator norm: a strong limit of compact operators need not be compact (HW13, Example [[§51 Compact Operators#^ex-51-4|§51.4]]).
+> - The compact operators are closed in $\mathcal{L}(X, Y)$ (Proposition [[§52 Compact Operators#^prop-52-5|§52.5]](3)).
+> - Limits of operators of finite rank are compact (Corollary [[§52 Compact Operators#^cor-52-7|§52.7]]); the diagonal operator with $d_j \to 0$ (Example [[§52 Compact Operators#^ex-52-3|§52.3]]).
+> - Precompact sets are bounded (Lemma [[§52 Compact Operators#^lem-52-2|§52.2]]): a single net, with $\varepsilon = 1$, already bounds the set; no approximation is needed.
+> - The approximation must be in the operator norm: a strong limit of compact operators need not be compact (HW13, Example [[§52 Compact Operators#^ex-52-4|§52.4]]).
 
 ^ex-t39
 
 ## Technique 40: Functionals as Functions on a Compact Set
 
 > [!remark] Remark: Strategy
-> To extract a convergent subsequence from a bounded sequence of functionals $\ell_n$, $\|\ell_n\| \le 1$, look at them only on a compact set $K$ where their values matter. There they are uniformly bounded by $\max_K \|y\|$ and equicontinuous, with $\delta = \varepsilon$, since $|\ell_n(y_1) - \ell_n(y_2)| \le \|y_1 - y_2\|$; the Arzelà–Ascoli theorem on the compact metric space $K$ (Theorem [[§52 Schauder's Theorem#^thm-52-1|§52.1]]) gives a subsequence converging uniformly on $K$. The typical $K$ is the closure of $A(\overline{B(0,1)})$ for a compact $A$, where uniform convergence on $K$ is convergence of $A'\ell_n$ in norm.
+> To extract a convergent subsequence from a bounded sequence of functionals $\ell_n$, $\|\ell_n\| \le 1$, look at them only on a compact set $K$ where their values matter. There they are uniformly bounded by $\max_K \|y\|$ and equicontinuous, with $\delta = \varepsilon$, since $|\ell_n(y_1) - \ell_n(y_2)| \le \|y_1 - y_2\|$; the Arzelà–Ascoli theorem on the compact metric space $K$ (Theorem [[§54 Schauder's Theorem#^thm-54-1|§54.1]]) gives a subsequence converging uniformly on $K$. The typical $K$ is the closure of $A(\overline{B(0,1)})$ for a compact $A$, where uniform convergence on $K$ is convergence of $A'\ell_n$ in norm.
 
 ^rem-t40
 
 > [!example] Example T40: Applications (Lecture 25)
-> - $A$ compact $\Rightarrow$ $A'$ compact (Theorem [[§52 Schauder's Theorem#^thm-52-5|§52.5]], Step 1).
+> - $A$ compact $\Rightarrow$ $A'$ compact (Theorem [[§54 Schauder's Theorem#^thm-54-4|§54.4]], Step 1).
 
 ^ex-t40
 
 ## Technique 41: Up to the Second Transpose and Back
 
 > [!remark] Remark: Strategy
-> To prove that $M$ has a property $P$ when $M'$ has it, where $P$ is known to pass from an operator to its transpose: apply that result to $M'$ to get $P$ for $M'' = (M')' : X'' \to Y''$, and come back with $M''(i(x)) = j(Mx)$ (Proposition [[§52 Schauder's Theorem#^prop-52-3|§52.3]]) and the fact that $i$ and $j$ are isometries. Properties that survive restriction to the closed subspace $i(X)$ transfer directly: compactness, being one-to-one, a lower bound $\|x\| \le C \|Mx\|$. Being onto does not survive, since $i(X)$ may be a proper subspace of $X''$; for it, add a Hahn–Banach argument.
+> To prove that $M$ has a property $P$ when $M'$ has it, where $P$ is known to pass from an operator to its transpose: apply that result to $M'$ to get $P$ for $M'' = (M')' : X'' \to Y''$, and come back with $M''(i(x)) = j(Mx)$ (Proposition [[§54 Schauder's Theorem#^prop-54-2|§54.2]]) and the fact that $i$ and $j$ are isometries. Properties that survive restriction to the closed subspace $i(X)$ transfer directly: compactness, being one-to-one, a lower bound $\|x\| \le C \|Mx\|$. Being onto does not survive, since $i(X)$ may be a proper subspace of $X''$; for it, add a Hahn–Banach argument.
 
 ^rem-t41
 
 > [!example] Example T41: Applications (Lecture 25)
-> - $A'$ compact $\Rightarrow$ $A$ compact (Theorem [[§52 Schauder's Theorem#^thm-52-5|§52.5]], Step 2).
-> - $M'$ invertible $\Rightarrow$ $M$ invertible (Proposition [[§54 The Spectrum of the Transpose#^prop-54-2|§54.2]]): one-to-one and closed range from $M''$, onto by Hahn–Banach; hence $\sigma(M) = \sigma(M')$ (Theorem [[§54 The Spectrum of the Transpose#^thm-54-4|§54.4]]).
+> - $A'$ compact $\Rightarrow$ $A$ compact (Theorem [[§54 Schauder's Theorem#^thm-54-4|§54.4]], Step 2).
+> - $M'$ invertible $\Rightarrow$ $M$ invertible (Proposition [[§56 The Spectrum of the Transpose#^prop-56-2|§56.2]]): one-to-one and closed range from $M''$, onto by Hahn–Banach; hence $\sigma(M) = \sigma(M')$ (Theorem [[§56 The Spectrum of the Transpose#^thm-56-4|§56.4]]).
 
 ^ex-t41
 
@@ -614,6 +614,6 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 ^rem-t42
 
 > [!example] Example T42: Applications (Lecture 25)
-> - Compact operators into a Hilbert space are limits of operators of finite rank (Theorem [[§53 Approximation by Operators of Finite Rank#^thm-53-2|§53.2]]).
+> - Compact operators into a Hilbert space are limits of operators of finite rank (Theorem [[§55 Approximation by Operators of Finite Rank#^thm-55-2|§55.2]]).
 
 ^ex-t42

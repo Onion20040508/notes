@@ -4,8 +4,10 @@
 \usepackage{amsmath, amssymb, amsthm}
 \usepackage{longtable}
 \usepackage[shortlabels]{enumitem}
-\usepackage{hyperref}
 \usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue!45!black, urlcolor=blue!45!black, citecolor=blue!45!black}
+\usepackage{bookmark}
 \usepackage{tcolorbox}
 \usepackage{titlesec}
 \usepackage{tikz}
@@ -213,53 +215,72 @@
 \section*{Roadmap}
 \addcontentsline{toc}{section}{Roadmap}
 
-The course moves through three stages of structure on a linear space: pure algebra, with no topology at all (Chapters 1--2); a norm, bringing distance, limits and completeness (Chapters 3--4); and an inner product, bringing angles and orthogonality (Chapter 5). Four threads run across the stages, and most theorems of the course are a step along one of them or a point where two of them meet: Chapter~\ref{ch:maps} begins the study of linear maps between normed spaces.
+The course moves through four stages of structure: pure algebra, with no topology at all (Chapters 1--2); a norm, bringing distance, limits and completeness (Chapters 3--4); an inner product, bringing angles and orthogonality (Chapter 5); and bounded linear maps between such spaces, with their duals, inverses, spectra and compactness (Chapters 6--10). Six threads run across the stages, and most theorems of the course are a step along one of them or a point where two of them meet:
 \begin{itemize}
-    \item \textbf{Functionals}: linear functionals are constructed by Hahn--Banach in the algebraic stage and, on a Hilbert space, are all identified by the Riesz representation theorem.
-    \item \textbf{Convexity}: convex sets correspond to positive homogeneous subadditive functions through the gauge; a norm is the gauge of its unit ball; in a Hilbert space a closed convex set has closest points.
-    \item \textbf{Completeness}: limits must be produced, not assumed --- the completion, the Banach spaces $\ell^p$ and $L^p$, and the convergence of orthonormal expansions.
-    \item \textbf{Dimension}: what survives from finite dimensions and what fails --- only finite sums in a bare linear space, equivalence of all norms in finite dimensions, the non-compact unit ball, countable orthonormal bases.
+    \item \textbf{Functionals}: linear functionals are constructed by Hahn--Banach in the algebraic stage and, on a Hilbert space, are all identified by the Riesz representation theorem; among maps they form the dual space, which tests weak convergence and defines the transpose.
+    \item \textbf{Convexity}: convex sets correspond to positive homogeneous subadditive functions through the gauge; a norm is the gauge of its unit ball; in a Hilbert space a closed convex set has closest points; in a normed space bounded functionals separate closed convex sets from points, which gives Mazur's theorem and closest points in reflexive spaces.
+    \item \textbf{Completeness}: limits must be produced, not assumed --- the completion, the Banach spaces $\ell^p$ and $L^p$, the convergence of orthonormal expansions, and then Baire's theorem with its consequences for maps: the open mapping, closed graph and uniform boundedness theorems.
+    \item \textbf{Dimension}: what survives from finite dimensions and what fails --- only finite sums in a bare linear space, equivalence of all norms in finite dimensions, countable orthonormal bases, and operators of finite rank, whose limits are the compact operators into a Hilbert space.
+    \item \textbf{Compactness}: the unit ball of an infinite-dimensional space is not compact; weak and weak-$*$ convergence recover convergent subsequences (Helly, Eberlein), and compact operators are those that restore compactness, together with their transposes (Schauder).
+    \item \textbf{Invertibility}: when $Mx = y$ can be solved stably --- Banach's inverse mapping theorem, the Neumann series, the resolvent and the spectrum, the spectral radius, and the spectrum of the transpose.
 \end{itemize}
 The line under each section heading records its stage and thread. Chapter~\ref{ch:qm} is a companion, not course material: it translates the results into the language of quantum mechanics.
 
 \begin{center}
 \begin{tikzpicture}[>=stealth, x=1cm, y=1cm,
-    box/.style={draw=gray!60, rounded corners=2pt, fill=white, text width=3.9cm, align=center, font=\footnotesize, inner sep=3pt, minimum height=1.05cm},
-    lab/.style={font=\footnotesize\bfseries, text width=2.4cm, align=left},
-    hd/.style={font=\footnotesize\bfseries, align=center, text width=3.9cm}]
-    \node[hd] at (3.3,1.1) {Algebra\\ \normalfont Chapters 1--2};
-    \node[hd] at (7.7,1.1) {Norms\\ \normalfont Chapters 3--4};
-    \node[hd] at (12.1,1.1) {Inner products\\ \normalfont Chapter 5};
+    box/.style={draw=gray!60, rounded corners=2pt, fill=white, text width=3.05cm, align=center, font=\scriptsize, inner sep=2.5pt, minimum height=1.25cm},
+    lab/.style={font=\scriptsize\bfseries, text width=2.0cm, align=left},
+    box4/.style={box, text width=3.65cm},
+    hd/.style={font=\scriptsize\bfseries, align=center, text width=3.05cm}]
+    \node[hd] at (2.55,1.2) {Algebra\\ \normalfont Chapters 1--2};
+    \node[hd] at (6.0,1.2) {Norms\\ \normalfont Chapters 3--4};
+    \node[hd] at (9.45,1.2) {Inner products\\ \normalfont Chapter 5};
+    \node[hd, text width=3.65cm] at (13.2,1.2) {Maps\\ \normalfont Chapters 6--10};
     % functionals
-    \node[lab] at (0,0) {Functionals};
-    \node[box] (f1) at (3.3,0) {linear functionals (\ref{sec:maps-convex});\\ Hahn--Banach (Thm~\ref{thm:hb})};
-    \node[box] (f2) at (7.7,0) {a norm is an admissible $p$ (Prop~\ref{prop:norm-gauge})};
-    \node[box] (f3) at (12.1,0) {Riesz representation (Thm~\ref{thm:riesz-rep})};
+    \node[lab] at (-0.3,0) {Functionals};
+    \node[box] (f1) at (2.55,0) {linear functionals (\ref{sec:maps-convex}); Hahn--Banach (Thm~\ref{thm:hb})};
+    \node[box] (f2) at (6.0,0) {a norm is an admissible $p$ (Prop~\ref{prop:norm-gauge})};
+    \node[box] (f3) at (9.45,0) {Riesz representation (Thm~\ref{thm:riesz-rep})};
+    \node[box4] (f4) at (13.2,0) {dual spaces (\ref{sec:dual}), reflexivity (\ref{sec:reflexive}); weak convergence (\ref{sec:weak}); the transpose (Def~\ref{def:transpose})};
+    % compactness
+    \node[lab] at (-0.3,-2.05) {Compactness};
+    \node[box] (m2) at (6.0,-2.05) {unit ball not compact (Thm~\ref{thm:ball-noncompact})};
+    \node[box4] (m4) at (13.2,-2.05) {Helly, Eberlein (Thms~\ref{thm:helly}, \ref{thm:eberlein}); compact operators (Def~\ref{def:compact-operator}); Schauder (Thm~\ref{thm:schauder})};
     % convexity
-    \node[lab] at (0,-2.0) {Convexity};
-    \node[box] (c1) at (3.3,-2.0) {gauge (\ref{sec:gauge});\\ separation (Thm~\ref{thm:separation})};
-    \node[box] (c2) at (7.7,-2.0) {norm $=$ gauge of its unit ball (Prop~\ref{prop:norm-gauge})};
-    \node[box] (c3) at (12.1,-2.0) {closest point in a closed convex set (Thm~\ref{thm:projection})};
+    \node[lab] at (-0.3,-4.1) {Convexity};
+    \node[box] (c1) at (2.55,-4.1) {gauge (\ref{sec:gauge}); separation (Thm~\ref{thm:separation})};
+    \node[box] (c2) at (6.0,-4.1) {norm $=$ gauge of its unit ball (Prop~\ref{prop:norm-gauge})};
+    \node[box] (c3) at (9.45,-4.1) {closest point in a closed convex set (Thm~\ref{thm:projection})};
+    \node[box4] (c4) at (13.2,-4.1) {separation in normed spaces (Thm~\ref{thm:separation-normed}); Mazur (Thm~\ref{thm:mazur}); closest points (Thm~\ref{thm:closest-reflexive})};
     % completeness
-    \node[lab] at (0,-4.0) {Completeness};
-    \node[box, draw=gray!30, text=gray] (k1) at (3.3,-4.0) {no limits yet};
-    \node[box] (k2) at (7.7,-4.0) {completion (Thm~\ref{thm:completion-normed}); $\ell^p$, $L^p$ Banach (Thms~\ref{thm:lp-complete}, \ref{thm:Lp-complete})};
-    \node[box] (k3) at (12.1,-4.0) {orthogonal decomposition (Thm~\ref{thm:orth-decomp}); expansions converge (Prop~\ref{prop:expansion-converges})};
+    \node[lab] at (-0.3,-6.15) {Completeness};
+    \node[box, draw=gray!30, text=gray] (k1) at (2.55,-6.15) {no limits yet};
+    \node[box] (k2) at (6.0,-6.15) {completion (Thm~\ref{thm:completion-normed}); $\ell^p$, $L^p$ Banach (Thms~\ref{thm:lp-complete}, \ref{thm:Lp-complete})};
+    \node[box] (k3) at (9.45,-6.15) {orthogonal decomposition (Thm~\ref{thm:orth-decomp}); expansions converge (Prop~\ref{prop:expansion-converges})};
+    \node[box4] (k4) at (13.2,-6.15) {Baire (Thm~\ref{thm:baire}); open mapping, closed graph, uniform boundedness (Thms~\ref{thm:open-mapping}, \ref{thm:closed-graph}, \ref{thm:ubp})};
+    % invertibility
+    \node[lab] at (-0.3,-8.2) {Invertibility};
+    \node[box4] (i4) at (13.2,-8.2) {inverse mapping (Thm~\ref{thm:banach-inverse}); spectrum, spectral radius (Thms~\ref{thm:spectrum-compact}, \ref{thm:spectral-radius}); $\sigma(M') = \sigma(M)$ (Thm~\ref{thm:spectrum-transpose})};
     % dimension
-    \node[lab] at (0,-6.0) {Dimension};
-    \node[box] (d1) at (3.3,-6.0) {only finite sums (\S\ref{subsec:span})};
-    \node[box] (d2) at (7.7,-6.0) {all norms equivalent in finite dim.\ (Thm~\ref{prop:norms-equiv}); unit ball not compact (Thm~\ref{thm:ball-noncompact})};
-    \node[box] (d3) at (12.1,-6.0) {Bessel, Parseval, orthonormal bases (Thm~\ref{thm:onbasis-equiv})};
+    \node[lab] at (-0.3,-10.25) {Dimension};
+    \node[box] (d1) at (2.55,-10.25) {only finite sums (\S\ref{subsec:span})};
+    \node[box] (d2) at (6.0,-10.25) {all norms equivalent in finite dimensions (Thm~\ref{prop:norms-equiv})};
+    \node[box] (d3) at (9.45,-10.25) {Bessel, Parseval, orthonormal bases (Thm~\ref{thm:onbasis-equiv})};
+    \node[box4] (d4) at (13.2,-10.25) {finite rank (Def~\ref{def:finite-rank}); into $H$, compact $=$ limits of finite rank (Thm~\ref{thm:compact-finite-rank})};
     % arrows along threads
-    \foreach \a/\b in {f1/f2, f2/f3, c1/c2, c2/c3, k2/k3, d1/d2, d2/d3} \draw[->, thick, gray] (\a) -- (\b);
+    \foreach \a/\b in {f1/f2, f2/f3, f3/f4, m2/m4, c1/c2, c2/c3, c3/c4, k2/k3, k3/k4, d1/d2, d2/d3, d3/d4} \draw[->, thick, gray] (\a) -- (\b);
     \draw[->, thick, gray!40, dashed] (k1) -- (k2);
     % meeting points
     \draw[->, red!75!black, dashed] (f1) -- (c1);
     \draw[->, red!75!black, dashed] (k3) -- (c3);
     \draw[->, red!75!black, dashed] (c3) -- (f3);
+    \draw[->, red!75!black, dashed] (f4) -- (m4);
+    \draw[->, red!75!black, dashed] (k4) -- (i4);
+    \draw[->, red!75!black, dashed] (f4.east) to[out=-10, in=10, looseness=0.55] (i4.east);
+    \draw[->, red!75!black, dashed] (d4.east) to[out=10, in=-10, looseness=0.7] (m4.east);
 \end{tikzpicture}
 \end{center}
-Solid arrows follow a thread from one stage to the next; dashed red arrows mark where threads meet: the separation theorem (Hahn--Banach applied to a gauge), the projection theorem (convexity needing completeness), and the Riesz representation theorem (built on the orthogonal decomposition).
+Solid arrows follow a thread from one stage to the next; dashed red arrows mark where threads meet: the separation theorem (Hahn--Banach applied to a gauge), the projection theorem (convexity needing completeness), the Riesz representation theorem (built on the orthogonal decomposition), the compactness theorems for duals and transposes (Eberlein, Schauder), Banach's inverse mapping theorem (Baire's theorem applied to invertibility), the spectrum of the transpose, and the approximation of compact operators by operators of finite rank.
 
 \newpage
 
@@ -267,6 +288,8 @@ Solid arrows follow a thread from one stage to the next; dashed red arrows mark 
 % CHAPTER 1: LINEAR SPACES
 % ============================================================================
 % Lecture 1 (2026-09-01)
+
+\part{Spaces: Algebra, Norms and Inner Products}
 
 \chapter{Linear Spaces}
 
@@ -4573,6 +4596,11 @@ using $y \perp v$. But $(x, v) = 0$, because $x \in (Y^\perp)^\perp$ and $v \in 
 \end{tikzpicture}
 \end{center}
 
+\begin{defbox}[Orthogonal Projection]\boxlabel{def:orth-proj}
+Let $Y$ be a closed subspace of a Hilbert space $H$. By Theorem~\ref{thm:orth-decomp} every $x \in H$ is uniquely $x = y + v$ with $y \in Y$, $v \in Y^\perp$. The \textbf{orthogonal projection} onto $Y$ is $P_Y x = y$.
+\srcline{not from lecture}
+\end{defbox}
+
 \begin{rembox}[The Promise of Lecture 1 is Kept]\label{rem:promise-lecture-1-kept}
 Corollary~\ref{cor:orth} (HW1; the statement was suggested in Lecture 1) said: \emph{if} $X = Y + Y^\perp$, then $Y^\perp$ is a complement of $Y$ and $X/Y \cong Y^\perp$. The theorem just proved supplies the hypothesis for every closed subspace of a Hilbert space, so in that setting the quotient $X/Y$ really is the orthogonal complement, as the picture in \S\ref{subsec:quotient} suggested; the remark following Corollary~\ref{cor:orth} identified exactly this theorem as the missing piece. The hypotheses are sharp: for the subspace $c_{00} \subset \ell^2$, which is not closed, both (1) and (2) fail (Example~\ref{ex:c00-in-l2-orth-decomp-fails}). For an arbitrary subset $M$, $(M^\perp)^\perp = \overline{\operatorname{span}}\, M$ (Theorem~\ref{thm:double-perp}).
 \end{rembox}
@@ -5763,6 +5791,8 @@ The functions $e^{inx}/\sqrt{2\pi}$, $n \in \mathbb{Z}$, form an orthonormal bas
 % ============================================================================
 % CHAPTER 6: BOUNDED LINEAR MAPS
 % ============================================================================
+
+\part{Bounded Linear Maps}
 
 \chapter{Bounded Linear Maps}\label{ch:maps}
 
@@ -8373,6 +8403,17 @@ $\eta$ is linear in $\ell$: $\eta(c_1 \ell_1 + c_2 \ell_2) = (c_1 \ell_1 + c_2 \
 (If $X = \{0\}$ then $X' = \{0\}$ and both sides are $0$.) $i$ is linear: for every $\ell \in X'$, $i(ax + by)(\ell) = \ell(ax + by) = a\,\ell(x) + b\,\ell(y) = \bigl( a\, i(x) + b\, i(y) \bigr)(\ell)$. Being linear and norm-preserving, $i$ preserves distances, $\|i(x) - i(y)\| = \|i(x - y)\| = \|x - y\|$, and in particular is one-to-one; so $i$ identifies $X$ with the subspace $i(X)$ of $X''$, norms included.
 \end{proof}
 
+%% >>> ADDED: lemma (not from lecture; used in Step 2 of Theorem thm:reflexive-dual and of Schauder's theorem; moved here from Schauder's Theorem, QC 2026-12-09)
+\begin{lembox}[{{The Canonical Image of a Banach Space is Closed}}]\boxlabel{lem:canonical-image-closed}
+Let $X$ be a Banach space and $i : X \to X''$ the isometric embedding of Proposition~\ref{prop:canonical-embedding}. Then $i(X)$ is a closed linear subspace of $X''$, and it is a Banach space with the norm of $X''$.
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+$i$ is linear, so $i(X)$ is a linear subspace of $X''$. \emph{$i(X)$ is complete.} Let $\{i(x_n)\}$ be a Cauchy sequence in $i(X)$. Since $i$ is an isometry, $\|x_n - x_m\| = \|i(x_n) - i(x_m)\|$, so $\{x_n\}$ is Cauchy in $X$, and $x_n \to x$ for some $x \in X$, as $X$ is complete. Then $\|i(x_n) - i(x)\| = \|x_n - x\| \to 0$, so $i(x_n) \to i(x) \in i(X)$. \emph{$i(X)$ is closed:} a complete subset of a normed linear space is closed (Lemma~\ref{lem:complete-closed}).
+\end{proof}
+%% <<< END ADDED
+
 \begin{exbox}[{{Hilbert Space: $\langle x, \ell \rangle$ from Both Sides}}]\boxlabel{ex:pairing-both-sides}
 Let $X = H$ be a Hilbert space. Each $\ell \in H'$ is $\ell(x) = (x, a) = \langle x, \ell \rangle$ for some $a \in H$, with $\|\ell\| = \|a\|$ (Theorem~\ref{thm:riesz-norm}). For $x_0 \in H$, $i(x_0)$ is the functional $\ell \mapsto \ell(x_0) = \langle x_0, \ell \rangle$ on $H'$: in the pairing $\langle x, \ell \rangle$, fixing $\ell$ gives an element of $X'$, and fixing $x$ gives an element of $X''$.
 \end{exbox}
@@ -8405,6 +8446,20 @@ Since $\ell_{a + b} = \ell_a + \ell_b$ and $\ell_{ca} = \bar c\, \ell_a$ (Coroll
 \eta(\ell_a) = \overline{(a, x)} = (x, a) = \ell_a(x) = i(x)(\ell_a) .
 \]
 Every $\ell \in H'$ is some $\ell_a$ (Theorem~\ref{thm:riesz-norm}), so $\eta = i(x)$, and $i$ is onto.
+\end{proof}
+
+%% (moved here from the closest-point subsection of Weak Sequential Compactness, QC 2026-12-09)
+\begin{lembox}[Finite-Dimensional Normed Spaces are Reflexive]\boxlabel{lem:findim-reflexive}
+Let $X$ be a finite-dimensional normed linear space. Then $X$ is reflexive.
+\srcline{not from lecture}
+\end{lembox}
+
+\begin{proof}
+If $X = \{0\}$, then $X' = \{0\}$ and $X'' = \{0\}$, and $i$ is onto. Let $n = \dim X \ge 1$ and let $e_1, \ldots, e_n$ be a basis of $X$.
+
+\emph{$\dim X' = n$.} Every linear functional on $X$ is bounded (Proposition~\ref{prop:findim-bounded}), so $X'$ consists of all linear functionals on $X$. For $k = 1, \ldots, n$ let $\varepsilon_k$ be the $k$-th coordinate functional, $\varepsilon_k\bigl( \sum_{i=1}^n a_i e_i \bigr) = a_k$. Every linear $\ell$ satisfies $\ell\bigl( \sum_i a_i e_i \bigr) = \sum_i a_i\, \ell(e_i)$, i.e.\ $\ell = \sum_{k=1}^n \ell(e_k)\, \varepsilon_k$; so the $\varepsilon_k$ span $X'$. They are linearly independent: if $\sum_k c_k \varepsilon_k = 0$, evaluating at $e_i$ gives $c_i = 0$. So $\varepsilon_1, \ldots, \varepsilon_n$ is a basis of $X'$.
+
+\emph{$i$ is onto.} Applying the previous step to the $n$-dimensional normed linear space $X'$ gives $\dim X'' = n$. The canonical embedding $i : X \to X''$ is linear and an isometry (Proposition~\ref{prop:canonical-embedding}), hence one-to-one (Lemma~\ref{lem:linear-isometries}(2)). So $i(e_1), \ldots, i(e_n)$ are linearly independent in $X''$: if $\sum_k c_k\, i(e_k) = i\bigl( \sum_k c_k e_k \bigr) = 0$, then $\sum_k c_k e_k = 0$ and all $c_k = 0$. Being $n$ linearly independent vectors in a space of dimension $n$, they span $X''$. So $i$ is onto, and $X$ is reflexive (Definition~\ref{def:reflexive}).
 \end{proof}
 
 \begin{exbox}[{{$\ell^p$ is Reflexive for $1 < p < \infty$}}]\boxlabel{ex:lp-reflexive}
@@ -8625,7 +8680,7 @@ Let $X$ be a Banach space. Then $X$ is reflexive if and only if $X'$ is reflexiv
 \]
 So $\Phi$ is evaluation at $\ell$ on $X''$, i.e.\ $\Phi = i_{X'}(\ell)$, where $i_{X'} : X' \to (X')''$ is the canonical map of $X'$. Hence $i_{X'}$ is onto, and $X'$ is reflexive.
 
-\textbf{($\Leftarrow$)} Assume $X'$ is reflexive. \emph{Step 1:} $X''$ is reflexive, by the direction ($\Rightarrow$) just proved, applied to the Banach space $X'$ (in place of $X$; $X'$ is complete by Corollary~\ref{cor:dual-banach}): $X'$ reflexive implies $(X')' = X''$ reflexive. \emph{Step 2:} $X \subset X''$, isometrically (Proposition~\ref{prop:canonical-embedding}). Since $X$ is a Banach space, $X$ is a closed linear subspace of $X''$: if $i(x_n) \to \eta$ in $X''$, then $\{i(x_n)\}$ is Cauchy in $X''$, hence $\{x_n\}$ is Cauchy in $X$ (the two spaces are isometric), so $x_n \to x$ for some $x \in X$, and $\eta = i(x)$ (since $\|i(x_n) - i(x)\| = \|x_n - x\| \to 0$ and limits are unique). \emph{Step 3:} by Theorem~\ref{thm:reflexive-subspace}, a closed linear subspace of a reflexive Banach space is reflexive; so $X$ is reflexive.
+\textbf{($\Leftarrow$)} Assume $X'$ is reflexive. \emph{Step 1:} $X''$ is reflexive, by the direction ($\Rightarrow$) just proved, applied to the Banach space $X'$ (in place of $X$; $X'$ is complete by Corollary~\ref{cor:dual-banach}): $X'$ reflexive implies $(X')' = X''$ reflexive. \emph{Step 2:} $X \subset X''$, isometrically (Proposition~\ref{prop:canonical-embedding}), and since $X$ is a Banach space, $i(X)$ is a closed linear subspace of $X''$ (Lemma~\ref{lem:canonical-image-closed}). \emph{Step 3:} by Theorem~\ref{thm:reflexive-subspace}, a closed linear subspace of a reflexive Banach space is reflexive; so $X$ is reflexive.
 %% FILL-IN: Step 3 applies the subspace theorem to i(X); the transfer back to X along the isometric isomorphism i is written out.
 (Precisely, the theorem makes $i(X)$ reflexive, and reflexivity passes along an isometric isomorphism $T : X \to Z$: given $\eta \in X''$, define $\zeta$ by $\zeta(m) = \eta(m \circ T)$ for $m \in Z'$; it is linear in $m$, and $|\zeta(m)| \le \|\eta\|\, \|m \circ T\| \le \|\eta\|\, \|m\|$ because $\|T\| = 1$, so $\zeta \in Z''$; if $\zeta = i_Z(z)$, then for every $\ell \in X'$, writing $\ell = (\ell \circ T^{-1}) \circ T$, $\eta(\ell) = \zeta(\ell \circ T^{-1}) = \ell(T^{-1} z)$, so $\eta = i_X(T^{-1} z)$.)
 \end{proof}
@@ -9847,10 +9902,12 @@ In numerical analysis the three conditions have names. $M_n x \to Mx$ for every 
 % ============================================================================
 % Lecture 18 (2026-11-05)
 
+\part{Weak Convergence, Spectra and Compact Operators}
+
 \chapter{Weak Convergence}\label{ch:weak}
 %% >>> ADDED: chapter introduction (Claude)
 
-In finite dimensions every bounded sequence has a convergent subsequence; in infinite dimensions this fails (Theorem~\ref{thm:ball-noncompact}). This chapter weakens the notion of convergence, testing a sequence only against bounded linear functionals, to recover some of the compactness that is lost. The price is that weak limits are less well behaved: they need not respect norms or products. \ref{sec:weak-compact} collects the gain: bounded sequences have weak-$*$ convergent subsequences in the dual of a separable space and weakly convergent subsequences in a reflexive space, and closed convex sets in a reflexive space have closest points. \ref{sec:op-convergence} carries the modes of convergence over to sequences of operators, and \ref{sec:transpose} introduces the transpose of a bounded map, which respects weak convergence of operators when the domain is reflexive, but not strong convergence.
+In finite dimensions every bounded sequence has a convergent subsequence; in infinite dimensions this fails (Theorem~\ref{thm:ball-noncompact}). This chapter weakens the notion of convergence, testing a sequence only against bounded linear functionals, to recover some of the compactness that is lost. The price is that weak limits are less well behaved: they need not respect norms or products. \ref{sec:weak} sets up weak convergence and Mazur's theorem, and \ref{sec:weak-star} the weaker convergence of functionals tested only against the elements of $X$. \ref{sec:weak-compact} collects the gain: bounded sequences have weak-$*$ convergent subsequences in the dual of a separable space and weakly convergent subsequences in a reflexive space, and closed convex sets in a reflexive space have closest points. \ref{sec:op-convergence} carries the modes of convergence over to sequences of operators, and \ref{sec:transpose} introduces the transpose of a bounded map, which respects weak convergence of operators when the domain is reflexive, but not strong convergence.
 
 %% <<< END ADDED
 
@@ -9859,9 +9916,9 @@ In finite dimensions every bounded sequence has a convergent subsequence; in inf
 % Lecture 18 (2026-11-05). Source: Tianshuo's handwritten notes of the lecture (pages 48--50) and the Otter.ai transcript.
 % ============================================================================
 
-\section{Weak and Weak-Star Convergence}\label{sec:weak}
+\section{Weak Convergence}\label{sec:weak}
 
-\roadmark{Stage: maps}{Thread: functionals. Convergence tested against $X'$ (weak) or against $X$ (weak-$*$); Banach--Steinhaus gives the working criteria, Hahn--Banach the uniqueness, the norm bound and Mazur's theorem.}
+\roadmark{Stage: maps}{Thread: functionals. Convergence tested against $X'$; Banach--Steinhaus gives the working criteria, Hahn--Banach the uniqueness, the norm bound and Mazur's theorem.}
 
 \textit{Lecture 18 (Thu Nov 5). Sources: the handwritten notes of the lecture and the Otter.ai transcript. The order is the lecture's, except that the hyperplane separation theorem in normed spaces now precedes Mazur's theorem, whose proof uses it.}
 
@@ -10373,7 +10430,15 @@ As $\ell$ is arbitrary, the claim follows.
 
 Weak limits are useful but limited. A bounded sequence in infinite dimensions need not have a convergent subsequence; under certain circumstances it will have a weakly convergent one, but weak convergence does not commute with nonlinear operations.
 
-\subsection{Weak-\texorpdfstring{$*$}{*} Convergence}
+% ============================================================================
+% SECTION: WEAK-STAR CONVERGENCE (Lecture 18, end; split from Weak Convergence, QC 2026-12-09)
+% ============================================================================
+
+\section{Weak-Star Convergence}\label{sec:weak-star}
+
+\roadmark{Stage: maps}{Thread: functionals. On a dual space $X'$, convergence tested only against the elements of $X$: weaker than weak convergence, with the same kind of criteria and norm bound, and the notion that the compactness theorems of the next section use.}
+
+\textit{Lecture 18 (Thu Nov 5), end; the sources are those of \ref{sec:weak}.}
 
 A bounded sequence need not have a weakly convergent subsequence (Example~\ref{ex:tn-no-weak-limit}); \ref{sec:weak-compact} shows that it has one in a reflexive space. The way there goes through a still weaker notion of convergence, on dual spaces.
 
@@ -10933,20 +10998,8 @@ So $\|x_0 - y_0\| = d$.
 \end{center}
 The closest point (the picture in the notes): $y_0 \in K$ with $\|x_0 - y_0\| = d = \operatorname{dist}(x_0, K)$.
 
-The theorem gives existence only. Uniqueness, which holds in a Hilbert space, can fail; and existence can fail when $X$ is not reflexive. The next lemma supplies a reflexive space for the first example.
+The theorem gives existence only. Uniqueness, which holds in a Hilbert space, can fail; and existence can fail when $X$ is not reflexive.
 
-\begin{lembox}[Finite-Dimensional Normed Spaces are Reflexive]\boxlabel{lem:findim-reflexive}
-Let $X$ be a finite-dimensional normed linear space. Then $X$ is reflexive.
-\srcline{not from lecture}
-\end{lembox}
-
-\begin{proof}
-If $X = \{0\}$, then $X' = \{0\}$ and $X'' = \{0\}$, and $i$ is onto. Let $n = \dim X \ge 1$ and let $e_1, \ldots, e_n$ be a basis of $X$.
-
-\emph{$\dim X' = n$.} Every linear functional on $X$ is bounded (Proposition~\ref{prop:findim-bounded}), so $X'$ consists of all linear functionals on $X$. For $k = 1, \ldots, n$ let $\varepsilon_k$ be the $k$-th coordinate functional, $\varepsilon_k\bigl( \sum_{i=1}^n a_i e_i \bigr) = a_k$. Every linear $\ell$ satisfies $\ell\bigl( \sum_i a_i e_i \bigr) = \sum_i a_i\, \ell(e_i)$, i.e.\ $\ell = \sum_{k=1}^n \ell(e_k)\, \varepsilon_k$; so the $\varepsilon_k$ span $X'$. They are linearly independent: if $\sum_k c_k \varepsilon_k = 0$, evaluating at $e_i$ gives $c_i = 0$. So $\varepsilon_1, \ldots, \varepsilon_n$ is a basis of $X'$.
-
-\emph{$i$ is onto.} Applying the previous step to the $n$-dimensional normed linear space $X'$ gives $\dim X'' = n$. The canonical embedding $i : X \to X''$ is linear and an isometry (Proposition~\ref{prop:canonical-embedding}), hence one-to-one (Lemma~\ref{lem:linear-isometries}(2)). So $i(e_1), \ldots, i(e_n)$ are linearly independent in $X''$: if $\sum_k c_k\, i(e_k) = i\bigl( \sum_k c_k e_k \bigr) = 0$, then $\sum_k c_k e_k = 0$ and all $c_k = 0$. Being $n$ linearly independent vectors in a space of dimension $n$, they span $X''$. So $i$ is onto, and $X$ is reflexive (Definition~\ref{def:reflexive}).
-\end{proof}
 
 \begin{exbox}[The Closest Point Need Not be Unique]\boxlabel{ex:closest-not-unique}
 Let $X = \mathbb{R}^2$ with the maximum norm $\|x\|_\infty = \max\{|x_1|, |x_2|\}$, a reflexive Banach space (Lemma~\ref{lem:findim-reflexive}). Let $K = \{ x \in \mathbb{R}^2 : x_1 \ge 1 \}$ and $x_0 = 0$. Then $K$ is nonempty, closed and convex, $\operatorname{dist}(x_0, K) = 1$, and every point $(1, t)$ with $|t| \le 1$ is a closest point of $K$ to $x_0$.
@@ -11834,10 +11887,11 @@ Let $X, Y$ be normed linear spaces.
     \item Let $M \in \mathcal{L}(X, Y)$. Then $M' \in \mathcal{L}(Y', X')$, and $\|M'\| = \|M\|$.
     \item Let $M, N \in \mathcal{L}(X, Y)$. Then $(M + N)' = M' + N'$.
     \item Let $M \in \mathcal{L}(X, Y)$ and $c \in \mathbb{F}$. Then $(cM)' = c\, M'$.
+    \item $(I_X)' = I_{X'}$, where $I_X$ and $I_{X'}$ are the identities of $X$ and $X'$.
 \end{enumerate}
 So $M \mapsto M'$ is a linear map of $\mathcal{L}(X, Y)$ into $\mathcal{L}(Y', X')$ that preserves norms.
-\srcline{(3): not from lecture · filled in}
-\laxref{\S15.1, Thm~5(i), (iv)}
+\srcline{(3), (4): not from lecture · filled in}
+\laxref{\S15.1, Thm~5(i), (iv); Exercise~3}
 \end{propbox}
 
 \begin{proof}
@@ -11869,6 +11923,8 @@ For $\ell \in Y'$ and $x \in X$, $((M + N)'\ell)(x) = \ell((M + N)x) = \ell(Mx +
 (3) For $\ell \in Y'$ and $x \in X$, by Definition~\ref{def:transpose} and the homogeneity of $\ell$, $((cM)'\ell)(x) = \ell(cMx) = c\, \ell(Mx) = c\, (M'\ell)(x)$. So $(cM)'\ell = c\, M'\ell$ for every $\ell$, that is, $(cM)' = c\, M'$.
 
 By (1), $M \mapsto M'$ maps $\mathcal{L}(X, Y)$ into $\mathcal{L}(Y', X')$ and preserves norms; by (2) and (3) it is linear.
+
+(4) For $m \in X'$ and $x \in X$, by Definition~\ref{def:transpose}, $\langle x, (I_X)'m \rangle = \langle I_X x, m \rangle = \langle x, m \rangle$; two functionals that agree at every $x$ are equal, so $(I_X)'m = m$ for every $m \in X'$.
 \end{proof}
 
 \subsection{Null Spaces and Ranges}
@@ -13714,7 +13770,7 @@ The spectrum of the left shift is a whole disk, and it has uncountably many eige
 \chapter{Compact Operators}\label{ch:compact}
 
 %% >>> ADDED: chapter introduction (Claude)
-A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm, integral operators with continuous kernel, and the fact that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence. \ref{sec:schauder} proves Schauder's theorem: an operator is compact if and only if its transpose is. \ref{sec:finite-rank-approx} shows that into a Hilbert space every compact operator is a limit of operators of finite rank, which fails in general Banach spaces. \ref{sec:spectrum-transpose} shows that an operator and its transpose have the same spectrum, in preparation for the spectral theory of compact operators.
+A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm. \ref{sec:compact-integral} gives the examples that need the Arzel\`a--Ascoli theorem, integral operators with continuous kernel and the compact inclusion $C^1 \subset C$, proves that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence, and derives Ehrling's inequality for compact embeddings. \ref{sec:schauder} proves Schauder's theorem: an operator is compact if and only if its transpose is. \ref{sec:finite-rank-approx} shows that into a Hilbert space every compact operator is a limit of operators of finite rank, which fails in general Banach spaces. \ref{sec:spectrum-transpose} shows that an operator and its transpose have the same spectrum, in preparation for the spectral theory of compact operators.
 %% <<< END ADDED
 
 % ============================================================================
@@ -13726,7 +13782,7 @@ A matrix maps bounded sets to bounded sets of a finite-dimensional space, and th
 
 \section{Compact Operators}\label{sec:compact-operators}
 
-\roadmark{Stage: maps}{Thread: compactness. A compact operator maps bounded sets to precompact sets: bounded sequences get convergent subsequences after the operator is applied. Operators of finite rank, their limits, and integral operators with continuous kernel are compact; a compact operator turns weak convergence into strong convergence.}
+\roadmark{Stage: maps}{Thread: compactness. A compact operator maps bounded sets to precompact sets: bounded sequences get convergent subsequences after the operator is applied. Operators of finite rank and their limits in the operator norm are compact; on an infinite-dimensional space a compact operator is not invertible.}
 
 \textit{Lecture 24 (Tue Dec 1). Source: handwritten notes of the lecture from classmates; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax Ch.~21, \S22.1 and \S22.2. In the lecture the criteria for precompactness and the two reformulations of the definition of a compact operator are remarks; here they are propositions with proofs.}
 
@@ -14025,6 +14081,16 @@ $P_n$ is linear with $\|P_n x\| \le \|x\|$, and $R(P_n) = \operatorname{span}\{e
 \end{proof}
 %% <<< END ADDED
 
+% ============================================================================
+% SECTION: INTEGRAL OPERATORS, WEAK CONVERGENCE AND COMPACT EMBEDDINGS (Lecture 24, second part; HW13; split from Compact Operators, QC 2026-12-09)
+% ============================================================================
+
+\section{Integral Operators, Weak Convergence and Compact Embeddings}\label{sec:compact-integral}
+
+\roadmark{Stage: maps}{Thread: compactness. The Arzel\`a--Ascoli theorem makes integral operators with continuous kernel and the inclusion $C^1 \subset C$ compact; a compact operator turns weak convergence into strong convergence, which on a reflexive space characterizes compactness; a compact embedding gives Ehrling's inequality.}
+
+\textit{Lecture 24 (Tue Dec 1), second part, with homework 13 and examples added later; the sources are those of \ref{sec:compact-operators}.}
+
 \subsection{An Integral Operator with Continuous Kernel}
 
 \begin{defbox}[Equicontinuous Sequence]\boxlabel{def:equicontinuous}
@@ -14228,15 +14294,6 @@ Let $\{x_n\}$ be a bounded sequence in $X$. Since $X$ is reflexive, a subsequenc
 \end{proof}
 
 %% >>> ADDED: homework (HW11-13, filled in)
-\begin{lembox}[{{Orthonormal Sequences Converge Weakly to $0$}}]\boxlabel{lem:orthonormal-weak}
-Let $H$ be a Hilbert space and $\{e_n\}_{n=1}^\infty$ an orthonormal sequence in $H$. Then $e_n \rightharpoonup 0$. The same statement is Proposition~\ref{prop:on-weak}.
-\srcline{not from lecture · filled in}
-\end{lembox}
-
-\begin{proof}
-Let $\ell \in H'$. By the Riesz representation theorem (Theorem~\ref{thm:riesz-norm}) there is $a \in H$ with $\ell(x) = (x, a)$ for all $x$, so $\ell(e_n) = (e_n, a) = \overline{(a, e_n)}$. By Bessel's inequality (Theorem~\ref{thm:bessel}), $\sum_n |(a, e_n)|^2 \le \|a\|^2 < \infty$, so the terms $(a, e_n)$ tend to $0$. Hence $\ell(e_n) \to 0 = \ell(0)$ for every $\ell \in H'$.
-\end{proof}
-
 \begin{corbox}[{{Diagonal Entries of a Compact Operator Tend to $0$}}]\boxlabel{cor:compact-diagonal}
 Let $H$ be a Hilbert space, $\{e_n\}_{n=1}^\infty$ an orthonormal sequence in $H$, and $K \in \mathcal{C}(H, H)$. Then
 \[
@@ -14334,7 +14391,7 @@ The result is known as Ehrling's lemma. A typical triple is $X = C^1[0,1] \subse
 For a matrix $A$, the transpose $A^T$ has the same rank, so the two are of finite rank together. Compact operators are limits of operators of finite rank in many spaces (\ref{sec:finite-rank-approx}), and the question is whether compactness, too, passes between an operator $A \in \mathcal{L}(X, Y)$ and its transpose $A' \in \mathcal{L}(Y', X')$ (Definition~\ref{def:transpose}). It does, in both directions. The norm of $A'\ell$ only sees the values of $\ell$ on the image of the unit ball, which is precompact when $A$ is compact; on a compact set a bounded sequence of functionals has a uniformly convergent subsequence. For the way back, the second transpose $A''$ is compact and extends $A$.
 %% <<< END ADDED
 
-\subsection{Two Tools}
+\subsection{The Arzel\`a--Ascoli Theorem on a Compact Metric Space}
 
 The proof of Step~1 below applies the Arzel\`a--Ascoli theorem on a compact subset of a Banach space, not of $\mathbb{R}^n$ as in Theorem~\ref{thm:arzela-ascoli}.
 
@@ -14356,16 +14413,6 @@ The proof sketched for Theorem~\ref{thm:arzela-ascoli} uses of $\Omega \subset \
 
 %% <<< END ADDED
 
-%% >>> ADDED: lemma (not from lecture; the lecture uses the fact in Step 2, and it is Step 2 of the proof of Theorem thm:reflexive-dual)
-\begin{lembox}[{{The Canonical Image of a Banach Space is Closed}}]\boxlabel{lem:canonical-image-closed}
-Let $X$ be a Banach space and $i : X \to X''$ the isometric embedding of Proposition~\ref{prop:canonical-embedding}. Then $i(X)$ is a closed linear subspace of $X''$, and it is a Banach space with the norm of $X''$.
-\srcline{not from lecture · filled in}
-\end{lembox}
-
-\begin{proof}
-$i$ is linear, so $i(X)$ is a linear subspace of $X''$. \emph{$i(X)$ is complete.} Let $\{i(x_n)\}$ be a Cauchy sequence in $i(X)$. Since $i$ is an isometry, $\|x_n - x_m\| = \|i(x_n) - i(x_m)\|$, so $\{x_n\}$ is Cauchy in $X$, and $x_n \to x$ for some $x \in X$, as $X$ is complete. Then $\|i(x_n) - i(x)\| = \|x_n - x\| \to 0$, so $i(x_n) \to i(x) \in i(X)$. \emph{$i(X)$ is closed:} a complete subset of a normed linear space is closed (Lemma~\ref{lem:complete-closed}). (The same argument is Step~2 of the proof of Theorem~\ref{thm:reflexive-dual}.)
-\end{proof}
-%% <<< END ADDED
 
 \subsection{The Second Transpose Extends the Operator}
 
@@ -14515,11 +14562,11 @@ In detail: let $\{x_n\}$ be a bounded sequence in $X$. Since $\|i(x_n)\| = \|x_n
 Step~1 of the proof of Schauder's theorem. A compact $A$ maps the closed unit ball to a set with compact closure $K$. On $K$ the functionals $\ell_n$, $\|\ell_n\| \le 1$, are functions that are bounded by $\max_K \|y\|$ and have slopes at most $1$ (drawn schematically over a line); by the Arzel\`a--Ascoli theorem a subsequence converges uniformly on $K$, and uniform convergence on $K$ is convergence of $A'\ell_n$ in the norm of $X'$. (Not from lecture; figure added.)
 %% <<< END ADDED
 
-%% >>> ADDED: example (not from lecture)
-\begin{exbox}[{{The Transpose of an Operator of Finite Rank Has the Same Rank}}]\boxlabel{ex:finite-rank-transpose}
+%% >>> ADDED: proposition (not from lecture)
+\begin{propbox}[{{The Transpose of an Operator of Finite Rank Has the Same Rank}}]\boxlabel{ex:finite-rank-transpose}
 Let $X, Y$ be normed linear spaces and $A \in \mathcal{L}(X, Y)$ with $\dim R(A) = r < \infty$ (for Banach spaces $X, Y$: $A \in \mathcal{F}(X, Y)$, Definition~\ref{def:finite-rank}). Then $\dim R(A') = r$. Since $Y'$ and $X'$ are Banach spaces (Corollary~\ref{cor:dual-banach}), $A' \in \mathcal{F}(Y', X') \subset \mathcal{C}(Y', X')$, in agreement with Schauder's theorem.
 \srcline{not from lecture · filled in}
-\end{exbox}
+\end{propbox}
 
 \begin{proof}
 For $\ell \in Y'$ and $x \in X$, $(A'\ell)(x) = \ell(Ax)$ depends only on the values of $\ell$ on $R(A)$. Let $e_1, \ldots, e_r$ be a basis of $R(A)$ and write $Ax = \sum_{k=1}^r c_k(x)\, e_k$; the coefficients $c_k(x)$ are uniquely determined, and $x \mapsto c_k(x)$ is linear. Then
@@ -14562,7 +14609,7 @@ with the closures taken in the norm of $\mathcal{L}(X, Y)$: operators of finite 
 
 %% >>> ADDED: lemma (not from lecture; the lecture uses these properties of the projection inside the proof)
 \begin{lembox}[{{The Projection onto a Closed Subspace is Linear with Norm at Most 1}}]\boxlabel{lem:proj-contraction}
-Let $H$ be a Hilbert space and $Y \subset H$ a closed linear subspace. For $x \in H$ let $Px$ be the element of $Y$ in the decomposition $x = Px + (x - Px)$ with $Px \in Y$, $x - Px \in Y^\perp$ (Theorem~\ref{thm:orth-decomp}(1)). Then:
+Let $H$ be a Hilbert space, $Y \subset H$ a closed linear subspace, and $P = P_Y$ the orthogonal projection onto $Y$ (Definition~\ref{def:orth-proj}), so that $Px \in Y$ and $x - Px \in Y^\perp$ for every $x \in H$ (Theorem~\ref{thm:orth-decomp}(1)). Then:
 \begin{enumerate}[label=(\arabic*)]
     \item $P : H \to H$ is linear, and $R(P) = Y$;
     \item $Py = y$ for every $y \in Y$;
@@ -14583,7 +14630,6 @@ where the first bracket lies in $Y$ and the second in $Y^\perp$, both being line
 (3) $Px \in Y$ and $x - Px \in Y^\perp$ are orthogonal, so by Pythagoras (Lemma~\ref{lem:pythagoras}(a)) $\|x\|^2 = \|Px\|^2 + \|x - Px\|^2 \ge \|Px\|^2$. Hence $\|Px\| \le \|x\|$, and $\|P\| = \sup_{\|x\| \le 1} \|Px\| \le 1$.
 \end{proof}
 
-The map $P$ is the orthogonal projection onto $Y$; the notation $P_Y$ for it is introduced in Definition~\ref{def:orth-proj}, where it is used for quantum mechanics.
 %% <<< END ADDED
 
 \begin{thmbox}[{{Compact Operators into a Hilbert Space are Limits of Operators of Finite Rank}}]\boxlabel{thm:compact-finite-rank}
@@ -14606,7 +14652,7 @@ Let $H_\varepsilon = \operatorname{span}\{y_1, \ldots, y_N\}$. It is finite-dime
 \[
 H = H_\varepsilon \oplus H_\varepsilon^\perp ,
 \]
-with unique decomposition. Let $P_\varepsilon : H \to H_\varepsilon$ be the projection, i.e.\ for every $x \in H$, $P_\varepsilon x$ is the unique element of $H_\varepsilon$ such that
+with unique decomposition. Let $P_\varepsilon = P_{H_\varepsilon} : H \to H_\varepsilon$ be the orthogonal projection (Definition~\ref{def:orth-proj}), i.e.\ for every $x \in H$, $P_\varepsilon x$ is the unique element of $H_\varepsilon$ such that
 \[
 x = \underbrace{P_\varepsilon x}_{\in H_\varepsilon} + \underbrace{(x - P_\varepsilon x)}_{\in H_\varepsilon^\perp} .
 \]
@@ -14713,7 +14759,7 @@ M M^{-1} = I_Y , \qquad M^{-1} M = I_X ,
 \]
 where $I_X$, $I_Y$ are the identities of $X$ and $Y$. By Proposition~\ref{prop:transpose-props}(1), $(M^{-1})' \in \mathcal{L}(X', Y')$; it is the candidate for the inverse of $M' \in \mathcal{L}(Y', X')$.
 
-\emph{The transpose of an identity is the identity.} For $m \in X'$ and $x \in X$, by the definition of the transpose (Definition~\ref{def:transpose}), $\langle x, (I_X)'m \rangle = \langle I_X x, m \rangle = \langle x, m \rangle$; two functionals that agree at every $x$ are equal, so $(I_X)' m = m$ and $(I_X)' = I_{X'}$. In the same way $(I_Y)' = I_{Y'}$.
+\emph{The transpose of an identity is the identity:} $(I_X)' = I_{X'}$ and $(I_Y)' = I_{Y'}$ (Proposition~\ref{prop:transpose-props}(4)).
 
 \emph{Transposing the two identities.} By Proposition~\ref{prop:composition}(2), $(NM)' = M'N'$ for composable bounded maps. Applied to $M M^{-1} = I_Y$ (first $M^{-1} : Y \to X$, then $M : X \to Y$) and to $M^{-1} M = I_X$ (first $M$, then $M^{-1}$),
 \[
@@ -14821,11 +14867,11 @@ Let $X$ be a normed linear space, $M \in \mathcal{L}(X, X)$ and $\lambda \in \ma
 \end{lembox}
 
 \begin{proof}
-Both sides are maps from $X'$ to $X'$. Let $\ell \in X'$ and $x \in X$. By the definition of the transpose (Definition~\ref{def:transpose}) and the linearity of $\ell$,
+Both sides are maps from $X'$ to $X'$. By Proposition~\ref{prop:transpose-props}(2), (3) and (4), with $c = \lambda$ and $c = -1$,
 \[
-\langle x, (\lambda I - M)'\ell \rangle = \langle (\lambda I - M)x, \ell \rangle = \lambda\, \ell(x) - \ell(Mx) = \lambda \langle x, \ell \rangle - \langle x, M'\ell \rangle = \langle x, (\lambda I - M')\ell \rangle .
+(\lambda I - M)' = (\lambda I)' + (-M)' = \lambda\, I' - M' = \lambda I - M' ,
 \]
-Two functionals on $X$ that agree at every $x$ are equal: $(\lambda I - M)'\ell = (\lambda I - M')\ell$ for every $\ell \in X'$.
+where $I' = I$ is the identity of $X'$.
 \end{proof}
 %% <<< END ADDED
 
@@ -14952,6 +14998,8 @@ Compared with the one-sided shifts of Example~\ref{ex:right-shift-spectrum}, the
 % Companion chapter, not lecture material. Started after Lecture 8 (2026-09-24);
 % to be extended as the course covers operators, adjoints, and spectral theory.
 
+\bookmarksetup{startatroot}
+\addtocontents{toc}{\protect\addvspace{2.25em}}
 \chapter{Functional Analysis and Quantum Mechanics}\label{ch:qm}
 
 This chapter is a companion to the course, not part of it: nothing here was covered in lecture. Its purpose is to translate the formalism of quantum mechanics --- kets and bras, ``inserting a complete set of states,'' position eigenstates --- into the results of the preceding chapters, and to say precisely which physics statements are theorems, which need reinterpretation, and which are false as usually stated. It is written to grow: each new part of the course (operators, adjoints, spectral theory) will add a section here.
@@ -15059,9 +15107,8 @@ Recall (Definition~\ref{def:bounded-map}) that a linear map $T : X \to Y$ betwee
 
 Recall the modes of convergence of \ref{sec:op-convergence}, for bounded operators $T_n$, $n = 1, 2, \ldots$, and $T$ on a Hilbert space $H$: $\{T_n\}$ converges \emph{strongly} to $T$ if $T_n x \to T x$ in $H$ for every $x \in H$ (Definition~\ref{def:op-strong}), and it converges to $T$ \emph{in norm}, or uniformly, if $\|T_n - T\| \to 0$ in the operator norm (Definition~\ref{def:op-uniform}). Norm convergence implies strong convergence, since $\|T_n x - Tx\| \le \|T_n - T\|\,\|x\|$ for every $x \in H$ (Proposition~\ref{prop:op-conv-chain}(1)).
 
-\begin{defbox}[Orthogonal Projection]\boxlabel{def:orth-proj}
-Let $Y$ be a closed subspace of a Hilbert space $H$. By Theorem~\ref{thm:orth-decomp} every $x \in H$ is uniquely $x = y + v$ with $y \in Y$, $v \in Y^\perp$. The \textbf{orthogonal projection} onto $Y$ is $P_Y x = y$.
-\end{defbox}
+
+The orthogonal projection $P_Y$ onto a closed subspace $Y$ of $H$ is Definition~\ref{def:orth-proj}: $P_Y x$ is the component in $Y$ of the decomposition $x = y + v$, $y \in Y$, $v \in Y^\perp$ (Theorem~\ref{thm:orth-decomp}); it is linear with $\|P_Y\| \le 1$ (Lemma~\ref{lem:proj-contraction}).
 
 \begin{propbox}[Finite Sums of Outer Products are Projections]\boxlabel{prop:finite-proj}
 Let $e_1, \ldots, e_N$ be orthonormal in a Hilbert space $H$, $Y = \operatorname{span}\{e_1, \ldots, e_N\}$, and
@@ -16033,7 +16080,8 @@ Continuous $\Rightarrow$ bounded & $y_n = x_n/(n\|x_n\|)$: $\|y_n\| = 1/n$, $\|T
 \ref{sec:reflexive} Separable duals, reflexive spaces & Ch.~8 & Spanning criterion, $X'$ separable $\Rightarrow$ $X$ separable, the second dual and reflexivity, closed subspaces of reflexive spaces. Ch.~8 numbering not checked for this section. $X$ reflexive $\iff$ $X'$ reflexive (Lecture 18) is not in Lax. \\
 \ref{sec:solving}--\ref{sec:open-mapping} Solving $Mx = y$; Baire category; open mapping & Ch.~15 & \S15.5 The open mapping principle: the image of the unit ball contains a ball (Thm~9), open mapping (Thm~10), Banach's inverse mapping theorem (Thm~11), closed maps and the closed graph theorem (definition before Thm~12, Thm~12), equivalent norms (Thm~13, for compatible norms), the Baire category principle (used in the proof of Thm~9, p.~169; sets of second category, Thm~16). \\
 \ref{sec:ubp} Uniform boundedness and approximation & \S10.1; \S15.2--15.3; \S15.5; \S34.3 & The second-category open mapping theorem is Lax's Thm~16 (\S15.5, an exercise there, with $Y$ Banach; in the lecture $Y$ is normed, and it turns out complete). The second equivalent norm theorem is Thm~13 of \S15.5. Uniform boundedness: Lax proves it from Baire in \S10.1 (Thms~2--3) and for operators in \S15.3 (Thm~7); the lecture derives it from the equivalent norm theorem with the norm $\|x\| + \sup_\alpha \|A_\alpha x\|$. Banach--Steinhaus: \S15.2 Thm~6 and \S15.3 Cor~7$'$. The Lax equivalence theorem is Thm~8 of \S34.3, for semigroups; the lecture's version is for equations $T_n x = y$. \\
-\ref{sec:weak} Weak and weak-star convergence & Ch.~10 (opening), \S10.1, \S10.3; \S8.4 & Definition and Examples~1--2 open Lax's Ch.~10. The weak convergence criterion is \S10.1 Thm~1 ($\Leftarrow$) with Thm~4$'$ (bounded); the norm bound Thm~5; Mazur's theorem Thm~6, proved there with support functions (\S8.4 Thm~17), here with the separation theorem in normed spaces (as in the proof of Thm~17). Weak-$*$: the definition and Thm~11 of \S10.3, the norm bound Exercise~6 there; Lax's example of weak-$*$ but not weak convergence (Example~5) uses measures on $[-1,1]$ instead of $\ell^1 = (c_0)'$. The weak-$*$ criterion is not in Lax. \\
+\ref{sec:weak} Weak convergence & Ch.~10 (opening), \S10.1; \S8.4 & Definition and Examples~1--2 open Lax's Ch.~10. The weak convergence criterion is \S10.1 Thm~1 ($\Leftarrow$) with Thm~4$'$ (bounded); the norm bound Thm~5; Mazur's theorem Thm~6, proved there with support functions (\S8.4 Thm~17), here with the separation theorem in normed spaces (as in the proof of Thm~17). \\
+\ref{sec:weak-star} Weak-star convergence & \S10.3 & The definition and Thm~11 of \S10.3, the norm bound Exercise~6 there; Lax's example of weak-$*$ but not weak convergence (Example~5) uses measures on $[-1,1]$ instead of $\ell^1 = (c_0)'$. The weak-$*$ criterion is not in Lax. \\
 \ref{sec:weak-compact} Weak sequential compactness & \S10.2, Thms~7--10; \S10.3, Thm~12; Ch.~12, Thm~3 & Helly's theorem is \S10.3 Thm~12, there for the closed unit ball of the dual of a separable Banach space; the proof here is the lecture's diagonal process, written out. Eberlein's theorem is \S10.2 Thm~7: Lax runs the diagonal process on a dense subset of $Y'$, the lecture deduces it from Helly's theorem applied to $X'$. The converse is Thm~8 (no proof in Lax), bounded closed convex sets Thm~9, the closest point Thm~10. Alaoglu's theorem is Ch.~12 Thm~3, for the weak-$*$ topology. The examples showing which hypotheses the sequential statements need are not in Lax. \\
 \ref{sec:op-convergence} Convergence of operators & \S15.2; \S15.3, Cor~7$'$ & Lax defines the uniform, strong and weak topologies of $\mathcal{L}(X, U)$ and the corresponding sequential convergence; the boundedness of weakly convergent sequences is Cor~7$'$. The shift examples are not in Lax, whose example in \S15.2 is $M_n x = (a_n, 0, 0, \ldots)$. \\
 \ref{sec:transpose} The transpose & \S15.1, (7)--(8), Thm~5; \S15.2, Exercise~6 and the example after the definitions; \S15.4, Thm~8; \S16.1, (6)--(6$'$), Thm~2 & Lax defines the transpose for normed spaces by $\ell(Mx) = (M'\ell)(x)$ and proves Thm~5 (i)--(iv) as in Proposition~\ref{prop:transpose-props} and Theorem~\ref{thm:kernel-range}; ${}^\perp S$ and its closedness are stated before Thm~5. The weak convergence of transposes is his Exercise~6, for reflexive $X$; the converse, which needs no reflexivity, and the closure of the range, $\overline{R(M)} = {}^\perp N(M')$, are not stated there. The example $A_n a = (a_n, 0, 0, \ldots)$ is Lax's. Composition and $(NM)' = M'N'$: \S15.4, Thm~8. The adjoint, which Lax defines at the end of \S15.1 by the analogue of (8), is Definition~\ref{def:adjoint}; its existence and $\|M^\ast\| = \|M\|$ (his Exercise~4) are Lemma~\ref{lem:adjoint-exists}. Hilbert--Schmidt operators are not in Lax's Chapter 15; he treats integral operators in \S16.1, with the bound $\|T\| \le \|K\|_{L^2}$ in Thm~2 (Proposition~\ref{prop:hilbert-schmidt-bounded}) and the transposed kernel in (6)--(6$'$) (Proposition~\ref{prop:hilbert-schmidt-transpose}). \\
@@ -16041,7 +16089,8 @@ Continuous $\Rightarrow$ bounded & $y_n = x_n/(n\|x_n\|)$: $\|y_n\| = 1/n$, $\|T
 \ref{sec:spectrum} The resolvent and the spectrum & \S17.1 (definition after Thm~2, Thms~3--4); \S20.1; \S32.1, \S32.3 & Lax defines the resolvent set and the spectrum for an element of a Banach algebra (\S17.1), with $\lambda I - M$ as in the lecture; for maps, invertible means one-to-one and onto, and the inverse is bounded (\S20.1, opening). For unbounded operators the same definition appears in \S32.1 (before Thm~5) and \S32.3, for self-adjoint operators in a Hilbert space. Lax does not divide the spectrum into point, continuous and residual parts (\S20.1 only distinguishes ``not one-to-one'' from ``not onto''); his \S31.4 uses the words for a different decomposition. The two multiplication examples are the lecture's; Lax's examples are shifts, Volterra operators and the Fourier transform (\S20.2--20.4). \\
 \ref{sec:spectral-theory} Elementary spectral theory & \S17.1, (4)--(5), Thms~1--4, Cor~3$'$; \S17.2, (24); \S20.2 & Lax proves these results for the elements of a Banach algebra with unit, with ``invertible'' meaning a two-sided inverse in the algebra: left and right inverses and Thm~1 (products, commuting factors), Thm~2 (perturbation of an invertible element by the geometric series, the lecture's lemma), Thm~3 (the resolvent set is open, the resolvent is analytic, there by its power series), Cor~3$'$ (the resolvent is at least the reciprocal of the distance to the spectrum), Thm~4(i) (the spectrum is closed, bounded and nonempty). The lecture proves analyticity from the first resolvent identity (Lax \S17.2, (24)) and nonemptiness by Liouville's theorem applied to $\ell\bigl( (zI - M)^{-1} \bigr)$; Lax integrates the Laurent series at $\infty$. The shifts as one-sided inverses are Lax's \S20.2. \\
 \ref{sec:spectral-radius} The spectral radius & \S17.1, (12)--(18), Thm~4(ii); \S17.2, Thm~5(iii); \S20.2, Thm~4 & The spectral radius $|\sigma(M)|$ and Gelfand's formula $|\sigma(M)| = \lim \|M^k\|^{1/k}$. The second half of the proof is Lax's: the Cauchy integral (17) for $M^n$ over a circle of radius $|\sigma(M)| + \delta$. The first half differs: Lax regroups the series of the resolvent to see that it converges for $|\zeta| > \|M^k\|^{1/k}$; the lecture uses $\lambda \in \sigma(M) \Rightarrow \lambda^n \in \sigma(M^n)$, a part of the spectral mapping theorem (\S17.2, Thm~5(iii)). Lax integrates functions with values in the Banach algebra; in these notes the integrals are taken functional by functional. The spectrum of the left shift is \S20.2, Thm~4, where it is deduced for both shifts; the division into point and continuous spectrum on the circle is the lecture's. \\
-\ref{sec:compact-operators} Compact operators & Ch.~21, opening (a)--(e); \S15.1, Exercise~2; \S21.1, Definition, Thm~1, Exercise~2; \S21.2, Thm~9, Exercises~5 and~8; \S22.1, Thm~1; \S22.2, Thms~3--3$'$ & Lax defines precompact by ``the closure is compact'' and compact maps by ``the image of the unit ball is precompact''; the lecture defines both by sequences, and the equivalences are proved in the notes. Thm~1 (i)--(v) is Proposition~\ref{prop:compact-props}(2)--(4); that a compact map is bounded is implicit in Lax. Operators of finite rank are Lax's ``degenerate'' maps (Exercise~2). Weak convergence into strong convergence is Thm~9, whose proof is his Exercise~10. The Arzel\`a--Ascoli theorem is quoted without proof in both. The integral operator with continuous kernel is Thm~3$'$ (as a map $C \to C$; Thm~3 is $L^1 \to C$). That bounded maps preserve weak convergence (Lemma~\ref{lem:bounded-weak}) is Lax's \S15.1, Exercise~2, there with $U$ reflexive, which is not needed. A compact operator on an infinite-dimensional space is not invertible (Corollary~\ref{cor:compact-no-inverse}, HW13): \S21.2, Exercise~5, and the second sentence of Thm~6(i). A strong limit of compact operators need not be compact (Example~\ref{ex:strong-limit-not-compact}, HW13): \S21.2, Exercise~8. Thm~2(i) (restrictions) and Thm~7 (Schauder) are in \ref{sec:schauder}. Not covered: Thm~2(ii) (quotients) and the Riesz theory of $I - C$ (Thms~4--6 and~8, and Thms~4$'$--6$'$ for maps with a compact power). \\
+\ref{sec:compact-operators} Compact operators & Ch.~21, opening (a)--(e); \S21.1, Definition, Thm~1, Exercise~2; \S21.2, Exercises~5 and~8 & Lax defines precompact by ``the closure is compact'' and compact maps by ``the image of the unit ball is precompact''; the lecture defines both by sequences, and the equivalences are proved in the notes. Thm~1 (i)--(v) is Proposition~\ref{prop:compact-props}(2)--(4); that a compact map is bounded is implicit in Lax. Operators of finite rank are Lax's ``degenerate'' maps (Exercise~2). A compact operator on an infinite-dimensional space is not invertible (Corollary~\ref{cor:compact-no-inverse}, HW13): \S21.2, Exercise~5, and the second sentence of Thm~6(i). A strong limit of compact operators need not be compact (Example~\ref{ex:strong-limit-not-compact}, HW13): \S21.2, Exercise~8. Thm~2(i) (restrictions) and Thm~7 (Schauder) are in \ref{sec:schauder}. Not covered: Thm~2(ii) (quotients) and the Riesz theory of $I - C$ (Thms~4--6 and~8, and Thms~4$'$--6$'$ for maps with a compact power). \\
+\ref{sec:compact-integral} Integral operators, weak convergence, compact embeddings & \S15.1, Exercise~2; \S21.2, Thm~9; \S22.1, Thm~1; \S22.2, Thms~3--3$'$ & Weak convergence into strong convergence is Thm~9, whose proof is his Exercise~10. The Arzel\`a--Ascoli theorem is quoted without proof in both. The integral operator with continuous kernel is Thm~3$'$ (as a map $C \to C$; Thm~3 is $L^1 \to C$). That bounded maps preserve weak convergence (Lemma~\ref{lem:bounded-weak}) is Lax's \S15.1, Exercise~2, there with $U$ reflexive, which is not needed. Ehrling's inequality is not in Lax. \\
 \ref{sec:schauder} Schauder's theorem & \S21.1, Thm~2(i); \S21.2, Thm~7; \S22.1, Thm~1 & Schauder's theorem is Thm~7, with the same proof in both directions: Arzel\`a--Ascoli on $K = \overline{CB}$, then $C''$ restricted to $X$. Lax uses that $C''$ extends $C$ without proof (\S21.2, proof of Thm~7; \S20.1, proof of Thm~3); here it is Proposition~\ref{prop:double-transpose}. The restriction lemma is Thm~2(i), ``utterly obvious'' there. Lax quotes the Arzel\`a--Ascoli theorem for a compact Hausdorff space (\S22.1, Thm~1); the notes state it for a compact metric space. \\
 \ref{sec:finite-rank-approx} Approximation by operators of finite rank & --- & Not in Lax's Chapters 21--22 (searched for ``degenerate''): Lax proves compactness of limits of degenerate maps (\S21.1, Thm~1(v) with Exercise~2) but not the converse for a Hilbert space, nor Enflo's counterexample. For integral operators with square integrable kernel on $L^2$, the approximation by degenerate operators is in the proof of \S22.2, Thm~4. \\
 \ref{sec:spectrum-transpose} The spectrum of the transpose & \S20.1, Thm~3; \S20.2, (12), Thm~4, Exercise~2 & $\sigma(M') = \sigma(M)$ is Thm~3. Lax's proof rests on the same observation, $K$ invertible iff $K'$ invertible: the direction $K \Rightarrow K'$ by transposing $KL = LK = I$ (the lecture's HW12), and the converse through $K''$ and Hahn--Banach, as in the lecture, with the closedness of the range taken from the continuity of $L''$. The shifts are transposes of each other by (12); Lax deduces $\sigma(R) = \sigma(L)$ from Thm~3 and leaves the absence of eigenvalues of $R$ as Exercise~2. The division of $\sigma(R)$ into residual and continuous spectrum and the inclusion $\sigma_r(M) \subset \sigma_p(M')$ are not in Lax. \\
@@ -16199,7 +16248,7 @@ Ch.~12, Thm~3 & Theorem~\ref{thm:alaoglu} & Alaoglu's Theorem \\
 \S15.1, Thms~2--3 & Theorem~\ref{thm:LXY} & $\mathcal{L}(X, Y)$ is a Normed Linear Space \\
 \S15.1, Exercise~2 (there with $U$ reflexive) & Lemma~\ref{lem:bounded-weak} & Bounded Operators Preserve Weak Convergence \\
 \S15.1, end of the section, and Exercise~4 there & Lemma~\ref{lem:adjoint-exists} & The Adjoint Exists \\
-\S15.1, Thm~5(i), (iv) & Proposition~\ref{prop:transpose-props} & Properties of the Transpose \\
+\S15.1, Thm~5(i), (iv); Exercise~3 & Proposition~\ref{prop:transpose-props} & Properties of the Transpose \\
 \S15.1, before Thm~5 & Definition~\ref{def:annihilator-dual} & Annihilator of a Subset of the Dual \\
 \S15.1, before Thm~5 (``clearly'') & Lemma~\ref{lem:annihilator-dual-closed} & ${}^\perp S$ is a Closed Subspace \\
 \S15.1, Thm~5(ii), (iii) & Theorem~\ref{thm:kernel-range} & Null Spaces and Ranges of $M$ and $M'$ \\

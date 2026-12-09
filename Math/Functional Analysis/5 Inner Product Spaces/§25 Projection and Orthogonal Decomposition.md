@@ -102,7 +102,7 @@ Everything from here on uses completeness, and the results are the ones for whic
 
 ^pf-25-2
 
-*Uses:* [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]], [[§24 The Parallelogram Law and Jordan–von Neumann#^prop-24-1|§24.1]], [[§3 Linear Maps, Convexity, and Linear Functionals#^def-3-3|Def. §3.3]], [[§11 Normed Linear Spaces#^def-11-5|Def. §11.5]], [[§11 Normed Linear Spaces#^def-11-6|Def. §11.6]], [[§11 Normed Linear Spaces#^prop-11-4|§11.4]]
+*Uses:* [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Def. §23.1]], [[§24 The Parallelogram Law and Jordan–von Neumann#^prop-24-1|§24.1]], [[§3 Linear Maps, Convexity, and Linear Functionals#^def-3-3|Def. §3.3]], [[§11 Normed Linear Spaces#^def-11-5|Def. §11.5]], [[§11 Normed Linear Spaces#^def-11-6|Def. §11.6]], [[§11 Normed Linear Spaces#^prop-11-4|§11.4]], [[§25 Projection and Orthogonal Decomposition#^lem-25-1|§25.1]]
 
 > [!remark]- Connections
 > - The finite-dimensional case, minimizing distance to a subspace: [[§22 Orthogonal Complements and Minimization Problems#^ladr-6-61|LADR 6.61]].
@@ -207,7 +207,7 @@ Everything from here on uses completeness, and the results are the ones for whic
 ^ex-25-4
 
 > [!remark] Remark: Comparison with Lax
-> The statement and proof are Lax's Theorem 6.2, which assumes $K$ nonempty; the hypothesis is needed (for $K = \varnothing$ the infimum is $+\infty$). Existence, without uniqueness, holds in every reflexive Banach space (Theorem [[§44 Weak Sequential Compactness#^thm-44-11|§44.11]]). Lax also proves the same result in any *uniformly convex* Banach space (§5.2, Theorem 8), where the parallelogram law is replaced by a quantitative form of the strict convexity of the unit ball; Hilbert spaces are the model case. Not covered in lecture.
+> The statement and proof are Lax's Theorem 6.2, which assumes $K$ nonempty; the hypothesis is needed (for $K = \varnothing$ the infimum is $+\infty$). Existence, without uniqueness, holds in every reflexive Banach space (Theorem [[§45 Weak Sequential Compactness#^thm-45-11|§45.11]]). Lax also proves the same result in any *uniformly convex* Banach space (§5.2, Theorem 8), where the parallelogram law is replaced by a quantitative form of the strict convexity of the unit ball; Hilbert spaces are the model case. Not covered in lecture.
 
 ^rem-25-3
 
@@ -334,6 +334,17 @@ Note that $M$ is any subset, not necessarily a subspace, and that $x \perp y$ if
 
 ![[m556-18-2.svg]]
 *The decomposition $x_0 = y_0 + v$: $y_0 \in Y$ is the closest point of $Y$ to $x_0$ (Theorem [[§25 Projection and Orthogonal Decomposition#^thm-25-2|§25.2]]), and the error $v = x_0 - y_0$ (red arrow) is perpendicular to $Y$, i.e. parallel to the line $Y^\perp$.*
+
+> [!definition] Definition §25.4: Orthogonal Projection
+> Let $Y$ be a closed subspace of a Hilbert space $H$. By Theorem [[§25 Projection and Orthogonal Decomposition#^thm-25-4|§25.4]] every $x \in H$ is uniquely $x = y + v$ with $y \in Y$, $v \in Y^\perp$. The **orthogonal projection** onto $Y$ is $P_Y x = y$.
+>
+> *Source: not from lecture*
+
+^def-25-4
+
+> [!remark]- Connections
+> - Finite-dimensional $Y$ in LADR: [[§22 Orthogonal Complements and Minimization Problems#^ladr-6-55|LADR 6.55]].
+> - Used in Quantum Mechanics: a selective measurement (filtration) is an orthogonal projection — [[§C1.3 Measurements, Compatible Observables and Uncertainty#^def-c1-3-1|QM Def. §C1.3.1]].
 
 > [!remark] Remark: The Promise of Lecture 1 is Kept
 > Corollary [[§2 Quotient Spaces and Complements#^cor-2-9|§2.9]] (HW1; the statement was suggested in Lecture 1) said: *if* $X = Y + Y^\perp$, then $Y^\perp$ is a complement of $Y$ and $X/Y \cong Y^\perp$. The theorem just proved supplies the hypothesis for every closed subspace of a Hilbert space, so in that setting the quotient $X/Y$ really is the orthogonal complement, as the picture in [[§2 Quotient Spaces and Complements#Quotient Spaces|§2]] suggested; the remark following Corollary [[§2 Quotient Spaces and Complements#^cor-2-9|§2.9]] identified exactly this theorem as the missing piece. The hypotheses are sharp: for the subspace $c_{00} \subset \ell^2$, which is not closed, both (1) and (2) fail (Example [[§25 Projection and Orthogonal Decomposition#^ex-25-5|§25.5]]). For an arbitrary subset $M$, $(M^\perp)^\perp = \overline{\operatorname{span}}\, M$ (Theorem [[§25 Projection and Orthogonal Decomposition#^thm-25-7|§25.7]]).
@@ -512,7 +523,7 @@ Note that $M$ is any subset, not necessarily a subspace, and that $x \perp y$ if
 *Uses:* [[§22 Definition and Examples#^ex-22-3|Ex. §22.3]], [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|§23.1]], [[§25 Projection and Orthogonal Decomposition#^def-25-1|Def. §25.1]], [[§25 Projection and Orthogonal Decomposition#^def-25-2|Def. §25.2]], [[§25 Projection and Orthogonal Decomposition#^prop-25-3|§25.3]], [[§25 Projection and Orthogonal Decomposition#^thm-25-4|§25.4]]
 
 > [!remark]- Connections
-> - The parity operator in the quantum mechanics chapter: [[§56 The Completeness Relation#^ex-56-1|Ex. §56.1]]; the method: [[Functional Analysis Problem-Solving Techniques#^ex-t14|Technique 14]].
+> - The parity operator in the quantum mechanics chapter: [[§58 The Completeness Relation#^ex-58-1|Ex. §58.1]]; the method: [[Functional Analysis Problem-Solving Techniques#^ex-t14|Technique 14]].
 > - Computational version: even and odd functions on a symmetric interval, [[§11 Even and Odd Functions; Half-Range Expansions#^def-11-1|341 Def. §11.1]]; the split $f = f_e + f_o$ of Step 1, [[§11 Even and Odd Functions; Half-Range Expansions#^prop-11-1|341 Prop. §11.1]]; the vanishing integral of an odd function used in Step 2, [[§11 Even and Odd Functions; Half-Range Expansions#^thm-11-2|341 Thm. §11.2]]. There the two parts give the cosine and sine series.
 
 ![[m556-18-3.svg]]

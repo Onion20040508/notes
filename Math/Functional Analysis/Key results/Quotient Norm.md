@@ -25,7 +25,7 @@ tags: [functional-analysis, hub]
 - [[§14 New Normed Spaces from Old#^prop-14-10|Proposition §14.10: The Quotient Seminorm; Closedness is Necessary]]
 - [[§31 Dual Spaces#^prop-31-8|Proposition §31.8: Closed Null Space and Finite-Dimensional Range Imply Bounded]]
 - [[§36 Duality in Normed Spaces#^thm-36-13|Theorem §36.13: The Dual of a Quotient]]
-- [[§37 Separable Duals and Reflexive Spaces#^cor-37-11|Corollary §37.11: The Dual of a Subspace: Y' ≅ X'/Y^perp]]
+- [[§37 Separable Duals and Reflexive Spaces#^cor-37-13|Corollary §37.13: The Dual of a Subspace: Y' ≅ X'/Y^perp]]
 - [[§39 Solving Mx = y#^thm-39-1|Theorem §39.1: Null Space and the Induced Map]]
 
 ## Connections
