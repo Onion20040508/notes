@@ -7,7 +7,7 @@ section: CB.12
 conventions: "[[Larsen PHY 513]]"
 tags: [quantum-field-theory, level-c]
 ---
-← [[§CB.11 Clebsch–Gordan, Descent and Integer Spin]] · ↑ [[· CB Lie Groups, Lie Algebras and Representations]] · [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element]] →
+← [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin]] · ↑ [[· CB Lie Groups, Lie Algebras and Representations]] · [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element]] →
 
 *Sources: E. Meinrenken, Clifford Algebras and Lie Groups, lecture notes, University of Toronto, Fall 2009, Ch. 1–2 (https://www.math.toronto.edu/mein/teaching/LieClifford/cl12.pdf; convention $vw + wv = 2B(v, w)$, as here) · J. Figueroa-O'Farrill, Spin Geometry, lecture notes, Edinburgh 2010, version of 18 May 2017, Lectures 1–3 (https://empg.maths.ed.ac.uk/Activities/Spin/SpinNotes.pdf, read via the Internet Archive copy of 27 Sep 2024; convention $x^2 = -Q(x)$) · P. Woit, Quantum Theory, Groups and Representations, Ch. 28–29 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf; convention $[\gamma_j, \gamma_k]_+ = 2\delta_{jk}$, as here) · Linear Algebra (LADR) §§11, 35–38 · the user's PHY 513 notes, Ch. 8 · Peskin & Schroeder, §3.2, §3.4 · the rest written here.*
 

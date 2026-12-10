@@ -130,7 +130,7 @@ The course reaches $SL(2, \mathbb C) \to SO^+(1,3)$ without the Clifford algebra
 
 ## The covering map SL(2,ℂ) → SO⁺(1,3)
 
-That $SL(2, \mathbb C)$ is connected and simply connected, with the polar decomposition $\lambda = e^hU$, is [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-12|Theorem §CB.10.12]]; it stands in [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers|§CB.10]], after the topology of $SU(2)$, because the Clebsch–Gordan series for $SL(2, \mathbb C)$ ([[§CB.11 Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]]) uses it.
+That $SL(2, \mathbb C)$ is connected and simply connected, with the polar decomposition $\lambda = e^hU$, is [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-12|Theorem §CB.10.12]]; it stands in [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers|§CB.10]], after the topology of $SU(2)$, because the Clebsch–Gordan series for $SL(2, \mathbb C)$ ([[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-9|Theorem §CB.11.9]]) uses it.
 
 > [!theorem] Theorem §CB.17.4: Every Element of SL(2, C) Gives a Lorentz Transformation
 > For $\lambda \in SL(2, \mathbb C)$ ([[§CB.1 Matrix Lie Groups, the Exponential Map and Lie Algebras#^def-cb-1-2|Def. §CB.1.2]]) define $\Lambda(\lambda)$ through the dictionary $x \leftrightarrow x_\mu\sigma^\mu$ of [[§CB.17 The Lorentz Case I꞉ Spin(1,3), SL(2,C) and the Double Cover#^thm-cb-17-3|Theorem §CB.17.3]] by

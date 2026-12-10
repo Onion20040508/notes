@@ -23,7 +23,7 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors]] — LADR §§12, 36, 38; 513 notes Ch. 8 §8.2
 - [[§CB.9 Hermitian Forms, Signature and Pseudo-Unitary Groups]] — LADR Ch. 6, 9; 513 notes Ch. 8 §8.1
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers]] — 513 notes Ch. 7 §7.2; QM §B6.3; Woit Ch. 8; Hall Ch. 16–17
-- [[§CB.11 Clebsch–Gordan, Descent and Integer Spin]] — QM §B6.3, §C7.1; Woit §§9.4, 9.6; Hall §17.6; 493 §41; 590 §31
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin]] — QM §B6.3, §C7.1; Woit §§9.4, 9.6; Hall §17.6; 493 §41; 590 §31
 - [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules]] — Woit Ch. 28; Meinrenken (Clifford) Ch. 1–2
 - [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element]] — Woit Ch. 28–29; written here
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules]] — Woit §28.1; PS §3.2
@@ -135,10 +135,10 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|§CB.10.13]] Integer and Half-Integer Spin: Integration to SU(2) and SO(3)
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^lem-cb-10-14|§CB.10.14]] Polynomials in Two Variables Carry a Representation of GL(2, ℂ)
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|§CB.10.15]] Spin j Is the Symmetric Power Sym²ʲℂ²
-- [[§CB.11 Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-1|§CB.11.1]] The Weight Count of a Tensor Product
-- [[§CB.11 Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|§CB.11.2]] Clebsch–Gordan Series
-- [[§CB.11 Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-3|§CB.11.3]] Descent Lemma
-- [[§CB.11 Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|§CB.11.4]] Integer Spin Is Built from Vectors
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-8|§CB.11.8]] The Weight Count of a Tensor Product
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-9|§CB.11.9]] Clebsch–Gordan Series
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-10|§CB.11.10]] Descent Lemma
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-11|§CB.11.11]] Integer Spin Is Built from Vectors
 - [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^thm-cb-12-5|§CB.12.5]] The Quotient Is an Algebra
 - [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^thm-cb-12-7|§CB.12.7]] Universal Property of the Clifford Algebra
 - [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^thm-cb-12-8|§CB.12.8]] The Anticommutator

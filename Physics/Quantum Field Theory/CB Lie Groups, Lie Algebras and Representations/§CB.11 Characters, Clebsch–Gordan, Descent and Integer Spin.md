@@ -17,12 +17,12 @@ How do two representations of $SU(2)$ multiply, which representations of a cover
 
 The count of weights in a tensor product, first done in Quantum Mechanics for addition of angular momenta and restated here, since the Clebsch–Gordan series below rests on it:
 
-> [!theorem] Lemma §CB.11.1: The Weight Count of a Tensor Product
+> [!theorem] Lemma §CB.11.8: The Weight Count of a Tensor Product
 > For $j_1, j_2 \in \frac12\mathbb Z_{\ge0}$ and $m$ with $m - (j_1 + j_2) \in \mathbb Z$, let $n(m)$ be the number of pairs $(m_1, m_2)$ with $m_i \in \{-j_i, -j_i + 1, \dots, j_i\}$ and $m_1 + m_2 = m$. Then $n(j) - n(j+1) = 1$ for $j = |j_1 - j_2|, |j_1 - j_2| + 1, \dots, j_1 + j_2$, and $n(j) - n(j+1) = 0$ for the other $j \ge 0$ with $j - (j_1 + j_2) \in \mathbb Z$.
 >
 > *Source: Griffiths §4.4.3; Greensite §14.1, eqs. (14.50)–(14.56); the user's series, Part IV, §15 · the course's version: step 2 of [[§B6.3 Addition of Angular Momenta#^der-b6-3-2|QM Derivation §B6.3.2]], where the same count, $N_j = n(j) - n(j+1)$, gives the multiplicity of total angular momentum $j$*
 
-^lem-cb-11-1
+^lem-cb-11-8
 
 > [!proof]- Proof
 > *Step 2 of QM Derivation §B6.3.2, the counting part, unchanged except that the multiplets are not used.*
@@ -33,9 +33,9 @@ The count of weights in a tensor product, first done in Quantum Mechanics for ad
 > - The count uses only the ranges of $m_1$, $m_2$; no inner product and no operator enters, which is why the Clebsch–Gordan series holds for $\mathfrak{sl}(2, \mathbb C)$ and $SL(2, \mathbb C)$ as well.
 > - Equivalence: this is the counting half of QM Derivation §B6.3.2, step 2; the other half there ($n(m) = \sum_{j \ge |m|}N_j$) is [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|Theorem §CB.10.7]] in CB.
 
-^pf-cb-11-1
+^pf-cb-11-8
 
-> [!theorem] Theorem §CB.11.2: Clebsch–Gordan Series
+> [!theorem] Theorem §CB.11.9: Clebsch–Gordan Series
 > For $j_1, j_2 \in \frac12\mathbb Z_{\ge0}$, as representations of $\mathfrak{sl}(2, \mathbb C)$, $SU(2)$ or $SL(2, \mathbb C)$ ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-1|Def. §CB.8.1]]),
 >
 > $$
@@ -44,10 +44,10 @@ The count of weights in a tensor product, first done in Quantum Mechanics for ad
 >
 > *Source: the home of the series is Quantum Mechanics: [[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients#^thm-c7-1-2|QM Theorem §C7.1.2]] (block form of $\mathscr D^{(j_1)}\otimes\mathscr D^{(j_2)}$) with the count of [[§B6.3 Addition of Angular Momenta#^thm-b6-3-2|QM Theorem §B6.3.2]] (Derivation, step 2), both for Hermitian angular momenta on inner-product spaces · P. Woit, Quantum Theory, Groups and Representations, §9.4.1 (Theorem 9.1, outline by highest weights) and §9.4.2 (proof by characters) · what is new here — no inner product, and the groups $SU(2)$, $SL(2, \mathbb C)$ — written here*
 
-^thm-cb-11-2
+^thm-cb-11-9
 
 > [!proof]- Proof
-> *The count is QM's (QM Derivation §B6.3.2, step 2), restated in CB as Lemma §CB.11.1. What is added: the decomposition needs no inner product (it uses Theorem §CB.10.7 instead of Hermitian multiplets), and it holds for the groups $SU(2)$ and $SL(2, \mathbb C)$.*
+> *The count is QM's (QM Derivation §B6.3.2, step 2), restated in CB as Lemma §CB.11.8. What is added: the decomposition needs no inner product (it uses Theorem §CB.10.7 instead of Hermitian multiplets), and it holds for the groups $SU(2)$ and $SL(2, \mathbb C)$.*
 >
 > **1. Weights add.** Let $e_{m_1}$, $f_{m_2}$ be the weight bases of $V_{j_1}$, $V_{j_2}$ ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-6|Theorem §CB.10.6]], 3). On $V_{j_1}\otimes V_{j_2}$ the generator $J^3$ acts by $J^3\otimes\mathbb 1 + \mathbb 1\otimes J^3$ ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-3|Theorem §CB.8.3]]), so
 >
@@ -57,7 +57,7 @@ The count of weights in a tensor product, first done in Quantum Mechanics for ad
 >
 > and the $e_{m_1}\otimes f_{m_2}$ are a basis ([[§38 Tensor Products#^ladr-9-74|LADR Thm. 9.74]]). The multiplicity $n(m)$ of the weight $m$ is the number of pairs $(m_1, m_2)$, $|m_1| \le j_1$, $|m_2| \le j_2$, $m_1 + m_2 = m$.
 >
-> **2. The count.** This is exactly the number $n(m)$ counted in [[§CB.11 Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-1|Lemma §CB.11.1]], which finds $n(j) - n(j+1) = 1$ for $j = |j_1 - j_2|, |j_1 - j_2| + 1, \dots, j_1 + j_2$ and $0$ for the other $j \ge 0$ with $j - (j_1 + j_2) \in \mathbb Z$. For $j$ with $j - (j_1 + j_2) \notin \mathbb Z$, no $m_1 + m_2$ equals $j$, so $n(j) = n(j+1) = 0$.
+> **2. The count.** This is exactly the number $n(m)$ counted in [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-8|Lemma §CB.11.8]], which finds $n(j) - n(j+1) = 1$ for $j = |j_1 - j_2|, |j_1 - j_2| + 1, \dots, j_1 + j_2$ and $0$ for the other $j \ge 0$ with $j - (j_1 + j_2) \in \mathbb Z$. For $j$ with $j - (j_1 + j_2) \notin \mathbb Z$, no $m_1 + m_2$ equals $j$, so $n(j) = n(j+1) = 0$.
 >
 > **3. The algebra.** $V_{j_1}\otimes V_{j_2}$ is a complex-linear representation of $\mathfrak{sl}(2, \mathbb C)$ ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-2|Def. §CB.8.2]]: a sum of complex-linear maps of $X$). By [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|Theorem §CB.10.7]] the number of copies of $V_j$ in it is $n(j) - n(j+1)$, which step 2 evaluated: $V_{j_1}\otimes V_{j_2} \cong \bigoplus_{j=|j_1-j_2|}^{j_1+j_2}V_j$ as $\mathfrak{sl}(2, \mathbb C)$-representations, hence (restriction, [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^thm-cb-4-10|Theorem §CB.4.10]]) as $\mathfrak{su}(2)$-representations. QM's proof used Hermitian $\mathbf J^2$, $J_z$ to produce the multiplets; here complete reducibility (Theorem §CB.10.6, 1) does it.
 >
@@ -70,20 +70,20 @@ The count of weights in a tensor product, first done in Quantum Mechanics for ad
 > - ⚑ By-product: because the argument never uses unitarity, it applies verbatim to each $\mathfrak{sl}(2, \mathbb C)$ factor of the complexified Lorentz algebra, where no invariant inner product exists → [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]].
 > - Woit's character proof (§9.4.2) is the same count written as a product of generating functions: $\chi_{V_{j_1}}\chi_{V_{j_2}} = \sum_j\chi_{V_j}$.
 
-^pf-cb-11-2
+^pf-cb-11-9
 
-*Uses:* [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-2|Def. §CB.8.2]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-3|Theorem §CB.8.3]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-6|Theorem §CB.10.6]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|Theorem §CB.10.7]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|Theorem §CB.10.15]], [[§CB.11 Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-1|Lemma §CB.11.1]], [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-10|Theorem §CB.3.10]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|Theorem §CB.10.11]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-12|Theorem §CB.10.12]], [[§38 Tensor Products#^ladr-9-74|LADR Thm. 9.74]]
+*Uses:* [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-2|Def. §CB.8.2]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-3|Theorem §CB.8.3]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-6|Theorem §CB.10.6]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|Theorem §CB.10.7]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|Theorem §CB.10.15]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-8|Lemma §CB.11.8]], [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-10|Theorem §CB.3.10]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|Theorem §CB.10.11]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-12|Theorem §CB.10.12]], [[§38 Tensor Products#^ladr-9-74|LADR Thm. 9.74]]
 
-Quantum Mechanics proves the same series for Hermitian angular momenta, with the explicit Clebsch–Gordan coefficients, in [[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients|QM §C7.1]] ([[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients#^thm-c7-1-2|QM Theorem §C7.1.2]]); Theorem §CB.11.2 is the same statement without an inner product.
+Quantum Mechanics proves the same series for Hermitian angular momenta, with the explicit Clebsch–Gordan coefficients, in [[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients|QM §C7.1]] ([[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients#^thm-c7-1-2|QM Theorem §C7.1.2]]); Theorem §CB.11.9 is the same statement without an inner product.
 
 ## Descent to a quotient group
 
-> [!theorem] Theorem §CB.11.3: Descent Lemma
+> [!theorem] Theorem §CB.11.10: Descent Lemma
 > Let $p : \tilde G \to G$ be a surjective Lie group homomorphism ([[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^def-cb-3-1|Def. §CB.3.1]]) that is a covering map (e.g. Theorem §CB.3.20), with kernel $N$. A representation $\tilde D$ of $\tilde G$ is of the form $\tilde D = D\circ p$ for a representation $D$ of $G$ iff $\tilde D(n) = \mathbb 1$ for all $n \in N$; then $D$ is unique, and $D$ is irreducible iff $\tilde D$ is. Instances: $SU(2) \to SO(3)$ and $SL(2, \mathbb C) \to SO^+(1,3)$, $N = \{\pm\mathbb 1\}$, where the condition is $\tilde D(-\mathbb 1) = \mathbb 1$.
 >
 > *Source: [[§41 The First and Second Isomorphism Theorems#^thm-41-1|493 Thm. §41.1]] (the group part) · written here*
 
-^thm-cb-11-3
+^thm-cb-11-10
 
 > [!proof]- Proof
 > **1. Necessity.** If $\tilde D = D\circ p$ and $n \in N$, then $\tilde D(n) = D(p(n)) = D(\mathbb 1) = \mathbb 1$.
@@ -96,17 +96,17 @@ Quantum Mechanics proves the same series for Hermitian angular momenta, with the
 >
 > **5. Uniqueness and irreducibility.** $D(g)$ is forced to be $\tilde D(\tilde g)$, so $D$ is unique; and $D(G) = \tilde D(\tilde G)$ as sets of operators, so the invariant subspaces of $D$ and $\tilde D$ coincide.
 
-^pf-cb-11-3
+^pf-cb-11-10
 
 *Uses:* [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^def-cb-3-1|Def. §CB.3.1]], [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^def-cb-3-6|Def. §CB.3.6]], [[§15 Homomorphisms#^def-15-3|493 Def. §15.3]], [[§41 The First and Second Isomorphism Theorems#^thm-41-1|493 Thm. §41.1]], [[§31 Covering Spaces#^def-31-2|590 Def. §31.2]]
 
-> [!theorem] Theorem §CB.11.4: Integer Spin Is Built from Vectors
+> [!theorem] Theorem §CB.11.11: Integer Spin Is Built from Vectors
 > 1. $V_1$ is equivalent to the complexified vector representation of $SO(3)$ on $\mathbb C^3$ ([[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^def-cb-4-17|Def. §CB.4.17]]).
 > 2. For every integer $l \ge 0$, $V_l$ is equivalent to the space of traceless symmetric tensors in $\operatorname{Sym}^l\mathbb C^3$, a subrepresentation of $(\mathbb C^3)^{\otimes l}$. So every representation of $SO(3)$ is contained in a sum of tensor powers of the vector representation.
 >
 > *Source: B. C. Hall, Quantum Theory for Mathematicians, §17.6: Def. 17.11 and Thm. 17.12 (the harmonic polynomials of degree $l$ on $\mathbb R^3$ form an irreducible representation of $SO(3)$ of dimension $2l + 1$), with Lemma 17.13, Cor. 17.14 ($\Delta : P_l \to P_{l-2}$ is onto, via an inner product with $\langle p, \partial_jq\rangle = \langle x_jp, q\rangle$), Lemma 17.16 (the highest weight vector $(x_1 + ix_2)^l$) and Cor. 17.17 · symmetric tensors as polynomials: [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|Theorem §CB.10.15]], Proof, steps 1–2 (P. Woit, §9.6, eq. (9.4)) · part 1 also: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-1|Example §C5.1.1]] (the user's PHY 513 notes, Ch. 7 §7.2, four-vector example)*
 
-^thm-cb-11-4
+^thm-cb-11-11
 
 > [!proof]- Proof
 > *Hall's proof of Thm. 17.12 (points 1–2), with two changes: harmonic polynomials are first identified with traceless symmetric tensors (steps 1–3), and Hall's analytic (Segal–Bargmann) inner product in Lemma 17.13 is replaced by the combinatorial one he mentions, for which the needed identity is checked on monomials (step 4).*
@@ -167,13 +167,13 @@ Quantum Mechanics proves the same series for Hermitian angular momenta, with the
 > - ⚑ By-product: $\operatorname{Sym}^l\mathbb C^3 = S^0_l\oplus|x|^2\operatorname{Sym}^{l-2}\mathbb C^3$ (step 5: the range of $|x|^2$ is the orthogonal complement of $\ker\Delta$), i.e. $\operatorname{Sym}^lV_1 \cong V_l\oplus V_{l-2}\oplus V_{l-4}\oplus\cdots$ — each trace removed is a lower spin (Hall, Cor. 17.15).
 > - Half-integer spin is exactly what tensor powers of the vector representation cannot reach ($-\mathbb 1 \in SU(2)$ acts trivially on them); the spinor representations of §CB.15 fill the gap, and the TA's theorem (§CB.16, §CB.19) says spinor ⊗ tensor reaches everything.
 
-^pf-cb-11-4
+^pf-cb-11-11
 
 *Uses:* [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^def-cb-4-17|Def. §CB.4.17]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-3|Theorem §CB.7.3]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-13|Theorem §CB.8.13]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|Theorem §CB.10.15]], [[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-4|Theorem §CB.2.4]], [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-10|Theorem §CB.3.10]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-3|Theorem §CB.10.3]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|Theorem §CB.10.11]], [[§23 Self-Adjoint and Normal Operators#^ladr-7-6|LADR Thm. 7.6]], [[§8 Null Spaces and Ranges#^ladr-3-21|LADR Thm. 3.21]]
 
 The topology behind the descent is [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|Theorem §CB.10.11]] in [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers|§CB.10]].
 
 > [!remark]- Connections
-> - Theorem §CB.11.3 is the single mechanism behind three course theorems: integer spin integrates to SO(3) ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]]), integer $(j_+, j_-)$ to $SO^+(1,3)$ ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-9|Theorem §CB.18.9]]), and the general tensor/spinor split ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-11|Theorem §CB.18.11]]).
-> - The Clebsch–Gordan series of Theorem §CB.11.2 is used copy by copy for the Lorentz group ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]]) and in the 3D and 4D versions of the TA's theorem (Theorem §CB.16.6, Theorem §CB.19.16).
-> - **Used in**: Lemma §CB.11.1 — [[§CB.11 Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]]; Theorem §CB.11.2 — [[§C5.1 Index Slots, Rotations and Spin in Field Theory|§C5.1]] (cited in [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-1|Example §C5.1.1]]), [[§C5.3 How Fields Transform under the Lorentz Group|§C5.3]] (cited in [[§C5.3 How Fields Transform under the Lorentz Group#^der-c5-3-7b|Derivation §C5.3.7, second route]]; Mathematical background), [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.17 The Lorentz Case I꞉ Spin(1,3), SL(2,C) and the Double Cover|§CB.17]] (text), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-15|Theorem §CB.19.15]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-16|Theorem §CB.19.16]]; Theorem §CB.11.3 — [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^def-cb-15-23|Def. §CB.15.23]], [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-16|Theorem §CB.18.16]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|Theorem §CB.19.17]]; Theorem §CB.11.4 — [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|Theorem §CB.19.17]].
+> - Theorem §CB.11.10 is the single mechanism behind three course theorems: integer spin integrates to SO(3) ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]]), integer $(j_+, j_-)$ to $SO^+(1,3)$ ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-9|Theorem §CB.18.9]]), and the general tensor/spinor split ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-11|Theorem §CB.18.11]]).
+> - The Clebsch–Gordan series of Theorem §CB.11.9 is used copy by copy for the Lorentz group ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]]) and in the 3D and 4D versions of the TA's theorem (Theorem §CB.16.6, Theorem §CB.19.16).
+> - **Used in**: Lemma §CB.11.8 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-9|Theorem §CB.11.9]]; Theorem §CB.11.9 — [[§C5.1 Index Slots, Rotations and Spin in Field Theory|§C5.1]] (cited in [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-1|Example §C5.1.1]]), [[§C5.3 How Fields Transform under the Lorentz Group|§C5.3]] (cited in [[§C5.3 How Fields Transform under the Lorentz Group#^der-c5-3-7b|Derivation §C5.3.7, second route]]; Mathematical background), [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.17 The Lorentz Case I꞉ Spin(1,3), SL(2,C) and the Double Cover|§CB.17]] (text), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-15|Theorem §CB.19.15]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-16|Theorem §CB.19.16]]; Theorem §CB.11.10 — [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^def-cb-15-23|Def. §CB.15.23]], [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-16|Theorem §CB.18.16]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|Theorem §CB.19.17]]; Theorem §CB.11.11 — [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|Theorem §CB.19.17]].
