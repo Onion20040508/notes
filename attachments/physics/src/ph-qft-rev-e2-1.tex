@@ -1,0 +1,76 @@
+% figure (2026-12-09): PHY 513 final review by technique, block E2: crossing Compton scattering (class labels P, K, P', K') into e+ e- -> gamma gamma (Problem Set 13 labels p, k, p', k'); the s-channel of Compton becomes the t-channel of annihilation, the u-channel stays the u-channel; written for the review booklet
+\tikzset{
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+  fline/.style={line width=0.8pt, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  pline/.style={line width=0.8pt, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+}
+\newcommand{\mom}[3]{\draw[fdmom] ($(#1)!0.28!(#2)+(#3)$)--($(#1)!0.68!(#2)+(#3)$);}
+\begin{tikzpicture}[font=\small, >=Stealth]
+  % ---------- (a) Compton, s_C-channel ----------
+  \begin{scope}
+    \coordinate (z1) at (0,0.7); \coordinate (z2) at (0,-0.7);
+    \coordinate (TL) at (-1.5,1.4); \coordinate (TR) at (1.5,1.4); \coordinate (BL) at (-1.5,-1.4); \coordinate (BR) at (1.5,-1.4);
+    \draw[fline] (TL)--(z1); \draw[pline, figR] (z1)--(TR);
+    \draw[fline] (z1)--(z2);
+    \draw[fline, figR] (z2)--(BL); \draw[pline] (z2)--(BR);
+    \node[fdv] at (z1) {}; \node[fdv] at (z2) {};
+    \mom{TL}{z1}{0,0.25} \mom{TR}{z1}{0,0.27} \mom{z2}{BL}{0,-0.25} \mom{z2}{BR}{0,-0.27}
+    \draw[fdmom] (0.25,0.35)--(0.25,-0.35); \node[fdlab, right] at (0.28,0) {$P + K$};
+    \node[fdlab, left] at (TL) {$e^-(P)$}; \node[fdlab, right, figR] at (TR) {$\gamma(K)$ in};
+    \node[fdlab, left, figR] at (BL) {$e^-(P')$ out}; \node[fdlab, right] at (BR) {$\gamma(K')$};
+    \node[font=\footnotesize] at (0,2.15) {(a) Compton, $(P + K)^2 = s_{\rm C}$};
+  \end{scope}
+  % ---------- (b) Compton, u_C-channel ----------
+  \begin{scope}[xshift=5.6cm]
+    \coordinate (z1) at (0,0.7); \coordinate (z2) at (0,-0.7);
+    \coordinate (TL) at (-1.5,1.4); \coordinate (TR) at (1.5,1.4); \coordinate (BL) at (-1.5,-1.4); \coordinate (BR) at (1.5,-1.4);
+    \draw[fline] (TL)--(z1); \draw[pline] (z1)--(BR);
+    \draw[fline] (z1)--(z2);
+    \draw[fline, figR] (z2)--(BL); \draw[pline, figR] (z2)--(TR);
+    \node[fdv] at (z1) {}; \node[fdv] at (z2) {};
+    \mom{TL}{z1}{0,0.25} \mom{z2}{BL}{0,-0.25}
+    \draw[fdmom] ($(TR)!0.12!(z2)+(0.3,0)$)--($(TR)!0.36!(z2)+(0.3,0)$);
+    \draw[fdmom] ($(z1)!0.64!(BR)+(0.3,0)$)--($(z1)!0.88!(BR)+(0.3,0)$);
+    \draw[fdmom] (-0.25,0.35)--(-0.25,-0.35); \node[fdlab, left] at (-0.28,0) {$P - K'$};
+    \node[fdlab, left] at (TL) {$e^-(P)$}; \node[fdlab, right, figR] at (TR) {$\gamma(K)$ in};
+    \node[fdlab, left, figR] at (BL) {$e^-(P')$ out}; \node[fdlab, right] at (BR) {$\gamma(K')$};
+    \node[font=\footnotesize] at (0,2.15) {(b) Compton, $(P - K')^2 = u_{\rm C}$};
+  \end{scope}
+  % ---------- substitution ----------
+  \draw[->, line width=0.8pt] (0,-1.95)--(0,-2.75); \draw[->, line width=0.8pt] (5.6,-1.95)--(5.6,-2.75);
+  \node[font=\footnotesize, align=center] at (2.8,-2.35) {$P = p$, \ \textcolor{figR}{$K = -p'$}, \ \textcolor{figR}{$P' = -k$}, \ $K' = k'$};
+  % ---------- (c) annihilation, t-channel ----------
+  \begin{scope}[yshift=-4.9cm]
+    \coordinate (z1) at (0,0.7); \coordinate (z2) at (0,-0.7);
+    \coordinate (TL) at (-1.5,1.4); \coordinate (TR) at (1.5,1.4); \coordinate (BL) at (-1.5,-1.4); \coordinate (BR) at (1.5,-1.4);
+    \draw[fline] (TL)--(z1); \draw[pline, figR] (z1)--(TR);
+    \draw[fline] (z1)--(z2);
+    \draw[fline, figR] (z2)--(BL); \draw[pline] (z2)--(BR);
+    \node[fdv] at (z1) {}; \node[fdv] at (z2) {};
+    \mom{TL}{z1}{0,0.25} \mom{z1}{TR}{0,0.27} \mom{BL}{z2}{0,-0.25} \mom{z2}{BR}{0,-0.27}
+    \draw[fdmom] (0.25,0.35)--(0.25,-0.35); \node[fdlab, right] at (0.28,0) {$p - p'$};
+    \node[fdlab, left] at (TL) {$e^-(p)$}; \node[fdlab, right, figR] at (TR) {$\gamma(p')$ out};
+    \node[fdlab, left, figR] at (BL) {$e^+(k)$ in}; \node[fdlab, right] at (BR) {$\gamma(k')$};
+    \node[font=\footnotesize] at (0,-2.05) {(c) $e^+e^- \to \gamma\gamma$, $(p - p')^2 = t$};
+  \end{scope}
+  % ---------- (d) annihilation, u-channel ----------
+  \begin{scope}[xshift=5.6cm, yshift=-4.9cm]
+    \coordinate (z1) at (0,0.7); \coordinate (z2) at (0,-0.7);
+    \coordinate (TL) at (-1.5,1.4); \coordinate (TR) at (1.5,1.4); \coordinate (BL) at (-1.5,-1.4); \coordinate (BR) at (1.5,-1.4);
+    \draw[fline] (TL)--(z1); \draw[pline] (z1)--(BR);
+    \draw[fline] (z1)--(z2);
+    \draw[fline, figR] (z2)--(BL); \draw[pline, figR] (z2)--(TR);
+    \node[fdv] at (z1) {}; \node[fdv] at (z2) {};
+    \mom{TL}{z1}{0,0.25} \mom{BL}{z2}{0,-0.25}
+    \draw[fdmom] ($(z2)!0.64!(TR)+(0.3,0)$)--($(z2)!0.88!(TR)+(0.3,0)$);
+    \draw[fdmom] ($(z1)!0.64!(BR)+(0.3,0)$)--($(z1)!0.88!(BR)+(0.3,0)$);
+    \draw[fdmom] (-0.25,0.35)--(-0.25,-0.35); \node[fdlab, left] at (-0.28,0) {$p - k'$};
+    \node[fdlab, left] at (TL) {$e^-(p)$}; \node[fdlab, right, figR] at (TR) {$\gamma(p')$ out};
+    \node[fdlab, left, figR] at (BL) {$e^+(k)$ in}; \node[fdlab, right] at (BR) {$\gamma(k')$};
+    \node[font=\footnotesize] at (0,-2.05) {(d) $e^+e^- \to \gamma\gamma$, $(p - k')^2 = u$};
+  \end{scope}
+  \draw[->, gray] (8.3,-5.6)--(9.3,-5.6); \node[font=\scriptsize, gray, above] at (8.8,-5.6) {time};
+  \node[font=\scriptsize, align=left, anchor=west] at (8.0,-0.2) {black arrow: fermion flow\\ \textcolor{figO}{orange: momentum}\\ \textcolor{figR}{red: crossed leg}\\[2pt] same lines, same\\ fermion-flow arrows;\\ only the momenta of\\ the red legs reverse};
+\end{tikzpicture}

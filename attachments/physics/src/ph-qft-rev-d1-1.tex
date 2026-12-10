@@ -1,0 +1,19 @@
+% ADDED figure (2026-12-09): PHY 513 final review by technique, block D1: the chain from the Lagrangian to an observable, with the review block that owns each step
+\begin{tikzpicture}[font=\small, >=Stealth,
+  box/.style={draw=figB, line width=0.8pt, fill=figB!8, rounded corners=2pt, minimum width=3.4cm, minimum height=1.2cm, align=center, inner sep=3pt},
+  hl/.style={box, draw=figO, fill=figO!12},
+  stp/.style={->, line width=0.8pt, figB},
+  op/.style={font=\scriptsize, align=center, text=black!75}]
+  \node[box] (L) at (0,0) {$\mathcal L_{\rm int}$\\[-1pt]{\scriptsize fields, couplings}};
+  \node[box] (R) at (5.8,0) {vertex factors,\\[-1pt]propagators\\[-1pt]{\scriptsize\color{black!60}C4, B2}};
+  \node[box] (D) at (11.6,0) {diagrams at\\[-1pt]lowest order\\[-1pt]{\scriptsize\color{black!60}C5}};
+  \node[hl] (M) at (0,-3.3) {$i\mathcal M$\\[-1pt]{\scriptsize\color{black!60}D1 scalars, Yukawa}\\[-3pt]{\scriptsize\color{black!60}D2 signs, D3 photons}};
+  \node[hl] (M2) at (5.8,-3.3) {$\overline{|\mathcal M|^2}$ or $|\mathcal M_{\rm hel}|^2$\\[-1pt]{\scriptsize\color{black!60}D4 traces, D5 helicity}};
+  \node[box] (S) at (11.6,-3.3) {$d\sigma/d\Omega$, $\Gamma$\\[-1pt]{\scriptsize\color{black!60}E1--E4}};
+  \draw[stp] (L)--node[op, above]{$V=i\,\partial^n\mathcal L_{\rm int}/\partial\Phi^n$}node[op, below]{at $\Phi=0$}(R);
+  \draw[stp] (R)--node[op, above]{vertex content}node[op, below]{$\Rightarrow s,\,t,\,u$, contact}(D);
+  \draw[stp] (D.south) -- (11.6,-1.65) -- (0,-1.65) -- (M.north);
+  \node[op, fill=white, inner sep=2pt] at (5.8,-1.65) {external factors $u,\ \bar u,\ v,\ \bar v,\ \epsilon,\ \epsilon^\ast$; propagators; relative signs; strip $(2\pi)^4\delta^4$};
+  \draw[stp] (M)--node[op, above]{spin sums}node[op, below]{or projectors}(M2);
+  \draw[stp] (M2)--node[op, above]{flux,}node[op, below]{phase space}(S);
+\end{tikzpicture}

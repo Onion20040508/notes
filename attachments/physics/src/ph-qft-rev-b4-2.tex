@@ -1,0 +1,25 @@
+% figure (2026-12-09): PHY 513 final review by technique, block B4: a fermion line times its conjugate, glued by the spin sums, is one closed trace
+\providecommand{\slashed}[1]{{#1\mkern-10mu/}}
+\tikzset{
+  fline/.style={line width=0.8pt, black, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  pline/.style={line width=0.8pt, black, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+}
+\begin{tikzpicture}[>=Stealth,font=\small]
+  \coordinate (A) at (-1.6,0); \coordinate (B) at (1.6,0);
+  % loop: from vertex mu along p' (upper) to vertex nu, back along p (lower)
+  \draw[fline] (A) to[out=70,in=110] (B);
+  \draw[fline] (B) to[out=-110,in=-70] (A);
+  \draw[pline] (A)--(-2.8,0); \draw[pline] (B)--(2.8,0);
+  \node[fdv] at (A) {}; \node[fdv] at (B) {};
+  \node[fdlab,above left] at (A) {$\gamma^\mu$}; \node[fdlab,above right] at (B) {$\gamma^\nu$};
+  \node[fdlab,above] at (-0.95,0.95) {$p'$}; \node[fdlab,below] at (-0.95,-0.95) {$p$};
+  % the cut
+  \draw[figR,dashed,thick] (0,-1.75)--(0,1.75);
+  \node[figR,font=\scriptsize,anchor=west] at (0.12,1.45) {$\sum_{s'}u^{s'}(p')\bar u^{s'}(p')=\slashed p'+m$};
+  \node[figR,font=\scriptsize,anchor=west] at (0.12,-1.45) {$\sum_{s}u^{s}(p)\bar u^{s}(p)=\slashed p+m$};
+  \node[font=\scriptsize,align=center] at (-2.3,-1.25) {$\mathcal M$:\\ $\bar u(p')\gamma^\mu u(p)$};
+  \node[font=\scriptsize,align=center] at (2.75,-0.65) {$\mathcal M^\ast$:\\ $\bar u(p)\gamma^\nu u(p')$};
+  \node[align=center] at (0,-2.45) {read against the arrow: $\mathrm{tr}\bigl[(\slashed p'+m)\gamma^\mu(\slashed p+m)\gamma^\nu\bigr]$};
+\end{tikzpicture}

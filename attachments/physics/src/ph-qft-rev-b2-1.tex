@@ -1,0 +1,26 @@
+% figure (2026-12-09): PHY 513 final review by technique, block B2: closing the p^0 contour of the Feynman propagator (t>0 below, t<0 above)
+\begin{tikzpicture}[scale=0.8,>=Stealth,font=\small,
+  cmid/.style={postaction={decorate},decoration={markings,mark=at position 0.12 with {\arrow{>}},mark=at position 0.37 with {\arrow{>}},mark=at position 0.62 with {\arrow{>}},mark=at position 0.87 with {\arrow{>}}}}]
+  % ---------- (a) t > 0
+  \begin{scope}
+    \draw[->,gray] (-3.3,0)--(3.5,0) node[right]{\scriptsize$\operatorname{Re}p^{0}$};
+    \draw[->,gray] (0,-2.85)--(0,1.4) node[above]{\scriptsize$\operatorname{Im}p^{0}$};
+    \draw[figB,thick,cmid] (-2.6,0)--(2.6,0) arc (0:-180:2.6);
+    \fill[figR] (-1.5,0.35) circle (2.2pt); \node[figR,above] at (-1.5,0.4) {\scriptsize$-E+i\epsilon$};
+    \fill[figR] (1.5,-0.35) circle (2.2pt); \node[figR,below right] at (1.7,-0.5) {\scriptsize$E-i\epsilon$};
+    \draw[figR,thick] (1.5,-0.35) circle (0.32);
+    \node[figB,font=\scriptsize,align=center,fill=white,inner sep=1pt] at (0,-1.6) {clockwise:\\ $-2\pi i\,\mathrm{Res}_{E-i\epsilon}$};
+    \node[align=center] at (0,-3.95) {(a) $t>0$: $\lvert e^{-ip^0t}\rvert=e^{t\,\mathrm{Im}\,p^0}$, close below\\[2pt] $\Rightarrow\dfrac{e^{-iEt}}{2E}$: positive frequency, forward in time};
+  \end{scope}
+  % ---------- (b) t < 0
+  \begin{scope}[xshift=8.4cm]
+    \draw[->,gray] (-3.3,0)--(3.5,0) node[right]{\scriptsize$\operatorname{Re}p^{0}$};
+    \draw[->,gray] (0,-1.4)--(0,3.0) node[above]{\scriptsize$\operatorname{Im}p^{0}$};
+    \draw[figB,thick,cmid] (-2.6,0)--(2.6,0) arc (0:180:2.6);
+    \fill[figR] (-1.5,0.35) circle (2.2pt); \node[figR,above] at (-1.5,0.7) {\scriptsize$-E+i\epsilon$};
+    \fill[figR] (1.5,-0.35) circle (2.2pt); \node[figR,below] at (1.5,-0.4) {\scriptsize$E-i\epsilon$};
+    \draw[figR,thick] (-1.5,0.35) circle (0.32);
+    \node[figB,font=\scriptsize,align=center,fill=white,inner sep=1pt] at (0.3,1.55) {counterclockwise:\\ $+2\pi i\,\mathrm{Res}_{-E+i\epsilon}$};
+    \node[align=center] at (0,-2.2) {(b) $t<0$: close above\\[2pt] $\Rightarrow\dfrac{e^{iEt}}{2E}$: together $\dfrac{e^{-iE\lvert t\rvert}}{2E}$};
+  \end{scope}
+\end{tikzpicture}

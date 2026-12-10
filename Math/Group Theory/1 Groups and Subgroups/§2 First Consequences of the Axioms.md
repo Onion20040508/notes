@@ -276,7 +276,7 @@ The Latin square property is visible in the $S_3$ table ([[§10 Cycle Notation a
 >
 > (It has no identity element either: an identity $e$ would need row $e$ to read $0, 1, 2$, and no row does.) So no group has this table, although the table has the property of Corollary [[§2 First Consequences of the Axioms#^cor-2-8|§2.8]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-2-3
 

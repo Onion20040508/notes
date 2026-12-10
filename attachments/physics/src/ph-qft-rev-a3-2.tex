@@ -1,0 +1,15 @@
+% figure (2026-12-09): chiral rotation psi -> e^{i alpha gamma^5} psi in chiral blocks: psi_L, psi_R get opposite phases; kinetic terms keep L and R apart (invariant), the mass term joins them (phase e^{+-2i alpha}) (PHY 513 HW6 P5; review booklet block A3; ADDED)
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ch/.style={draw=figB, fill=figB!8, thick, rounded corners=3pt, align=center, minimum width=2.9cm, minimum height=1.1cm, inner sep=3pt},
+    lab/.style={font=\footnotesize, inner sep=2pt, align=center}}
+  \node[ch] (L) at (0,0) {$\psi_L\ (\gamma^5=-1)$\\ $\psi_L\to e^{-i\alpha}\psi_L$};
+  \node[ch] (R) at (6.4,0) {$\psi_R\ (\gamma^5=+1)$\\ $\psi_R\to e^{+i\alpha}\psi_R$};
+  % kinetic loops
+  \draw[figG, line width=1.0pt, ->] (L.north west) ++(0.35,0) .. controls +(-0.3,1.0) and +(0.3,1.0) .. ($(L.north east)+(-0.35,0)$);
+  \node[figG, lab] at (0,1.6) {$i\psi_L^\dagger\bar\sigma^\mu\partial_\mu\psi_L$: phases cancel};
+  \draw[figG, line width=1.0pt, ->] (R.north west) ++(0.35,0) .. controls +(-0.3,1.0) and +(0.3,1.0) .. ($(R.north east)+(-0.35,0)$);
+  \node[figG, lab] at (6.4,1.6) {$i\psi_R^\dagger\sigma^\mu\partial_\mu\psi_R$: phases cancel};
+  % mass term joins L and R
+  \draw[figR, line width=1.1pt, <->] (L.east) -- node[figR, lab, above=2pt] {$-m(\psi_L^\dagger\psi_R+\psi_R^\dagger\psi_L)$} node[figR, lab, below=2pt] {$\psi_L^\dagger\psi_R\to e^{2i\alpha}\psi_L^\dagger\psi_R$\\ $\psi_R^\dagger\psi_L\to e^{-2i\alpha}\psi_R^\dagger\psi_L$} (R.west);
+  \node[lab, anchor=north] at (3.2,-1.35) {kinetic terms: invariant for every $m$;\quad mass term: invariant only if $m=0$};
+\end{tikzpicture}

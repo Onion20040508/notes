@@ -1,0 +1,25 @@
+% ADDED figure (2026-12-09): review booklet (final review by technique), block C4, derivation (c): a derivative coupling with every momentum counted into the vertex.
+\tikzset{
+  fdl/.style={line width=0.8pt, black},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+  fdS/.style={font=\small},
+}
+\begin{tikzpicture}[font=\small]
+  \begin{scope}
+    \draw[fdl] (-1.4,0.9)--(0,0)--(-1.4,-0.9); \draw[fdl] (0,0)--(1.6,0);
+    \node[fdv] at (0,0){};
+    \draw[fdmom] (-1.15,1.05)--(-0.45,0.6) node[midway,above right=-1pt]{\scriptsize$p_1$};
+    \draw[fdmom] (-1.15,-1.05)--(-0.45,-0.6) node[midway,below right=-1pt]{\scriptsize$p_2$};
+    \draw[fdmom] (1.4,0.25)--(0.5,0.25) node[midway,above]{\scriptsize$p_3$};
+    \node[fdS,align=center] at (0.1,-1.75) {(a) all momenta into the vertex, $p_1+p_2+p_3=0$;\\[1pt] on line $a$: $\partial_\mu\to-ip_{a\mu}$};
+  \end{scope}
+  \begin{scope}[xshift=7.2cm]
+    \draw[fdl] (-1.4,0)--(1.4,0); \node[fdv] at (0,0){};
+    \draw[fdmom] (0.45,0.25)--(1.25,0.25) node[midway,above]{\scriptsize$p'$};
+    \draw[fdmom] (1.25,-0.25)--(0.45,-0.25) node[midway,below]{\scriptsize$-p'$};
+    \node[fdlab,left] at (-1.4,0){$\cdots$};
+    \node[fdS,align=center] at (0,-1.75) {(b) outgoing $p'$ = incoming $-p'$:\\[1pt] $\partial_\mu\to+ip'_\mu$};
+  \end{scope}
+\end{tikzpicture}

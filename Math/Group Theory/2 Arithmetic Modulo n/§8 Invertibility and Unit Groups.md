@@ -129,7 +129,7 @@ tags: [group-theory, math493]
 >
 > Observations. For the primes $5$ and $7$, every nonzero class is invertible, and the inverses pair up ($2 \leftrightarrow 3$ mod $5$; $2 \leftrightarrow 4$, $3 \leftrightarrow 5$ mod $7$) except for $[1]$ and $[-1]$, which are their own inverses. For $n = 6$, only $[1]$ and $[5] = [-1]$ survive. For $n = 8$, all four units are their own inverses — a feature not shared by $U_5$, even though both have four elements. In each case the invertible classes are exactly those coprime to $n$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
 
 ^ex-8-2
 
@@ -262,7 +262,7 @@ tags: [group-theory, math493]
 >
 > (Brackets omitted.) For prime $p$, $U_p$ is everything except $[0]$, of size $p - 1$. The sizes are the values of Euler's totient $\varphi(n)$; note that it is not monotone in $n$ ($\varphi(12) = 4 < \varphi(11) = 10$). Observe also that $U_5$, $U_8$, $U_{10}$, $U_{12}$ all have four elements but need not be “the same” group — comparing them is the subject of [[· 4 Homomorphisms and Isomorphisms|Worksheet 2]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-8-6
 

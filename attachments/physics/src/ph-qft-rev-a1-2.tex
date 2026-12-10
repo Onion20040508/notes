@@ -1,0 +1,41 @@
+% figure (2026-12-09): index contractions as wires; reordering the factors of C_{sl} B^n_r B^m_n D^{rs} into a matrix product, and closing a chain into a trace (PHY 513 HW1 P2; review booklet block A1; ADDED)
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{fac/.style={draw=black!70, fill=black!4, rounded corners=2pt, minimum width=1.25cm, minimum height=0.7cm, inner sep=2pt},
+    w/.style={figB, line width=0.9pt}, fr/.style={figO, line width=1.1pt}, wl/.style={figB, font=\scriptsize, inner sep=1.5pt}, fl/.style={figO, font=\scriptsize, inner sep=1.5pt}}
+  % row (a): as written
+  \node[anchor=west] at (-1.2,1.6) {(a) as written: $C_{\sigma\lambda}B^\nu{}_\rho B^\mu{}_\nu D^{\rho\sigma}$};
+  \node[fac] (c) at (0,0) {$C_{\sigma\lambda}$};
+  \node[fac] (b1) at (2.4,0) {$B^\nu{}_\rho$};
+  \node[fac] (b2) at (4.8,0) {$B^\mu{}_\nu$};
+  \node[fac] (d) at (7.2,0) {$D^{\rho\sigma}$};
+  \draw[w] (b1.north east) to[out=40, in=140] node[wl, below] {$\nu$} (b2.north west);
+  \draw[w] (b1.south) to[out=-35, in=-145, looseness=0.9] node[wl, below] {$\rho$} (d.south);
+  \draw[w] (c.north) to[out=35, in=145, looseness=0.55] node[wl, above] {$\sigma$} (d.north);
+  \draw[fr] (b2.south) -- ++(0,-0.22) node[fl, right] {$\mu$ free};
+  \draw[fr] (c.west) -- ++(-0.45,0) node[fl, left] {$\lambda$ free};
+  % row (b): reordered into a chain
+  \begin{scope}[yshift=-3.0cm]
+    \node[anchor=west] at (-1.2,0.95) {(b) reordered (factors are numbers): neighbours share one index};
+    \node[fac] (B1) at (0,0) {$B^\mu{}_\nu$};
+    \node[fac] (B2) at (2.0,0) {$B^\nu{}_\rho$};
+    \node[fac] (D) at (4.0,0) {$D^{\rho\sigma}$};
+    \node[fac] (C) at (6.0,0) {$C_{\sigma\lambda}$};
+    \draw[fr] (B1.west) -- ++(-0.45,0) node[fl, left] {$\mu$};
+    \draw[w] (B1) -- node[wl, above] {$\nu$} (B2);
+    \draw[w] (B2) -- node[wl, above] {$\rho$} (D);
+    \draw[w] (D) -- node[wl, above] {$\sigma$} (C);
+    \draw[fr] (C.east) -- ++(0.45,0) node[fl, right] {$\lambda$};
+    \node[anchor=west] at (7.45,0) {$=(BBDC)^\mu{}_\lambda$};
+  \end{scope}
+  % row (c): closed chain = trace
+  \begin{scope}[yshift=-5.6cm]
+    \node[anchor=west] at (-1.2,1.25) {(c) no free index: the chain closes into a loop $=$ a trace};
+    \node[fac] (P) at (0.6,0) {$A$};
+    \node[fac] (Q) at (2.6,0) {$B$};
+    \node[fac] (R) at (4.6,0) {$C$};
+    \node[fac] (S) at (6.6,0) {$D$};
+    \draw[w] (P) -- (Q); \draw[w] (Q) -- (R); \draw[w] (R) -- (S);
+    \draw[w] (S.east) to[out=0, in=0, looseness=1.1] ($(S.east)+(0.25,-0.75)$) -- ($(P.west)+(-0.25,-0.75)$) to[out=180, in=180, looseness=1.1] (P.west);
+    \node[anchor=west, align=left, font=\footnotesize] at (7.7,-0.3) {$\mathrm{tr}(ABCD)=\mathrm{tr}(BCDA)$: cyclic order only;\\ reversed order $\mathrm{tr}(DCBA)$ only if every factor\\ is symmetric ($\mathrm{tr}\,M=\mathrm{tr}\,M^{\mathsf T}$)};
+  \end{scope}
+\end{tikzpicture}

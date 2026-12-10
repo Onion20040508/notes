@@ -444,7 +444,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 >
 > *$S_3$ thread:* previous Example [[§69 Dual Representations#^ex-69-4|§69.4]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]].
 >
-> *Source: lecture 11/16*
+> *Source: Lecture 32*
 
 ^ex-70-1
 

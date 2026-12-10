@@ -7,7 +7,7 @@ tags: [chapter, group-theory]
 # 10 Semidirect Products
 ↑ [[Group Theory]]
 
-*Source: Lecture and Worksheet 11 (Mon Oct 26); the whole worksheet was done on the boards in class. The board work is not in the notes, so the proofs below are written out in standard form.*
+*Lecture 23 and Worksheet 11.* The whole worksheet was done on the boards in class; the board work is not in the notes, so the proofs below are written out in standard form.
 
 The strategy of [[§43 Simple Groups|§43]] is to understand a group $G$ through a normal subgroup $N$ and the quotient $G/N$, and then to understand how the two pieces are put together. This chapter treats the simplest ways of putting pieces together. In a direct product the pieces do not interact. In a semidirect product one piece acts on the other by automorphisms, and the action is extra data: the same two pieces can be assembled in different ways.
 

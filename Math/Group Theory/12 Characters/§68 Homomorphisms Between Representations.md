@@ -305,7 +305,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 >
 > *$S_3$ thread:* previous Example [[§67 Characters of Representations#^ex-67-1|§67.1]]; next Example [[§69 Dual Representations#^ex-69-4|§69.4]].
 >
-> *Source: not from class; the table checked by computer*
+> *Source: not from lecture · the table checked by computer*
 
 ^ex-68-2
 

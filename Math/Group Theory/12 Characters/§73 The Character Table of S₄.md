@@ -30,7 +30,7 @@ Throughout this section $k$ is a field containing $\mathbb{Q}$, all representati
 > 4. *Double transpositions:* $3$, one for each way of splitting $\{1, 2, 3, 4\}$ into two pairs. Or choose one of the $6$ transpositions; the other is then determined, and each double transposition is obtained twice: $6/2 = 3$.
 > 5. *$4$-cycles:* $6$. Check: $1 + 6 + 8 + 3 + 6 = 24$.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^ex-73-1
 
@@ -269,7 +269,7 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 > | $(1\,2)(3\,4)$ | $(x, -y, -z)$ | $-1$ | $(x, -y, -z)$ | $-1$ |
 > | $(1\,2\,3\,4)$ | $(z, -y, -x)$ | $-1$ | $(-z, y, x)$ | $1$ |
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-73-3
 
@@ -352,7 +352,7 @@ The value $\langle \chi_W, \chi_W \rangle = 4$ fits Proposition [[§71 The Chara
 > | $\chi_4$ | $V_4$, from $S_3$ | $2$ | $0$ | $-1$ | $2$ | $0$ |
 > |  | $k^4$, not simple | $4$ | $2$ | $1$ | $0$ | $0$ |
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^thm-73-9
 

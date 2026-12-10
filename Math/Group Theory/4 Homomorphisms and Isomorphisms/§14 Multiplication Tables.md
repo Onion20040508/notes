@@ -41,7 +41,7 @@ tags: [group-theory, math493]
 >
 > Both are symmetric (abelian). Each entry of the right table is a product reduced modulo $5$, e.g. $3 \cdot 4 = 12 \equiv 2$.
 >
-> *Source: WS 2; lecture 9/2*
+> *Source: WS 2 · Lecture 2*
 
 ^ex-14-1
 
@@ -60,6 +60,8 @@ tags: [group-theory, math493]
 > Each row is the previous row shifted one place left: row $a$ is $a, a+1, \ldots$ wrapping around. The table is symmetric (abelian), and $0$ appears in row $a$ at column $6 - a$, exhibiting $-a$.
 >
 > *Source: WS 2.1*
+>
+> *Pinter: Chapter 3*
 
 ^ex-14-2
 
@@ -112,6 +114,8 @@ tags: [group-theory, math493]
 > This agrees with the table in [[§10 Cycle Notation and the Group S₃#^ex-10-1|Ex. §10.1]]. It is *not* symmetric: e.g. row $(1\,2)$, column $(2\,3)$ holds $(1\,2\,3)$, while row $(2\,3)$, column $(1\,2)$ holds $(1\,3\,2)$. Every row and column is a permutation of the six elements, and $e$ appears on the diagonal for the transpositions (self-inverse) and off the diagonal for the $3$-cycles (inverse to each other).
 >
 > *Source: WS 2.4*
+>
+> *Pinter: Chapter 7*
 
 ^ex-14-5
 

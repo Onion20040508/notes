@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§62 Direct Sums and Maschke's Theorem]] · ↑ [[· 11 Representations and Maschke's Theorem]] · [[§64 Sesquilinear and Hermitian Forms]] →
 
-*Source: Lecture and Worksheet 14 (Wed Nov 4); lecture (Fri Nov 6), with WS 14.7–14.8 presented by students. Reference for the linear algebra: Axler, Linear Algebra Done Right, Ch. 6 (orthonormal bases, orthogonal complements).*
+*Stage: representations — If $G$ preserves an inner product, orthogonal complements of subrepresentations are subrepresentations. Averaging an inner product over a finite group makes it invariant, which proves Maschke over $\mathbb{R}$ and shows finite groups act by orthogonal matrices.*
+
+*Source: Lecture 27 and Worksheet 14; Lecture 28, with WS 14.7–14.8 presented by students. Reference for the linear algebra: Axler, *Linear Algebra Done Right*, Ch. 6 (orthonormal bases, orthogonal complements).*
 
 Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) has a geometric proof. If $G$ preserves an inner product, the orthogonal complement of a subrepresentation is again a subrepresentation; and an inner product that $G$ preserves always exists, obtained by averaging any inner product over $G$. The section ends with a consequence of averaging: a finite group acts by orthogonal matrices in a suitable basis. Over $\mathbb{C}$ the same averaging gives unitary matrices, which preserve a positive definite Hermitian form; these complex forms are set up in [[§64 Sesquilinear and Hermitian Forms|§64]].
 

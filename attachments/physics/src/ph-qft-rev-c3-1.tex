@@ -1,0 +1,43 @@
+% ADDED figure (2026-12-09): review booklet (final review by technique), block C3, HW8 P1(a): the four phi^4 diagrams with N (contractions) and S.
+\tikzset{
+  fdl/.style={line width=0.8pt, black},
+  fdx/.style={circle, fill=black, inner sep=0pt, minimum size=3.6pt},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.2pt},
+  fdS/.style={font=\small},
+}
+\begin{tikzpicture}[font=\small]
+  % (a) tadpole
+  \begin{scope}
+    \draw[fdl] (-1.1,0)--(1.1,0); \draw[fdl] (0,0.38) circle (0.38);
+    \node[fdv] at (0,0){}; \node[fdx] at (-1.1,0){}; \node[fdx] at (1.1,0){};
+    \node[fdlab,below] at (-1.1,0){$x$}; \node[fdlab,below] at (1.1,0){$y$}; \node[fdlab,below,yshift=-2pt] at (0,0){$z$};
+    \node[fdS,align=center] at (0,-1.3) {(a) tadpole\\[1pt] $N=12$, $S=2$};
+  \end{scope}
+  % (b) sunset
+  \begin{scope}[xshift=3.6cm]
+    \draw[fdl] (-1.3,0)--(1.3,0); \draw[fdl] (-0.55,0) to[bend left=55] (0.55,0); \draw[fdl] (-0.55,0) to[bend right=55] (0.55,0);
+    \node[fdv] at (-0.55,0){}; \node[fdv] at (0.55,0){}; \node[fdx] at (-1.3,0){}; \node[fdx] at (1.3,0){};
+    \node[fdlab,below] at (-1.3,0){$x$}; \node[fdlab,below] at (1.3,0){$y$};
+    \node[fdS,align=center] at (0,-1.3) {(b) sunset\\[1pt] $N=192$, $S=6$};
+  \end{scope}
+  % (c) fish
+  \begin{scope}[xshift=7.4cm]
+    \draw[fdl] (-1.2,0.6)--(-0.5,0)--(-1.2,-0.6); \draw[fdl] (1.2,0.6)--(0.5,0)--(1.2,-0.6);
+    \draw[fdl] (-0.5,0) to[bend left=50] (0.5,0); \draw[fdl] (-0.5,0) to[bend right=50] (0.5,0);
+    \node[fdv] at (-0.5,0){}; \node[fdv] at (0.5,0){};
+    \foreach \p/\l/\a in {(-1.2,0.6)/x_1/left,(-1.2,-0.6)/x_2/left,(1.2,0.6)/x_3/right,(1.2,-0.6)/x_4/right} {\node[fdx] at \p{}; \node[fdlab,\a] at \p{$\l$};}
+    \node[fdS,align=center] at (0,-1.3) {(c) four-point bubble\\[1pt] $N=576$, $S=2$};
+  \end{scope}
+  % (d) triangle
+  \begin{scope}[xshift=11.4cm, yshift=0.05cm]
+    \coordinate (A) at (-0.6,0.45); \coordinate (B) at (0.6,0.45); \coordinate (C) at (0,-0.55);
+    \draw[fdl] (A)--(B)--(C)--cycle;
+    \draw[fdl] (A)--(-1.15,0.85); \draw[fdl] (A)--(-1.25,0.3);
+    \draw[fdl] (B)--(1.15,0.85); \draw[fdl] (B)--(1.25,0.3);
+    \draw[fdl] (C)--(-0.4,-1.05); \draw[fdl] (C)--(0.4,-1.05);
+    \foreach \c in {A,B,C} \node[fdv] at (\c){};
+    \foreach \p/\l/\a in {(-1.15,0.85)/x_1/left,(-1.25,0.3)/x_2/left,(1.15,0.85)/x_3/right,(1.25,0.3)/x_4/right,(-0.4,-1.05)/x_5/left,(0.4,-1.05)/x_6/right} {\node[fdx] at \p{}; \node[fdlab,\a] at \p{$\l$};}
+    \node[fdS,align=center] at (0,-1.65) {(d) triangle\\[1pt] $N=3!\,(4\cdot3)^3\cdot8$, $S=1$};
+  \end{scope}
+\end{tikzpicture}

@@ -150,7 +150,7 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 >
 > Using this, $A_5$ is simple. (The table is derived in Example [[§44 Conjugacy in a Normal Subgroup#^ex-44-1|§44.1]].)
 >
-> *Source: WS 7.4; class 9/30*
+> *Source: WS 7.4 · Lecture 13*
 
 ^prop-43-6
 
@@ -306,7 +306,7 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 >
 > As printed, the handout's first sentence says "$A_n$ is normal" for "$A_n$ is simple", step (4) ends with "an $N$-cycle $(ijk)$" for "a $3$-cycle", and the $5$-cycle row reads $[(a\,b\,c\,d\,e)][(a\,b\,e\,c\,d)] = (a\,e\,b)$. That product is the $5$-cycle $(a\,c\,e\,d\,b)$; with the inverse on the second factor, as in the table, it is the $3$-cycle $(a\,e\,c)$.
 >
-> *Source: course handout "Simplicity of $A_n$" (Week 6)*
+> *Source: WS 7.5 · handout Simplicity of $A_n$ (Week 6)*
 
 ^rem-43-6
 

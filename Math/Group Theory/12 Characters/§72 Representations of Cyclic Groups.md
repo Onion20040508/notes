@@ -187,12 +187,12 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 > | $\chi_3(j) = (-i)^{j}$ | $1$ | $-i$ | $-1$ | $i$ |
 >
 > 1. *The entries for $N = 5$.* Exponents are reduced modulo $5$: for instance $\chi_2(3) = \alpha^6 = \alpha$ and $\chi_2(4) = \alpha^8 = \alpha^3$. The board fills in the first three rows; the last two are computed in the same way.
-> 2. *Compared with the lecture of 11/18.* The rows $\chi_0$ and $\chi_2$ for $N = 4$ are the trivial representation and the representation $(-1)^j$ of Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]. The rows $\chi_1$ and $\chi_3$ are the further representations over $\mathbb{C}$ announced there. They are not defined over $\mathbb{R}$, since their values are not real.
+> 2. *Compared with Lecture 33.* The rows $\chi_0$ and $\chi_2$ for $N = 4$ are the trivial representation and the representation $(-1)^j$ of Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]. The rows $\chi_1$ and $\chi_3$ are the further representations over $\mathbb{C}$ announced there. They are not defined over $\mathbb{R}$, since their values are not real.
 > 3. *These are complete character tables.* By Proposition [[§72 Representations of Cyclic Groups#^prop-72-4|§72.4]] the rows belong to $N$ pairwise non-isomorphic simple representations, and by Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]] there are no others. So each table is the character table of $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ in the sense of Definition [[§67 Characters of Representations#^def-67-2|§67.2]].
 >
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§69 Dual Representations#^ex-69-5|§69.5]]; next Example [[§72 Representations of Cyclic Groups#^ex-72-2|§72.2]].
 >
-> *Source: board 11/20*
+> *Source: Lecture 34, board*
 
 ^ex-72-1
 
@@ -514,13 +514,13 @@ Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the resul
 > $$
 >
 > 3. *Over $\mathbb{R}$* (board): $R$ is simple (PS 10.4(1), Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]](1)), and the three rows are the only simple representations of $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{R}$ (announced on the board; Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). So in WS 18.3(1) (Proposition [[§71 The Character Table#^prop-71-7|§71.7]](1)) the value for $U = V = R$ is $\dim\operatorname{Hom}_G(R, R) = 2$, not $1$: this is the example announced in the remark *Over Other Fields the Weights Stay* in [[§70 Schur's Lemma and Multiplicities|§70]]. There are then three simple representations and four conjugacy classes, so the inequality of WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]) can be strict.
-> 4. *Over $\mathbb{C}$* (board): the same three rules define representations over $\mathbb{C}$, with the same table. There are more representations than these, and $J^j$ acting on $\mathbb{C}^2$ is not simple; this is PS 10.4(3) (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]](3)). The complete table over $\mathbb{C}$, with four rows, is in Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]] (lecture 11/20).
+> 4. *Over $\mathbb{C}$* (board): the same three rules define representations over $\mathbb{C}$, with the same table. There are more representations than these, and $J^j$ acting on $\mathbb{C}^2$ is not simple; this is PS 10.4(3) (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]](3)). The complete table over $\mathbb{C}$, with four rows, is in Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]] (Lecture 34).
 > 5. *The rows are orthogonal* (check, not from class): $\langle \chi_{\mathrm{triv}}, \chi_{(-1)^j} \rangle = \frac14(1 - 1 + 1 - 1) = 0$,  $\langle \chi_{\mathrm{triv}}, \chi_R \rangle = \frac14(2 + 0 - 2 + 0) = 0$,  $\langle \chi_{(-1)^j}, \chi_R \rangle = \frac14(2 - 0 - 2 - 0) = 0$, and $\langle \chi_{\mathrm{triv}}, \chi_{\mathrm{triv}} \rangle = \langle \chi_{(-1)^j}, \chi_{(-1)^j} \rangle = \frac14 \cdot 4 = 1$.
 >
 > The simplicity of $R$ over $\mathbb{R}$, a basis of $\operatorname{Hom}_G(R, R)$, and a subrepresentation of $\mathbb{C}^2$ are Problem 10.4 of Problem Set 10, worked out in Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]].
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]].
 >
-> *Source: lecture 11/18; part (5) not from class*
+> *Source: Lecture 33 · part (5) not from lecture*
 
 ^ex-72-5
 

@@ -1,0 +1,37 @@
+% ADDED figure (2026-12-09): PHY 513 final review by technique, block D5: helicity selection rules for E >> m; the QED vertex keeps the helicity of the fermion line, the Yukawa vertex flips it
+\tikzset{
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fline/.style={line width=0.8pt, black, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  sline/.style={line width=0.8pt, black, dash pattern=on 3.5pt off 2.2pt},
+  pline/.style={line width=0.8pt, black, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+}
+\begin{tikzpicture}[font=\small, >=Stealth,
+  spR/.style={-{Latex[length=2.2mm]}, line width=1.6pt, figB},
+  spL/.style={-{Latex[length=2.2mm]}, line width=1.6pt, figR}]
+  % ---------- (a) QED vertex
+  \begin{scope}
+    \coordinate (v) at (0,0);
+    \draw[fline] (-2.4,0)--(v); \draw[fline] (v)--(1.9,1.4); \draw[pline] (v)--(1.9,-1.4);
+    \node[fdv] at (v) {};
+    \draw[spR] (-1.9,0.3)--(-1.0,0.3); \node[fdlab, above] at (-1.45,0.32) {$h=+\tfrac12$};
+    \draw[spR] (0.75,0.95)--(1.5,1.5); \node[fdlab, above left] at (1.1,1.2) {$h=+\tfrac12$};
+    \node[fdlab, left] at (-2.4,0) {$u_R(p)$}; \node[fdlab, right] at (1.9,1.4) {$\bar u_R(p')$};
+    \node[fdlab, right] at (1.9,-1.4) {$\gamma$};
+    \node[fdlab, anchor=north east] at (-0.05,-0.1) {$-ie\gamma^\mu$};
+    \node[font=\footnotesize, align=center] at (-0.2,-2.25) {(a) QED: $\bar u_{\lambda'}\gamma^\mu u_\lambda=0$ unless $\lambda'=\lambda$\\ helicity conserved along the line};
+  \end{scope}
+  % ---------- (b) Yukawa vertex
+  \begin{scope}[xshift=7.2cm]
+    \coordinate (v) at (0,0);
+    \draw[fline] (-2.4,0)--(v); \draw[fline] (v)--(1.9,1.4); \draw[sline] (v)--(1.9,-1.4);
+    \node[fdv] at (v) {};
+    \draw[spR] (-1.9,0.3)--(-1.0,0.3); \node[fdlab, above] at (-1.45,0.32) {$h=+\tfrac12$};
+    \draw[spL] (1.5,1.5)--(0.75,0.95); \node[fdlab, above left] at (1.1,1.2) {$h=-\tfrac12$};
+    \node[fdlab, left] at (-2.4,0) {$u_R(p)$}; \node[fdlab, right] at (1.9,1.4) {$\bar u_L(p')$};
+    \node[fdlab, right] at (1.9,-1.4) {$\phi$};
+    \node[fdlab, anchor=north east] at (-0.05,-0.1) {$-ig$};
+    \node[font=\footnotesize, align=center] at (-0.2,-2.25) {(b) Yukawa: $\bar u_{\lambda'}u_\lambda=0$ unless $\lambda'=-\lambda$\\ helicity flipped};
+  \end{scope}
+  \node[font=\scriptsize, align=center] at (3.4,-3.25) {$\bar u_{\lambda'}\Gamma u_\lambda=\bar u\,P_{-\lambda'}\,\Gamma\,P_\lambda\,u$: an odd number of $\gamma$'s links equal chiralities, an even number opposite ones;\\ thin lines: fermion number and momentum (time to the right); thick arrows: spin ($E\gg m$, particle: helicity $=$ chirality)};
+\end{tikzpicture}

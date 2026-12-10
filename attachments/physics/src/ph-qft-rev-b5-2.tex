@@ -1,0 +1,20 @@
+% figure (2026-12-09): PHY 513 final review by technique, block B5: at E >> m helicity = chirality for particles; for antiparticles the chirality projector of v is opposite to the physical helicity
+\begin{tikzpicture}[>=Stealth,font=\small]
+  \def\row#1#2#3#4#5{%
+    \begin{scope}[yshift=#1]
+      \draw[->,black,thin] (0,0)--(1.6,0);
+      \node[font=\scriptsize,below] at (0.8,-0.05) {$\mathbf p$};
+      \draw[->,#2,line width=2.2pt] #3;
+      \node[anchor=west,align=left] at (2.2,0.12) {#4};
+      \node[anchor=west,font=\scriptsize,gray] at (2.2,-0.35) {#5};
+    \end{scope}}
+  \fill[figB] (-0.35,0) circle (3pt);
+  \row{0cm}{figB}{(0.35,0.42)--(1.25,0.42)}{particle, helicity $+\frac12$: $u_+\to\sqrt{2E}\begin{pmatrix}0\\ \xi_+\end{pmatrix}$, right-chiral (lower components)}{$P_Ru_+=u_+$}
+  \fill[figB] (-0.35,-1.5) circle (3pt);
+  \row{-1.5cm}{figB}{(1.25,0.42)--(0.35,0.42)}{particle, helicity $-\frac12$: $u_-\to\sqrt{2E}\begin{pmatrix}\xi_-\\ 0\end{pmatrix}$, left-chiral (upper components)}{$P_Lu_-=u_-$}
+  \draw[figR,thick] (-0.35,-3.0) circle (3pt);
+  \row{-3.0cm}{figR}{(1.25,0.42)--(0.35,0.42)}{antiparticle, helicity $-\frac12$ (left-handed): $P_Rv=v$}{$v$ built with $\eta=\xi_{-\lambda}$, $\lambda=-\frac12$: the two-spinor of $v$ is $\xi_+$}
+  \draw[figR,thick] (-0.35,-4.5) circle (3pt);
+  \row{-4.5cm}{figR}{(0.35,0.42)--(1.25,0.42)}{antiparticle, helicity $+\frac12$ (right-handed): $P_Lv=v$}{chirality label of $v$ opposite to the physical helicity}
+  \node[anchor=west,font=\scriptsize] at (-0.6,-5.45) {thin arrow: momentum; thick arrow: physical spin; filled dot: particle, open dot: antiparticle; $m\to0$ (or $E\gg m$)};
+\end{tikzpicture}

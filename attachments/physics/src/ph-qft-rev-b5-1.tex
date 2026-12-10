@@ -1,0 +1,26 @@
+% figure (2026-12-09): PHY 513 final review by technique, block B5: the direction p-hat(theta, phi) and the helicity two-spinors xi_+ (spin along p-hat) and xi_- (spin against it)
+\begin{tikzpicture}[>=Stealth,font=\small,x={(-0.7cm,-0.52cm)},y={(1.25cm,0cm)},z={(0cm,1.25cm)}]
+  \def\th{40}\def\ph{55}
+  \coordinate (O) at (0,0,0);
+  \draw[->,gray] (O)--(2.4,0,0) node[below left]{$x$};
+  \draw[->,gray] (O)--(0,2.6,0) node[right]{$y$};
+  \draw[->,gray] (O)--(0,0,2.6) node[above]{$z$};
+  % unit direction
+  \coordinate (P) at ({2.1*sin(\th)*cos(\ph)},{2.1*sin(\th)*sin(\ph)},{2.1*cos(\th)});
+  \coordinate (Pxy) at ({2.1*sin(\th)*cos(\ph)},{2.1*sin(\th)*sin(\ph)},0);
+  \draw[gray,dashed] (O)--(Pxy)--(P);
+  \draw[->,black,line width=0.7pt] (O)--(P) node[pos=0.5,right,font=\small]{$\hat{\mathbf p}$};
+  % angles
+  \draw[->,figG,thick,domain=0:\th,samples=20,variable=\t] plot ({1.1*sin(\t)*cos(\ph)},{1.1*sin(\t)*sin(\ph)},{1.1*cos(\t)});
+  \node[figG,font=\scriptsize] at ({1.35*sin(\th/2)*cos(\ph)},{1.35*sin(\th/2)*sin(\ph)},{1.35*cos(\th/2)}) {$\theta$};
+  \draw[->,figG,thick,domain=0:\ph,samples=20,variable=\s] plot ({0.7*cos(\s)},{0.7*sin(\s)},0);
+  \node[figG,font=\scriptsize] at ({0.95*cos(\ph/2)},{0.95*sin(\ph/2)},0) {$\varphi$};
+  % spins
+  \begin{scope}[shift={(P)}]
+    \draw[->,figB,line width=2pt] (0,0,0)--({0.9*sin(\th)*cos(\ph)},{0.9*sin(\th)*sin(\ph)},{0.9*cos(\th)});
+  \end{scope}
+  \draw[->,figR,line width=2pt] ($(P)!0.45!(O)$)--($(P)!0.45!(O)+({-0.9*sin(\th)*cos(\ph)},{-0.9*sin(\th)*sin(\ph)},{-0.9*cos(\th)})$);
+  \node[figB,anchor=west,align=left] at (0,2.9,2.3) {$\xi_+=\begin{pmatrix}\cos\frac\theta2\\ e^{i\varphi}\sin\frac\theta2\end{pmatrix}$: $\hat{\mathbf p}\cdot\boldsymbol\sigma=+1$,\\ spin along $\hat{\mathbf p}$};
+  \node[figR,anchor=west,align=left] at (0,2.9,0.5) {$\xi_-=\begin{pmatrix}-e^{-i\varphi}\sin\frac\theta2\\ \cos\frac\theta2\end{pmatrix}$: $\hat{\mathbf p}\cdot\boldsymbol\sigma=-1$,\\ spin against $\hat{\mathbf p}$};
+  \node[anchor=west,font=\scriptsize,gray] at (0,2.9,-0.9) {$\theta=0$: $\xi_+=(1,0)^{\mathsf T}$, $\xi_-=(0,1)^{\mathsf T}$ (phase convention)};
+\end{tikzpicture}

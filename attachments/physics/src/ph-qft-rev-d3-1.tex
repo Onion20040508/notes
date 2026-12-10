@@ -1,0 +1,59 @@
+% ADDED figure (2026-12-09): PHY 513 final review by technique, block D3: the Ward identity for Compton scattering; replacing eps_nu(k) by k_nu cancels the internal propagator of each diagram and leaves the one-vertex chain with sign + (s) and - (u)
+\tikzset{
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+  fline/.style={line width=0.8pt, black, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  pline/.style={line width=0.8pt, black, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+  kline/.style={line width=0.8pt, figO, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+}
+\providecommand{\slashed}[1]{\mathord{\ooalign{$#1$\cr\hidewidth$/$\hidewidth\cr}}}
+\begin{tikzpicture}[font=\small]
+  % ---------- (a) s-channel with eps(k) -> k
+  \begin{scope}
+    \coordinate (a) at (0,-0.75); \coordinate (b) at (0,0.75);
+    \draw[fline] (0,-2.0)--(a); \draw[fline] (a)--(b); \draw[fline] (b)--(0,2.0);
+    \draw[kline] (-1.6,-1.8)--(a); \draw[pline] (b)--(1.6,1.8);
+    \node[fdv] at (a) {}; \node[fdv] at (b) {};
+    \node[fdlab, left, text=figO] at (-1.6,-1.8) {$\epsilon_\nu(k)\to k_\nu$};
+    \node[fdlab, right] at (1.6,1.8) {$\epsilon^*_\mu(k')$};
+    \node[fdlab, below] at (0,-2.0) {$u(p)$}; \node[fdlab, above] at (0,2.0) {$\bar u(p')$};
+    \node[fdlab, right] at (0.05,0) {$p+k$};
+    \node[fdlab, right] at (0.05,-0.9) {$\nu$}; \node[fdlab, left] at (-0.05,0.9) {$\mu$};
+    \node[font=\footnotesize] at (0,-2.75) {(a) $s$-channel};
+  \end{scope}
+  \node[align=center, font=\footnotesize] at (2.9,0.25) {$\slashed k\,u(p)$ cancels\\ $\frac{1}{(p+k)^2-m^2}$};
+  \draw[->, >=Stealth, line width=0.7pt] (2.2,-0.35)--(3.6,-0.35);
+  \begin{scope}[xshift=5.0cm]
+    \coordinate (v) at (0,0);
+    \draw[fline] (0,-1.6)--(v); \draw[fline] (v)--(0,1.6); \draw[pline] (v)--(1.4,1.2);
+    \node[fdv] at (v) {};
+    \node[fdlab, below] at (0,-1.6) {$u(p)$}; \node[fdlab, above] at (0,1.6) {$\bar u(p')$};
+    \node[fdlab, right] at (1.4,1.2) {$\epsilon^*_\mu(k')$}; \node[fdlab, right] at (0.05,-0.2) {$\mu$};
+    \node at (-0.9,0) {\large $+$};
+  \end{scope}
+  % ---------- (b) u-channel with eps(k) -> k
+  \begin{scope}[xshift=8.6cm]
+    \coordinate (a) at (0,-0.85); \coordinate (b) at (0,0.85);
+    \draw[fline] (0,-2.0)--(a); \draw[fline] (a)--(b); \draw[fline] (b)--(0,2.0);
+    \draw[kline] (-1.7,-0.9)--(b); \draw[pline] (a)--(1.8,-0.25);
+    \node[fdv] at (a) {}; \node[fdv] at (b) {};
+    \node[fdlab, left, text=figO] at (-1.7,-0.9) {$\epsilon_\nu(k)\to k_\nu$};
+    \node[fdlab, right] at (1.8,-0.25) {$\epsilon^*_\mu(k')$};
+    \node[fdlab, below] at (0,-2.0) {$u(p)$}; \node[fdlab, above] at (0,2.0) {$\bar u(p')$};
+    \node[fdlab, right] at (0.05,0.4) {$p-k'=p'-k$};
+    \node[fdlab, left] at (-0.05,-1.0) {$\mu$}; \node[fdlab, right] at (0.05,1.0) {$\nu$};
+    \node[font=\footnotesize] at (0,-2.75) {(b) $u$-channel};
+  \end{scope}
+  \node[align=center, font=\footnotesize] at (12.3,0.25) {$\bar u(p')\slashed k$ cancels\\ $\frac{1}{(p'-k)^2-m^2}$};
+  \draw[->, >=Stealth, line width=0.7pt] (11.6,-0.35)--(13.0,-0.35);
+  \begin{scope}[xshift=14.4cm]
+    \coordinate (v) at (0,0);
+    \draw[fline] (0,-1.6)--(v); \draw[fline] (v)--(0,1.6); \draw[pline] (v)--(1.4,1.2);
+    \node[fdv] at (v) {};
+    \node[fdlab, below] at (0,-1.6) {$u(p)$}; \node[fdlab, above] at (0,1.6) {$\bar u(p')$};
+    \node[fdlab, right] at (1.4,1.2) {$\epsilon^*_\mu(k')$}; \node[fdlab, right] at (0.05,-0.2) {$\mu$};
+    \node at (-0.9,0) {\large $-$};
+  \end{scope}
+  \node[font=\footnotesize, align=center] at (7.6,-3.6) {sum: $+\,\bar u(p')\gamma^\mu u(p)-\bar u(p')\gamma^\mu u(p)=0$ \quad (with a relative $-$ between (a) and (b) it would be $2\,\bar u(p')\gamma^\mu u(p)\neq0$)};
+\end{tikzpicture}

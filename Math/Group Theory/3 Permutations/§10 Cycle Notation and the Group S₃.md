@@ -68,7 +68,9 @@ tags: [group-theory, math493]
 >
 > Reading the table: every row and column is a permutation of the six elements (a consequence of [[§2 First Consequences of the Axioms#^prop-2-1|cancellation]], [[§2 First Consequences of the Axioms#^cor-2-8|§2.8]]); the upper-left $2 \times 2$ block shows $\{e, (1\,2)\}$ is closed; the lower-right $2 \times 2$ block, together with the first row and column, shows $\{e, (1\,2\,3), (1\,3\,2)\}$ is closed; and the table is not symmetric about the diagonal, which is non-commutativity made visible.
 >
-> *Source: WS 2.4; board 9/2*
+> *Source: WS 2.4 · Lecture 2, board*
+>
+> *Pinter: Chapter 7*
 
 ^ex-10-1
 

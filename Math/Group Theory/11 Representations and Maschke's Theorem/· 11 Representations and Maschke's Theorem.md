@@ -7,7 +7,7 @@ tags: [chapter, group-theory]
 # 11 Representations and Maschke's Theorem
 ↑ [[Group Theory]]
 
-*Source: Lecture and Worksheet 13 (Mon Nov 2). Part II, Representation Theory, begins here.*
+*Lectures 26–28, Worksheets 13–14 and Problem Sets 8–9.* Part II, Representation Theory, begins here.
 
 So far groups have acted on sets. Representation theory studies groups acting on vector spaces by linear maps. Many groups come to us this way ($GL_n(k)$, the symmetries of a cube acting on $\mathbb{R}^3$), and every action on a set produces one (the permutation representations of [[§61 Representations and Subrepresentations|§61]]). The lecture's remark: representation theory is good exercise because it mixes three kinds of objects, group elements, vectors and scalars, and one has to keep track of which is which.
 

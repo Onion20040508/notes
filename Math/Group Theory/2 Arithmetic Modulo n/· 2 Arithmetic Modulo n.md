@@ -7,7 +7,7 @@ tags: [chapter, group-theory]
 # 2 Arithmetic Modulo n
 ↑ [[Group Theory]]
 
-*Source: Worksheet 1 (the examples $\mathbb{Z}/n\mathbb{Z}$ and $U_n$) and class discussion (Wed Sept 2, Fri Sept 4); [[493 Problem Set 1#^hw-1-6|PS 1.6]]. Euclid's lemma, unique factorization and the Chinese remainder theorem are supplementary (cf. Pinter, MATH 412).*
+*Lectures 1–3, Worksheet 1 and Problem Set 1.* Euclid's lemma, unique factorization and the Chinese remainder theorem are supplementary (cf. Pinter, MATH 412).
 
 The integers modulo $n$ are the first family of finite groups. This chapter builds $\mathbb{Z}/n\mathbb{Z}$ ([[§7 The Group ℤ∕nℤ#^def-7-2|Def. §7.2]]) from congruence and proves its operation well defined; the [[§7 The Group ℤ∕nℤ#^lem-7-2|Descent Lemma]] used there is the template for every later well-definedness argument. It then determines which classes are invertible, giving the unit groups $U_n$ ([[§8 Invertibility and Unit Groups#^def-8-4|Def. §8.4]]), and assembles the number theory used later: [[§8 Invertibility and Unit Groups#^lem-8-3|Euclid's lemma]], [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-1|unique factorization]], and the [[§9 Unique Factorization and the Chinese Remainder Theorem#^thm-9-2|Chinese remainder theorem]].
 

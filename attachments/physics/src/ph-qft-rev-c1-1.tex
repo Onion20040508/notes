@@ -1,0 +1,15 @@
+% ADDED figure (2026-12-09): review booklet (final review by technique), block C1, derivation (b): the square [0,t]^2 cut by the diagonal into the two orderings of t1, t2.
+\begin{tikzpicture}[>=Stealth,font=\small,scale=1.0]
+  \fill[figB!14] (0,0)--(3,0)--(3,3)--cycle;
+  \fill[figO!14] (0,0)--(0,3)--(3,3)--cycle;
+  \draw[->,gray] (-0.2,0)--(3.6,0) node[right,black]{$t_1$};
+  \draw[->,gray] (0,-0.2)--(0,3.6) node[above,black]{$t_2$};
+  \draw[line width=0.7pt] (0,0) rectangle (3,3);
+  \draw[line width=0.9pt, figR, densely dashed] (0,0)--(3,3);
+  \node[below] at (3,0){\scriptsize$t$}; \node[left] at (0,3){\scriptsize$t$}; \node[below left] at (0,0){\scriptsize$0$};
+  \node[figR,anchor=south west] at (3.0,3.0){\scriptsize$t_1=t_2$};
+  \node[figB,align=center] at (2.05,0.85){\scriptsize$t_1>t_2$\\[-1pt]\scriptsize$H_I(t_1)H_I(t_2)$};
+  \node[figO!80!black,align=center] at (0.85,2.35){\scriptsize$t_2>t_1$\\[-1pt]\scriptsize$H_I(t_2)H_I(t_1)$};
+  \node[align=left,anchor=west] at (4.3,2.1){\small on both triangles $T\{H_I(t_1)H_I(t_2)\}$\\ \small is the product with the later time left,\\ \small so the two halves give the same integral:};
+  \node[anchor=west] at (4.3,0.9){$\displaystyle\int_0^t\!dt_1\!\int_0^{t_1}\!dt_2\,H_1H_2=\tfrac12\int_0^t\!\!\int_0^t\!dt_1dt_2\,T\{H_1H_2\}$};
+\end{tikzpicture}

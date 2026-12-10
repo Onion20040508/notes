@@ -106,7 +106,7 @@ This rules out a large part of the table.
 > |  | $5$ | $1, 16$ |
 > For each of these orders and each prime, some $n_p > 1$ is allowed, so the Sylow test alone does not rule them out. (The lecture also corrected the slides: $18 = 2 \cdot 3^2$ should be marked $\diamondsuit 3$, since $n_3 \mid 2$ and $n_3 \equiv 1 \pmod 3$ force $n_3 = 1$.)
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
 
 ^ex-56-2
 

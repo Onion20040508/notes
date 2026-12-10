@@ -521,7 +521,7 @@ The **standard flag** $\mathcal{F}_0$ has $V_i = \langle e_1, \ldots, e_i \rangl
 >
 > *(Not from class.)* Checked by computer for $p = 2$ and $p = 3$: $3$ and $4$ flags for $n = 2$, and $21$ and $52$ for $n = 3$, with orbits of exactly these sizes, each containing exactly one flag $w\mathcal{F}_0$.
 >
-> *Source: office hours 11/4*
+> *Source: office hours, Week 10*
 
 ^ex-55-5
 

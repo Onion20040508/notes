@@ -159,7 +159,7 @@ So a character is determined by one value per conjugacy class, which is much les
 > *(Not from class.)* Checking WS 15.6 against the table, with class sizes $1, 3, 2$: $\frac{1}{6}(3 + 3 \cdot 1 + 2 \cdot 0) = 1 = \dim (\mathbb{R}^3)^{S_3}$, the line $\mathbb{R}(1,1,1)$; $\frac{1}{6}(2 + 0 - 2) = 0$ for $U$; and $\frac16(1 - 3 + 2) = 0$ for the sign representation, as in Examples [[§66 Invariant Vectors#^ex-66-3|§66.3]] and [[§66 Invariant Vectors#^ex-66-4|§66.4]].
 > *$S_3$ thread:* previous Example [[§66 Invariant Vectors#^ex-66-4|§66.4]]; next Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]].
 >
-> *Source: lecture 11/9; the check not from class*
+> *Source: Lecture 29 · the check not from lecture*
 
 ^ex-67-1
 

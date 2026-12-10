@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§63 Invariant Inner Products and Maschke over ℝ]] · ↑ [[· 11 Representations and Maschke's Theorem]] · [[§65 Simple Representations]] →
 
-*Source: Lecture (Fri Nov 6); the MATH 420 slides *Complex inner products*, posted for this course. Reference for the linear algebra: Axler, Linear Algebra Done Right, Ch. 6.*
+*Stage: representations — The complex analogue of inner products: sesquilinear and positive definite Hermitian forms, with orthogonal projections and orthonormal bases. Averaging then shows that a finite group acts on $\mathbb{C}^n$ by unitary matrices in a suitable basis.*
+
+*Source: Lecture 28; the MATH 420 slides *Complex inner products*, posted for this course. Reference for the linear algebra: Axler, *Linear Algebra Done Right*, Ch. 6.*
 
 Over $\mathbb{C}$ the averaging argument of [[§63 Invariant Inner Products and Maschke over ℝ|§63]] needs a replacement for the inner product, because no bilinear form on a nonzero complex vector space is positive definite. This section sets up the replacement: sesquilinear and Hermitian forms, their matrices, orthogonal projection, and orthonormal bases by Gram–Schmidt. With a positive definite Hermitian form in place of the inner product, a finite group acts on a finite-dimensional complex representation by unitary matrices in a suitable basis; this is stated in the remark *Why Not Bilinear, and Unitary Matrices* and proved, by the same averaging, in Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-5|§64.5]].
 

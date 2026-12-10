@@ -1,0 +1,34 @@
+% ADDED figure (2026-12-09): PHY 513 final review by technique, block D4: Casimir's trick for Bhabha scattering; the spin sums join each column spinor to the row spinor of the same momentum; a squared diagram closes into two loops (two traces), the interference into one loop (one trace)
+\providecommand{\slashed}[1]{\mathord{\ooalign{$#1$\cr\hidewidth$/$\hidewidth\cr}}}
+\begin{tikzpicture}[font=\small, >=Stealth,
+  bM/.style={draw=figB, line width=0.8pt, fill=figB!8, rounded corners=2pt, minimum height=0.7cm, inner sep=3pt, font=\footnotesize},
+  bC/.style={draw=figR, line width=0.8pt, fill=figR!8, rounded corners=2pt, minimum height=0.7cm, inner sep=3pt, font=\footnotesize},
+  cn/.style={line width=0.9pt, figO},
+  cl/.style={font=\scriptsize, text=figO, inner sep=1.5pt}]
+  % ---------- (a) |M_s|^2: two loops
+  \node[anchor=west, font=\footnotesize] at (-0.4,1.0) {(a) $\sum|\mathcal M_s|^2$: each fermion line closes on itself $\Rightarrow$ two loops, $\mathrm{tr}[\cdots]\times\mathrm{tr}[\cdots]$};
+  \node[bM] (a1) at (1.2,0) {$\bar u(p')\gamma^\mu v(k')$};
+  \node[bC] (a2) at (4.6,0) {$\bar v(k')\gamma^\nu u(p')$};
+  \draw[cn] (a1.east)--node[cl, above]{$\slashed k'-m$}(a2.west);
+  \draw[cn] (a2.east)--++(0.3,0)--++(0,-0.75)-|($(a1.west)+(-0.3,0)$)--(a1.west);
+  \node[cl] at (2.9,-0.95) {$\slashed p'+m$};
+  \node at (6.95,0) {$\times$};
+  \node[bM] (a3) at (9.3,0) {$\bar v(k)\gamma_\mu u(p)$};
+  \node[bC] (a4) at (12.6,0) {$\bar u(p)\gamma_\nu v(k)$};
+  \draw[cn] (a3.east)--node[cl, above]{$\slashed p+m$}(a4.west);
+  \draw[cn] (a4.east)--++(0.3,0)--++(0,-0.75)-|($(a3.west)+(-0.3,0)$)--(a3.west);
+  \node[cl] at (10.95,-0.95) {$\slashed k-m$};
+  % ---------- (b) M_s M_t^*: one loop
+  \node[anchor=west, font=\footnotesize] at (-0.4,-1.9) {(b) $\sum\mathcal M_s\mathcal M_t^\ast$: the two diagrams join the spinors differently $\Rightarrow$ one loop, one trace with eight $\gamma$'s};
+  \node[bM] (b1) at (1.2,-2.9) {$\bar u(p')\gamma^\mu v(k')$};
+  \node[bC] (b2) at (4.75,-2.9) {$\bar v(k')\gamma_\nu v(k)$};
+  \node[bM] (b3) at (8.2,-2.9) {$\bar v(k)\gamma_\mu u(p)$};
+  \node[bC] (b4) at (11.6,-2.9) {$\bar u(p)\gamma^\nu u(p')$};
+  \draw[cn] (b1.east)--node[cl, above]{$\slashed k'-m$}(b2.west);
+  \draw[cn] (b2.east)--node[cl, above]{$\slashed k-m$}(b3.west);
+  \draw[cn] (b3.east)--node[cl, above]{$\slashed p+m$}(b4.west);
+  \draw[cn] (b4.east)--++(0.3,0)--++(0,-0.75)-|($(b1.west)+(-0.3,0)$)--(b1.west);
+  \node[cl] at (6.45,-3.85) {$\slashed p'+m$};
+  % legend
+  \node[anchor=west, font=\scriptsize, align=left] at (-0.4,-4.55) {blue: bilinears of $\mathcal M$; red: bilinears of $\mathcal M^\ast$ (each reversed, new index); orange: a spin sum $\sum_s w\bar w=\slashed q\pm m$ ($+$ for $u$, $-$ for $v$)};
+\end{tikzpicture}

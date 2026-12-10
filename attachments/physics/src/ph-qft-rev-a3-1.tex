@@ -1,0 +1,20 @@
+% figure (2026-12-09): the SO(2) symmetry of HW12 P3 as a rotation of (phi_A, phi_B); infinitesimal delta phi tangent to the circle, finite e^{alpha T}; phi_C not rotated (PHY 513 HW12 P3(b)-(c); review booklet block A3; ADDED)
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ax/.style={black!50, line width=0.5pt, ->}, lab/.style={font=\footnotesize, inner sep=2pt}}
+  \def\R{2.4}\def\th{58}\def\al{36}
+  \draw[ax] (-0.6,0)--(3.4,0) node[below] {$\phi_A$};
+  \draw[ax] (0,-0.6)--(0,3.1) node[left] {$\phi_B$};
+  \draw[black!35, densely dashed, line width=0.6pt] (\R,0) arc (0:90:\R);
+  \node[black!55, lab, anchor=west] at ({\R+0.05},0.22) {$\phi_A^2+\phi_B^2$ fixed};
+  % original and rotated field
+  \draw[figB, line width=1.2pt, ->] (0,0) -- ({\R*cos(\th)},{\R*sin(\th)}) node[anchor=south east, inner sep=3pt, fill=white] {$(\phi_A,\phi_B)$};
+  \draw[figR, line width=1.2pt, ->] (0,0) -- ({\R*cos(\th-\al)},{\R*sin(\th-\al)}) node[anchor=west, inner sep=3pt, align=left, fill=white] {$(\phi_A\cos\alpha+\phi_B\sin\alpha,$\\ $\ -\phi_A\sin\alpha+\phi_B\cos\alpha)$};
+  % angle alpha, clockwise
+  \draw[->, line width=0.7pt] ({0.95*cos(\th)},{0.95*sin(\th)}) arc (\th:\th-\al:0.95);
+  \node[lab] at ({1.2*cos(\th-\al/2)},{1.2*sin(\th-\al/2)}) {$\alpha$};
+  % infinitesimal variation: tangent, clockwise
+  \draw[figO, line width=1.1pt, ->] ({\R*cos(\th)},{\R*sin(\th)}) -- ++({0.9*sin(\th)},{-0.9*cos(\th)});
+  \node[figO, lab, anchor=west] at ({\R*cos(\th)+0.9*sin(\th)},{\R*sin(\th)-0.9*cos(\th)+0.12}) {$\delta(\phi_A,\phi_B)=\alpha(\phi_B,-\phi_A)$};
+  % phi_C note and matrix
+  \node[lab, align=left, anchor=north west] at (-0.6,-0.85) {$e^{\alpha T}=\begin{pmatrix}\cos\alpha&\sin\alpha\\-\sin\alpha&\cos\alpha\end{pmatrix}$,\quad $T=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$;\quad $\phi_C\to\phi_C$ (not rotated)};
+\end{tikzpicture}

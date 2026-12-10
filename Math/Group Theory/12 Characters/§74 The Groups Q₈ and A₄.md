@@ -563,7 +563,7 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 > | $\rho_{\omega^2}$ | $1$ | $1$ | $\omega^2$ | $\omega$ |
 > | $U$ | $3$ | $-1$ | $0$ | $0$ |
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-74-11
 
@@ -589,6 +589,6 @@ The problem set points to Problem 5.2 for this part. That problem gives the gene
 > 2. $V_2$ is the space $U$ of Proposition [[§74 The Groups Q₈ and A₄#^prop-74-10|§74.10]], for $k = \mathbb{C}$. It stays simple on $A_4$.
 > 3. The two-dimensional simple representation of $S_4$ (Proposition [[§73 The Character Table of S₄#^prop-73-8|§73.8]]) has the values $2$, $2$, $-1$, $-1$ on $A_4$, because both $C_+$ and $C_-$ consist of $3$-cycles. This is $\rho_\omega + \rho_{\omega^2}$, since $\omega + \omega^2 = -1$. Representations of $A_4$ with the same character are isomorphic (Corollary [[§71 The Character Table#^cor-71-12|§71.12]]), so on $A_4$ it is isomorphic to $\rho_\omega \oplus \rho_{\omega^2}$: a representation that is simple for $S_4$ and not simple for the subgroup $A_4$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-74-1
