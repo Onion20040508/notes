@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: inner products — Thread: functionals. On a Hilbert space every bounded functional is an inner product.*
 
+*Lectures 7 and 8.*
+
 ## Bounded Linear Functionals
 
 On $\mathbb{R}^n$ every linear functional is $x \mapsto a \cdot x$ for a unique vector $a$ (Example [[§3 Linear Maps, Convexity, and Linear Functionals#^ex-3-2|§3.2]]). The Riesz representation theorem says the same is true in any Hilbert space, once “linear functional” is replaced by the right notion.

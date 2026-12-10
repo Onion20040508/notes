@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Thread: functionals. The extension problem, with $\ell$ dominated by a positive homogeneous subadditive $p$.*
 
+*Lecture 1.*
+
 ## Positive Homogeneous Subadditive Functions
 
 > [!definition] Definition §5.1: Positive Homogeneous

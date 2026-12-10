@@ -7,12 +7,16 @@ tags: [group-theory, math493]
 ---
 ← [[§17 Cyclic Groups]] · ↑ [[· 4 Homomorphisms and Isomorphisms]] · [[§19 S₃, ℤ∕nℤ and Uₙ]] →
 
+*Stage: groups — Automorphisms and conjugation, the set $\operatorname{Hom}(G, H)$ with pointwise products, and the universal property of the direct product. A group is abelian exactly when multiplication, inversion or squaring is a homomorphism.*
+
 *Reference: Pinter Ch. 4, Ex. G (direct products); Ch. 13, Ex. I (conjugate elements).*
 
 > [!definition] Definition §18.1: Automorphisms; $\operatorname{Aut}(G)$
 > An **automorphism** of a group $G$ is an isomorphism $G \to G$. The set of all automorphisms is written $\operatorname{Aut}(G)$; it is a group under composition (compositions and inverses of isomorphisms are isomorphisms, and $\operatorname{id}_G$ is the identity), a subgroup of $S_G$.
 >
 > *Source: WS 11.4*
+>
+> *Pinter: Chapter 9, Exercise I4; Chapter 16, Exercise D1*
 
 ^def-18-1
 
@@ -29,6 +33,8 @@ tags: [group-theory, math493]
 > Elements $g, g' \in G$ are **conjugate** if $g' = aga^{-1}$ for some $a \in G$.
 >
 > *Source: WS 3*
+>
+> *Pinter: Chapter 13, Exercise I*
 
 ^def-18-3
 
@@ -38,7 +44,9 @@ tags: [group-theory, math493]
 > [!definition] Definition §18.4: Inner Automorphism
 > The maps $c_a$ are automorphisms of $G$ ([[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|Conjugation Is an Automorphism]], next); they are called the **inner automorphisms** of $G$.
 >
-> *Source: PS 1.2; attribution uncertain*
+> *Source: PS 1.2 · attribution uncertain*
+>
+> *Pinter: Chapter 16, Exercise D2*
 
 ^def-18-4
 
@@ -49,6 +57,8 @@ tags: [group-theory, math493]
 > 3. $c_a \circ c_b = c_{ab}$ for all $a, b \in G$; hence $a \mapsto c_a$ is a group homomorphism $G \to \operatorname{Aut}(G)$. Its image consists of the [[§18 Conjugation, Products, and Pointwise Products#^def-18-4|inner automorphisms]] of $G$.
 >
 > *Source: PS 1.2*
+>
+> *Pinter: Chapter 9, Exercise I3; Chapter 16, Exercises D2, D3 and D6*
 
 ^prop-18-1
 
@@ -77,14 +87,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: Earlier Occurrences of Conjugation
 > Conjugation is the operation behind the mixed hypothesis of [[§2 First Consequences of the Axioms#^prop-2-1|WS 1.1]] ($g h_1 = h_2 g$ says $h_2 = c_g(h_1)$) and behind the [[§12 Multiplying and Conjugating Cycles#^prop-12-1|relabeling of cycles]] in $S_n$ ($\sigma\,(a_1 \cdots a_r)\,\sigma^{-1} = (\sigma(a_1) \cdots \sigma(a_r))$, which is $c_\sigma$ applied to a cycle). In an abelian group every $c_a$ is the identity; the extent to which $c_a \neq \operatorname{id}$ measures non-commutativity.
 >
-> *Source: PS 1.2; WS 1.1; attribution uncertain*
+> *Source: PS 1.2 · WS 1.1 · attribution uncertain*
 
 ^rem-18-1
 
 > [!definition] Definition §18.5: $\operatorname{Hom}(G, H)$
 > For groups $G$ and $H$, let $\operatorname{Hom}(G, H)$ denote the set of all group homomorphisms $G \to H$.
 >
-> *Source: PS 1.3; attribution uncertain*
+> *Source: PS 1.3 · attribution uncertain*
 
 ^def-18-5
 
@@ -172,7 +182,9 @@ tags: [group-theory, math493]
 > 3. the inversion map $G \to G$, $g \mapsto g^{-1}$, is a homomorphism;
 > 4. the squaring map $G \to G$, $g \mapsto g^2$, is a homomorphism.
 >
-> *Source: PS 1.4(3); WS 3.4*
+> *Source: PS 1.4(3) · WS 3.4*
+>
+> *Pinter: Chapter 9, Exercise H3 (part 3); Chapter 14, Exercise C8 (part 4)*
 
 ^prop-18-4
 
@@ -218,7 +230,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Relation between PS 1.3(2) and PS 1.4(3)
 > Since $\nabla = \pi_1 \cdot \pi_2$, the failure of $\nabla$ to be a homomorphism for non-abelian $G$ is a special case of the failure of pointwise products in [[§18 Conjugation, Products, and Pointwise Products#^prop-18-2|PS 1.3(2)]]; and evaluating $\nabla$ at the pairs $(g,h), (g,h)$ reduces it to the condition $(gh)^2 = g^2 h^2$, which is the squaring map of [[§18 Conjugation, Products, and Pointwise Products#^prop-18-2|PS 1.3(2)]]. Both problems reduce to the same computation: $ghgh = gghh$ if and only if $gh = hg$.
 >
-> *Source: PS 1.3(2); PS 1.4(3)*
+> *Source: PS 1.3(2) · PS 1.4(3)*
 
 ^rem-18-2
 

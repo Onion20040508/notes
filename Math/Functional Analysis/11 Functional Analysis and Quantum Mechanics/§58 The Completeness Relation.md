@@ -9,6 +9,8 @@ tags: [functional-analysis, math556, companion]
 
 *Companion — Threads: dimension, completeness. $\sum_n |e_n\rangle\langle e_n| = \mathbf{1}$ holds strongly, not in norm.*
 
+*Companion; not from lecture.*
+
 The physicists' identity $\sum_n |e_n\rangle\langle e_n| = \mathbf{1}$ is Theorem [[§27 Orthonormal Sets and Bases#^thm-27-8|§27.8]] rewritten; the name “completeness relation” and the course's term “[[§27 Orthonormal Sets and Bases#^def-27-2|complete orthonormal set]]” refer to the same thing. What needs care is the sense in which an infinite sum of operators equals $\mathbf{1}$.
 
 ## Operators and Projections
@@ -43,7 +45,7 @@ The orthogonal projection $P_Y$ onto a closed subspace $Y$ of $H$ is Definition 
 
 > [!remark]- Connections
 > - Finite-dimensional version, $P_U = \sum_k |e_k\rangle\langle e_k|$: [[§22 Orthogonal Complements and Minimization Problems#^ladr-6-55|LADR 6.55]], [[§22 Orthogonal Complements and Minimization Problems#^ladr-6-57|LADR 6.57]].
-> - Used in Quantum Field Theory: completeness of a spin basis of $\mathbb C^2$, $\sum_s\xi^s\xi^{s\dagger} = \mathbb 1$, behind the spin sums of Dirac spinors — [[§C5a.10 Plane-Wave Solutions꞉ the Eigenvalue Problem, the Rest Frame and the Boost#^def-c5a-10-3|QFT Def. §C5a.10.3]], [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-7|QFT Theorem §C5a.12.7]].
+> - Used in Quantum Field Theory: completeness of a spin basis of $\mathbb C^2$, $\sum_s\xi^s\xi^{s\dagger} = \mathbb 1$, behind the spin sums of Dirac spinors — [[§C7.10 Plane-Wave Solutions꞉ the Eigenvalue Problem, the Rest Frame and the Boost#^def-c7-10-3|QFT Def. §C7.10.3]], [[§C7.12 Normalization and Spin Sums#^thm-c7-12-7|QFT Theorem §C7.12.7]].
 
 > [!example] Example §58.1: Parity
 > For a particle in the symmetric box $[-1,1]$, the parity operator $(\Pi\psi)(x) = \psi(-x)$ has the even and odd states as its eigenspaces, with eigenvalues $+1$ and $-1$. By Proposition [[§25 Projection and Orthogonal Decomposition#^prop-25-9|§25.9]] these eigenspaces are closed and orthogonal, and $L^2[-1,1] = E \oplus O$, where $E$ and $O$ are the subspaces of even and of odd functions. Writing $P_E$, $P_O$ for the orthogonal projections, $P_E + P_O = \mathbf{1}$ and $\Pi = P_E - P_O$: the simplest resolution of the identity, with two projections, and the simplest spectral decomposition. It is why energy eigenstates of a symmetric potential can be chosen even or odd.

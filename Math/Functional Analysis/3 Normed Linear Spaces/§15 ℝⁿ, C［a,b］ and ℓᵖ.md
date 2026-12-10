@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Examples revisited. $\mathbb{R}^n$, $C[a,b]$ and, ahead of its definition, $\ell^p$ in Chapter 3.*
 
+*Examples from the chapter's lectures, collected here.*
+
 ## ℝⁿ
 
 The functions $p_1, p_2, p_3$ of Chapter 2 become the norms $\|\cdot\|_2$, $\|\cdot\|_\infty$, $\|\cdot\|_1$, joined by $\|\cdot\|_p$; their unit balls are the pictures of the norms ([[§11 Normed Linear Spaces#^rem-11-2|remark]]). The plane separates algebraic from metric interior points and shows completion as closure. All norms on $\mathbb{R}^n$ are equivalent, and $\mathbb{R}^n$ is complete under each: the two facts that fail in infinite dimensions.

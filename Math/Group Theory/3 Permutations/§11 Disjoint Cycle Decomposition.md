@@ -7,19 +7,25 @@ tags: [group-theory, math493]
 ---
 ← [[§10 Cycle Notation and the Group S₃]] · ↑ [[· 3 Permutations]] · [[§12 Multiplying and Conjugating Cycles]] →
 
+*Stage: groups — Every permutation is a product of disjoint cycles, unique up to order. Disjoint cycles commute and an $r$-cycle has order $r$, so inverses, powers and the order (the lcm of the cycle lengths) can be read off the decomposition.*
+
 *Reference: Pinter Ch. 8.*
 
 > [!definition] Definition §11.1: Disjoint Cycles
 > Two cycles $(a_1\ \cdots\ a_r)$ and $(b_1\ \cdots\ b_s)$ are **disjoint** if they move no common element: $\{a_i\} \cap \{b_j\} = \varnothing$. More generally, a family of cycles is disjoint if no element of $\{1, \ldots, n\}$ appears in two of them.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 8*
 
 ^def-11-1
 
 > [!theorem] Lemma §11.1: An $r$-Cycle Has Order $r$
 > An $r$-cycle $c = (a_1\ \cdots\ a_r)$ has order $r$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 8, Exercise F2*
 
 ^lem-11-1
 
@@ -33,7 +39,9 @@ tags: [group-theory, math493]
 > [!theorem] Lemma §11.2: Disjoint Cycles Commute
 > If $c$ and $d$ are disjoint cycles, then $cd = dc$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 8*
 
 ^lem-11-2
 
@@ -47,7 +55,7 @@ tags: [group-theory, math493]
 > [!theorem] Theorem §11.3: Disjoint Cycle Decomposition
 > Every $\sigma \in S_n$ is a product of disjoint cycles. The decomposition is unique up to the order of the factors and the choice of starting point within each cycle (with fixed points either omitted or written as $1$-cycles).
 >
-> *Source: cf. Pinter Ch. 8, Thm. 1*
+> *Pinter: Chapter 8, Theorem 1*
 
 ^thm-11-3
 
@@ -73,7 +81,7 @@ tags: [group-theory, math493]
 >
 > with $2$ fixed and omitted. Its inverse reverses each loop: $\sigma^{-1} = (1\,4\,5)(3\,6\,7)$. A single loop through all of $\{1,2,3,4\}$, such as $(2\,3\,1\,4)$, unrolls to $2\mapsto3,\ 3\mapsto1,\ 1\mapsto4,\ 4\mapsto2$; by convention it is written starting at its smallest entry, $(1\,4\,2\,3)$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-11-1
 
@@ -90,7 +98,7 @@ tags: [group-theory, math493]
 > 2. $\sigma^m = c_1^m c_2^m \cdots c_k^m$ for all $m \in \mathbb{Z}$.
 > 3. The order of $\sigma$ is $\operatorname{lcm}(r_1, \ldots, r_k)$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
 
 ^prop-11-4
 

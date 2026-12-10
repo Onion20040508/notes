@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§30 Orbit–Stabilizer]] · ↑ [[· 6 Group Actions, Cosets, and Lagrange's Theorem]] · [[§32 Linear Groups, the Cube, S₃ and A₄]] →
 
-*Reference: Not treated in Pinter.*
+*Stage: actions — $G$ acts transitively on the left cosets $G/H$ by left multiplication, and $H$ is the stabilizer of $eH$; so every subgroup is a point stabilizer of some transitive action.*
+
+*Reference: Pinter Ch. 16, Ex. G.*
 
 *Source: Worksheet 5.*
 
@@ -20,6 +22,8 @@ tags: [group-theory, math493]
 > Thus for every subgroup $H$ there is a set with a transitive $G$-action containing a point whose stabilizer is $H$.
 >
 > *Source: WS 5.4*
+>
+> *Pinter: Chapter 16, Exercises G1–G2 (part 1)*
 
 ^prop-31-1
 

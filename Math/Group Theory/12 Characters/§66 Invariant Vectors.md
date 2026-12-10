@@ -7,9 +7,11 @@ tags: [group-theory, math493]
 ---
 ← [[§65 Simple Representations]] · ↑ [[· 12 Characters]] · [[§67 Characters of Representations]] →
 
-*Source: Lecture and Worksheet 15 (Mon Nov 9); Problem Set 8, Problem 8.5 (submitted Thu Nov 5) for the trace; lecture of Wed Nov 11 for two more descriptions of the trace. Reference: Axler, *Linear Algebra Done Right* (projections, trace).*
+*Stage: characters — The trace and the invariant vectors $V^G$: averaging over $G$ is an idempotent onto $V^G$, so $\dim V^G$ is the average of $\operatorname{Tr}\rho_V(g)$ over $G$. For permutation representations this recovers Burnside's lemma.*
 
-A representation always contains the vectors that no element of $G$ moves. For a finite group with $|G| \neq 0$ in the field, averaging over $G$ is an idempotent onto these vectors. So they split off as a direct summand, and the dimension of that summand is the average of the traces of the matrices $\rho_V(g)$. Worksheet 15 opens with the linear algebra: idempotents (Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-2|§62.2]]) and WS 15.1, that an idempotent splits $V$ as kernel $\oplus$ image (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]). Both are in [[§62 Direct Sums and Maschke's Theorem|§62]], with the proof from Problem Set 9 and the lecture's remark on what needs a basis. This section starts with the trace: of a matrix (Problem Set 8, Problem 8.5), of a linear map and of an idempotent, and two further descriptions of it from the lecture of 11/11.
+*Source: Lecture 29 and Worksheet 15; Problem Set 8, Problem 8.5 (submitted Thu Nov 5) for the trace; Lecture 30 for two more descriptions of the trace. Reference: Axler, *Linear Algebra Done Right* (projections, trace).*
+
+A representation always contains the vectors that no element of $G$ moves. For a finite group with $|G| \neq 0$ in the field, averaging over $G$ is an idempotent onto these vectors. So they split off as a direct summand, and the dimension of that summand is the average of the traces of the matrices $\rho_V(g)$. Worksheet 15 opens with the linear algebra: idempotents (Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-2|§62.2]]) and WS 15.1, that an idempotent splits $V$ as kernel $\oplus$ image (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]]). Both are in [[§62 Direct Sums and Maschke's Theorem|§62]], with the proof from Problem Set 9 and the lecture's remark on what needs a basis. This section starts with the trace: of a matrix (Problem Set 8, Problem 8.5), of a linear map and of an idempotent, and two further descriptions of it from Lecture 30.
 
 ## The Trace
 
@@ -57,7 +59,7 @@ A representation always contains the vectors that no element of $G$ moves. For a
 >
 > The matrices $AB$ and $BA$ have different sizes, but $\operatorname{Tr}(AB) = 11 = 3 + 8 = \operatorname{Tr}(BA)$, as Proposition [[§66 Invariant Vectors#^prop-66-1|§66.1]] says.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-66-1
 
@@ -118,7 +120,7 @@ A representation always contains the vectors that no element of $G$ moves. For a
 > [!definition] Definition §66.2: Trace of a Linear Map
 > Let $V$ be a finite-dimensional vector space over $k$ and $T: V \to V$ linear. The **trace** $\operatorname{Tr}(T) \in k$ is the trace (Definition [[§66 Invariant Vectors#^def-66-1|§66.1]]) of the matrix of $T$ in a basis of $V$.
 >
-> *Source: not from class; used in WS 15*
+> *Source: not from lecture · used in WS 15*
 
 ^def-66-2
 
@@ -131,7 +133,7 @@ A representation always contains the vectors that no element of $G$ moves. For a
 > 1. The trace of a linear map $T: V \to V$ (Definition [[§66 Invariant Vectors#^def-66-2|§66.2]]) does not depend on the basis used to compute it.
 > 2. $\operatorname{Tr}(aT + bT') = a\operatorname{Tr}(T) + b\operatorname{Tr}(T')$ for linear maps $T, T': V \to V$ and $a, b \in k$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-66-4
 
@@ -153,7 +155,7 @@ A representation always contains the vectors that no element of $G$ moves. For a
 >
 > In particular, if $\mathbb{Q} \subseteq k$, then $\operatorname{Tr}(\pi) = \dim \operatorname{Im}\pi$.
 >
-> *Source: WS 15.2; worksheet session 11/9*
+> *Source: WS 15.2 · Lecture 29 (worksheet session)*
 
 ^prop-66-5
 
@@ -175,13 +177,13 @@ A representation always contains the vectors that no element of $G$ moves. For a
 > [!example] Example §66.2: The Trace Sees the Dimension Only Modulo $p$
 > Over $\mathbb{F}_2$, the identity map of $\mathbb{F}_2^2$ is idempotent with image of dimension $2$, but its trace is $1 + 1 = 0$. In general, over a field of characteristic $p$, Proposition [[§66 Invariant Vectors#^prop-66-5|§66.5]] determines $\dim \operatorname{Im}\pi$ only modulo $p$. This is why Worksheet 15 assumes $\mathbb{Q} \subseteq k$: then $r \cdot 1_k = r$, and the trace recovers the dimension (the remark *Why the Field Should Contain $\mathbb{Q}$* below).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-66-2
 
 ## Two More Descriptions of the Trace
 
-The trace of a linear map $A: V \to V$ of a finite-dimensional vector space is $\sum_i A_{ii}$, computed in any basis of $V$, and $\operatorname{Tr}(SAS^{-1}) = \operatorname{Tr}(A)$ (Definition [[§66 Invariant Vectors#^def-66-2|§66.2]], Corollary [[§66 Invariant Vectors#^cor-66-2|§66.2]]). This definition does not depend on the basis, but it uses one. In answer to the question whether a basis is needed to make sense of the trace, the lecture of 11/11 recalled the definition and stated two further descriptions of the trace, without proof. They are written here for $n \times n$ matrices over a field $k$; for a linear map, take its matrix in any basis.
+The trace of a linear map $A: V \to V$ of a finite-dimensional vector space is $\sum_i A_{ii}$, computed in any basis of $V$, and $\operatorname{Tr}(SAS^{-1}) = \operatorname{Tr}(A)$ (Definition [[§66 Invariant Vectors#^def-66-2|§66.2]], Corollary [[§66 Invariant Vectors#^cor-66-2|§66.2]]). This definition does not depend on the basis, but it uses one. In answer to the question whether a basis is needed to make sense of the trace, Lecture 30 recalled the definition and stated two further descriptions of the trace, without proof. They are written here for $n \times n$ matrices over a field $k$; for a linear map, take its matrix in any basis.
 
 > [!theorem] Proposition §66.6: The Trace Is the Coefficient of $t$ in $\det(I + tA)$
 > Let $A$ be an $n \times n$ matrix over $k$. Then $\det(I + tA)$ is a polynomial in $t$ with constant term $1$, and its coefficient of $t$ is $\operatorname{Tr}(A)$:
@@ -192,7 +194,7 @@ The trace of a linear map $A: V \to V$ of a finite-dimensional vector space is $
 >
 > Over $\mathbb{R}$, this says $\operatorname{Tr}(A) = \dfrac{d}{dt}\det(I + tA)\Big|_{t=0}$.
 >
-> *Source: lecture 11/11 (stated)*
+> *Source: Lecture 30 (stated)*
 
 ^prop-66-6
 
@@ -225,7 +227,7 @@ In physical terms: if a material is distorted so that the point at position $x$ 
 
 ![[m493-68-3.svg]]
 
-*(The lecture of 11/11 drew the unit square and its slightly distorted image, with $e_1$ moved to $e_1 + tAe_1$; the matrix, the numbers and the labels are added.)* Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]] for $n = 2$ over $\mathbb{R}$, where $\det(I + tA) = (1 + ta_{11})(1 + ta_{22}) - t^2a_{12}a_{21} = 1 + t\operatorname{Tr}A + t^2\det A$ is the area of the image of the unit square under $I + tA$ (for small $t$). To first order in $t$ the area changes only through the stretches $ta_{11}$ and $ta_{22}$ of the two sides; the off-diagonal entries tilt the sides and change the area only at order $t^2$. For the matrix shown and $t = \frac14$: $1 + 0.4 + 0.028125 = 1.428125$.
+*(Lecture 30 drew the unit square and its slightly distorted image, with $e_1$ moved to $e_1 + tAe_1$; the matrix, the numbers and the labels are added.)* Proposition [[§66 Invariant Vectors#^prop-66-6|§66.6]] for $n = 2$ over $\mathbb{R}$, where $\det(I + tA) = (1 + ta_{11})(1 + ta_{22}) - t^2a_{12}a_{21} = 1 + t\operatorname{Tr}A + t^2\det A$ is the area of the image of the unit square under $I + tA$ (for small $t$). To first order in $t$ the area changes only through the stretches $ta_{11}$ and $ta_{22}$ of the two sides; the off-diagonal entries tilt the sides and change the area only at order $t^2$. For the matrix shown and $t = \frac14$: $1 + 0.4 + 0.028125 = 1.428125$.
 
 > [!theorem] Proposition §66.7: The Trace Is the Only Linear Function That Vanishes on All $AB - BA$
 > Let $n \geq 1$, and let $E_{ij}$ be the $n \times n$ matrix with the entry $1$ in position $(i, j)$ and $0$ elsewhere (a *matrix unit*).
@@ -234,7 +236,7 @@ In physical terms: if a material is distorted so that the point at position $x$ 
 > 2. It is the only one: if $f$ is a linear function from the $n \times n$ matrices to $k$ with $f(AB - BA) = 0$ for all $A$, $B$ and $f(E_{11}) = 1$, then $f = \operatorname{Tr}$.
 > 3. The matrices $AB - BA$ span the space of $n \times n$ matrices of trace zero. This is a subspace of dimension $n^2 - 1$ of the $n^2$-dimensional space of all $n \times n$ matrices.
 >
-> *Source: lecture 11/11 (stated)*
+> *Source: Lecture 30 (stated)*
 
 ^prop-66-7
 
@@ -270,7 +272,7 @@ In physical terms: if a material is distorted so that the point at position $x$ 
 >
 > The condition $\operatorname{Tr}(E_{11}) = 1$ is a normalization: every multiple $c \cdot \operatorname{Tr}$ also vanishes on all $AB - BA$. A second normalization with the same effect is that the trace of an idempotent is the dimension of its image (Proposition [[§66 Invariant Vectors#^prop-66-5|§66.5]]); $E_{11}$ is an idempotent with a one-dimensional image. The identity $\operatorname{Tr}(AB) = \operatorname{Tr}(BA)$ is the fundamental property of the trace: little can be done with the trace without it.
 >
-> *Source: lecture 11/11*
+> *Source: Lecture 30*
 
 ^rem-66-1
 
@@ -283,14 +285,14 @@ In physical terms: if a material is distorted so that the point at position $x$ 
 > V^G = \{v \in V : g(v) = v \text{ for all } g \in G\}.
 > $$
 >
-> *Source: WS 15; lecture 11/9*
+> *Source: WS 15 · Lecture 29*
 
 ^def-66-3
 
 > [!theorem] Lemma §66.8: $V^G$ Is a Subrepresentation
 > $V^G$ is a subrepresentation of $V$, and every $g \in G$ acts on it as the identity.
 >
-> *Source: lecture 11/9 (stated); proof not from class*
+> *Source: Lecture 29 (stated) · proof not from lecture*
 
 ^lem-66-8
 
@@ -306,7 +308,7 @@ In physical terms: if a material is distorted so that the point at position $x$ 
 > \pi: V \to V, \qquad \pi(v) = \frac{1}{|G|}\sum_{g \in G} g(v).
 > $$
 >
-> *Source: WS 15; lecture 11/9*
+> *Source: WS 15 · Lecture 29*
 
 ^def-66-4
 
@@ -318,7 +320,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > 1. $\pi(v) = v$ for every $v \in V^G$;
 > 2. $\operatorname{Im}(\pi) = V^G$.
 >
-> *Source: WS 15.3; board 11/9*
+> *Source: WS 15.3 · Lecture 29, board*
 
 ^prop-66-9
 
@@ -348,7 +350,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > [!theorem] Proposition §66.10: The Average Is Idempotent
 > In the setting of Definition [[§66 Invariant Vectors#^def-66-4|§66.4]], $\pi^2 = \pi$.
 >
-> *Source: WS 15.4; board 11/9*
+> *Source: WS 15.4 · Lecture 29, board*
 
 ^prop-66-10
 
@@ -377,7 +379,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > [!theorem] Lemma §66.11: The Averaging Operator Is a Homomorphism of Representations
 > In the setting of Definition [[§66 Invariant Vectors#^def-66-4|§66.4]], $\pi(gv) = g\,\pi(v)$ for all $g \in G$ and $v \in V$: $\pi$ is a homomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-4|§61.4]]). In particular $\operatorname{Ker}(\pi)$ is a subrepresentation of $V$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-66-11
 
@@ -403,7 +405,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 >
 > Both summands are subrepresentations, so this is a decomposition of $V$ into two subrepresentations.
 >
-> *Source: WS 15.5; board 11/9; the second sentence not from class*
+> *Source: WS 15.5 · Lecture 29, board · the second sentence not from lecture*
 
 ^cor-66-12
 
@@ -419,7 +421,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > [!remark] Remark: Only $|G|$ Was Inverted
 > So far the only integer divided by is $|G|$, so WS 15.3–15.5 hold whenever $|G| \neq 0$ in the field, exactly Maschke's hypothesis. Since $\operatorname{Ker}(\pi)$ is also a subrepresentation (Lemma [[§66 Invariant Vectors#^lem-66-11|§66.11]]), this is Maschke's theorem for the particular subrepresentation $V^G$, with an explicit complement and no choice of an auxiliary idempotent. Problem Set 9 (Problem 9.3) uses the same idea to split off any subrepresentation $U$: the proof of Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) averages an arbitrary idempotent with image $U$, and [[§68 Homomorphisms Between Representations|§68]] shows that this averaged idempotent is the averaging operator of another representation, $\operatorname{Hom}(V, W)$ (Corollary [[§68 Homomorphisms Between Representations#^cor-68-3|§68.3]]).
 >
-> *Source: lecture 11/9; the subrepresentation $\operatorname{Ker}\pi$ and the last sentence not from class*
+> *Source: Lecture 29 · the subrepresentation $\operatorname{Ker}\pi$ and the last sentence not from lecture*
 
 ^rem-66-2
 
@@ -430,7 +432,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > \dim V^G = \frac{1}{|G|}\sum_{g \in G} \operatorname{Tr}\rho_V(g).
 > $$
 >
-> *Source: WS 15.6; board 11/9*
+> *Source: WS 15.6 · Lecture 29, board*
 
 ^thm-66-13
 
@@ -450,7 +452,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 > [!remark] Remark: Why the Field Should Contain $\mathbb{Q}$
 > If the field has characteristic $p$ with $p \nmid |G|$, every step above still works, but the conclusion is weaker than it looks. $\dim V^G$ is an integer, and the formula only says that its image in the field equals the average of the traces computed in the field, so it determines $\dim V^G$ modulo $p$ (Example [[§66 Invariant Vectors#^ex-66-2|§66.2]]). For a group of order $60$ over a field in which $7 = 0$, dividing by $60$ is fine, but one learns $\dim V^G$ only mod $7$. When the field contains $\mathbb{Q}$, distinct integers stay distinct, and the formula computes $\dim V^G$ exactly.
 >
-> *Source: lecture 11/9*
+> *Source: Lecture 29*
 
 ^rem-66-3
 
@@ -463,7 +465,7 @@ $\pi$ is linear, being an average of linear maps. Worksheet 15 and the lecture a
 >
 > where $|\operatorname{Fix}(g)|$ is the number of $x \in X$ with $gx = x$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-66-14
 
@@ -480,14 +482,14 @@ The lecture remarked that the formula resembles Burnside's Lemma (Theorem [[§30
 > 1. The orbit sums $s_O = \sum_{x \in O} e_x$, one for each orbit $O$, form a basis of $(kX)^G$. So $\dim (kX)^G = |G \backslash X|$, the number of orbits.
 > 2. Hence $|G \backslash X| = \frac{1}{|G|}\sum_{g \in G} |\operatorname{Fix}(g)|$, which is Burnside's Lemma (Theorem [[§30 Orbit–Stabilizer#^thm-30-7|§30.7]]).
 >
-> *Source: lecture 11/9; (1) over $\mathbb{C}$: PS 12.1(1)*
+> *Source: Lecture 29 · (1) over $\mathbb{C}$: PS 12.1(1)*
 
 ^cor-66-15
 
 > [!proof]+ Proof
 > *Idea:* Counting orbits is counting invariant vectors of a permutation representation.
 >
-> *(The connection was raised in lecture 11/9; the proof is not from class.)* **(1)** Let $v = \sum_{x} a_x e_x$. Then, substituting $y = gx$,
+> *(The connection was raised in Lecture 29; the proof is not from class.)* **(1)** Let $v = \sum_{x} a_x e_x$. Then, substituting $y = gx$,
 >
 > $$
 > gv = \sum_{x \in X} a_x e_{gx} = \sum_{y \in X} a_{g^{-1}y}\, e_y.
@@ -556,7 +558,7 @@ Worksheet 15's formula therefore generalizes Burnside's Lemma from permutation r
 > 1. If $G$ acts trivially on a finite-dimensional $V$ (Example [[§61 Representations and Subrepresentations#^ex-61-1|§61.1]]), then $V^G = V$ and $\operatorname{Tr}\rho_V(g) = \operatorname{Tr}(\mathrm{id}_V) = \dim V$ for every $g$, so Theorem [[§66 Invariant Vectors#^thm-66-13|§66.13]] reads $\dim V = \frac{1}{|G|} \cdot |G| \dim V$.
 > 2. Let $n \geq 2$ and let $S_n$ act on $k$ by $\sigma \cdot c = \operatorname{sgn}(\sigma)\,c$, the sign representation (Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]). An invariant $c$ satisfies $-c = (1\,2) \cdot c = c$, so $2c = 0$ and $c = 0$: $k^{S_n} = \{0\}$. On the other side $\operatorname{Tr}\rho(\sigma) = \operatorname{sgn}(\sigma)$, and $\sum_{\sigma \in S_n} \operatorname{sgn}(\sigma) = 0$, since the even permutations $A_n$ and the [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|odd permutations]], the other coset of $A_n$, have $n!/2$ elements each. So both sides of the theorem are $0$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-66-3
 
@@ -587,7 +589,7 @@ Worksheet 15's formula therefore generalizes Burnside's Lemma from permutation r
 >
 > *$S_3$ thread:* previous Example [[§65 Simple Representations#^ex-65-1|§65.1]]; next Example [[§67 Characters of Representations#^ex-67-1|§67.1]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-66-4
 

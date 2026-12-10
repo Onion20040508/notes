@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§40 Quotient Groups]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§42 The Correspondence and Third Isomorphism Theorems]] →
 
+*Stage: quotients — The first isomorphism theorem: the image of a homomorphism is isomorphic to the quotient by its kernel, as for the map $S_4 \to S_3$ from pair partitions. The second: for $N$ normal and $H$ a subgroup, $H/(H \cap N) \cong HN/N$.*
+
 *Reference: Pinter Ch. 16 (there called the Fundamental Homomorphism Theorem).*
 
 > [!theorem] Theorem §41.1: First Isomorphism Theorem
@@ -16,7 +18,9 @@ tags: [group-theory, math493]
 >
 > is a well-defined isomorphism. In particular $G/\operatorname{Ker}\alpha \cong \operatorname{Im}\alpha$.
 >
-> *Source: lecture*
+> *Source: Lecture*
+>
+> *Pinter: Chapter 16, Theorem 2*
 
 ^thm-41-1
 
@@ -41,14 +45,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: Images Are Quotients
 > Whenever $G$ is mapped into another group — into some $S_n$, some $GL_n(k)$, by various actions — the image looks like a quotient of $G$, determined entirely by what is sent to the identity. So understanding all possible images of $G$ amounts to understanding its normal subgroups. Note the asymmetry: kernels are always normal, but images are merely subgroups and need not be normal (Example [[§41 The First and Second Isomorphism Theorems#^ex-41-1|§41.1]]; [[§39 Sources of Normal Subgroups#^prop-39-3|WS 6.5]], [[§39 Sources of Normal Subgroups|§39]]). This is one way in which groups are harder than vector spaces.
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^rem-41-1
 
 > [!example] Example §41.1: $\mathbb{Z}/2\mathbb{Z} \to S_3$, $a \mapsto (1\,2)^a$: a Non-Normal Image
 > The map $\alpha: \mathbb{Z}/2\mathbb{Z} \to S_3$, $\alpha(a) = (1\,2)^a$, is a homomorphism whose image is not normal. It is well defined because $(1\,2)^2 = e$: if $a' = a + 2m$, then $(1\,2)^{a'} = (1\,2)^a\big((1\,2)^2\big)^m = (1\,2)^a$. It is a homomorphism by the [[§4 Subgroups#^lem-4-4|Exponent Laws]], $(1\,2)^{a + b} = (1\,2)^a(1\,2)^b$. Its image is $\{e, (1\,2)\} = \langle (1\,2) \rangle$, which is not normal in $S_3$: $(1\,3)(1\,2)(1\,3)^{-1} = (2\,3) \notin \langle (1\,2) \rangle$ (Images Need Not Be Normal, Proposition [[§39 Sources of Normal Subgroups#^prop-39-3|§39.3]]). Its kernel $\{0\}$ is, like every kernel, normal.
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^ex-41-1
 
@@ -62,7 +66,7 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §41.2: $|G| = |\operatorname{Ker}\alpha| \cdot |\operatorname{Im}\alpha|$
 > Let $G$ be finite and $\alpha: G \to H$ a homomorphism. Then $|G| = |\operatorname{Ker}\alpha| \cdot |\operatorname{Im}\alpha|$.
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^cor-41-2
 
@@ -76,7 +80,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Rank–Nullity
 > The corollary is the group version of the [[§8 Null Spaces and Ranges#^ladr-3-21|rank–nullity theorem]]. For a linear map $\mathbb{F}_p^m \to \mathbb{F}_p^n$, the kernel is $\cong \mathbb{F}_p^{\text{nullity}}$ and the image is $\cong \mathbb{F}_p^{\text{rank}}$, so the corollary reads $p^m = p^{\text{nullity}} \cdot p^{\text{rank}}$. Rank–nullity has a plus where the corollary has a times because sizes of $\mathbb{F}_p$-spaces are powers of $p$, and multiplying powers adds exponents: $m = \text{nullity} + \text{rank}$.
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^rem-41-2
 
@@ -87,7 +91,7 @@ tags: [group-theory, math493]
 > 4. In [[§39 Sources of Normal Subgroups#^thm-39-5|PS 3.2]] (§39), $G/N \cong \varphi(G) \leq S_{G/H}$, so $[G : N] = |\varphi(G)|$ divides $n!$ by [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]] — part (3) of [[§39 Sources of Normal Subgroups#^prop-39-6|The Normal Core]], recorded there.
 > 5. The conjugation homomorphism $G \to \operatorname{Aut}(G)$, $a \mapsto c_a$, has kernel $Z(G)$ and image the inner automorphisms ([[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|PS 1.2]], §18); so $G/Z(G) \cong \operatorname{Inn}(G)$, the group of inner automorphisms.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
 
 ^ex-41-2
 
@@ -112,7 +116,7 @@ tags: [group-theory, math493]
 >
 > **[[§39 Sources of Normal Subgroups#^thm-39-5|PS 3.2]] (a normal subgroup inside $H$).** The proof defines $\bar\varphi: G/N \to S_{G/H}$, $\bar\varphi(gN) = \varphi(g)$, for $N = \operatorname{Ker}\varphi$, and checks that it is well defined ($g' = gk$ with $k \in N$ gives $\varphi(g') = \varphi(g)$) and injective ($\varphi(g) = \varphi(g')$ gives $g^{-1}g' \in N$). These are the first two steps of the proof of the First Isomorphism Theorem, carried out before the theorem was available, when $G/N$ was only a set of cosets and injectivity gave $[G:N] \leq n!$ by counting. Now that $G/N$ is a group, $\bar\varphi$ is the isomorphism $\beta$ of the theorem onto $\varphi(G) \leq S_{G/H}$, so $[G:N] = |\varphi(G)|$ divides $n!$ by Lagrange.
 >
-> *Source: PS 3.1; PS 3.2*
+> *Source: PS 3.1 · PS 3.2*
 
 ^rem-41-3
 
@@ -125,7 +129,7 @@ tags: [group-theory, math493]
 >
 > $$ S_4/K \cong S_3, \qquad A_4/K \cong A_3 \cong \mathbb{Z}/3\mathbb{Z}. $$
 >
-> *Source: lecture 9/30*
+> *Source: Lecture 13*
 
 ^prop-41-3
 
@@ -144,19 +148,21 @@ tags: [group-theory, math493]
 
 ## The Second Isomorphism Theorem
 
-*Source: Lecture (Fri Oct 2); Lecture and Worksheet 8 (Mon Oct 5).*
+*Source: Lecture 14; Lecture 15 and Worksheet 8.*
 
 > [!definition] Definition §41.1: The Product Set $HN$
 > For [[§4 Subgroups#^def-4-1|subgroups]] $H, N$ of $G$, write $HN := \{hn : h \in H,\ n \in N\}$.
 >
-> *Source: lecture 10/2; WS 8; PS 4.1*
+> *Source: Lecture 14 · WS 8 · PS 4.1*
 
 ^def-41-1
 
 > [!theorem] Lemma §41.4: $HN$ Is a Subgroup When $N$ Is Normal
 > If $H \leq G$ and $N \trianglelefteq G$ ([[§38 Normal Subgroups#^def-38-1|Def. §38.1]]), then $HN$ ([[§41 The First and Second Isomorphism Theorems#^def-41-1|Def. §41.1]]) is a subgroup of $G$, and it contains both $H$ and $N$.
 >
-> *Source: lecture 10/2; PS 4.1(2); WS 8.1*
+> *Source: Lecture 14 · PS 4.1(2) · WS 8.1*
+>
+> *Pinter: Chapter 14, Exercise E5*
 
 ^lem-41-4
 
@@ -189,7 +195,9 @@ tags: [group-theory, math493]
 > [!theorem] Lemma §41.5: Restricting a Homomorphism
 > Let $f: X \to Y$ be a [[§15 Homomorphisms#^def-15-1|homomorphism]] and $X' \leq X$ a subgroup. Then the restriction $f|_{X'}: X' \to Y$ is a homomorphism with $\operatorname{Ker}(f|_{X'}) = \operatorname{Ker}(f) \cap X'$.
 >
-> *Source: lecture 10/5*
+> *Source: Lecture 15*
+>
+> *Pinter: Chapter 14, Exercise C5*
 
 ^lem-41-5
 
@@ -207,7 +215,9 @@ tags: [group-theory, math493]
 >
 > In particular $H/(H \cap N) \cong HN/N$.
 >
-> *Source: lecture 10/2, 10/5; WS 8.2*
+> *Source: Lectures 14, 15 · WS 8.2*
+>
+> *Pinter: Chapter 16, Exercise F (there called the first isomorphism theorem)*
 
 ^thm-41-6
 
@@ -232,14 +242,14 @@ tags: [group-theory, math493]
 >
 > each $\cong$ by the [[§41 The First and Second Isomorphism Theorems#^thm-41-1|First Isomorphism Theorem]]. WS 8.2 phrases this as: $\alpha: S \to SN \to SN/N$ is surjective with $\operatorname{Ker}\alpha = S \cap N$.
 >
-> *Source: lecture 10/5*
+> *Source: Lecture 15*
 
 ^rem-41-4
 
 > [!remark] Remark: Linear Algebra Analogy
 > For subspaces $L_1, L_2$ of a vector space $V$, $\dim(L_1 \cap L_2) = \dim L_1 + \dim L_2 - \dim(L_1 + L_2)$. This is the linear-algebra shadow of the Second Isomorphism Theorem: $(L_1 + L_2)/L_2 \cong L_1/(L_1 \cap L_2)$, and taking dimensions gives the formula. The group version replaces dimensions by orders and sums by products ([[§41 The First and Second Isomorphism Theorems#^cor-41-7|Corollary §41.7]]).
 >
-> *Source: lecture 10/5*
+> *Source: Lecture 15*
 
 ^rem-41-5
 
@@ -279,7 +289,7 @@ tags: [group-theory, math493]
 > [!proof]+ Second proof of Representatives Forming a Subgroup (Proposition [[§40 Quotient Groups#^prop-40-5|§40.5]]), via the Second Isomorphism Theorem
 > *Idea:* The Second Isomorphism Theorem with $H = S$, where $SN = G$ and $S \cap N = \{e\}$.
 >
-> *(Lecture 10/2.)* Let $S$ be a set of representatives for $G/N$ that is a subgroup, and take $H = S$ in the theorem. Every $g \in G$ lies in some coset $sN$ with $s \in S$, so $SN = G$. And $S \cap N = \{e\}$: $N = eN$ is a coset, $e \in S$ because $S$ is a subgroup, and $S$ contains only one element of each coset. The theorem gives $S \cong S/\{e\} = S/(S \cap N) \cong SN/N = G/N$, and the composite isomorphism is $s \mapsto \pi(s) = sN$.
+> *(Lecture 14.)* Let $S$ be a set of representatives for $G/N$ that is a subgroup, and take $H = S$ in the theorem. Every $g \in G$ lies in some coset $sN$ with $s \in S$, so $SN = G$. And $S \cap N = \{e\}$: $N = eN$ is a coset, $e \in S$ because $S$ is a subgroup, and $S$ contains only one element of each coset. The theorem gives $S \cong S/\{e\} = S/(S \cap N) \cong SN/N = G/N$, and the composite isomorphism is $s \mapsto \pi(s) = sN$.
 
 ^pf-41-7-2
 
@@ -288,7 +298,7 @@ Example [[§45 S₃, S₄, A₄ and A₅#^ex-45-3|§45.3]], in the $GL_n$ part o
 > [!theorem] Corollary §41.8: Index of an Intersection, Normal Case
 > Let $H \trianglelefteq G$ with $[G : H]$ finite, and let $A \leq G$. Then $[A : A \cap H]$ divides $[G : H]$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-41-8
 

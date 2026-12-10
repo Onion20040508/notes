@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§71 The Character Table]] · ↑ [[· 12 Characters]] · [[§73 The Character Table of S₄]] →
 
-*Source: Lecture (Fri Nov 20), from a handwritten page of the board; there was no worksheet. The real representations of $\mathbb{Z}/4\mathbb{Z}$ are from the board of Wed Nov 18; Problem Set 10, Problem 10.4 (submitted).*
+*Stage: characters — A representation of $\mathbb{Z}/N\mathbb{Z}$ is one matrix $g$ with $g^N = \mathrm{Id}$. Over $\mathbb{C}$ the simple ones are the $N$ one-dimensional representations given by $N$-th roots of unity; over $\mathbb{R}$, rotation by $90^\circ$ is a two-dimensional simple representation of $\mathbb{Z}/4\mathbb{Z}$.*
+
+*Source: Lecture 34, from a handwritten page of the board; there was no worksheet. The real representations of $\mathbb{Z}/4\mathbb{Z}$ are from the board of Lecture 33; Problem Set 10, Problem 10.4 (submitted).*
 
 The cyclic group $\mathbb{Z}/N\mathbb{Z}$ is the first group for which all simple complex representations are found. A representation of $\mathbb{Z}/N\mathbb{Z}$ is one matrix $g$ with $g^N = \mathrm{Id}$. Over $\mathbb{C}$ there are $N$ one-dimensional representations, one for each $N$-th root of unity, and $\mathbb{Z}/N\mathbb{Z}$ has $N$ conjugacy classes. So by WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]) there are no further simple representations, and every complex representation is a direct sum of one-dimensional ones. In matrices: every complex matrix with $g^N = \mathrm{Id}$ is diagonalizable. This is WS 16.4 (Proposition [[§67 Characters of Representations#^prop-67-6|§67.6]]), here obtained by counting simple representations, and it gives $\operatorname{Tr}(g^{-1}) = \overline{\operatorname{Tr}(g)}$. The section ends with two other fields: over $\mathbb{R}$ the group $\mathbb{Z}/4\mathbb{Z}$ has only three simple representations, and in characteristic $p$ a matrix with $g^p = \mathrm{Id}$ need not be diagonalizable.
 
@@ -23,14 +25,14 @@ Throughout, $N \geq 1$ is an integer, and the elements of $\mathbb{Z}/N\mathbb{Z
 >
 > So the representations of $\mathbb{Z}/N\mathbb{Z}$ on $k^n$ correspond one to one to the $n \times n$ matrices $g$ with $g^N = \mathrm{Id}$. The same holds for a representation on any vector space $V$, with a linear map $g: V \to V$ in place of the matrix.
 >
-> *Source: lecture 11/20*
+> *Source: Lecture 34*
 
 ^prop-72-1
 
 > [!proof]+ Proof
 > *Idea:* $1$ generates $\mathbb{Z}/N\mathbb{Z}$, so $\rho(1)$ determines $\rho$; and $N = 0$ in $\mathbb{Z}/N\mathbb{Z}$ forces $\rho(1)^N = \mathrm{Id}$.
 >
-> *(Board 11/20.)* **(1)** A representation on $k^n$ is a homomorphism $\rho: \mathbb{Z}/N\mathbb{Z} \to GL_n(k)$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]). So
+> *(Lecture 34, board.)* **(1)** A representation on $k^n$ is a homomorphism $\rho: \mathbb{Z}/N\mathbb{Z} \to GL_n(k)$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]). So
 >
 > $$
 > \rho(2) = \rho(1 + 1) = \rho(1)^2 = g^2, \qquad \rho(3) = \rho(1 + 1 + 1) = \rho(1)^3 = g^3, \qquad \ldots, \qquad \rho(j) = g^j,
@@ -53,7 +55,7 @@ Throughout, $N \geq 1$ is an integer, and the elements of $\mathbb{Z}/N\mathbb{Z
 > 2. A linear map $\alpha: V \to W$ is a homomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-4|§61.4]]) if and only if $\alpha g = h\alpha$.
 > 3. For $V = W = k^n$, with matrices $g$ and $h$: the two representations are isomorphic (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) if and only if $h = SgS^{-1}$ for an invertible matrix $S$.
 >
-> *Source: not from class; the lecture of 11/20 uses it without comment*
+> *Source: Lecture 34 uses it without comment · not from lecture*
 
 ^lem-72-2
 
@@ -73,7 +75,7 @@ From here on the field is $\mathbb{C}$, until the last subsection. The letter $k
 > [!definition] Definition §72.1: Root of Unity
 > Let $N \geq 1$. A complex number $\zeta$ is an **$N$-th root of unity** if $\zeta^N = 1$.
 >
-> *Source: board 11/20*
+> *Source: Lecture 34, board*
 
 ^def-72-1
 
@@ -83,7 +85,7 @@ From here on the field is $\mathbb{C}$, until the last subsection. The letter $k
 > 1. The $N$-th roots of unity (Definition [[§72 Representations of Cyclic Groups#^def-72-1|§72.1]]) are exactly the $N$ numbers $e^{2\pi ik/N} = \cos\frac{2\pi k}{N} + i\sin\frac{2\pi k}{N}$ with $0 \leq k \leq N - 1$, and these are pairwise distinct. They are the powers $1, \omega, \omega^2, \ldots, \omega^{N-1}$ of $\omega = e^{2\pi i/N}$.
 > 2. Every $N$-th root of unity $\zeta$ satisfies $|\zeta| = 1$ and $\zeta^{-1} = \overline{\zeta}$.
 >
-> *Source: board 11/20*
+> *Source: Lecture 34, board*
 
 ^lem-72-3
 
@@ -101,7 +103,7 @@ From here on the field is $\mathbb{C}$, until the last subsection. The letter $k
 
 ![[m493-72-1.svg]]
 
-*(Board 11/20.)* The five $5$-th roots of unity: five points equally spaced on the unit circle, starting at $1$.
+*(Lecture 34, board.)* The five $5$-th roots of unity: five points equally spaced on the unit circle, starting at $1$.
 
 > [!theorem] Proposition §72.4: The One-Dimensional Complex Representations of $\mathbb{Z}/N\mathbb{Z}$
 > For $0 \leq k \leq N - 1$ let
@@ -117,7 +119,7 @@ From here on the field is $\mathbb{C}$, until the last subsection. The letter $k
 > 3. $\mathbb{C}_k \not\cong \mathbb{C}_l$ for $k \neq l$.
 > 4. Every representation of $\mathbb{Z}/N\mathbb{Z}$ on $\mathbb{C}^1$ is equal to exactly one of $\rho_0, \ldots, \rho_{N-1}$.
 >
-> *Source: lecture 11/20*
+> *Source: Lecture 34*
 
 ^prop-72-4
 
@@ -145,14 +147,14 @@ From here on the field is $\mathbb{C}$, until the last subsection. The letter $k
 > [!theorem] Theorem §72.5: The Simple Complex Representations of $\mathbb{Z}/N\mathbb{Z}$
 > Every finite-dimensional simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) complex representation of $\mathbb{Z}/N\mathbb{Z}$ is isomorphic to exactly one of $\mathbb{C}_0, \mathbb{C}_1, \ldots, \mathbb{C}_{N-1}$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-4|§72.4]]). So, up to isomorphism, $\mathbb{Z}/N\mathbb{Z}$ has exactly $N$ finite-dimensional simple complex representations, as many as conjugacy classes (Definition [[§33 Conjugacy Classes#^def-33-1|§33.1]]), and all of them are one-dimensional.
 >
-> *Source: lecture 11/20*
+> *Source: Lecture 34*
 
 ^thm-72-5
 
 > [!proof]+ Proof
 > *Idea:* there are at most as many simple representations as conjugacy classes, and $N$ have been found.
 >
-> *(Board 11/20: “we just found $N = \#\operatorname{Conj}(\mathbb{Z}/N\mathbb{Z})$ non-isomorphic simple representations of $\mathbb{Z}/N\mathbb{Z}$”.)* $\mathbb{Z}/N\mathbb{Z}$ is abelian, so each of its conjugacy classes is a single element (Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]]), and it has $c = N$ conjugacy classes. By Proposition [[§72 Representations of Cyclic Groups#^prop-72-4|§72.4]], $\mathbb{C}_0, \ldots, \mathbb{C}_{N-1}$ are $N$ pairwise non-isomorphic simple representations.
+> *(Lecture 34, board: “we just found $N = \#\operatorname{Conj}(\mathbb{Z}/N\mathbb{Z})$ non-isomorphic simple representations of $\mathbb{Z}/N\mathbb{Z}$”.)* $\mathbb{Z}/N\mathbb{Z}$ is abelian, so each of its conjugacy classes is a single element (Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]]), and it has $c = N$ conjugacy classes. By Proposition [[§72 Representations of Cyclic Groups#^prop-72-4|§72.4]], $\mathbb{C}_0, \ldots, \mathbb{C}_{N-1}$ are $N$ pairwise non-isomorphic simple representations.
 >
 > So every finite-dimensional simple complex representation is isomorphic to exactly one $\mathbb{C}_k$, by A Complete List of Simple Representations (Corollary [[§71 The Character Table#^cor-71-10|§71.10]]), which rests on WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]).
 
@@ -194,7 +196,7 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 
 ^ex-72-1
 
-**Transcription note (board 11/20).** The board labels the rows of the table for $N = 5$ by $1$, $\alpha^k$, $\alpha^{2k}$, $\alpha^{3k}$, $\alpha^{4k}$ and the rows of the table for $N = 4$ by $1$, $i^k$, $(-1)^k$, $(-i)^k$, with $k$ for the group element. These notes write $j$ for the group element and keep $k$ for the number of the row, as in the board's formula $e^{2\pi ik/N}$.
+**Transcription note (Lecture 34, board).** The board labels the rows of the table for $N = 5$ by $1$, $\alpha^k$, $\alpha^{2k}$, $\alpha^{3k}$, $\alpha^{4k}$ and the rows of the table for $N = 4$ by $1$, $i^k$, $(-1)^k$, $(-i)^k$, with $k$ for the group element. These notes write $j$ for the group element and keep $k$ for the number of the row, as in the board's formula $e^{2\pi ik/N}$.
 
 ![[m493-72-2.svg]]
 
@@ -213,7 +215,7 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 > \chi_V = \sum_{k=0}^{N-1} a_k\,\chi_k, \qquad \dim V = \sum_{k=0}^{N-1} a_k.
 > $$
 >
-> *Source: lecture 11/20*
+> *Source: Lecture 34*
 
 ^cor-72-6
 
@@ -235,7 +237,7 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 >
 > with the pairing of Definition [[§71 The Character Table#^def-71-2|§71.2]]. In particular the integers $a_k$ are determined by $V$, and two finite-dimensional complex representations of $\mathbb{Z}/N\mathbb{Z}$ with the same character are isomorphic. This is the case $G = \mathbb{Z}/N\mathbb{Z}$ of Proposition [[§71 The Character Table#^prop-71-11|§71.11]] and Corollary [[§71 The Character Table#^cor-71-12|§71.12]], with an explicit formula.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-72-7
 
@@ -257,14 +259,14 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 > [!theorem] Corollary §72.8: A Complex Matrix with $g^N = \mathrm{Id}$ Is Diagonalizable
 > Let $g$ be an $n \times n$ complex matrix with $g^N = \mathrm{Id}_n$. Then there is an invertible matrix $S$ such that $SgS^{-1}$ is diagonal, and the diagonal entries are $N$-th roots of unity (Definition [[§72 Representations of Cyclic Groups#^def-72-1|§72.1]]). The root $e^{2\pi ik/N}$ occurs $a_k$ times, where the $a_k$ are the integers of Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]] for the representation $j \mapsto g^j$ on $\mathbb{C}^n$.
 >
-> *Source: lecture 11/20; WS 16.4(1)*
+> *Source: Lecture 34 · WS 16.4(1)*
 
 ^cor-72-8
 
 > [!proof]+ Proof
 > *(This is WS 16.4(1), Proposition [[§67 Characters of Representations#^prop-67-6|§67.6]](1).)* *Idea:* a decomposition of $\mathbb{C}^n$ into one-dimensional representations is a basis of eigenvectors of $g$.
 >
-> *(Board 11/20: “so if $g^N = \mathrm{Id}_n$ there is a change of basis matrix $S$” with $SgS^{-1}$ diagonal, $N$-th roots of unity on the diagonal. The passage from the direct sum to $S$ is filled in.)* By Proposition [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]](2), $\rho(j) = g^j$ is a representation of $\mathbb{Z}/N\mathbb{Z}$ on $\mathbb{C}^n$. By Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]] there is an isomorphism of representations
+> *(Lecture 34, board: “so if $g^N = \mathrm{Id}_n$ there is a change of basis matrix $S$” with $SgS^{-1}$ diagonal, $N$-th roots of unity on the diagonal. The passage from the direct sum to $S$ is filled in.)* By Proposition [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]](2), $\rho(j) = g^j$ is a representation of $\mathbb{Z}/N\mathbb{Z}$ on $\mathbb{C}^n$. By Corollary [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]] there is an isomorphism of representations
 >
 > $$
 > P: E = \mathbb{C}_0^{\oplus a_0} \oplus \cdots \oplus \mathbb{C}_{N-1}^{\oplus a_{N-1}} \to \mathbb{C}^n.
@@ -289,7 +291,7 @@ For $\mathbb{Z}/N\mathbb{Z}$ over $\mathbb{C}$ the inequality of Corollary [[§7
 
 These notes now contain three proofs that a complex matrix with $g^N = \mathrm{Id}$ is diagonalizable: by splitting off one eigenvector at a time with Maschke's theorem (the filled-in proof of Proposition [[§67 Characters of Representations#^prop-67-6|§67.6]](1)), by the minimal polynomial (Problem 10.1, Proposition [[§67 Characters of Representations#^prop-67-9|§67.9]](2)), and the lecture's, by counting the simple representations of $\mathbb{Z}/N\mathbb{Z}$. The lecture's proof does not use the other two: Corollary [[§71 The Character Table#^cor-71-9|§71.9]] rests on the orthogonality of the rows (Proposition [[§71 The Character Table#^prop-71-7|§71.7]](1)) and on Schur's Lemma, not on diagonalizing a matrix.
 
-**The trace of the inverse (board 11/20).** Let $g^N = \mathrm{Id}_n$, and let $\lambda_1, \ldots, \lambda_n$ be the eigenvalues of $g$, the diagonal entries of $SgS^{-1}$. They are roots of unity, so $\lambda_j^{-1} = \overline{\lambda_j}$ (Lemma [[§72 Representations of Cyclic Groups#^lem-72-3|§72.3]](2)), and the board concludes
+**The trace of the inverse (Lecture 34, board).** Let $g^N = \mathrm{Id}_n$, and let $\lambda_1, \ldots, \lambda_n$ be the eigenvalues of $g$, the diagonal entries of $SgS^{-1}$. They are roots of unity, so $\lambda_j^{-1} = \overline{\lambda_j}$ (Lemma [[§72 Representations of Cyclic Groups#^lem-72-3|§72.3]](2)), and the board concludes
 
 $$
 \operatorname{Tr}(g) = \sum_j \lambda_j, \qquad \operatorname{Tr}(g^{-1}) = \sum_j \lambda_j^{-1} = \sum_j \overline{\lambda_j} = \overline{\operatorname{Tr}(g)}.
@@ -324,7 +326,7 @@ This is WS 16.4(2) (Proposition [[§67 Characters of Representations#^prop-67-6|
 > So a representation that is simple over $\mathbb{R}$ can split over $\mathbb{C}$.
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]]; next Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]].
 >
-> *Source: lecture 11/20; parts (2), (4) and (5) not from class*
+> *Source: Lecture 34 · parts (2), (4) and (5) not from lecture*
 
 ^ex-72-2
 
@@ -339,7 +341,7 @@ This is WS 16.4(2) (Proposition [[§67 Characters of Representations#^prop-67-6|
 > \sum_{j=0}^{N-1} \zeta^j = \begin{cases} N & \text{if } \zeta = 1, \\ 0 & \text{if } \zeta \neq 1. \end{cases}
 > $$
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-72-9
 
@@ -366,7 +368,7 @@ This is WS 16.4(2) (Proposition [[§67 Characters of Representations#^prop-67-6|
 >
 > Here $\zeta$ is an $N$-th root of unity, and $\zeta = 1$ exactly when $N$ divides $l - k$, that is, when $k = l$, since $|l - k| < N$. By Lemma [[§72 Representations of Cyclic Groups#^lem-72-9|§72.9]] the sum is $N$ for $k = l$ and $0$ for $k \neq l$. For $N = 5$, $k = 0$ and $l = 1$ this is $1 + \alpha + \alpha^2 + \alpha^3 + \alpha^4 = 0$: the entries of the row $\chi_1$ add up to zero, and so do the entries of every row except $\chi_0$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-72-3
 
@@ -376,7 +378,7 @@ This is WS 16.4(2) (Proposition [[§67 Characters of Representations#^prop-67-6|
 
 ## Other Fields: $\mathbb{R}$ and Characteristic $p$
 
-Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]] is a statement about $\mathbb{C}$. The board of 11/18 announced what happens for $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{R}$ (Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]](3)), and the lecture of 11/20 ended with an example in characteristic $p$.
+Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]] is a statement about $\mathbb{C}$. The board of Lecture 33 announced what happens for $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{R}$ (Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]](3)), and Lecture 34 ended with an example in characteristic $p$.
 
 > [!example] Example §72.4: The Rotation Representation of $\mathbb{Z}/4\mathbb{Z}$, Worked Out
 > Let $\mathbb{Z}/4\mathbb{Z}$ act on $\mathbb{R}^2$, and by the same formula on $\mathbb{C}^2$, by $\rho(k) = J^k$ with $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$, the rotation by $90^\circ$ (Example [[§69 Dual Representations#^ex-69-5|§69.5]]).
@@ -484,7 +486,7 @@ Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]] is a statemen
 
 *(Not from lecture; figure added.)* Part (1) of Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] as a picture. $J$ turns the plane by $90^\circ$, so it maps every line through $0$ to the perpendicular line. No line is mapped to itself, which is the geometric content of “$J$ has no real eigenvalue”.
 
-Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the results of [[§70 Schur's Lemma and Multiplicities|§70]]. Over $\mathbb{R}$ the representation is simple with $\dim\operatorname{Hom} = 2$, so the conclusion of Schur's Lemma over $\mathbb{C}$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]) fails over $\mathbb{R}$, and the converse of the Simplicity Test (Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]]) fails over $\mathbb{R}$ as well. Over $\mathbb{C}$ the same matrices give a sum of two non-isomorphic one-dimensional representations, with characters $i^k$ and $(-i)^k$ whose sum is the row $2$, $0$, $-2$, $0$, and $\dim\operatorname{Hom} = 1^2 + 1^2 = 2$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]]). The homomorphisms $k \mapsto i^k$ and $k \mapsto (-i)^k$ are the further representations over $\mathbb{C}$ mentioned on the board; the lecture of 11/20 lists all four one-dimensional complex representations of $\mathbb{Z}/4\mathbb{Z}$ and shows that there are no other simple ones (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]]). The problem set suggests, as an additional challenge, the same questions for $\mathbb{Z}/m\mathbb{Z}$ acting on $\mathbb{R}^2$ by rotations by $2\pi k/m$, $m \geq 3$; this is not worked out here.
+Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the results of [[§70 Schur's Lemma and Multiplicities|§70]]. Over $\mathbb{R}$ the representation is simple with $\dim\operatorname{Hom} = 2$, so the conclusion of Schur's Lemma over $\mathbb{C}$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]) fails over $\mathbb{R}$, and the converse of the Simplicity Test (Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]]) fails over $\mathbb{R}$ as well. Over $\mathbb{C}$ the same matrices give a sum of two non-isomorphic one-dimensional representations, with characters $i^k$ and $(-i)^k$ whose sum is the row $2$, $0$, $-2$, $0$, and $\dim\operatorname{Hom} = 1^2 + 1^2 = 2$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]]). The homomorphisms $k \mapsto i^k$ and $k \mapsto (-i)^k$ are the further representations over $\mathbb{C}$ mentioned on the board; Lecture 34 lists all four one-dimensional complex representations of $\mathbb{Z}/4\mathbb{Z}$ and shows that there are no other simple ones (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]]). The problem set suggests, as an additional challenge, the same questions for $\mathbb{Z}/m\mathbb{Z}$ acting on $\mathbb{R}^2$ by rotations by $2\pi k/m$, $m \geq 3$; this is not worked out here.
 
 > [!example] Example §72.5: $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{R}$ and over $\mathbb{C}$
 > Let $G = \mathbb{Z}/4\mathbb{Z}$. It is abelian, so $hgh^{-1} = g$ and every conjugacy class has one element: there are $c = 4$ conjugacy classes, $\{0\}$, $\{1\}$, $\{2\}$, $\{3\}$. Let
@@ -533,7 +535,7 @@ Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the resul
 > 2. $\mathbb{R}$ with $j$ acting by $(-1)^j$;
 > 3. $R = \mathbb{R}^2$ with $j$ acting by $J^j$, $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$.
 >
-> *Source: board 11/18; second proof board 12/9*
+> *Source: Lecture 33, board · second proof Lecture 40, board*
 
 ^prop-72-10
 
@@ -569,7 +571,7 @@ Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]] fits the resul
 > [!theorem] Corollary §72.11: Real Matrices with $A^4 = \mathrm{Id}$
 > Let $A$ be a real $n \times n$ matrix with $A^4 = \mathrm{Id}$. Then there is an invertible real matrix $P$ such that $P^{-1}AP$ is block diagonal, and each diagonal block is $[\,1\,]$, $[\,-1\,]$, or $J = \left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)$, the rotation by $90^\circ$.
 >
-> *Source: board 12/9*
+> *Source: Lecture 40, board*
 
 ^cor-72-11
 
@@ -589,15 +591,15 @@ Over $\mathbb{C}$ one can go further: $J$ has the eigenvalues $i$ and $-i$, and 
 > [!remark] Remark: $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{R}$ and over $\mathbb{C}$
 > $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes. Over $\mathbb{C}$ it has four simple representations, $\mathbb{C}_0, \mathbb{C}_1, \mathbb{C}_2, \mathbb{C}_3$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]]); over $\mathbb{R}$ it has three (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]), so the inequality of WS 18.4(2) (Corollary [[§71 The Character Table#^cor-71-9|§71.9]]) is strict over $\mathbb{R}$. The trivial representation and $(-1)^j$ are $\mathbb{C}_0$ and $\mathbb{C}_2$, whose characters are real. The characters $\chi_1$ and $\chi_3$ are not real, and they are complex conjugates of each other; neither $\mathbb{C}_1$ nor $\mathbb{C}_3$ is defined over $\mathbb{R}$, but their sum is, and it is the simple real representation $R$ (Example [[§72 Representations of Cyclic Groups#^ex-72-2|§72.2]]). The weights in WS 18.3 (Proposition [[§71 The Character Table#^prop-71-7|§71.7]](1)) record this: $\langle \chi_R, \chi_R \rangle = \dim\operatorname{Hom}_G(R, R) = 2 = 1^2 + 1^2$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-72-1
 
 > [!remark] Remark: In Characteristic $p$ a Matrix with $g^p = \mathrm{Id}$ Need Not Be Diagonalizable
 > The lecture ended with $k = \mathbb{Z}/p\mathbb{Z}$ and $G = \mathbb{Z}/p\mathbb{Z}$, acting on $k^2$ by $j \mapsto \left(\begin{smallmatrix} 1 & j \\ 0 & 1 \end{smallmatrix}\right)$. Here $g = \left(\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\right)$ satisfies $g^p = \left(\begin{smallmatrix} 1 & p \\ 0 & 1 \end{smallmatrix}\right) = \mathrm{Id}$, because $p = 0$ in $k$; so this is a representation by Proposition [[§72 Representations of Cyclic Groups#^prop-72-1|§72.1]](2). It is the representation of Problem 9.4(2) (Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-4|§62.4]]): the line $ke_1$ is a subrepresentation without a complementary subrepresentation. In the terms of this section, $g^p = \mathrm{Id}$ but $g$ is not diagonalizable over $k$: its only eigenvalue is $1$, its eigenvectors are the multiples of $e_1$, and a basis of eigenvectors would contain a second invariant line (Lemma [[§72 Representations of Cyclic Groups#^lem-72-2|§72.2]](1)). So Corollary [[§72 Representations of Cyclic Groups#^cor-72-8|§72.8]] does not hold over $\mathbb{Z}/p\mathbb{Z}$. The hypotheses that fail are $|G| \neq 0$ in $k$ in Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) and $\mathbb{Q} \subseteq k$ in Corollary [[§71 The Character Table#^cor-71-9|§71.9]]. The polynomial shows the difference: over $\mathbb{C}$, $x^N - 1$ has $N$ distinct roots, while over $\mathbb{Z}/p\mathbb{Z}$, $x^p - 1 = (x - 1)^p$ has the single root $1$.
 >
-> *Source: lecture 11/20*
+> *Source: Lecture 34*
 
 ^rem-72-2
 
-*Source note.* Lecture 11/20; the board page ends in the middle of this example, and the comparison with $\mathbb{C}$ is not from class.
+*Source note.* Lecture 34; the board page ends in the middle of this example, and the comparison with $\mathbb{C}$ is not from class.

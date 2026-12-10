@@ -7,26 +7,28 @@ tags: [group-theory, math493]
 ---
 ← [[§57 Internal and External Direct Products]] · ↑ [[· 10 Semidirect Products]] · [[§59 Groups of Affine Maps]] →
 
+*Stage: structure — A semidirect product $N \rtimes_\varphi S$ is built from a normal subgroup $N$, a complement $S$ and an action of $S$ on $N$ by automorphisms; internal and external versions agree. Examples include $S_3$ and $\mathbb{Z}/7\mathbb{Z} \rtimes \mathbb{Z}/3\mathbb{Z}$.*
+
 *Reference: not covered in the Pinter chapters used so far.*
 
 > [!definition] Definition §58.1: Internal Semidirect Product
 > Let $G$ be a group, $N \trianglelefteq G$ a [[§38 Normal Subgroups#^def-38-1|normal subgroup]], and $S \leq G$ a subgroup (not necessarily normal), with $N \cap S = \{e\}$ and $G = NS$. Then $G$ is the **(internal) semidirect product** of $N$ and $S$.
 >
-> *Source: lecture 10/26; WS 11*
+> *Source: Lecture 23 · WS 11*
 
 ^def-58-1
 
 > [!example] Example §58.1: $S_3$ and $S_n$
 > $G = S_3$, $N = A_3 = \langle (1\,2\,3) \rangle$ (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|§21.3]]) and $S = \langle (1\,2) \rangle$. Here $A_3 \trianglelefteq S_3$, having index $2$ (Proposition [[§39 Sources of Normal Subgroups#^prop-39-1|§39.1]]); $A_3 \cap S = \{e\}$, since $(1\,2)$ is odd (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|§21.2]]); and $A_3S = S_3$, since $A_3S$ is a subgroup (Lemma [[§41 The First and Second Isomorphism Theorems#^lem-41-4|§41.4]]) containing subgroups of orders $3$ and $2$, so its order is divisible by $6$ ([[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]]). So $S_3$ is the semidirect product of $A_3$ and $\langle (1\,2) \rangle$. It is not a direct product: $S$ is not normal, as $(1\,3)(1\,2)(1\,3) = (2\,3) \notin S$. Likewise $S_n$ ($n \geq 2$) is the semidirect product of $A_n$ and $\langle (1\,2) \rangle$ (not from class): $A_n \cap \langle (1\,2) \rangle = \{e\}$ as before, and $A_n\langle (1\,2) \rangle$ is a subgroup properly containing $A_n$, which has index $2$, so it is all of $S_n$.
 >
-> *Source: lecture 10/26*
+> *Source: Lecture 23*
 
 ^ex-58-1
 
 > [!remark] Remark: Why More Data Is Needed
 > For a direct product, $N_1$ and $N_2$ alone determine $G$. For a semidirect product, $N$ and $S$ do not: one also needs to know how $S$ acts on $N$ (Example [[§58 Semidirect Products#^ex-58-2|§58.2]]).
 >
-> *Source: lecture 10/26*
+> *Source: Lecture 23*
 
 ^rem-58-1
 
@@ -38,7 +40,7 @@ tags: [group-theory, math493]
 >
 > In both cases $N \cong \mathbb{Z}/3\mathbb{Z}$ and $S \cong \mathbb{Z}/2\mathbb{Z}$ (groups of prime order, Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-7|§29.7]]); what differs is the action of $S$ on $N$: trivial in $\mathbb{Z}/6\mathbb{Z}$, inversion in $S_3$ (Example [[§58 Semidirect Products#^ex-58-4|§58.4]] below).
 >
-> *Source: lecture 10/26*
+> *Source: Lecture 23*
 
 ^ex-58-2
 
@@ -68,7 +70,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* two factorizations differ by an element of $N \cap S = \{e\}$.
 >
-> *(Done on the boards 10/26; written out here.)* Existence is $G = NS$. If $ns = n's'$ with $n, n' \in N$ and $s, s' \in S$, then $n'^{-1}n = s's^{-1}$; the left side lies in $N$ and the right side in $S$, so both lie in $N \cap S = \{e\}$. Hence $n = n'$ and $s = s'$.
+> *(Done on the boards in Lecture 23; written out here.)* Existence is $G = NS$. If $ns = n's'$ with $n, n' \in N$ and $s, s' \in S$, then $n'^{-1}n = s's^{-1}$; the left side lies in $N$ and the right side in $S$, so both lie in $N \cap S = \{e\}$. Hence $n = n'$ and $s = s'$.
 
 ^pf-58-2
 
@@ -80,14 +82,14 @@ tags: [group-theory, math493]
 >
 > Equivalently, $s \star n = sns^{-1}$ is an action of $S$ on $N$ by automorphisms.
 >
-> *Source: WS 11.4; lecture 10/26*
+> *Source: WS 11.4 · Lecture 23*
 
 ^prop-58-3
 
 > [!proof]+ Proof
 > *Idea:* $\varphi(s)$ is conjugation by $s$, restricted to the normal subgroup $N$.
 >
-> *(Done on the boards 10/26; written out here.)* **(1)** $\varphi(s)$ maps $N$ into $N$ because $N$ is normal. It is the restriction to $N$ of conjugation $c_s: G \to G$, which is a homomorphism (Conjugation Is an Automorphism, Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]], PS 1.2), so $\varphi(s)$ is a homomorphism $N \to N$. It has inverse $\varphi(s^{-1})$: $s^{-1}(sns^{-1})s = n$ and $s(s^{-1}ns)s^{-1} = n$, with $s^{-1}ns \in N$ again by normality. So $\varphi(s)$ is a bijective homomorphism $N \to N$.
+> *(Done on the boards in Lecture 23; written out here.)* **(1)** $\varphi(s)$ maps $N$ into $N$ because $N$ is normal. It is the restriction to $N$ of conjugation $c_s: G \to G$, which is a homomorphism (Conjugation Is an Automorphism, Proposition [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]], PS 1.2), so $\varphi(s)$ is a homomorphism $N \to N$. It has inverse $\varphi(s^{-1})$: $s^{-1}(sns^{-1})s = n$ and $s(s^{-1}ns)s^{-1} = n$, with $s^{-1}ns \in N$ again by normality. So $\varphi(s)$ is a bijective homomorphism $N \to N$.
 >
 > **(2)** For $n \in N$, $\varphi(ss')(n) = ss'\,n\,(ss')^{-1} = s\,(s'ns'^{-1})\,s^{-1} = \varphi(s)\big(\varphi(s')(n)\big)$.
 
@@ -111,7 +113,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* move $s_1$ past $n_2$ at the cost of conjugating $n_2$.
 >
-> *(Done on the boards 10/26; written out here.)* Insert $s_1^{-1}s_1 = e$ between $n_2$ and $s_2$:
+> *(Done on the boards in Lecture 23; written out here.)* Insert $s_1^{-1}s_1 = e$ between $n_2$ and $s_2$:
 >
 > $$
 > n_1s_1n_2s_2 = n_1\,(s_1n_2s_1^{-1})\,s_1s_2 = n_1\,\varphi(s_1)(n_2)\,s_1s_2,
@@ -126,7 +128,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: The Data $(N, S, \varphi)$
 > By Propositions [[§58 Semidirect Products#^prop-58-2|§58.2]] and [[§58 Semidirect Products#^prop-58-4|§58.4]] (WS 11.3 and 11.5), the multiplication of $G$ is determined by $N$, $S$, and the homomorphism $\varphi: S \to \operatorname{Aut}(N)$ given by conjugation. This suggests building a group from the triple $(N, S, \varphi)$ alone, with no ambient group $G$, where $N$ and $S$ are now any two groups and $\varphi$ is any homomorphism $S \to \operatorname{Aut}(N)$.
 >
-> *Source: lecture 10/26*
+> *Source: Lecture 23*
 
 ^rem-58-2
 
@@ -139,7 +141,7 @@ tags: [group-theory, math493]
 >
 > It is written $N \rtimes_\varphi S$, or $N \rtimes S$ when $\varphi$ is clear. Some authors put the normal subgroup second and write $S \ltimes_\varphi N$; this course writes $N \rtimes_\varphi S$.
 >
-> *Source: WS 11; lecture 10/26*
+> *Source: WS 11 · Lecture 23*
 
 ^def-58-2
 
@@ -157,7 +159,7 @@ tags: [group-theory, math493]
 > [!proof]+ Proof
 > *Idea:* expand both sides of each axiom; associativity uses that $\varphi$ is a homomorphism into $\operatorname{Aut}(N)$, so $\varphi_{s_1}\varphi_{s_2} = \varphi_{s_1s_2}$ and each $\varphi_s$ respects products.
 >
-> *(Done on the boards 10/26, where associativity was the main check; written out here.)* Write $\varphi_s = \varphi(s)$. Since $\varphi$ is a homomorphism, $\varphi_{s}\varphi_{s'} = \varphi_{ss'}$ and $\varphi_{e} = \mathrm{id}_N$; since each $\varphi_s$ is a homomorphism, $\varphi_s(ab) = \varphi_s(a)\varphi_s(b)$ and $\varphi_s(e) = e$.
+> *(Done on the boards in Lecture 23, where associativity was the main check; written out here.)* Write $\varphi_s = \varphi(s)$. Since $\varphi$ is a homomorphism, $\varphi_{s}\varphi_{s'} = \varphi_{ss'}$ and $\varphi_{e} = \mathrm{id}_N$; since each $\varphi_s$ is a homomorphism, $\varphi_s(ab) = \varphi_s(a)\varphi_s(b)$ and $\varphi_s(e) = e$.
 >
 > *Associativity.* On one side,
 >
@@ -195,7 +197,7 @@ tags: [group-theory, math493]
 > (e, s)(n, e)(e, s)^{-1} = \big(\varphi(s)(n), e\big).
 > $$
 >
-> *Source: WS 11; lecture 10/26*
+> *Source: WS 11 · Lecture 23*
 
 ^thm-58-6
 
@@ -204,7 +206,7 @@ tags: [group-theory, math493]
 >
 > **(1)** The map is a homomorphism by Multiplication in the Form $ns$ (Proposition [[§58 Semidirect Products#^prop-58-4|§58.4]]), which says exactly that $(n_1, s_1)(n_2, s_2) \mapsto (n_1s_1)(n_2s_2)$, and a bijection by Unique Factorization (Proposition [[§58 Semidirect Products#^prop-58-2|§58.2]]).
 >
-> **(2)** *(The displayed formula is from the board 10/26.)* By the multiplication rule, $(n, e)(n', e) = (n\,\varphi_e(n'), e) = (nn', e)$ and $(e, s)(e, s') = (\varphi_s(e), ss') = (e, ss')$, so $n \mapsto (n, e)$ and $s \mapsto (e, s)$ are injective homomorphisms, with images $\tilde N$ and $\tilde S$. The map $(n, s) \mapsto s$ is a homomorphism $N \rtimes_\varphi S \to S$ (the second coordinate of a product is $s_1s_2$) with kernel $\tilde N$, so $\tilde N$ is normal (Kernels Are Normal, Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). $\tilde N \cap \tilde S = \{(e, e)\}$, and $(n, e)(e, s) = (n\,\varphi_e(e), s) = (n, s)$, so $\tilde N\tilde S$ is everything. Finally, using $(e, s)^{-1} = (e, s^{-1})$ (Theorem [[§58 Semidirect Products#^thm-58-5|§58.5]]),
+> **(2)** *(The displayed formula is from the board of Lecture 23.)* By the multiplication rule, $(n, e)(n', e) = (n\,\varphi_e(n'), e) = (nn', e)$ and $(e, s)(e, s') = (\varphi_s(e), ss') = (e, ss')$, so $n \mapsto (n, e)$ and $s \mapsto (e, s)$ are injective homomorphisms, with images $\tilde N$ and $\tilde S$. The map $(n, s) \mapsto s$ is a homomorphism $N \rtimes_\varphi S \to S$ (the second coordinate of a product is $s_1s_2$) with kernel $\tilde N$, so $\tilde N$ is normal (Kernels Are Normal, Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). $\tilde N \cap \tilde S = \{(e, e)\}$, and $(n, e)(e, s) = (n\,\varphi_e(e), s) = (n, s)$, so $\tilde N\tilde S$ is everything. Finally, using $(e, s)^{-1} = (e, s^{-1})$ (Theorem [[§58 Semidirect Products#^thm-58-5|§58.5]]),
 >
 > $$
 > (e, s)(n, e)(e, s^{-1}) = \big(\varphi_s(n), s\big)(e, s^{-1}) = \big(\varphi_s(n)\,\varphi_s(e), e\big) = \big(\varphi_s(n), e\big).
@@ -219,7 +221,7 @@ tags: [group-theory, math493]
 > 2. In an internal semidirect product of $N$ and $S$, with $\varphi$ given by conjugation, $\varphi$ is trivial exactly when every element of $S$ commutes with every element of $N$.
 > 3. Given $G = NS$ as in (2), this happens exactly when $S$ is also normal in $G$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-58-7
 
@@ -259,7 +261,7 @@ Together with Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]](1), this rec
 >
 > No group of order $21$ had to be found first: the triple $(N, S, \varphi)$ is enough. The group is not abelian: $(1, 0)(0, 1) = (1, 1)$ but $(0, 1)(1, 0) = (2, 1)$. (Not from class, checked by computer: its center is trivial, and it has $14$ elements of order $3$, so $n_3 = 7$, the second candidate in Example [[§56 Simple Groups of Small Order#^ex-56-1|§56.1]], while $n_7 = 1$ as it must be.)
 >
-> *Source: lecture 10/26*
+> *Source: Lecture 23*
 
 ^ex-58-3
 
@@ -274,21 +276,21 @@ Together with Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]](1), this rec
 > [!example] Example §58.4: $S_3$ as an External Semidirect Product
 > Let $\varphi: \mathbb{Z}/2\mathbb{Z} \to \operatorname{Aut}(\mathbb{Z}/3\mathbb{Z})$ send $1$ to $x \mapsto -x$. Then $\mathbb{Z}/3\mathbb{Z} \rtimes_\varphi \mathbb{Z}/2\mathbb{Z} \cong S_3$: in $S_3 = A_3 \rtimes \langle (1\,2) \rangle$ (Example [[§58 Semidirect Products#^ex-58-1|§58.1]]), conjugation by $(1\,2)$ sends $(1\,2\,3)$ to $(2\,1\,3) = (1\,3\,2) = (1\,2\,3)^{-1}$, which under $A_3 \cong \mathbb{Z}/3\mathbb{Z}$, $(1\,2\,3)^x \leftrightarrow x$, is $x \mapsto -x$. Apply part (1) of Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]]. With $\varphi$ trivial instead, one gets $\mathbb{Z}/3\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z} \cong \mathbb{Z}/6\mathbb{Z}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-58-4
 
 > [!remark] Remark: Notation and Mnemonics
 > Conventions differ on the order: $N \rtimes S$ and $S \ltimes N$ mean the same group, with $N$ normal and $S$ acting. Two mnemonics from the lecture: the triangle in $\rtimes$ or $\ltimes$ is like the symbol $\trianglelefteq$ and points toward the normal subgroup; and the vertical stroke stands on the side of $S$, the group that acts on $N$. Note that $N$ is not assumed to be normal in anything at the start; the input is just two groups and an action, and $N$ becomes normal in $N \rtimes_\varphi S$ (Theorem [[§58 Semidirect Products#^thm-58-6|§58.6]](2)).
 >
-> *Source: lecture 10/26*
+> *Source: Lecture 23*
 
 ^rem-58-3
 
 > [!theorem] Corollary §58.8: Semidirect Products of Solvable Groups Are Solvable
 > Let $\varphi: S \to \operatorname{Aut}(N)$ be a homomorphism. Then $N \rtimes_\varphi S$ is solvable if and only if $N$ and $S$ are solvable.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-58-8
 

@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Examples revisited. Where $\mathbb{R}^n$ and $\ell^2$ appear in Chapter 1; each part ends with the space's other appearances.*
 
+*Examples from the chapter's lectures, collected here.*
+
 ## ℝⁿ and the Plane
 
 Chapter 1 uses $\mathbb{R}^n$, mostly the plane, as the picture for each algebraic notion: the model linear space and direct sum, a span that is a line, a quotient that is the family of parallel translates of a line (read as an orthogonal complement in [[§2 Quotient Spaces and Complements#^rem-2-2|the remark on quotients]]), a complement that is any other line, and a convex hull that fills in a star. Every linear functional on $\mathbb{R}^n$ is a dot product; [[§3 Linear Maps, Convexity, and Linear Functionals#^rem-3-3|the remark after it]] says why a general space needs Hahn–Banach instead.

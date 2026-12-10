@@ -7,19 +7,21 @@ tags: [group-theory, math493]
 ---
 ← [[§54 p-Groups and Sylow Subgroups]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§56 Simple Groups of Small Order]] →
 
+*Stage: structure — Sylow $p$-subgroups exist, are all conjugate, and their number divides $|G|$ and is $1$ modulo $p$. Applications: groups of order $pq$ with $q \not\equiv 1 \pmod p$ are cyclic, and the Sylow subgroups of $GL_n(\mathbb{F}_p)$ correspond to complete flags.*
+
 *Reference: Worksheet 10; lectures 10/12–10/16. Throughout, $p$ is a prime and the groups are finite.*
 
 > [!remark] Remark: The Strategy
 > Every finite group $G$ is isomorphic to a subgroup of some $GL_n(\mathbb{F}_p)$ (Every Finite Group Is a Matrix Group, [[§25 Actions#^cor-25-6|Corollary §25.6]]), and $\Gamma = GL_n(\mathbb{F}_p)$ has an explicit Sylow $p$-subgroup $\Pi$, the unitriangular matrices (WS 10.2, [[§54 p-Groups and Sylow Subgroups#^prop-54-6|Proposition §54.6]]). The plan is to transfer Sylow subgroups from the large group $\Gamma$ down to its subgroup $G$, by letting $G$ act on $\Gamma/\Pi$ (WS 10.3, [[§55 The Sylow Theorems#^prop-55-3|Proposition §55.3]]). The lecture sketched the key step in the case where $G$ is itself a $p$-group: the next lemma.
 >
-> *Source: lecture 10/12*
+> *Source: Lecture 18*
 
 ^rem-55-1
 
 > [!theorem] Lemma §55.1: $p$-Subgroups Lie in a Conjugate of a Sylow Subgroup
 > Let $\Gamma$ be a finite group with a Sylow $p$-subgroup ([[§54 p-Groups and Sylow Subgroups#^def-54-2|Def. §54.2]]) $\Pi$, and let $P \leq \Gamma$ be a $p$-subgroup ([[§54 p-Groups and Sylow Subgroups#^def-54-1|Def. §54.1]]). Then there is $\gamma \in \Gamma$ with $P \subseteq \gamma \Pi \gamma^{-1}$.
 >
-> *Source: lecture 10/12*
+> *Source: Lecture 18*
 
 ^lem-55-1
 
@@ -35,7 +37,7 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §55.2: $p$-Subgroups of $GL_n(\mathbb{F}_p)$ Are Conjugate into Unitriangular Matrices
 > Let $Q$ be a $p$-subgroup of $GL_n(\mathbb{F}_p)$ and $P$ the unitriangular group. Then $\gamma^{-1} Q \gamma \subseteq P$ for some $\gamma \in GL_n(\mathbb{F}_p)$.
 >
-> *Source: lecture 10/12*
+> *Source: Lecture 18*
 
 ^cor-55-2
 
@@ -49,14 +51,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: A Surprising Consequence
 > The corollary is not obvious from linear algebra (Example [[§55 The Sylow Theorems#^ex-55-1|§55.1]]). The proof gives no formula for the change of basis; it comes from a counting argument.
 >
-> *Source: lecture 10/12*
+> *Source: Lecture 18*
 
 ^rem-55-2
 
 > [!example] Example §55.1: Subgroups of Order $16$ in $GL_{10^6}(\mathbb{F}_2)$
 > Any subgroup $Q$ with $16$ elements of $GL_{10^6}(\mathbb{F}_2)$, however its matrices look, becomes a group of upper triangular matrices after a single change of basis. Indeed, $|Q| = 16 = 2^4$, so $Q$ is a $2$-subgroup of $GL_n(\mathbb{F}_2)$ with $n = 10^6$, and Corollary [[§55 The Sylow Theorems#^cor-55-2|§55.2]] (with $p = 2$) gives $\gamma \in GL_n(\mathbb{F}_2)$ with $\gamma^{-1}Q\gamma \subseteq P$, the unitriangular matrices, which are upper triangular. Replacing each $q \in Q$ by $\gamma^{-1}q\gamma$ is the change of basis to the basis formed by the columns of $\gamma$.
 >
-> *Source: lecture 10/12*
+> *Source: Lecture 18*
 
 ^ex-55-1
 
@@ -65,7 +67,7 @@ tags: [group-theory, math493]
 > 1. $G$ has a Sylow $p$-subgroup $P$.
 > 2. More specifically, there is some $\gamma \in \Gamma$ such that $P = G \cap \gamma\Pi\gamma^{-1}$ is a Sylow $p$-subgroup of $G$.
 >
-> *Source: WS 10.3; proved in class 10/14*
+> *Source: WS 10.3 proved in · Lecture 19*
 
 ^prop-55-3
 
@@ -99,7 +101,9 @@ tags: [group-theory, math493]
 > [!theorem] Theorem §55.4: The First Sylow Theorem
 > Every finite group $G$ has a Sylow $p$-subgroup ([[§54 p-Groups and Sylow Subgroups#^def-54-2|Def. §54.2]]).
 >
-> *Source: WS 10.4; proved in class 10/14*
+> *Source: WS 10.4 proved in · Lecture 19*
+>
+> *Pinter: Chapter 16, Exercise N (Sylow’s theorem)*
 
 ^thm-55-4
 
@@ -115,7 +119,7 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §55.5: Cauchy's Theorem from the First Sylow Theorem
 > Let $G$ be finite and $p$ a prime dividing $|G|$. Then $G$ has an element of order $p$ (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-6|§29.6]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-55-5
 
@@ -133,7 +137,7 @@ tags: [group-theory, math493]
 > 1. If $Q$ is a $p$-subgroup of $G$ ([[§54 p-Groups and Sylow Subgroups#^def-54-1|Def. §54.1]]), there is some $g \in G$ such that $Q \subseteq gPg^{-1}$.
 > 2. If $H$ is a subgroup of $G$ whose [[§4 Subgroups#^def-4-6|order]] is divisible by $p^k$, there is some $g \in G$ such that $H \supseteq gPg^{-1}$.
 >
-> *Source: WS 10.5; (2) proved on the board 10/14*
+> *Source: WS 10.5 · Lecture 19, (2) proved on the board*
 
 ^prop-55-6
 
@@ -142,7 +146,7 @@ tags: [group-theory, math493]
 >
 > **(1)** This is [[§55 The Sylow Theorems#^lem-55-1|Lemma §55.1]] with $\Gamma = G$, $\Pi = P$, and $Q$ in the role of its $P$; the conjugating element lies in $\Gamma = G$.
 >
-> **(2)** *(Board 10/14.)* Since $H \leq G$, $|H|$ divides $|G| = p^k m$ with $p \nmid m$ (Lagrange, [[§29 The Index and Lagrange's Theorem#^thm-29-2|Theorem §29.2]]); as $p^k$ divides $|H|$, the largest power of $p$ dividing $|H|$ is exactly $p^k$. By the First Sylow Theorem ([[§55 The Sylow Theorems#^thm-55-4|Theorem §55.4]]), $H$ has a Sylow $p$-subgroup $Q$, of order $p^k$. Then $Q$ is a $p$-subgroup of $G$, so by (1) $Q \subseteq gPg^{-1}$ for some $g \in G$; both have $p^k$ elements, so $Q = gPg^{-1}$. Hence $H \supseteq Q = gPg^{-1}$.
+> **(2)** *(Lecture 19, Board.)* Since $H \leq G$, $|H|$ divides $|G| = p^k m$ with $p \nmid m$ (Lagrange, [[§29 The Index and Lagrange's Theorem#^thm-29-2|Theorem §29.2]]); as $p^k$ divides $|H|$, the largest power of $p$ dividing $|H|$ is exactly $p^k$. By the First Sylow Theorem ([[§55 The Sylow Theorems#^thm-55-4|Theorem §55.4]]), $H$ has a Sylow $p$-subgroup $Q$, of order $p^k$. Then $Q$ is a $p$-subgroup of $G$, so by (1) $Q \subseteq gPg^{-1}$ for some $g \in G$; both have $p^k$ elements, so $Q = gPg^{-1}$. Hence $H \supseteq Q = gPg^{-1}$.
 
 ^pf-55-6
 
@@ -164,7 +168,7 @@ tags: [group-theory, math493]
 > [!theorem] Theorem §55.7: The Second Sylow Theorem
 > Let $G$ be a finite group and let $P_1$ and $P_2$ be two Sylow $p$-subgroups of $G$. Then there is some $g \in G$ such that $P_2 = gP_1g^{-1}$.
 >
-> *Source: WS 10.6; lecture 10/16*
+> *Source: WS 10.6 · Lecture 20*
 
 ^thm-55-7
 
@@ -186,7 +190,7 @@ tags: [group-theory, math493]
 > 1. If $P$ is [[§38 Normal Subgroups#^def-38-1|normal]] in $G$, then $P$ is the only Sylow $p$-subgroup of $G$.
 > 2. Conversely, if $P$ is the only Sylow $p$-subgroup of $G$, then $P \trianglelefteq G$.
 >
-> *Source: lecture 10/16; (2) not stated in lecture*
+> *Source: Lecture 20; (2) not stated in lecture*
 
 ^cor-55-8
 
@@ -204,7 +208,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 > [!theorem] Lemma §55.9: Conjugation Permutes the Sylow $p$-Subgroups
 > If $P$ is a Sylow $p$-subgroup of $G$ and $g \in G$, then $gPg^{-1}$ is again a Sylow $p$-subgroup. Hence $g \cdot P = gPg^{-1}$ is an action of $G$ on the set of Sylow $p$-subgroups.
 >
-> *Source: lecture 10/16 (stated); proof not from class*
+> *Source: Lecture 20 (stated) · proof not from lecture*
 
 ^lem-55-9
 
@@ -226,7 +230,9 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 >
 > the stabilizer of $H$ under the action of $G$ on its subgroups by conjugation.
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
+>
+> *Pinter: Chapter 14, Exercise I*
 
 ^def-55-1
 
@@ -238,7 +244,9 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 > 3. $H \trianglelefteq N(H)$.
 > 4. $H$ is normal in $G$ (Definition [[§38 Normal Subgroups#^def-38-1|§38.1]]) if and only if $N(H) = G$.
 >
-> *Source: lecture 10/23 ((1)–(2)); (3)–(4) not from class; attribution uncertain*
+> *Source: Lecture 22 ((1)–(2)) · (3)–(4) not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 14, Exercises I5–I6 (parts 1–3)*
 
 ^prop-55-10
 
@@ -260,7 +268,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 > [!theorem] Theorem §55.11: The Third Sylow Theorem
 > For any finite group $G$, the number of Sylow $p$-subgroups of $G$ is [[§6 Divisibility and Congruence#^def-6-3|congruent]] to $1 \bmod p$ (Definition [[§6 Divisibility and Congruence#^def-6-3|§6.3]]): it equals $1 + tp$ for some integer $t \ge 0$, i.e. it leaves remainder $1$ on division by $p$.
 >
-> *Source: stated on WS 10; lecture 10/16*
+> *Source: stated on WS 10 · Lecture 20*
 
 ^thm-55-11
 
@@ -308,7 +316,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 > n_p = [G : N(P)] \qquad\text{and}\qquad m = [N(P) : P] \cdot n_p.
 > $$
 >
-> *Source: lecture 10/16; the refinement: lecture 10/23*
+> *Source: Lecture 20 · the refinement: Lecture 22*
 
 ^cor-55-12
 
@@ -322,7 +330,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 *Uses:* [[§55 The Sylow Theorems#^thm-55-7|§55.7]], [[§55 The Sylow Theorems#^thm-55-11|§55.11]], [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]
 
 > [!proof]+ Proof of the refinement
-> *(Board 10/23.)* Let $G$ act on the set of Sylow $p$-subgroups by conjugation. By the Second Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-7|§55.7]]), any two Sylow $p$-subgroups are conjugate, so there is only one orbit, of size $n_p$. The stabilizer of $P$ is $\operatorname{Stab}(P) = \{g \in G : gPg^{-1} = P\} = N(P)$ (Definition [[§55 The Sylow Theorems#^def-55-1|§55.1]]). By Orbit–Stabilizer (Theorem [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]]), $n_p = [G : N(P)]$, and using Lagrange (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]) for $P \leq N(P)$,
+> *(Lecture 22, board.)* Let $G$ act on the set of Sylow $p$-subgroups by conjugation. By the Second Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-7|§55.7]]), any two Sylow $p$-subgroups are conjugate, so there is only one orbit, of size $n_p$. The stabilizer of $P$ is $\operatorname{Stab}(P) = \{g \in G : gPg^{-1} = P\} = N(P)$ (Definition [[§55 The Sylow Theorems#^def-55-1|§55.1]]). By Orbit–Stabilizer (Theorem [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]]), $n_p = [G : N(P)]$, and using Lagrange (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]) for $P \leq N(P)$,
 >
 > $$
 > p^k m = |G| = |N(P)| \cdot n_p = |P| \cdot [N(P) : P] \cdot n_p = p^k \, [N(P) : P] \cdot n_p.
@@ -335,7 +343,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 *Uses:* [[§55 The Sylow Theorems#^thm-55-7|§55.7]], [[§55 The Sylow Theorems#^def-55-1|Def. §55.1]], [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]], [[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]
 
 > [!proof]+ Alternative proof that $n_p \mid m$ (number theory)
-> *(Board 10/23.)* From $n_p = [G : N(P)]$, $n_p$ divides $|G| = p^k m$. By the Third Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]]) $n_p \equiv 1 \pmod p$, so $p \nmid n_p$; hence no factor of $p$ occurs in $n_p$, and $n_p$ divides $m$.
+> *(Lecture 22, board.)* From $n_p = [G : N(P)]$, $n_p$ divides $|G| = p^k m$. By the Third Sylow Theorem (Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]]) $n_p \equiv 1 \pmod p$, so $p \nmid n_p$; hence no factor of $p$ occurs in $n_p$, and $n_p$ divides $m$.
 
 ^pf-55-12-3
 
@@ -352,7 +360,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 >
 > As the Sylow theorems require, $6 \equiv 1 \pmod 5$ (Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]]) and $6$ divides $120 / 5 = 24$ (Corollary [[§55 The Sylow Theorems#^cor-55-12|§55.12]]).
 >
-> *Source: lecture 10/16*
+> *Source: Lecture 20*
 
 ^ex-55-2
 
@@ -362,7 +370,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 
 ## Groups of Order pq
 
-*Lecture 10/16.* The first classification by the Sylow theorems: counting Sylow subgroups forces them to be normal, and two normal subgroups of coprime orders split the group.
+*Lecture 20.* The first classification by the Sylow theorems: counting Sylow subgroups forces them to be normal, and two normal subgroups of coprime orders split the group.
 
 > [!example] Example §55.3: Groups of Order $15$
 > Let $|G| = 15 = 3 \cdot 5$. Then $G \cong \mathbb{Z}/15\mathbb{Z}$.
@@ -373,7 +381,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 >
 > So every group with $15$ elements is cyclic.
 >
-> *Source: lecture 10/16*
+> *Source: Lecture 20*
 
 ^ex-55-3
 
@@ -384,7 +392,7 @@ The order of a product of two finite subgroups, $|HL| = |H|\,|L|/|H \cap L|$, is
 > [!theorem] Proposition §55.13: Groups of Order $pq$
 > Let $p < q$ be primes with $q \not\equiv 1 \pmod p$, and let $|G| = pq$. Then $G \cong \mathbb{Z}/pq\mathbb{Z}$.
 >
-> *Source: lecture 10/16; PS 8.3(1)*
+> *Source: Lecture 20 · PS 8.3(1)*
 
 ^prop-55-13
 
@@ -466,7 +474,7 @@ Throughout, $G = GL_n(\mathbb{F}_p)$, $B \leq G$ is the subgroup of invertible u
 > 0 = V_0 \subset V_1 \subset V_2 \subset \cdots \subset V_n = k^n \qquad \text{with } \dim V_i = i.
 > $$
 >
-> *Source: office hours 11/4*
+> *Source: office hours, Week 10*
 
 ^def-55-2
 
@@ -480,7 +488,7 @@ The **standard flag** $\mathcal{F}_0$ has $V_i = \langle e_1, \ldots, e_i \rangl
 > |G| = \prod_{j=0}^{n-1} (p^n - p^j), \qquad |B| = (p-1)^n p^{\binom{n}{2}}, \qquad \#\{\text{complete flags}\} = |G/B| = \frac{|G|}{|B|}.
 > $$
 >
-> *Source: office hours 11/4*
+> *Source: office hours, Week 10*
 
 ^prop-55-14
 
@@ -537,7 +545,7 @@ The **standard flag** $\mathcal{F}_0$ has $V_i = \langle e_1, \ldots, e_i \rangl
 >
 > the “$p$-factorial”.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-55-15
 
@@ -549,7 +557,7 @@ The **standard flag** $\mathcal{F}_0$ has $V_i = \langle e_1, \ldots, e_i \rangl
 > [!remark] Remark: Flags and Relative Position
 > The pattern of the board is general (Proposition [[§55 The Sylow Theorems#^prop-55-15|§55.15]]). At $p = 1$ the $p$-factorial gives $|S_n| = n!$. For $n = 3$: $(1 + p)(1 + p + p^2) = p^3 + 2p^2 + 2p + 1$, as on the board. The label $w$ of a flag is its relative position with respect to $\mathcal{F}_0$: up to replacing $w$ by $w^{-1}$ (a matter of conventions), it is the permutation that the Jordan–Hölder pipes read off from the two flags in Example [[§52 The Jordan–Hölder Theorem#^ex-52-2|§52.2]]. (Not proved here.)
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-55-3
 
@@ -562,7 +570,7 @@ The **standard flag** $\mathcal{F}_0$ has $V_i = \langle e_1, \ldots, e_i \rangl
 > 2. $N_G(P) = B$, where $N_G(P)$ is the normalizer of $P$ (Definition [[§55 The Sylow Theorems#^def-55-1|§55.1]]).
 > 3. $|G/B| \equiv 1 \pmod p$, and the number of Sylow $p$-subgroups of $G$ is $n_p = [G : B] = |G/B|$, the number of complete flags. For example $n_p\big(GL_2(\mathbb{F}_p)\big) = p + 1$ and $n_p\big(GL_3(\mathbb{F}_p)\big) = (p^2 + p + 1)(p + 1)$.
 >
-> *Source: not from class; suggested by the office-hours board*
+> *Source: suggested by the office-hours board · not from lecture*
 
 ^prop-55-16
 

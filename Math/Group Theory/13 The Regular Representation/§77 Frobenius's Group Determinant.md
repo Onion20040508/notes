@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§76 The Peter–Weyl Theorem]] · ↑ [[· 13 The Regular Representation]] · [[§78 Characters Separate Conjugacy Classes]] →
 
-*Source: Lecture (Fri Dec 4), from the board page, the transcript and the computer slides shown in class. The slides contained typos that the lecture did not resolve; the group matrix of $S_3$ and its factorization were recomputed for these notes and checked by computer.*
+*Stage: characters — Frobenius's group determinant $\det\sum_g a_g\,\rho_{\mathbb{C}G}(g)$ factors into one polynomial per simple representation $S_i$, raised to the power $\dim S_i$. The factors are distinct, and each contains the character of its representation as coefficients.*
+
+*Source: Lecture 38, from the board page, the transcript and the computer slides shown in class. The slides contained typos that the lecture did not resolve; the group matrix of $S_3$ and its factorization were recomputed for these notes and checked by computer.*
 
 As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once. The lecture began with the map $\phi_V: \mathbb{C}G \to \operatorname{Hom}(V, V)$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-2|§76.2]]), which extends $\rho_V: G \to GL(V)$ linearly: a linear combination of group elements goes to the same linear combination of matrices. For $V = \mathbb{C}G$ its matrix has the coefficient $a_{g_1g_2^{-1}}$ in position $(g_1, g_2)$ (Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]], the class's solution of the last problem of Worksheet 19). The determinant of that matrix, with the coefficients of $x$ treated as variables, is the group determinant of Frobenius, and its factorization is where representations were first found.
 
@@ -22,7 +24,7 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 >
 > the determinant of an $n \times n$ matrix whose entries are linear combinations of the variables. At a point $c = (c_g)_{g \in G}$ of $\mathbb{C}^G$, its value $\Phi_V(c)$ is $\det\phi_V(x)$ for $x = \sum_g c_ge_g$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-2|§76.2]]). For $V = \mathbb{C}G$ with the basis $\{e_g\}$, $\Phi_{\mathbb{C}G}$ is called the **group determinant** of $G$; by Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]](2), it is the determinant of the $|G| \times |G|$ matrix with the variable $a_{g_1g_2^{-1}}$ in row $g_1$ and column $g_2$.
 >
-> *Source: lecture 12/4*
+> *Source: Lecture 38*
 
 ^def-77-1
 
@@ -33,7 +35,7 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 > 2. $\Phi_V$ is a nonzero homogeneous polynomial of degree $\dim V$.
 > 3. For the external direct sum $E = V_1 \oplus \cdots \oplus V_m$ (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-1|§70.1]]), $\Phi_E = \Phi_{V_1}\Phi_{V_2}\cdots\Phi_{V_m}$.
 >
-> *Source: board 12/4; written out*
+> *Source: Lecture 38, board · written out*
 
 ^lem-77-1
 
@@ -76,7 +78,7 @@ As in [[§76 The Peter–Weyl Theorem|§76]], the field is $\mathbb{C}$, $G$ is 
 >
 > and each factor $\Phi_{S_i}$ is a nonzero homogeneous polynomial of degree $\dim S_i$.
 >
-> *Source: lecture 12/4*
+> *Source: Lecture 38*
 
 ^thm-77-2
 
@@ -106,7 +108,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 >
 > *(Not from class.)* The question came from Dedekind, who had computed and factored group determinants of small groups and proposed the problem to Frobenius in 1896; Frobenius's papers of that year introduced characters to solve it.
 >
-> *Source: lecture 12/4; last paragraph not from class*
+> *Source: Lecture 38 · last paragraph not from lecture*
 
 ^rem-77-1
 
@@ -130,7 +132,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 > *Transcription note.* The slide shown in class contained typos (a student pointed out diagonal entries other than $a$), so its sign factor did not come out in this form; the lecture did not resolve this. The matrix and the factorization above were recomputed from Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]] and checked by computer.
 > *$S_3$ thread:* previous Example [[§76 The Peter–Weyl Theorem#^ex-76-3|§76.3]]; next Example [[§77 Frobenius's Group Determinant#^ex-77-2|§77.2]].
 >
-> *Source: lecture 12/4 (computer slides; recomputed)*
+> *Source: Lecture 38 (computer slides; recomputed)*
 
 ^ex-77-1
 
@@ -152,7 +154,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 > \det\big(\rho_V(g) - \lambda\,\mathrm{Id}\big) = (-1)^d\big(\lambda^d - \chi_V(g)\,\lambda^{d-1} + (\text{terms of degree} \leq d - 2 \text{ in } \lambda)\big).
 > $$
 >
-> *Source: (2) lecture 12/4; (1) not from class*
+> *Source: (2) Lecture 38 · (1) not from lecture*
 
 ^prop-77-3
 
@@ -191,7 +193,7 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 > [!theorem] Corollary §77.4: The Factors of the Group Determinant Are Distinct
 > Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Then the polynomials $\Phi_{S_1}, \ldots, \Phi_{S_r}$ of Theorem [[§77 Frobenius's Group Determinant#^thm-77-2|§77.2]] are pairwise distinct.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-77-4
 
@@ -212,13 +214,13 @@ The degrees match: the left side has degree $|G|$, the right side $\sum_i \dim S
 > These are the three rows of the character table of $S_3$ (Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]]). The exponent of each factor in the group determinant is its degree, $\dim S$, as Theorem [[§77 Frobenius's Group Determinant#^thm-77-2|§77.2]] says. So the group determinant of $S_3$ contains the whole character table.
 > *$S_3$ thread:* previous Example [[§77 Frobenius's Group Determinant#^ex-77-1|§77.1]]; next Example [[§78 Characters Separate Conjugacy Classes#^ex-78-1|§78.1]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-77-2
 
 > [!remark] Remark: Why This Coefficient?
 > The characteristic polynomial of $\rho_V(g)$ has, after the leading term, two natural coefficients to look at. The constant term is $\det\rho_V(g)$; since $\rho_V(g)$ has finite order, its eigenvalues are roots of unity, and so is their product $\det\rho_V(g)$, which carries little information here. The coefficient of $\lambda^{d-1}$ is, up to sign, the trace, that is, the character. Why Frobenius, starting from a determinant, would single out this coefficient was posed in the lecture as an open question.
 >
-> *Source: lecture 12/4*
+> *Source: Lecture 38*
 
 ^rem-77-2

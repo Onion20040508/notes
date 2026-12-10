@@ -1,0 +1,132 @@
+---
+type: chapter
+subject: "[[Quantum Field Theory]]"
+level: C
+chapter: C6
+tags: [chapter, quantum-field-theory]
+---
+# C6 The Quantum Vector Field
+← [[· C5 Poincaré Symmetry and Covariant Fields]] · ↑ [[Quantum Field Theory]] · [[· C7 Spinors and the Dirac Equation]] →
+
+**Builds on:** [[· C1 Preliminaries|C1 Preliminaries]] (46), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (110), [[· C3 The Quantum Scalar Field|C3 The Quantum Scalar Field]] (92), [[· C4 Two-Point Functions, Causality and Propagators|C4 Two-Point Functions, Causality and Propagators]] (61), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (17), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (1), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (9), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (1), [[· C13 Quantum Electrodynamics|C13 Quantum Electrodynamics]] (62), [[· C14 Spin, Helicity and Chirality|C14 Spin, Helicity and Chirality]] (50), [[· C16 Path-Integral Quantization|C16 Path-Integral Quantization]] (12), [[· CA Mathematical Methods|CA Mathematical Methods]] (146)
+**Used by:** [[· C1 Preliminaries|C1 Preliminaries]] (3), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (4), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (5), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (2), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (2), [[· C13 Quantum Electrodynamics|C13 Quantum Electrodynamics]] (84), [[· C14 Spin, Helicity and Chirality|C14 Spin, Helicity and Chirality]] (100), [[· C16 Path-Integral Quantization|C16 Path-Integral Quantization]] (16)
+
+C6 is the canonical quantization of the vector field, in Yu's order (Yu ch. 4; the propagators Yu §6.4.3–§6.4.4): the vector representation and its spin content (§C6.1); the massive Proca field, an extension beyond the course written in Yu's notation (★ §C6.2–§C6.5, Yu §4.3); and the photon by the covariant (Gupta–Bleuler) route (§C6.6–§C6.11; Yu §4.4, PS §4.8 and §9.4): the Maxwell field, gauge symmetry and gauge fixing, the canonical structure of the Feynman-gauge field, the indefinite mode algebra, the indefinite Fock space, the Gupta–Bleuler condition and the physical photons, and the vector propagators. The path-integral route to the photon is C16 (Yu ch. 11, §11.4; Lecture 25, [[§C16.9 The Maxwell Path Integral꞉ the Kernel, the Zero Mode and Gauge Fixing|§C16.9]]–[[§C16.11 Covariant Gauges꞉ the Photon Propagator and the Ward Identity|§C16.11]]): each chapter links the other, and neither absorbs the other (user decision of 2026-12-07); what the canonical route proves and what it only postulates for a general gauge parameter is [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^rem-c6-8-3|§C6.8, Remark: What the canonical route proves for a general gauge parameter, and what it postulates]]. The photon part was written ahead of the lectures from the user's pre-course notes, Yu and Peskin–Schroeder and completed on 2026-12-07; since then it is written in the course's notation of Lectures 18 and 25, $\epsilon^r_\mu(p)$, $\hat a^r_{\mathbf p}$, $r = 0, \dots, 3$, $[\hat a^r_{\mathbf p}, \hat a^{s\dagger}_{\mathbf q}] = -g^{rs}(2\pi)^3\delta^3(\mathbf p - \mathbf q)$, $D_{\mu\nu}(q)$, with Yu's names in one dictionary ([[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^cau-c6-6-1|§C6.6, Caution: Names of polarization vectors and mode operators across the sources]]). Lecture 18 used the mode expansion, the polarization basis, the wrong-sign component and the Feynman propagator (course forms in [[· C13 Quantum Electrodynamics|C13]]); the rest of the photon part (gauge fixing in the canonical setting, the canonical structure, the indefinite Fock space, the Gupta–Bleuler condition, the massless propagator as a distribution) was not lectured in PHY 513 and stays unstarred as part of the course's topic, the quantization of the electromagnetic field.
+
+## Sections
+- [[§C6.1 The Vector Field and Its Lorentz Transformation]] — Yu 4.1–4.2, 4.3.1, 1.7.3; 513 notes Ch. 7
+- [[§C6.2★ The Proca Field]] — Yu 4.3; 513 notes Ch. 3
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves]] — Yu 4.3.1
+- [[§C6.4★ Quantizing the Proca Field꞉ Modes and the Mode Algebra]] — Yu 4.3, 4.3.1, 4.3.2
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field]] — Yu 4.3, 4.3.3, 4.2.2, 1.7.3
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing]] — PS 9.4; Yu 4.4.1, 4.4.2
+- [[§C6.7 The Feynman-Gauge Field꞉ Canonical Structure and Angular Momentum]] — Yu 4.4.2, 4.4.4
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra]] — PS 4.8, 5.5, 9.4; Yu 4.4.1, 4.4.2, 4.4.3, 4.4.4
+- [[§C6.9 Energy, Momentum and the Indefinite Fock Space]] — PS 4.8; Yu 4.4.4
+- [[§C6.10 The Gupta–Bleuler Condition and Physical Photons]] — PS 9.4; Yu 4.4.4
+- [[§C6.11 Vector-Field Propagators]] — PS 4.8, 5.5, 9.4; Yu 6.4.3, 6.4.4
+
+## Principles
+- [[§C6.4★ Quantizing the Proca Field꞉ Modes and the Mode Algebra#^pr-c6-4-2|§C6.4.2]] Equal-Time Commutation Relations of the Proca Field
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^pr-c6-5-1|§C6.5.1]] The Proca Vacuum and Fock Space
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^pr-c6-8-5|§C6.8.5]] Covariant Equal-Time Commutation Relations
+- [[§C6.9 Energy, Momentum and the Indefinite Fock Space#^pr-c6-9-5|§C6.9.5]] The Vacuum and the Indefinite Fock Space
+- [[§C6.10 The Gupta–Bleuler Condition and Physical Photons#^pr-c6-10-1|§C6.10.1]] The Gupta–Bleuler Condition; Physical States
+
+## Laws
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^law-c6-6-4|§C6.6.4]] The Photon Is Massless
+
+## Theorems
+- [[§C6.1 The Vector Field and Its Lorentz Transformation#^thm-c6-1-1|§C6.1.1]] The Helicity Matrix of the Vector Representation
+- [[§C6.1 The Vector Field and Its Lorentz Transformation#^thm-c6-1-2|§C6.1.2]] A Timelike Momentum Splits a Four-Vector into Spin 0 and Spin 1
+- [[§C6.1 The Vector Field and Its Lorentz Transformation#^thm-c6-1-3|§C6.1.3]] The Transverse Space of a Lightlike Momentum Contains the Momentum
+- [[§C6.1 The Vector Field and Its Lorentz Transformation#^thm-c6-1-4|§C6.1.4]] The Spin Current of a Vector Field
+- [[§C6.1 The Vector Field and Its Lorentz Transformation#^thm-c6-1-5|§C6.1.5]] Spin Charges of the Proca and Maxwell Fields
+- [[§C6.1 The Vector Field and Its Lorentz Transformation#^thm-c6-1-6|§C6.1.6]] Orbital Angular Momentum and the Total
+- [[§C6.2★ The Proca Field#^thm-c6-2-2|§C6.2.2]] Derivatives of the Proca Lagrangian
+- [[§C6.2★ The Proca Field#^thm-c6-2-3|§C6.2.3]] The Proca Equation
+- [[§C6.2★ The Proca Field#^thm-c6-2-4|§C6.2.4]] The Lorenz Condition Is a Consequence of the Field Equation
+- [[§C6.2★ The Proca Field#^thm-c6-2-5|§C6.2.5]] Proca Equals Klein–Gordon plus the Lorenz Condition
+- [[§C6.2★ The Proca Field#^thm-c6-2-6|§C6.2.6]] The Canonical Momenta; π⁰ = 0
+- [[§C6.2★ The Proca Field#^thm-c6-2-7|§C6.2.7]] The Spin Charge in Canonical Variables
+- [[§C6.2★ The Proca Field#^thm-c6-2-8|§C6.2.8]] A⁰ Is Fixed by the Constraint
+- [[§C6.2★ The Proca Field#^thm-c6-2-9|§C6.2.9]] The Proca Hamiltonian
+- [[§C6.2★ The Proca Field#^thm-c6-2-10|§C6.2.10]] The Proca Energy Is Positive
+- [[§C6.2★ The Proca Field#^thm-c6-2-11|§C6.2.11]] Hamilton's Equations Reproduce the Proca Equation
+- [[§C6.2★ The Proca Field#^thm-c6-2-12|§C6.2.12]] The Proca Momentum
+- [[§C6.2★ The Proca Field#^thm-c6-2-13|§C6.2.13]] The Proca Momentum Generates Spatial Translations
+- [[§C6.2★ The Proca Field#^thm-c6-2-14|§C6.2.14]] Three Degrees of Freedom per Point
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-1|§C6.3.1]] Plane-Wave Solutions of the Proca Equation
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-2|§C6.3.2]] An Orthonormal Tetrad Is Complete
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-3|§C6.3.3]] The Boosted Polarization Vectors Explicitly
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-4|§C6.3.4]] Transversality and Orthonormality
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-5|§C6.3.5]] Polarization Vectors Transform by the Wigner Rotation
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-6|§C6.3.6]] The Helicity Vectors Are a Transverse Orthonormal Basis
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-7|§C6.3.7]] The Massive Polarization Sum
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-8|§C6.3.8]] The Polarization Sum Is Minus the Projector Transverse to p
+- [[§C6.3★ Massive Polarization Vectors and Plane Waves#^thm-c6-3-9|§C6.3.9]] The Longitudinal Polarization Grows Like p/m
+- [[§C6.4★ Quantizing the Proca Field꞉ Modes and the Mode Algebra#^thm-c6-4-3|§C6.4.3]] A⁰ Does Not Commute with A^j at Equal Times
+- [[§C6.4★ Quantizing the Proca Field꞉ Modes and the Mode Algebra#^thm-c6-4-4|§C6.4.4]] The Heisenberg Equations Are the Proca Equation
+- [[§C6.4★ Quantizing the Proca Field꞉ Modes and the Mode Algebra#^thm-c6-4-5|§C6.4.5]] Mode Expansion of the Proca Field
+- [[§C6.4★ Quantizing the Proca Field꞉ Modes and the Mode Algebra#^thm-c6-4-6|§C6.4.6]] Mode Extraction
+- [[§C6.4★ Quantizing the Proca Field꞉ Modes and the Mode Algebra#^thm-c6-4-7|§C6.4.7]] The Mode Algebra of the Proca Field
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-2|§C6.5.2]] Hamiltonian in Mode Form
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-3|§C6.5.3]] The Zero-Point Energy of the Proca Field
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-4|§C6.5.4]] Momentum in Mode Form
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-5|§C6.5.5]] Ladder Relations
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-6|§C6.5.6]] One-Particle States Have Positive Norm
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-7|§C6.5.7]] Rotations Act on the Mode Operators through the Polarization Vectors
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-8|§C6.5.8]] Proca Quanta Have Spin One
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-9|§C6.5.9]] The Proca Spin in Mode Form
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-10|§C6.5.10]] The Proca Spin Alone Is Not Conserved
+- [[§C6.5★ Energy, Momentum and the Spin-One Quanta of the Proca Field#^thm-c6-5-11|§C6.5.11]] Spin One from the Noether Spin
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^thm-c6-6-1|§C6.6.1]] What Survives the Massless Limit
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^thm-c6-6-3|§C6.6.3]] Gauge Invariance of F and of the Maxwell Lagrangian; the Mass Term Breaks It
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^thm-c6-6-5|§C6.6.5]] The Maxwell Kinetic Operator Is Singular
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^thm-c6-6-6|§C6.6.6]] No Canonical Momentum for A⁰
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^thm-c6-6-8|§C6.6.8]] Field Equation of the Gauge-Fixed Lagrangian
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^thm-c6-6-9|§C6.6.9]] Equivalence with Maxwell's Equations on the Lorenz Subspace
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^thm-c6-6-10|§C6.6.10]] The Feynman-Gauge Lagrangian up to a Total Derivative
+- [[§C6.7 The Feynman-Gauge Field꞉ Canonical Structure and Angular Momentum#^thm-c6-7-2|§C6.7.2]] Canonical Momenta of the Gauge-Fixed Field
+- [[§C6.7 The Feynman-Gauge Field꞉ Canonical Structure and Angular Momentum#^thm-c6-7-3|§C6.7.3]] Hamiltonian Density of the Feynman-Gauge Field
+- [[§C6.7 The Feynman-Gauge Field꞉ Canonical Structure and Angular Momentum#^thm-c6-7-4|§C6.7.4]] Momentum of the Feynman-Gauge Field
+- [[§C6.7 The Feynman-Gauge Field꞉ Canonical Structure and Angular Momentum#^thm-c6-7-5|§C6.7.5]] The Feynman-Gauge Momentum Generates Spatial Translations
+- [[§C6.7 The Feynman-Gauge Field꞉ Canonical Structure and Angular Momentum#^thm-c6-7-6|§C6.7.6]] Spin and Orbital Angular Momentum Are Not Separately Gauge Invariant
+- [[§C6.7 The Feynman-Gauge Field꞉ Canonical Structure and Angular Momentum#^thm-c6-7-7|§C6.7.7]] Spin Charges of the Gauge-Fixed Lagrangians
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-1|§C6.8.1]] Only Two Massless Polarizations Can Be Transverse
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-2|§C6.8.2]] Orthonormality and Completeness of the Massless Basis
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-3|§C6.8.3]] The Transverse Polarization Sum
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-6|§C6.8.6]] The Two Feynman-Gauge Lagrangians Give the Same Commutation Relations
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-7|§C6.8.7]] The Lorenz Condition Cannot Hold as an Operator Identity
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-8|§C6.8.8]] The Heisenberg Equations Are the d'Alembert Equation
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-9|§C6.8.9]] Mode Expansion of the Feynman-Gauge Field
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-10|§C6.8.10]] Mode Extraction
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^thm-c6-8-11|§C6.8.11]] The Indefinite Mode Algebra
+- [[§C6.9 Energy, Momentum and the Indefinite Fock Space#^thm-c6-9-1|§C6.9.1]] Hamiltonian in Mode Form
+- [[§C6.9 Energy, Momentum and the Indefinite Fock Space#^thm-c6-9-2|§C6.9.2]] Zero-Point Energy of the Four Polarizations
+- [[§C6.9 Energy, Momentum and the Indefinite Fock Space#^thm-c6-9-3|§C6.9.3]] Momentum in Mode Form
+- [[§C6.9 Energy, Momentum and the Indefinite Fock Space#^thm-c6-9-4|§C6.9.4]] Ladder Relations
+- [[§C6.9 Energy, Momentum and the Indefinite Fock Space#^thm-c6-9-6|§C6.9.6]] Timelike Photons Have Negative Norm
+- [[§C6.10 The Gupta–Bleuler Condition and Physical Photons#^thm-c6-10-2|§C6.10.2]] Gupta–Bleuler Implies the Weak Lorenz Condition
+- [[§C6.10 The Gupta–Bleuler Condition and Physical Photons#^thm-c6-10-3|§C6.10.3]] The Gupta–Bleuler Condition in Modes
+- [[§C6.10 The Gupta–Bleuler Condition and Physical Photons#^thm-c6-10-4|§C6.10.4]] Physical and Unphysical One-Photon States
+- [[§C6.10 The Gupta–Bleuler Condition and Physical Photons#^thm-c6-10-5|§C6.10.5]] Only Transverse Photons Carry Energy and Momentum
+- [[§C6.10 The Gupta–Bleuler Condition and Physical Photons#^thm-c6-10-6|§C6.10.6]] Null States
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-1|§C6.11.1]] The Massive Vector Wightman Function
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-2|§C6.11.2]] Commutator and Microcausality of the Massive Vector Field
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-3|§C6.11.3]] The Massive Feynman Propagator and Its Contact Term
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-4|§C6.11.4]] The Covariant Part Is the Green's Function of the Proca Operator
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-5|§C6.11.5]] Wightman and Commutator Functions of the Feynman-Gauge Field
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-6|§C6.11.6]] The Photon Propagator in the Feynman Gauge
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-7|§C6.11.7]] The Massless Propagator as a Distribution
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-8|§C6.11.8]] The Photon Propagator in the ξ Gauges
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-9|§C6.11.9]] Between Conserved Currents Only −g Survives
+- [[§C6.11 Vector-Field Propagators#^thm-c6-11-10|§C6.11.10]] The Polarization-Sum Replacement
+
+## Models
+- [[§C6.2★ The Proca Field#^mod-c6-2-1|§C6.2.1]] The Free Proca Field
+- [[§C6.4★ Quantizing the Proca Field꞉ Modes and the Mode Algebra#^mod-c6-4-1|§C6.4.1]] The Free Proca Quantum Field
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^mod-c6-6-2|§C6.6.2]] The Free Maxwell Field
+- [[§C6.6 The Maxwell Field, Gauge Symmetry and Gauge Fixing#^mod-c6-6-7|§C6.6.7]] The Free Gauge-Fixed Vector Field
+- [[§C6.7 The Feynman-Gauge Field꞉ Canonical Structure and Angular Momentum#^mod-c6-7-1|§C6.7.1]] The Feynman-Gauge Field as a Canonical System
+- [[§C6.8 Covariant Quantization꞉ Modes and the Indefinite Mode Algebra#^mod-c6-8-4|§C6.8.4]] The Feynman-Gauge Quantum Field

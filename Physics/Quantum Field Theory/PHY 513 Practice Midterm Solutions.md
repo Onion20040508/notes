@@ -18,16 +18,16 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 ![[PHY 513 Practice Midterm#Problem 1 (20 points). Short response]]
 
 > [!success]- Answers
-> 1. (a) $[G] = M^{-2}$ ($[\psi] = M^{3/2}$, so $[(\bar\psi\psi)^2] = M^6$ and $[G] = 4 - 6$; irrelevant); $[\kappa] = M^1$ ($4 - 3$; relevant). [[§C1b.3 Mass Dimension, Locality and Power Counting#^thm-c1b-3-2|Theorem §C1b.3.2]], [[§C1b.3 Mass Dimension, Locality and Power Counting#^thm-c1b-3-3|Theorem §C1b.3.3]].
-> 2. (b) $\partial_\mu\partial^\mu\phi + m^2\phi + \dfrac{\lambda}{3!}\phi^3 = 0$ (from $\partial\mathcal L/\partial\phi = -m^2\phi - \frac{4\lambda}{4!}\phi^3$). [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^thm-c1b-2-4|Theorem §C1b.2.4]]; the cubic case is [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^ex-c1b-2-2|Example §C1b.2.2]].
-> 3. (c) $\gamma_\mu\slashed p\slashed q\gamma^\mu = 4\,p\cdot q$ (times $\mathbb 1_4$). [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-2|Theorem §C5a.13.2]].
-> 4. (d) $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma\gamma^5) = -4i\,\varepsilon^{\mu\nu\rho\sigma}$ with $\varepsilon^{0123} = +1$; convention-free check: $\operatorname{tr}(\gamma^0\gamma^1\gamma^2\gamma^3\gamma^5) = \operatorname{tr}(-i\gamma^5\gamma^5) = -4i$. [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-4|Theorem §C5a.13.4]]; the same sign in Peskin–Schroeder: [[§C5a.13 Gamma-Matrix Technology#^cau-c5a-13-1|§C5a.13, Caution: The sign of the ε trace across sources]].
-> 5. (e) $F^{\mu\nu}$: $(1, 0)\oplus(0, 1)$; Dirac spinor: $(\frac12, 0)\oplus(0, \frac12)$; $\dim(1, 1) = (2\cdot1 + 1)^2 = 9$. [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c3-2-4|§C3.2, Remark: The representations met in the course]].
-> 6. (f) $\varepsilon_{0123} = -1$; $\varepsilon^{2301} = +1$ (two exchanges, $0\leftrightarrow2$ and $1\leftrightarrow3$); $\varepsilon^{0321} = -1$ (one exchange, $1\leftrightarrow3$). [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors#^def-cb-0-17|Def. §CB.0.17]], [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³]].
-> 7. (g) $\tilde D_A(p) = \dfrac{i}{(p^0 - i\varepsilon)^2 - E_{\mathbf p}^2}$: both poles moved up to $\pm E_{\mathbf p} + i\varepsilon$, so the contour passes **below both poles**. [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-10|Theorem §C2b.7.10]], [[§C2b.6 Green's Functions and Contours#^thm-c2b-6-7|Theorem §C2b.6.7]].
-> 8. (h) $\{\hat\psi_a(t, \mathbf x), \hat\psi^\dagger_b(t, \mathbf y)\} = \delta_{ab}\,\delta^3(\mathbf x - \mathbf y)$. [[§C5b.1 Canonical Quantization of the Dirac Field#^pr-c5b-1-6|Principle §C5b.1.6]].
-> 9. (i) $\mathsf V^\mu$ and $\mathsf T^{\mu\nu}$ (the others are $C$-even); $\Theta\,\mathsf T^{\mu\nu}(x)\,\Theta^{-1} = +\mathsf T^{\mu\nu}(-x)$, the sign $(-1)^n$ with $n = 2$. [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-5|Theorem §C9.11.5]].
-> 10. (j) Dirac spinor: $-1$ (first back to $+\mathbb 1$ at $4\pi$); four-vector: $+1$. [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]], [[§C5a.4 SL(2,C) and the Group Action on Spinor Space#^thm-c5a-4-4|Theorem §C5a.4.4]] (the user's submitted Problem Set 6, Problem 4(d), as written: $\mathbb 1_4$ and $-\mathbb 1_4$).
+> 1. (a) $[G] = M^{-2}$ ($[\psi] = M^{3/2}$, so $[(\bar\psi\psi)^2] = M^6$ and $[G] = 4 - 6$; irrelevant); $[\kappa] = M^1$ ($4 - 3$; relevant). [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-2|Theorem §C2.3.2]], [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-3|Theorem §C2.3.3]].
+> 2. (b) $\partial_\mu\partial^\mu\phi + m^2\phi + \dfrac{\lambda}{3!}\phi^3 = 0$ (from $\partial\mathcal L/\partial\phi = -m^2\phi - \frac{4\lambda}{4!}\phi^3$). [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-4|Theorem §C2.2.4]]; the cubic case is [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^ex-c2-2-2|Example §C2.2.2]].
+> 3. (c) $\gamma_\mu\slashed p\slashed q\gamma^\mu = 4\,p\cdot q$ (times $\mathbb 1_4$). [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-2|Theorem §C7.13.2]].
+> 4. (d) $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma\gamma^5) = -4i\,\varepsilon^{\mu\nu\rho\sigma}$ with $\varepsilon^{0123} = +1$; convention-free check: $\operatorname{tr}(\gamma^0\gamma^1\gamma^2\gamma^3\gamma^5) = \operatorname{tr}(-i\gamma^5\gamma^5) = -4i$. [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-4|Theorem §C7.13.4]]; the same sign in Peskin–Schroeder: [[§C7.13 Gamma-Matrix Technology#^cau-c7-13-1|§C7.13, Caution: The sign of the ε trace across sources]].
+> 5. (e) $F^{\mu\nu}$: $(1, 0)\oplus(0, 1)$; Dirac spinor: $(\frac12, 0)\oplus(0, \frac12)$; $\dim(1, 1) = (2\cdot1 + 1)^2 = 9$. [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c5-2-4|§C5.2, Remark: The representations met in the course]].
+> 6. (f) $\varepsilon_{0123} = -1$; $\varepsilon^{2301} = +1$ (two exchanges, $0\leftrightarrow2$ and $1\leftrightarrow3$); $\varepsilon^{0321} = -1$ (one exchange, $1\leftrightarrow3$). [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors#^def-cb-0-17|Def. §CB.0.17]], [[§C1.5 Vectors, Tensors and Index Notation#^cau-c1-5-5|§C1.5, Caution: The sign of ε⁰¹²³]].
+> 7. (g) $\tilde D_A(p) = \dfrac{i}{(p^0 - i\varepsilon)^2 - E_{\mathbf p}^2}$: both poles moved up to $\pm E_{\mathbf p} + i\varepsilon$, so the contour passes **below both poles**. [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-10|Theorem §C4.7.10]], [[§C4.6 Green's Functions and Contours#^thm-c4-6-7|Theorem §C4.6.7]].
+> 8. (h) $\{\hat\psi_a(t, \mathbf x), \hat\psi^\dagger_b(t, \mathbf y)\} = \delta_{ab}\,\delta^3(\mathbf x - \mathbf y)$. [[§C8.1 Canonical Quantization of the Dirac Field#^pr-c8-1-6|Principle §C8.1.6]].
+> 9. (i) $\mathsf V^\mu$ and $\mathsf T^{\mu\nu}$ (the others are $C$-even); $\Theta\,\mathsf T^{\mu\nu}(x)\,\Theta^{-1} = +\mathsf T^{\mu\nu}(-x)$, the sign $(-1)^n$ with $n = 2$. [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|Theorem §C15.11.5]].
+> 10. (j) Dirac spinor: $-1$ (first back to $+\mathbb 1$ at $4\pi$); four-vector: $+1$. [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]], [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^thm-c7-4-4|Theorem §C7.4.4]] (the user's submitted Problem Set 6, Problem 4(d), as written: $\mathbb 1_4$ and $-\mathbb 1_4$).
 
 ^sol-pm-1
 
@@ -48,7 +48,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Step 4** (the other sign). With $K'_i = \mathcal J^{i0} = -K_i$: $[J_i, K'_j] = -[J_i, K_j] = -i\varepsilon_{ijk}K_k = i\varepsilon_{ijk}K'_k$ (linear in $K$ on both sides: same form) and $[K'_i, K'_j] = (-1)^2[K_i, K_j] = -i\varepsilon_{ijk}J_k$ (quadratic in $K$: same form). But $\mathbf J'_\pm = \frac12(\mathbf J \pm i\mathbf K') = \frac12(\mathbf J \mp i\mathbf K) = \mathbf J_\mp$: the two commuting $\mathfrak{su}(2)$'s trade names, and with them the labels $j_+ \leftrightarrow j_-$. Nothing physical changes.
 >
-> *Checked against:* [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^thm-cb-5-7|Theorem §CB.5.7]] (the $\mathbf J$, $\mathbf K$ form with $K_i = \mathcal J^{0i}$); [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c3-2-2|§C3.2, Caution: Which one is (½, 0) depends on the sign of K]]; the user's Problem Set 5, Problem 1(a) (in the problem set's $K^i = \mathcal J^{i0}$, kept as [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^der-cb-5-7c|Derivation §CB.5.7, third route]]).
+> *Checked against:* [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^thm-cb-5-7|Theorem §CB.5.7]] (the $\mathbf J$, $\mathbf K$ form with $K_i = \mathcal J^{0i}$); [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]]; the user's Problem Set 5, Problem 1(a) (in the problem set's $K^i = \mathcal J^{i0}$, kept as [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^der-cb-5-7c|Derivation §CB.5.7, third route]]).
 
 ^sol-pm-2-a
 
@@ -73,7 +73,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Step 6** (direction). The rest vector goes to $(m\cosh\eta, m\sinh\eta, 0, 0)$: positive $p^1$, velocity $p^1/p^0 = \tanh\eta$ along $+x$ (active reading).
 >
-> *Checked against:* [[§C1a.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1a-7-7|Theorem §C1a.7.7]], 2, and [[§C5a.4 SL(2,C) and the Group Action on Spinor Space#^thm-c5a-4-5|Theorem §C5a.4.5]], 2, with $\hat{\mathbf n} = \hat{\mathbf x}$ ($n^1 = 1$, $n^2 = n^3 = 0$: entries $C - Sn^3 = C$, $-S(n^1 - in^2) = -S$, …); $K_1$ is in [[§C5a.3 The Lorentz Action on Spinor Space#^ex-c5a-3-1|Example §C5a.3.1]]. The $z$-boost of the homework is part 1 of both theorems. Both matrices were also checked numerically, including $\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ for all $\mu$.
+> *Checked against:* [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-7|Theorem §C1.7.7]], 2, and [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^thm-c7-4-5|Theorem §C7.4.5]], 2, with $\hat{\mathbf n} = \hat{\mathbf x}$ ($n^1 = 1$, $n^2 = n^3 = 0$: entries $C - Sn^3 = C$, $-S(n^1 - in^2) = -S$, …); $K_1$ is in [[§C7.3 The Lorentz Action on Spinor Space#^ex-c7-3-1|Example §C7.3.1]]. The $z$-boost of the homework is part 1 of both theorems. Both matrices were also checked numerically, including $\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ for all $\mu$.
 
 ^sol-pm-2-b
 
@@ -115,7 +115,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Sign.** The overall sign follows the sign of $\alpha$; with this one a positive-frequency solution has $j^0 < 0$, and the quantum charge of the course, $\hat Q = \frac12(\hat N_a - \hat N_b)$, is $-\frac12\int d^3x\,:\!\hat j^0\!:$.
 >
-> *Checked against:* [[§C1b.6 Conserved Charges and Internal Symmetries#^thm-c1b-6-3|Theorem §C1b.6.3]] (same current, conserved for every $m$ and $V$); [[§C1b.5 Noether's Theorem#^thm-c1b-5-4|Theorem §C1b.5.4]] (the current formula); [[§C1b.6 Conserved Charges and Internal Symmetries#^cau-c1b-6-3|§C1b.6, Caution: Sign and normalization of the U(1) current]]. The user's Problem Set 2, Problem 3(d), as written, gives the same current; the course solution SOL2 adds the conservation check.
+> *Checked against:* [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-3|Theorem §C2.6.3]] (same current, conserved for every $m$ and $V$); [[§C2.5 Noether's Theorem#^thm-c2-5-4|Theorem §C2.5.4]] (the current formula); [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-3|§C2.6, Caution: Sign and normalization of the U(1) current]]. The user's Problem Set 2, Problem 3(d), as written, gives the same current; the course solution SOL2 adds the conservation check.
 
 ^sol-pm-3-a
 
@@ -142,7 +142,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Step 5** (reorder). $\hat a_{\mathbf p}\hat a^\dagger_{\mathbf p} = \hat a^\dagger_{\mathbf p}\hat a_{\mathbf p} + (2\pi)^3\delta^3(\mathbf 0)$, same for $\hat b$: $\hat{\mathbf P} = \int_{\mathbf p}\mathbf p\,(\hat a^\dagger_{\mathbf p}\hat a_{\mathbf p} + \hat b^\dagger_{\mathbf p}\hat b_{\mathbf p}) + (2\pi)^3\delta^3(\mathbf 0)\int_{\mathbf p}\mathbf p$. The last integral is of an odd function over a symmetric region: zero (with a box of volume $V$, $(2\pi)^3\delta^3(\mathbf 0) = V$ and any rotation-invariant cutoff). So the ordering does not matter, unlike $\hat H$, whose constant $\int E_{\mathbf p} > 0$.
 >
-> *Checked against:* [[§C2a.5 The Complex Scalar Field and Its Charge#^thm-c2a-5-5|Theorem §C2a.5.5]] ("no constant and no ordering choice"); the mode expansion [[§C2a.5 The Complex Scalar Field and Its Charge#^thm-c2a-5-2|Theorem §C2a.5.2]]; the real-field computation of Problem Set 6, Problem 1 ([[§C2a.3 Energy, Momentum and the Zero-Point Energy#^ex-c2a-3-1|Example §C2a.3.1]], the user's solution, which also notes the vanishing constant).
+> *Checked against:* [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-5|Theorem §C3.5.5]] ("no constant and no ordering choice"); the mode expansion [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-2|Theorem §C3.5.2]]; the real-field computation of Problem Set 6, Problem 1 ([[§C3.3 Energy, Momentum and the Zero-Point Energy#^ex-c3-3-1|Example §C3.3.1]], the user's solution, which also notes the vanishing constant).
 
 ^sol-pm-3-b
 
@@ -163,7 +163,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Reading.** $C$ exchanges particles and antiparticles with the same momentum, so it flips the charge and keeps the momentum; $P$ reverses momenta and keeps the charge. (With parity phases $\eta_a$, $\eta_b$ the result is the same: $|\eta|^2 = 1$ in every $\hat a^\dagger\hat a$.)
 >
-> *Derived here; check:* the definitions [[§C9.12 C, T and CPT for the Complex Scalar Field#^def-c9-12-1|Def. §C9.12.1]] and [[§C9.2 Parity of the Scalar Field#^def-c9-2-1|Def. §C9.2.1]] (phases $1$, as in the user's Problem Set 7, Problem 4(a)); the parity part is [[§C9.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c9-5-6|Theorem §C9.5.6]] for $\hat Q$; the field-level statements agree: the current flips under $C$ ([[§C9.12 C, T and CPT for the Complex Scalar Field#^thm-c9-12-4|Theorem §C9.12.4]]), so does its charge.
+> *Derived here; check:* the definitions [[§C15.12 C, T and CPT for the Complex Scalar Field#^def-c15-12-1|Def. §C15.12.1]] and [[§C15.2 Parity of the Scalar Field#^def-c15-2-1|Def. §C15.2.1]] (phases $1$, as in the user's Problem Set 7, Problem 4(a)); the parity part is [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-6|Theorem §C15.5.6]] for $\hat Q$; the field-level statements agree: the current flips under $C$ ([[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-4|Theorem §C15.12.4]]), so does its charge.
 
 ^sol-pm-3-c
 
@@ -184,7 +184,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Reading.** $D$ measures influence (zero outside the cone), $D_1$ correlation (the vacuum is correlated over the Compton length $1/m$).
 >
-> *Checked against:* [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-3|Theorem §C2b.5.3]] (part 1, $D = 2\operatorname{Im}D_W$, $D_1 = 2\operatorname{Re}D_W$), [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-9|Theorem §C2b.5.9]] (outside the cone $D = 0$, $D_1 = mK_1(mr)/2\pi^2r$), [[§C2b.5 Microcausality and the Commutator Function#^rem-c2b-5-3|§C2b.5, Remark: Influence and correlation]] (the asymptotic form), [[§C2b.3 Explicit Forms of the Wightman Function#^thm-c2b-3-3|Theorem §C2b.3.3]] (the $1 + 3/8mr$ correction); and the user's Problem Set 4, Problem 3(b), as written: $D = 0$, $D_1 = \frac{m}{2\pi^2r}K_1(mr)$, $D_1 \approx \sqrt{m/8\pi^3}\,r^{-3/2}e^{-mr}$, "The overall prefactor is the power $r^{-3/2}$". Drill: [[PHY 513 PS Drill#^ps4-3-b|PS Drill, PS4.3(b)]].
+> *Checked against:* [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-3|Theorem §C4.5.3]] (part 1, $D = 2\operatorname{Im}D_W$, $D_1 = 2\operatorname{Re}D_W$), [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-9|Theorem §C4.5.9]] (outside the cone $D = 0$, $D_1 = mK_1(mr)/2\pi^2r$), [[§C4.5 Microcausality and the Commutator Function#^rem-c4-5-3|§C4.5, Remark: Influence and correlation]] (the asymptotic form), [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]] (the $1 + 3/8mr$ correction); and the user's Problem Set 4, Problem 3(b), as written: $D = 0$, $D_1 = \frac{m}{2\pi^2r}K_1(mr)$, $D_1 \approx \sqrt{m/8\pi^3}\,r^{-3/2}e^{-mr}$, "The overall prefactor is the power $r^{-3/2}$". Drill: [[PHY 513 PS Drill#^ps4-3-b|PS Drill, PS4.3(b)]].
 
 ^sol-pm-4-a
 
@@ -199,7 +199,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Step 2** (units). In $e^{-mr}$ the exponent must be a pure number; $m$ is a mass and $r$ a length, and the only length built from $m$, $\hbar$, $c$ is $\hbar/mc$. So $e^{-mr} \to e^{-mcr/\hbar}$ and the decay length is $\hbar/(mc) = \hbar c/(mc^2) = \frac{197.3\ \text{MeV fm}}{140\ \text{MeV}} = 1.41$ fm.
 >
-> *Checked against:* [[§C2b.3 Explicit Forms of the Wightman Function#^thm-c2b-3-3|Theorem §C2b.3.3]] ("$\simeq 1/4\pi^2r^2$ for $mr \ll 1$"), [[§C2b.3 Explicit Forms of the Wightman Function#^thm-c2b-3-5|Theorem §C2b.3.5]] (the massless function as the leading term near the cone; Problem Set 4, Problem 2(a)); the restoration of units: [[P4 Restoring ħ and c]].
+> *Checked against:* [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]] ("$\simeq 1/4\pi^2r^2$ for $mr \ll 1$"), [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-5|Theorem §C4.3.5]] (the massless function as the leading term near the cone; Problem Set 4, Problem 2(a)); the restoration of units: [[P4 Restoring ħ and c]].
 
 ^sol-pm-4-b
 
@@ -222,7 +222,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Reading.** The time mirror of Peskin–Schroeder's retarded computation (2.54)–(2.55): $D_A(x) = D_R(-x)$, supported in the backward cone; it is again a Green's function, $(\partial^2 + m^2)D_A = -i\delta^4$, as every contour is.
 >
-> *Checked against:* [[§C2b.6 Green's Functions and Contours#^thm-c2b-6-7|Theorem §C2b.6.7]] and its derivation (same contour, same residues, mode by mode $\theta(-t)\,i\sin(E_{\mathbf p}t)/E_{\mathbf p}$); the retarded case [[§C2b.6 Green's Functions and Contours#^thm-c2b-6-5|Theorem §C2b.6.5]]; the procedure [[P2 Green's Functions by Contour Integration]].
+> *Checked against:* [[§C4.6 Green's Functions and Contours#^thm-c4-6-7|Theorem §C4.6.7]] and its derivation (same contour, same residues, mode by mode $\theta(-t)\,i\sin(E_{\mathbf p}t)/E_{\mathbf p}$); the retarded case [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|Theorem §C4.6.5]]; the procedure [[P2 Green's Functions by Contour Integration]].
 
 ^sol-pm-4-c
 
@@ -245,7 +245,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Check.** $k = p = q$: left $\gamma_\mu\slashed k\slashed k\slashed k\gamma^\mu = k^2\gamma_\mu\slashed k\gamma^\mu = -2k^2\slashed k$; right $-2\slashed k^3 = -2k^2\slashed k$.
 >
-> *Checked against:* [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-2|Theorem §C5a.13.2]] (fourth identity; its derivation moves $\gamma^\mu$ through one slash at a time, and keeps the user's Problem Set 5, Problem 2 as the second route); [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-1|Theorem §C5a.13.1]] (slash algebra).
+> *Checked against:* [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-2|Theorem §C7.13.2]] (fourth identity; its derivation moves $\gamma^\mu$ through one slash at a time, and keeps the user's Problem Set 5, Problem 2 as the second route); [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-1|Theorem §C7.13.1]] (slash algebra).
 
 ^sol-pm-5-a
 
@@ -265,7 +265,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Step 4** (forward limit). $p' = p$, $q = 0$, spins $r$, $s$: $\bar v^r(p)\gamma^\mu v^s(p) = -\frac{2p^\mu}{2m}\bar v^r(p)v^s(p) = -\frac{p^\mu}{m}(-2m\delta^{rs}) = 2p^\mu\delta^{rs}$. At $\mu = 0$: $\bar v\gamma^0v = v^\dagger\gamma^0\gamma^0v = v^\dagger v = 2E_{\mathbf p}\delta^{rs}$, consistent.
 >
-> *Derived here; check:* the $u$-spinor route [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-9|Theorem §C5a.13.9]] (its derivation, step for step, with $\slashed pu = mu$ replaced by $\slashed pv = -mv$, i.e. $m \to -m$); the conjugate equation $\bar v\slashed p = -m\bar v$ is [[§C5a.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^thm-c5a-11-4|Theorem §C5a.11.4]], 2; the normalizations [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-3|Theorem §C5a.12.3]], [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-4|Theorem §C5a.12.4]]. The identity was also checked numerically (explicit chiral-basis $v(p)$, $v(p')$ for random momenta, all four $\mu$).
+> *Derived here; check:* the $u$-spinor route [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-9|Theorem §C7.13.9]] (its derivation, step for step, with $\slashed pu = mu$ replaced by $\slashed pv = -mv$, i.e. $m \to -m$); the conjugate equation $\bar v\slashed p = -m\bar v$ is [[§C7.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^thm-c7-11-4|Theorem §C7.11.4]], 2; the normalizations [[§C7.12 Normalization and Spin Sums#^thm-c7-12-3|Theorem §C7.12.3]], [[§C7.12 Normalization and Spin Sums#^thm-c7-12-4|Theorem §C7.12.4]]. The identity was also checked numerically (explicit chiral-basis $v(p)$, $v(p')$ for random momenta, all four $\mu$).
 
 ^sol-pm-5-b
 
@@ -292,7 +292,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Reading.** Under $T$ the extra $\gamma^5$ adds nothing (real, and commutes with $\gamma^1\gamma^3$); under $P$ it adds a sign, under $C$ it removes one. Peskin–Schroeder's table, row $T$, column $\bar\psi\gamma^\mu\gamma^5\psi$: $(-1)^\mu$, the same.
 >
-> *Checked against:* [[§C9.10 Fermion Bilinears under Time Reversal#^thm-c9-10-5|Theorem §C9.10.5]] and its derivation (the same insertion of $\gamma^1\gamma^3\gamma^3\gamma^1$); the rule [[§C9.10 Fermion Bilinears under Time Reversal#^thm-c9-10-2|Theorem §C9.10.2]]; the identity $(\gamma^\mu)^{\ast}\gamma^1\gamma^3 = \gamma^1\gamma^3\gamma_\mu$ is [[§C9.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c9-9-4|Theorem §C9.9.4]], 4; the user's Problem Set 7, Problem 2(c) (as written, for $\mathsf V^\mu$: $\gamma^1\gamma^3$ commutes with $\gamma^0$, $\gamma^2$ and anticommutes with $\gamma^1$, $\gamma^3$, giving $(-1)^\mu$).
+> *Checked against:* [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-5|Theorem §C15.10.5]] and its derivation (the same insertion of $\gamma^1\gamma^3\gamma^3\gamma^1$); the rule [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-2|Theorem §C15.10.2]]; the identity $(\gamma^\mu)^{\ast}\gamma^1\gamma^3 = \gamma^1\gamma^3\gamma_\mu$ is [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-4|Theorem §C15.9.4]], 4; the user's Problem Set 7, Problem 2(c) (as written, for $\mathsf V^\mu$: $\gamma^1\gamma^3$ commutes with $\gamma^0$, $\gamma^2$ and anticommutes with $\gamma^1$, $\gamma^3$, giving $(-1)^\mu$).
 
 ^sol-pm-6-a
 
@@ -313,7 +313,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Where the rule's signs are.** The rule already contains $(-i)^2 = -1$ from the two field laws and $-1$ from exchanging the fermion fields inside the normal-ordered product; they cancel. Each $\gamma$ then contributes a sign and the transpose reverses the order: an antisymmetric product of two $\gamma$'s flips.
 >
-> *Checked against:* [[§C9.7 Charge Conjugation on the Field and Bilinears#^thm-c9-7-10|Theorem §C9.7.10]] and its derivation (the same three steps); the rule [[§C9.7 Charge Conjugation on the Field and Bilinears#^thm-c9-7-7|Theorem §C9.7.7]], 1; the transposes [[§C9.6 Charge Conjugation on Oscillators and Spinors#^thm-c9-6-4|Theorem §C9.6.4]], 1, 4, 5; Peskin–Schroeder's table (p. 71), row $C$, column $\bar\psi\sigma^{\mu\nu}\psi$: $-1$.
+> *Checked against:* [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-10|Theorem §C15.7.10]] and its derivation (the same three steps); the rule [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-7|Theorem §C15.7.7]], 1; the transposes [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-4|Theorem §C15.6.4]], 1, 4, 5; Peskin–Schroeder's table (p. 71), row $C$, column $\bar\psi\sigma^{\mu\nu}\psi$: $-1$.
 
 ^sol-pm-6-b
 
@@ -332,7 +332,7 @@ Solutions to [[PHY 513 Practice Midterm]] (Part I) and to [[PHY 513 Practice Mid
 >
 > **Rule.** Under $\Theta$ a bilinear with $n$ Lorentz indices is multiplied by $(-1)^n$ and moved to $-x$; $n = 2$ gives $+1$, as found.
 >
-> *Checked against:* [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-5|Theorem §C9.11.5]] (row $\mathsf T^{\mu\nu}$, column $CPT$: $+\mathsf T^{\mu\nu}$ at $-x$); the same three-step composition for $\mathsf A^\mu$ is [[§C9.11 CPT and the CPT Theorem#^ex-c9-11-1|Example §C9.11.1]]; the two given laws are [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-4|Theorem §C9.4.4]], row 5, and [[§C9.10 Fermion Bilinears under Time Reversal#^thm-c9-10-6|Theorem §C9.10.6]].
+> *Checked against:* [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|Theorem §C15.11.5]] (row $\mathsf T^{\mu\nu}$, column $CPT$: $+\mathsf T^{\mu\nu}$ at $-x$); the same three-step composition for $\mathsf A^\mu$ is [[§C15.11 CPT and the CPT Theorem#^ex-c15-11-1|Example §C15.11.1]]; the two given laws are [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|Theorem §C15.4.4]], row 5, and [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-6|Theorem §C15.10.6]].
 
 ^sol-pm-6-c
 
@@ -350,21 +350,21 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 > [!success]- Solution
 > **Answer.** (a) legal, a Lorentz scalar that is a **pseudoscalar** ($=-8\,\mathbf E\cdot\mathbf B$); (b) illegal; (c) legal, a true scalar; (d) legal, a vector equation; (e) illegal; (f) legal, an equation between true scalars. Only (a) is a pseudoscalar.
 >
-> **Step 1** (the rules). In one term an index occurs at most twice, and then once up and once down (summed); an index occurring once is free, and both sides of an equation carry the same free indices at the same heights ([[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-2|§C1a.5, Caution: Index bookkeeping: legal, illegal, and matrix products]]). A full contraction containing one $\varepsilon$ picks up $\det\Lambda$: $\Lambda^\mu{}_\alpha\Lambda^\nu{}_\beta\Lambda^\rho{}_\gamma\Lambda^\sigma{}_\delta\,\varepsilon^{\alpha\beta\gamma\delta} = (\det\Lambda)\,\varepsilon^{\mu\nu\rho\sigma}$ ([[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-4|REL Theorem §B2.2.4]]), so it is invariant under $\det\Lambda = +1$ and odd under $\mathcal P$: a pseudoscalar.
+> **Step 1** (the rules). In one term an index occurs at most twice, and then once up and once down (summed); an index occurring once is free, and both sides of an equation carry the same free indices at the same heights ([[§C1.5 Vectors, Tensors and Index Notation#^cau-c1-5-2|§C1.5, Caution: Index bookkeeping: legal, illegal, and matrix products]]). A full contraction containing one $\varepsilon$ picks up $\det\Lambda$: $\Lambda^\mu{}_\alpha\Lambda^\nu{}_\beta\Lambda^\rho{}_\gamma\Lambda^\sigma{}_\delta\,\varepsilon^{\alpha\beta\gamma\delta} = (\det\Lambda)\,\varepsilon^{\mu\nu\rho\sigma}$ ([[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-4|REL Theorem §B2.2.4]]), so it is invariant under $\det\Lambda = +1$ and odd under $\mathcal P$: a pseudoscalar.
 >
-> **Step 2** ((a)). $\mu, \nu, \rho, \sigma$ each occur once up (on $\varepsilon$) and once down (on an $F$): no free index, a scalar under $SO^+(1,3)$. It contains one $\varepsilon$, so by Step 1 it is a pseudoscalar. Check with components: $\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma} = -8\,\mathbf E\cdot\mathbf B$ ([[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|Theorem §C1a.8.3]]), and $\mathbf E\cdot\mathbf B$ is odd under parity ($\mathbf E$ polar, $\mathbf B$ axial). Peskin–Schroeder have the same sign ($\varepsilon^{0123} = +1$, p. xx); with $\varepsilon^{0123} = -1$ (Bjorken–Drell) the value is $+8\,\mathbf E\cdot\mathbf B$ ([[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³: these notes, Peskin–Schroeder and other books]]).
+> **Step 2** ((a)). $\mu, \nu, \rho, \sigma$ each occur once up (on $\varepsilon$) and once down (on an $F$): no free index, a scalar under $SO^+(1,3)$. It contains one $\varepsilon$, so by Step 1 it is a pseudoscalar. Check with components: $\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma} = -8\,\mathbf E\cdot\mathbf B$ ([[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-3|Theorem §C1.8.3]]), and $\mathbf E\cdot\mathbf B$ is odd under parity ($\mathbf E$ polar, $\mathbf B$ axial). Peskin–Schroeder have the same sign ($\varepsilon^{0123} = +1$, p. xx); with $\varepsilon^{0123} = -1$ (Bjorken–Drell) the value is $+8\,\mathbf E\cdot\mathbf B$ ([[§C1.5 Vectors, Tensors and Index Notation#^cau-c1-5-5|§C1.5, Caution: The sign of ε⁰¹²³: these notes, Peskin–Schroeder and other books]]).
 >
-> **Step 3** ((b)). Left side: $\mu$ up on $F$, down on $\partial$, contracted; $\nu$ free and **up**. Right side: $\nu$ free and **down**. The heights differ: illegal. Repaired: $\partial_\mu F^{\mu\nu} = j^\nu$ ([[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-2|Theorem §C1a.8.2]]), or equivalently $\partial^\mu F_{\mu\nu} = j_\nu$.
+> **Step 3** ((b)). Left side: $\mu$ up on $F$, down on $\partial$, contracted; $\nu$ free and **up**. Right side: $\nu$ free and **down**. The heights differ: illegal. Repaired: $\partial_\mu F^{\mu\nu} = j^\nu$ ([[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-2|Theorem §C1.8.2]]), or equivalently $\partial^\mu F_{\mu\nu} = j_\nu$.
 >
-> **Step 4** ((c)). $\mu$: up on $x^\mu$, down on $x_\mu$; $\nu$: down on $\partial_\nu$, up on $x^\nu$. Both contracted, nothing free: legal, a scalar, with no $\varepsilon$, so a true scalar. With the parentheses $\partial_\nu$ acts on $x^\nu$ alone, $\partial_\nu x^\nu = 4$, and the expression is $4x^2$ (without them, acting on everything to its right, $x^\mu\partial_\nu(x^\nu x_\mu) = x^\mu(4x_\mu + x^\nu g_{\nu\mu}) = 5x^2$; [[§C1a.6 Calculus with Indices#^thm-c1a-6-1|Theorem §C1a.6.1]]). A scalar either way.
+> **Step 4** ((c)). $\mu$: up on $x^\mu$, down on $x_\mu$; $\nu$: down on $\partial_\nu$, up on $x^\nu$. Both contracted, nothing free: legal, a scalar, with no $\varepsilon$, so a true scalar. With the parentheses $\partial_\nu$ acts on $x^\nu$ alone, $\partial_\nu x^\nu = 4$, and the expression is $4x^2$ (without them, acting on everything to its right, $x^\mu\partial_\nu(x^\nu x_\mu) = x^\mu(4x_\mu + x^\nu g_{\nu\mu}) = 5x^2$; [[§C1.6 Calculus with Indices#^thm-c1-6-1|Theorem §C1.6.1]]). A scalar either way.
 >
 > **Step 5** ((d)). $T^{\mu\nu}{}_\nu$: $\nu$ once up, once down, contracted (a trace over the second and third slots); $\mu$ free, up. Right side: $\mu$ free, up. Legal: an equation between two (contravariant) vectors.
 >
 > **Step 6** ((e)). $\mu$ occurs three times (down, up, down): illegal; the sum $\sum_\mu a_\mu b^\mu c_\mu$ is not a component of any tensor. A legal neighbour is $(a_\nu b^\nu)c_\mu$, a covector.
 >
-> **Step 7** ((f)). The spinor indices are summed as a row times a matrix times a column, $\bar\psi_a(\gamma^\mu)_{ab}\partial_\mu\psi_b$; they are never moved with $g$ and play no role in the Lorentz bookkeeping ([[§C5b.2 Mode Expansion and the Anticommutator Algebra#^cau-c5b-2-2|§C5b.2, Caution: u is not a four-vector]]). The spacetime index $\mu$ is up on $\gamma^\mu$ and down on $\partial_\mu$: contracted. Neither side has a free index: legal, an equation between Lorentz scalars. Under parity $\bar\psi\psi$ is even and $\bar\psi\gamma^\mu\psi$ is a true vector ([[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-4|Theorem §C9.4.4]]), and $\partial_\mu$ flips with the same $\mathcal P^\mu{}_\nu$, so both sides are true scalars, not pseudoscalars. Read as $\bar\psi$ times the Dirac equation.
+> **Step 7** ((f)). The spinor indices are summed as a row times a matrix times a column, $\bar\psi_a(\gamma^\mu)_{ab}\partial_\mu\psi_b$; they are never moved with $g$ and play no role in the Lorentz bookkeeping ([[§C8.2 Mode Expansion and the Anticommutator Algebra#^cau-c8-2-2|§C8.2, Caution: u is not a four-vector]]). The spacetime index $\mu$ is up on $\gamma^\mu$ and down on $\partial_\mu$: contracted. Neither side has a free index: legal, an equation between Lorentz scalars. Under parity $\bar\psi\psi$ is even and $\bar\psi\gamma^\mu\psi$ is a true vector ([[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|Theorem §C15.4.4]]), and $\partial_\mu$ flips with the same $\mathcal P^\mu{}_\nu$, so both sides are true scalars, not pseudoscalars. Read as $\bar\psi$ times the Dirac equation.
 >
-> *Checked against:* [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-2|§C1a.5, Caution: Index bookkeeping: legal, illegal, and matrix products]] (the rules, with the course solution SOL1, Problem 1), [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|Theorem §C1a.8.3]] (the value of (a)) and [[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-4|REL Theorem §B2.2.4]] (pseudotensor law).
+> *Checked against:* [[§C1.5 Vectors, Tensors and Index Notation#^cau-c1-5-2|§C1.5, Caution: Index bookkeeping: legal, illegal, and matrix products]] (the rules, with the course solution SOL1, Problem 1), [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-3|Theorem §C1.8.3]] (the value of (a)) and [[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-4|REL Theorem §B2.2.4]] (pseudotensor law).
 
 ^sol-px-1-1-1
 
@@ -384,13 +384,13 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 > $$
 > \Lambda_\mu{}^\rho\,\Lambda^\mu{}_\sigma = g^{\rho\beta}\bigl(g_{\mu\alpha}\Lambda^\alpha{}_\beta\Lambda^\mu{}_\sigma\bigr) = g^{\rho\beta}g_{\beta\sigma} = \delta^\rho{}_\sigma ,
 > $$
-> where the bracket is $(\ast)$ with the free indices $(\beta, \sigma)$ (and $g_{\mu\alpha} = g_{\alpha\mu}$), and the last step is $g^{\rho\beta}g_{\beta\sigma} = \delta^\rho{}_\sigma$ ([[§C1a.5 Vectors, Tensors and Index Notation#^thm-c1a-5-2|Theorem §C1a.5.2]]).
+> where the bracket is $(\ast)$ with the free indices $(\beta, \sigma)$ (and $g_{\mu\alpha} = g_{\alpha\mu}$), and the last step is $g^{\rho\beta}g_{\beta\sigma} = \delta^\rho{}_\sigma$ ([[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-2|Theorem §C1.5.2]]).
 >
 > **Step 3** (left inverse is the inverse). Step 2 says the matrix $L^\rho{}_\mu = \Lambda_\mu{}^\rho$ satisfies $L\Lambda = \mathbb 1$; for square matrices a left inverse is the two-sided inverse. Hence $(\Lambda^{-1})^\rho{}_\mu = \Lambda_\mu{}^\rho$: the inverse is the transpose with both indices moved by the metric, $\Lambda^{-1} = g^{-1}\Lambda^{\mathsf T}g$.
 >
 > **Step 4** (check on a boost). For a boost along $x^1$ with $\Lambda^0{}_1 = \Lambda^1{}_0 = \sinh\eta$: $(\Lambda^{-1})^0{}_1 = \Lambda_1{}^0 = g_{11}g^{00}\Lambda^1{}_0 = -\sinh\eta$, the boost with rapidity $-\eta$, as it must be; the diagonal entries are unchanged ($g_{00}g^{00} = g_{11}g^{11} = 1$).
 >
-> *Checked against:* [[§C1a.4 The Lorentz Group#^def-c1a-4-1|Def. §C1a.4.1]] (the component form) and [[§B1.2 Lorentz Transformations and the Lorentz Group#^thm-b1-2-3|REL Theorem §B1.2.3]], 2 (the same inverse, $(\Lambda^{-1})^\mu{}_\nu = \Lambda_\nu{}^\mu$).
+> *Checked against:* [[§C1.4 The Lorentz Group#^def-c1-4-1|Def. §C1.4.1]] (the component form) and [[§B1.2 Lorentz Transformations and the Lorentz Group#^thm-b1-2-3|REL Theorem §B1.2.3]], 2 (the same inverse, $(\Lambda^{-1})^\mu{}_\nu = \Lambda_\nu{}^\mu$).
 
 ^sol-px-1-2-1
 
@@ -406,9 +406,9 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 3** ($F^\mu{}_\mu$). $F^\mu{}_\mu = g_{\mu\nu}F^{\mu\nu}$: the symmetric $g_{\mu\nu}$ contracted with the antisymmetric $F^{\mu\nu}$, zero by Step 1. It is a pure number, $0$, and does not involve $F_{\mu\nu}F^{\mu\nu}$ at all.
 >
-> **Step 4** (component check). $F_{\mu\nu}F^{\mu\nu} = 2(\mathbf B^2 - \mathbf E^2)$ ([[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|Theorem §C1a.8.3]]), so $F^{\mu\nu}F_{\nu\mu} = 2(\mathbf E^2 - \mathbf B^2)$; and $F^\mu{}_\mu = F^0{}_0 + F^i{}_i = 0$ because the diagonal of $F^{\mu\nu}$ vanishes and lowering one index multiplies each diagonal entry by $\pm1$.
+> **Step 4** (component check). $F_{\mu\nu}F^{\mu\nu} = 2(\mathbf B^2 - \mathbf E^2)$ ([[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-3|Theorem §C1.8.3]]), so $F^{\mu\nu}F_{\nu\mu} = 2(\mathbf E^2 - \mathbf B^2)$; and $F^\mu{}_\mu = F^0{}_0 + F^i{}_i = 0$ because the diagonal of $F^{\mu\nu}$ vanishes and lowering one index multiplies each diagonal entry by $\pm1$.
 >
-> *Checked against:* [[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-5|REL Theorem §B2.2.5]], 2 (symmetric times antisymmetric is zero) and [[§C1a.5 Vectors, Tensors and Index Notation#^thm-c1a-5-6|Theorem §C1a.5.6]], derivation step 2 ($g_{\mu\nu}T^{[\mu\nu]} = 0$).
+> *Checked against:* [[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-5|REL Theorem §B2.2.5]], 2 (symmetric times antisymmetric is zero) and [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-6|Theorem §C1.5.6]], derivation step 2 ($g_{\mu\nu}T^{[\mu\nu]} = 0$).
 
 ^sol-px-1-2-2
 
@@ -428,7 +428,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (Peskin–Schroeder; the opposite convention). Peskin–Schroeder fix $\varepsilon^{0123} = +1$ (p. xx), so their values are those of Steps 1–4. In a convention with $\varepsilon^{0123} = -1$ (Bjorken–Drell) every value is $\pm\varepsilon^{0123}$ with a sign fixed by the permutation and by $\det g$, so all four reverse: $\varepsilon^{3012} = +1$, $\varepsilon^{2301} = -1$, $\varepsilon_{0123} = +1$, $\varepsilon_{1032} = +1$. Any quantity with one $\varepsilon$ flips between the conventions; products of two $\varepsilon$'s do not.
 >
-> *Checked against:* [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³: these notes, Peskin–Schroeder and other books]], [[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-4|REL Theorem §B2.2.4]], 2 ($\varepsilon_{\mu\nu\rho\sigma} = -\varepsilon^{\mu\nu\rho\sigma}$), and [[§C1a.5 Vectors, Tensors and Index Notation#^ex-c1a-5-2|Example §C1a.5.2]] ($\varepsilon_{2301} = \varepsilon_{0123} = -1$, two transpositions).
+> *Checked against:* [[§C1.5 Vectors, Tensors and Index Notation#^cau-c1-5-5|§C1.5, Caution: The sign of ε⁰¹²³: these notes, Peskin–Schroeder and other books]], [[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-4|REL Theorem §B2.2.4]], 2 ($\varepsilon_{\mu\nu\rho\sigma} = -\varepsilon^{\mu\nu\rho\sigma}$), and [[§C1.5 Vectors, Tensors and Index Notation#^ex-c1-5-2|Example §C1.5.2]] ($\varepsilon_{2301} = \varepsilon_{0123} = -1$, two transpositions).
 
 ^sol-px-1-3-1
 
@@ -451,9 +451,9 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 > $$
 > \varepsilon^{\mu\nu\rho\sigma}p_{1\mu}p_{2\nu}p_{3\rho}k_\sigma = -k_\sigma\bigl(\varepsilon^{\sigma\mu\nu\rho}p_{1\mu}p_{2\nu}p_{3\rho}\bigr) = -k_\sigma\cdot0 = 0
 > $$
-> by Steps 2–3 (with the free index called $\sigma$). Determinant reading: the contraction is $-\det[p_1|p_2|p_3|k]$ with lowered components, and the first three columns are linearly dependent ([[§C1a.5 Vectors, Tensors and Index Notation#^thm-c1a-5-5|Theorem §C1a.5.5]], 4), whatever $k$ is. A nonzero $\varepsilon$-contraction needs four linearly independent vectors.
+> by Steps 2–3 (with the free index called $\sigma$). Determinant reading: the contraction is $-\det[p_1|p_2|p_3|k]$ with lowered components, and the first three columns are linearly dependent ([[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-5|Theorem §C1.5.5]], 4), whatever $k$ is. A nonzero $\varepsilon$-contraction needs four linearly independent vectors.
 >
-> *Checked against:* [[§C1a.5 Vectors, Tensors and Index Notation#^ex-c1a-5-1|Example §C1a.5.1]] (the four-momentum version, by the determinant route) and the course solution SOL1, Problem 3(b) (the symmetric–antisymmetric route used here).
+> *Checked against:* [[§C1.5 Vectors, Tensors and Index Notation#^ex-c1-5-1|Example §C1.5.1]] (the four-momentum version, by the determinant route) and the course solution SOL1, Problem 3(b) (the symmetric–antisymmetric route used here).
 
 ^sol-px-1-3-2
 
@@ -471,11 +471,11 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 > $$
 > I' = \varepsilon_{\mu\nu\rho\sigma}\mathcal P^\mu{}_\alpha\mathcal P^\nu{}_\beta\mathcal P^\rho{}_\gamma\mathcal P^\sigma{}_\delta\;p_1^\alpha p_2^\beta p_3^\gamma p_4^\delta = (\det\mathcal P)\,\varepsilon_{\alpha\beta\gamma\delta}\,p_1^\alpha p_2^\beta p_3^\gamma p_4^\delta = -I .
 > $$
-> The identity used is [[§C1a.5 Vectors, Tensors and Index Notation#^thm-c1a-5-5|Theorem §C1a.5.5]], 1, which holds for every $4\times4$ matrix; for $\det\Lambda = +1$ it gives invariance, for $\mathcal P$ (and $\mathcal T$) a sign. $\Lambda^{\mathsf T}g\Lambda = g$ only gives $(\det\Lambda)^2 = 1$, and the remaining sign is exactly what $\varepsilon$ detects.
+> The identity used is [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-5|Theorem §C1.5.5]], 1, which holds for every $4\times4$ matrix; for $\det\Lambda = +1$ it gives invariance, for $\mathcal P$ (and $\mathcal T$) a sign. $\Lambda^{\mathsf T}g\Lambda = g$ only gives $(\det\Lambda)^2 = 1$, and the remaining sign is exactly what $\varepsilon$ detects.
 >
-> **Step 4** (explicit check). By Theorem §C1a.5.5, 4, $I = -\det[p_1|p_2|p_3|p_4]$ (upper components as columns). $\mathcal P$ multiplies rows $1, 2, 3$ of that matrix by $-1$, so the determinant gets $(-1)^3$. Numerically, with $p_i^\mu = \delta^\mu_{i-1}$ (the four unit vectors): $I = \varepsilon_{0123} = -1$ before and $(-1)^3(-1) = +1$ after.
+> **Step 4** (explicit check). By Theorem §C1.5.5, 4, $I = -\det[p_1|p_2|p_3|p_4]$ (upper components as columns). $\mathcal P$ multiplies rows $1, 2, 3$ of that matrix by $-1$, so the determinant gets $(-1)^3$. Numerically, with $p_i^\mu = \delta^\mu_{i-1}$ (the four unit vectors): $I = \varepsilon_{0123} = -1$ before and $(-1)^3(-1) = +1$ after.
 >
-> *Checked against:* [[§C1a.5 Vectors, Tensors and Index Notation#^thm-c1a-5-5|Theorem §C1a.5.5]], 1 and 4, and [[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-4|REL Theorem §B2.2.4]], 1 (the pseudotensor law, odd under $\mathcal P$ and $\mathcal T$ separately).
+> *Checked against:* [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-5|Theorem §C1.5.5]], 1 and 4, and [[§B2.2 Tensors and the Covariance Principle#^thm-b2-2-4|REL Theorem §B2.2.4]], 1 (the pseudotensor law, odd under $\mathcal P$ and $\mathcal T$ separately).
 
 ^sol-px-1-3-3
 
@@ -493,7 +493,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (check). The general formula $E_{\rm th} = (M_f^2 - m_a^2 - m_b^2)/2m_b$ with $M_f = 4m$, $m_a = m_b = m$ gives $(16 - 2)m/2 = 7m$; the naive "mass difference" $2m$ of kinetic energy is three times too small, because the products must carry the beam's momentum.
 >
-> *Checked against:* [[§B2.1 Four-Velocity, Four-Momentum and Collisions#^thm-b2-1-7|REL Theorem §B2.1.7]] ($N = 4$: $E_{\rm th} = (\frac12N^2 - 1)mc^2 = 7mc^2$), [[§A8.3 Particle Accelerators and Detectors#^ex-a8-3-2|QM Example §A8.3.2]] ($K_1 = 6m_pc^2 = 5.6$ GeV) and [[§C1a.5 Vectors, Tensors and Index Notation#^rem-c1a-5-1|§C1a.5, Remark: Compute invariants, not transformations]].
+> *Checked against:* [[§B2.1 Four-Velocity, Four-Momentum and Collisions#^thm-b2-1-7|REL Theorem §B2.1.7]] ($N = 4$: $E_{\rm th} = (\frac12N^2 - 1)mc^2 = 7mc^2$), [[§A8.3 Particle Accelerators and Detectors#^ex-a8-3-2|QM Example §A8.3.2]] ($K_1 = 6m_pc^2 = 5.6$ GeV) and [[§C1.5 Vectors, Tensors and Index Notation#^rem-c1-5-1|§C1.5, Remark: Compute invariants, not transformations]].
 
 ^sol-px-1-4-1
 
@@ -516,7 +516,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (checks). The two photons of one decay have $\theta^\ast$ and $\theta^\ast + \pi$, and their energies add to $\frac12(E + p\cos\theta^\ast) + \frac12(E - p\cos\theta^\ast) = E$. $E_{\max}E_{\min} = \frac14(E^2 - p^2) = m^2/4$, invariant. For $p \to 0$ both tend to $m/2$, part (a).
 >
-> *Checked against:* [[§B2.1 Four-Velocity, Four-Momentum and Collisions#^thm-b2-1-10|REL Theorem §B2.1.10]] ($\omega_{\rm obs} = \gamma(1 + \beta\cos\theta')\omega_s$ with $\omega_s = m/2$; its approaching and receding cases are $\frac m2\sqrt{(1\pm\beta)/(1\mp\beta)} = \frac12(E \pm p)$) and [[§C1a.2 Natural Units and Dimensional Analysis#^ex-c1a-2-1|Example §C1a.2.1]] (back-to-back null momenta share the energy equally).
+> *Checked against:* [[§B2.1 Four-Velocity, Four-Momentum and Collisions#^thm-b2-1-10|REL Theorem §B2.1.10]] ($\omega_{\rm obs} = \gamma(1 + \beta\cos\theta')\omega_s$ with $\omega_s = m/2$; its approaching and receding cases are $\frac m2\sqrt{(1\pm\beta)/(1\mp\beta)} = \frac12(E \pm p)$) and [[§C1.2 Natural Units and Dimensional Analysis#^ex-c1-2-1|Example §C1.2.1]] (back-to-back null momenta share the energy equally).
 
 ^sol-px-1-4-2
 
@@ -534,7 +534,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (convention). The unreduced Compton wavelength is $2\pi$ times larger, $h/(mc)$ ($2426$ fm for the electron); which one is quoted is a convention of $2\pi$, as for the photon wavelength in PS1.4(d).
 >
-> *Checked against:* [[§C1a.2 Natural Units and Dimensional Analysis#^thm-c1a-2-1|Theorem §C1a.2.1]] (its derivation, step 5: "$1/m$ restores to $\hbar/mc$, the reduced Compton wavelength") and [[§C1a.2 Natural Units and Dimensional Analysis#^ex-c1a-2-1|Example §C1a.2.1]] (the same $\hbar c = 197.3$ MeV fm conversion and the $2\pi$ remark).
+> *Checked against:* [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-1|Theorem §C1.2.1]] (its derivation, step 5: "$1/m$ restores to $\hbar/mc$, the reduced Compton wavelength") and [[§C1.2 Natural Units and Dimensional Analysis#^ex-c1-2-1|Example §C1.2.1]] (the same $\hbar c = 197.3$ MeV fm conversion and the $2\pi$ remark).
 
 ^sol-px-1-4-3
 
@@ -555,7 +555,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (check). Elastic equal-mass scattering in the centre-of-mass frame: X1.5.3 below finds $s = 4(m^2 + p'^2)$, $t = -2p'^2(1 - \cos\theta')$, $u = -2p'^2(1 + \cos\theta')$, whose sum is $4m^2$.
 >
-> *Checked against:* [[§C1a.5 Vectors, Tensors and Index Notation#^thm-c1a-5-1|Theorem §C1a.5.1]], 1, and its derivation, steps 1–2 (the same computation).
+> *Checked against:* [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-1|Theorem §C1.5.1]], 1, and its derivation, steps 1–2 (the same computation).
 
 ^sol-px-1-5-1
 
@@ -578,7 +578,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (checks). $\lambda$ is symmetric in its three arguments, so $p'$ is the same computed from particle 2; at threshold, $\sqrt s = m_1 + m_2$, $\lambda = ((m_1 + m_2)^2 - m_1^2 - m_2^2)^2 - 4m_1^2m_2^2 = 0$: $p' = 0$, as it must.
 >
-> *Checked against:* [[§C1a.5 Vectors, Tensors and Index Notation#^ex-c1a-5-2|Example §C1a.5.2]] ($p' = m_2p_{\rm lab}/E_{\rm cm}$ from the transverse tensor component) and [[§C1a.5 Vectors, Tensors and Index Notation#^rem-c1a-5-1|§C1a.5, Remark: Compute invariants, not transformations]] ($E_{\rm cm}^2 = m_1^2 + m_2^2 + 2m_2E_{\rm lab}$). The Källén form itself has no vault box: *Derived here; check:* reproduces Example §C1a.5.2 exactly (Step 4) and vanishes at threshold (Step 5).
+> *Checked against:* [[§C1.5 Vectors, Tensors and Index Notation#^ex-c1-5-2|Example §C1.5.2]] ($p' = m_2p_{\rm lab}/E_{\rm cm}$ from the transverse tensor component) and [[§C1.5 Vectors, Tensors and Index Notation#^rem-c1-5-1|§C1.5, Remark: Compute invariants, not transformations]] ($E_{\rm cm}^2 = m_1^2 + m_2^2 + 2m_2E_{\rm lab}$). The Källén form itself has no vault box: *Derived here; check:* reproduces Example §C1.5.2 exactly (Step 4) and vanishes at threshold (Step 5).
 
 ^sol-px-1-5-2
 
@@ -596,7 +596,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (sum). $s + t + u = 4m^2 + 4p'^2 - 2p'^2 + 2p'^2\cos\theta' - 2p'^2 - 2p'^2\cos\theta' = 4m^2$, the sum rule of X1.5.1 with four equal masses. $u$ is $t$ with $\theta' \to \pi - \theta'$: exchanging the labels 3 and 4 of identical final particles.
 >
-> *Checked against:* [[§C1a.5 Vectors, Tensors and Index Notation#^thm-c1a-5-1|Theorem §C1a.5.1]], 3 (the $t$ formula, derivation steps 4–5, of which this is the computation with $p_4'$ in place of $p_3'$) and part 1 (the sum rule).
+> *Checked against:* [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-1|Theorem §C1.5.1]], 3 (the $t$ formula, derivation steps 4–5, of which this is the computation with $p_4'$ in place of $p_3'$) and part 1 (the sum rule).
 
 ^sol-px-1-5-3
 
@@ -620,7 +620,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (checks). The general formula $\Box f(\rho) = 2d\,f' + 4\rho f''$ (X1.6.2) gives for $f = \rho$: $2d$; for $f = \rho^2$: $2d\cdot2\rho + 4\rho\cdot2 = (4d + 8)\rho$. At $d = 4$: $8$, $24\rho$, $192$, the values of PS1.6(c)–(d).
 >
-> *Checked against:* [[§C1a.6 Calculus with Indices#^thm-c1a-6-2|Theorem §C1a.6.2]] ($\partial^2\rho = 8$, $\partial^2\rho^2 = 24\rho$, $(\partial^2)^2\rho^2 = 192$ at $d = 4$; the $d$-dimensional formula $2d\,f' + 4\rho f''$), [[§C1a.6 Calculus with Indices#^thm-c1a-6-1|Theorem §C1a.6.1]], and the course solution SOL1, Problem 6(c)–(d).
+> *Checked against:* [[§C1.6 Calculus with Indices#^thm-c1-6-2|Theorem §C1.6.2]] ($\partial^2\rho = 8$, $\partial^2\rho^2 = 24\rho$, $(\partial^2)^2\rho^2 = 192$ at $d = 4$; the $d$-dimensional formula $2d\,f' + 4\rho f''$), [[§C1.6 Calculus with Indices#^thm-c1-6-1|Theorem §C1.6.1]], and the course solution SOL1, Problem 6(c)–(d).
 
 ^sol-px-1-6-1
 
@@ -642,7 +642,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 6** (why $\rho \ne 0$). The computation is pointwise off the light cone; across it $\lvert\rho\rvert^{1 - d/2}$ is not locally integrable and is no distribution by itself. Its boundary values ($x^2 - i0\,x^0$, or $x^2 - i0$) solve $\partial^2 D = 0$ or $\partial^2 D = -i\delta^4$ on all of spacetime (in $d = 4$): the source sits at the tip $x = 0$ of the cone, invisible to this calculation.
 >
-> *Checked against:* [[§C1a.6 Calculus with Indices#^thm-c1a-6-2|Theorem §C1a.6.2]] and its derivation, step 4 ("in $d$ dimensions $f' \propto \rho^{-d/2}$, $f \propto \rho^{1 - d/2}$"), and [[§C1a.6 Calculus with Indices#^rem-c1a-6-1|§C1a.6, Remark: In what sense 1/x² is harmonic, and where the source sits]] (Step 6).
+> *Checked against:* [[§C1.6 Calculus with Indices#^thm-c1-6-2|Theorem §C1.6.2]] and its derivation, step 4 ("in $d$ dimensions $f' \propto \rho^{-d/2}$, $f \propto \rho^{1 - d/2}$"), and [[§C1.6 Calculus with Indices#^rem-c1-6-1|§C1.6, Remark: In what sense 1/x² is harmonic, and where the source sits]] (Step 6).
 
 ^sol-px-1-6-2
 
@@ -670,7 +670,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (numerical check). $\sigma = 1 + k\cdot x$ solves $\Box\sigma = 0$. Then $\tau = -\ln(1 + k\cdot x)$ has $\partial_\mu\tau = -k_\mu/(1 + k\cdot x)$, $(\partial\tau)^2 = k^2/(1 + k\cdot x)^2$, and $\Box\tau = \partial^\mu\bigl(-k_\mu(1 + k\cdot x)^{-1}\bigr) = k^2/(1 + k\cdot x)^2$: equal, as claimed.
 >
-> *Derived here; check:* Step 2 reproduces the field equation of [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^ex-c1b-2-1|Example §C1b.2.1]] (where the same two $(\partial\tau)^2$ terms appear with the same relative sign), Step 4 uses [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^cau-c1b-2-3|§C1b.2, Caution: Rename the dummy index before differentiating]], and Step 5 is an explicit solution.
+> *Derived here; check:* Step 2 reproduces the field equation of [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^ex-c2-2-1|Example §C2.2.1]] (where the same two $(\partial\tau)^2$ terms appear with the same relative sign), Step 4 uses [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-3|§C2.2, Caution: Rename the dummy index before differentiating]], and Step 5 is an explicit solution.
 
 ^sol-px-2-1-1
 
@@ -692,7 +692,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 6** (second check). $K = 1$, $V = \frac12m^2\phi^2$: $\Box\phi + m^2\phi = 0$, Klein–Gordon. (For $K > 0$ the variable $\chi = \int^\phi\sqrt{K}\,d\phi$ makes the kinetic term canonical, $\frac12(\partial\chi)^2$; for the dilaton's $K < 0$ the same with $\sqrt{\lvert K\rvert}$ gives $\chi = -\sqrt2fe^{-\phi}$ and $\mathcal L = -\frac12(\partial\chi)^2$, the free field of X2.1.1.)
 >
-> *Derived here; check:* reduces to [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^ex-c1b-2-1|Example §C1b.2.1]] for the dilaton (Step 5; its terms $4f^2e^{-2\tau}(\partial\tau)^2$ and $2f^2e^{-2\tau}(\partial\tau)^2$ are $K'(\partial\phi)^2$ and $\frac12K'(\partial\phi)^2$ here, up to the overall sign) and to Klein–Gordon for $K = 1$; Euler–Lagrange as in [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^thm-c1b-2-4|Theorem §C1b.2.4]].
+> *Derived here; check:* reduces to [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^ex-c2-2-1|Example §C2.2.1]] for the dilaton (Step 5; its terms $4f^2e^{-2\tau}(\partial\tau)^2$ and $2f^2e^{-2\tau}(\partial\tau)^2$ are $K'(\partial\phi)^2$ and $\frac12K'(\partial\phi)^2$ here, up to the overall sign) and to Klein–Gordon for $K = 1$; Euler–Lagrange as in [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-4|Theorem §C2.2.4]].
 
 ^sol-px-2-1-2
 
@@ -710,7 +710,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (dimensions unchanged). $[\chi_i] = [\phi_i] = 1$, so $[\mu/(2\sqrt2)] = 1$ and $[\lambda/4] = 0$, as in PS2.2(d).
 >
-> *Derived here; check:* [[§C1b.4 Hamiltonian Field Theory#^rem-c1b-4-2|§C1b.4, Remark: Several fields, and a non-canonical normalization]] ("rescaling $\phi \to \phi/\sqrt2$ restores the canonical form") and the course solution SOL2, Problem 2(a), whose field equation is reproduced in Step 3.
+> *Derived here; check:* [[§C2.4 Hamiltonian Field Theory#^rem-c2-4-2|§C2.4, Remark: Several fields, and a non-canonical normalization]] ("rescaling $\phi \to \phi/\sqrt2$ restores the canonical form") and the course solution SOL2, Problem 2(a), whose field equation is reproduced in Step 3.
 
 ^sol-px-2-2-1
 
@@ -732,7 +732,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (checks). $Z = 1$: $\pi = \dot\phi$, $\mathcal H = \frac12\pi^2 + \frac12(\nabla\phi)^2 + V$, the canonical case. $Z = 2$ (PS2.2, no $\frac12$): $\pi = 2\dot\phi$, $\mathcal H = \frac14\pi^2 + (\nabla\phi)^2 + V$, as in the course solution. Hamilton's equation $\dot\phi = \partial\mathcal H/\partial\pi = \pi/Z$ returns Step 2, and $\dot\pi = -\delta H/\delta\phi = Z\nabla^2\phi - V'$ with $\pi = Z\dot\phi$ gives $Z\Box\phi + V' = 0$, the Euler–Lagrange equation.
 >
-> *Checked against:* [[§C1b.4 Hamiltonian Field Theory#^def-c1b-4-1|Def. §C1b.4.1]], [[§C1b.4 Hamiltonian Field Theory#^def-c1b-4-2|Def. §C1b.4.2]], [[§C1b.4 Hamiltonian Field Theory#^thm-c1b-4-2|Theorem §C1b.4.2]] ($Z = 1$) and [[§C1b.4 Hamiltonian Field Theory#^rem-c1b-4-2|§C1b.4, Remark: Several fields, and a non-canonical normalization]] ($Z = 2$: $\pi = 2\dot\phi$, $\mathcal H = \frac14\pi^2 + (\nabla\phi)^2 + \dots$).
+> *Checked against:* [[§C2.4 Hamiltonian Field Theory#^def-c2-4-1|Def. §C2.4.1]], [[§C2.4 Hamiltonian Field Theory#^def-c2-4-2|Def. §C2.4.2]], [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-2|Theorem §C2.4.2]] ($Z = 1$) and [[§C2.4 Hamiltonian Field Theory#^rem-c2-4-2|§C2.4, Remark: Several fields, and a non-canonical normalization]] ($Z = 2$: $\pi = 2\dot\phi$, $\mathcal H = \frac14\pi^2 + (\nabla\phi)^2 + \dots$).
 
 ^sol-px-2-2-2
 
@@ -746,7 +746,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 > $$
 > the PS2.3(d) current of $\phi_1$ minus that of $\phi_2$.
 >
-> **Step 1** (test both rotations). The kinetic and mass terms are sums of $\phi_i^{\ast}(\cdots)\phi_i$ and are invariant under any constant phases. The coupling: $\phi_1\phi_2 \to e^{i\alpha}e^{\pm i\alpha}\phi_1\phi_2$. With the lower sign, $e^{0} = 1$: $\delta\mathcal L = 0$ identically, a symmetry with $\mathcal J = 0$. With the upper sign, $\phi_1\phi_2 \to e^{2i\alpha}\phi_1\phi_2$ and to first order $\delta\mathcal L = -g\,2i\alpha(\phi_1\phi_2 - \phi_1^{\ast}\phi_2^{\ast})$, a nonzero function of the fields with no derivatives, not a divergence for every configuration: no symmetry (outcome (iii) of Def. §C1b.5.5). So $\phi_1$ carries charge $+1$ and $\phi_2$ charge $-1$, and the coupling $\phi_1\phi_2$ is neutral.
+> **Step 1** (test both rotations). The kinetic and mass terms are sums of $\phi_i^{\ast}(\cdots)\phi_i$ and are invariant under any constant phases. The coupling: $\phi_1\phi_2 \to e^{i\alpha}e^{\pm i\alpha}\phi_1\phi_2$. With the lower sign, $e^{0} = 1$: $\delta\mathcal L = 0$ identically, a symmetry with $\mathcal J = 0$. With the upper sign, $\phi_1\phi_2 \to e^{2i\alpha}\phi_1\phi_2$ and to first order $\delta\mathcal L = -g\,2i\alpha(\phi_1\phi_2 - \phi_1^{\ast}\phi_2^{\ast})$, a nonzero function of the fields with no derivatives, not a divergence for every configuration: no symmetry (outcome (iii) of Def. §C2.5.5). So $\phi_1$ carries charge $+1$ and $\phi_2$ charge $-1$, and the coupling $\phi_1\phi_2$ is neutral.
 >
 > **Step 2** (generators). With $\Delta\phi_1 = i\phi_1$: $\Delta\phi_1^{\ast} = -i\phi_1^{\ast}$, $\Delta\phi_2 = -i\phi_2$, $\Delta\phi_2^{\ast} = +i\phi_2^{\ast}$.
 >
@@ -760,7 +760,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (conservation check). The field equations (vary $\phi_1^{\ast}$, $\phi_1$, $\phi_2^{\ast}$, $\phi_2$): $\Box\phi_1 = -m^2\phi_1 - g\phi_2^{\ast}$, $\Box\phi_1^{\ast} = -m^2\phi_1^{\ast} - g\phi_2$, $\Box\phi_2 = -m^2\phi_2 - g\phi_1^{\ast}$, $\Box\phi_2^{\ast} = -m^2\phi_2^{\ast} - g\phi_1$. For $j_i^\mu = i(\phi_i\partial^\mu\phi_i^{\ast} - \phi_i^{\ast}\partial^\mu\phi_i)$ the $\partial\phi\cdot\partial\phi^{\ast}$ terms cancel and $\partial_\mu j_i^\mu = i(\phi_i\Box\phi_i^{\ast} - \phi_i^{\ast}\Box\phi_i)$. The $m^2$ terms cancel, leaving $\partial_\mu j_1^\mu = i(-g\phi_1\phi_2 + g\phi_1^{\ast}\phi_2^{\ast})$ and $\partial_\mu j_2^\mu = i(-g\phi_2\phi_1 + g\phi_2^{\ast}\phi_1^{\ast})$, the same. So $\partial_\mu(j_1^\mu - j_2^\mu) = 0$, while $j_1 + j_2$ (the would-be current of the upper-sign rotation) has divergence $-2ig(\phi_1\phi_2 - \phi_1^{\ast}\phi_2^{\ast}) \ne 0$, matching Step 1.
 >
-> *Derived here; check:* each $j_i$ is the current of [[§C1b.6 Conserved Charges and Internal Symmetries#^thm-c1b-6-3|Theorem §C1b.6.3]] (sign convention $\Delta\phi = +i\phi$, [[§C1b.6 Conserved Charges and Internal Symmetries#^cau-c1b-6-3|§C1b.6, Caution: Sign and normalization of the U(1) current]]); the current formula, summed over every field the parameter moves, is [[§C1b.5 Noether's Theorem#^thm-c1b-5-4|Theorem §C1b.5.4]]; the symmetry test is [[§C1b.5 Noether's Theorem#^def-c1b-5-5|Def. §C1b.5.5]]; Step 5 verifies conservation on shell.
+> *Derived here; check:* each $j_i$ is the current of [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-3|Theorem §C2.6.3]] (sign convention $\Delta\phi = +i\phi$, [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-3|§C2.6, Caution: Sign and normalization of the U(1) current]]); the current formula, summed over every field the parameter moves, is [[§C2.5 Noether's Theorem#^thm-c2-5-4|Theorem §C2.5.4]]; the symmetry test is [[§C2.5 Noether's Theorem#^def-c2-5-5|Def. §C2.5.5]]; Step 5 verifies conservation on shell.
 
 ^sol-px-2-3-1
 
@@ -784,7 +784,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (conservation). $\partial_\mu j^\mu = \phi_1\Box\phi_2 - \phi_2\Box\phi_1$ (the $\partial\phi_1\cdot\partial\phi_2$ terms cancel). The field equations are $\Box\phi_i = -(m^2 + V')\phi_i$, since $\partial V/\partial\phi_i = V'\,\phi_i$; hence $\partial_\mu j^\mu = -(m^2 + V')(\phi_1\phi_2 - \phi_2\phi_1) = 0$. The charge $\int d^3x\,(\phi_1\dot\phi_2 - \phi_2\dot\phi_1)$ is the angular momentum of the rotation in field space.
 >
-> *Checked against:* [[§C1b.6 Conserved Charges and Internal Symmetries#^thm-c1b-6-3|Theorem §C1b.6.3]] (the complex form of the current) and [[§C1b.4 Hamiltonian Field Theory#^thm-c1b-4-3|Theorem §C1b.4.3]] (two canonical real fields for $\phi = (\phi_1 + i\phi_2)/\sqrt2$); the real-field form itself is *derived here*, checked by Step 4.
+> *Checked against:* [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-3|Theorem §C2.6.3]] (the complex form of the current) and [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-3|Theorem §C2.4.3]] (two canonical real fields for $\phi = (\phi_1 + i\phi_2)/\sqrt2$); the real-field form itself is *derived here*, checked by Step 4.
 
 ^sol-px-2-3-2
 
@@ -804,7 +804,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (the massless case). For $m = 0$ Step 3 is $0 = 0$: $\partial_\nu A^\nu$ is unconstrained, which is the gauge freedom of Maxwell theory (there the Lorenz condition is chosen). For $m \ne 0$ the constraint removes the spin-0 polarization $\varepsilon \propto p$, leaving three.
 >
-> *Checked against:* [[§C4.2★ The Proca Field#^thm-c4-2-2|Theorem §C4.2.2]] (the two derivatives), [[§C4.2★ The Proca Field#^thm-c4-2-3|Theorem §C4.2.3]] (the field equation), [[§C4.2★ The Proca Field#^thm-c4-2-4|Theorem §C4.2.4]] (the Lorenz condition, including the $m \ne 0$ by-product) and [[§C4.2★ The Proca Field#^thm-c4-2-5|Theorem §C4.2.5]] (Klein–Gordon plus Lorenz); the course solution SOL2, Problem 4(a), for the $m = 0$ derivative.
+> *Checked against:* [[§C6.2★ The Proca Field#^thm-c6-2-2|Theorem §C6.2.2]] (the two derivatives), [[§C6.2★ The Proca Field#^thm-c6-2-3|Theorem §C6.2.3]] (the field equation), [[§C6.2★ The Proca Field#^thm-c6-2-4|Theorem §C6.2.4]] (the Lorenz condition, including the $m \ne 0$ by-product) and [[§C6.2★ The Proca Field#^thm-c6-2-5|Theorem §C6.2.5]] (Klein–Gordon plus Lorenz); the course solution SOL2, Problem 4(a), for the $m = 0$ derivative.
 
 ^sol-px-2-4-1
 
@@ -820,11 +820,11 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 3** (sum). $g_{\mu\nu}T_B^{\mu\nu} = \bigl(\frac d4 - 1\bigr)F_{\lambda\sigma}F^{\lambda\sigma}$: zero exactly in $d = 4$, where the $\frac14$ of the Lagrangian matches the trace of the metric.
 >
-> **Step 4** (component check, $d = 4$). $T_B^{00} = \frac12(\mathbf E^2 + \mathbf B^2)$ and $T_B^{ij} = -(E^iE^j - \frac12\delta_{ij}\mathbf E^2) - (B^iB^j - \frac12\delta_{ij}\mathbf B^2)$ (§C1b.8, Connections), so $\sum_iT_B^{ii} = -(\mathbf E^2 - \frac32\mathbf E^2) - (\mathbf B^2 - \frac32\mathbf B^2) = \frac12(\mathbf E^2 + \mathbf B^2)$, and $g_{\mu\nu}T_B^{\mu\nu} = T_B^{00} - \sum_iT_B^{ii} = 0$: radiation has pressure one third of its energy density.
+> **Step 4** (component check, $d = 4$). $T_B^{00} = \frac12(\mathbf E^2 + \mathbf B^2)$ and $T_B^{ij} = -(E^iE^j - \frac12\delta_{ij}\mathbf E^2) - (B^iB^j - \frac12\delta_{ij}\mathbf B^2)$ (§C2.8, Connections), so $\sum_iT_B^{ii} = -(\mathbf E^2 - \frac32\mathbf E^2) - (\mathbf B^2 - \frac32\mathbf B^2) = \frac12(\mathbf E^2 + \mathbf B^2)$, and $g_{\mu\nu}T_B^{\mu\nu} = T_B^{00} - \sum_iT_B^{ii} = 0$: radiation has pressure one third of its energy density.
 >
-> **Step 5** (what changes in $d$ dimensions). The derivation of $T_B$ (PS2.4(c)–(d)) never used $d = 4$, so the same symmetric, conserved tensor exists for every $d$; only its trace changes, by $\frac{d - 4}{4}F^2$. A traceless symmetric tensor goes with scale invariance ([[§C1b.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c1b-8-5|★ Theorem §C1b.8.5]]); $d = 4$ is also where the gauge coupling is dimensionless, $[A] = \frac{d - 2}{2}$ and $[e] = 1 - [A] = \frac{4 - d}{2}$.
+> **Step 5** (what changes in $d$ dimensions). The derivation of $T_B$ (PS2.4(c)–(d)) never used $d = 4$, so the same symmetric, conserved tensor exists for every $d$; only its trace changes, by $\frac{d - 4}{4}F^2$. A traceless symmetric tensor goes with scale invariance ([[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-5|★ Theorem §C2.8.5]]); $d = 4$ is also where the gauge coupling is dimensionless, $[A] = \frac{d - 2}{2}$ and $[e] = 1 - [A] = \frac{4 - d}{2}$.
 >
-> *Derived here; check:* the tensor is that of [[§C1b.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^ex-c1b-8-2|Example §C1b.8.2]], item 5 (and SOL2, Problem 4(d)); its trace is not computed there, so Steps 1–3 are new, and Step 4 checks them on the components of item 6 and the stress tensor of §C1b.8's Connections.
+> *Derived here; check:* the tensor is that of [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^ex-c2-8-2|Example §C2.8.2]], item 5 (and SOL2, Problem 4(d)); its trace is not computed there, so Steps 1–3 are new, and Step 4 checks them on the components of item 6 and the stress tensor of §C2.8's Connections.
 
 ^sol-px-2-4-2
 
@@ -858,7 +858,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 > $$
 > using $\sqrt{4E_{\mathbf p}E_{\mathbf q}} = 2E_{\mathbf p}$ on the support of the δ. By Step 3 and since $(2\pi)^3$ is a constant, this is invariant. *Physical reading:* a box of volume $V$ contracts to $V/\gamma$, so a density $\delta^3$ cannot be invariant; the factor $E$ compensates.
 >
-> *Checked against:* [[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-4|Theorem §C2a.4.4]] (both derivations: the reproducing kernel and the direct boost, $dp_3'/dp_3 = E'/E$) and [[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-3|Theorem §C2a.4.3]]; composition rule [[§CA.2 Generalized Functions#^thm-ca-2-6|Theorem §CA.2.6]], 2.
+> *Checked against:* [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-4|Theorem §C3.4.4]] (both derivations: the reproducing kernel and the direct boost, $dp_3'/dp_3 = E'/E$) and [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-3|Theorem §C3.4.3]]; composition rule [[§CA.2 Generalized Functions#^thm-ca-2-6|Theorem §CA.2.6]], 2.
 
 ^sol-px-3-1-1
 
@@ -879,7 +879,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (invariance). Each lower-shell piece is invariant under proper orthochronous Λ (they preserve the sign of $k^0$ on timelike $k$). The full-shell measure is invariant under *every* Lorentz transformation, time reversal included: $|\det\Lambda| = 1$ and $k^2$ is a scalar, and no θ is left to be flipped. *Check:* for $f = 1$ near a fixed $\mathbf k$ the two weights are equal, $1/2E_{\mathbf k}$, as the symmetry $k^0 \to -k^0$ of $\delta(k^2 - m^2)$ requires.
 >
-> *Checked against:* [[§CA.2 Generalized Functions#^thm-ca-2-7|Theorem §CA.2.7]], 1 (the distributions $\theta(\pm p^0)\delta(p^2 - m^2)$, acting as $\varphi \mapsto \int d^3p\,\varphi(\pm E_{\mathbf p}, \mathbf p)/2E_{\mathbf p}$), [[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-3|Theorem §C2a.4.3]] (derivation, step 5, the upper sign) and [[§CA.2 Generalized Functions#^thm-ca-2-6|Theorem §CA.2.6]], 2.
+> *Checked against:* [[§CA.2 Generalized Functions#^thm-ca-2-7|Theorem §CA.2.7]], 1 (the distributions $\theta(\pm p^0)\delta(p^2 - m^2)$, acting as $\varphi \mapsto \int d^3p\,\varphi(\pm E_{\mathbf p}, \mathbf p)/2E_{\mathbf p}$), [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-3|Theorem §C3.4.3]] (derivation, step 5, the upper sign) and [[§CA.2 Generalized Functions#^thm-ca-2-6|Theorem §CA.2.6]], 2.
 
 ^sol-px-3-1-2
 
@@ -908,7 +908,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 > $$
 > A particle–antiparticle pair is neutral; two $a$-quanta carry twice the $a$-charge. In general $Q = \frac12(n_a - n_b)$.
 >
-> *Checked against:* [[§C2a.5 The Complex Scalar Field and Its Charge#^thm-c2a-5-6|Theorem §C2a.5.6]] (the ladder relations, derivation step 7) and [[§C2a.5 The Complex Scalar Field and Its Charge#^thm-c2a-5-7|Theorem §C2a.5.7]] ($Q = \frac12(n_a - n_b)$, derivation steps 2–3).
+> *Checked against:* [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|Theorem §C3.5.6]] (the ladder relations, derivation step 7) and [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-7|Theorem §C3.5.7]] ($Q = \frac12(n_a - n_b)$, derivation steps 2–3).
 
 ^sol-px-3-2-1
 
@@ -934,7 +934,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (what is physical). The current comes from $\phi \to e^{i\alpha}\phi$; replacing $\alpha \to -\alpha$ flips $j^\mu$, and any constant multiple of a conserved current is conserved. Not fixed: the factor $-2$ between $\int:\!\hat j^0\!:$ and $\hat Q$. Fixed: the charges of $a$ and $b$ are opposite (ratio $-1$), both are conserved, and the vacuum is neutral after normal ordering. Lecture 3's slide writes the current with the opposite overall sign, which gives $\hat N_a - \hat N_b$.
 >
-> *Checked against:* [[§C1b.6 Conserved Charges and Internal Symmetries#^thm-c1b-6-3|Theorem §C1b.6.3]] (the current and "a positive-frequency solution has $j^0 < 0$"), [[§C1b.6 Conserved Charges and Internal Symmetries#^cau-c1b-6-3|§C1b.6, Caution: Sign and normalization of the U(1) current]] ($\int:\!\hat j^0\!: = \hat N_b - \hat N_a$, $\hat Q = -\frac12\int:\!\hat j^0\!:$), [[§C2a.5 The Complex Scalar Field and Its Charge#^def-c2a-5-1|Def. §C2a.5.1]] ("$-\frac12$ times the Noether charge") and [[§C2a.5 The Complex Scalar Field and Its Charge#^cau-c2a-5-1|§C2a.5, Caution: Normalization and sign of the charge]].
+> *Checked against:* [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-3|Theorem §C2.6.3]] (the current and "a positive-frequency solution has $j^0 < 0$"), [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-3|§C2.6, Caution: Sign and normalization of the U(1) current]] ($\int:\!\hat j^0\!: = \hat N_b - \hat N_a$, $\hat Q = -\frac12\int:\!\hat j^0\!:$), [[§C3.5 The Complex Scalar Field and Its Charge#^def-c3-5-1|Def. §C3.5.1]] ("$-\frac12$ times the Noether charge") and [[§C3.5 The Complex Scalar Field and Its Charge#^cau-c3-5-1|§C3.5, Caution: Normalization and sign of the charge]].
 
 ^sol-px-3-2-2
 
@@ -960,7 +960,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (check by conjugation). $(f^\ast, g^\ast) = -(f, g)^\ast$ gives $(f^\ast_{\mathbf p}, f_{\mathbf q}) = -(f_{\mathbf p}, f^\ast_{\mathbf q})^\ast$, and the vault's $(f_{\mathbf p}, f^\ast_{\mathbf q}) = 0$ agrees with Step 3. The product is indefinite: $+$ on positive frequencies, $-$ on negative ones, $0$ across.
 >
-> *Checked against:* [[§C2a.2 Mode Expansion and the Mode Algebra#^thm-c2a-2-3|Theorem §C2a.2.3]] (derivation steps 6–10, the same computations with the conjugate slot) and [[§C2a.2 Mode Expansion and the Mode Algebra#^def-c2a-2-1|Def. §C2a.2.1]].
+> *Checked against:* [[§C3.2 Mode Expansion and the Mode Algebra#^thm-c3-2-3|Theorem §C3.2.3]] (derivation steps 6–10, the same computations with the conjugate slot) and [[§C3.2 Mode Expansion and the Mode Algebra#^def-c3-2-1|Def. §C3.2.1]].
 
 ^sol-px-3-3-1
 
@@ -987,7 +987,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (consistency). For any operator $\hat A$, $(f, \hat A)^\dagger = -i\int d^3x\,(f\,\partial_t\hat A^\dagger - (\partial_tf)\hat A^\dagger) = -(f^\ast, \hat A^\dagger)$. So $\hat a^\dagger_{\mathbf p} = (f_{\mathbf p}, \hat\phi)^\dagger = -(f^\ast_{\mathbf p}, \hat\phi^\dagger)$, matching Step 3 applied to $\hat\phi^\dagger$.
 >
-> *Checked against:* [[§C2a.5 The Complex Scalar Field and Its Charge#^thm-c2a-5-2|Theorem §C2a.5.2]] (states $\hat a_{\mathbf p} = (f_{\mathbf p}, \hat\phi)$, $\hat b_{\mathbf p} = (f_{\mathbf p}, \hat\phi^\dagger)$) and the real-field case [[§C2a.2 Mode Expansion and the Mode Algebra#^thm-c2a-2-5|Theorem §C2a.2.5]] ($\hat a^\dagger_{\mathbf p} = -(f^\ast_{\mathbf p}, \hat\phi)$, with $\hat b = \hat a$).
+> *Checked against:* [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-2|Theorem §C3.5.2]] (states $\hat a_{\mathbf p} = (f_{\mathbf p}, \hat\phi)$, $\hat b_{\mathbf p} = (f_{\mathbf p}, \hat\phi^\dagger)$) and the real-field case [[§C3.2 Mode Expansion and the Mode Algebra#^thm-c3-2-5|Theorem §C3.2.5]] ($\hat a^\dagger_{\mathbf p} = -(f^\ast_{\mathbf p}, \hat\phi)$, with $\hat b = \hat a$).
 
 ^sol-px-3-3-2
 
@@ -1013,7 +1013,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (conclude). The left side equals $\frac{2E_{\mathbf p}}{\sqrt{2E_{\mathbf p}}}\hat a^s_{\mathbf p} = \sqrt{2E_{\mathbf p}}\,\hat a^s_{\mathbf p}$; multiplying by $1/\sqrt{2E_{\mathbf p}}$ gives the claim, with no $t$ left. By the same steps, $\hat b^{s\dagger}_{\mathbf p} = \frac{1}{\sqrt{2E_{\mathbf p}}}\int d^3x\,e^{-ip\cdot x}v^{s\dagger}(p)\hat\psi(x)$, using $v^{s\dagger}(p)v^r(p) = 2E_{\mathbf p}\delta^{rs}$ and $v^{s\dagger}(p)u^r(\tilde p) = 0$.
 >
-> *Checked against:* [[§C5b.2 Mode Expansion and the Anticommutator Algebra#^thm-c5b-2-3|Theorem §C5b.2.3]] (statement and derivation steps 1–6), with [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-1|Theorem §C5a.12.1]], [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-3|Theorem §C5a.12.3]] and [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-6|Theorem §C5a.12.6]]; why the product is positive: [[§C5b.2 Mode Expansion and the Anticommutator Algebra#^rem-c5b-2-5|§C5b.2, Remark: A positive inner product]].
+> *Checked against:* [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-3|Theorem §C8.2.3]] (statement and derivation steps 1–6), with [[§C7.12 Normalization and Spin Sums#^thm-c7-12-1|Theorem §C7.12.1]], [[§C7.12 Normalization and Spin Sums#^thm-c7-12-3|Theorem §C7.12.3]] and [[§C7.12 Normalization and Spin Sums#^thm-c7-12-6|Theorem §C7.12.6]]; why the product is positive: [[§C8.2 Mode Expansion and the Anticommutator Algebra#^rem-c8-2-5|§C8.2, Remark: A positive inner product]].
 
 ^sol-px-3-3-3
 
@@ -1034,7 +1034,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (sanity checks). (i) It is $\int\frac{d^3k}{(2\pi)^3}E_{\mathbf k}\,n_{\mathbf k}$ with the mean occupation density $n_{\mathbf k} = |\eta_{\mathbf k}|^2/2E_{\mathbf k}$ of PS3.4(d): energy per quantum times the number of quanta, mode by mode. (ii) The mean field $\bar\phi$ has classical amplitudes $a_{\mathbf k} = \eta_{\mathbf k}/\sqrt{2E_{\mathbf k}}$, and the classical $H$ in modes is $\int\frac{d^3k}{(2\pi)^3}E_{\mathbf k}|a_{\mathbf k}|^2$, the same number: the coherent state's energy is the classical field energy. (iii) One mode: $\hbar\omega|\alpha|^2$, the QM result $\hbar\omega(|\alpha|^2 + \frac12)$ without the zero-point $\frac12\hbar\omega$, removed here by normal ordering. (iv) $\eta$ evolves as $\eta_{\mathbf k}e^{-iE_{\mathbf k}t}$, so $\langle\hat H\rangle$ is constant.
 >
-> *Derived here; check:* the method is [[§C2a.6 Coherent States and the Classical Field#^thm-c2a-6-6|Theorem §C2a.6.6]], derivation step 1 (the mean of $\hat N$), with the weight $E_{\mathbf k}$ inserted; $\hat H$ is $:\!\hat H\!:$ of [[§C2a.3 Energy, Momentum and the Zero-Point Energy#^def-c2a-3-1|Def. §C2a.3.1]]; eigenvalue rule [[§C2a.6 Coherent States and the Classical Field#^thm-c2a-6-2|Theorem §C2a.6.2]]; single-mode limit against QM [[§B4.3 Coherent States#^thm-b4-3-2|QM Theorem §B4.3.2]]; conservation against [[§C2a.6 Coherent States and the Classical Field#^thm-c2a-6-5|Theorem §C2a.6.5]].
+> *Derived here; check:* the method is [[§C3.6 Coherent States and the Classical Field#^thm-c3-6-6|Theorem §C3.6.6]], derivation step 1 (the mean of $\hat N$), with the weight $E_{\mathbf k}$ inserted; $\hat H$ is $:\!\hat H\!:$ of [[§C3.3 Energy, Momentum and the Zero-Point Energy#^def-c3-3-1|Def. §C3.3.1]]; eigenvalue rule [[§C3.6 Coherent States and the Classical Field#^thm-c3-6-2|Theorem §C3.6.2]]; single-mode limit against QM [[§B4.3 Coherent States#^thm-b4-3-2|QM Theorem §B4.3.2]]; conservation against [[§C3.6 Coherent States and the Classical Field#^thm-c3-6-5|Theorem §C3.6.5]].
 
 ^sol-px-3-4-1
 
@@ -1062,7 +1062,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (reading). $\bar\pi$ is real (the second term is the conjugate of the first), and $\bar\pi = \partial_t\bar\phi$ is the classical relation $\pi = \dot\phi$: Ehrenfest's theorem, exact for a free field. *Check at one mode:* $\eta_{\mathbf p} = \eta\,(2\pi)^3\delta^3(\mathbf p - \mathbf k)$ with $\eta$ real gives $\bar\phi = \frac{\eta}{E_{\mathbf k}}\cos(k\cdot x)$, $\bar\pi = -\eta\sin(k\cdot x)$, and $\partial_t\bar\phi = -\eta\sin(k\cdot x)$.
 >
-> *Derived here; check:* the same computation as [[§C2a.6 Coherent States and the Classical Field#^thm-c2a-6-4|Theorem §C2a.6.4]] (derivation steps 1–3) with the $\hat\pi$ expansion of [[§C2a.2 Mode Expansion and the Mode Algebra#^thm-c2a-2-2|Theorem §C2a.2.2]] in place of $\hat\phi$; eigenvalue rule [[§C2a.6 Coherent States and the Classical Field#^thm-c2a-6-2|Theorem §C2a.6.2]].
+> *Derived here; check:* the same computation as [[§C3.6 Coherent States and the Classical Field#^thm-c3-6-4|Theorem §C3.6.4]] (derivation steps 1–3) with the $\hat\pi$ expansion of [[§C3.2 Mode Expansion and the Mode Algebra#^thm-c3-2-2|Theorem §C3.2.2]] in place of $\hat\phi$; eigenvalue rule [[§C3.6 Coherent States and the Classical Field#^thm-c3-6-2|Theorem §C3.6.2]].
 
 ^sol-px-3-4-2
 
@@ -1085,7 +1085,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (compare with (d)–(e)). The field state is a coherent state of one packet mode $\hat c$ with $\alpha = \sqrt{\bar N}$, $\bar N = \int\frac{d^3k}{(2\pi)^3}\frac{|\eta_{\mathbf k}|^2}{2E_{\mathbf k}}$; (d) gave $\bar N$ and (e) gave $\langle(\Delta\hat N)^2\rangle = \bar N$, both reproduced. The relative spread $1/|\alpha|$ is small iff $|\alpha|^2 \gg 1$: the classical condition of (e). Operator check: $\hat a|\alpha\rangle = \alpha|\alpha\rangle$ gives $\langle\hat a^\dagger\hat a\rangle = |\alpha|^2$ and $\langle\hat a^\dagger\hat a\hat a^\dagger\hat a\rangle = \langle\hat a^{\dagger2}\hat a^2\rangle + \langle\hat a^\dagger\hat a\rangle = |\alpha|^4 + |\alpha|^2$.
 >
-> *Checked against:* [[§C2a.6 Coherent States and the Classical Field#^thm-c2a-6-6|Theorem §C2a.6.6]] (Poisson statistics; derivation steps 4–5 reduce the field to one packet mode) and QM [[§B4.3 Coherent States#^thm-b4-3-2|QM Theorem §B4.3.2]] ($P(n) = e^{-|\alpha|^2}|\alpha|^{2n}/n!$, mean and variance $|\alpha|^2$).
+> *Checked against:* [[§C3.6 Coherent States and the Classical Field#^thm-c3-6-6|Theorem §C3.6.6]] (Poisson statistics; derivation steps 4–5 reduce the field to one packet mode) and QM [[§B4.3 Coherent States#^thm-b4-3-2|QM Theorem §B4.3.2]] ($P(n) = e^{-|\alpha|^2}|\alpha|^{2n}/n!$, mean and variance $|\alpha|^2$).
 
 ^sol-px-3-4-3
 
@@ -1110,7 +1110,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (why $c_H \ne 0$). $c_H = \frac12\sum_{|\mathbf k|<\Lambda}E_{\mathbf k}$ is a sum of positive terms, $\frac12E$ per mode (the oscillator ground state $\frac12\omega$): no cancellation. It diverges with $V$ (infrared) and, per volume, as $\Lambda^4/16\pi^2$ (ultraviolet). It is a c-number, so it drops out of every commutator and energy difference.
 >
-> *Checked against:* [[§C2a.3 Energy, Momentum and the Zero-Point Energy#^thm-c2a-3-5|Theorem §C2a.3.5]] (derivation step 7: the constant $\frac V2\int\frac{d^3p}{(2\pi)^3}\mathbf p$, zero for a rotation-invariant cutoff) and [[§C2a.3 Energy, Momentum and the Zero-Point Energy#^thm-c2a-3-4|Theorem §C2a.3.4]] ($E_0 = V\int\frac{d^3p}{(2\pi)^3}\frac{E_{\mathbf p}}{2}$, $V = (2\pi)^3\delta^3(\mathbf 0)$); [[§C2a.3 Energy, Momentum and the Zero-Point Energy#^thm-c2a-3-3|Theorem §C2a.3.3]]; the user's PHY 513 Problem Set 6, Problem 1, closing remark, as written.
+> *Checked against:* [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-5|Theorem §C3.3.5]] (derivation step 7: the constant $\frac V2\int\frac{d^3p}{(2\pi)^3}\mathbf p$, zero for a rotation-invariant cutoff) and [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-4|Theorem §C3.3.4]] ($E_0 = V\int\frac{d^3p}{(2\pi)^3}\frac{E_{\mathbf p}}{2}$, $V = (2\pi)^3\delta^3(\mathbf 0)$); [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-3|Theorem §C3.3.3]]; the user's PHY 513 Problem Set 6, Problem 1, closing remark, as written.
 
 ^sol-px-6-1-1
 
@@ -1139,7 +1139,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (fermionic normal ordering). $:\!\hat b^s_{\mathbf p}\hat b^{s\dagger}_{\mathbf p}\!: = -\hat b^{s\dagger}_{\mathbf p}\hat b^s_{\mathbf p}$ (one exchange, one sign), so $-:\!\hat b\hat b^\dagger\!: = +\hat b^\dagger\hat b$: the Answer. The minus sign of the $v$ term (the $-\mathbf q$ of Step 1, the same relative sign as the $-E$ in $\hat H$) is cancelled by the fermion sign. Without colons the anticommutator gives instead the constant $-2V\int\frac{d^3p}{(2\pi)^3}\mathbf p$, zero by oddness as in X6.1.1.
 >
-> *Checked against:* [[§C5b.3 Energy, Momentum and the Zero-Point Energy#^thm-c5b-3-7|Theorem §C5b.3.7]] (statement and derivation steps 1–3), with [[§C5b.3 Energy, Momentum and the Zero-Point Energy#^def-c5b-3-1|Def. §C5b.3.1]], [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-6|Theorem §C5a.12.6]]; the same layout as the user's PHY 513 Problem Set 6, Problem 2 (charge), as written.
+> *Checked against:* [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-7|Theorem §C8.3.7]] (statement and derivation steps 1–3), with [[§C8.3 Energy, Momentum and the Zero-Point Energy#^def-c8-3-1|Def. §C8.3.1]], [[§C7.12 Normalization and Spin Sums#^thm-c7-12-6|Theorem §C7.12.6]]; the same layout as the user's PHY 513 Problem Set 6, Problem 2 (charge), as written.
 
 ^sol-px-6-1-2
 
@@ -1161,7 +1161,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (states). $\hat Q|0\rangle = 0$ (every term ends in an annihilator), so $\hat Q\,\hat a^{s\dagger}_{\mathbf p}|0\rangle = [\hat Q, \hat a^{s\dagger}_{\mathbf p}]|0\rangle = +\hat a^{s\dagger}_{\mathbf p}|0\rangle$ and $\hat Q\,\hat b^{s\dagger}_{\mathbf p}|0\rangle = -\hat b^{s\dagger}_{\mathbf p}|0\rangle$. *Why not the anticommutator:* with $\{AB, C\} = A\{B, C\} - [A, C]B$ and $[\hat a^{r\dagger}_{\mathbf q}, \hat a^{s\dagger}_{\mathbf p}] = 2\hat a^{r\dagger}_{\mathbf q}\hat a^{s\dagger}_{\mathbf p}$ (they anticommute), one finds $\{\hat Q, \hat a^{s\dagger}_{\mathbf p}\} = \hat a^{s\dagger}_{\mathbf p}(1 + 2\hat Q)$, which depends on the state it acts on; only the commutator is a ladder relation.
 >
-> *Checked against:* [[§C5b.5 The U(1) Charge, Particles and Antiparticles#^thm-c5b-5-4|Theorem §C5b.5.4]] (the four relations) and [[§C5b.3 Energy, Momentum and the Zero-Point Energy#^thm-c5b-3-8|Theorem §C5b.3.8]] (the identity $[AB, C] = A\{B, C\} - \{A, C\}B$ and derivation step 2, with weight $\pm1$ in place of $E_{\mathbf q}$).
+> *Checked against:* [[§C8.5 The U(1) Charge, Particles and Antiparticles#^thm-c8-5-4|Theorem §C8.5.4]] (the four relations) and [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-8|Theorem §C8.3.8]] (the identity $[AB, C] = A\{B, C\} - \{A, C\}B$ and derivation step 2, with weight $\pm1$ in place of $E_{\mathbf q}$).
 
 ^sol-px-6-2-1
 
@@ -1187,7 +1187,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (where the sign comes from). First minus: the $v$ modes are the $-E_{\mathbf p}$ eigenvectors of $H_{\text{s.p.}}$ (wave-function aspect). Second minus: the anticommutator, $\hat b\hat b^\dagger = -\hat b^\dagger\hat b + \{\hat b, \hat b^\dagger\}$ (operator aspect). Had $\hat b$ been quantized with commutators, $-\hat b\hat b^\dagger = -\hat b^\dagger\hat b - (2\pi)^3\delta^3(\mathbf 0)$ and the antiparticle energies would stay negative: positivity of the energy requires Fermi statistics. Each quantum then adds $+E_{\mathbf p}$, and $:\!\hat H\!: \ge 0$.
 >
-> *Checked against:* [[§C5b.3 Energy, Momentum and the Zero-Point Energy#^thm-c5b-3-2|Theorem §C5b.3.2]] (the unordered form and its derivation), [[§C5b.3 Energy, Momentum and the Zero-Point Energy#^thm-c5b-3-5|Theorem §C5b.3.5]], [[§C5b.3 Energy, Momentum and the Zero-Point Energy#^thm-c5b-3-1|Theorem §C5b.3.1]] (the eigenvalues $\pm E_{\mathbf p}$) and [[§C5b.3 Energy, Momentum and the Zero-Point Energy#^rem-c5b-3-1|§C5b.3, Remark: Two minus signs make a plus]].
+> *Checked against:* [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-2|Theorem §C8.3.2]] (the unordered form and its derivation), [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-5|Theorem §C8.3.5]], [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-1|Theorem §C8.3.1]] (the eigenvalues $\pm E_{\mathbf p}$) and [[§C8.3 Energy, Momentum and the Zero-Point Energy#^rem-c8-3-1|§C8.3, Remark: Two minus signs make a plus]].
 
 ^sol-px-6-2-2
 
@@ -1207,7 +1207,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (check, one mode). Mode by mode $D_R \to \theta(t)(-i\sin E_{\mathbf p}t)/E_{\mathbf p}$ and $D_A \to \theta(-t)(i\sin E_{\mathbf p}t)/E_{\mathbf p}$; the difference is $-i\sin(E_{\mathbf p}t)/E_{\mathbf p}$ for all $t$, a solution of $\ddot f + E_{\mathbf p}^2f = 0$, with no kink at $t = 0$ (it vanishes there, and its derivative $-i$ is continuous). Each of $D_R$, $D_A$ alone has the same jump $-i$ in its first derivative at $t = 0$ ($D_R$: from $0$ to $-i$; $D_A$: from $+i$ to $0$), which is what produces $-i\delta(t)$ in $\ddot f + E_{\mathbf p}^2f$; the jumps cancel in the difference.
 >
-> *Checked against:* [[§C2b.6 Green's Functions and Contours#^thm-c2b-6-5|Theorem §C2b.6.5]], [[§C2b.6 Green's Functions and Contours#^thm-c2b-6-7|Theorem §C2b.6.7]] (both forms and the mode-by-mode forms), [[§C2b.2 The Wightman Function#^thm-c2b-2-4|Theorem §C2b.2.4]], 1, [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-13|Theorem §C2b.5.13]] ($D(0, \boldsymbol\xi) = 0$), [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|Theorem §CA.7.7]], 1, and [[§C2b.6 Green's Functions and Contours#^rem-c2b-6-1|§C2b.6, Remark: What a Green's "function" is, and why it is not unique]].
+> *Checked against:* [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|Theorem §C4.6.5]], [[§C4.6 Green's Functions and Contours#^thm-c4-6-7|Theorem §C4.6.7]] (both forms and the mode-by-mode forms), [[§C4.2 The Wightman Function#^thm-c4-2-4|Theorem §C4.2.4]], 1, [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-13|Theorem §C4.5.13]] ($D(0, \boldsymbol\xi) = 0$), [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|Theorem §CA.7.7]], 1, and [[§C4.6 Green's Functions and Contours#^rem-c4-6-1|§C4.6, Remark: What a Green's "function" is, and why it is not unique]].
 
 ^sol-px-4-0-1
 
@@ -1284,7 +1284,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (check: retarded potentials). For a source $j$, $\phi(x) = i\int d^4y\,D_R(x - y)j(y) = \int d^3y\,\frac{j(t - |\mathbf x - \mathbf y|, \mathbf y)}{4\pi|\mathbf x - \mathbf y|}$, using $i\cdot(-i) = 1$ and the δ to do the $y^0$ integral. For a static source this is $\int d^3y\,j(\mathbf y)/4\pi|\mathbf x - \mathbf y|$, the solution of $-\nabla^2\phi = j$: the sign and the $1/4\pi r$ are right.
 >
-> *Checked against:* [[§C2b.6 Green's Functions and Contours#^thm-c2b-6-6|Theorem §C2b.6.6]], 3 ("for $m = 0$, $D_R = -\frac{i}{2\pi}\theta(\xi^0)\delta(\xi^2) = -\frac{i}{4\pi r}\delta(\xi^0 - r)$", derivation step 6), [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-8|Theorem §C2b.5.8]] ($D = -\frac{1}{4\pi r}[\delta(t - r) - \delta(t + r)]$) and [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-9|Theorem §C2b.5.9]] (the massive interior tail).
+> *Checked against:* [[§C4.6 Green's Functions and Contours#^thm-c4-6-6|Theorem §C4.6.6]], 3 ("for $m = 0$, $D_R = -\frac{i}{2\pi}\theta(\xi^0)\delta(\xi^2) = -\frac{i}{4\pi r}\delta(\xi^0 - r)$", derivation step 6), [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|Theorem §C4.5.8]] ($D = -\frac{1}{4\pi r}[\delta(t - r) - \delta(t + r)]$) and [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-9|Theorem §C4.5.9]] (the massive interior tail).
 
 ^sol-px-4-2-1
 
@@ -1302,7 +1302,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (checks). (i) Off the cone $D_F = -1/4\pi^2\xi^2$, equal to $D_W$ there; at spacelike $\xi$ it is real, $1/4\pi^2r^2$. (ii) It is the $m \to 0$ limit of $D_F = \frac{mK_1(ms)}{4\pi^2s}$, $s = \sqrt{-\xi^2 + i\varepsilon}$, since $K_1(z) \simeq 1/z$: $\frac{m}{4\pi^2s}\cdot\frac{1}{ms} = \frac{1}{4\pi^2s^2} = \frac{1}{4\pi^2(-\xi^2 + i\varepsilon)}$. (iii) Imaginary part on the cone by Sokhotski–Plemelj: $\frac{1}{-\xi^2 + i\varepsilon} \to -\mathcal P\frac{1}{\xi^2} - i\pi\delta(\xi^2)$, so $D_F = -\frac{1}{4\pi^2}\mathcal P\frac{1}{\xi^2} - \frac{i}{4\pi}\delta(\xi^2)$. This is $D_F = \frac12D_1 + \frac i2\operatorname{sgn}(\xi^0)D$ (from $D_W(\pm\xi) = \frac12(D_1 \pm iD)$) with the massless $D_1 = -\frac{1}{2\pi^2}\mathcal P\frac{1}{\xi^2}$ and $\operatorname{sgn}(\xi^0)D = -\frac{1}{2\pi}\delta(\xi^2)$.
 >
-> *Derived here; check:* from the massless $D_W$ of [[§C2b.3 Explicit Forms of the Wightman Function#^thm-c2b-3-5|Theorem §C2b.3.5]] and the definition of [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-2|Theorem §C2b.7.2]]; limit (ii) against [[§C2b.8 Wick Rotation and the Two-Point Family#^thm-c2b-8-3|Theorem §C2b.8.3]] with [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Theorem §CA.6.4]], 3; (iii) against [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-8|Theorem §C2b.5.8]] and [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-2|Theorem §CA.7.2]].
+> *Derived here; check:* from the massless $D_W$ of [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-5|Theorem §C4.3.5]] and the definition of [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-2|Theorem §C4.7.2]]; limit (ii) against [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-3|Theorem §C4.8.3]] with [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Theorem §CA.6.4]], 3; (iii) against [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|Theorem §C4.5.8]] and [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-2|Theorem §CA.7.2]].
 
 ^sol-px-4-2-2
 
@@ -1324,7 +1324,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** ($D$ and $D_1$). $D_W$ is real at spacelike $\xi$, so $D = 2\operatorname{Im}D_W = 0$ and $D_1 = 2D_W \simeq \frac{1}{2\pi^2r^2}$, matching the massless $D_1 = -\frac{1}{2\pi^2}\mathcal P\frac{1}{\xi^2}$ off the cone.
 >
-> *Checked against:* [[§C2b.3 Explicit Forms of the Wightman Function#^thm-c2b-3-3|Theorem §C2b.3.3]] ("$\simeq 1/4\pi^2r^2$ for $mr \ll 1$"), [[§C2b.3 Explicit Forms of the Wightman Function#^thm-c2b-3-5|Theorem §C2b.3.5]] (the massless leading term and the $\frac{m^2}{8\pi^2}\ln\frac{ms}{2}$ correction), [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Theorem §CA.6.4]], 3, and [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-8|Theorem §C2b.5.8]].
+> *Checked against:* [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]] ("$\simeq 1/4\pi^2r^2$ for $mr \ll 1$"), [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-5|Theorem §C4.3.5]] (the massless leading term and the $\frac{m^2}{8\pi^2}\ln\frac{ms}{2}$ correction), [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Theorem §CA.6.4]], 3, and [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|Theorem §C4.5.8]].
 
 ^sol-px-4-3-1
 
@@ -1346,7 +1346,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (size of the neglected terms). The next term of the asymptotic series, $(1 + \frac{3}{8mr})$, changes from $1.053$ at $mr = 7.09$ to $1.048$ at $mr = 7.80$, multiplying the ratio by $0.995$: $0.424$. So $\approx 0.43$ to the accuracy asked. Physically: the vacuum correlations of the pion field fall by $1/e$ every $1.4$ fm, the range of the Yukawa force between nucleons.
 >
-> *Checked against:* [[§C2b.5 Microcausality and the Commutator Function#^rem-c2b-5-3|§C2b.5, Remark: Influence and correlation]] ($D_1 \simeq \sqrt{m/8\pi^3}\,r^{-3/2}e^{-mr}$), [[§C2b.3 Explicit Forms of the Wightman Function#^thm-c2b-3-3|Theorem §C2b.3.3]] (the correction $1 + \frac{3}{8mr}$), the unit restoration of [[§C2b.4 The Single-Particle Amplitude in Closed Form#^ex-c2b-4-1|Example §C2b.4.1]] ($m\rho \to mc\rho/\hbar$) and [[P4 Restoring ħ and c#^p4-2|P4, step 2]]; the large-distance form as in the user's PHY 513 Problem Set 4, Problem 3(b), as written.
+> *Checked against:* [[§C4.5 Microcausality and the Commutator Function#^rem-c4-5-3|§C4.5, Remark: Influence and correlation]] ($D_1 \simeq \sqrt{m/8\pi^3}\,r^{-3/2}e^{-mr}$), [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]] (the correction $1 + \frac{3}{8mr}$), the unit restoration of [[§C4.4 The Single-Particle Amplitude in Closed Form#^ex-c4-4-1|Example §C4.4.1]] ($m\rho \to mc\rho/\hbar$) and [[P4 Restoring ħ and c#^p4-2|P4, step 2]]; the large-distance form as in the user's PHY 513 Problem Set 4, Problem 3(b), as written.
 
 ^sol-px-4-3-2
 
@@ -1376,7 +1376,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 6** (check by reflection). $D_A(\xi) = D_R(-\xi)$; $\partial^2$ is even under $\xi \to -\xi$ and $\delta^4$ is even, so $D_A$ inherits $(\partial^2 + m^2)D_R = -i\delta^4$. As a second check, $D_A = D_F - D_W(\xi)$ (for $t > 0$: $0 = D_W(\xi) - D_W(\xi)$; for $t < 0$: $-iD = D_W(-\xi) - D_W(\xi)$), and $D_W$ is homogeneous.
 >
-> *Checked against:* [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-5|Theorem §C2b.7.5]] (derivation steps 1–4, the same product-rule computation for $D_F$, one derivative at a time), [[§C2b.6 Green's Functions and Contours#^thm-c2b-6-7|Theorem §C2b.6.7]] ($D_A = -\theta(-\xi^0)iD = D_R(-\xi)$), [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-11|Theorem §C2b.5.11]] and [[§C2a.1 Canonical Quantization of Fields#^pr-c2a-1-2|Principle §C2a.1.2]].
+> *Checked against:* [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-5|Theorem §C4.7.5]] (derivation steps 1–4, the same product-rule computation for $D_F$, one derivative at a time), [[§C4.6 Green's Functions and Contours#^thm-c4-6-7|Theorem §C4.6.7]] ($D_A = -\theta(-\xi^0)iD = D_R(-\xi)$), [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|Theorem §C4.5.11]] and [[§C3.1 Canonical Quantization of Fields#^pr-c3-1-2|Principle §C3.1.2]].
 
 ^sol-px-4-4-1
 
@@ -1400,7 +1400,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (assemble, and the two minus signs). $D_F = \theta(t)D_W(\xi) + \theta(-t)D_W(-\xi)$. Both pieces come out positive although the residues have opposite signs ($\pm1/2E$): the orientation ($-2\pi i$ below, $+2\pi i$ above) compensates. As $\varepsilon \to 0^+$ the limit is pointwise for $t \ne 0$ and bounded by $1/2E_{\mathbf p}$, so it holds as distributions. *Check:* at $t \to 0^\pm$ both sides give $\frac{1}{2E_{\mathbf p}}$: mode by mode $D_F$ is $e^{-iE_{\mathbf p}|t|}/2E_{\mathbf p}$, continuous in $t$ with a jump $-i$ in its $t$-derivative, which is the $-i\delta(t)$ of the Green's-function equation (PS4.4(c)).
 >
-> *Checked against:* [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-2|Theorem §C2b.7.2]] (derivation, both routes; the second route is this $i\varepsilon$ computation, Yu (6.198)–(6.210)), [[§CA.5 Contour Integration#^thm-ca-5-4|Theorem §CA.5.4]], 3, [[§CA.5 Contour Integration#^thm-ca-5-6|Theorem §CA.5.6]], [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c2b-7-2|§C2b.7, Caution: Signs that slip]] and the procedure [[P2 Green's Functions by Contour Integration#^p2-2|P2, steps 2–7]] (step 7: the jump $-i$ in $G'$).
+> *Checked against:* [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-2|Theorem §C4.7.2]] (derivation, both routes; the second route is this $i\varepsilon$ computation, Yu (6.198)–(6.210)), [[§CA.5 Contour Integration#^thm-ca-5-4|Theorem §CA.5.4]], 3, [[§CA.5 Contour Integration#^thm-ca-5-6|Theorem §CA.5.6]], [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-2|§C4.7, Caution: Signs that slip]] and the procedure [[P2 Green's Functions by Contour Integration#^p2-2|P2, steps 2–7]] (step 7: the jump $-i$ in $G'$).
 
 ^sol-px-4-4-2
 
@@ -1423,7 +1423,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (checks). (i) Momentum-space Green's equation: $(\slashed p - m)(\slashed p + m) = \slashed p\slashed p - m^2 = p^2 - m^2$, so $(\slashed p - m)\tilde S_F = \frac{i(p^2 - m^2)}{p^2 - m^2 + i\varepsilon} \to i\,\mathbf 1$, the transform of $i\delta^4$. (ii) Matrix-inverse form: $(\slashed p - m)^{-1} = (\slashed p + m)/(p^2 - m^2)$, the same identity. (iii) Same factor for every contour: $S_R = (i\slashed\partial + m)D_R$, $S_A = (i\slashed\partial + m)D_A$ are Green's functions by the same Steps 2–3. Sign check against the scalar: the Dirac operator's normalization $+i\delta^4$ versus the scalar's $-i\delta^4$ is the $-1$ of Step 2.
 >
-> *Checked against:* [[§C5b.8 Green's Functions and the Dirac Feynman Propagator#^thm-c5b-8-1|Theorem §C5b.8.1]] ($S_C = (i\slashed\partial + m)D_C$, $(i\slashed\partial_x - m)S_C = i\delta^4\mathbf 1$, $(\slashed p - m)\tilde S_C = i\mathbf 1$), [[§C5b.8 Green's Functions and the Dirac Feynman Propagator#^thm-c5b-8-3|Theorem §C5b.8.3]] ($\tilde S_F = i(\slashed p + m)/(p^2 - m^2 + i\varepsilon)$) and [[§C5b.8 Green's Functions and the Dirac Feynman Propagator#^thm-c5b-8-8|Theorem §C5b.8.8]] (the matrix form).
+> *Checked against:* [[§C8.8 Green's Functions and the Dirac Feynman Propagator#^thm-c8-8-1|Theorem §C8.8.1]] ($S_C = (i\slashed\partial + m)D_C$, $(i\slashed\partial_x - m)S_C = i\delta^4\mathbf 1$, $(\slashed p - m)\tilde S_C = i\mathbf 1$), [[§C8.8 Green's Functions and the Dirac Feynman Propagator#^thm-c8-8-3|Theorem §C8.8.3]] ($\tilde S_F = i(\slashed p + m)/(p^2 - m^2 + i\varepsilon)$) and [[§C8.8 Green's Functions and the Dirac Feynman Propagator#^thm-c8-8-8|Theorem §C8.8.8]] (the matrix form).
 
 ^sol-px-4-4-3
 
@@ -1457,7 +1457,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (check). With the $4\times4$ vector generators $(\mathcal J^{\rho\sigma})^\mu{}_\nu = i(g^{\rho\mu}\delta^\sigma{}_\nu - g^{\sigma\mu}\delta^\rho{}_\nu)$ both commutators were verified numerically (numpy).
 >
-> *Checked against:* [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^thm-cb-5-7|Theorem §CB.5.7]] (both forms of the algebra), [[§C1a.7 Infinitesimal Lorentz Transformations and Generators#^def-c1a-7-2|Def. §C1a.7.2]], [[§C1a.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1a-7-5|Theorem §C1a.7.5]] (the matrices); drill: [[PHY 513 PS Drill#^ps4-5-a|PS Drill, PS4.5(a)]], Q7.
+> *Checked against:* [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^thm-cb-5-7|Theorem §CB.5.7]] (both forms of the algebra), [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^def-c1-7-2|Def. §C1.7.2]], [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-5|Theorem §C1.7.5]] (the matrices); drill: [[PHY 513 PS Drill#^ps4-5-a|PS Drill, PS4.5(a)]], Q7.
 
 ^sol-px-4-5-1
 
@@ -1481,7 +1481,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (what does mix them). $\gamma^\mu$ anticommutes with $\gamma^5$, so it maps one eigenspace to the other; this is why the mass term $\bar\psi\psi$ pairs $\psi_L$ with $\psi_R$ while the kinetic term does not. (Step 1 verified numerically for all 16 $S^{\mu\nu}$.)
 >
-> *Checked against:* [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-4|Theorem §CB.19.4]] (parts 1–3, including $K_i = i\gamma^5J_i$), [[§C5a.5 Chirality and Weyl Spinors#^thm-c5a-5-2|Theorem §C5a.5.2]], [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|Theorem §CB.13.15]], [[§C5a.3 The Lorentz Action on Spinor Space#^thm-c5a-3-2|Theorem §C5a.3.2]], [[§C5a.3 The Lorentz Action on Spinor Space#^thm-c5a-3-3|Theorem §C5a.3.3]], [[§C5a.5 Chirality and Weyl Spinors#^def-c5a-5-1|Def. §C5a.5.1]].
+> *Checked against:* [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-4|Theorem §CB.19.4]] (parts 1–3, including $K_i = i\gamma^5J_i$), [[§C7.5 Chirality and Weyl Spinors#^thm-c7-5-2|Theorem §C7.5.2]], [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|Theorem §CB.13.15]], [[§C7.3 The Lorentz Action on Spinor Space#^thm-c7-3-2|Theorem §C7.3.2]], [[§C7.3 The Lorentz Action on Spinor Space#^thm-c7-3-3|Theorem §C7.3.3]], [[§C7.5 Chirality and Weyl Spinors#^def-c7-5-1|Def. §C7.5.1]].
 
 ^sol-px-4-5-2
 
@@ -1503,7 +1503,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (reading). Each entry of $\gamma^0$ joins a component stretched by $e^{\mp\eta/2}$ to one stretched by $e^{\pm\eta/2}$; the two half-rapidities multiply to $e^{\pm\eta}$, the eigenvalues of the vector boost on $e_0 \pm e_3$. The check needs the matched pair: the same $\eta$ in $\Lambda_{1/2}$ and in $\Lambda$. Verified numerically ($\eta = 0.7$: $2.0138, 0.4966, 0.4966, 2.0138$).
 >
-> *Checked against:* [[§C5a.4 SL(2,C) and the Group Action on Spinor Space#^ex-c5a-4-2|Example §C5a.4.2]] (step 5 of its derivation: the same entries), [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-7|Theorem §CB.19.7]], 1, [[§C5a.4 SL(2,C) and the Group Action on Spinor Space#^thm-c5a-4-5|Theorem §C5a.4.5]], 1, [[§C1a.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1a-7-7|Theorem §C1a.7.7]], 1.
+> *Checked against:* [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^ex-c7-4-2|Example §C7.4.2]] (step 5 of its derivation: the same entries), [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-7|Theorem §CB.19.7]], 1, [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^thm-c7-4-5|Theorem §C7.4.5]], 1, [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-7|Theorem §C1.7.7]], 1.
 
 ^sol-px-4-5-3
 
@@ -1532,7 +1532,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (the parameter). The same transformation is $1 - i\boldsymbol\theta\cdot\mathbf J - i\boldsymbol\beta\cdot\mathbf K' = 1 - i\boldsymbol\theta\cdot\mathbf J - i\boldsymbol\eta\cdot\mathbf K$, so $-\boldsymbol\beta\cdot\mathbf K = \boldsymbol\eta\cdot\mathbf K$, $\boldsymbol\beta = -\boldsymbol\eta$. Check: Problem Set 5's $(\frac12, 0)$ law $1 - i\boldsymbol\theta\cdot\frac{\boldsymbol\sigma}2 - \boldsymbol\beta\cdot\frac{\boldsymbol\sigma}2$ becomes $1 - i\boldsymbol\theta\cdot\frac{\boldsymbol\sigma}2 + \boldsymbol\eta\cdot\frac{\boldsymbol\sigma}2$, the course's $(0, \frac12)$ law: one object, two labels. Nothing physical depends on the labels; mixing the conventions exchanges them. (The sign invariance of all three relations verified numerically in the vector representation.)
 >
-> *Checked against:* [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^thm-cb-5-7|Theorem §CB.5.7]], [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^der-cb-5-7c|Derivation §CB.5.7 (the J, K form)]] (the user's Problem Set 5, Problem 1(a), rewritten with $K_i = \mathcal J^{0i}$), [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c3-2-2|§C3.2, Caution: Which one is (½, 0) depends on the sign of K]], [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c3-2-8|Theorem §C3.2.8]], [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^thm-cb-6-2|Theorem §CB.6.2]]; drill: [[PHY 513 PS Drill#^ps5-1-a|PS Drill, PS5.1(a)]], Q4.
+> *Checked against:* [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^thm-cb-5-7|Theorem §CB.5.7]], [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^der-cb-5-7c|Derivation §CB.5.7 (the J, K form)]] (the user's Problem Set 5, Problem 1(a), rewritten with $K_i = \mathcal J^{0i}$), [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]], [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-8|Theorem §C5.2.8]], [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^thm-cb-6-2|Theorem §CB.6.2]]; drill: [[PHY 513 PS Drill#^ps5-1-a|PS Drill, PS5.1(a)]], Q4.
 
 ^sol-px-5-1-1
 
@@ -1550,7 +1550,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (cross-check). Stacked, $(\psi_L, \psi_R)$ transforms with $\operatorname{diag}(e^{-\eta/2}, e^{\eta/2}, e^{\eta/2}, e^{-\eta/2})$, the chiral-basis Dirac boost $e^{-i\eta S^{03}}$. So boosting a particle at rest with spin up along $+z$, $u_0 = \sqrt m(\xi, \xi)$, $\xi = (1, 0)^{\mathsf T}$, enhances the upper component of $\psi_R$: positive helicity ends up right-handed, as in X5.6.2. In Problem Set 5's convention ($\boldsymbol\beta = -\boldsymbol\eta$, X5.1.1) the labels $(\frac12, 0)$ and $(0, \frac12)$ are exchanged. (Verified numerically, $\eta = 0.7$.)
 >
-> *Checked against:* [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c3-2-8|Theorem §C3.2.8]] (table, and step 5 of its derivation: $D = \operatorname{diag}(e^{-\eta/2}, e^{\eta/2})$ on $(\frac12, 0)$), [[§C5a.4 SL(2,C) and the Group Action on Spinor Space#^thm-c5a-4-5|Theorem §C5a.4.5]], 1, [[§C5a.3 The Lorentz Action on Spinor Space#^thm-c5a-3-3|Theorem §C5a.3.3]], [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c3-2-2|§C3.2, Caution: Which one is (½, 0) depends on the sign of K]].
+> *Checked against:* [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-8|Theorem §C5.2.8]] (table, and step 5 of its derivation: $D = \operatorname{diag}(e^{-\eta/2}, e^{\eta/2})$ on $(\frac12, 0)$), [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^thm-c7-4-5|Theorem §C7.4.5]], 1, [[§C7.3 The Lorentz Action on Spinor Space#^thm-c7-3-3|Theorem §C7.3.3]], [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]].
 
 ^sol-px-5-1-2
 
@@ -1574,7 +1574,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (the fields). $(\frac12, \frac12)$ is the vector representation: the Casimirs of the $4\times4$ generators are $\mathbf J_+^2 = \mathbf J_-^2 = \frac34$, and a four-vector is time (spin $0$) plus space (spin $1$). $(\frac12, \frac12)\otimes(\frac12, \frac12) = (1, 1)\oplus(1, 0)\oplus(0, 1)\oplus(0, 0)$, $16 = 9 + 3 + 3 + 1$; the six antisymmetric components $F^{\mu\nu}$ are $(1, 0)\oplus(0, 1)$, carried as $\mathbf E \mp i\mathbf B$, which parity exchanges. $(1, \frac12)$ belongs to no field of the course; it occurs, by the same product rule, in a vector-spinor, $(\frac12, \frac12)\otimes(\frac12, 0) = (1, \frac12)\oplus(0, \frac12)$, $8 = 6 + 2$ (the spin-$\frac32$ Rarita–Schwinger field, beyond the course).
 >
-> *Checked against:* [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c3-2-4|§C3.2, Remark: The representations met in the course]] (the first two rows), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-5|Theorem §CB.18.5]] (dimension), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]] (rotation content, sign), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]] (products), [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c3-2-9|Theorem §C3.2.9]], [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c3-2-10|Theorem §C3.2.10]]. The $(1, \frac12)$ row is not in the catalogue: *Derived here; check:* Theorems §CB.18.5 and §CB.18.8 applied to $(1, \frac12)$, and the count $6 + 2 = 8$ of the product.
+> *Checked against:* [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c5-2-4|§C5.2, Remark: The representations met in the course]] (the first two rows), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-5|Theorem §CB.18.5]] (dimension), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]] (rotation content, sign), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]] (products), [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-9|Theorem §C5.2.9]], [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-10|Theorem §C5.2.10]]. The $(1, \frac12)$ row is not in the catalogue: *Derived here; check:* Theorems §CB.18.5 and §CB.18.8 applied to $(1, \frac12)$, and the count $6 + 2 = 8$ of the product.
 
 ^sol-px-5-1-3
 
@@ -1594,9 +1594,9 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 3** (spinor, chiral basis). $S^{02} = -\frac i2\operatorname{diag}(\sigma^2, -\sigma^2)$, so $-i\eta S^{02} = (-i)(-\frac i2)\eta\operatorname{diag}(\sigma^2, -\sigma^2) = -\frac\eta2\operatorname{diag}(\sigma^2, -\sigma^2)$. Since $(\sigma^2)^2 = \mathbb 1$, $e^{\mp\eta\sigma^2/2} = C\,\mathbb 1 \mp S\,\sigma^2$, and with $\sigma^2 = \begin{pmatrix}0&-i\\i&0\end{pmatrix}$: upper block $C - S\sigma^2 = \begin{pmatrix}C&iS\\-iS&C\end{pmatrix}$, lower block $C + S\sigma^2 = \begin{pmatrix}C&-iS\\iS&C\end{pmatrix}$. Written out as the $4\times4$ matrix above.
 >
-> **Step 4** (checks). $\Lambda_{1/2}$ is Hermitian, not unitary, $\det = (C^2 - S^2)^2 = 1$, the two blocks inverse to each other. Theorem §C5a.4.5, 2 with $\hat{\mathbf n} = (0, 1, 0)$ gives the same entries: $-S(n^1 - in^2) = iS$, $-S(n^1 + in^2) = -iS$ upstairs, the opposite downstairs. The pair satisfies $\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ for all four $\mu$ (verified numerically with numpy for $\eta = 0.9$, as were both matrices against $\exp(-i\eta\,\mathcal J^{02})$ and $\exp(-i\eta S^{02})$).
+> **Step 4** (checks). $\Lambda_{1/2}$ is Hermitian, not unitary, $\det = (C^2 - S^2)^2 = 1$, the two blocks inverse to each other. Theorem §C7.4.5, 2 with $\hat{\mathbf n} = (0, 1, 0)$ gives the same entries: $-S(n^1 - in^2) = iS$, $-S(n^1 + in^2) = -iS$ upstairs, the opposite downstairs. The pair satisfies $\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ for all four $\mu$ (verified numerically with numpy for $\eta = 0.9$, as were both matrices against $\exp(-i\eta\,\mathcal J^{02})$ and $\exp(-i\eta S^{02})$).
 >
-> *Checked against:* [[§C1a.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1a-7-7|Theorem §C1a.7.7]], 2 (with $\hat{\mathbf n} = \hat{\mathbf y}$), [[§C5a.4 SL(2,C) and the Group Action on Spinor Space#^thm-c5a-4-5|Theorem §C5a.4.5]], 2, [[§C5a.3 The Lorentz Action on Spinor Space#^ex-c5a-3-1|Example §C5a.3.1]] ($K_2 = S^{02}$), [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-7|Theorem §CB.19.7]]; the $z$-axis version is the user's Problem Set 6, Problem 4(a) ([[PHY 513 PS Drill#^ps6-4-a|PS Drill, PS6.4(a)]]).
+> *Checked against:* [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-7|Theorem §C1.7.7]], 2 (with $\hat{\mathbf n} = \hat{\mathbf y}$), [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^thm-c7-4-5|Theorem §C7.4.5]], 2, [[§C7.3 The Lorentz Action on Spinor Space#^ex-c7-3-1|Example §C7.3.1]] ($K_2 = S^{02}$), [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-7|Theorem §CB.19.7]]; the $z$-axis version is the user's Problem Set 6, Problem 4(a) ([[PHY 513 PS Drill#^ps6-4-a|PS Drill, PS6.4(a)]]).
 
 ^sol-px-6-4-1
 
@@ -1620,9 +1620,9 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** ($\theta = 2\pi$). Vector: $\cos2\pi = 1$, $\sin2\pi = 0$, so $\Lambda = \mathbb 1_4$. Spinor: $c = \cos\pi = -1$, $s = \sin\pi = 0$, so $\Lambda_{1/2} = -\mathbb 1_4$, $\psi \to -\psi$; it first returns to $+\mathbb 1_4$ at $\theta = 4\pi$. $-\mathbb 1_4$ is the same in every basis ($U(-\mathbb 1)U^\dagger = -\mathbb 1$). This is $(-1)^{2(j_+ + j_-)}$: $+1$ on $(\frac12, \frac12)$, $-1$ on $(\frac12, 0)\oplus(0, \frac12)$.
 >
-> **Step 5** (checks). Theorem §C1a.7.6, 2 with $\hat{\mathbf n} = \hat{\mathbf x}$: $R^2{}_3 = -\sin\theta\,\varepsilon_{231}n^1 = -\sin\theta$, $R^3{}_2 = -\sin\theta\,\varepsilon_{321}n^1 = +\sin\theta$. Theorem §C5a.4.4, 2 with $\hat{\mathbf n} = \hat{\mathbf x}$: $c - isn^3 = c$, $-is(n^1 \mp in^2) = -is$. Both matrices, the covariance $\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ and the $2\pi$ values verified numerically (numpy, $\theta = 0.6$ and $2\pi$).
+> **Step 5** (checks). Theorem §C1.7.6, 2 with $\hat{\mathbf n} = \hat{\mathbf x}$: $R^2{}_3 = -\sin\theta\,\varepsilon_{231}n^1 = -\sin\theta$, $R^3{}_2 = -\sin\theta\,\varepsilon_{321}n^1 = +\sin\theta$. Theorem §C7.4.4, 2 with $\hat{\mathbf n} = \hat{\mathbf x}$: $c - isn^3 = c$, $-is(n^1 \mp in^2) = -is$. Both matrices, the covariance $\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ and the $2\pi$ values verified numerically (numpy, $\theta = 0.6$ and $2\pi$).
 >
-> *Checked against:* [[§C1a.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1a-7-6|Theorem §C1a.7.6]], 2, [[§C5a.4 SL(2,C) and the Group Action on Spinor Space#^thm-c5a-4-4|Theorem §C5a.4.4]], 2, [[§C5a.3 The Lorentz Action on Spinor Space#^thm-c5a-3-2|Theorem §C5a.3.2]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]], 2; the $z$-axis version with the same signs is the user's Problem Set 6, Problem 4(c)–(d) ([[PHY 513 PS Drill#^ps6-4-c|PS Drill, PS6.4(c)]], [[PHY 513 PS Drill#^ps6-4-d|PS Drill, PS6.4(d)]]).
+> *Checked against:* [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-6|Theorem §C1.7.6]], 2, [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^thm-c7-4-4|Theorem §C7.4.4]], 2, [[§C7.3 The Lorentz Action on Spinor Space#^thm-c7-3-2|Theorem §C7.3.2]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]], 2; the $z$-axis version with the same signs is the user's Problem Set 6, Problem 4(c)–(d) ([[PHY 513 PS Drill#^ps6-4-c|PS Drill, PS6.4(c)]], [[PHY 513 PS Drill#^ps6-4-d|PS Drill, PS6.4(d)]]).
 
 ^sol-px-6-4-2
 
@@ -1652,7 +1652,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (checks). $d = 4$ gives the four-dimensional identities. Numerically (numpy) verified in $d = 2$ ($\gamma^0 = \sigma^1$, $\gamma^1 = i\sigma^2$), $d = 3$ ($\gamma^0 = \sigma^3$, $\gamma^{1,2} = i\sigma^{1,2}$) and $d = 4$ (chiral basis), for random vectors.
 >
-> *Derived here; check:* reduces at $d = 4$ to [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-2|Theorem §C5a.13.2]] (its derivation, step 1, notes $\gamma_\mu\gamma^\mu = d$ as a by-product; the steps are those of its covariant route), with the moving rule of [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-1|Theorem §C5a.13.1]]; drill: [[PHY 513 PS Drill#^ps5-2-a|PS Drill, PS5.2(a)]], Q3, and [[PHY 513 PS Drill#^ps5-2-b|PS Drill, PS5.2(b)]], Q4.
+> *Derived here; check:* reduces at $d = 4$ to [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-2|Theorem §C7.13.2]] (its derivation, step 1, notes $\gamma_\mu\gamma^\mu = d$ as a by-product; the steps are those of its covariant route), with the moving rule of [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-1|Theorem §C7.13.1]]; drill: [[PHY 513 PS Drill#^ps5-2-a|PS Drill, PS5.2(a)]], Q3, and [[PHY 513 PS Drill#^ps5-2-b|PS Drill, PS5.2(b)]], Q4.
 
 ^sol-px-5-2-1
 
@@ -1674,7 +1674,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 3** (reading). Compared with $\gamma_\mu\gamma^\nu\gamma^\mu = -2\gamma^\nu$, the extra $\gamma^5$ costs one sign. Both steps use $\{\gamma^5, \gamma^\mu\} = 0$, a four-dimensional statement ($\gamma^5$ is the product of all four $\gamma$'s). Both identities verified numerically (numpy, chiral basis).
 >
-> *Derived here; check:* [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-2|Theorem §C5a.13.2]] (the free-index form $\gamma_\mu\gamma^\nu\gamma^\mu = -2\gamma^\nu$ and $\gamma_\mu\gamma^\mu = 4$) and [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|Theorem §CB.13.15]] (anticommutation of $\gamma^5$).
+> *Derived here; check:* [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-2|Theorem §C7.13.2]] (the free-index form $\gamma_\mu\gamma^\nu\gamma^\mu = -2\gamma^\nu$ and $\gamma_\mu\gamma^\mu = 4$) and [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|Theorem §CB.13.15]] (anticommutation of $\gamma^5$).
 
 ^sol-px-5-2-2
 
@@ -1698,7 +1698,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (check). For $q = p$ on shell, $p^2 = m^2$: $-8m^2 - 16m^2 = -24m^2$; direct: $(\slashed p + m)\gamma^\mu(\slashed p - m)\gamma_\mu = (\slashed p + m)(-2\slashed p - 4m) = -2m^2 - 6m\slashed p - 4m^2$, trace $-24m^2$. All three traces verified numerically (numpy, random vectors, $m = 1.3$).
 >
-> *Checked against:* [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-3|Theorem §C5a.13.3]] (first two traces, $\operatorname{tr}\mathbb 1 = 4$), [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-2|Theorem §C5a.13.2]] (contractions); the third trace is assembled here from these two boxes.
+> *Checked against:* [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-3|Theorem §C7.13.3]] (first two traces, $\operatorname{tr}\mathbb 1 = 4$), [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-2|Theorem §C7.13.2]] (contractions); the third trace is assembled here from these two boxes.
 
 ^sol-px-5-2-3
 
@@ -1720,7 +1720,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (reading). $\bar uu = 2m$ is a scalar, $u^\dagger u = 2E_{\mathbf p}$ is the time component of the four-vector $\bar u\gamma^\mu u = 2p^\mu$: its frame dependence is that of $p^0$. A single plane wave carries the current $\propto p^\mu$, pure convection. (Verified numerically for all $r, s, \mu$ at a random $\mathbf p$.)
 >
-> *Checked against:* [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-9|Theorem §C5a.13.9]], [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-2|Theorem §C5a.12.2]], [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-1|Theorem §C5a.12.1]], and [[§C5a.12 Normalization and Spin Sums#^rem-c5a-12-1|§C5a.12, Remark: Why u†u depends on the frame and ūu does not]] (which states this result).
+> *Checked against:* [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-9|Theorem §C7.13.9]], [[§C7.12 Normalization and Spin Sums#^thm-c7-12-2|Theorem §C7.12.2]], [[§C7.12 Normalization and Spin Sums#^thm-c7-12-1|Theorem §C7.12.1]], and [[§C7.12 Normalization and Spin Sums#^rem-c7-12-1|§C7.12, Remark: Why u†u depends on the frame and ūu does not]] (which states this result).
 
 ^sol-px-5-3-1
 
@@ -1750,7 +1750,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (subtract). $\slashed p'\gamma^\mu - \gamma^\mu\slashed p = p'^\mu - p^\mu + i\sigma^{\mu\nu}p'_\nu + i\sigma^{\mu\nu}p_\nu = q^\mu + i\sigma^{\mu\nu}(p + p')_\nu$. Inserting into Step 2 gives the answer. Compared with the vector identity, $(p + p')^\mu$ and $q_\nu$ have exchanged places. Verified numerically (numpy, chiral basis) for random on-shell $p$, $p'$, all four spin pairs and all $\mu$ ($m = 1.3$).
 >
-> *Derived here; check:* the steps of the first route of [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-9|Theorem §C5a.13.9]] (its derivation, steps 1–4) with one anticommutation of $\gamma^5$ ([[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|Theorem §CB.13.15]]); the split $\gamma^\mu\gamma^\nu = g^{\mu\nu} - i\sigma^{\mu\nu}$ is [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-1|Theorem §C5a.13.1]]; the conjugate condition is [[§C5a.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^thm-c5a-11-2|Theorem §C5a.11.2]]; $\sigma^{\mu\nu}$ normalization: [[§C5a.6 The Dirac Conjugate and the Bilinears#^cau-c5a-6-1|§C5a.6, Caution: Three normalizations of σ^μν]].
+> *Derived here; check:* the steps of the first route of [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-9|Theorem §C7.13.9]] (its derivation, steps 1–4) with one anticommutation of $\gamma^5$ ([[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|Theorem §CB.13.15]]); the split $\gamma^\mu\gamma^\nu = g^{\mu\nu} - i\sigma^{\mu\nu}$ is [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-1|Theorem §C7.13.1]]; the conjugate condition is [[§C7.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^thm-c7-11-2|Theorem §C7.11.2]]; $\sigma^{\mu\nu}$ normalization: [[§C7.6 The Dirac Conjugate and the Bilinears#^cau-c7-6-1|§C7.6, Caution: Three normalizations of σ^μν]].
 
 ^sol-px-5-3-2
 
@@ -1774,7 +1774,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (on solutions). $\mathcal L = \bar\psi(i\slashed\partial - m)\psi = 0$ when $\psi$ solves the Dirac equation, so Step 1 gives $T^{00} = i\psi^\dagger\partial_t\psi$; multiplying the Dirac equation by $\gamma^0$, $i\partial_t\psi = (-i\boldsymbol\alpha\cdot\nabla + \beta m)\psi = H_{\text{s.p.}}\psi$, so the two forms agree there. $\boldsymbol\alpha$ and $\beta$ are Hermitian ($(\gamma^0\gamma^j)^\dagger = \gamma^{j\dagger}\gamma^0 = -\gamma^j\gamma^0 = \gamma^0\gamma^j$), and $H$ is real for fields falling off at infinity.
 >
-> *Checked against:* [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-2|Theorem §C5a.9.2]] (steps 1–6 of its derivation), [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-6|Theorem §C5a.9.6]] (step 3: $T^{00} = \mathcal H$ identically), [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-5|Theorem §C5a.9.5]]; drill: [[PHY 513 PS Drill#^ps5-4-b|PS Drill, PS5.4(b)]].
+> *Checked against:* [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-2|Theorem §C7.9.2]] (steps 1–6 of its derivation), [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-6|Theorem §C7.9.6]] (step 3: $T^{00} = \mathcal H$ identically), [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-5|Theorem §C7.9.5]]; drill: [[PHY 513 PS Drill#^ps5-4-b|PS Drill, PS5.4(b)]].
 
 ^sol-px-5-4-1
 
@@ -1804,7 +1804,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 6** (reading). Here $T^{0i} - T^{i0} = -(\nabla\times\mathbf s)^i$ with the spin density $\mathbf s = \frac12\psi^\dagger\boldsymbol\Sigma\psi = f^2\hat{\mathbf z}$: the antisymmetric part is the divergence of the spin current, which the Belinfante tensor removes. The value is real and is the same for the tensor of the symmetrized Lagrangian. (Step 3's formula verified numerically for a random datum $w\,e^{i\mathbf k\cdot\mathbf x}$; Step 5 at $\mathbf x = (0.3, 0.5, 0.2)$, both tensors; numpy.)
 >
-> *Derived here; check:* the by-product of [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-5|Theorem §C5a.9.5]] (its derivation: $T^{\mu\nu} - T^{\nu\mu} = i\bar\psi(\gamma^\mu\partial^\nu - \gamma^\nu\partial^\mu)\psi \ne 0$), [[§C1b.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c1b-8-2|Theorem §C1b.8.2]] (antisymmetric part $= -\partial_\mu\mathcal S^{\mu\nu\rho}$), [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-8|Theorem §C5a.9.8]] (the spin current), [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-9|Theorem §C5a.9.9]] (the symmetric tensor); the elimination of $\partial_t$ is step 6 of the derivation of [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-2|Theorem §C5a.9.2]].
+> *Derived here; check:* the by-product of [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-5|Theorem §C7.9.5]] (its derivation: $T^{\mu\nu} - T^{\nu\mu} = i\bar\psi(\gamma^\mu\partial^\nu - \gamma^\nu\partial^\mu)\psi \ne 0$), [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-2|Theorem §C2.8.2]] (antisymmetric part $= -\partial_\mu\mathcal S^{\mu\nu\rho}$), [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-8|Theorem §C7.9.8]] (the spin current), [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-9|Theorem §C7.9.9]] (the symmetric tensor); the elimination of $\partial_t$ is step 6 of the derivation of [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-2|Theorem §C7.9.2]].
 
 ^sol-px-5-4-2
 
@@ -1826,7 +1826,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (reading). $\gamma^5_D$ anticommutes with $\gamma^0_D$ and its eigenvectors are $\frac1{\sqrt2}(\chi, \pm\chi)$: in the Dirac basis chirality mixes upper and lower components. $\gamma^0$ and $\gamma^5$ cannot both be diagonal in one basis; the Dirac basis diagonalizes $\gamma^0$ (rest energy, nonrelativistic limit), the chiral basis $\gamma^5$ (Lorentz structure).
 >
-> *Checked against:* [[§C5a.5 Chirality and Weyl Spinors#^ex-c5a-5-1|Example §C5a.5.1]] (states $\gamma^5_D = \begin{pmatrix}0&\mathbb 1\\\mathbb 1&0\end{pmatrix}$ and $U_D$; the user's Problem Set 6, Problem 3(b)), [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-17|Theorem §CB.13.17]], [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^def-cb-13-14|Def. §CB.13.14]].
+> *Checked against:* [[§C7.5 Chirality and Weyl Spinors#^ex-c7-5-1|Example §C7.5.1]] (states $\gamma^5_D = \begin{pmatrix}0&\mathbb 1\\\mathbb 1&0\end{pmatrix}$ and $U_D$; the user's Problem Set 6, Problem 3(b)), [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-17|Theorem §CB.13.17]], [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^def-cb-13-14|Def. §CB.13.14]].
 
 ^sol-px-5-5-1
 
@@ -1844,7 +1844,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (convention-free value). From $\gamma^5 = i\gamma^0\gamma^1\gamma^2\gamma^3$, multiplying by $-i$: $\gamma^0\gamma^1\gamma^2\gamma^3 = -i\gamma^5$, so $\operatorname{tr}(\gamma^0\gamma^1\gamma^2\gamma^3\gamma^5) = -i\operatorname{tr}((\gamma^5)^2) = -4i$, whatever sign is given to $\varepsilon^{0123}$. With $\varepsilon^{0123} = +1$ Step 2 gives the same $-4i$; Peskin–Schroeder state the same $\varepsilon^{0123} = +1$ (p. xx) and print the same $-4i\varepsilon$ in (5.5); with $\varepsilon^{0123} = -1$ (Bjorken–Drell) the covariant formula would read $+4i\varepsilon^{\kappa\lambda\mu\nu}$. (All 256 index combinations verified numerically.)
 >
-> *Checked against:* [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-4|Theorem §C5a.13.4]] (the result and its derivation, steps 3–6), [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-5|Theorem §C5a.13.5]] (the antisymmetrized product), [[§C5a.13 Gamma-Matrix Technology#^cau-c5a-13-1|§C5a.13, Caution: The sign of the ε trace across sources]].
+> *Checked against:* [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-4|Theorem §C7.13.4]] (the result and its derivation, steps 3–6), [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-5|Theorem §C7.13.5]] (the antisymmetrized product), [[§C7.13 Gamma-Matrix Technology#^cau-c7-13-1|§C7.13, Caution: The sign of the ε trace across sources]].
 
 ^sol-px-5-5-2
 
@@ -1875,7 +1875,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (checks by contraction). With $g_{\mu\nu}$: left $\gamma_\mu\gamma^\mu\gamma^\rho = 4\gamma^\rho$; right $4\gamma^\rho - \gamma^\rho + \gamma^\rho + 0 = 4\gamma^\rho$ ($\varepsilon$ against the symmetric $g$ vanishes). With $g_{\mu\rho}$: left $\gamma_\mu\gamma^\nu\gamma^\mu = -2\gamma^\nu$; right $\gamma^\nu - 4\gamma^\nu + \gamma^\nu = -2\gamma^\nu$. Both agree with the contraction identities. The full identity verified numerically for all 64 index triples.
 >
-> *Checked against:* [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-8|Theorem §C5a.13.8]] (step 3 of its derivation states $\gamma^\lambda\gamma^\mu\gamma^\nu = \gamma^{[\lambda\mu\nu]} + g^{\lambda\mu}\gamma^\nu - g^{\lambda\nu}\gamma^\mu + g^{\mu\nu}\gamma^\lambda$, case-checked under [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-9|Theorem §C5a.9.9]]), [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-6|Theorem §C5a.13.6]], [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-2|Theorem §C5a.13.2]].
+> *Checked against:* [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-8|Theorem §C7.13.8]] (step 3 of its derivation states $\gamma^\lambda\gamma^\mu\gamma^\nu = \gamma^{[\lambda\mu\nu]} + g^{\lambda\mu}\gamma^\nu - g^{\lambda\nu}\gamma^\mu + g^{\mu\nu}\gamma^\lambda$, case-checked under [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-9|Theorem §C7.9.9]]), [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-6|Theorem §C7.13.6]], [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-2|Theorem §C7.13.2]].
 
 ^sol-px-5-5-3
 
@@ -1899,7 +1899,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > Both are normalized ($\frac12(1 + 1) = 1$) and orthogonal ($\frac12(-1 + 1) = 0$). (All four eigenvalue equations verified numerically.)
 >
-> *Checked against:* [[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-1|Theorem §C8b.5.1]] (the same formula; the user's Problem Set 5, Problem 6), [[§C8b.5 Helicity Spinors and the Massless Limit#^cau-c8b-5-1|§C8b.5, Caution: No phase convention is smooth on the whole sphere]]; drill: [[PHY 513 PS Drill#^ps5-6|PS Drill, PS5.6]].
+> *Checked against:* [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-1|Theorem §C14.5.1]] (the same formula; the user's Problem Set 5, Problem 6), [[§C14.5 Helicity Spinors and the Massless Limit#^cau-c14-5-1|§C14.5, Caution: No phase convention is smooth on the whole sphere]]; drill: [[PHY 513 PS Drill#^ps5-6|PS Drill, PS5.6]].
 
 ^sol-px-5-6-1
 
@@ -1921,7 +1921,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (chirality). In the chiral basis $\gamma^5 = \operatorname{diag}(-\mathbb 1, \mathbb 1)$: the lower half ($\psi_R$) has $\gamma^5 = +1$, the upper ($\psi_L$) $\gamma^5 = -1$. So $\gamma^5u_\pm \to \pm u_\pm$: helicity $\pm\frac12$ becomes chirality $\pm1$, exactly at $m = 0$. (Numerically, at $E/m = 10$ and $1000$ the small half relative to $\sqrt{2E}$ is $5.0\times10^{-2}$ and $5.0\times10^{-4}$, i.e. $m/2E$.)
 >
-> *Checked against:* [[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-2|Theorem §C8b.5.2]], [[§C8b.5 Helicity Spinors and the Massless Limit#^thm-c8b-5-4|Theorem §C8b.5.4]], 1–2, [[§C5a.5 Chirality and Weyl Spinors#^thm-c5a-5-2|Theorem §C5a.5.2]], 1.
+> *Checked against:* [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-2|Theorem §C14.5.2]], [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-4|Theorem §C14.5.4]], 1–2, [[§C7.5 Chirality and Weyl Spinors#^thm-c7-5-2|Theorem §C7.5.2]], 1.
 
 ^sol-px-5-6-2
 
@@ -1951,7 +1951,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (reading). At rest $v_D = -\sqrt{2m}\,(0, \eta)$: in the Dirac basis the negative-frequency solutions live in the lower components (the $\gamma^0_D = -1$ eigenspace), as $u_D$ lives in the upper ones; at rest $(\gamma^0_D + \mathbb 1)\,v_D = 0$, i.e. $(\slashed p + m)v = 0$ for $p = (m, \mathbf 0)$. (The formula and $\bar v_Dv_D = -2m$ verified numerically for both $\eta^s$ at a random $\mathbf p$.)
 >
-> *Derived here; check:* the computation of $u_D$ in [[§C5a.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^ex-c5a-11-1|Example §C5a.11.1]] (the user's Problem Set 6, Problem 3(c)–(d)) with the sign of the lower Weyl block reversed; [[§C5a.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^thm-c5a-11-3|Theorem §C5a.11.3]] ($v$), [[§C5a.10 Plane-Wave Solutions꞉ the Eigenvalue Problem, the Rest Frame and the Boost#^thm-c5a-10-6|Theorem §C5a.10.6]] (square roots), [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-4|Theorem §C5a.12.4]] ($\bar vv = -2m$), [[§C5a.5 Chirality and Weyl Spinors#^ex-c5a-5-1|Example §C5a.5.1]] ($U_D$).
+> *Derived here; check:* the computation of $u_D$ in [[§C7.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^ex-c7-11-1|Example §C7.11.1]] (the user's Problem Set 6, Problem 3(c)–(d)) with the sign of the lower Weyl block reversed; [[§C7.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^thm-c7-11-3|Theorem §C7.11.3]] ($v$), [[§C7.10 Plane-Wave Solutions꞉ the Eigenvalue Problem, the Rest Frame and the Boost#^thm-c7-10-6|Theorem §C7.10.6]] (square roots), [[§C7.12 Normalization and Spin Sums#^thm-c7-12-4|Theorem §C7.12.4]] ($\bar vv = -2m$), [[§C7.5 Chirality and Weyl Spinors#^ex-c7-5-1|Example §C7.5.1]] ($U_D$).
 
 ^sol-px-6-3-1
 
@@ -1973,7 +1973,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** (reading). Boosts mix the upper and lower Dirac components: the Dirac basis does not separate the two Lorentz-invariant halves (those are the $\gamma^5$ eigenspaces, $\frac1{\sqrt2}(\chi, \pm\chi)$ here). Block diagonality of all six generators is special to the basis that diagonalizes $\gamma^5$, the chiral one. (All six generators verified numerically.)
 >
-> *Derived here; check:* [[§C5a.3 The Lorentz Action on Spinor Space#^thm-c5a-3-2|Theorem §C5a.3.2]] conjugated with $U_D$ of [[§C5a.5 Chirality and Weyl Spinors#^ex-c5a-5-1|Example §C5a.5.1]], and [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-4|Theorem §CB.19.4]] ($K_i = i\gamma^5J_i$); [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^def-cb-15-16|Def. §CB.15.16]].
+> *Derived here; check:* [[§C7.3 The Lorentz Action on Spinor Space#^thm-c7-3-2|Theorem §C7.3.2]] conjugated with $U_D$ of [[§C7.5 Chirality and Weyl Spinors#^ex-c7-5-1|Example §C7.5.1]], and [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-4|Theorem §CB.19.4]] ($K_i = i\gamma^5J_i$); [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^def-cb-15-16|Def. §CB.15.16]].
 
 ^sol-px-6-3-2
 
@@ -1993,7 +1993,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (reading). $\mathsf S^2 + \mathsf P^2$ is invariant. In the chiral basis $e^{i\alpha\gamma^5}\psi = (e^{-i\alpha}\psi_L, e^{i\alpha}\psi_R)$: $\mathsf V^\mu$, $\mathsf A^\mu$ pair each half with itself and are invariant; $\mathsf S$, $\mathsf P$ pair $\psi_L$ with $\psi_R$ and pick up $e^{\pm2i\alpha}$. At $\alpha = \frac\pi2$: $\mathsf S \to -\mathsf S$, $\mathsf P \to -\mathsf P$. To first order $\delta\mathsf S = 2\alpha\mathsf P$, so $\delta(-m\mathsf S) = -2\alpha m\,\mathsf P$, the $\delta\mathcal L$ of PS6.5(c). (All three laws verified numerically for a random spinor, $\alpha = 0.4$.)
 >
-> *Checked against:* [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^ex-c5a-9-1|Example §C5a.9.1]] (parts 1–3; its derivation states $\mathsf S \to \cos2\alpha\,\mathsf S + \sin2\alpha\,\mathsf P$; the user's Problem Set 6, Problem 5(a)–(c)), [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|Theorem §CB.13.15]], [[§C5a.6 The Dirac Conjugate and the Bilinears#^def-c5a-6-3|Def. §C5a.6.3]]. The laws for $\mathsf P$ and $\mathsf A^\mu$ are not stated there: *Derived here; check:* the same series steps as Example §C5a.9.1, parts 1–2.
+> *Checked against:* [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^ex-c7-9-1|Example §C7.9.1]] (parts 1–3; its derivation states $\mathsf S \to \cos2\alpha\,\mathsf S + \sin2\alpha\,\mathsf P$; the user's Problem Set 6, Problem 5(a)–(c)), [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|Theorem §CB.13.15]], [[§C7.6 The Dirac Conjugate and the Bilinears#^def-c7-6-3|Def. §C7.6.3]]. The laws for $\mathsf P$ and $\mathsf A^\mu$ are not stated there: *Derived here; check:* the same series steps as Example §C7.9.1, parts 1–2.
 
 ^sol-px-6-5-1
 
@@ -2023,7 +2023,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > Compare PS6.5(e): there the $\gamma^5$ between the two terms flips one sign and the terms add to $-2im\,\bar\psi\gamma^5\psi$; here they cancel. The Noether sign is the opposite of the conventional current $j^\mu = \mathsf V^\mu$ with $Q = \int d^3x\,\psi^\dagger\psi$; any constant multiple of a conserved current is conserved.
 >
-> *Checked against:* [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c5a-9-3|Theorem §C5a.9.3]] ($j^\mu_{\rm N} = -\bar\psi\gamma^\mu\psi$ and the direct check, steps 4–5 of its derivation), [[§C5a.9 Canonical Structure and Noether Currents of the Dirac Field#^ex-c5a-9-1|Example §C5a.9.1]] (the recipe and the two Dirac equations as the user wrote them for PS6.5(d)–(e)), [[§C1b.5 Noether's Theorem#^thm-c1b-5-4|Theorem §C1b.5.4]]; drill: [[PHY 513 PS Drill#^ps6-5-d|PS Drill, PS6.5(d)]].
+> *Checked against:* [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-3|Theorem §C7.9.3]] ($j^\mu_{\rm N} = -\bar\psi\gamma^\mu\psi$ and the direct check, steps 4–5 of its derivation), [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^ex-c7-9-1|Example §C7.9.1]] (the recipe and the two Dirac equations as the user wrote them for PS6.5(d)–(e)), [[§C2.5 Noether's Theorem#^thm-c2-5-4|Theorem §C2.5.4]]; drill: [[PHY 513 PS Drill#^ps6-5-d|PS Drill, PS6.5(d)]].
 
 ^sol-px-6-5-2
 
@@ -2053,7 +2053,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 6** (a component check). $\sigma^{12} = i\gamma^1\gamma^2$ is real ($\gamma^1$ real, $\gamma^2$ imaginary), so $(\sigma^{12})^\ast = \sigma^{12}$; $\gamma^1\gamma^3$ commutes with $\gamma^2$ and anticommutes with $\gamma^1$, hence anticommutes with $\gamma^1\gamma^2$: $\gamma^3\gamma^1\sigma^{12}\gamma^1\gamma^3 = -\sigma^{12}\gamma^3\gamma^1\gamma^1\gamma^3 = -\sigma^{12}$. So $\mathsf T^{12} \to -\mathsf T^{12}(x_T)$, as in Step 5. (All sixteen components of $\gamma^3\gamma^1(\sigma^{\mu\nu})^\ast\gamma^1\gamma^3 = -\mathcal P^\mu{}_\mu\mathcal P^\nu{}_\nu\sigma^{\mu\nu}$, no sum, also checked numerically.)
 >
-> *Checked against:* [[§C9.10 Fermion Bilinears under Time Reversal#^thm-c9-10-6|Theorem §C9.10.6]] (same statement and route), [[§C9.10 Fermion Bilinears under Time Reversal#^thm-c9-10-2|Theorem §C9.10.2]] (the general rule of Step 2), [[§C9.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c9-9-4|Theorem §C9.9.4]] (part 4, used in Step 4), [[§C9.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c9-9-8|Theorem §C9.9.8]], and the $T$ column of [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-5|Theorem §C9.11.5]]; the field laws as the user wrote them in [[PHY 513 PS Drill#^ps7-2-c|PS Drill, PS7.2(c)]].
+> *Checked against:* [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-6|Theorem §C15.10.6]] (same statement and route), [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-2|Theorem §C15.10.2]] (the general rule of Step 2), [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-4|Theorem §C15.9.4]] (part 4, used in Step 4), [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-8|Theorem §C15.9.8]], and the $T$ column of [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|Theorem §C15.11.5]]; the field laws as the user wrote them in [[PHY 513 PS Drill#^ps7-2-c|PS Drill, PS7.2(c)]].
 
 ^sol-px-7-2-1
 
@@ -2077,7 +2077,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Sign bookkeeping.** $(-i)^2 = -1$ (Step 2) times $-1$ (Step 3) times $+1$ (Step 4) $= +1$. With commuting fields the same computation would give $-\mathsf P$.
 >
-> *Checked against:* [[§C9.7 Charge Conjugation on the Field and Bilinears#^thm-c9-7-8|Theorem §C9.7.8]], the general rule [[§C9.7 Charge Conjugation on the Field and Bilinears#^thm-c9-7-7|Theorem §C9.7.7]] (part 1), the exchange step of [[§C9.7 Charge Conjugation on the Field and Bilinears#^der-c9-7-5|Derivation §C9.7.5]], the field laws [[§C9.7 Charge Conjugation on the Field and Bilinears#^thm-c9-7-3|Theorem §C9.7.3]] and [[§C9.7 Charge Conjugation on the Field and Bilinears#^thm-c9-7-4|Theorem §C9.7.4]], [[§C9.6 Charge Conjugation on Oscillators and Spinors#^thm-c9-6-4|Theorem §C9.6.4]] (part 5); the same steps for $\mathsf V^\mu$, $\mathsf A^\mu$ in the user's [[PHY 513 PS Drill#^ps7-2-b|PS Drill, PS7.2(b)]].
+> *Checked against:* [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-8|Theorem §C15.7.8]], the general rule [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-7|Theorem §C15.7.7]] (part 1), the exchange step of [[§C15.7 Charge Conjugation on the Field and Bilinears#^der-c15-7-5|Derivation §C15.7.5]], the field laws [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-3|Theorem §C15.7.3]] and [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-4|Theorem §C15.7.4]], [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-4|Theorem §C15.6.4]] (part 5); the same steps for $\mathsf V^\mu$, $\mathsf A^\mu$ in the user's [[PHY 513 PS Drill#^ps7-2-b|PS Drill, PS7.2(b)]].
 
 ^sol-px-7-2-2
 
@@ -2099,7 +2099,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **The convention.** The course conjugates as $U\hat OU^{-1}$ (Problem Set 6's $\mathcal P\psi\mathcal P^\dagger$ is the same thing); the order $U^{-1}\hat OU$ would replace $\eta_a$ by $\eta_a^\ast$ in Steps 1–2, which cancels in Step 3, so both bilinear rules hold in either order.
 >
-> *Checked against:* [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-4|Theorem §C9.4.4]] (rows 2–3), [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-1|Theorem §C9.4.1]], [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-2|Theorem §C9.4.2]], [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-3|Theorem §C9.4.3]], [[§C9.3 Parity on States, Spinors and the Dirac Field#^cau-c9-3-1|§C9.3, Caution: Which side the inverse is on, and the names of the phases]]; the same steps for $\mathsf A^\mu$, $\mathsf T^{\mu\nu}$ in the user's [[PHY 513 PS Drill#^ps7-2-a|PS Drill, PS7.2(a)]].
+> *Checked against:* [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|Theorem §C15.4.4]] (rows 2–3), [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-1|Theorem §C15.4.1]], [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-2|Theorem §C15.4.2]], [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-3|Theorem §C15.4.3]], [[§C15.3 Parity on States, Spinors and the Dirac Field#^cau-c15-3-1|§C15.3, Caution: Which side the inverse is on, and the names of the phases]]; the same steps for $\mathsf A^\mu$, $\mathsf T^{\mu\nu}$ in the user's [[PHY 513 PS Drill#^ps7-2-a|PS Drill, PS7.2(a)]].
 
 ^sol-px-7-2-3
 
@@ -2117,7 +2117,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 4** ($CP$, as a check). With $U(\mathcal C)U(\mathcal P)$ (first $P$): $j^\mu_L(x) \to \mathcal P^\mu{}_\nu j^\nu_R(\tilde x) \to \mathcal P^\mu{}_\nu\bigl(-j^\nu_L(\tilde x)\bigr)$, the number $\mathcal P^\mu{}_\nu$ passing the linear $U(\mathcal C)$. A theory coupling only $j^\mu_L$ (the charged weak current) violates $C$ and $P$ separately but can respect $CP$.
 >
-> *Checked against:* [[§C9.7 Charge Conjugation on the Field and Bilinears#^thm-c9-7-12|★ Theorem §C9.7.12]] (C; its derivation is Step 2) and [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-7|★ Theorem §C9.4.7]] (part 3, P), the rows $\mathsf V^\mu$, $\mathsf A^\mu$ of [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-5|Theorem §C9.11.5]], and [[§C5a.5 Chirality and Weyl Spinors#^thm-c5a-5-3|Theorem §C5a.5.3]] for Step 1.
+> *Checked against:* [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-12|★ Theorem §C15.7.12]] (C; its derivation is Step 2) and [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-7|★ Theorem §C15.4.7]] (part 3, P), the rows $\mathsf V^\mu$, $\mathsf A^\mu$ of [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|Theorem §C15.11.5]], and [[§C7.5 Chirality and Weyl Spinors#^thm-c7-5-3|Theorem §C7.5.3]] for Step 1.
 
 ^sol-px-7-2-4
 
@@ -2143,7 +2143,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (cross-check: compose $T$, $P$, $C$). $T$: $\hat{\bar\psi}(x) \to \hat{\bar\psi}(x_T)\gamma^3\gamma^1$. $P$ (linear, at the point $x_T$, whose parity image is $-x$; $\gamma^3\gamma^1$ passes): $\eta_a^\ast\hat{\bar\psi}(-x)\gamma^0\gamma^3\gamma^1$. The $\eta_a^\ast$ comes from parity on $\hat{\bar\psi}$ and is not conjugated again, because the antilinear step has already acted. $C$ (linear, at $-x$): $\eta_a^\ast\bigl(-i\gamma^0\gamma^2\hat\psi(-x)\bigr)^{\mathsf T}\gamma^0\gamma^3\gamma^1 = -i\eta_a^\ast\hat\psi^{\mathsf T}(\gamma^0\gamma^2)^{\mathsf T}\gamma^0\gamma^3\gamma^1 = -i\eta_a^\ast\hat\psi^{\mathsf T}\gamma^2\gamma^0\gamma^0\gamma^3\gamma^1 = -i\eta_a^\ast\hat\psi^{\mathsf T}\gamma^2\gamma^3\gamma^1$. The matrix: $\gamma^2\gamma^3\gamma^1 = \gamma^1\gamma^2\gamma^3$ (two exchanges), and $\gamma^5\gamma^0 = i\gamma^0\gamma^1\gamma^2\gamma^3\gamma^0 = -i\gamma^1\gamma^2\gamma^3$ (three exchanges to move the last $\gamma^0$ to the front, then $(\gamma^0)^2 = \mathbb 1$). So $-i\gamma^2\gamma^3\gamma^1 = \gamma^5\gamma^0$: the same result (the matrix identity also checked numerically with the chiral matrices).
 >
-> *Derived here; check:* no vault box states $\Theta\hat{\bar\psi}\Theta^{-1}$. Step 5 composes [[§C9.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c9-9-8|Theorem §C9.9.8]], [[§C9.4 Fermion Bilinears under Parity#^thm-c9-4-1|Theorem §C9.4.1]] and [[§C9.7 Charge Conjugation on the Field and Bilinears#^thm-c9-7-4|Theorem §C9.7.4]] in the order of [[§C9.11 CPT and the CPT Theorem#^def-c9-11-1|Def. §C9.11.1]] and agrees with Steps 2–4, which start from [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-3|Theorem §C9.11.3]] and use [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-16|Theorem §CB.21.16]] (parts 1–3) with [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-2|Theorem §C9.11.2]]; X7.3.2 then reproduces the CPT column of [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-5|Theorem §C9.11.5]].
+> *Derived here; check:* no vault box states $\Theta\hat{\bar\psi}\Theta^{-1}$. Step 5 composes [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-8|Theorem §C15.9.8]], [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-1|Theorem §C15.4.1]] and [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-4|Theorem §C15.7.4]] in the order of [[§C15.11 CPT and the CPT Theorem#^def-c15-11-1|Def. §C15.11.1]] and agrees with Steps 2–4, which start from [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-3|Theorem §C15.11.3]] and use [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-16|Theorem §CB.21.16]] (parts 1–3) with [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-2|Theorem §C15.11.2]]; X7.3.2 then reproduces the CPT column of [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|Theorem §C15.11.5]].
 
 ^sol-px-7-3-1
 
@@ -2169,7 +2169,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (the general rule, a check on the whole column). Since $-\gamma^0\gamma^5 = \gamma^5\gamma^0$, $N = \gamma^5(\gamma^0\Gamma^\dagger\gamma^0)\gamma^5 = \gamma^5\bar\Gamma\gamma^5$. For the five standard matrices $\bar\Gamma = \Gamma$, and $\gamma^5$ anticommutes with each $\gamma^\mu$, so $\gamma^5\Gamma\gamma^5 = (-1)^n\Gamma$ with $n$ the number of $\gamma^\mu$'s: $\mathsf S, \mathsf P \to +$, $\mathsf V, \mathsf A \to -$, $\mathsf T \to +$, the $CPT$ column with $n$ = number of Lorentz indices (the matrix $N$ checked numerically for all five, with the chiral matrices).
 >
-> *Derived here; check:* the CPT column of [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-5|Theorem §C9.11.5]] ($\mathsf S \to +\mathsf S(-x)$, $\mathsf V^\mu \to -\mathsf V^\mu(-x)$), obtained there as the product of the $C$, $P$, $T$ signs ([[§C9.11 CPT and the CPT Theorem#^der-c9-11-5|Derivation §C9.11.5]]); the exchange step as in [[§C9.7 Charge Conjugation on the Field and Bilinears#^der-c9-7-5|Derivation §C9.7.5]]; $\bar\Gamma = \Gamma$ from [[§C5a.6 The Dirac Conjugate and the Bilinears#^thm-c5a-6-4|Theorem §C5a.6.4]]; the axial row of Step 5 against [[§C9.11 CPT and the CPT Theorem#^ex-c9-11-1|Example §C9.11.1]].
+> *Derived here; check:* the CPT column of [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|Theorem §C15.11.5]] ($\mathsf S \to +\mathsf S(-x)$, $\mathsf V^\mu \to -\mathsf V^\mu(-x)$), obtained there as the product of the $C$, $P$, $T$ signs ([[§C15.11 CPT and the CPT Theorem#^der-c15-11-5|Derivation §C15.11.5]]); the exchange step as in [[§C15.7 Charge Conjugation on the Field and Bilinears#^der-c15-7-5|Derivation §C15.7.5]]; $\bar\Gamma = \Gamma$ from [[§C7.6 The Dirac Conjugate and the Bilinears#^thm-c7-6-4|Theorem §C7.6.4]]; the axial row of Step 5 against [[§C15.11 CPT and the CPT Theorem#^ex-c15-11-1|Example §C15.11.1]].
 
 ^sol-px-7-3-2
 
@@ -2193,7 +2193,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (comparison). $\Theta = U(\mathcal C)U(\mathcal P)U(\mathcal T)$ gives $+\eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$. In $\Theta$ the phase $\eta_a$ is conjugated zero times (parity acts after the antilinear $T$); in $\Theta'$ twice (by the adjoint in Step 2 and by $T$ in Step 3), so it ends up unconjugated in both. The overall sign comes from the order of the $\gamma$'s, $\gamma^1\gamma^3\gamma^0(-i\gamma^2) = +\gamma^5$ versus $i(-\gamma^2)\gamma^0\gamma^1\gamma^3 = -\gamma^5$. Taking adjoints, $\Theta'\hat\psi^\dagger_c\Theta'^{-1} = -\Theta\hat\psi^\dagger_c\Theta^{-1}$ as well (the real $\gamma^0$ of $\hat{\bar\psi}$ is unaffected), so in $\hat{\bar\psi}\Gamma\hat\psi$ the two signs give $(-1)^2 = +1$: "any order will do" for bilinears.
 >
-> *Checked against:* [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-4|Theorem §C9.11.4]] and [[§C9.11 CPT and the CPT Theorem#^der-c9-11-4|Derivation §C9.11.4]] (same steps and sign), [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-3|Theorem §C9.11.3]] for $\Theta$, [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-1|Theorem §C9.11.1]] (part 3: any order gives $\pm\gamma^5$), [[§C9.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c9-9-3|Theorem §C9.9.3]] for Step 3.
+> *Checked against:* [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-4|Theorem §C15.11.4]] and [[§C15.11 CPT and the CPT Theorem#^der-c15-11-4|Derivation §C15.11.4]] (same steps and sign), [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-3|Theorem §C15.11.3]] for $\Theta$, [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-1|Theorem §C15.11.1]] (part 3: any order gives $\pm\gamma^5$), [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-3|Theorem §C15.9.3]] for Step 3.
 
 ^sol-px-7-3-3
 
@@ -2219,7 +2219,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (states). $U\lvert\mathbf p\rangle = \sqrt{2E_{\mathbf p}}\,U\hat a^\dagger_{\mathbf p}U^{-1}U\lvert0\rangle = \eta^\ast\lvert-\mathbf p\rangle = \eta\lvert-\mathbf p\rangle$; $U^2\hat a_{\mathbf p}U^{-2} = \eta^2\hat a_{\mathbf p} = \hat a_{\mathbf p}$, so $U(\mathcal P)^2 = \mathbb 1$ on the Fock space.
 >
-> *Checked against:* [[§C9.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c9-5-3|Theorem §C9.5.3]] with [[§C9.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^der-c9-5-3|Derivation §C9.5.3]] (Steps 1–3, 5) and [[§C9.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^der-c9-5-3b|Derivation §C9.5.3b]] (Step 4); for the complex field the condition becomes $\eta_b = \eta_a^\ast$ ([[§C9.2 Parity of the Scalar Field#^thm-c9-2-2|Theorem §C9.2.2]]).
+> *Checked against:* [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-3|Theorem §C15.5.3]] with [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^der-c15-5-3|Derivation §C15.5.3]] (Steps 1–3, 5) and [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^der-c15-5-3b|Derivation §C15.5.3b]] (Step 4); for the complex field the condition becomes $\eta_b = \eta_a^\ast$ ([[§C15.2 Parity of the Scalar Field#^thm-c15-2-2|Theorem §C15.2.2]]).
 
 ^sol-px-7-4-1
 
@@ -2241,7 +2241,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 6** (check in modes). $\hat Q = \frac12\int\frac{d^3p}{(2\pi)^3}(\hat a^\dagger_{\mathbf p}\hat a_{\mathbf p} - \hat b^\dagger_{\mathbf p}\hat b_{\mathbf p})$. $P$ and $T$ send $\hat a_{\mathbf p} \to \hat a_{-\mathbf p}$, $\hat b_{\mathbf p} \to \hat b_{-\mathbf p}$ (real coefficients, so antilinearity changes nothing), and relabelling $\mathbf p \to -\mathbf p$ returns $\hat Q$; $C$ exchanges $\hat a \leftrightarrow \hat b$ and gives $-\hat Q$; hence $\Theta$ gives $-\hat Q$: CPT maps a particle to its antiparticle, of opposite charge. The normalisation: $J^\mu = i[\hat\phi^\dagger\partial^\mu\hat\phi - (\partial^\mu\hat\phi^\dagger)\hat\phi] = -\hat j^\mu$ and $\hat Q = -\frac12\int d^3x\,\hat j^0$, so $Q_J = 2\hat Q$; the overall factor does not affect any rule.
 >
-> *Checked against:* [[§C9.12 C, T and CPT for the Complex Scalar Field#^thm-c9-12-4|Theorem §C9.12.4]] (the current laws; its derivation's last bullet integrates them: $\hat Q \to -\hat Q$ under $C$, $\hat Q$ under $P$ and $T$), [[§C9.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c9-5-6|Theorem §C9.5.6]] (parity commutes with the charge, both routes), [[§C9.12 C, T and CPT for the Complex Scalar Field#^thm-c9-12-6|Theorem §C9.12.6]] (part 3, $\Theta\hat j^\mu\Theta^{-1} = -\hat j^\mu(-x)$; the integrated $\Theta$ line is composed here), [[§C2a.5 The Complex Scalar Field and Its Charge#^thm-c2a-5-6|Theorem §C2a.5.6]] and [[§C2a.5 The Complex Scalar Field and Its Charge#^def-c2a-5-1|Def. §C2a.5.1]], [[§C9.12 C, T and CPT for the Complex Scalar Field#^cau-c9-12-1|§C9.12, Caution: The star of a scalar field operator is the adjoint]] ($J^\mu = -\hat j^\mu$); the user's [[PHY 513 PS Drill#^ps7-4-b|PS Drill, PS7.4(b)]].
+> *Checked against:* [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-4|Theorem §C15.12.4]] (the current laws; its derivation's last bullet integrates them: $\hat Q \to -\hat Q$ under $C$, $\hat Q$ under $P$ and $T$), [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-6|Theorem §C15.5.6]] (parity commutes with the charge, both routes), [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-6|Theorem §C15.12.6]] (part 3, $\Theta\hat j^\mu\Theta^{-1} = -\hat j^\mu(-x)$; the integrated $\Theta$ line is composed here), [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|Theorem §C3.5.6]] and [[§C3.5 The Complex Scalar Field and Its Charge#^def-c3-5-1|Def. §C3.5.1]], [[§C15.12 C, T and CPT for the Complex Scalar Field#^cau-c15-12-1|§C15.12, Caution: The star of a scalar field operator is the adjoint]] ($J^\mu = -\hat j^\mu$); the user's [[PHY 513 PS Drill#^ps7-4-b|PS Drill, PS7.4(b)]].
 
 ^sol-px-7-4-2
 
@@ -2265,7 +2265,7 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 >
 > **Step 5** (what the phase of $g$ does instead). Under $T$ alone, with $\hat\phi \to \hat\phi(x_T)$ and $\mathsf S \to \mathsf S(x_T)$, the sum goes to $(g^\ast\hat\phi\mathsf S + g\hat\phi^\dagger\mathsf S)(x_T)$; under $CP$ ($\hat\phi \to \hat\phi^\dagger(\tilde x)$, $\mathsf S \to \mathsf S(\tilde x)$, phases 1) to $(g\hat\phi^\dagger\mathsf S + g^\ast\hat\phi\mathsf S)(\tilde x)$. Each is invariant only for real $g$, while $CPT$ is invariant for any $g$: a complex $g$ violates $T$ and $CP$ together. (For this single coupling the phase can be removed by rephasing $\hat\phi \to e^{-i\arg g}\hat\phi$, which the free Lagrangian allows; a physical violation needs a second coupling fixing the phase.)
 >
-> *Derived here; check:* the $n = 0$ case of [[§C9.11 CPT and the CPT Theorem#^ex-c9-11-2|Example §C9.11.2]] (the user's PS7.4(c) argument), with [[§C9.12 C, T and CPT for the Complex Scalar Field#^thm-c9-12-6|Theorem §C9.12.6]] (part 1), the $\mathsf S$ row of [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-5|Theorem §C9.11.5]] and [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-2|Theorem §C9.11.2]]; Step 5 uses [[§C9.12 C, T and CPT for the Complex Scalar Field#^thm-c9-12-1|Theorem §C9.12.1]], [[§C9.12 C, T and CPT for the Complex Scalar Field#^thm-c9-12-2|Theorem §C9.12.2]], [[§C9.2 Parity of the Scalar Field#^thm-c9-2-2|Theorem §C9.2.2]] and the $C$, $P$, $T$ columns of Theorem §C9.11.5; consistent with [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-6|Theorem §C9.11.6]].
+> *Derived here; check:* the $n = 0$ case of [[§C15.11 CPT and the CPT Theorem#^ex-c15-11-2|Example §C15.11.2]] (the user's PS7.4(c) argument), with [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-6|Theorem §C15.12.6]] (part 1), the $\mathsf S$ row of [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|Theorem §C15.11.5]] and [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-2|Theorem §C15.11.2]]; Step 5 uses [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-1|Theorem §C15.12.1]], [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-2|Theorem §C15.12.2]], [[§C15.2 Parity of the Scalar Field#^thm-c15-2-2|Theorem §C15.2.2]] and the $C$, $P$, $T$ columns of Theorem §C15.11.5; consistent with [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-6|Theorem §C15.11.6]].
 
 ^sol-px-7-4-3
 
@@ -2275,19 +2275,19 @@ The solutions below are numbered as the items of [[PHY 513 Practice Midterm 2 (E
 *10 variations, 2 HW-literal (X7.1.3: PS5.2(d); X7.1.9: PS7.3)* · question: ![[PHY 513 Practice Midterm 2 (Extended Set)#^px-7-1]]
 
 > [!success]- Solution
-> 1. **X7.1.1** $[\phi] = M^{1/2}$, $[\psi] = M^1$, $[g] = M^{1/2}$. ($[\mathcal L] = M^3$; $[\phi] = \frac{d-2}{2}$, $[\psi] = \frac{d-1}{2}$; $[g] = 3 - \frac12 - 2\cdot1$.) — [[§C1b.3 Mass Dimension, Locality and Power Counting#^thm-c1b-3-2|Theorem §C1b.3.2]], [[§C1b.3 Mass Dimension, Locality and Power Counting#^thm-c1b-3-3|Theorem §C1b.3.3]]; the $d = 4$ case is [[§C1b.3 Mass Dimension, Locality and Power Counting#^ex-c1b-3-2|Example §C1b.3.2]].
-> 2. **X7.1.2** $\partial^2\phi + m^2\phi + 2\lambda(\phi^\ast\phi)\phi = 0$. (Vary $\phi^\ast$: $\partial\mathcal L/\partial(\partial_\mu\phi^\ast) = \partial^\mu\phi$, $\partial\mathcal L/\partial\phi^\ast = -m^2\phi - 2\lambda(\phi^\ast\phi)\phi$; the factor 2 from $(\phi^\ast)^2$.) — [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^thm-c1b-2-9|Theorem §C1b.2.9]] (derived here for the quartic term; method as in [[§C1b.2 The Action Principle and the Euler–Lagrange Equations#^ex-c1b-2-2|Example §C1b.2.2]]).
-> 3. **X7.1.3** $\gamma_\mu\slashed k\slashed p\slashed q\gamma^\mu = -2\slashed q\slashed p\slashed k$ (reversed order). — [[§C5a.13 Gamma-Matrix Technology#^thm-c5a-13-2|Theorem §C5a.13.2]]; [[PHY 513 PS Drill#^ps5-2-d|PS Drill, PS5.2(d)]].
-> 4. **X7.1.4** $(\frac12, 0)\otimes(0, \frac12) = (\frac12, \frac12)$, the four-vector; symmetric traceless $h^{\mu\nu}$: $(1, 1)$, dimension $9$. — [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]], [[§C3.3 How Fields Transform under the Lorentz Group#^thm-c3-3-7|Theorem §C3.3.7]], [[§C3.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c3-2-4|§C3.2, Remark: The representations met in the course]].
-> 5. **X7.1.5** $[\hat a_{\mathbf p}, \hat a^\dagger_{\mathbf q}] = (2\pi)^3\delta^3(\mathbf p - \mathbf q)$; $\lvert\mathbf p\rangle = \sqrt{2E_{\mathbf p}}\,\hat a^\dagger_{\mathbf p}\lvert0\rangle$. — [[§C2a.2 Mode Expansion and the Mode Algebra#^thm-c2a-2-6|Theorem §C2a.2.6]], [[§C2a.4 Particles and Relativistic Normalization#^def-c2a-4-1|Def. §C2a.4.1]].
-> 6. **X7.1.6** $\tilde D_R(p) = \dfrac{i}{(p^0 + i\varepsilon)^2 - E_{\mathbf p}^2}$; its poles sit at $p^0 = \pm E_{\mathbf p} - i\varepsilon$, so the contour passes above both poles. — [[§C2b.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c2b-7-10|Theorem §C2b.7.10]], [[§C2b.6 Green's Functions and Contours#^thm-c2b-6-5|Theorem §C2b.6.5]].
-> 7. **X7.1.7** $0$ (it is the c-number $iD(x - y)$, which vanishes for $(x - y)^2 < 0$); microcausality. — [[§C2b.5 Microcausality and the Commutator Function#^pr-c2b-5-1|Principle §C2b.5.1]], [[§C2b.5 Microcausality and the Commutator Function#^thm-c2b-5-5|Theorem §C2b.5.5]].
-> 8. **X7.1.8** $:\!\hat b^r_{\mathbf p}\hat b^{s\dagger}_{\mathbf q}\!: = -\hat b^{s\dagger}_{\mathbf q}\hat b^r_{\mathbf p}$ (one fermion exchange, one sign). — [[§C5b.3 Energy, Momentum and the Zero-Point Energy#^def-c5b-3-1|Def. §C5b.3.1]].
-> 9. **X7.1.9** $\Theta\hat\psi(x)\Theta^{-1} = \eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$. — [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-3|Theorem §C9.11.3]]; [[PHY 513 PS Drill#^ps7-3|PS Drill, PS7.3]] ($\eta_a = 1$).
-> 10. **X7.1.10** $(-1)^n$, with the point moved to $-x$ (a derivative counts as an index); $U(\mathcal T)^2 = -1$ on a one-fermion state ($U(\mathcal T)^2 = (-1)^{\hat N_a + \hat N_b}$). — [[§C9.11 CPT and the CPT Theorem#^thm-c9-11-5|Theorem §C9.11.5]], [[§C9.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c9-9-10|Theorem §C9.9.10]].
-> 11. **X7.1.11** $\bar u^r(p)u^s(p) = 2m\,\delta^{rs}$, $\bar v^r(p)v^s(p) = -2m\,\delta^{rs}$, $u^{r\dagger}(p)u^s(p) = 2E_{\mathbf p}\,\delta^{rs}$. — [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-2|Theorem §C5a.12.2]], [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-4|Theorem §C5a.12.4]], [[§C5a.12 Normalization and Spin Sums#^thm-c5a-12-1|Theorem §C5a.12.1]].
-> 12. **X7.1.12** Peskin–Schroeder: $\varepsilon^{0123} = +1$ (p. xx), the course's convention. Course and Peskin–Schroeder: $\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma} = -8\,\mathbf E\cdot\mathbf B$ ($+8\,\mathbf E\cdot\mathbf B$ with $\varepsilon^{0123} = -1$, as in Bjorken–Drell). (With $F_{0i} = E^i$, $F_{jk} = -\varepsilon_{jkl}B^l$: $4\varepsilon^{0ijk}F_{0i}F_{jk} = -4\varepsilon_{ijk}\varepsilon_{jkl}E^iB^l = -8\,\mathbf E\cdot\mathbf B$.) — [[§C1a.5 Vectors, Tensors and Index Notation#^cau-c1a-5-5|§C1a.5, Caution: The sign of ε⁰¹²³: these notes, Peskin–Schroeder and other books]], [[§C1a.8 Relativistic Electrodynamics in Index Form#^thm-c1a-8-3|Theorem §C1a.8.3]].
+> 1. **X7.1.1** $[\phi] = M^{1/2}$, $[\psi] = M^1$, $[g] = M^{1/2}$. ($[\mathcal L] = M^3$; $[\phi] = \frac{d-2}{2}$, $[\psi] = \frac{d-1}{2}$; $[g] = 3 - \frac12 - 2\cdot1$.) — [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-2|Theorem §C2.3.2]], [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-3|Theorem §C2.3.3]]; the $d = 4$ case is [[§C2.3 Mass Dimension, Locality and Power Counting#^ex-c2-3-2|Example §C2.3.2]].
+> 2. **X7.1.2** $\partial^2\phi + m^2\phi + 2\lambda(\phi^\ast\phi)\phi = 0$. (Vary $\phi^\ast$: $\partial\mathcal L/\partial(\partial_\mu\phi^\ast) = \partial^\mu\phi$, $\partial\mathcal L/\partial\phi^\ast = -m^2\phi - 2\lambda(\phi^\ast\phi)\phi$; the factor 2 from $(\phi^\ast)^2$.) — [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|Theorem §C2.2.9]] (derived here for the quartic term; method as in [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^ex-c2-2-2|Example §C2.2.2]]).
+> 3. **X7.1.3** $\gamma_\mu\slashed k\slashed p\slashed q\gamma^\mu = -2\slashed q\slashed p\slashed k$ (reversed order). — [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-2|Theorem §C7.13.2]]; [[PHY 513 PS Drill#^ps5-2-d|PS Drill, PS5.2(d)]].
+> 4. **X7.1.4** $(\frac12, 0)\otimes(0, \frac12) = (\frac12, \frac12)$, the four-vector; symmetric traceless $h^{\mu\nu}$: $(1, 1)$, dimension $9$. — [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]], [[§C5.3 How Fields Transform under the Lorentz Group#^thm-c5-3-7|Theorem §C5.3.7]], [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c5-2-4|§C5.2, Remark: The representations met in the course]].
+> 5. **X7.1.5** $[\hat a_{\mathbf p}, \hat a^\dagger_{\mathbf q}] = (2\pi)^3\delta^3(\mathbf p - \mathbf q)$; $\lvert\mathbf p\rangle = \sqrt{2E_{\mathbf p}}\,\hat a^\dagger_{\mathbf p}\lvert0\rangle$. — [[§C3.2 Mode Expansion and the Mode Algebra#^thm-c3-2-6|Theorem §C3.2.6]], [[§C3.4 Particles and Relativistic Normalization#^def-c3-4-1|Def. §C3.4.1]].
+> 6. **X7.1.6** $\tilde D_R(p) = \dfrac{i}{(p^0 + i\varepsilon)^2 - E_{\mathbf p}^2}$; its poles sit at $p^0 = \pm E_{\mathbf p} - i\varepsilon$, so the contour passes above both poles. — [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-10|Theorem §C4.7.10]], [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|Theorem §C4.6.5]].
+> 7. **X7.1.7** $0$ (it is the c-number $iD(x - y)$, which vanishes for $(x - y)^2 < 0$); microcausality. — [[§C4.5 Microcausality and the Commutator Function#^pr-c4-5-1|Principle §C4.5.1]], [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|Theorem §C4.5.5]].
+> 8. **X7.1.8** $:\!\hat b^r_{\mathbf p}\hat b^{s\dagger}_{\mathbf q}\!: = -\hat b^{s\dagger}_{\mathbf q}\hat b^r_{\mathbf p}$ (one fermion exchange, one sign). — [[§C8.3 Energy, Momentum and the Zero-Point Energy#^def-c8-3-1|Def. §C8.3.1]].
+> 9. **X7.1.9** $\Theta\hat\psi(x)\Theta^{-1} = \eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$. — [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-3|Theorem §C15.11.3]]; [[PHY 513 PS Drill#^ps7-3|PS Drill, PS7.3]] ($\eta_a = 1$).
+> 10. **X7.1.10** $(-1)^n$, with the point moved to $-x$ (a derivative counts as an index); $U(\mathcal T)^2 = -1$ on a one-fermion state ($U(\mathcal T)^2 = (-1)^{\hat N_a + \hat N_b}$). — [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|Theorem §C15.11.5]], [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-10|Theorem §C15.9.10]].
+> 11. **X7.1.11** $\bar u^r(p)u^s(p) = 2m\,\delta^{rs}$, $\bar v^r(p)v^s(p) = -2m\,\delta^{rs}$, $u^{r\dagger}(p)u^s(p) = 2E_{\mathbf p}\,\delta^{rs}$. — [[§C7.12 Normalization and Spin Sums#^thm-c7-12-2|Theorem §C7.12.2]], [[§C7.12 Normalization and Spin Sums#^thm-c7-12-4|Theorem §C7.12.4]], [[§C7.12 Normalization and Spin Sums#^thm-c7-12-1|Theorem §C7.12.1]].
+> 12. **X7.1.12** Peskin–Schroeder: $\varepsilon^{0123} = +1$ (p. xx), the course's convention. Course and Peskin–Schroeder: $\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma} = -8\,\mathbf E\cdot\mathbf B$ ($+8\,\mathbf E\cdot\mathbf B$ with $\varepsilon^{0123} = -1$, as in Bjorken–Drell). (With $F_{0i} = E^i$, $F_{jk} = -\varepsilon_{jkl}B^l$: $4\varepsilon^{0ijk}F_{0i}F_{jk} = -4\varepsilon_{ijk}\varepsilon_{jkl}E^iB^l = -8\,\mathbf E\cdot\mathbf B$.) — [[§C1.5 Vectors, Tensors and Index Notation#^cau-c1-5-5|§C1.5, Caution: The sign of ε⁰¹²³: these notes, Peskin–Schroeder and other books]], [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-3|Theorem §C1.8.3]].
 >
-> *Checked against:* each home box above (printed and read); X7.1.1 and X7.1.2 are the $d = 3$ and quartic variants, computed here from Theorems §C1b.3.2–§C1b.3.3 and Theorem §C1b.2.9.
+> *Checked against:* each home box above (printed and read); X7.1.1 and X7.1.2 are the $d = 3$ and quartic variants, computed here from Theorems §C2.3.2–§C2.3.3 and Theorem §C2.2.9.
 
 ^sol-px-7-1

@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§51 The Grid of Intersections]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§53 S₃, S₄, Aₙ and GLₙ]] →
 
-*Source: Lecture and Worksheet 12 (Wed Oct 28, the statement); lecture (Fri Oct 30), which finished the proof (WS 12.6). The proof uses the grid of [[§51 The Grid of Intersections|§51]].*
+*Stage: structure — Any two composition series of a group have the same composition factors, up to order and isomorphism. A finite group is solvable exactly when all its composition factors are cyclic of prime order; examples include $S_4$ and $A_5$.*
+
+*Source: Lecture and Worksheet 12 (Lecture 24, the statement); Lecture 25, which finished the proof (WS 12.6). The proof uses the grid of [[§51 The Grid of Intersections|§51]].*
 
 > [!theorem] Theorem §52.1: Jordan–Hölder Theorem
 > Let $G$ be any group, and let
@@ -18,14 +20,14 @@ tags: [group-theory, math493]
 >
 > be two composition series, with quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$. Then $m = n$, and there is a permutation $\sigma \in S_n$ with $S_i \cong T_{\sigma(i)}$ for $1 \leq i \leq m$.
 >
-> *Source: lecture 10/28, 10/30; WS 12*
+> *Source: Lectures 24, 25 · WS 12*
 
 ^thm-52-1
 
 > [!proof]+ Proof
 > *Idea:* each column and each row changes exactly once; the impossible squares force every column changeover to be a row changeover, so the changeovers form a permutation, and at each of them the crossing square gives $S_i \cong T_j$.
 >
-> *(WS 12.6; lecture 10/30.)*
+> *(WS 12.6; Lecture 25.)*
 >
 > **Step 1: each column changes once.** Fix a column $i \in \{1, \ldots, m\}$. By Proposition [[§51 The Grid of Intersections#^prop-51-4|§51.4]](3) there is $j_0$ with $H_{ij}$ trivial for $j < j_0$ and $H_{ij} \cong S_i$ for $j \geq j_0$. Since $H_{i0} = \{e\}$ and $H_{in} = S_i \neq \{e\}$, we have $1 \leq j_0 \leq n$. Put $\tau(i) = j_0$. Then the square of column $i$ between rows $\tau(i) - 1$ and $\tau(i)$ has bottom edge “$=$” and top edge $S_i$, and it is the only square of the column with this property. This defines a map $\tau : \{1, \ldots, m\} \to \{1, \ldots, n\}$.
 >
@@ -52,7 +54,7 @@ tags: [group-theory, math493]
 >
 > the column starts with $H_{i0} = \{e\}$, ends with $H_{in} = S_i$ on the top row, and changes exactly once. The square where it changes is the **changeover square** of column $i$: its bottom edge is “$=$” and its top edge $S_i$. Likewise the vertical edges of row $j$ read $=, \ldots, =, T_j, \ldots, T_j$ from left to right, and row $j$ has one changeover square, with left edge “$=$” and right edge $T_j$. The impossible squares say that the changeover square of a column is the changeover square of a row, and conversely: the changeovers line up. The lecture records this with **pipes**. Along each column a pipe runs through its $S_i$ edges, from $S_i$ on the top row down to the changeover square; along each row a pipe runs through its $T_j$ edges, from $T_j$ on the right column back to the changeover square. The two meet in a crossing square, so each pipe joins one $S_i$ (top) to one $T_j$ (right), and carries a single simple group along its whole length. The figure below builds this in three steps; it is the proof above, as a picture.
 >
-> *Source: lecture 10/30; WS 12*
+> *Source: Lecture 25 · WS 12*
 
 ^rem-52-1
 
@@ -63,14 +65,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: Peeling Off Atoms
 > Read a composition series from the top: $G = G_N \trianglerighteq G_{N-1} \trianglerighteq \cdots \trianglerighteq G_0 = \{e\}$ peels off one simple quotient $G_N/G_{N-1}$ at a time, each step passing to a smaller [[§38 Normal Subgroups#^def-38-1|normal subgroup]]. The theorem says that in whatever order the pieces are peeled off, the same atoms come off, with the same multiplicities. This is the lecture's justification for treating simple groups as the right objects to understand first.
 >
-> *Source: lecture 10/30*
+> *Source: Lecture 25*
 
 ^rem-52-2
 
 > [!example] Example §52.1: The Order of the Factors Is Not Arbitrary
-> Is every ordering of the composition factors realized by some composition series? In $(\mathbb{Z}/p\mathbb{Z})^n$ every matching between two composition series occurs (Example [[§52 The Jordan–Hölder Theorem#^ex-52-2|§52.2]], lecture 10/30), but there all factors are the same. When the factors differ, the answer is no in general (not from class). $S_3$ has the composition series $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$, with factors $\mathbb{Z}/3, \mathbb{Z}/2$ in that order, and no composition series with the factors in the order $\mathbb{Z}/2, \mathbb{Z}/3$.
+> Is every ordering of the composition factors realized by some composition series? In $(\mathbb{Z}/p\mathbb{Z})^n$ every matching between two composition series occurs (Example [[§52 The Jordan–Hölder Theorem#^ex-52-2|§52.2]], Lecture 25), but there all factors are the same. When the factors differ, the answer is no in general (not from class). $S_3$ has the composition series $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$, with factors $\mathbb{Z}/3, \mathbb{Z}/2$ in that order, and no composition series with the factors in the order $\mathbb{Z}/2, \mathbb{Z}/3$.
 >
-> *Source: class 10/28; lecture 10/30*
+> *Source: Lecture 24 · Lecture 25*
 
 ^ex-52-1
 
@@ -88,7 +90,7 @@ tags: [group-theory, math493]
 >
 > Then $Y_j$ is spanned by the $e_k$ with $\sigma^{-1}(k) \leq j$, so $Z_{ij} = X_i \cap Y_j$ is spanned by the $e_k$ with $k \leq i$ and $\sigma^{-1}(k) \leq j$. Hence $H_{ij} = Z_{ij}/Z_{(i-1)j}$ is nontrivial exactly when $e_i \in Z_{ij}$, that is, when $j \geq \sigma^{-1}(i)$. The changeover of column $i$ is at row $\tau(i) = \sigma^{-1}(i)$: the pipes recover the permutation that defined the second flag (an exercise from lecture; with these conventions it comes out as $\sigma^{-1}$). So in this group every matching of the factors occurs.
 >
-> *Source: lecture 10/30; the computation not from class*
+> *Source: Lecture 25 · the computation not from lecture*
 
 ^ex-52-2
 
@@ -99,7 +101,7 @@ tags: [group-theory, math493]
 > 2. If $G$ is solvable, then $G$ has such a composition series.
 > 3. Hence $G$ is solvable if and only if all of its composition factors are cyclic of prime order.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-52-2
 
@@ -129,14 +131,14 @@ tags: [group-theory, math493]
 >
 > By Proposition [[§52 The Jordan–Hölder Theorem#^prop-52-2|§52.2]](1) this shows again that $S_4$ is solvable, and by the Jordan–Hölder theorem every composition series of $S_4$ has these factors.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-52-3
 
 > [!example] Example §52.4: The Composition Factor of $A_5$
 > $A_5$ is simple (Theorem [[§43 Simple Groups#^thm-43-9|§43.9]]), so $\{e\} \trianglelefteq A_5$ is a composition series with the single factor $A_5$; by the Jordan–Hölder theorem every composition series of $A_5$ has exactly this one factor. $A_5$ has order $60$, which is not prime, so the factor is not cyclic of prime order, and by Proposition [[§52 The Jordan–Hölder Theorem#^prop-52-2|§52.2]](3) $A_5$ is not solvable, in agreement with Corollary [[§49 The Derived Series#^cor-49-2|§49.2]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-52-4
 

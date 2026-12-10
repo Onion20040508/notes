@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: inner products — Thread: convexity. The parallelogram law says which norms arise.*
 
+*Lecture 7.*
+
 ## Which Norms Come from an Inner Product
 
 > [!theorem] Proposition §24.1: Parallelogram Law and Polarization

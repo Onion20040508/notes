@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: completeness. Completing smooth functions in a norm that sees derivatives; the elements of the completion have derivatives only in a weak sense.*
 
+*Lectures 11 and 12.*
+
 [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-2|Lax–Milgram]] is applied to elliptic PDE in Sobolev spaces. They were first met as completions in Example [[§23 Cauchy–Schwarz and the Induced Norm#^ex-23-3|§23.3]]; this section says what their elements are.
 
 ## Sobolev Spaces as Completions

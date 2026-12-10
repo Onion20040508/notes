@@ -7,12 +7,14 @@ tags: [group-theory, math493]
 ---
 ← [[§6 Divisibility and Congruence]] · ↑ [[· 2 Arithmetic Modulo n]] · [[§8 Invertibility and Unit Groups]] →
 
+*Stage: groups — Addition of residue classes is well defined, so $\mathbb{Z}/n\mathbb{Z}$ is a cyclic group of order $n$; a lemma says when a map out of $\mathbb{Z}$ descends to $\mathbb{Z}/n\mathbb{Z}$.*
+
 *Reference: Pinter Ch. 3 (the groups $\mathbb{Z}_n$), Ch. 23.*
 
 > [!definition] Definition §7.1: Well-Defined
 > Let $\sim$ be an equivalence relation on a set $X$. A rule assigning to each equivalence class $[x]$ a value $f([x])$ computed from a chosen representative $x$ is **well defined** if the value does not depend on the choice: $x \sim x'$ implies that the rule gives the same value for $x$ and $x'$. Only then does the rule define a function on the set of classes. The same applies to rules taking several classes as input, such as $[a] + [b] := [a + b]$.
 >
-> *Source: lecture 9/11; attribution uncertain*
+> *Source: Lecture 5 · attribution uncertain*
 
 ^def-7-1
 
@@ -27,7 +29,9 @@ tags: [group-theory, math493]
 >
 > By Proposition [[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]] below, this addition is well defined and makes $\mathbb{Z}/n\mathbb{Z}$ an abelian group with identity $[0]$ and inverse $-[a] = [-a]$; it is called the **cyclic group of order $n$** and also written $C_n$. By the [[§6 Divisibility and Congruence#^lem-6-1|division algorithm]] every class equals exactly one of $[0], [1], \ldots, [n-1]$, so $|\mathbb{Z}/n\mathbb{Z}| = n$.
 >
-> *Source: WS 1; board 9/2*
+> *Source: WS 1 · Lecture 2, board*
+>
+> *Pinter: Chapter 3; Chapter 15*
 
 ^def-7-2
 
@@ -43,7 +47,9 @@ tags: [group-theory, math493]
 >
 > does not depend on the chosen representatives: if $[a] = [a']$ and $[b] = [b']$, then $[a + b] = [a' + b']$. With this operation $\mathbb{Z}/n\mathbb{Z}$ is an abelian group of order $n$, with identity $[0]$ and $-[a] = [-a]$.
 >
-> *Source: WS 1 (stated); proof not from class; attribution uncertain*
+> *Source: WS 1 (stated) · proof not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 15, Theorems 2 and 3*
 
 ^prop-7-1
 
@@ -66,7 +72,7 @@ tags: [group-theory, math493]
 > [!theorem] Lemma §7.2: Descending a Map to $\mathbb{Z}/n\mathbb{Z}$
 > Fix $n \geq 1$, let $X$ be any set, and let $f: \mathbb{Z} \to X$ be a function. There is a function $\bar f: \mathbb{Z}/n\mathbb{Z} \to X$ with $\bar f([k]) = f(k)$ for all $k \in \mathbb{Z}$ if and only if $f(k) = f(k + n)$ for all $k \in \mathbb{Z}$; and then $\bar f$ is unique.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
 
 ^lem-7-2
 
@@ -90,6 +96,6 @@ tags: [group-theory, math493]
 > [!remark] Remark: Where This Is Used
 > Well-definedness of a map out of $\mathbb{Z}/n\mathbb{Z}$ is the recurring technical step in these notes: addition and multiplication of residue classes ([[§7 The Group ℤ∕nℤ#^prop-7-1|above]], and for $U_n$ [[§8 Invertibility and Unit Groups#^prop-8-2|below]]), the isomorphisms $\mathbb{Z}/4\mathbb{Z} \to U_5$, $k \mapsto 2^k$, and $\mathbb{Z}/6\mathbb{Z} \to U_7$, $k \mapsto 3^k$ ([[§16 Isomorphisms#^prop-16-7|§16.7]], [[§16 Isomorphisms#^prop-16-8|§16.8]]), the Classification of Cyclic Groups ([[§17 Cyclic Groups#^thm-17-2|§17.2]]), and $\langle g \rangle \cong \mathbb{Z}/N\mathbb{Z}$ ([[§17 Cyclic Groups#^prop-17-4|§17.4]]). In each case the verification is the same: check the formula is unchanged when the representative is shifted by $n$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-7-1

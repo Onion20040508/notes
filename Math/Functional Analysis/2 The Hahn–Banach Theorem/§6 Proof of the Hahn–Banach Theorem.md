@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Thread: functionals. One-step extension, then Zorn's lemma.*
 
+*Lecture 2.*
+
 ## Why Linear Functionals
 
 Before the proof, two remarks on why the set of linear functionals on $X$ is worth studying at all.

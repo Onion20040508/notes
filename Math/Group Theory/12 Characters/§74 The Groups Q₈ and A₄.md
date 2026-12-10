@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§73 The Character Table of S₄]] · ↑ [[· 12 Characters]] · [[§75 The Regular Representation and Its Decomposition]] →
 
+*Stage: characters — Two more character tables. $Q_8$ has four one-dimensional representations and a two-dimensional simple one that cannot be written with real matrices; $A_4$ has three one-dimensional representations and a three-dimensional simple one.*
+
 *Source: Problem Set 11, Problems 11.1 and 11.2 (submitted). In the submitted proofs, “part ($k$)” means part ($k$) of the same problem, and (11.1.1), (11.2.1), (11.2.2) are the numbered equations of the submission.*
 
 Two more groups are treated with the tools of this chapter. For the quaternion group $Q_8$ the problem set studies one representation: its character is real, it is simple, and yet it cannot be written with real matrices. For the alternating group $A_4$ it finds the conjugacy classes and four simple representations; since there are four conjugacy classes, these are all (Corollary [[§74 The Groups Q₈ and A₄#^cor-74-11|§74.11]]).
@@ -43,7 +45,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 >
 > and each of them has determinant $1$. Consequently $Q_8$ is a subgroup of $SL_2(\mathbb{C})$, it has exactly eight elements, and it is not abelian.
 >
-> *Source: PS 11.1; not from class*
+> *Source: PS 11.1 · not from lecture*
 
 ^lem-74-1
 
@@ -219,7 +221,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 > [!theorem] Corollary §74.5: $W$ Cannot Be Written with Real Matrices
 > All values of the character $\chi_W$ are real (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-2|§74.2]]). Nevertheless there is no basis of $\mathbb{C}^2$ in which all the matrices of $\rho_W(g)$, $g \in Q_8$, are real: there is no $S \in GL_2(\mathbb{C})$ with $SgS^{-1} \in GL_2(\mathbb{R})$ for all $g \in Q_8$.
 >
-> *Source: PS 11.1; not from class*
+> *Source: PS 11.1 · not from lecture*
 
 ^cor-74-5
 
@@ -237,7 +239,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 > \{\mathrm{Id}_2\}, \qquad \{-\mathrm{Id}_2\}, \qquad \{I, -I\}, \qquad \{J, -J\}, \qquad \{K, -K\}.
 > $$
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-74-6
 
@@ -270,7 +272,7 @@ In this subsection $I$, $J$, $K$ always denote these three matrices. So $I$ is n
 >
 > Here $\chi_X$ ($X = I, J, K$) is $1$ on $\pm\mathrm{Id}_2$ and $\pm X$, and $-1$ on the other four elements.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-74-7
 

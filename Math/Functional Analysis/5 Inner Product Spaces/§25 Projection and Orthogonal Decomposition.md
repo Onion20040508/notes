@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: inner products — Threads meet: convexity $\times$ completeness. Closest points; the orthogonal complement replaces the quotient of [[§2 Quotient Spaces and Complements#Quotient Spaces|§2]].*
 
+*Lecture 7.*
+
 Everything from here on uses completeness, and the results are the ones for which Hilbert spaces are named. On the method: much of what is proved below is familiar from $\mathbb{R}^n$, and the proofs there never used finite-dimensionality — so they go through unchanged. The one new ingredient is that a closest point must be *produced* as a limit, which is where completeness enters.
 
 ## Continuity of the Inner Product

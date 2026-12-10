@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§34 Conjugation as an Action and the Class Equation]] · ↑ [[· 7 Conjugacy and the Center]] · [[§36 S₃, S₄ and GLₙ]] →
 
+*Stage: actions — The center is a subgroup, and the class equation shows that a nontrivial group of prime-power order has nontrivial center.*
+
 *Reference: Pinter Ch. 15, Exs. F–G.*
 
 Central elements and the center $Z(G)$ are defined in [[§33 Conjugacy Classes|§33]] (Definitions [[§33 Conjugacy Classes#^def-33-4|§33.4]] and [[§33 Conjugacy Classes#^def-33-5|§33.5]]), together with WS 3.5 (Central iff Singleton Conjugacy Class, Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]]).
@@ -15,6 +17,8 @@ Central elements and the center $Z(G)$ are defined in [[§33 Conjugacy Classes|�
 > For any group $G$, the center $Z(G)$ is a subgroup of $G$. It is abelian, and $Z(G) = G$ if and only if $G$ is abelian.
 >
 > *Source: WS 3.6*
+>
+> *Pinter: Chapter 5, Exercise D3 (first statement)*
 
 ^prop-35-1
 
@@ -50,6 +54,8 @@ Central elements and the center $Z(G)$ are defined in [[§33 Conjugacy Classes|�
 > For a prime $p$, a **$p$-group** is a group of order $p^k$ for some $k \geq 0$. [[§35 The Center#^thm-35-2|The theorem below]] is the starting point for their structure theory.
 >
 > *Source: WS 10*
+>
+> *Pinter: Chapter 16, Exercise L*
 
 ^def-35-1
 
@@ -57,6 +63,8 @@ Central elements and the center $Z(G)$ are defined in [[§33 Conjugacy Classes|�
 > Let $p$ be prime and $|G| = p^k$ with $k \geq 1$. Then there is $g \neq e$ with $\operatorname{Conj}(g) = \{g\}$; such a $g$ commutes with every element of $G$. Thus $Z(G) \neq \{e\}$.
 >
 > *Source: PS 3.5*
+>
+> *Pinter: Chapter 15, Exercise G4*
 
 ^thm-35-2
 
@@ -78,7 +86,9 @@ Central elements and the center $Z(G)$ are defined in [[§33 Conjugacy Classes|�
 > [!theorem] Corollary §35.3: $p$ Divides $|Z(G)|$
 > If $|G| = p^k$ with $p$ prime and $k \geq 1$, then $p$ divides $|Z(G)|$; in particular $|Z(G)| \geq p$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 15, Exercise G4*
 
 ^cor-35-3
 

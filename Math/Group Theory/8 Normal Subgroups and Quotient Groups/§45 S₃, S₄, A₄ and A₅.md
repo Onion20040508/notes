@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§44 Conjugacy in a Normal Subgroup]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§46 Characters]] →
 
+*Stage: quotients — The chapter's running examples gathered group by group: which subgroups of $S_3$, $S_4$, $A_4$, $A_n$, $\mathbb{Z}$, $U_n$ and $GL_n$ are normal, what the quotients are, and which of these groups are simple.*
+
 *The recurring groups as Chapter 8 saw them: which subgroups are normal, what the quotients are, and which groups are simple. The simplicity of $A_5$ and of $A_n$ for $n \geq 5$ is the subject of [[§43 Simple Groups|§43]] itself; the parts below gather the rest, one group at a time, in order.*
 
 ## The Symmetric Group S₃
@@ -29,7 +31,7 @@ $S_3$ has exactly three normal subgroups, $\{e\}$, $A_3$ and $S_3$: $\langle (1\
 > 1. $G = S_3$, $N = A_3$ ([[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|Def. §21.3]]), $H = \langle (1\,2) \rangle$: $H \cap N = \{e\}$ and $HN = S_3$, so $\langle (1\,2) \rangle \cong S_3/A_3$.
 > 2. $G = S_4$, $N = K$ ([[§39 Sources of Normal Subgroups#^ex-39-3|Ex. §39.3]]), $H = \operatorname{Stab}(4) \cong S_3$ ([[§26 Stabilizers and Fixed Points#^def-26-1|Def. §26.1]]): every non-identity element of $K$ moves $4$, so $H \cap K = \{e\}$, and $HK/K \cong H$ has $6 = 24/4 = |S_4/K|$ elements, so $HK/K = S_4/K$. Hence $S_4/K \cong S_3$, recovering [[§41 The First and Second Isomorphism Theorems#^prop-41-3|The Pair-Partition Homomorphism]] (§41) by a second route.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-45-1
 
@@ -56,7 +58,7 @@ The normal subgroups of $S_4$ and the Second Isomorphism Theorem route to $S_4/K
 > [!example] Example §45.2: The Correspondence for $S_4$ and $K$
 > Take $G = S_4$ and $N = K$, so $G/N \cong S_3$ ([[§41 The First and Second Isomorphism Theorems#^prop-41-3|Proposition §41.3]]); by the Correspondence Theorem ([[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-3|Theorem §42.3]]), $S_3$ has six subgroups, so it predicts exactly six subgroups of $S_4$ containing $K$: these are $K$, $A_4$, $S_4$, and three subgroups of order $8$, the preimages of the three subgroups of order $2$; each has the form $K \cup \tau K$ for a transposition $\tau$, e.g. $K \cup (1\,2)K$. Normal ones match normal ones: $K$, $A_4$, $S_4$ correspond to $\{e\}$, $A_3$, $S_3$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-45-2
 
@@ -120,7 +122,7 @@ $\det$ is item (2) of [[§39 Sources of Normal Subgroups#^ex-39-2|Kernels]] and 
 >    ([[§43 Simple Groups#^def-43-2|Definition §43.2]]);
 > 2. normal subgroup $SL_2(\mathbb{R})$, other subgroup $Z$: $GL_2^+(\mathbb{R})/SL_2(\mathbb{R}) \cong Z/\{\pm I_2\}$, which is $\cong \mathbb{R}_{>0}$ via $zI_2 \mapsto z^2$.
 >
-> *Source: lecture 10/5*
+> *Source: Lecture 15*
 
 ^ex-45-3
 

@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§75 The Regular Representation and Its Decomposition]] · ↑ [[· 13 The Regular Representation]] · [[§77 Frobenius's Group Determinant]] →
 
-*Source: Worksheet 19 (Mon Nov 30, Wed Dec 2), from the printed sheet; for WS 19.5–19.6 and the two board examples, the lecture of Wed Dec 2 (board page and transcript). The class's solution of the last problem, WS 19.6(2), given in the lecture of Fri Dec 4, is Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]] with the second proof of Lemma [[§76 The Peter–Weyl Theorem#^lem-76-6|§76.6]].*
+*Stage: characters — The Peter–Weyl theorem for finite groups: the map sending $x \in \mathbb{C}G$ to its action on each simple $S_i$ is an isomorphism $\mathbb{C}G \cong \bigoplus_i \operatorname{Hom}(S_i, S_i)$ of representations of $G \times G$.*
+
+*Source: Worksheet 19 (Lectures 36 and 37), from the printed sheet; for WS 19.5–19.6 and the two board examples, Lecture 37 (board page and transcript). The class's solution of the last problem, WS 19.6(2), given in Lecture 38, is Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]] with the second proof of Lemma [[§76 The Peter–Weyl Theorem#^lem-76-6|§76.6]].*
 
 Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once. To make more progress, Worksheet 19 regards $\mathbb{C}G$ as a representation of $G \times G$, not only of $G$.
 
@@ -81,7 +83,7 @@ The elements $(h, e)$ act by $e_g \mapsto e_{hg}$, so on $G \times \{e\}$ this i
 > \chi_{\operatorname{Hom}(V, V)}(h_1, h_2) = \chi_V(h_1)\,\chi_V(h_2^{-1}).
 > $$
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-76-2
 
@@ -107,7 +109,7 @@ The elements $(h, e)$ act by $e_g \mapsto e_{hg}$, so on $G \times \{e\}$ this i
 
 ## The Goal and the Plan
 
-The goal of Worksheet 19, in the form the lecture of 12/2 gave it, is
+The goal of Worksheet 19, in the form Lecture 37 gave it, is
 
 $$
 \mathbb{C}G \cong \bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i) \qquad \text{as representations of } G \times G,
@@ -123,7 +125,7 @@ The worksheet's plan. Both sides have dimension $|G|$, by WS 19.4 (Corollary [[�
 > 1. For every representation $V$ of $G$ over $\mathbb{C}$, $\phi_V: \mathbb{C}G \to \operatorname{Hom}(V, V)$ is a homomorphism of representations of $G \times G$ (Definition [[§61 Representations and Subrepresentations#^def-61-4|§61.4]]).
 > 2. $\mathrm{PW}: \mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$ is a homomorphism of representations of $G \times G$.
 >
-> *Source: WS 19.5; worksheet session 12/2*
+> *Source: WS 19.5 · Lecture 37 (worksheet session)*
 
 ^prop-76-3
 
@@ -156,7 +158,7 @@ The worksheet's plan. Both sides have dimension $|G|$, by WS 19.4 (Corollary [[�
 
 ## Injectivity
 
-WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is zero. The lecture of 12/2 described the idea with two bases of one representation. In a basis adapted to a decomposition into simple representations, the matrix of $\phi_V(x)$ is block diagonal with blocks $\phi_{S_i}(x)$, so it vanishes when all $\phi_{S_i}(x)$ do; this holds for every $V$. For $V = \mathbb{C}G$ in its permutation basis, the same matrix shows the coefficients of $x$. The two lemmas below are these two steps.
+WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is zero. Lecture 37 described the idea with two bases of one representation. In a basis adapted to a decomposition into simple representations, the matrix of $\phi_V(x)$ is block diagonal with blocks $\phi_{S_i}(x)$, so it vanishes when all $\phi_{S_i}(x)$ do; this holds for every $V$. For $V = \mathbb{C}G$ in its permutation basis, the same matrix shows the coefficients of $x$. The two lemmas below are these two steps.
 
 > [!theorem] Lemma §76.4: $\phi_V$ under Isomorphisms and Direct Sums
 > Let $G$ be a finite group, $x \in \mathbb{C}G$, and let $V$, $W$, $V_1, \ldots, V_m$ be finite-dimensional complex representations of $G$.
@@ -164,7 +166,7 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 > 1. If $T: V \to W$ is an isomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]), then $\phi_W(x) = T \circ \phi_V(x) \circ T^{-1}$. In particular $\phi_V(x) = 0$ exactly when $\phi_W(x) = 0$.
 > 2. Let $E = V_1 \oplus \cdots \oplus V_m$ be the external direct sum (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-1|§70.1]]). Then $\phi_E(x)$ acts on each coordinate, $\phi_E(x)(v_1, \ldots, v_m) = \big(\phi_{V_1}(x)(v_1), \ldots, \phi_{V_m}(x)(v_m)\big)$, and in a basis of $E$ made from bases of $V_1, \ldots, V_m$ its matrix is block diagonal with the blocks $\phi_{V_1}(x), \ldots, \phi_{V_m}(x)$. In particular $\phi_E(x) = 0$ exactly when $\phi_{V_k}(x) = 0$ for all $k$.
 >
-> *Source: board 12/2*
+> *Source: Lecture 37, board*
 
 ^lem-76-4
 
@@ -197,7 +199,7 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 > 2. The entry of $\phi_{\mathbb{C}G}(x) = \sum_h a_h\,\rho_{\mathbb{C}G}(h)$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-2|§76.2]]) in row $g_1$ and column $g_2$ is $a_{g_1g_2^{-1}}$.
 > 3. In every row and in every column of $\phi_{\mathbb{C}G}(x)$, each coefficient $a_h$ occurs exactly once.
 >
-> *Source: lecture 12/4*
+> *Source: Lecture 38*
 
 ^prop-76-5
 
@@ -243,7 +245,7 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 > For instance, in row $s_1$ and column $s_2$ the entry belongs to $s_1s_2^{-1} = s_1s_2$, so it is $c_1$. The diagonal entries are all $a$, since $g_1g_1^{-1} = e$, and each variable occurs exactly once in every row and every column (Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]](3)). Reading the column $g_2$ as labelled by $g_2^{-1}$, this is the multiplication table of $S_3$ with each group element replaced by its variable.
 > *$S_3$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]; next Example [[§76 The Peter–Weyl Theorem#^ex-76-3|§76.3]].
 >
-> *Source: lecture 12/4 (computer slides)*
+> *Source: Lecture 38 (computer slides)*
 
 ^ex-76-1
 
@@ -260,7 +262,7 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 >
 > In particular the linear map $\phi_{\mathbb{C}G}: \mathbb{C}G \to \operatorname{Hom}(\mathbb{C}G, \mathbb{C}G)$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-2|§76.2]]) is injective: an element of $\mathbb{C}G$ that acts by $0$ on the regular representation is $0$.
 >
-> *Source: WS 19.6(2); board 12/2*
+> *Source: WS 19.6(2) · Lecture 37, board*
 
 ^lem-76-6
 
@@ -278,13 +280,13 @@ WS 19.6 shows that an element $x \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$ is z
 *Uses:* [[§76 The Peter–Weyl Theorem#^ex-76-2|Ex. §76.2]], [[§73 The Character Table of S₄#^def-73-2|Def. §73.2]]
 
 > [!proof]+ Second proof of injectivity
-> *(Lecture 12/4, the class's solution of WS 19.6(2).)* Suppose $\phi_{\mathbb{C}G}(x) = \sum_h a_h\,\rho_{\mathbb{C}G}(h) = 0$, so every entry of this matrix is $0$. For $h \in G$, the entry in row $h$ and column $e$ is $a_{he^{-1}} = a_h$ (Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]](2)). Hence $a_h = 0$ for every $h$, and $x = 0$. Equivalently, the $|G|$ permutation matrices $\rho_{\mathbb{C}G}(h)$ are linearly independent.
+> *(Lecture 38, the class's solution of WS 19.6(2).)* Suppose $\phi_{\mathbb{C}G}(x) = \sum_h a_h\,\rho_{\mathbb{C}G}(h) = 0$, so every entry of this matrix is $0$. For $h \in G$, the entry in row $h$ and column $e$ is $a_{he^{-1}} = a_h$ (Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]](2)). Hence $a_h = 0$ for every $h$, and $x = 0$. Equivalently, the $|G|$ permutation matrices $\rho_{\mathbb{C}G}(h)$ are linearly independent.
 
 ^pf-76-6-2
 
 *Uses:* [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]]
 
-In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vector $e_e$ lists the coefficients $a_g$ of $x$. This uses that $G$ acts on itself; for another permutation representation, $\phi_V$ can have a kernel (Example [[§76 The Peter–Weyl Theorem#^ex-76-3|§76.3]]). The class's solution (lecture 12/4, the second proof) reads the same column inside the full pattern of Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]], in which every coefficient occurs once in each row and each column.
+In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vector $e_e$ lists the coefficients $a_g$ of $x$. This uses that $G$ acts on itself; for another permutation representation, $\phi_V$ can have a kernel (Example [[§76 The Peter–Weyl Theorem#^ex-76-3|§76.3]]). The class's solution (Lecture 38, the second proof) reads the same column inside the full pattern of Proposition [[§76 The Peter–Weyl Theorem#^prop-76-5|§76.5]], in which every coefficient occurs once in each row and each column.
 
 > [!theorem] Proposition §76.7: The Peter–Weyl Map Is Injective
 > Let $G$ be a finite group and $x = \sum_g a_ge_g \in \mathbb{C}G$ with $\mathrm{PW}(x) = 0$.
@@ -292,7 +294,7 @@ In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vec
 > 1. $\phi_V(x) = 0$ for every finite-dimensional complex representation $V$ of $G$.
 > 2. $x = 0$.
 >
-> *Source: WS 19.6; board 12/2*
+> *Source: WS 19.6 · Lecture 37, board*
 
 ^prop-76-7
 
@@ -312,7 +314,7 @@ In matrices: the column of $\phi_{\mathbb{C}G}(x)$ that belongs to the basis vec
 > [!theorem] Theorem §76.8: The Peter–Weyl Theorem for Finite Groups
 > Let $G$ be a finite group. The Peter–Weyl map $\mathrm{PW}: \mathbb{C}G \to \bigoplus_i \operatorname{Hom}(S_i, S_i)$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-4|§76.4]]) is an isomorphism of representations of $G \times G$.
 >
-> *Source: WS 19; lecture 12/2*
+> *Source: WS 19 · Lecture 37*
 
 ^thm-76-8
 
@@ -338,7 +340,7 @@ The theorem contains WS 19.3. On the subgroup $G \times \{e\}$ the action on $\m
 >
 > as representations of $G$ (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-2|§70.2]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-76-9
 
@@ -368,7 +370,7 @@ The theorem contains WS 19.3. On the subgroup $G \times \{e\}$ the action on $\m
 > \mathbb{C}G \cong \bigoplus_{i=1}^r \operatorname{Hom}(S_i, S_i) \cong \bigoplus_{i=1}^r S_i^{\oplus \dim S_i}.
 > $$
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-76-10
 
@@ -417,11 +419,11 @@ This is WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposi
 > *WS 19.6 in this example.* Suppose the four entries of $\mathrm{PW}(x)$ vanish. In the adapted basis, $\phi_{\mathbb{C}G}(x)$ is the diagonal matrix with these four entries (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-4|§76.4]]), so it is $0$; this is step (1). The matrix in the permutation basis is then $0$ as well, and its first column is $\phi_{\mathbb{C}G}(x)(e_0) = (a_0, a_1, a_2, a_3)$ (Lemma [[§76 The Peter–Weyl Theorem#^lem-76-6|§76.6]]); so $x = 0$, which is step (2). The lecture chose an abelian group so that all blocks are $1 \times 1$; for $S_3$ the adapted basis gives blocks of sizes $1$, $1$, $2$, $2$ (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]], Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]]).
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-4|§75.4]]; next Example [[§78 Characters Separate Conjugacy Classes#^ex-78-2|§78.2]].
 >
-> *Source: board 12/2*
+> *Source: Lecture 37, board*
 
 ^ex-76-2
 
-**Transcription note (board page 12/2).** The handwritten page has $i$ and $-i$ as the last diagonal entries of $\rho(1)$ and $\rho(3)$, and $-a_3$ in the second entry of $\mathrm{PW}(x)$. The entries are $i^{jk}$, which gives $-i$, $i$ and $-ia_3$; the transcript of the lecture has “one, $i$, negative one, negative $i$” for $\rho(1)$, and the fourth entry on the page, $a_0 - ia_1 - a_2 + ia_3$, agrees with this.
+**Transcription note (board page of Lecture 37).** The handwritten page has $i$ and $-i$ as the last diagonal entries of $\rho(1)$ and $\rho(3)$, and $-a_3$ in the second entry of $\mathrm{PW}(x)$. The entries are $i^{jk}$, which gives $-i$, $i$ and $-ia_3$; the transcript of the lecture has “one, $i$, negative one, negative $i$” for $\rho(1)$, and the fourth entry on the page, $a_0 - ia_1 - a_2 + ia_3$, agrees with this.
 
 *(Not from class.)* A direct check of injectivity in Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]]: the four entries of $\mathrm{PW}(x)$ are the products of the rows of the matrix $(i^{jk})_{0 \leq k, j \leq 3}$ with $(a_0, a_1, a_2, a_3)$, and this matrix is invertible, because its rows $\chi_0, \ldots, \chi_3$ are orthogonal for $\langle \chi, \psi \rangle = \sum_j \chi(j)\,\overline{\psi(j)}$ (Lemma [[§72 Representations of Cyclic Groups#^lem-72-9|§72.9]]). The map $x \mapsto \mathrm{PW}(x)$ for a cyclic group is called the discrete Fourier transform.
 
@@ -447,7 +449,7 @@ This is WS 19.3 (Proposition [[§75 The Regular Representation and Its Decomposi
 > This does not contradict WS 19.6: $x$ is not in the kernel of $\mathrm{PW}$. On the sign representation (Example [[§61 Representations and Subrepresentations#^ex-61-2|§61.2]]) it acts by $\phi_{\mathrm{sign}}(x) = \big[\sum_g \operatorname{sgn}(g)^2\big] = [6]$. It is invisible in $V$ because $V$ is the direct sum of the trivial representation and $U$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]], Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]]), in which the sign representation does not occur; and $\phi_{\mathrm{triv}}(x) = \big[\sum_g \operatorname{sgn}(g)\big] = [0]$ and $\phi_U(x) = 0$, because it is the restriction of $\phi_V(x) = 0$ to the subrepresentation $U$.
 > *$S_3$ thread:* previous Example [[§76 The Peter–Weyl Theorem#^ex-76-1|§76.1]]; next Example [[§77 Frobenius's Group Determinant#^ex-77-1|§77.1]].
 >
-> *Source: board 12/2*
+> *Source: Lecture 37, board*
 
 ^ex-76-3
 

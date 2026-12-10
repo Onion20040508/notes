@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§70 Schur's Lemma and Multiplicities]] · ↑ [[· 12 Characters]] · [[§72 Representations of Cyclic Groups]] →
 
-*Source: Lecture and Worksheet 18, *The character table* (Wed Nov 18): WS 18.1–18.4, from handwritten notes of the board; lecture of Mon Nov 23 (Proposition [[§71 The Character Table#^prop-71-11|§71.11]]); Problem Set 12, Problem 12.1 (submitted), in the last subsection.*
+*Stage: characters — Under a pairing of class functions the rows of the character table are orthogonal. So characters of distinct simple representations are linearly independent, there are at most as many simples as conjugacy classes, and a representation is determined by its character.*
+
+*Source: Lecture and Worksheet 18, *The character table* (Lecture 33): WS 18.1–18.4, from handwritten notes of the board; Lecture 35 (Proposition [[§71 The Character Table#^prop-71-11|§71.11]]); Problem Set 12, Problem 12.1 (submitted), in the last subsection.*
 
 Throughout this section $G$ is a finite group, $k$ is a field containing $\mathbb{Q}$, and all representations are finite-dimensional representations of $G$ over $k$. The first two problems of Worksheet 18 are results that are already proved, and each of them shortens the character table.
 
@@ -24,7 +26,7 @@ The result is the character table of Definition [[§67 Characters of Representat
 
 ![[m493-71-1.svg]]
 
-*(Board 11/18.)* The shape of a character table.
+*(Lecture 33, board.)* The shape of a character table.
 
 Worksheet 18 prints the character table of $S_3$ as an example. It consists of the first three rows of the table in Example [[§67 Characters of Representations#^ex-67-1|§67.1]]; the worksheet writes $W$ for the representation $\{(x_1, x_2, x_3) : x_1 + x_2 + x_3 = 0\}$, which these notes call $U$.
 
@@ -39,15 +41,15 @@ Worksheet 18 prints the character table of $S_3$ as an example. It consists of t
 >
 > The class functions form a vector space over $k$ with pointwise addition and scalar multiplication, written $\operatorname{Cl}(G)$.
 >
-> *Source: board 11/18*
+> *Source: Lecture 33, board*
 
 ^def-71-1
 
-*Source note.* Board 11/18, as the space $X$ of functions from the set of conjugacy classes of $G$ to $k$.
+*Source note.* Lecture 33, board, as the space $X$ of functions from the set of conjugacy classes of $G$ to $k$.
 
 A class function is the same thing as a function on the set of conjugacy classes: its value on a class is its common value on the elements of the class. This is how the board describes the space. By WS 18.1 (Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)), the [[§67 Characters of Representations#^def-67-1|character]] $\chi_V$ of every representation is a class function.
 
-**Transcription note (board 11/18).** The board calls the space of class functions $X$. These notes write $\operatorname{Cl}(G)$, because $X$ already denotes a matrix or a linear map in [[§68 Homomorphisms Between Representations|§68]].
+**Transcription note (Lecture 33, board).** The board calls the space of class functions $X$. These notes write $\operatorname{Cl}(G)$, because $X$ already denotes a matrix or a linear map in [[§68 Homomorphisms Between Representations|§68]].
 
 > [!theorem] Proposition §71.1: The Dimension of the Space of Class Functions
 > Let $G$ be a finite group with [[§33 Conjugacy Classes#^def-33-1|conjugacy classes]] $\operatorname{Conj}(g_1), \ldots, \operatorname{Conj}(g_c)$. For $1 \leq i \leq c$ let $\delta_i: G \to k$ be the function with $\delta_i(g) = 1$ for $g \in \operatorname{Conj}(g_i)$ and $\delta_i(g) = 0$ otherwise. Then $\delta_1, \ldots, \delta_c$ is a basis of $\operatorname{Cl}(G)$ (Definition [[§71 The Character Table#^def-71-1|§71.1]]). In particular
@@ -58,7 +60,7 @@ A class function is the same thing as a function on the set of conjugacy classes
 >
 > the number of conjugacy classes of $G$.
 >
-> *Source: board 11/18*
+> *Source: Lecture 33, board*
 
 ^prop-71-1
 
@@ -81,7 +83,7 @@ A class function is the same thing as a function on the set of conjugacy classes
 > 1. If $f: G \to k$ is a [[§71 The Character Table#^def-71-1|class function]], then $\displaystyle\sum_{g \in G} f(g) = \sum_{i=1}^c |\operatorname{Conj}(g_i)|\,f(g_i)$.
 > 2. If $\alpha$ and $\beta$ are class functions, then so is $g \mapsto \alpha(g^{-1})\,\beta(g)$.
 >
-> *Source: board 11/18; WS 18.3*
+> *Source: Lecture 33, board · WS 18.3*
 
 ^lem-71-2
 
@@ -105,7 +107,7 @@ A class function is the same thing as a function on the set of conjugacy classes
 > \langle \alpha, \beta \rangle = \frac{1}{|G|}\sum_{i=1}^c |\operatorname{Conj}(g_i)|\,\alpha(g_i^{-1})\,\beta(g_i) \in k.
 > $$
 >
-> *Source: board 11/18*
+> *Source: Lecture 33, board*
 
 ^def-71-2
 
@@ -118,7 +120,7 @@ A class function is the same thing as a function on the set of conjugacy classes
 >
 > In particular the pairing does not depend on the choice of the representatives $g_i$.
 >
-> *Source: board 11/18*
+> *Source: Lecture 33, board*
 
 ^lem-71-3
 
@@ -137,14 +139,14 @@ Worksheet 18 calls the pairing “the correct inner product” for the rows of t
 > 1. $\langle c\alpha + c'\alpha', \beta \rangle = c\,\langle \alpha, \beta \rangle + c'\,\langle \alpha', \beta \rangle$ and $\langle \beta, c\alpha + c'\alpha' \rangle = c\,\langle \beta, \alpha \rangle + c'\,\langle \beta, \alpha' \rangle$;
 > 2. $\langle \alpha, \beta \rangle = \langle \beta, \alpha \rangle$.
 >
-> *Source: board 11/18*
+> *Source: Lecture 33, board*
 
 ^prop-71-4
 
 > [!proof]+ Proof
 > *(The board claimed the symmetry; part (1) is not from class.)* **(1)** Each term $\alpha(g^{-1})\beta(g)$ of the sum is a product of one value of the first function and one value of the second.
 >
-> **(2)** *(Board 11/18.)* Inversion $g \mapsto g^{-1}$ is a bijection of $G$. Substituting $h = g^{-1}$,
+> **(2)** *(Lecture 33, board.)* Inversion $g \mapsto g^{-1}$ is a bijection of $G$. Substituting $h = g^{-1}$,
 >
 > $$
 > \langle \alpha, \beta \rangle = \frac{1}{|G|}\sum_{g \in G} \alpha(g^{-1})\,\beta(g) = \frac{1}{|G|}\sum_{h \in G} \alpha(h)\,\beta(h^{-1}) = \langle \beta, \alpha \rangle.
@@ -161,7 +163,7 @@ Worksheet 18 calls the pairing “the correct inner product” for the rows of t
 >
 > with the pairing of Definition [[§71 The Character Table#^def-71-2|§71.2]].
 >
-> *Source: board 11/18, the first step of WS 18.3*
+> *Source: Lecture 33, board, the first step of WS 18.3*
 
 ^cor-71-5
 
@@ -183,7 +185,7 @@ Worksheet 18 calls the pairing “the correct inner product” for the rows of t
 > 2. $\langle \chi_V, \chi_V \rangle = 1$ (Definition [[§71 The Character Table#^def-71-2|§71.2]]);
 > 3. $\displaystyle\frac{1}{|G|}\sum_{g \in G} |\chi_V(g)|^2 = 1$.
 >
-> *Source: board 12/9*
+> *Source: Lecture 40, board*
 
 ^cor-71-6
 
@@ -206,7 +208,7 @@ The direction (2) $\Rightarrow$ (1) holds over any field containing $\mathbb{Q}$
 > 1. Over $\mathbb{R}$, $\chi_V(g^{-1}) = \chi_V(g)$ (Proposition [[§67 Characters of Representations#^prop-67-8|§67.8]]), so $\langle \chi_V, \chi_W \rangle = \frac{1}{|G|}\sum_i |\operatorname{Conj}(g_i)|\,\chi_V(g_i)\,\chi_W(g_i)$: the dot product of the two rows, with each column weighted by the size of its conjugacy class, divided by $|G|$. For $S_3$ the weights $1$, $3$, $2$ give the dot products of the element-by-element table of Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]], divided by $6$.
 > 2. Over $\mathbb{C}$, $\chi_V(g^{-1}) = \overline{\chi_V(g)}$ (Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]), so $\langle \chi_V, \chi_W \rangle = \frac{1}{|G|}\sum_i |\operatorname{Conj}(g_i)|\,\overline{\chi_V(g_i)}\,\chi_W(g_i)$. On characters this agrees with a Hermitian form (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-2|§64.2]]), although the pairing itself is bilinear, with $g^{-1}$ in place of a complex conjugation.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-71-1
 
@@ -229,7 +231,7 @@ The next result restates Character Sums for Simple Representations (Proposition 
 > \langle \chi_U, \chi_V \rangle = \begin{cases} 1 & \text{if } U \cong V, \\ 0 & \text{if } U \not\cong V. \end{cases}
 > $$
 >
-> *Source: WS 18.3; board 11/18*
+> *Source: WS 18.3 · Lecture 33, board*
 
 ^prop-71-7
 
@@ -261,7 +263,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 >
 > then $a_1 = a_2 = \cdots = a_r = 0$. In other words, the rows of the [[§67 Characters of Representations#^def-67-2|character table]] are linearly independent.
 >
-> *Source: WS 18.4(1); board 11/18*
+> *Source: WS 18.4(1) · Lecture 33, board*
 
 ^prop-71-8
 
@@ -280,7 +282,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 
 *Uses:* [[§71 The Character Table#^def-71-2|Def. §71.2]], [[§71 The Character Table#^prop-71-4|§71.4]], [[§71 The Character Table#^prop-71-7|§71.7]]
 
-**Transcription note (board 11/18, WS 18.4).** The board writes the last step as $\langle \sum_j a_j\chi_{S_j}, \chi_{S_i} \rangle = a_i = 0$, which is the case $\dim\operatorname{Hom}_G(S_i, S_i) = 1$, for instance $k = \mathbb{C}$; in general the factor $\dim\operatorname{Hom}_G(S_i, S_i)$ appears, and it is not zero. Worksheet 18.4 says “nonisomorphic representations” in (1) and (2); simple representations are meant, as in the sentence before the problem. Without simplicity (1) is false: for $S_3$ the representations $\mathrm{triv}$, $U$ and $\mathbb{R}^3$ are pairwise non-isomorphic, and $\chi_{\mathbb{R}^3} - \chi_{\mathrm{triv}} - \chi_U = 0$ (Example [[§67 Characters of Representations#^ex-67-1|§67.1]]).
+**Transcription note (Lecture 33, board, WS 18.4).** The board writes the last step as $\langle \sum_j a_j\chi_{S_j}, \chi_{S_i} \rangle = a_i = 0$, which is the case $\dim\operatorname{Hom}_G(S_i, S_i) = 1$, for instance $k = \mathbb{C}$; in general the factor $\dim\operatorname{Hom}_G(S_i, S_i)$ appears, and it is not zero. Worksheet 18.4 says “nonisomorphic representations” in (1) and (2); simple representations are meant, as in the sentence before the problem. Without simplicity (1) is false: for $S_3$ the representations $\mathrm{triv}$, $U$ and $\mathbb{R}^3$ are pairwise non-isomorphic, and $\chi_{\mathbb{R}^3} - \chi_{\mathrm{triv}} - \chi_U = 0$ (Example [[§67 Characters of Representations#^ex-67-1|§67.1]]).
 
 > [!theorem] Corollary §71.9: At Most as Many Simple Representations as Conjugacy Classes
 > Let $G$ be a finite group with $c$ [[§33 Conjugacy Classes#^def-33-1|conjugacy classes]] and $k$ a field containing $\mathbb{Q}$. If $S_1, \ldots, S_r$ are finite-dimensional [[§65 Simple Representations#^def-65-1|simple]] representations of $G$ over $k$ with $S_i \not\cong S_j$ for $i \neq j$, then
@@ -291,7 +293,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 >
 > So, up to isomorphism, $G$ has at most $c$ finite-dimensional simple representations over $k$.
 >
-> *Source: WS 18.4(2); board 11/18*
+> *Source: WS 18.4(2) · Lecture 33, board*
 
 ^cor-71-9
 
@@ -305,7 +307,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 > [!theorem] Corollary §71.10: A Complete List of Simple Representations
 > Let $G$ be a finite group with $c$ conjugacy classes and $k$ a field containing $\mathbb{Q}$. If $S_1, \ldots, S_c$ are $c$ pairwise non-isomorphic simple representations of $G$ over $k$, then every finite-dimensional simple representation of $G$ over $k$ is isomorphic to exactly one $S_i$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-71-10
 
@@ -323,7 +325,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 > 2. $\langle \chi_V, \chi_{S_i} \rangle = a_i\,\langle \chi_{S_i}, \chi_{S_i} \rangle$, and $\langle \chi_{S_i}, \chi_{S_i} \rangle = \dim\operatorname{Hom}_G(S_i, S_i)$ is a positive integer; so $a_i = \langle \chi_V, \chi_{S_i} \rangle / \langle \chi_{S_i}, \chi_{S_i} \rangle$;
 > 3. $\langle \chi_V, \chi_V \rangle = \sum_{i=1}^r a_i^2\,\langle \chi_{S_i}, \chi_{S_i} \rangle$.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^prop-71-11
 
@@ -349,7 +351,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 > [!theorem] Corollary §71.12: Representations with the Same Character Are Isomorphic
 > Let $G$ be a finite group and $k$ a field containing $\mathbb{Q}$. If $V$ and $W$ are finite-dimensional representations of $G$ over $k$ with $\chi_V = \chi_W$ (Definition [[§67 Characters of Representations#^def-67-1|§67.1]]), then $V \cong W$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-71-12
 
@@ -394,7 +396,7 @@ Orthogonality limits, for the first time, the number of simple representations o
 >
 > *$S_3$ thread:* previous Example [[§70 Schur's Lemma and Multiplicities#^ex-70-3|§70.3]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-71-1
 
@@ -523,7 +525,7 @@ Problem Set 12 counts the homomorphisms from a permutation representation to its
 > \mathbb{C}X = \mathbb{C}u \oplus V_X.
 > $$
 >
-> *Source: PS 12.1 (stated); proof not from class*
+> *Source: PS 12.1 (stated) · proof not from lecture*
 
 ^lem-71-14
 
@@ -607,7 +609,7 @@ For a transitive action the converse holds.
 > [!theorem] Corollary §71.16: For a Transitive Action, $V_X$ Is Simple Exactly When the Pairs Form One Orbit
 > Let $G$ be a finite group acting transitively on a finite set $X$, and let $X_2$ be as in Proposition [[§71 The Character Table#^prop-71-15|§71.15]]. Then $V_X$ is simple if and only if $G$ has a single orbit on $X_2$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-71-16
 
@@ -636,6 +638,6 @@ For a transitive action the converse holds.
 > 2. *$A_4$ on $\{1, 2, 3, 4\}$.* Given $(a, b), (c, d) \in X_2$, choose $g \in A_4$ with $ga = c$ ($A_4$ is transitive, since it contains $(1\,2)(3\,4)$, $(1\,3)(2\,4)$, $(1\,4)(2\,3)$). The elements of $A_4$ fixing $c$ are the identity and the two $3$-cycles on the other three points, which move $gb \neq c$ to any of those points, in particular to $d$. So $V_X$ is simple: this is the three-dimensional simple representation of PS 11.2(3) (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-10|§74.10]]).
 > 3. *$\mathbb{Z}/3\mathbb{Z}$ on itself by addition.* It is transitive, but $X_2$ has the two orbits $\{(x, x + 1)\}$ and $\{(x, x + 2)\}$, of three pairs each. So $V_X$ is not simple (Corollary [[§71 The Character Table#^cor-71-16|§71.16]]); indeed it is the sum of the two lines on which $1$ acts by $e^{2\pi i/3}$ and by $e^{4\pi i/3}$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-71-3

@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Thread: functionals. Reduction to the real case through real parts.*
 
+*Lecture 3.*
+
 For a complex linear space the inequality $\ell(y) \le p(y)$ makes no sense, since $\ell(y)$ is complex; the correct hypothesis and conclusion use the modulus, and the homogeneity of $p$ must be strengthened to complex scalars.
 
 > [!theorem] Lemma §9.1: Consequences of Complex Homogeneity

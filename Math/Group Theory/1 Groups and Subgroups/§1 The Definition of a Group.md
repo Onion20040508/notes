@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ↑ [[· 1 Groups and Subgroups]] · [[§2 First Consequences of the Axioms]] →
 
+*Stage: groups — A group is a set with an associative operation, an identity and inverses; it is abelian when the operation also commutes. Generalized associativity lets products be written without parentheses.*
+
 *Reference: Pinter Ch. 2 (operations), Ch. 3 (the definition of groups).*
 
 > [!definition] Definition §1.1: Group
@@ -16,6 +18,8 @@ tags: [group-theory, math493]
 > 3. **(Associativity)** For all $g_1, g_2, g_3 \in G$, we have $(g_1 \ast  g_2) \ast  g_3 = g_1 \ast  (g_2 \ast  g_3)$.
 >
 > *Source: WS 1*
+>
+> *Pinter: Chapter 3*
 
 ^def-1-1
 
@@ -28,6 +32,8 @@ tags: [group-theory, math493]
 > A group $G$ is **abelian** (or **commutative**) if $a \ast  b = b \ast  a$ for all $a, b \in G$. Commutativity is *not* one of the group axioms; groups such as $S_n$ ($n \geq 3$) and $GL_n(k)$ ($n \geq 2$) are non-abelian.
 >
 > *Source: WS 3*
+>
+> *Pinter: Chapter 3*
 
 ^def-1-2
 
@@ -37,7 +43,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Notation
 > Depending on context, we may denote $*$ by $*$, $\times$, $\cdot$, or no symbol at all, and the identity has been written $1$ (Worksheet 1), $e$ (lectures), or $\operatorname{Id}$. These notes write $e$, and $e_G$, $e_H$, … whenever more than one group is in play. When the operation is written additively ($+$), the identity is written $0$ and the inverse of $g$ is written $-g$. Additive notation is used only for abelian groups (Worksheet 3: “we never use these notations for a non-abelian group”), so the symbol $+$ itself signals commutativity.
 >
-> *Source: WS 1; WS 3*
+> *Source: WS 1 · WS 3*
 
 ^rem-1-1
 
@@ -47,7 +53,9 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §1.1: Generalized Associativity
 > For any $g_1, \ldots, g_n \in G$, all ways of parenthesizing the product $g_1 * g_2 * \cdots * g_n$ give the same element. Consequently parentheses may be omitted from products, as they are from now on.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 4*
 
 ^prop-1-1
 
@@ -66,6 +74,6 @@ tags: [group-theory, math493]
 > [!remark] Remark: Comparison with MATH 590
 > This is the same definition as in the algebra-prerequisites section of the topology notes ([[§26 Algebra Prerequisites꞉ Groups#^def-26-1|590 Def. §26.1]]), with the axioms listed in a different order. [[§2 First Consequences of the Axioms|WS 1.1–1.4]] below establish the basic uniqueness and cancellation facts, which appeared as [[§26 Algebra Prerequisites꞉ Groups#^rem-26-2|remarks in the 590 notes]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-1-2

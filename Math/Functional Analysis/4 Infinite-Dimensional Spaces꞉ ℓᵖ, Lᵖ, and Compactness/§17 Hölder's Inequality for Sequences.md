@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Tools. Hölder's inequality, from Young's.*
 
+*Lectures 4 and 5.*
+
 > [!definition] Definition §17.1: The Sequence Space $\ell$
 > Let $\ell$ denote the set of all infinite sequences $a = (a_1, a_2, \ldots)$ with $a_i \in \mathbb{F}$ ($= \mathbb{R}$ or $\mathbb{C}$). With termwise addition and scalar multiplication, $\ell$ is a linear space.
 

@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Examples revisited. Which maps between the course's spaces are bounded, and the duals of $L^p$ and $\ell^2$.*
 
+*Examples from the chapter's lectures, collected here.*
+
 ## ℝⁿ
 
 Every linear map out of a finite-dimensional space is bounded, so on $\mathbb{R}^n$ boundedness is automatic; a bilinear form on $\mathbb{R}^n$ is a matrix, $B(x, y) = (x, Ay)$, the finite-dimensional model of [[§32 Sesquilinear Forms and the Lax–Milgram Theorem#^thm-32-1|bounded forms as operators]].

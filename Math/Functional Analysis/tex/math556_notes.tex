@@ -181,8 +181,10 @@
 % Example numbering; redefined in the Techniques appendix to T1, T2, ...
 \newcommand{\exboxnum}{\arabic{section}.\arabic{excounter}}
 % Reference line to Lax, Functional Analysis, at the foot of a box
-\newcommand{\srcline}[1]{\par\smallskip\hfill{\footnotesize\itshape Source: #1}}
-\newcommand{\laxref}[1]{\par\smallskip\hfill{\footnotesize\itshape Lax: #1}}
+\newcommand{\srcline}[1]{\par\smallskip{\raggedleft\footnotesize\textit{Source: #1}\par}}
+\newcommand{\laxref}[1]{\par\smallskip{\raggedleft\footnotesize\textsc{Lax}:\ #1\par}}
+% Proof environment (house style, as in 591 and 493)
+\renewenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\hfill$\square$\par\vspace{5pt}}
 % Roadmap marker: stage / thread line at the head of each section
 \newcommand{\roadmark}[2]{\par\noindent{\small\textsc{#1}\quad\textit{#2}}\par\medskip}
 
@@ -193,8 +195,8 @@
 % DOCUMENT INFO
 % ============================================================================
 \title{\textbf{MATH 556: Applied Functional Analysis} \\ \large Lecture Notes}
-\author{University of Michigan}
-\date{Fall 2026}
+\author{Tianshuo Wang}
+\date{Fall 2026 \\ \small Instructor: Sijue Wu}
 
 \begin{document}
 
@@ -293,11 +295,13 @@ Solid arrows follow a thread from one stage to the next; dashed red arrows mark 
 
 \chapter{Linear Spaces}
 
-Functional analysis is, in short, infinite-dimensional linear algebra. In finite dimensions the basic operation is summation; in infinite dimensions it is integration, and passing from finite to infinite dimension introduces genuine differences that the course will emphasize. We begin with the purely algebraic notions, with no topology yet.
+\textit{Lecture 1.} Functional analysis is, in short, infinite-dimensional linear algebra. In finite dimensions the basic operation is summation; in infinite dimensions it is integration, and passing from finite to infinite dimension introduces genuine differences that the course will emphasize. We begin with the purely algebraic notions, with no topology yet.
 
 \section{Linear Spaces}\label{sec:lin-spaces}
 
 \roadmark{Stage: algebra}{Threads: dimension. The vocabulary of the course; only finite sums exist (\S\ref{subsec:span}).}
+
+\textit{Lecture 1.}
 
 \subsection{Definition and Examples}
 
@@ -503,6 +507,8 @@ The sums in the span are finite. We do not, at this point, know how to form an i
 \section{Quotient Spaces and Complements}\label{sec:quotients-complements}
 
 \roadmark{Stage: algebra}{Threads: dimension. The quotient stands in for an orthogonal complement until \ref{sec:projection}.}
+
+\textit{Lecture 1.}
 
 \subsection{Quotient Spaces}\label{subsec:quotient}
 
@@ -764,6 +770,8 @@ By (2) and (3), $Y + Y^\perp = Y + \{0\} = Y \neq \ell^2$.
 
 \roadmark{Stage: algebra}{Threads: functionals, convexity. Introduces the two objects that Chapter 2 connects.}
 
+\textit{Lecture 1.}
+
 \subsection{Linear Maps and Isomorphisms}
 
 \begin{defbox}[Linear Map]\boxlabel{def:linear-map}
@@ -881,6 +889,8 @@ On $\mathbb{R}^n$ linear functionals are completely explicit because a basis is 
 
 \roadmark{Stage: algebra}{Examples revisited. Where $\mathbb{R}^n$ and $\ell^2$ appear in Chapter~1; each part ends with the space's other appearances.}
 
+\textit{Examples from the chapter's lectures, collected here.}
+
 \subsection{$\mathbb{R}^n$ and the Plane}
 
 Chapter~1 uses $\mathbb{R}^n$, mostly the plane, as the picture for each algebraic notion. Example~\ref{ex:rn} is the model linear space and Example~\ref{ex:r-oplus-r2-r3} the model direct sum. In $\mathbb{R}^2$ a span is a line (Example~\ref{ex:span-single-vector}), a quotient is the family of parallel translates of a line (Example~\ref{ex:geometry-equivalence-classes}, read as an orthogonal complement in the remark \emph{Quotients and Orthogonal Complements} in \ref{sec:quotients-complements}), a complement is any other line (Example~\ref{ex:complements-line-plane}), and a convex hull fills in a star (Example~\ref{ex:convex-hull-star}). Example~\ref{ex:functionals-rn} shows that every linear functional on $\mathbb{R}^n$ is a dot product; the remark \emph{Why Abstract Tools are Needed} in \ref{sec:maps-convex} says why a general space needs Hahn--Banach instead.
@@ -900,11 +910,13 @@ $\ell^2$ appears once, before it is defined: in Example~\ref{ex:r1-finitely-supp
 
 \chapter{The Hahn--Banach Theorem}
 
-On $\mathbb{R}^n$ every linear functional is $x \mapsto a \cdot x$, and there is nothing to construct. On a general linear space there is no basis to hand and no formula for a single nonzero functional; the Hahn--Banach theorem is the device that produces them. Everything in this chapter is still pure algebra and convexity --- there is no norm and no limit anywhere --- and the only notion resembling analysis is the algebraic interior point of \ref{sec:gauge}. The chapter states the extension theorem (\ref{sec:hb-statement}) and proves it by a one-step extension followed by Zorn's lemma (\ref{sec:hb-proof}); translates between convex sets and positive homogeneous subadditive functions through the gauge (\ref{sec:gauge}); combines the two in the hyperplane separation theorem (\ref{sec:separation}); and extends the theorem to complex scalars (\ref{sec:hb-complex}).
+\textit{Lectures 1--3.} On $\mathbb{R}^n$ every linear functional is $x \mapsto a \cdot x$, and there is nothing to construct. On a general linear space there is no basis to hand and no formula for a single nonzero functional; the Hahn--Banach theorem is the device that produces them. Everything in this chapter is still pure algebra and convexity --- there is no norm and no limit anywhere --- and the only notion resembling analysis is the algebraic interior point of \ref{sec:gauge}. The chapter states the extension theorem (\ref{sec:hb-statement}) and proves it by a one-step extension followed by Zorn's lemma (\ref{sec:hb-proof}); translates between convex sets and positive homogeneous subadditive functions through the gauge (\ref{sec:gauge}); combines the two in the hyperplane separation theorem (\ref{sec:separation}); and extends the theorem to complex scalars (\ref{sec:hb-complex}).
 
 \section{Statement and Motivation}\label{sec:hb-statement}
 
 \roadmark{Stage: algebra}{Thread: functionals. The extension problem, with $\ell$ dominated by a positive homogeneous subadditive $p$.}
+
+\textit{Lecture 1.}
 
 \subsection{Positive Homogeneous Subadditive Functions}
 
@@ -929,7 +941,7 @@ If $p : X \to \mathbb{R}$ is positive homogeneous, then $p(0) = 0$.
 \begin{proof}
 Take any $x \in X$. Positive homogeneity with $a = 0$ (allowed, since $a \ge 0$) gives
 \[
-p(0) = p(0 \cdot x) = 0 \cdot p(x) = 0. \qedhere
+p(0) = p(0 \cdot x) = 0 \cdot p(x) = 0.
 \]
 \end{proof}
 
@@ -1060,6 +1072,8 @@ Linear functionals are thus directly tied to geometry: a linear functional and a
 \section{Proof of the Hahn--Banach Theorem}\label{sec:hb-proof}
 
 \roadmark{Stage: algebra}{Thread: functionals. One-step extension, then Zorn's lemma.}
+
+\textit{Lecture 2.}
 
 \subsection{Why Linear Functionals}
 
@@ -1224,6 +1238,8 @@ Lemma~\ref{lem:one-step} contains all the analysis; Zorn's lemma only says ``rep
 \section{Convex Sets and the Gauge}\label{sec:gauge}
 
 \roadmark{Stage: algebra}{Thread: convexity. Convex sets and positive homogeneous subadditive functions are two descriptions of one object.}
+
+\textit{Lectures 2 and 3.}
 
 The three functions $p_1, p_2, p_3$ on $\mathbb{R}^n$ each came with a convex set $\{p < 1\}$. This is the beginning of a two-way correspondence between positive homogeneous subadditive functions and convex sets, which is what makes Hahn--Banach a geometric theorem.
 
@@ -1614,6 +1630,8 @@ The corollary is the converse to Proposition~\ref{prop:sublevel-convex}: the set
 
 \roadmark{Stage: algebra}{Threads meet: functionals $\times$ convexity. Hahn--Banach applied to a gauge.}
 
+\textit{Lecture 3.}
+
 This is the first application of Hahn--Banach, and the reason the theorem was stated with a general $p$ rather than a norm: the $p$ that gets used is the gauge of a convex set. Recall (Definitions~\ref{def:hyperplane} and~\ref{def:half-space}) that for a nonzero linear functional $\ell : X \to \mathbb{R}$ and $c \in \mathbb{R}$, $\{\ell = c\}$ is a hyperplane and $\{\ell < c\}$, $\{\ell > c\}$ are the two half-spaces it bounds; in $\mathbb{R}^n$, with $\ell(x) = a \cdot x$, which side is ``$> c$'' is determined by the direction of $a$.
 
 \begin{thmbox}[{{Hyperplane Separation; Geometric Hahn--Banach}}]\boxlabel{thm:separation}
@@ -1653,7 +1671,7 @@ which is the claim with $c_0 = 1$ and $L$ in the role of the functional in the s
 
 \textbf{Step 4: The general case.} (Left as an exercise in lecture; written out here.) If $0 \notin K$, pick any $x_1 \in K$ and translate: $K' = K - x_1 = \{ x - x_1 : x \in K \}$. Translation preserves convexity, sends interior points to interior points (the definition of interior point involves only differences $x_0 + ty$), and sends $x_1$ to $0$, so $K'$ is convex with every point interior and $0 \in K'$; also $y_0 - x_1 \notin K'$. Steps 2--3 give a linear $L : X \to \mathbb{R}$ with $L(y_0 - x_1) = 1$ and $L(x - x_1) < 1$ for all $x \in K$. By linearity, with $c_0 = 1 + L(x_1)$,
 \[
-L(y_0) = c_0, \qquad L(x) < c_0 \quad \text{for all } x \in K. \qedhere
+L(y_0) = c_0, \qquad L(x) < c_0 \quad \text{for all } x \in K.
 \]
 \end{proof}
 
@@ -1696,6 +1714,8 @@ The statement is Lax's Theorem~5, including the hypothesis that $K$ is nonempty,
 \section{The Complex Hahn--Banach Theorem}\label{sec:hb-complex}
 
 \roadmark{Stage: algebra}{Thread: functionals. Reduction to the real case through real parts.}
+
+\textit{Lecture 3.}
 
 For a complex linear space the inequality $\ell(y) \le p(y)$ makes no sense, since $\ell(y)$ is complex; the correct hypothesis and conclusion use the modulus, and the homogeneity of $p$ must be strengthened to complex scalars.
 
@@ -1789,7 +1809,7 @@ L(ax) = \operatorname{Re} L(ax) = U(ax).
 \]
 Now apply the bound from Step 3 to the vector $ax$, then homogeneity (1) of $p$:
 \[
-|L(x)| = L(ax) = U(ax) \le p(ax) = |a|\,p(x) = p(x). \qedhere
+|L(x)| = L(ax) = U(ax) \le p(ax) = |a|\,p(x) = p(x).
 \]
 \end{proof}
 
@@ -1829,6 +1849,8 @@ Step 5 is the only place the complex structure does real work. For an arbitrary 
 
 \roadmark{Stage: algebra}{Examples revisited. $\mathbb{R}^n$ in Chapter~2: the three norms before norms are defined.}
 
+\textit{Examples from the chapter's lectures, collected here.}
+
 \subsection{$\mathbb{R}^n$ and Its Unit Balls}
 
 Chapter~2 meets the three standard norms of $\mathbb{R}^n$ before norms are defined, as the positive homogeneous subadditive functions $p_1, p_2, p_3$ of Example~\ref{ex:three-p}; their sets $\{p < 1\}$ in the plane are the disk, the square and the diamond (Example~\ref{ex:p-sets}). The level sets of $\ell(x) = a \cdot x$ are the hyperplanes and half-spaces of the separation theorem (Example~\ref{ex:level-sets-linear-functionals-rn}). The gauge reads the picture backwards: the gauge of a half-plane vanishes on a whole half-plane (Example~\ref{ex:gauge-vanishing-off-origin}), the gauge of the unit disk is the Euclidean length (Example~\ref{ex:gauge-unit-disk}), and the gauge of a square is a multiple of the maximum norm (Example~\ref{ex:gauge-square}).
@@ -1846,7 +1868,7 @@ Chapter~2 meets the three standard norms of $\mathbb{R}^n$ before norms are defi
 
 \chapter{Normed Linear Spaces}
 
-So far $X$ has had only linear structure, and the Hahn--Banach theorem is the most one can say. The next layer of structure is a notion of length. With it come distance, convergence, Cauchy sequences, and completeness, and the objects of the course (Banach spaces) can finally be defined. This lecture follows Lax's book.
+\textit{Lectures 4--6.} So far $X$ has had only linear structure, and the Hahn--Banach theorem is the most one can say. The next layer of structure is a notion of length. With it come distance, convergence, Cauchy sequences, and completeness, and the objects of the course (Banach spaces) can finally be defined. This lecture follows Lax's book.
 
 \begin{notebox}[Notation]\label{note:notation-4}
 On the board norms are written $|x|$. These notes use $\|x\|$, reserving $|\cdot|$ for the modulus of a scalar; the two appear side by side in the homogeneity axiom.
@@ -1855,6 +1877,8 @@ On the board norms are written $|x|$. These notes use $\|x\|$, reserving $|\cdot
 \section{Normed Linear Spaces}\label{sec:normed}
 
 \roadmark{Stage: norms}{Thread: convexity. A norm is a symmetric gauge (Proposition~\ref{prop:norm-gauge}); with it come distance, convergence and closed sets.}
+
+\textit{Lecture 4.}
 
 \subsection{Definition and Examples}
 
@@ -2137,6 +2161,8 @@ The definition of interior point tests one line at a time, and the parabola appr
 
 \roadmark{Stage: norms}{Thread: completeness. Cauchy sequences, Banach spaces, and the completion.}
 
+\textit{Lecture 4.}
+
 \subsection{Complete Spaces and Banach Spaces}
 
 \begin{defbox}[Complete Metric Space]\boxlabel{def:complete-metric-space}
@@ -2379,6 +2405,8 @@ In $M = (0,1)$ the Cauchy sequence $x_n = 1/n$ ($n \ge 2$) heads for $0$, which 
 \section{The Completion of a Normed Space}\label{sec:completion-normed}
 
 \roadmark{Stage: norms}{Thread: completeness. The completion of a normed space is a Banach space, and in practice it can be written down as a concrete space.}
+
+\textit{Lectures 4 and 6.}
 
 \subsection{Completion of a Normed Linear Space}
 
@@ -2717,6 +2745,8 @@ so $\varphi'$ is not differentiable at $c$, and $\varphi \notin C^2([a,b])$.
 
 \roadmark{Stage: norms}{Thread: dimension. In finite dimensions all norms are equivalent (Theorem~\ref{prop:norms-equiv}); subspaces, direct sums and quotients acquire norms.}
 
+\textit{Lecture 4.}
+
 The constructions of Chapter 1 --- subspaces, direct sums, quotients --- each acquire a natural norm. The first two are immediate; the quotient requires a hypothesis and a proof.
 
 \subsection{Equivalent Norms}\label{subsec:equiv-norms}
@@ -3006,6 +3036,8 @@ Well-definedness, homogeneity and subadditivity were proved in Theorem~\ref{thm:
 
 \roadmark{Stage: norms}{Examples revisited. $\mathbb{R}^n$, $C[a,b]$ and, ahead of its definition, $\ell^p$ in Chapter~3.}
 
+\textit{Examples from the chapter's lectures, collected here.}
+
 \subsection{$\mathbb{R}^n$}
 
 The functions $p_1, p_2, p_3$ of Chapter~2 become the norms $\|\cdot\|_2$, $\|\cdot\|_\infty$, $\|\cdot\|_1$, joined by $\|\cdot\|_p$ (Example~\ref{ex:norms-rn}); their unit balls are the pictures of the norms (the remark \emph{Relation to the Functions $p$ of Chapter 2} in \ref{sec:normed}). The plane separates algebraic from metric interior points (Example~\ref{ex:interior-point-not-metric-interior-point}) and shows completion as closure (Example~\ref{ex:completions-subsets-rn}). Theorem~\ref{prop:norms-equiv} makes all norms on $\mathbb{R}^n$ equivalent and Corollary~\ref{cor:findim-complete} makes $\mathbb{R}^n$ complete under each: the two facts that fail in infinite dimensions.
@@ -3031,11 +3063,13 @@ $\ell^p$ is defined only in Chapter~4, but Chapter~3 already uses it. The remark
 
 \chapter{Infinite-Dimensional Spaces: $\ell^p$, $L^p$, and Compactness}
 
-To produce normed spaces beyond $\mathbb{R}^n$ one needs the $p$-norms on sequences and functions to actually be norms, and the only nontrivial axiom is subadditivity (Minkowski's inequality), which rests on H\"older's inequality, which rests on Young's inequality. \ref{sec:young}--\ref{sec:completion-L1-sec} build that chain and the spaces $\ell^p$ and $L^p$ it produces; \ref{sec:noncompact} then uses them to exhibit the first structural difference between finite and infinite dimension. \ref{sec:young} is a recap of MATH 551 material given at the end of Lecture 3.
+\textit{Lectures 3--6.} To produce normed spaces beyond $\mathbb{R}^n$ one needs the $p$-norms on sequences and functions to actually be norms, and the only nontrivial axiom is subadditivity (Minkowski's inequality), which rests on H\"older's inequality, which rests on Young's inequality. \ref{sec:young}--\ref{sec:completion-L1-sec} build that chain and the spaces $\ell^p$ and $L^p$ it produces; \ref{sec:noncompact} then uses them to exhibit the first structural difference between finite and infinite dimension. \ref{sec:young} is a recap of MATH 551 material given at the end of Lecture 3.
 
 \section{Means and Young's Inequality}\label{sec:young}
 
 \roadmark{Stage: norms}{Tools. The inequalities that make $\|\cdot\|_p$ a norm: Young, then H\"older (\ref{sec:holder}), then Minkowski (\ref{sec:minkowski}).}
+
+\textit{Lecture 3.}
 
 \begin{propbox}[Cauchy--Schwarz in $\mathbb{R}^n$]\boxlabel{prop:cs}
 For $x, y \in \mathbb{R}^n$, with $\|x\| = \bigl(x_1^2 + \cdots + x_n^2\bigr)^{1/2}$,
@@ -3110,6 +3144,8 @@ Young's inequality is the case of the chord lying below the concave graph of $\l
 
 \roadmark{Stage: norms}{Tools. H\"older's inequality, from Young's.}
 
+\textit{Lectures 4 and 5.}
+
 \begin{defbox}[The Sequence Space $\ell$]\boxlabel{def:sequence-space-l-p-norms}
 Let $\ell$ denote the set of all infinite sequences $a = (a_1, a_2, \ldots)$ with $a_i \in \mathbb{F}$ ($= \mathbb{R}$ or $\mathbb{C}$). With termwise addition and scalar multiplication, $\ell$ is a linear space.
 \end{defbox}
@@ -3177,7 +3213,7 @@ Young's inequality (Lemma~\ref{lem:young}, for non-negative $|a_i'|^p$ and $|b_i
 
 \emph{Sum.} Summing over $i$ (all terms non-negative, so the sums exist in $[0,\infty]$),
 \[
-\sum_{i=1}^\infty |a_i' b_i'| \le \frac{1}{p} \sum_{i=1}^\infty |a_i'|^p + \frac{1}{q} \sum_{i=1}^\infty |b_i'|^q = \frac{1}{p}\,\|a'\|_p^p + \frac{1}{q}\,\|b'\|_q^q = \frac{1}{p} + \frac{1}{q} = 1. \qedhere
+\sum_{i=1}^\infty |a_i' b_i'| \le \frac{1}{p} \sum_{i=1}^\infty |a_i'|^p + \frac{1}{q} \sum_{i=1}^\infty |b_i'|^q = \frac{1}{p}\,\|a'\|_p^p + \frac{1}{q}\,\|b'\|_q^q = \frac{1}{p} + \frac{1}{q} = 1.
 \]
 \end{proof}
 
@@ -3205,6 +3241,8 @@ This is the special case of Theorem~\ref{thm:holder-seq} for sequences with $a_i
 \section{Minkowski's Inequality and the Spaces $\ell^p$}\label{sec:minkowski}
 
 \roadmark{Stage: norms}{Thread: completeness. The first infinite-dimensional Banach spaces.}
+
+\textit{Lecture 5.}
 
 \subsection{Minkowski's Inequality}
 
@@ -3448,6 +3486,8 @@ Three differences of route in \ref{sec:holder}--\ref{sec:minkowski}. Lax states 
 
 \roadmark{Stage: norms}{Thread: completeness. Function spaces; $L^p$ as the completion of $C[a,b]$.}
 
+\textit{Lecture 6.}
+
 \subsection{Definition and the Integral Inequalities}
 
 The second way to go to infinite dimensions is to index by a continuum: a function $f$ on $[a, b]$ assigns to each $x$ a value $f(x)$, and functions can be added and scaled, so the functions on $[a,b]$ form a linear space. The analogue of $\sum_i |a_i|^p$ is an integral.
@@ -3684,6 +3724,8 @@ This is the example to keep in mind for what the abstract construction of the co
 
 \roadmark{Stage: norms}{Thread: dimension. The first structural difference between finite and infinite dimension.}
 
+\textit{Lecture 6.}
+
 The spaces of this chapter are the first infinite-dimensional normed spaces available, so they are the first place where infinite dimension can be seen to make a difference. Here is the most basic such difference. In $\mathbb{R}^n$ a bounded sequence has a convergent subsequence, and this one fact carries much of classical analysis: it is how maxima are shown to be attained, how solutions of equations are extracted from approximating sequences, how limits are produced when no formula for them is available. It fails in every infinite-dimensional normed space, and the failure is not marginal --- the closed unit ball, the most basic bounded set there is, is never compact.
 
 \subsection{Sequential Compactness}
@@ -3763,7 +3805,7 @@ and $y_0 + a y \in Y$ because $Y$ is a subspace. Hence, by homogeneity and the d
 \]
 Taking the infimum over $y \in Y$ and using $a < 2d$,
 \[
-\operatorname{dist}(z, Y) \ge \frac{d}{a} > \frac{d}{2d} = \frac{1}{2}. \qedhere
+\operatorname{dist}(z, Y) \ge \frac{d}{a} > \frac{d}{2d} = \frac{1}{2}.
 \]
 \end{proof}
 
@@ -3833,7 +3875,7 @@ Then $y_n \in X$ and $\varphi(y_n) = \varphi(f) - \varphi(f) = 0$, so $y_n \in Y
 
 \textbf{Step 5: conclusion.} Choose $n > 1/\delta$, so that $1 - \frac{1}{2n} > 1 - \frac{\delta}{2}$. By Steps 3 and 4,
 \[
-\operatorname{dist}(f, Y) \le \frac{1 - \delta/2}{1 - 1/(2n)} < 1 . \qedhere
+\operatorname{dist}(f, Y) \le \frac{1 - \delta/2}{1 - 1/(2n)} < 1 .
 \]
 \end{proof}
 
@@ -3878,7 +3920,7 @@ Riesz's lemma (Lemma~\ref{lem:riesz}) applied to $Y_m \subsetneq X$ therefore pr
 
 \emph{Conclusion.} This produces $\{x_m\}_{m=1}^\infty \subset X$ with $\|x_m\| = 1$ for all $m$, and for $j < m$ we have $x_j \in Y_{m-1}$, hence
 \[
-\|x_m - x_j\| \ge \operatorname{dist}(x_m, Y_{m-1}) \ge \tfrac{1}{2}. \qedhere
+\|x_m - x_j\| \ge \operatorname{dist}(x_m, Y_{m-1}) \ge \tfrac{1}{2}.
 \]
 \end{proof}
 
@@ -3907,6 +3949,8 @@ The response is not to give up on compactness but to weaken the notion of conver
 \section{$\mathbb{R}^n$, $C[a,b]$, $\ell^p$ and $L^p$}\label{sec:rev-ch4}
 
 \roadmark{Stage: norms}{Examples revisited. $\ell^p$ and $L^p$ side by side, and what Chapter~4 adds about $\mathbb{R}^n$ and $C[a,b]$.}
+
+\textit{Examples from the chapter's lectures, collected here.}
 
 \subsection{$\mathbb{R}^n$}
 
@@ -3950,11 +3994,13 @@ What has no sequence counterpart is density (Theorem~\ref{thm:density}), and wit
 
 \chapter{Inner Product Spaces}
 
-A norm measures length. An inner product measures length \emph{and} angle, and in particular gives a meaning to perpendicularity --- the structure whose absence forced the quotient space to stand in for the orthogonal complement in \S\ref{subsec:quotient} and forced Riesz's lemma to stand in for an orthogonal unit vector in \ref{sec:noncompact}. Spaces carrying one are much closer to $\mathbb{R}^n$ than a general normed space is, and are the setting for the strongest results of the subject.
+\textit{Lectures 6--9.} A norm measures length. An inner product measures length \emph{and} angle, and in particular gives a meaning to perpendicularity --- the structure whose absence forced the quotient space to stand in for the orthogonal complement in \S\ref{subsec:quotient} and forced Riesz's lemma to stand in for an orthogonal unit vector in \ref{sec:noncompact}. Spaces carrying one are much closer to $\mathbb{R}^n$ than a general normed space is, and are the setting for the strongest results of the subject.
 
 \section{Definition and Examples}\label{sec:inner-def}
 
 \roadmark{Stage: inner products}{Length and angle; $\ell^2$ and $L^2$.}
+
+\textit{Lecture 6.}
 
 \begin{defbox}[Inner Product; Scalar Product]\boxlabel{def:inner-product}
 Let $X$ be a linear space over $\mathbb{F}$ and let $(\cdot, \cdot) : X \times X \to \mathbb{F}$ be a function.
@@ -4049,6 +4095,8 @@ In each example $(x,x)$ is the square of the norm already attached to the space:
 \section{Cauchy--Schwarz and the Induced Norm}\label{sec:cauchy-schwarz}
 
 \roadmark{Stage: inner products}{Thread: convexity. Every inner product induces a norm.}
+
+\textit{Lectures 6 and 7.}
 
 \subsection{The Cauchy--Schwarz Inequality}
 
@@ -4178,6 +4226,8 @@ Motivation: if $f$ is a velocity, $\int |f|^2$ is an energy, and a physical proc
 \section{The Parallelogram Law and Jordan--von Neumann}\label{sec:parallelogram-law}
 
 \roadmark{Stage: inner products}{Thread: convexity. The parallelogram law says which norms arise.}
+
+\textit{Lecture 7.}
 
 \subsection{Which Norms Come from an Inner Product}\label{subsec:parallelogram}
 
@@ -4336,6 +4386,8 @@ By Theorem~\ref{thm:jvn} it suffices to exhibit $x, y$ violating the parallelogr
 \section{Projection and Orthogonal Decomposition}\label{sec:projection}
 
 \roadmark{Stage: inner products}{Threads meet: convexity $\times$ completeness. Closest points; the orthogonal complement replaces the quotient of \S\ref{subsec:quotient}.}
+
+\textit{Lecture 7.}
 
 Everything from here on uses completeness, and the results are the ones for which Hilbert spaces are named. On the method: much of what is proved below is familiar from $\mathbb{R}^n$, and the proofs there never used finite-dimensionality --- so they go through unchanged. The one new ingredient is that a closest point must be \emph{produced} as a limit, which is where completeness enters.
 
@@ -4760,12 +4812,12 @@ Hence
 \textbf{Step 3: Cauchy--Schwarz.} Since $g$ is real, $\int_a^b f'' g\,dx = (f'', g)$. By Step 1 and Cauchy--Schwarz,
 \[1 = \bigl| (f'', g) \bigr| \le \Bigl( \int_a^b |f''|^2\,dx \Bigr)^{1/2} \Bigl( \int_a^b |g|^2\,dx \Bigr)^{1/2} = \Bigl( \int_a^b |f''|^2\,dx \Bigr)^{1/2} \sqrt{\frac{L}{4}} .\]
 Squaring and rearranging,
-\[\int_a^b |f''(x)|^2\,dx \ge \frac{4}{L} = \frac{4}{b - a}. \qedhere\]
+\[\int_a^b |f''(x)|^2\,dx \ge \frac{4}{L} = \frac{4}{b - a}.\]
 
 
 \textbf{Step 4: sharpness.} (Not part of the homework.) Let $f_*(x) = (x - a)\bigl(1 - \frac{x - a}{L}\bigr)^2$. With $t = x - a$, $f_* = t - \frac{2t^2}{L} + \frac{t^3}{L^2}$, so $f_*(a) = 0$ and $f_*(b) = L - 2L + L = 0$; $f_*' = 1 - \frac{4t}{L} + \frac{3t^2}{L^2}$ equals $1$ at $t = 0$ and $1 - 4 + 3 = 0$ at $t = L$; and $f_*'' = -\frac{4}{L} + \frac{6t}{L^2} = -\frac{4}{L}\,g$. Hence, by Step 2,
 \[
-\int_a^b |f_*''|^2\,dx = \frac{16}{L^2} \int_a^b g^2\,dx = \frac{16}{L^2} \cdot \frac{L}{4} = \frac{4}{L}. \qedhere
+\int_a^b |f_*''|^2\,dx = \frac{16}{L^2} \int_a^b g^2\,dx = \frac{16}{L^2} \cdot \frac{L}{4} = \frac{4}{L}.
 \]
 \end{proof}
 
@@ -4780,6 +4832,8 @@ The boundary conditions fix two inner products of $h = f''$ with fixed functions
 \section{Bounded Linear Functionals and the Riesz Representation Theorem}\label{sec:riesz-rep}
 
 \roadmark{Stage: inner products}{Thread: functionals. On a Hilbert space every bounded functional is an inner product.}
+
+\textit{Lectures 7 and 8.}
 
 \subsection{Bounded Linear Functionals}
 
@@ -5031,6 +5085,8 @@ The proof of Proposition~\ref{prop:quad-min} is ``complete the square'': adding 
 \section{Orthonormal Sets and Bases}\label{sec:onb}
 
 \roadmark{Stage: inner products}{Threads: dimension, completeness. Countable support, Bessel and Parseval: bases in infinite dimensions.}
+
+\textit{Lecture 8.}
 
 \subsection{Orthonormal Sets}
 
@@ -5339,6 +5395,8 @@ By Theorem~\ref{thm:fourier}, $\{e_n\}_{n \in \mathbb{Z}}$ is an orthonormal bas
 
 \roadmark{Stage: inner products}{Thread: dimension. Every Hilbert space has an orthonormal basis; the countable ones are exactly the bases of separable spaces.}
 
+\textit{Lecture 9.}
+
 Both examples of \ref{sec:onb} (Example~\ref{ex:standard-basis-l-2} and Theorem~\ref{thm:fourier}) have \emph{countable} orthonormal bases. The next results show that every Hilbert space has an orthonormal basis --- which by itself is of little use, because there are too many --- and, more usefully, that the countable ones are exactly the bases of separable spaces.
 
 % Lecture 9 (2026-09-29)
@@ -5535,6 +5593,8 @@ The theorem was stated in lecture for the real case: $H$ is isomorphic either to
 
 \roadmark{Stage: inner products}{Examples revisited. The spaces of Chapter~5, with the separable and non-separable examples.}
 
+\textit{Examples from the chapter's lectures, collected here.}
+
 \subsection{$\mathbb{R}^n$ and $\mathbb{C}^n$}
 
 The dot product is the model inner product, with the conjugate on the second slot over $\mathbb{C}$ (Example~\ref{ex:euclidean-spaces}). Being finite-dimensional, $\mathbb{R}^n$ and $\mathbb{C}^n$ are Hilbert spaces (Example~\ref{ex:hilbert-spaces}), and for $n \ge 2$ the norm $\|\cdot\|_p$ comes from an inner product only for $p = 2$ (Corollary~\ref{cor:only-p2}). In $\mathbb{R}^n$ a complete orthonormal set is a basis (the remark \emph{Complete Sets and Complete Spaces} in \ref{sec:onb}); \ref{sec:onb} asks what replaces this in a Hilbert space.
@@ -5694,7 +5754,7 @@ Outline: continuous functions are dense in $L^p$ (taken for granted), a continuo
 
 \emph{Step 4: restrict to $E$.} $\varphi = \tilde{\varphi}|_E = \sum_k q_k \chi_{C_k \cap E} \in D$, and since $\tilde{f} = f$ on $E$,
 \[
-\|f - \varphi\|_{L^p(E)} \le \|\tilde{f} - \tilde{\varphi}\|_{L^p(\mathbb{R}^n)} \le \|\tilde{f} - g\| + \|g - \psi\| + \|\psi - \tilde{\varphi}\| < \varepsilon. \qedhere
+\|f - \varphi\|_{L^p(E)} \le \|\tilde{f} - \tilde{\varphi}\|_{L^p(\mathbb{R}^n)} \le \|\tilde{f} - g\| + \|g - \psi\| + \|\psi - \tilde{\varphi}\| < \varepsilon.
 \]
 \end{proof}
 
@@ -5796,13 +5856,15 @@ The functions $e^{inx}/\sqrt{2\pi}$, $n \in \mathbb{Z}$, form an orthonormal bas
 
 \chapter{Bounded Linear Maps}\label{ch:maps}
 
-Linear functionals take values in the scalars. The next objects are linear maps between two normed linear spaces, and the question is the same as for functionals: when is a linear map continuous, and how large is it? The answer --- continuity and boundedness coincide, and the bounded maps form a normed space of their own, complete when the target is --- is the starting point for operators on Hilbert space. The material follows Lax, Chapter 15, and closes with the Lax--Milgram theorem, the Sobolev spaces it is applied to, and two applications of the representation theorems: weak solutions of the Dirichlet problem and the Radon--Nikodym theorem. It ends by returning to duality (Lax, Chapter 8): Hahn--Banach for normed spaces, norms and distances computed from the dual, the dual of $\ell^p$, annihilators, the spanning criterion, separability of duals, and reflexive spaces.
+\textit{Lectures 9--14.} Linear functionals take values in the scalars. The next objects are linear maps between two normed linear spaces, and the question is the same as for functionals: when is a linear map continuous, and how large is it? The answer --- continuity and boundedness coincide, and the bounded maps form a normed space of their own, complete when the target is --- is the starting point for operators on Hilbert space. The material follows Lax, Chapter 15, and closes with the Lax--Milgram theorem, the Sobolev spaces it is applied to, and two applications of the representation theorems: weak solutions of the Dirichlet problem and the Radon--Nikodym theorem. It ends by returning to duality (Lax, Chapter 8): Hahn--Banach for normed spaces, norms and distances computed from the dual, the dual of $\ell^p$, annihilators, the spanning criterion, separability of duals, and reflexive spaces.
 
 % Lecture 9 (2026-09-29), last part
 
 \section{Boundedness and Continuity}\label{sec:bounded-maps}
 
 \roadmark{Stage: maps}{Thread: functionals. Linear functionals generalize to linear maps between normed spaces; the bounded functionals of \ref{sec:riesz-rep} are the case $Y = \mathbb{F}$.}
+
+\textit{Lectures 9 and 10.}
 
 Throughout, $(X, \|\cdot\|_X)$ and $(Y, \|\cdot\|_Y)$ are normed linear spaces over the same field $\mathbb{F}$; neither needs to be complete (completeness plays no role for continuity, since only sequences that already converge are involved).
 
@@ -6118,6 +6180,8 @@ Lax states Theorem~1 of \S15.1 (Proposition~\ref{prop:cont-bounded}) for Banach 
 
 \roadmark{Stage: maps}{Thread: functionals. The bounded functionals on a space form a Banach space; on a Hilbert space it is the space itself.}
 
+\textit{Lectures 10 and 13.}
+
 \begin{defbox}[Dual Space]\boxlabel{def:dual}
 Let $X$ be a normed linear space over $\mathbb{F}$. The set of bounded linear functionals on $X$,
 \[
@@ -6371,6 +6435,8 @@ Both counterexamples of Example~\ref{ex:closed-null-space-unbounded} have infini
 
 \roadmark{Stage: maps}{Thread: functionals. Bounded sesquilinear forms are bounded operators in disguise; Lax--Milgram extends the Riesz representation to forms that are not symmetric.}
 
+\textit{Lectures 10 and 11.}
+
 \begin{exbox}[{{Bilinear Forms on $\mathbb{R}^n$ are Matrices}}]\boxlabel{ex:bilinear-matrix}
 Let $B : \mathbb{R}^n \times \mathbb{R}^n \to \mathbb{R}$ be bilinear (linear in each variable). Then $B(x, y) = (x, Ay)$ for the matrix $A = \bigl( B(e_i, e_j) \bigr)_{i,j}$.
 \end{exbox}
@@ -6537,6 +6603,8 @@ by coercivity and boundedness. So $|||\cdot|||$ and $\|\cdot\|$ are equivalent, 
 \section{Sobolev Spaces and Weak Derivatives}\label{sec:sobolev}
 
 \roadmark{Stage: maps}{Thread: completeness. Completing smooth functions in a norm that sees derivatives; the elements of the completion have derivatives only in a weak sense.}
+
+\textit{Lectures 11 and 12.}
 
 Lax--Milgram is applied to elliptic PDE in Sobolev spaces. They were first met as completions in Example~\ref{ex:sobolev}; this section says what their elements are.
 
@@ -6899,7 +6967,7 @@ by H\"older (Cauchy--Schwarz) with $p = p' = 2$. Squaring,
 \]
 Since $f = 0$ outside $\Omega$ and $|\partial_{x_1} f|^2 \le |\nabla f|^2$,
 \[
-\int_\Omega |f(x)|^2\, dx \le (2L)^2 \int_\Omega |\nabla f(x)|^2\, dx . \qedhere
+\int_\Omega |f(x)|^2\, dx \le (2L)^2 \int_\Omega |\nabla f(x)|^2\, dx .
 \]
 \end{proof}
 
@@ -6934,7 +7002,7 @@ where, as in Proposition~\ref{prop:limit-ibp}, $f$ is the $L^2$ limit of a Cauch
 \]
 By the reverse triangle inequality (Lemma~\ref{lem:reverse-triangle}), $\bigl| \|g_n\|_{L^2} - \|f\|_{L^2} \bigr| \le \|g_n - f\|_{L^2} \to 0$, so $\|g_n\|_{L^2} \to \|f\|_{L^2}$, and likewise $\|\partial_{x_j} g_n\|_{L^2} \to \|\partial_{x_j} f\|_{L^2}$ for each $j$. Squares and finite sums of convergent sequences converge, and limits preserve non-strict inequalities, so
 \[
-\int_\Omega |f(x)|^2\, dx \le C^2 \sum_{j=1}^n \int_\Omega |\partial_{x_j} f(x)|^2\, dx = C^2 \int_\Omega |\nabla f(x)|^2\, dx . \qedhere
+\int_\Omega |f(x)|^2\, dx \le C^2 \sum_{j=1}^n \int_\Omega |\partial_{x_j} f(x)|^2\, dx = C^2 \int_\Omega |\nabla f(x)|^2\, dx .
 \]
 \end{proof}
 
@@ -7002,6 +7070,8 @@ In one dimension, extended by zero: an element of $H^1_0(a,b)$ must come down to
 \section{Weak Solutions of the Dirichlet Problem}\label{sec:dirichlet}
 
 \roadmark{Stage: maps}{Thread: functionals. A boundary value problem for a PDE becomes the representation of a bounded functional by a coercive form.}
+
+\textit{Lecture 12.}
 
 Throughout, a \emph{bounded domain} is a bounded open set $\Omega \subset \mathbb{R}^n$, and functions are real-valued (the unknown is a temperature, which is real). $C^2(\overline{\Omega})$ denotes the functions whose derivatives up to order $2$ exist on $\Omega$ and extend continuously to $\overline{\Omega}$, as in Example~\ref{ex:diff-bounded}.
 
@@ -7243,7 +7313,7 @@ Let $a_{ij} \in C^1(\overline{\Omega})$, $f$ continuous, and $u \in C^2(\overlin
 %% FILL-IN: written out as for the Laplacian (Wu: "it goes through the same process").
 \textit{(As in Proposition~\ref{prop:weak-form}.)} Let $F = A\nabla u$, the vector field with components $F_i = \sum_j a_{ij}\, \partial_{x_j} u \in C^1(\Omega)$, so that $\operatorname{div} F = -f$. For each $i$, Lemma~\ref{lem:ibp-test} with $g = F_i$ and $\varphi = v$ (its proof uses only $\varphi \in C^1$ with compact support in $\Omega$) gives $\int_\Omega \partial_{x_i} F_i\, v\, dx = -\int_\Omega F_i\, \partial_{x_i} v\, dx$. Summing over $i$,
 \[
--\int_\Omega f\, v\, dx = \int_\Omega \operatorname{div} F\, v\, dx = -\int_\Omega F \cdot \nabla v\, dx = -\int_\Omega (A\nabla u) \cdot \nabla v\, dx . \qedhere
+-\int_\Omega f\, v\, dx = \int_\Omega \operatorname{div} F\, v\, dx = -\int_\Omega F \cdot \nabla v\, dx = -\int_\Omega (A\nabla u) \cdot \nabla v\, dx .
 \]
 \end{proof}
 
@@ -7271,6 +7341,8 @@ Let $\Omega \subset \mathbb{R}^n$ be a bounded domain and $A$ uniformly elliptic
 \section{Measures and the Radon--Nikodym Theorem}\label{sec:radon-nikodym}
 
 \roadmark{Stage: maps}{Thread: functionals. A density between two measures is the Riesz representer of a bounded functional on an $L^2$ space.}
+
+\textit{Lecture 12.}
 
 The Radon--Nikodym theorem, whose measure-theoretic proof is difficult, follows quickly from the Riesz representation theorem; it will be needed later. For those who have taken measure theory the definitions are a review.
 
@@ -7487,6 +7559,8 @@ so $\mu(E_k) = 0$ for every $k$, and $\mu(E) \le \sum_k \mu(E_k) = 0$. Exchangin
 \section{Duality in Normed Spaces}\label{sec:duality}
 
 \roadmark{Stage: maps}{Thread: functionals. Hahn--Banach with a multiple of the norm as dominating function: there are enough bounded functionals to compute norms and distances, and the dual of $\ell^p$ is $\ell^{p'}$.}
+
+\textit{Lecture 13.}
 
 Recall (\ref{sec:dual}) that for a normed linear space $X$ over $\mathbb{F} = \mathbb{R}$ or $\mathbb{C}$ the dual space $X'$ consists of the bounded linear functionals $\ell : X \to \mathbb{F}$, with
 \[
@@ -8244,6 +8318,8 @@ Let $X$ be a normed linear space and $Y$ a linear subspace. Then $\overline{Y}$ 
 
 \roadmark{Stage: maps}{Thread: functionals. The spanning criterion turns density into a statement about functionals; with it, separability passes from $X'$ to $X$, and the second dual $X''$ contains $X$.}
 
+\textit{Lectures 14 and 18.}
+
 \subsection{The Spanning Criterion}
 
 \begin{thmbox}[Spanning Criterion]\boxlabel{thm:spanning}
@@ -8762,6 +8838,8 @@ The dual of a subspace is a quotient of the dual, just as the dual of a quotient
 
 \roadmark{Stage: maps}{Examples revisited. Which maps between the course's spaces are bounded, and the duals of $L^p$ and $\ell^2$.}
 
+\textit{Examples from the chapter's lectures, collected here.}
+
 \subsection{$\mathbb{R}^n$}
 
 Every linear map out of a finite-dimensional space is bounded (Proposition~\ref{prop:findim-bounded}), so on $\mathbb{R}^n$ boundedness is automatic; a bilinear form on $\mathbb{R}^n$ is a matrix, $B(x, y) = (x, Ay)$ (Example~\ref{ex:bilinear-matrix}), the finite-dimensional model of Theorem~\ref{thm:form-operator}.
@@ -8795,7 +8873,7 @@ Lecture~12 used $L^2$ twice more. The Dirichlet problem is solved in $H^1_0(\Ome
 \chapter{Inverses, Open Maps, and Baire Category}\label{ch:baire}
 %% >>> ADDED: chapter introduction (Claude)
 
-The previous chapter studied bounded linear functionals in depth. This chapter returns to bounded linear maps $M : X \to Y$ between two spaces and asks when the equation $Mx = y$ can be solved, uniquely and stably. The central result is Banach's theorem that a bounded linear bijection between Banach spaces has a bounded inverse. Its proof rests on the Baire category theorem, which says that a complete metric space cannot be a countable union of ``thin'' sets. The same circle of ideas gives the closed graph theorem and the uniform boundedness principle, and with them a criterion for when approximate solutions converge (the Lax equivalence theorem, \ref{sec:ubp}).
+\textit{Lectures 15--17.} The previous chapter studied bounded linear functionals in depth. This chapter returns to bounded linear maps $M : X \to Y$ between two spaces and asks when the equation $Mx = y$ can be solved, uniquely and stably. The central result is Banach's theorem that a bounded linear bijection between Banach spaces has a bounded inverse. Its proof rests on the Baire category theorem, which says that a complete metric space cannot be a countable union of ``thin'' sets. The same circle of ideas gives the closed graph theorem and the uniform boundedness principle, and with them a criterion for when approximate solutions converge (the Lax equivalence theorem, \ref{sec:ubp}).
 
 %% <<< END ADDED
 
@@ -8806,6 +8884,8 @@ The previous chapter studied bounded linear functionals in depth. This chapter r
 \section{Solving \texorpdfstring{$Mx = y$}{Mx = y}}\label{sec:solving}
 
 \roadmark{Stage: maps}{Thread: completeness. Existence, uniqueness and stability for a bounded linear equation; the first two are algebra, the third needs completeness.}
+
+\textit{Lecture 15.}
 
 \begin{rembox}[Midterm Remarks]\label{rem:midterm-remarks}
 Two problems from the midterm.
@@ -9093,6 +9173,8 @@ Let $X, Y$ be Banach spaces, $D(M) \subset X$ a linear subspace and $M : D(M) \t
 
 \roadmark{Stage: maps}{Thread: completeness. A complete metric space is too large to be a countable union of nowhere dense sets.}
 
+\textit{Lectures 15 and 16.}
+
 In this section $(X, d)$ is a metric space, $B(x_0, r) = \{ x \in X : d(x, x_0) < r \}$ is the open ball (written $B_r(x_0)$ in Definition~\ref{def:open-ball}), and $\overline{B(x_0, r)}$ is its closure. A point $x_0$ is an \textbf{interior point} of a set $S$ if $B(x_0, r) \subset S$ for some $r > 0$ (Definition~\ref{def:metric-interior}).
 
 \begin{defbox}[Nowhere Dense Set]\boxlabel{def:category}
@@ -9264,6 +9346,8 @@ Each closed ball sits inside the previous one and avoids one more $E_j$; complet
 \section{The Open Mapping Theorem and Its Consequences}\label{sec:open-mapping}
 
 \roadmark{Stage: maps}{Thread: completeness. Baire's theorem applied to $Y = \bigcup_n M(B(0,n))$: a bounded linear map onto a Banach space is open; bounded inverses, equivalent norms and closed graphs follow.}
+
+\textit{Lecture 16.}
 
 Throughout this section $B(x_0, r)$ denotes the \emph{open} ball with center $x_0$ and radius $r > 0$ (in whichever space $x_0$ lies; when the space must be named, $B_X$ or $B_Y$); a closed ball is written with a closure bar.
 
@@ -9668,7 +9752,7 @@ So every point $Mx_0$ of $M(O)$ has a ball about it inside $M(O)$, and $M(O)$ is
 \begin{corbox}[The General Form Forces $M$ Onto]\boxlabel{cor:open-mapping-general-onto}
 %% ADDED: converted from a remark.
 Let $X$ be a Banach space, $Y$ a normed linear space, and $M \in \mathcal{L}(X, Y)$ with $R(M)$ of the second category in $Y$. Then $M$ is onto. Together with Theorem~\ref{thm:open-mapping-general}: \emph{if $X$ is Banach and $R(M)$ is of the second category, then $M$ is onto and open.}
-\srcline{not from lecture · HW9, Problem 4 (for $Y$ Banach) · filled in}
+\srcline{HW9, Problem 4 (for $Y$ Banach) · not from lecture · filled in}
 \end{corbox}
 
 \begin{proof}
@@ -9907,7 +9991,7 @@ In numerical analysis the three conditions have names. $M_n x \to Mx$ for every 
 \chapter{Weak Convergence}\label{ch:weak}
 %% >>> ADDED: chapter introduction (Claude)
 
-In finite dimensions every bounded sequence has a convergent subsequence; in infinite dimensions this fails (Theorem~\ref{thm:ball-noncompact}). This chapter weakens the notion of convergence, testing a sequence only against bounded linear functionals, to recover some of the compactness that is lost. The price is that weak limits are less well behaved: they need not respect norms or products. \ref{sec:weak} sets up weak convergence and Mazur's theorem, and \ref{sec:weak-star} the weaker convergence of functionals tested only against the elements of $X$. \ref{sec:weak-compact} collects the gain: bounded sequences have weak-$*$ convergent subsequences in the dual of a separable space and weakly convergent subsequences in a reflexive space, and closed convex sets in a reflexive space have closest points. \ref{sec:op-convergence} carries the modes of convergence over to sequences of operators, and \ref{sec:transpose} introduces the transpose of a bounded map, which respects weak convergence of operators when the domain is reflexive, but not strong convergence.
+\textit{Lectures 18--20.} In finite dimensions every bounded sequence has a convergent subsequence; in infinite dimensions this fails (Theorem~\ref{thm:ball-noncompact}). This chapter weakens the notion of convergence, testing a sequence only against bounded linear functionals, to recover some of the compactness that is lost. The price is that weak limits are less well behaved: they need not respect norms or products. \ref{sec:weak} sets up weak convergence and Mazur's theorem, and \ref{sec:weak-star} the weaker convergence of functionals tested only against the elements of $X$. \ref{sec:weak-compact} collects the gain: bounded sequences have weak-$*$ convergent subsequences in the dual of a separable space and weakly convergent subsequences in a reflexive space, and closed convex sets in a reflexive space have closest points. \ref{sec:op-convergence} carries the modes of convergence over to sequences of operators, and \ref{sec:transpose} introduces the transpose of a bounded map, which respects weak convergence of operators when the domain is reflexive, but not strong convergence.
 
 %% <<< END ADDED
 
@@ -10137,7 +10221,7 @@ Let $X$ be a normed linear space, $\{x_n\}_{n=1}^\infty \subset X$, $x_0 \in X$,
 \]
 Now take the supremum over all $\ell \in X'$ with $\|\ell\| \le 1$: by Theorem~\ref{thm:norm-max} the left side becomes $\|x_0\|$, so
 \[
-\|x_0\| = \sup_{\ell \in X',\ \|\ell\| \le 1} |\ell(x_0)| \le \liminf_{n \to \infty} \|x_n\| . \qedhere
+\|x_0\| = \sup_{\ell \in X',\ \|\ell\| \le 1} |\ell(x_0)| \le \liminf_{n \to \infty} \|x_n\| .
 \]
 \end{proof}
 
@@ -10165,7 +10249,7 @@ because $(x_0, x_n) = \overline{(x_n, x_0)}$. The map $\ell(x) = (x, x_0)$ is li
 \]
 Together with $\|x_n\|^2 \to \|x_0\|^2$,
 \[
-\|x_n - x_0\|^2 \to \|x_0\|^2 - 2 \|x_0\|^2 + \|x_0\|^2 = 0 . \qedhere
+\|x_n - x_0\|^2 \to \|x_0\|^2 - 2 \|x_0\|^2 + \|x_0\|^2 = 0 .
 \]
 \end{proof}
 
@@ -10200,7 +10284,7 @@ K_\varepsilon = \{ x \in X : \text{there is } y \in K \text{ with } \|x - y\| < 
 
 By Theorem~\ref{thm:separation} there are a linear $\ell : X \to \mathbb{R}$ and $c_0$ with $\ell(x_0) = c_0$ and $\ell(x) < c_0$ for all $x \in K_\varepsilon$. Fix $y_1 \in K$. For $\|u\| < 1$, $y_1 + \varepsilon u \in K_\varepsilon$, so $\ell(y_1) + \varepsilon\, \ell(u) < c_0$, i.e.\ $\ell(u) < (c_0 - \ell(y_1))/\varepsilon =: C$ for all $\|u\| < 1$; applied to $-u$ as well, $|\ell(u)| \le C$ on the open unit ball, so $\ell$ is bounded, $\ell \in X'$. And $\ell \neq 0$, since $\ell(x_0) = c_0 > \ell(y_1)$. Now for $y \in K$ and $\|u\| < 1$, $y + \varepsilon u \in K_\varepsilon$, so $\ell(y) + \varepsilon\, \ell(u) < c_0$; taking the supremum over $\|u\| < 1$, $\ell(y) + \varepsilon \|\ell\| \le c_0$. Thus
 \[
-\ell(y) \le c_0 - \varepsilon \|\ell\| < c_0 - \tfrac{\varepsilon}{2} \|\ell\| =: a < c_0 = \ell(x_0) \qquad \text{for all } y \in K . \qedhere
+\ell(y) \le c_0 - \varepsilon \|\ell\| < c_0 - \tfrac{\varepsilon}{2} \|\ell\| =: a < c_0 = \ell(x_0) \qquad \text{for all } y \in K .
 \]
 \end{proof}
 
@@ -10224,7 +10308,7 @@ Let $X$ be a normed linear space over $\mathbb{C}$, $K$ a closed convex set in $
 \[
 \operatorname{Re} \ell(x_0) > a > \operatorname{Re} \ell(x) \qquad \text{for all } x \in K .
 \]
-\srcline{posed in Lecture 20 · HW11, Problem 7 · filled in}
+\srcline{Lecture 20 · HW11, Problem 7 · filled in}
 \end{corbox}
 
 \begin{proof}
@@ -10425,7 +10509,7 @@ f_n(x)\, g_n(x) = \sin^2(nx) = \tfrac12 - \tfrac12 \cos(2nx) .
 As $\ell$ is arbitrary, the claim follows.
 
 \emph{Conclusion.} The constant function $\frac12$ is not the zero element of $L^1([0, 2\pi])$, and weak limits are unique (Proposition~\ref{prop:weak-basic}(2)). So $f_n g_n$ does not converge weakly to $f_0 g_0 = 0$ in $L^1([0, 2\pi])$, although $f_n \rightharpoonup f_0$ and $g_n \rightharpoonup g_0$ in $L^2([0, 2\pi])$. The same computation shows that $f_n \rightharpoonup 0$ does not imply $f_n^2 \rightharpoonup 0^2$.
-\srcline{question in class · HW10, Problem 2 · filled in}
+\srcline{HW10, Problem 2 · question in class · filled in}
 \end{exbox}
 
 Weak limits are useful but limited. A bounded sequence in infinite dimensions need not have a convergent subsequence; under certain circumstances it will have a weakly convergent one, but weak convergence does not commute with nonlinear operations.
@@ -12122,7 +12206,7 @@ Since this holds for all $x \in X$, $(NM)'\ell = M'(N'\ell)$; since it holds for
 \chapter{Spectral Theory}\label{ch:spectral}
 
 %% >>> ADDED: chapter introduction (Claude)
-The eigenvalues of a matrix $A$ are the numbers $\lambda$ for which $\lambda I - A$ fails to be invertible. In infinite dimensions $\lambda I - M$ can fail to be invertible in more than one way, and the set of such $\lambda$, the spectrum of $M$, takes over the role of the eigenvalues. The inverse $(\lambda I - M)^{-1}$, where it exists, is a function of the complex variable $\lambda$ with values in the Banach space $\mathcal{L}(X, X)$, and complex analysis for functions with values in a Banach space is the tool for studying it. \ref{sec:analytic} provides the tool: such a function can be tested for analyticity in the norm or through functionals, as convergence was in Chapter~\ref{ch:weak}, and here the two tests agree (Dunford's theorem). \ref{sec:spectrum} defines the resolvent set, the resolvent and the spectrum, divides the spectrum into its point, continuous and residual parts, and computes them for multiplication by $t$ on $C[0,1]$ and on $L^2[0,1]$. \ref{sec:spectral-theory} proves the first general facts about the spectrum of a bounded operator: operators close to an invertible operator are invertible, so the resolvent set is open; the resolvent is an analytic function on it; and the spectrum is a nonempty, closed and bounded subset of $\mathbb{C}$. \ref{sec:spectral-radius} measures the size of the spectrum: the largest absolute value of its points, the spectral radius, equals $\lim_n \|M^n\|^{1/n}$; the left shift on $\ell^2$ is worked out as an example, with a disk of eigenvalues and a circle of continuous spectrum.
+\textit{Lectures 21--23.} The eigenvalues of a matrix $A$ are the numbers $\lambda$ for which $\lambda I - A$ fails to be invertible. In infinite dimensions $\lambda I - M$ can fail to be invertible in more than one way, and the set of such $\lambda$, the spectrum of $M$, takes over the role of the eigenvalues. The inverse $(\lambda I - M)^{-1}$, where it exists, is a function of the complex variable $\lambda$ with values in the Banach space $\mathcal{L}(X, X)$, and complex analysis for functions with values in a Banach space is the tool for studying it. \ref{sec:analytic} provides the tool: such a function can be tested for analyticity in the norm or through functionals, as convergence was in Chapter~\ref{ch:weak}, and here the two tests agree (Dunford's theorem). \ref{sec:spectrum} defines the resolvent set, the resolvent and the spectrum, divides the spectrum into its point, continuous and residual parts, and computes them for multiplication by $t$ on $C[0,1]$ and on $L^2[0,1]$. \ref{sec:spectral-theory} proves the first general facts about the spectrum of a bounded operator: operators close to an invertible operator are invertible, so the resolvent set is open; the resolvent is an analytic function on it; and the spectrum is a nonempty, closed and bounded subset of $\mathbb{C}$. \ref{sec:spectral-radius} measures the size of the spectrum: the largest absolute value of its points, the spectral radius, equals $\lim_n \|M^n\|^{1/n}$; the left shift on $\ell^2$ is worked out as an example, with a disk of eigenvalues and a circle of continuous spectrum.
 %% <<< END ADDED
 
 % ============================================================================
@@ -13109,7 +13193,7 @@ is invertible, and
 \emph{The bound.} By Lemma~\ref{lem:neumann-series} for $K^{-1}A$ in place of $A$,
 \begin{align*}
 \|(K - A)^{-1}\| \le \|K^{-1}\|\, \|(I - K^{-1}A)^{-1}\| &= \|K^{-1}\|\, \Bigl\| \sum_{n=0}^\infty (K^{-1}A)^n \Bigr\| \\
-&\le \|K^{-1}\| \sum_{n=0}^\infty \|K^{-1}\|^n\, \|A\|^n = \frac{\|K^{-1}\|}{1 - \|K^{-1}\|\, \|A\|} . \qedhere
+&\le \|K^{-1}\| \sum_{n=0}^\infty \|K^{-1}\|^n\, \|A\|^n = \frac{\|K^{-1}\|}{1 - \|K^{-1}\|\, \|A\|} .
 \end{align*}
 \end{proof}
 
@@ -13770,7 +13854,7 @@ The spectrum of the left shift is a whole disk, and it has uncountably many eige
 \chapter{Compact Operators}\label{ch:compact}
 
 %% >>> ADDED: chapter introduction (Claude)
-A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm. \ref{sec:compact-integral} gives the examples that need the Arzel\`a--Ascoli theorem, integral operators with continuous kernel and the compact inclusion $C^1 \subset C$, proves that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence, and derives Ehrling's inequality for compact embeddings. \ref{sec:schauder} proves Schauder's theorem: an operator is compact if and only if its transpose is. \ref{sec:finite-rank-approx} shows that into a Hilbert space every compact operator is a limit of operators of finite rank, which fails in general Banach spaces. \ref{sec:spectrum-transpose} shows that an operator and its transpose have the same spectrum, in preparation for the spectral theory of compact operators.
+\textit{Lectures 24--25.} A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm. \ref{sec:compact-integral} gives the examples that need the Arzel\`a--Ascoli theorem, integral operators with continuous kernel and the compact inclusion $C^1 \subset C$, proves that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence, and derives Ehrling's inequality for compact embeddings. \ref{sec:schauder} proves Schauder's theorem: an operator is compact if and only if its transpose is. \ref{sec:finite-rank-approx} shows that into a Hilbert space every compact operator is a limit of operators of finite rank, which fails in general Banach spaces. \ref{sec:spectrum-transpose} shows that an operator and its transpose have the same spectrum, in preparation for the spectral theory of compact operators.
 %% <<< END ADDED
 
 % ============================================================================
@@ -15002,7 +15086,7 @@ Compared with the one-sided shifts of Example~\ref{ex:right-shift-spectrum}, the
 \addtocontents{toc}{\protect\addvspace{2.25em}}
 \chapter{Functional Analysis and Quantum Mechanics}\label{ch:qm}
 
-This chapter is a companion to the course, not part of it: nothing here was covered in lecture. Its purpose is to translate the formalism of quantum mechanics --- kets and bras, ``inserting a complete set of states,'' position eigenstates --- into the results of the preceding chapters, and to say precisely which physics statements are theorems, which need reinterpretation, and which are false as usually stated. It is written to grow: each new part of the course (operators, adjoints, spectral theory) will add a section here.
+\textit{A companion chapter, not from lecture.} This chapter is a companion to the course, not part of it: nothing here was covered in lecture. Its purpose is to translate the formalism of quantum mechanics --- kets and bras, ``inserting a complete set of states,'' position eigenstates --- into the results of the preceding chapters, and to say precisely which physics statements are theorems, which need reinterpretation, and which are false as usually stated. It is written to grow: each new part of the course (operators, adjoints, spectral theory) will add a section here.
 
 \begin{rembox}[Conventions]\label{rem:conventions}
 Mathematics and physics put the conjugate on different slots of the inner product. In these notes $(x, y)$ is linear in $x$ and conjugate-linear in $y$ (Definition~\ref{def:inner-product}); Dirac's $\langle y | x \rangle$ is linear in $x$ and conjugate-linear in $y$. The dictionary, used throughout this chapter, is
@@ -15019,6 +15103,8 @@ The state space of a quantum system is a Hilbert space $H$ over $\mathbb{C}$, in
 \section{Bras, Kets, and the Riesz Map}\label{sec:qm-riesz}
 
 \roadmark{Companion}{Thread: functionals. Bras as elements of the dual space.}
+
+\textit{Companion; not from lecture.}
 
 \subsection{The Dual Space}
 
@@ -15099,6 +15185,8 @@ So it is a bounded linear map $H \to H$ of rank at most one.
 
 \roadmark{Companion}{Threads: dimension, completeness. $\sum_n |e_n\rangle\langle e_n| = \Id$ holds strongly, not in norm.}
 
+\textit{Companion; not from lecture.}
+
 The physicists' identity $\sum_n |e_n\rangle\langle e_n| = \Id$ is Theorem~\ref{thm:onbasis-equiv} rewritten; the name ``completeness relation'' and the course's term ``complete orthonormal set'' refer to the same thing. What needs care is the sense in which an infinite sum of operators equals $\Id$.
 
 \subsection{Operators and Projections}
@@ -15178,6 +15266,8 @@ The Fourier basis $e_n(\theta) = e^{in\theta}/\sqrt{2\pi}$, $n \in \mathbb{Z}$, 
 \section{Position Eigenstates and Continuous Resolutions}\label{sec:qm-continuous}
 
 \roadmark{Companion}{Thread: dimension. Why $|x\rangle$ is not a vector, and what $\int |x\rangle\langle x|\,dx$ means.}
+
+\textit{Companion; not from lecture.}
 
 Physics also writes $\int |x\rangle\langle x|\,dx = \Id$, with an uncountable family $\{|x\rangle\}_{x \in \mathbb{R}^n}$, while the energy eigenstates of a confined system form a countable basis. This section shows that there is no conflict in dimension, because the $|x\rangle$ are not vectors of the Hilbert space, and says what the continuous identity means.
 
@@ -15296,6 +15386,8 @@ If $\{e_n\}$ is an orthonormal basis of $L^2(\mathbb{R}^n)$, physics writes $\su
 
 \roadmark{Companion}{Thread: dimension. Discrete and continuous spectrum.}
 
+\textit{Companion; not from lecture.}
+
 \begin{thmbox}[Spectrum of the Hydrogen Atom]\boxlabel{thm:hydrogen}
 In atomic units, the hydrogen Hamiltonian $H_{\mathrm{hyd}} = -\tfrac12 \Delta - \tfrac{1}{|x|}$ on $L^2(\mathbb{R}^3)$ (spin ignored) is self-adjoint. Its eigenvalues are $E_n = -\tfrac{1}{2n^2}$, $n = 1, 2, \ldots$, with eigenspaces of dimension $n^2$, and its spectrum also contains the continuum $[0, \infty)$, which carries no eigenvectors. In particular the closed linear span $Y_{\mathrm{b}}$ of all eigenfunctions (the bound states) is a proper subspace of $L^2(\mathbb{R}^3)$.
 \end{thmbox}
@@ -15333,7 +15425,7 @@ Planned additions as the course proceeds: the adjoint of Definition~\ref{def:adj
 
 \chapter{Problem-Solving Techniques}
 
-This appendix distills the recurring proof strategies from homework problems in the course. It is organized by technique rather than by topic.
+\textit{Collected from the lectures and the homework.} This appendix distills the recurring proof strategies from homework problems in the course. It is organized by technique rather than by topic.
 
 % Own numbering for the appendix: headings unnumbered, examples T1, T2, ...
 \setcounter{subsection}{0}
@@ -16001,7 +16093,7 @@ To approximate a precompact set $S$ in a Hilbert space by a finite-dimensional o
 
 \chapter{Concordance with Lax}
 
-The course follows Lax, \emph{Functional Analysis}, Chapters 1, 3, 5, 6, 8, 10 and 15, but not always by the same route. This chapter records the differences so that the notes and the book can be read side by side: notation (Table~C.1), where the two routes diverge (C.2), which parts of the notes correspond to which parts of the book (C.3), and an index of every Lax result cited in the notes, ordered by Lax's chapter and section (C.4); within a section, items Lax does not number (definitions, displayed conditions) come first in the order the notes use them, followed by numbered results in Lax's numbering. The index is generated by \texttt{qa556.py} from the reference lines at the foot of the boxes, so it cannot drift from the notes.
+\textit{Not from lecture.} The course follows Lax, \emph{Functional Analysis}, Chapters 1, 3, 5, 6, 8, 10 and 15, but not always by the same route. This chapter records the differences so that the notes and the book can be read side by side: notation (Table~C.1), where the two routes diverge (C.2), which parts of the notes correspond to which parts of the book (C.3), and an index of every Lax result cited in the notes, ordered by Lax's chapter and section (C.4); within a section, items Lax does not number (definitions, displayed conditions) come first in the order the notes use them, followed by numbered results in Lax's numbering. The index is generated by \texttt{qa556.py} from the reference lines at the foot of the boxes, so it cannot drift from the notes.
 
 \section*{C.1 Notation}
 \addcontentsline{toc}{section}{C.1 Notation}

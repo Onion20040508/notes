@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§60 Groups of Order pq as Semidirect Products]] · ↑ [[· 11 Representations and Maschke's Theorem]] · [[§62 Direct Sums and Maschke's Theorem]] →
 
-*Source: Lecture and Worksheet 13 (Mon Nov 2); WS 13.6 was proved on the board on Mon Nov 16. Not covered in the Pinter chapters used so far.*
+*Stage: representations — A representation of $G$ is a homomorphism $G \to GL(V)$. The section introduces trivial, one-dimensional and permutation representations, subrepresentations, and homomorphisms of representations, whose kernels and images are subrepresentations.*
+
+*Source: Lecture 26 and Worksheet 13; WS 13.6 was proved on the board in Lecture 32. Not covered in the Pinter chapters used so far.*
 
 > [!definition] Definition §61.1: Representation
 > Let $G$ be a group and $k$ a field. A **representation** of $G$ (over $k$) is a $k$-vector space $V$ together with an action of $G$ on $V$ by linear maps. That is, $\star: G \times V \to V$ satisfies, for $g, g_1, g_2 \in G$, $v, v_1, v_2 \in V$ and $c \in k$:
@@ -19,7 +21,7 @@ tags: [group-theory, math493]
 >
 > One often writes $gv$ for $g \star v$.
 >
-> *Source: lecture 11/2; WS 13*
+> *Source: Lecture 26 · WS 13*
 
 ^def-61-1
 
@@ -35,7 +37,7 @@ The linearity axioms say exactly that, for each fixed $g$, the map $v \mapsto g 
 > [!proof]+ Proof
 > *Idea:* The action axioms are the homomorphism property; the linearity axioms say each $\rho(g)$ is linear.
 >
-> *(Worksheet session 11/2.)* Given a representation, let $\rho(g): V \to V$ be $v \mapsto g \star v$, which is linear by the linearity axioms. The action axioms say $\rho(e) = \mathrm{id}_V$ and $\rho(g_1g_2) = \rho(g_1) \circ \rho(g_2)$. In particular $\rho(g)\rho(g^{-1}) = \rho(e) = \mathrm{id}_V = \rho(g^{-1})\rho(g)$, so $\rho(g)$ is invertible and $\rho: G \to GL(V)$ is a homomorphism. Conversely, given a homomorphism $\rho$, the rule $g \star v := \rho(g)(v)$ satisfies the action axioms because $\rho$ is a homomorphism (so $\rho(e) = \mathrm{id}_V$, Proposition [[§15 Homomorphisms#^prop-15-1|§15.1]]), and the linearity axioms because each $\rho(g)$ is linear. The two constructions are inverse to each other. This is the linear version of Theorem [[§25 Actions#^thm-25-3|§25.3]], Actions Are Homomorphisms to $S_X$.
+> *(the worksheet session of Lecture 26.)* Given a representation, let $\rho(g): V \to V$ be $v \mapsto g \star v$, which is linear by the linearity axioms. The action axioms say $\rho(e) = \mathrm{id}_V$ and $\rho(g_1g_2) = \rho(g_1) \circ \rho(g_2)$. In particular $\rho(g)\rho(g^{-1}) = \rho(e) = \mathrm{id}_V = \rho(g^{-1})\rho(g)$, so $\rho(g)$ is invertible and $\rho: G \to GL(V)$ is a homomorphism. Conversely, given a homomorphism $\rho$, the rule $g \star v := \rho(g)(v)$ satisfies the action axioms because $\rho$ is a homomorphism (so $\rho(e) = \mathrm{id}_V$, Proposition [[§15 Homomorphisms#^prop-15-1|§15.1]]), and the linearity axioms because each $\rho(g)$ is linear. The two constructions are inverse to each other. This is the linear version of Theorem [[§25 Actions#^thm-25-3|§25.3]], Actions Are Homomorphisms to $S_X$.
 
 ^pf-61-1
 
@@ -58,7 +60,7 @@ The linearity axioms say exactly that, for each fixed $g$, the map $v \mapsto g 
 > [!example] Example §61.2: One-Dimensional Representations and Characters
 > Since $GL_1(k) = k^\times$, a one-dimensional representation is the same thing as a character $\chi: G \to k^\times$ (Definition [[§46 Characters#^def-46-1|§46.1]]). For example, the sign (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|§21.2]], a homomorphism by Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]]) gives the **sign representation** of $S_n$ on $k$, $\sigma \star v = \operatorname{sgn}(\sigma)\,v$. The trivial representation is the trivial character.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-61-2
 
@@ -88,7 +90,7 @@ The linearity axioms say exactly that, for each fixed $g$, the map $v \mapsto g 
 > [!proof]+ Proof
 > *Idea:* The rule moves basis vectors as the action moves points, so the action axioms for $X$ give those for $kX$.
 >
-> *(Worksheet session 11/2.)* **(1)** The rule is linear in the coefficients $a_x$, so the linearity axioms hold. For the action axioms, $e \star \sum a_x e_x = \sum a_x e_{e \star x} = \sum a_x e_x$, and
+> *(the worksheet session of Lecture 26.)* **(1)** The rule is linear in the coefficients $a_x$, so the linearity axioms hold. For the action axioms, $e \star \sum a_x e_x = \sum a_x e_{e \star x} = \sum a_x e_x$, and
 >
 > $$
 > g_1 \star \Big(g_2 \star \sum_x a_x e_x\Big) = g_1 \star \sum_x a_x e_{g_2 \star x} = \sum_x a_x e_{g_1 \star (g_2 \star x)} = \sum_x a_x e_{(g_1g_2) \star x} = (g_1g_2) \star \sum_x a_x e_x,
@@ -138,7 +140,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 
 ^ex-61-3
 
-**Transcription note (board 11/2).** With $f_1 = (1,-1,0)$, $f_2 = (1,0,-1)$, the handwritten notes write $(1\,2) \star f_2 = f_1$ and first record the matrix $\left(\begin{smallmatrix} -1 & 1 \\ 0 & 0 \end{smallmatrix}\right)$. In fact $(1\,2) \star f_2 = (0,1,-1) = -f_1 + f_2$, and the matrix is $\left(\begin{smallmatrix} -1 & -1 \\ 0 & 1 \end{smallmatrix}\right)$, the third matrix on the board. The first one has determinant $0$, so it cannot be the matrix of $(1\,2)$ in any basis: the lecture's trace and determinant check (trace $0$, determinant $-1$) catches it.
+**Transcription note (Lecture 26, board).** With $f_1 = (1,-1,0)$, $f_2 = (1,0,-1)$, the handwritten notes write $(1\,2) \star f_2 = f_1$ and first record the matrix $\left(\begin{smallmatrix} -1 & 1 \\ 0 & 0 \end{smallmatrix}\right)$. In fact $(1\,2) \star f_2 = (0,1,-1) = -f_1 + f_2$, and the matrix is $\left(\begin{smallmatrix} -1 & -1 \\ 0 & 1 \end{smallmatrix}\right)$, the third matrix on the board. The first one has determinant $0$, so it cannot be the matrix of $(1\,2)$ in any basis: the lecture's trace and determinant check (trace $0$, determinant $-1$) catches it.
 
 ![[m493-59-1.svg]]
 
@@ -155,14 +157,14 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > [!remark] Remark: Checking Answers in Different Bases
 > Matrices of the same linear map in different bases are conjugate, $M' = PMP^{-1}$, so they can look different. To compare answers from different boards, compare invariants of conjugation: the **determinant**, the **trace** ([[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-50|independent of the basis]], LADR 8.50), and more generally the characteristic polynomial. For $U_2$, every board found determinant $-1$ and trace $0$ for $(1\,2)$, trace $2$ for the identity, and trace $-1$ for the $3$-cycles; this is how the lecturer checked the boards. Note that $\det \rho_{U_2}(g) = \operatorname{sgn}(g)$ in the table. Traces will return later in the course.
 >
-> *Source: lecture 11/2*
+> *Source: Lecture 26*
 
 ^rem-61-2
 
 > [!theorem] Proposition §61.3: When $k\{1,2,3\} = U_1 \oplus U_2$
 > $k\{1,2,3\}$ is the (internal) [[§3 Subspaces#^ladr-1-41|direct sum]] of $U_1$ and $U_2$ if and only if $3 \neq 0$ in $k$. If $3 = 0$ in $k$ (for example $k = \mathbb{F}_3$), then $U_1 \subseteq U_2$.
 >
-> *Source: WS 13.5; board 11/2*
+> *Source: WS 13.5 · Lecture 26, board*
 
 ^prop-61-3
 
@@ -194,7 +196,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > [!remark] Remark: Why This Is “Tricky”
 > The worksheet did not say what the field is, and the answer depends on it. The lecturer's point: subrepresentations and decompositions into them are very useful, but there are subtleties, and fields in which $3 = 0$ (or $p = 0$) are part of the course. Two further observations (not from class): over $\mathbb{F}_3$, the “orthogonal complement” $U_2$ of $U_1$ contains $U_1$, so complements for a dot product need not be complements in the sense of direct sums over arbitrary fields, which is why WS 14 works over $\mathbb{R}$ ([[§63 Invariant Inner Products and Maschke over ℝ|§63]]). And $|S_3| = 6$, so Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) guarantees a complement whenever $6 \neq 0$ in $k$. Over $\mathbb{F}_2$ its hypothesis fails, yet the decomposition still holds (Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-5|§62.5]]).
 >
-> *Source: lecture 11/2; the last two observations not from class*
+> *Source: Lecture 26 · the last two observations not from lecture*
 
 ^rem-61-3
 
@@ -228,7 +230,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 >
 > In (1) the map goes out of $G$; in (2) it goes between two spaces on which $G$ acts, and $G$ appears only in the condition the map has to satisfy. Homomorphisms of representations are also called *$G$-equivariant maps* or *intertwiners*. The condition is the useful one because kernels and images of such maps are again subrepresentations (Proposition [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]]), which is what makes Schur's Lemma work (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-6|§70.6]]), and because they form a subspace (Lemma [[§61 Representations and Subrepresentations#^lem-61-4|§61.4]]), whose dimension the characters compute ([[§68 Homomorphisms Between Representations|§68]]). Rewritten as $\rho_V(g) \circ \varphi \circ \rho_U(g)^{-1} = \varphi$, the condition says that $\varphi$ is fixed when $G$ acts on all linear maps $U \to V$ by conjugation; this is the representation $\operatorname{Hom}(U, V)$ of [[§68 Homomorphisms Between Representations|§68]], whose invariant vectors are the homomorphisms of representations (Proposition [[§68 Homomorphisms Between Representations#^prop-68-2|§68.2]](2)).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-61-4
 
@@ -240,14 +242,14 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 >
 > The kernel of $\varphi$ is the line $\{(x, -x)\}$, which $s$ maps to itself, as Proposition [[§61 Representations and Subrepresentations#^prop-61-5|§61.5]] predicts; the kernel of $\psi$ is the line $\{(0, y)\}$, which $s$ maps to the line $\{(x, 0)\}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-61-4
 
 > [!theorem] Lemma §61.4: Homomorphisms of Representations Form a Subspace
 > Let $U$ and $V$ be representations of $G$ over $k$. The homomorphisms of representations $U \to V$ form a linear subspace of the vector space of all linear maps $U \to V$; it is written $\operatorname{Hom}_G(U, V)$ from [[§68 Homomorphisms Between Representations|§68]] on (Definition [[§68 Homomorphisms Between Representations#^def-68-2|§68.2]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-61-4
 
@@ -266,7 +268,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > 1. $\operatorname{Ker}\varphi$ is a subrepresentation of $U$;
 > 2. $\operatorname{Im}\varphi$ is a subrepresentation of $V$.
 >
-> *Source: WS 13.6; board 11/16*
+> *Source: WS 13.6 · Lecture 32, board*
 
 ^prop-61-5
 
@@ -304,7 +306,7 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > 2. If $\varphi: U \to V$ is an isomorphism of $G$-representations, then so is $\varphi^{-1}: V \to U$.
 > 3. Being isomorphic is an equivalence relation on representations of $G$: $U \cong U$; if $U \cong V$, then $V \cong U$; if $U \cong V$ and $V \cong W$, then $U \cong W$.
 >
-> *Source: not from class; used in [[§70 Schur's Lemma and Multiplicities|§70]]*
+> *Source: not from lecture · used in [[§70 Schur's Lemma and Multiplicities|§70]]*
 
 ^lem-61-6
 

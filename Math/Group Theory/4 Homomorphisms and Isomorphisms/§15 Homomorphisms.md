@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§14 Multiplication Tables]] · ↑ [[· 4 Homomorphisms and Isomorphisms]] · [[§16 Isomorphisms]] →
 
+*Stage: groups — A homomorphism preserves products, hence the identity and inverses. Its image and kernel are subgroups, it is injective exactly when its kernel is trivial, and it carries subgroups to subgroups in both directions.*
+
 *Reference: Pinter Ch. 14.*
 
 > [!definition] Definition §15.1: Group Homomorphism
@@ -18,7 +20,9 @@ tags: [group-theory, math493]
 >
 > where the $*$ on the left is the operation of $G$ and the $*$ on the right is the operation of $H$.
 >
-> *Source: WS 2; lecture 9/2*
+> *Source: WS 2 · Lecture 2*
+>
+> *Pinter: Chapter 14*
 
 ^def-15-1
 
@@ -30,6 +34,8 @@ tags: [group-theory, math493]
 > Let $\varphi: G \to H$ be a group homomorphism. Then $\varphi(e_G) = e_H$, and $\varphi(g^{-1}) = \varphi(g)^{-1}$ for all $g \in G$.
 >
 > *Source: WS 2.9*
+>
+> *Pinter: Chapter 14, Theorem 1*
 
 ^prop-15-1
 
@@ -54,6 +60,8 @@ tags: [group-theory, math493]
 > $$
 >
 > *Source: WS 2.10*
+>
+> *Pinter: Chapter 6; Chapter 14*
 
 ^def-15-2
 
@@ -70,6 +78,8 @@ tags: [group-theory, math493]
 > $$
 >
 > *Source: WS 2.10*
+>
+> *Pinter: Chapter 14*
 
 ^def-15-3
 
@@ -98,6 +108,8 @@ tags: [group-theory, math493]
 > Let $\varphi: G \to H$ be a group homomorphism. Then $\operatorname{Im}(\varphi)$ is a subgroup of $H$, and $\operatorname{Ker}(\varphi)$ is a subgroup of $G$.
 >
 > *Source: WS 2.10*
+>
+> *Pinter: Chapter 14, Theorem 2*
 
 ^prop-15-2
 
@@ -124,7 +136,9 @@ tags: [group-theory, math493]
 > 2. $\varphi$ is injective if and only if $\operatorname{Ker}(\varphi) = \{e_G\}$.
 > 3. Hence $\varphi$ is an isomorphism (a bijective homomorphism, [[§16 Isomorphisms|§16]]) if and only if $\operatorname{Im}(\varphi) = H$ and $\operatorname{Ker}(\varphi) = \{e_G\}$.
 >
-> *Source: lecture 9/4; attribution uncertain*
+> *Source: Lecture 3 · attribution uncertain*
+>
+> *Pinter: Chapter 14, Exercise C2 (part 2)*
 
 ^prop-15-3
 
@@ -151,7 +165,7 @@ tags: [group-theory, math493]
 >
 > Neither injective nor surjective, though the source and target both have order $6$. Contrast $k \mapsto 3^k$ ([[§16 Isomorphisms#^prop-16-8|WS 2.7]]), which is an isomorphism ([[§16 Isomorphisms|§16]]): the difference is that $3$ generates $U_7$ while $2$ generates only the subgroup $\{1, 2, 4\}$ of order $3$. Note also that the image has order $3$ and the kernel order $2$, with $3 \cdot 2 = 6 = |\mathbb{Z}/6\mathbb{Z}|$; this is not a coincidence: $|G| = |\operatorname{Ker}\varphi| \cdot |\operatorname{Im}\varphi|$ for every homomorphism $\varphi$ out of a finite group $G$ (Corollary [[§41 The First and Second Isomorphism Theorems#^cor-41-2|§41.2]], [[§41 The First and Second Isomorphism Theorems|§41]]).
 >
-> *Source: WS 2.7(2); attribution uncertain*
+> *Source: WS 2.7(2) · attribution uncertain*
 
 ^ex-15-2
 
@@ -171,7 +185,9 @@ tags: [group-theory, math493]
 > 2. If $H' \leq H$, then $\varphi^{-1}(H') = \{g \in G : \varphi(g) \in H'\}$ is a subgroup of $G$. (Taking $H' = \{e_H\}$ recovers $\operatorname{Ker}\varphi \leq G$.)
 > 3. If $\varphi$ is injective, then for every $G' \leq G$, $\varphi$ restricts to an isomorphism $G' \to \varphi(G')$ (a bijective homomorphism, [[§16 Isomorphisms|§16]]), and $G' \mapsto \varphi(G')$ is injective on subgroups.
 >
-> *Source: PS 2.2(2); attribution uncertain*
+> *Source: PS 2.2(2) · attribution uncertain*
+>
+> *Pinter: Chapter 14, Exercises C3–C4 (parts 1–2)*
 
 ^prop-15-4
 
@@ -192,13 +208,13 @@ tags: [group-theory, math493]
 > [!remark] Remark: Kernels Are Normal: A Preview
 > Kernels are not merely subgroups but *normal* subgroups: $\varphi(ghg^{-1}) = \varphi(g)\varphi(h)\varphi(g)^{-1} = e$ whenever $\varphi(h) = e$ ([[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). Images need not be normal.
 >
-> *Source: WS 6.4; lecture 9/21*
+> *Source: WS 6.4 · Lecture 9*
 
 ^rem-15-1
 
 > [!remark] Remark: Kernel as the Measure of Non-Injectivity
 > The criterion “injective iff trivial kernel” is the standard way to prove a homomorphism is injective: instead of comparing arbitrary pairs $\varphi(g_1) = \varphi(g_2)$, one checks only which elements map to the identity. It has no analogue for arbitrary functions between sets; it works for homomorphisms because $\varphi(g_1) = \varphi(g_2)$ can be rewritten as $\varphi(g_1 g_2^{-1}) = e_H$.
 >
-> *Source: lecture 9/4; attribution uncertain*
+> *Source: Lecture 3 · attribution uncertain*
 
 ^rem-15-2

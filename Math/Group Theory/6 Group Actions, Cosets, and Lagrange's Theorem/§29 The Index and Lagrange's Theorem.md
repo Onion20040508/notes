@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§28 Left and Right Cosets]] · ↑ [[· 6 Group Actions, Cosets, and Lagrange's Theorem]] · [[§30 Orbit–Stabilizer]] →
 
+*Stage: actions — All cosets have the same size, so the order of a subgroup of a finite group divides $|G|$ (Lagrange). Consequences include Fermat's little theorem and the groups of prime order; Cauchy's theorem is a partial converse, and $A_4$ shows the full converse fails.*
+
 *Reference: Pinter Ch. 13 (with Exs. C–D).*
 
 > [!theorem] Proposition §29.1: All Cosets Have the Same Size
@@ -16,7 +18,9 @@ tags: [group-theory, math493]
 > \#(gH) = |H| = \#(Hg) \qquad \text{in } \mathbb{Z}_{>0} \cup \{\infty\}.
 > $$
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
+>
+> *Pinter: Chapter 13, Theorem 2*
 
 ^prop-29-1
 
@@ -30,7 +34,9 @@ tags: [group-theory, math493]
 > [!definition] Definition §29.1: Index
 > The **index** of $H$ in $G$, written $[G : H]$, is the number of left cosets of $H$ in $G$, an element of $\mathbb{Z}_{>0} \cup \{\infty\}$.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
+>
+> *Pinter: Chapter 13*
 
 ^def-29-1
 
@@ -47,7 +53,9 @@ tags: [group-theory, math493]
 >
 > meaning that the left-hand side is finite if and only if both factors on the right are finite, and in that case equality holds. In particular, if $G$ is a finite group, then $|H|$ divides $|G|$.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
+>
+> *Pinter: Chapter 13, Theorem 3*
 
 ^thm-29-2
 
@@ -77,7 +85,9 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > [!theorem] Corollary §29.3: Order of an Element Divides $|G|$; $g^{|G|} = e$
 > Let $G$ be a finite group and $g \in G$. Then $\operatorname{ord}(g)$ divides $|G|$, and $g^{|G|} = e$.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
+>
+> *Pinter: Chapter 13, Theorem 5 and Exercise C1*
 
 ^cor-29-3
 
@@ -94,7 +104,9 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > [!theorem] Corollary §29.4: Fermat's Little Theorem
 > Let $p$ be a prime. Then $a^{p-1} \equiv 1 \pmod p$ for every integer $a$ with $p \nmid a$.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
+>
+> *Pinter: Chapter 23*
 
 ^cor-29-4
 
@@ -110,21 +122,21 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > [!remark] Remark: Uses of Lagrange
 > The divisibility $|H| \mid |G|$ is the main tool for locating subgroups of a finite group (Example [[§29 The Index and Lagrange's Theorem#^ex-29-1|§29.1]]). It also accounts for part of the pattern observed in [[§15 Homomorphisms|§15]] for $\mathbb{Z}/6\mathbb{Z} \to U_7$, $k \mapsto 2^k$ (Example [[§29 The Index and Lagrange's Theorem#^ex-29-2|§29.2]]): it computes the index of the kernel; that this index equals the order of the image is a separate fact, which the [[§41 The First and Second Isomorphism Theorems#^thm-41-1|first isomorphism theorem]] proves for every homomorphism. Note also that the [[§29 The Index and Lagrange's Theorem#^ex-29-3|converse of Lagrange fails]] in general: a divisor of $|G|$ need not be the order of a subgroup (Example [[§29 The Index and Lagrange's Theorem#^ex-29-3|§29.3]], below).
 >
-> *Source: lecture 9/11; attribution uncertain*
+> *Source: Lecture 5 · attribution uncertain*
 
 ^rem-29-1
 
 > [!example] Example §29.1: Orders of Subgroups of $S_3$
 > By Lagrange, the order of a subgroup of $S_3$ divides $|S_3| = 6$, so it is one of $1, 2, 3, 6$; in particular $S_3$ has no subgroup of order $4$ or $5$, since neither number divides $6$. All four orders occur: the subgroups of $S_3$ (Proposition [[§13 Subgroups of S₃#^prop-13-1|§13.1]], [[§13 Subgroups of S₃|§13]]) have orders $1, 2, 2, 2, 3, 6$.
 >
-> *Source: lecture 9/11; WS 1.7; attribution uncertain*
+> *Source: Lecture 5 · WS 1.7 · attribution uncertain*
 
 ^ex-29-1
 
 > [!example] Example §29.2: The Pattern in $\mathbb{Z}/6\mathbb{Z} \to U_7$, $k \mapsto 2^k$
 > For $\varphi: \mathbb{Z}/6\mathbb{Z} \to U_7$, $k \mapsto 2^k$, Example [[§15 Homomorphisms#^ex-15-2|§15.2]] found $\operatorname{Im}(\varphi) = \{1, 2, 4\}$, with $3$ elements, and $\operatorname{Ker}(\varphi) = \{0, 3\}$, with $2$, so that $3 \cdot 2 = 6$. Lagrange accounts for part of this: the kernel is a subgroup of $\mathbb{Z}/6\mathbb{Z}$ ([[§15 Homomorphisms|§15]]), so $[\mathbb{Z}/6\mathbb{Z} : \operatorname{Ker}(\varphi)] = 6/2 = 3$. That this index equals $|\operatorname{Im}(\varphi)|$ is a further fact: $\varphi(a) = \varphi(b)$ iff $a - b \in \operatorname{Ker}(\varphi)$, so the fibres of $\varphi$ are exactly the cosets of the kernel, one for each point of the image (in general, the First Isomorphism Theorem, Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]], later). And the image is $\langle 2 \rangle \leq U_7$, of order $\operatorname{ord}(2) = 3$, which divides $|U_7| = 6$, as Order of an Element Divides $|G|$ (Corollary [[§29 The Index and Lagrange's Theorem#^cor-29-3|§29.3]]) requires.
 >
-> *Source: lecture 9/11; attribution uncertain*
+> *Source: Lecture 5 · attribution uncertain*
 
 ^ex-29-2
 
@@ -140,7 +152,7 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > [G : L] = [G : H]\,[H : L].
 > $$
 >
-> *Source: cf. Pinter Ch. 13, Ex. D1*
+> *Pinter: Chapter 13, Exercise D1*
 
 ^prop-29-5
 
@@ -161,7 +173,9 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > [!theorem] Theorem §29.6: Cauchy's Theorem
 > Let $G$ be finite and $p$ a prime dividing $|G|$. Then $G$ has an element of order $p$.
 >
-> *Source: stated in lecture 10/12; cf. Pinter Ch. 13*
+> *Source: stated in Lecture 18*
+>
+> *Pinter: Chapter 13 (Cauchy’s theorem); Chapter 16, Exercise K*
 
 ^thm-29-6
 
@@ -175,14 +189,14 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > [!remark] Remark: A Partial Converse to Lagrange
 > Lagrange says that the order of every subgroup, and hence of every element, divides $|G|$. Cauchy's theorem is the converse for *prime* divisors. The standard proofs use either the class equation ([[§34 Conjugation as an Action and the Class Equation#^thm-34-4|§34.4]]) or an action of $\mathbb{Z}/p\mathbb{Z}$ on $p$-tuples together with orbit–stabilizer ([[§30 Orbit–Stabilizer#^thm-30-3|§30.3]]); these notes deduce it from the First Sylow Theorem (Corollary [[§55 The Sylow Theorems#^cor-55-5|§55.5]]).
 >
-> *Source: lecture 10/12 (stated); cf. Pinter Ch. 13; attribution uncertain*
+> *Source: Lecture 18 (stated) · cf. Pinter Ch. 13 · attribution uncertain*
 
 ^rem-29-2
 
 > [!example] Example §29.3: The Converse of Lagrange Fails: $A_4$
 > A divisor of $|G|$ need not be the order of a subgroup: $|A_4| = 12$, but $A_4$ has no subgroup of order $6$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-29-3
 
@@ -195,6 +209,8 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > Let $p$ be a prime and let $G$ be a group with $|G| = p$. Then $G$ is cyclic; in fact $G = \langle g \rangle$ for *every* $g \neq e$, and $G \cong \mathbb{Z}/p\mathbb{Z}$.
 >
 > *Source: PS 2.5*
+>
+> *Pinter: Chapter 13, Theorem 4*
 
 ^thm-29-7
 
@@ -213,7 +229,7 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > [!theorem] Corollary §29.8: Groups of Prime Order Have No Proper Nontrivial Subgroups
 > If $|G| = p$ is prime, the only subgroups of $G$ are $\{e\}$ and $G$.
 >
-> *Source: PS 2.5; attribution uncertain*
+> *Source: PS 2.5 · attribution uncertain*
 
 ^cor-29-8
 
@@ -231,6 +247,8 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > 2. In a group of order $p$ every non-identity element is a generator, so such a group has exactly $p - 1$ generators.
 >
 > *Source: PS 2.5*
+>
+> *Pinter: Chapter 13, Theorem 4*
 
 ^cor-29-9
 
@@ -248,7 +266,7 @@ By Cosets Are Orbits (Proposition [[§28 Left and Right Cosets#^prop-28-2|§28.2
 > [!remark] Remark: A Classification, for Once
 > Corollary [[§29 The Index and Lagrange's Theorem#^cor-29-9|§29.9]] is the first complete classification in these notes that covers infinitely many orders: contrast order $4$, where there are two groups (Example [[§29 The Index and Lagrange's Theorem#^ex-29-4|§29.4]]), and order $6$, where there are two (Example [[§29 The Index and Lagrange's Theorem#^ex-29-5|§29.5]]).
 >
-> *Source: PS 2.5; WS 2.6; attribution uncertain*
+> *Source: PS 2.5 · WS 2.6 · attribution uncertain*
 
 ^rem-29-3
 

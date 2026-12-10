@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Threads: dimension. The quotient stands in for an orthogonal complement until [[§25 Projection and Orthogonal Decomposition|§25]].*
 
+*Lecture 1.*
+
 ## Quotient Spaces
 
 > [!definition] Definition §2.1: Equivalence mod $Y$

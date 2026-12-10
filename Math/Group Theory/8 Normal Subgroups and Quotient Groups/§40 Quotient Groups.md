@@ -7,12 +7,14 @@ tags: [group-theory, math493]
 ---
 ← [[§39 Sources of Normal Subgroups]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§41 The First and Second Isomorphism Theorems]] →
 
+*Stage: quotients — For a normal subgroup $N$ the cosets form a group $G/N$, and $N$ is the kernel of the quotient map, so normal subgroups and kernels are the same thing. Products can be computed through representatives, as in $S_3/A_3$.*
+
 *Reference: Pinter Ch. 15.*
 
 > [!remark] Remark: The Question
 > If $\alpha: G \to H$ is a homomorphism, then $\operatorname{Ker}\alpha$ is normal in $G$ ([[§39 Sources of Normal Subgroups#^prop-39-2|Kernels Are Normal]], §39). Conversely, if $N \trianglelefteq G$, is $N = \operatorname{Ker}\alpha$ for some homomorphism $\alpha$? The answer is yes: we construct a group $G/N$ and a homomorphism $G \to G/N$ with kernel exactly $N$.
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^rem-40-1
 
@@ -25,7 +27,9 @@ Recall that for $N \trianglelefteq G$ we have $gN = Ng$ for every $g$ ([[§38 No
 >
 > The map $\pi: G \to G/N$, $\pi(g) = gN$, is the **canonical projection** (or quotient map).
 >
-> *Source: lecture*
+> *Source: Lecture*
+>
+> *Pinter: Chapter 15*
 
 ^def-40-1
 
@@ -36,7 +40,9 @@ Recall that for $N \trianglelefteq G$ we have $gN = Ng$ for every $g$ ([[§38 No
 > [!theorem] Theorem §40.1: $G/N$ Is a Group
 > Let $N \trianglelefteq G$. With coset multiplication, $G/N$ is a group, with identity $eN = N$ and inverses $(gN)^{-1} = g^{-1}N$. If $G$ is finite, $|G/N| = [G : N] = |G|/|N|$.
 >
-> *Source: lecture*
+> *Source: Lecture*
+>
+> *Pinter: Chapter 15, Theorem 3*
 
 ^thm-40-1
 
@@ -55,7 +61,9 @@ Recall that for $N \trianglelefteq G$ we have $gN = Ng$ for every $g$ ([[§38 No
 > [!theorem] Proposition §40.2: Every Normal Subgroup Is a Kernel
 > Let $N \trianglelefteq G$. The canonical projection $\pi: G \to G/N$, $g \mapsto gN$, is a surjective homomorphism with $\operatorname{Ker}\pi = N$.
 >
-> *Source: lecture*
+> *Source: Lecture*
+>
+> *Pinter: Chapter 15, Theorem 4 and Theorem 5(ii)*
 
 ^prop-40-2
 
@@ -71,7 +79,9 @@ Recall that for $N \trianglelefteq G$ we have $gN = Ng$ for every $g$ ([[§38 No
 > [!theorem] Corollary §40.3: Kernels and Normal Subgroups Are the Same Thing
 > A subset $N \subseteq G$ is a normal subgroup of $G$ if and only if $N = \operatorname{Ker}\alpha$ for some homomorphism $\alpha$ out of $G$.
 >
-> *Source: lecture 9/21 (stated), 9/25*
+> *Source: Lecture 9 (stated), Lecture 11*
+>
+> *Pinter: Chapter 14, Theorem 2(i); Chapter 15, Theorems 4 and 5(ii)*
 
 ^cor-40-3
 
@@ -96,7 +106,9 @@ This is why normality, a condition that looks technical, is the natural one.
 > 2. $G/G$ is the trivial group, and $G/\{e\} \cong G$ via $g\{e\} \mapsto g$.
 > 3. $S_3/A_3$ has two elements, $A_3$ and $(1\,2)A_3$; it is cyclic of order $2$.
 >
-> *Source: lecture 10/2 (item 3); items 1-2 not from class; attribution uncertain*
+> *Source: Lecture 14 (item 3) · items 1-2 not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 15 (part 1)*
 
 ^ex-40-1
 
@@ -108,19 +120,19 @@ This is why normality, a condition that looks technical, is the natural one.
 
 ## Computing with Representatives
 
-*Source: Lecture (Fri Oct 2).*
+*Source: Lecture 14.*
 
 > [!definition] Definition §40.2: Set of Representatives
 > Let $N \trianglelefteq G$ ([[§38 Normal Subgroups#^def-38-1|Def. §38.1]]). A **set of representatives** for $G/N$ ([[§40 Quotient Groups#^def-40-1|Def. §40.1]]) is a subset $S \subseteq G$ such that every [[§28 Left and Right Cosets#^def-28-2|coset]] $C \in G/N$ contains exactly one $s \in S$, i.e. $C = sN$ for a unique $s \in S$. Equivalently, $G = \bigsqcup_{s \in S} sN$, where $Z = X \sqcup Y$ means $Z = X \cup Y$ and $X \cap Y = \varnothing$. Then $s \mapsto sN$ is a bijection $S \to G/N$, so the elements of $G/N$ can be named by the elements of $S$.
 >
-> *Source: lecture 10/2*
+> *Source: Lecture 14*
 
 ^def-40-2
 
 > [!theorem] Proposition §40.4: Multiplying Through Representatives
 > Let $S$ be a [[§40 Quotient Groups#^def-40-2|set of representatives]] for $G/N$. For $s_1, s_2 \in S$, write $s_1s_2 = s_3\,n$ with $s_3 \in S$ and $n \in N$; such $s_3$ and $n$ exist and are unique. Then $(s_1N)(s_2N) = s_3N$. In words: to multiply two representatives in $G/N$, multiply them in $G$ and replace the result by the representative of its coset.
 >
-> *Source: lecture 10/2*
+> *Source: Lecture 14*
 
 ^prop-40-4
 
@@ -144,7 +156,7 @@ This is why normality, a condition that looks technical, is the natural one.
 >
 > So the quotient is [[§4 Subgroups#^def-4-8|cyclic]] of order $2$. Here $S$ is not a [[§4 Subgroups#^def-4-1|subgroup]] ($1 + 1 \notin S$).
 >
-> *Source: lecture 10/2*
+> *Source: Lecture 14*
 
 ^ex-40-2
 
@@ -155,7 +167,7 @@ This is why normality, a condition that looks technical, is the natural one.
 >
 > This time no product leaves $S$, because $S$ is a [[§4 Subgroups#^def-4-1|subgroup]].
 >
-> *Source: lecture 10/2*
+> *Source: Lecture 14*
 
 ^ex-40-3
 
@@ -165,7 +177,7 @@ This is why normality, a condition that looks technical, is the natural one.
 > [!theorem] Proposition §40.5: Representatives Forming a Subgroup
 > Let $S$ be a [[§40 Quotient Groups#^def-40-2|set of representatives]] for $G/N$ that is also a [[§4 Subgroups#^def-4-1|subgroup]] of $G$. Then $S \cap N = \{e\}$, and the composite $S \hookrightarrow G \twoheadrightarrow G/N$, $s \mapsto sN$, is an [[§16 Isomorphisms#^def-16-1|isomorphism]]. So $G/N \cong S$, and products in $G/N$ can be computed inside $S$.
 >
-> *Source: lecture 10/2*
+> *Source: Lecture 14*
 
 ^prop-40-5
 
@@ -183,14 +195,14 @@ Computing in $G/N$ is easiest when $S$ is a subgroup, but a set of representativ
 > [!example] Example §40.4: $S_3/A_3$ Is Realized by the Subgroup $\langle (2\,3) \rangle$
 > In $S_3/A_3$ the representatives $S = \{e, (2\,3)\}$ of Example [[§40 Quotient Groups#^ex-40-3|§40.3]] form a subgroup, namely $\langle (2\,3) \rangle$, since $(2\,3)^2 = e$. By Representatives Forming a Subgroup (Proposition [[§40 Quotient Groups#^prop-40-5|§40.5]]), $S_3/A_3 \cong \langle (2\,3) \rangle$.
 >
-> *Source: lecture 10/2*
+> *Source: Lecture 14*
 
 ^ex-40-4
 
 > [!example] Example §40.5: No Subgroup of Representatives for $(\mathbb{Z}/4\mathbb{Z})/\{0, 2\}$
 > In $(\mathbb{Z}/4\mathbb{Z})/\{0, 2\}$ no choice of representatives is a subgroup. There are two cosets, $\{0, 2\}$ and $\{1, 3\}$, so a set of representatives has exactly $2$ elements, one from each coset; a subgroup set of representatives would therefore have order $2$. A subgroup of order $2$ consists of $0$ and an element $x \neq 0$ with $x + x = 0$; in $\mathbb{Z}/4\mathbb{Z}$ the only such $x$ is $2$ (as $1 + 1 = 2$ and $3 + 3 = 2$), so the only subgroup of order $2$ is $\{0, 2\} = N$ itself, which lies in a single coset. The quotient is still $\cong \mathbb{Z}/2\mathbb{Z}$ (Example [[§40 Quotient Groups#^ex-40-2|§40.2]]); it just is not realized by a subgroup of $\mathbb{Z}/4\mathbb{Z}$.
 >
-> *Source: lecture 10/2 (stated); proof not from class; attribution uncertain*
+> *Source: Lecture 14 (stated) · proof not from lecture · attribution uncertain*
 
 ^ex-40-5
 

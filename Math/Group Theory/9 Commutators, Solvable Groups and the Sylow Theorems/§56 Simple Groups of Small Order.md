@@ -7,12 +7,14 @@ tags: [group-theory, math493]
 ---
 ← [[§55 The Sylow Theorems]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§57 Internal and External Direct Products]] →
 
-*Source: Lecture and slides (Fri Oct 23). Reference: not covered in the Pinter chapters used so far.*
+*Stage: structure — Sylow counting and actions on Sylow subgroups rule out simplicity for most orders: a simple group of order at most $100$ is cyclic of prime order or isomorphic to $A_5$, and every simple group of order $60$ is $A_5$.*
+
+*Source: Lecture 22 and slides. Reference: not covered in the Pinter chapters used so far.*
 
 > [!remark] Remark: The Game
 > Which numbers $n \leq 100$ are the order of a simple group? The slides list $n = 2, \ldots, 100$ and mark each $n$ with the test that settles it: *prime*, where $G \cong \mathbb{Z}/p\mathbb{Z}$ is simple (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]](2)); the other tests rule $n$ out: $\clubsuit$, a prime power (Proposition [[§56 Simple Groups of Small Order#^prop-56-1|§56.1]]); $\diamondsuit p$, a prime $p$ for which $n_p = 1$ is forced (Corollary [[§56 Simple Groups of Small Order#^cor-56-2|§56.2]]); $\blacksquare p$, a prime $p$ for which $|G|$ does not divide $n_p!$ for any allowed $n_p > 1$ (Proposition [[§56 Simple Groups of Small Order#^prop-56-4|§56.4]]). After these tests, besides the primes, only $30$, $56$, $60$ and $90$ survive. The orders $30$, $56$ and $90$ are ruled out on the homework, and $60$ is the order of $A_5$.
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
 
 ^rem-56-1
 
@@ -25,7 +27,7 @@ tags: [group-theory, math493]
 > 2. If $|G| = p$ is prime, then $G \cong \mathbb{Z}/p\mathbb{Z}$ is simple.
 > 3. If $|G| = p^k$ with $p$ prime and $k \geq 2$, then $G$ is not simple.
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
 
 ^prop-56-1
 
@@ -45,14 +47,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: Notation for This Section
 > Throughout, $G$ is finite, $p$ is a prime dividing $|G|$, and $|G| = p^k m$ with $p \nmid m$. Write $n_p$ for the number of Sylow $p$-subgroups of $G$. $G$ acts on the set of Sylow $p$-subgroups by conjugation, $g \cdot P = gPg^{-1}$ (Lemma [[§55 The Sylow Theorems#^lem-55-9|§55.9]]), as in the proof of Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]].
 >
-> *Source: lecture and slides 10/23*
+> *Source: Lecture 22 and slides*
 
 ^rem-56-2
 
 > [!theorem] Corollary §56.2: A Unique Sylow Subgroup Rules Out Simplicity
 > If $n_p = 1$, then the Sylow $p$-subgroup $P$ is normal in $G$. If moreover $|G|$ is not a power of $p$, then $\{e\} \neq P \neq G$, so $G$ is not simple.
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
 
 ^cor-56-2
 
@@ -66,7 +68,7 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §56.3: The Sylow Test
 > Let $n = p^k m$ with $p$ prime, $p \nmid m$ and $m > 1$ (that is, $n$ is not a power of $p$). If the only divisor $d$ of $m$ with $d \equiv 1 \pmod p$ is $d = 1$, then no group of order $n$ is simple.
 >
-> *Source: lecture and slides 10/23*
+> *Source: Lecture 22 and slides*
 
 ^cor-56-3
 
@@ -84,7 +86,7 @@ This rules out a large part of the table.
 > [!example] Example §56.1: Order $21$
 > $21 = 3 \cdot 7$. The candidates are: $n_3 \mid 7$ and $n_3 \equiv 1 \pmod 3$, so $n_3 \in \{1, 7\}$; $n_7 \mid 3$ and $n_7 \equiv 1 \pmod 7$, so $n_7 = 1$ ($3 \not\equiv 1 \pmod 7$). Hence the Sylow $7$-subgroup is normal, and no group of order $21$ is simple. (Marked $\diamondsuit 7$ on the slides.) Both values of $n_3$ occur: $n_3 = 1$ for $\mathbb{Z}/21\mathbb{Z}$, and $n_3 = 7$ for $\mathbb{Z}/7\mathbb{Z} \rtimes \mathbb{Z}/3\mathbb{Z}$ (Example [[§58 Semidirect Products#^ex-58-3|§58.3]]).
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
 
 ^ex-56-1
 
@@ -117,7 +119,7 @@ This rules out a large part of the table.
 >
 > Then $\operatorname{Ker}\varphi \neq G$. Consequently, if $G$ is simple, then $\varphi$ is injective and $|G|$ divides $n_p!$. Equivalently: if $|G| \nmid n_p!$, then $\operatorname{Ker}\varphi$ is a proper nontrivial normal subgroup and $G$ is not simple.
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
 
 ^prop-56-4
 
@@ -136,21 +138,21 @@ This rules out a large part of the table.
 >
 > This test does not kill $56$ or $60$: $56$ divides $7!$ and $8!$, and $60$ divides $5!$, $6!$, $10!$ and $15!$.
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
 
 ^ex-56-3
 
 > [!theorem] Lemma §56.5: Homomorphisms That Leave $A_N$
 > Let $\varphi: G \to S_N$ be a homomorphism with $\varphi(G) \not\subseteq A_N$, and suppose $|G| > 2$. Then $G$ is not simple: $\varphi^{-1}(A_N)$ is a normal subgroup of $G$ of index $2$.
 >
-> *Source: lecture and slides 10/23*
+> *Source: Lecture 22 and slides*
 
 ^lem-56-5
 
 > [!proof]+ Proof
 > *Idea:* the composite $\operatorname{sgn} \circ \varphi : G \to \{\pm 1\}$ is a homomorphism onto a group of order $2$; its kernel is normal, not all of $G$, and not trivial.
 >
-> *(Board 10/23; the lecture's version: normal subgroups come from kernels, so to find one, build a map.)* Let $\psi = \operatorname{sgn} \circ \varphi: G \to S_N \to \{\pm 1\}$, a homomorphism (Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]]). Then $\operatorname{Ker}\psi \trianglelefteq G$ (Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). $\operatorname{Ker}\psi \neq G$, because $\operatorname{Ker}\psi = \varphi^{-1}(\operatorname{Ker}\operatorname{sgn}) = \varphi^{-1}(A_N)$ (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|§21.3]]) and $\varphi(G) \not\subseteq A_N$. And $\operatorname{Ker}\psi \neq \{e\}$, because $|G| > 2 = |\{\pm 1\}|$, so $\psi$ cannot be injective. Hence $\operatorname{Ker}\psi$ is a proper nontrivial normal subgroup. It has index $2$: $\psi$ is onto $\{\pm 1\}$ (its image is not $\{1\}$), so $G/\operatorname{Ker}\psi \cong \{\pm 1\}$ (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]).
+> *(Lecture 22, board; the lecture's version: normal subgroups come from kernels, so to find one, build a map.)* Let $\psi = \operatorname{sgn} \circ \varphi: G \to S_N \to \{\pm 1\}$, a homomorphism (Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]]). Then $\operatorname{Ker}\psi \trianglelefteq G$ (Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). $\operatorname{Ker}\psi \neq G$, because $\operatorname{Ker}\psi = \varphi^{-1}(\operatorname{Ker}\operatorname{sgn}) = \varphi^{-1}(A_N)$ (Definition [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|§21.3]]) and $\varphi(G) \not\subseteq A_N$. And $\operatorname{Ker}\psi \neq \{e\}$, because $|G| > 2 = |\{\pm 1\}|$, so $\psi$ cannot be injective. Hence $\operatorname{Ker}\psi$ is a proper nontrivial normal subgroup. It has index $2$: $\psi$ is onto $\{\pm 1\}$ (its image is not $\{1\}$), so $G/\operatorname{Ker}\psi \cong \{\pm 1\}$ (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]).
 
 ^pf-56-5
 
@@ -166,7 +168,7 @@ This rules out a large part of the table.
 > [!theorem] Corollary §56.6: Simple Groups Land in $A_{n_p}$
 > If $G$ is simple with $|G| > 2$, then every homomorphism $G \to S_N$ has image in $A_N$. In particular, if $n_p > 1$, then $G$ embeds in $A_{n_p}$, and $|G|$ divides $n_p!/2$.
 >
-> *Source: lecture and slides 10/23*
+> *Source: Lecture 22 and slides*
 
 ^cor-56-6
 
@@ -180,14 +182,14 @@ This rules out a large part of the table.
 > [!example] Example §56.4: Order $112$
 > The first order where the lemma is needed for the Sylow action is beyond the table: $112 = 2^4 \cdot 7$. Here $n_2 \in \{1, 7\}$ and $n_7 \in \{1, 8\}$. If $G$ were simple, $n_2 = 7$ and $G$ would embed in $S_7$. Now $112$ divides $7! = 5040$ ($5040 = 45 \cdot 112$), so Proposition [[§56 Simple Groups of Small Order#^prop-56-4|§56.4]] alone does not help; but $112 \nmid 7!/2 = 2520$, so by Corollary [[§56 Simple Groups of Small Order#^cor-56-6|§56.6]] $G$ is not simple.
 >
-> *Source: slides 10/23*
+> *Source: Lecture 22, slides*
 
 ^ex-56-4
 
 > [!remark] Remark: Other Embeddings
 > The homework uses another way of mapping a group into a symmetric group, besides the action on Sylow subgroups, together with the lemma, to rule out the orders $30$ and $90$, and yet another trick to rule out $56$. They are carried out in [[§56 Simple Groups of Small Order|§56]] below: Propositions [[§56 Simple Groups of Small Order#^prop-56-7|§56.7]] and [[§56 Simple Groups of Small Order#^prop-56-10|§56.10]] (Problem Set 7).
 >
-> *Source: slides 10/23*
+> *Source: Lecture 22, slides*
 
 ^rem-56-3
 
@@ -254,7 +256,7 @@ The proof gives more:
 > [!theorem] Corollary §56.8: Groups of Order $2m$, $m$ Odd, Have a Normal Subgroup of Index $2$
 > Let $m > 1$ be odd. Every group $G$ of order $2m$ has a normal subgroup of index $2$, namely $\operatorname{Ker}(\operatorname{sgn} \circ \phi)$ for the left-multiplication embedding $\phi: G \to S_{2m}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-56-8
 
@@ -276,7 +278,7 @@ The proof gives more:
 >
 > For $d = 2$ and $|G|/2$ odd, this is $-1$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-56-9
 
@@ -290,7 +292,7 @@ The proof gives more:
 > [!remark] Remark: Another Source for $t$
 > The element $t$ of part (1) also comes directly from Cauchy's theorem (Theorem [[§29 The Index and Lagrange's Theorem#^thm-29-6|§29.6]]), and part (2) is the case $d = 2$ of Lemma [[§56 Simple Groups of Small Order#^lem-56-9|§56.9]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-56-4
 
@@ -362,7 +364,7 @@ The count shows more. First, the general tool:
 > [!theorem] Lemma §56.11: Counting Elements of Order $p$
 > If the Sylow $p$-subgroups of $G$ have order $p$, then any two of them intersect trivially, and $G$ has exactly $n_p(p - 1)$ elements of order $p$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-56-11
 
@@ -378,7 +380,7 @@ The count shows more. First, the general tool:
 > [!theorem] Proposition §56.12: Groups of Order $56$ Have a Normal Sylow Subgroup
 > In a group of order $56$, $n_7 = 8$ forces $n_2 = 1$. So every group of order $56$ has a normal Sylow $7$-subgroup or a normal Sylow $2$-subgroup.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-56-12
 
@@ -401,7 +403,7 @@ The count shows more. First, the general tool:
 > [!theorem] Theorem §56.13: Simple Groups of Order at Most $100$
 > If $G$ is a simple group with $|G| \leq 100$, then either $G \cong \mathbb{Z}/p\mathbb{Z}$ for a prime $p$, or $|G| = 60$.
 >
-> *Source: lecture 10/23*
+> *Source: Lecture 22*
 
 ^thm-56-13
 
@@ -473,7 +475,7 @@ The count shows more. First, the general tool:
 > [!remark] Remark: A Shortcut
 > By Corollary [[§56 Simple Groups of Small Order#^cor-56-6|§56.6]], the injective homomorphism $A_n \to S_k$ has image in $A_k$, so $n!/2$ divides $k!/2$ (Lagrange), i.e. $n!$ divides $k!$, which forces $k \geq n$; this replaces the counting step.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-56-6
 
@@ -560,7 +562,7 @@ The count shows more. First, the general tool:
 > [!theorem] Theorem §56.17: Simple Groups of Order $60$
 > Every simple group of order $60$ is isomorphic to $A_5$.
 >
-> *Source: PS 7.1(3); second proof PS 8.4*
+> *Source: PS 7.1(3) · second proof PS 8.4*
 
 ^thm-56-17
 
@@ -663,7 +665,7 @@ The count shows more. First, the general tool:
 > [!theorem] Corollary §56.18: The Simple Groups of Order at Most $100$
 > A simple group of order at most $100$ is isomorphic to $\mathbb{Z}/p\mathbb{Z}$ for a prime $p$, or to $A_5$.
 >
-> *Source: lecture 10/23; PS 7.1(3); PS 7.2; PS 7.3; PS 8.4*
+> *Source: Lecture 22 · PS 7.1(3) · PS 7.2 · PS 7.3 · PS 8.4*
 
 ^cor-56-18
 
@@ -703,7 +705,7 @@ Since $A_5$ is simple of order $60$ (Proposition [[§43 Simple Groups#^prop-43-6
 >
 > As a working summary, the finite simple groups are the $\mathbb{Z}/p\mathbb{Z}$, the alternating groups, $PSL$ and groups like it, and the sporadic groups.
 >
-> *Source: lecture 10/23; overview only*
+> *Source: Lecture 22 · overview only*
 
 ^rem-56-8
 
@@ -718,6 +720,6 @@ Since $A_5$ is simple of order $60$ (Proposition [[§43 Simple Groups#^prop-43-6
 >
 > where $\mathbb{H}$ denotes the quaternions (notation for the third family varies), together with five exceptional groups named $E_6$, $E_7$, $E_8$, $F_4$, $G_2$. The groups of Lie type arise by replacing $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ by finite fields and doing the analogous constructions with matrices over finite fields. For example, the $n \times n$ matrices over $\mathbb{F}_q$ with $gg^{T} = I_n$ form a finite orthogonal group, and passing to a suitable subgroup and quotient (in the spirit of $SL_n \to PSL_n$) gives simple groups. There are choices when making this replacement, so a single family on the Lie side can give several families of finite groups.
 >
-> *Source: lecture 10/23; overview only*
+> *Source: Lecture 22 · overview only*
 
 ^rem-56-9

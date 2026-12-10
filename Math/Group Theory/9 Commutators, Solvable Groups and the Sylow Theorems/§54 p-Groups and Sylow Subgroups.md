@@ -7,12 +7,14 @@ tags: [group-theory, math493]
 ---
 ← [[§53 S₃, S₄, Aₙ and GLₙ]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§55 The Sylow Theorems]] →
 
+*Stage: structure — Sylow $p$-subgroups are the $p$-subgroups of largest possible order. A $p$-group acting on a finite set fixes as many points as the set has, modulo $p$; the unitriangular matrices are a Sylow $p$-subgroup of $GL_n(\mathbb{F}_p)$, and groups of order $p^2$ are abelian.*
+
 *Reference: Worksheet 10. Throughout, $p$ is a prime.*
 
 > [!remark] Remark: The Question
 > By Lagrange ([[§29 The Index and Lagrange's Theorem#^thm-29-2|Theorem §29.2]]), if $H \leq G$ and $G$ is finite, then $|H|$ divides $|G|$. Conversely, if $m$ divides $|G|$, is there a subgroup of order $m$? Not in general: $A_4$ has order $12$ but no subgroup of order $6$ (The Converse of Lagrange Fails: $A_4$, [[§29 The Index and Lagrange's Theorem#^ex-29-3|Example §29.3]]). The lecture's answer is yes when $m$ is a power of a prime. (The notes prove only the two extreme cases below; the intermediate powers $p^j$ follow from the First Sylow Theorem together with the fact, not proved here, that a group of order $p^k$ has subgroups of every order $p^j$, $0 \leq j \leq k$.) The case of a prime $m = p$ is Cauchy's theorem ([[§29 The Index and Lagrange's Theorem#^thm-29-6|Theorem §29.6]]), and the case of the largest power of $p$ dividing $|G|$ is the First Sylow Theorem ([[§55 The Sylow Theorems#^thm-55-4|Theorem §55.4]]). For example, $|S_3| = 6$, and $\langle (1\,2) \rangle$ and $\langle (1\,2\,3) \rangle$ have orders $2$ and $3$. The lecture also asked for a subgroup of order $8$ in $S_4$, of order $24$ ([[§54 p-Groups and Sylow Subgroups#^ex-54-1|Example §54.1]] below).
 >
-> *Source: lecture 10/12*
+> *Source: Lecture 18*
 
 ^rem-54-1
 
@@ -26,6 +28,8 @@ Nontrivial $p$-groups have nontrivial center ([[§35 The Center#^thm-35-2|Theore
 > For a group $G$, a **$p$-subgroup** of $G$ is a [[§4 Subgroups#^def-4-1|subgroup]] of $G$ which is a $p$-group ([[§35 The Center#^def-35-1|Def. §35.1]]).
 >
 > *Source: WS 10*
+>
+> *Pinter: Chapter 16, Exercise M*
 
 ^def-54-1
 
@@ -38,14 +42,14 @@ Nontrivial $p$-groups have nontrivial center ([[§35 The Center#^thm-35-2|Theore
 >
 > be the set of points fixed by every element of $P$ (Definition [[§26 Stabilizers and Fixed Points#^def-26-2|§26.2]]). Then $|X| \equiv |X^P| \pmod p$.
 >
-> *Source: lecture 10/16, the count in the proof of the Third Sylow Theorem*
+> *Source: Lecture 20, the count in the proof of the Third Sylow Theorem*
 
 ^lem-54-1
 
 > [!proof]+ Proof
 > *Idea:* Orbits of size $> 1$ have size divisible by $p$.
 >
-> *(Written out here; the lecture of 10/16 used this count in the proof of the Third Sylow Theorem, Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]]: the orbits of a $p$-group have size a power of $p$.)* Write $|P| = p^k$ (Definition [[§35 The Center#^def-35-1|§35.1]]) and $\star$ for the action (Definition [[§25 Actions#^def-25-1|§25.1]]).
+> *(Written out here; Lecture 20 used this count in the proof of the Third Sylow Theorem, Theorem [[§55 The Sylow Theorems#^thm-55-11|§55.11]]: the orbits of a $p$-group have size a power of $p$.)* Write $|P| = p^k$ (Definition [[§35 The Center#^def-35-1|§35.1]]) and $\star$ for the action (Definition [[§25 Actions#^def-25-1|§25.1]]).
 >
 > **(1) $X$ is the disjoint union of its orbits.** By Orbits Partition $X$ (Proposition [[§27 Orbits#^prop-27-1|§27.1]]), $X$ is the disjoint union of the distinct orbits $Px = \{ g \star x : g \in P \}$ (Definition [[§27 Orbits#^def-27-1|§27.1]]). Since $X$ is finite there are finitely many, say $O_1, \ldots, O_r$, and
 >
@@ -112,7 +116,7 @@ Let $G$ be a finite group, and factor $|G| = p^k m$ where $p$ does not divide $m
 >
 > The numbers of Sylow subgroups are $3, 1$ for $S_3$ and $3, 4$ for $S_4$, each $\equiv 1 \pmod p$, as the Third Sylow Theorem ([[§55 The Sylow Theorems#^thm-55-11|Theorem §55.11]]) predicts.
 >
-> *Source: lecture 10/12; the counts are not from class*
+> *Source: Lecture 18 · the counts are not from lecture*
 
 ^ex-54-1
 
@@ -121,7 +125,7 @@ Let $G$ be a finite group, and factor $|G| = p^k m$ where $p$ does not divide $m
 > [!theorem] Lemma §54.3: Invertible Matrices Have Independent Columns
 > Let $k$ be a field and $M \in \operatorname{Mat}_n(k)$ with columns $\vec m_1, \ldots, \vec m_n$. Then $M \in GL_n(k)$ ([[§3 Basic Examples of Groups#^def-3-6|general linear group]]) if and only if $(\vec m_1, \ldots, \vec m_n)$ is linearly independent.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-54-3
 
@@ -169,7 +173,7 @@ For $k > n$ the product contains the factor $p^n - p^n = 0$, in agreement with t
 >
 > In particular a Sylow $p$-subgroup ([[§54 p-Groups and Sylow Subgroups#^def-54-2|Def. §54.2]]) of $GL_n(\mathbb{F}_p)$ ([[§3 Basic Examples of Groups#^def-3-6|Def. §3.6]], with $\mathbb{F}_p$ the field of [[§8 Invertibility and Unit Groups#^prop-8-5|§8.5]]) has order $p^{\binom{n}{2}}$, since $p \nmid p^k - 1$ for $k \geq 1$.
 >
-> *Source: stated on WS 10; PS 6*
+> *Source: stated on WS 10 · PS 6*
 
 ^prop-54-5
 
@@ -283,7 +287,7 @@ Worksheet 10 quotes this order from Problem Set 6; the proof above is the submit
 > [!example] Example §54.2: A Sylow $5$-Subgroup of $GL_2(\mathbb{F}_5)$
 > $|GL_2(\mathbb{F}_5)| = (5^2 - 1)(5^2 - 5) = 24 \cdot 20 = 480 = 2^5 \cdot 3 \cdot 5$ (The Order of $GL_n(\mathbb{F}_p)$, [[§54 p-Groups and Sylow Subgroups#^prop-54-5|Proposition §54.5]]), so a [[§54 p-Groups and Sylow Subgroups#^def-54-2|Sylow]] $5$-subgroup has order $5$. The matrix $u = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ satisfies $u^j = \begin{pmatrix} 1 & j \\ 0 & 1 \end{pmatrix}$, so it has order $5$, and $\langle u \rangle$ is a Sylow $5$-subgroup. It is exactly the unitriangular group of WS 10.2 ([[§54 p-Groups and Sylow Subgroups#^prop-54-6|Proposition §54.6]]) for $n = 2$, $p = 5$, which has $p^{\binom{2}{2}} = 5$ elements.
 >
-> *Source: lecture 10/14*
+> *Source: Lecture 19*
 
 ^ex-54-2
 
@@ -300,7 +304,7 @@ Worksheet 10 quotes this order from Problem Set 6; the proof above is the submit
 >
 > Then $\varphi: H \times L \to G$, $\varphi(h, l) = hl$, is an isomorphism. Condition (1) holds in particular if $H$ is central ($H \subseteq Z(G)$), or if $H$ and $L$ are both normal and (2) holds.
 >
-> *Source: PS 6.3(5); the normal case: PS 4.2*
+> *Source: PS 6.3(5) · the normal case: PS 4.2*
 
 ^lem-54-7
 
@@ -325,6 +329,8 @@ Worksheet 10 quotes this order from Problem Set 6; the proof above is the submit
 > Let $p$ be prime and $|G| = p^2$. Then $G \cong \mathbb{Z}/p^2\mathbb{Z}$ or $G \cong \mathbb{Z}/p\mathbb{Z} \times \mathbb{Z}/p\mathbb{Z}$.
 >
 > *Source: PS 6.3*
+>
+> *Pinter: Chapter 15, Exercise G6*
 
 ^thm-54-8
 
@@ -357,6 +363,8 @@ Worksheet 10 quotes this order from Problem Set 6; the proof above is the submit
 > Every group of order $p^2$, $p$ prime, is [[§1 The Definition of a Group#^def-1-2|abelian]].
 >
 > *Source: PS 6.3*
+>
+> *Pinter: Chapter 15, Exercise G5*
 
 ^cor-54-9
 

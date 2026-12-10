@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: completeness. A complete metric space is too large to be a countable union of nowhere dense sets.*
 
+*Lectures 15 and 16.*
+
 In this section $(X, d)$ is a metric space, $B(x_0, r) = \{ x \in X : d(x, x_0) < r \}$ is the open ball (written $B_r(x_0)$ in Definition [[§11 Normed Linear Spaces#^def-11-10|§11.10]]), and $\overline{B(x_0, r)}$ is its closure. A point $x_0$ is an **interior point** of a set $S$ if $B(x_0, r) \subset S$ for some $r > 0$ (Definition [[§11 Normed Linear Spaces#^def-11-11|§11.11]]).
 
 > [!definition] Definition §40.1: Nowhere Dense Set

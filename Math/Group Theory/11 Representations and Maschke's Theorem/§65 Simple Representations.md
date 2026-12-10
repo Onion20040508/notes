@@ -7,20 +7,22 @@ tags: [group-theory, math493]
 ---
 ← [[§64 Sesquilinear and Hermitian Forms]] · ↑ [[· 11 Representations and Maschke's Theorem]] · [[§66 Invariant Vectors]] →
 
-*Source: Lecture (Fri Nov 6).*
+*Stage: representations — A representation is simple when its only subrepresentations are $0$ and itself. Under Maschke's hypotheses simple equals irreducible, and every finite-dimensional representation of a finite group is a direct sum of simple ones.*
+
+*Source: Lecture 28.*
 
 > [!definition] Definition §65.1: Simple Representation
 > Let $V$ be a representation of a group $G$. $V$ is **simple** if it has exactly two subrepresentations, $\{0\}$ and $V$.
 > In particular $V \neq \{0\}$, since $\{0\}$ has only one subrepresentation, just as a simple group is nontrivial (Definition [[§43 Simple Groups#^def-43-1|§43.1]]).
 >
-> *Source: board 11/6*
+> *Source: Lecture 28, board*
 
 ^def-65-1
 
 > [!theorem] Lemma §65.1: A Representation Isomorphic to a Simple One Is Simple
 > Let $U$ and $V$ be representations of a group $G$ (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]). If $U \cong V$ and $U$ is simple, then $V$ is simple.
 >
-> *Source: not from class; used in [[§70 Schur's Lemma and Multiplicities|§70]]*
+> *Source: not from lecture · used in [[§70 Schur's Lemma and Multiplicities|§70]]*
 
 ^lem-65-1
 
@@ -33,14 +35,14 @@ tags: [group-theory, math493]
 > Let $V$ be a representation of a group $G$. $V$ is **irreducible** if $V \neq \{0\}$ and $V$ is not a direct sum $U_1 \oplus U_2$ (Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-1|§62.1]]) of two nonzero subrepresentations $U_1$, $U_2$.
 > Many books call this notion *indecomposable* and use “irreducible” as a synonym for “simple”. In the lecture the two words are used interchangeably, which is justified under Maschke's hypotheses by Proposition [[§65 Simple Representations#^prop-65-2|§65.2]].
 >
-> *Source: board 11/6*
+> *Source: Lecture 28, board*
 
 ^def-65-2
 
 > [!theorem] Proposition §65.2: Simple Equals Irreducible
 > Let $G$ be finite and $V$ a finite-dimensional real representation of $G$ (more generally, a finite-dimensional representation over a field in which $|G| \neq 0$, by Maschke's theorem, Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]). Then $V$ is simple if and only if $V$ is irreducible.
 >
-> *Source: board 11/6*
+> *Source: Lecture 28, board*
 
 ^prop-65-2
 
@@ -68,7 +70,7 @@ tags: [group-theory, math493]
 >
 > For $r = 0$ the empty sum is $0$, so $V = \{0\}$.
 >
-> *Source: not from class; used in Corollary [[§65 Simple Representations#^cor-65-3|§65.3]]*
+> *Source: not from lecture · used in Corollary [[§65 Simple Representations#^cor-65-3|§65.3]]*
 
 ^def-65-3
 
@@ -80,7 +82,7 @@ For $r = 2$ this is Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-
 > [!theorem] Corollary §65.3: Every Representation Is a Direct Sum of Simples
 > Let $G$ be finite and $V$ a finite-dimensional real representation of $G$. Then $V = V_1 \oplus \cdots \oplus V_r$ (Definition [[§65 Simple Representations#^def-65-3|§65.3]]) for simple subrepresentations $V_1, \ldots, V_r$ of $V$, with $r = 0$ when $V = \{0\}$.
 >
-> *Source: lecture 11/6*
+> *Source: Lecture 28*
 
 ^cor-65-3
 
@@ -112,7 +114,7 @@ For $r = 2$ this is Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-
 > [!theorem] Corollary §65.4: Every Representation Is a Direct Sum of Simples, over Any Field with $|G| \neq 0$
 > Let $G$ be finite, $k$ a field in which $|G| \neq 0$, and $V$ a finite-dimensional representation of $G$ over $k$. Then $V = V_1 \oplus \cdots \oplus V_r$ (Definition [[§65 Simple Representations#^def-65-3|§65.3]]) for simple subrepresentations $V_1, \ldots, V_r$ of $V$, with $r = 0$ when $V = \{0\}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-65-4
 
@@ -132,7 +134,7 @@ For $r = 2$ this is Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-
 >
 > *$S_3$ thread:* previous Example [[§63 Invariant Inner Products and Maschke over ℝ#^ex-63-1|§63.1]]; next Example [[§66 Invariant Vectors#^ex-66-4|§66.4]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-65-1
 
@@ -149,7 +151,7 @@ For $r = 2$ this is Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-
 >
 > An analogy: group theory is like chemistry, where one must learn the atoms (the simple groups, [[§43 Simple Groups|§43]]) and also how they bond ([[§50 Composition Series|§50]]); representation theory is like a fruit salad, where one only needs to know the fruits (the simple representations) and puts them in the bowl, with nothing connecting them. So most of representation theory is the study of the simple representations, and the main tool for that is **character theory**, the next topic of the course.
 >
-> *Source: lecture 11/6*
+> *Source: Lecture 28*
 
 ^rem-65-1
 
@@ -157,6 +159,6 @@ For $r = 2$ this is Definition [[§62 Direct Sums and Maschke's Theorem#^def-62-
 > Representation theory also proves theorems about groups. A first example: every finite group of order $p^a q^b$, with $p$ and $q$ prime, is solvable (Definition [[§48 Solvable Groups#^def-48-1|§48.1]]). Compare the groups of order $pq$ ([[§55 The Sylow Theorems|§55]]), which Problem Set 8 writes as semidirect products of one cyclic group by another (Proposition [[§60 Groups of Order pq as Semidirect Products#^prop-60-1|§60.1]]).
 > *(Not from class.)* The result is Burnside's $p^aq^b$ theorem, not to be confused with Burnside's Lemma (Theorem [[§30 Orbit–Stabilizer#^thm-30-7|§30.7]]). Its proof uses characters of representations ([[§67 Characters of Representations|§67]]) to find a proper nontrivial normal subgroup $N$, and finishes with Extensions of Solvable Groups Are Solvable (Theorem [[§48 Solvable Groups#^thm-48-7|§48.7]], PS 9.1): $N$ and $G/N$ have orders of the same form, so they are solvable by induction on $|G|$.
 >
-> *Source: lecture 11/6*
+> *Source: Lecture 28*
 
 ^rem-65-2

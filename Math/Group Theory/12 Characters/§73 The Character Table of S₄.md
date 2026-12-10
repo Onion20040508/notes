@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§72 Representations of Cyclic Groups]] · ↑ [[· 12 Characters]] · [[§74 The Groups Q₈ and A₄]] →
 
-*Source: Lecture (Mon Nov 23), from the board page and the transcript; there was no worksheet.*
+*Stage: characters — The five simple representations of $S_4$: trivial, sign, the three-dimensional $V_2$ inside the permutation representation, its sign twist $V_3$, and a two-dimensional $V_4$ split off from $\operatorname{Hom}(V_2, V_2)$, which comes from $S_3$.*
+
+*Source: Lecture 35, from the board page and the transcript; there was no worksheet.*
 
 This section finds all simple representations of $S_4$. The method is the one of [[§71 The Character Table|§71]], now used to discover representations and not only to check them. The columns of the table are the five conjugacy classes. Two rows are known at once, the trivial and the sign representation. The permutation representation $k^4$ gives a third row after the trivial representation is split off. Products of characters give further characters: the product with the sign is a fourth row, and the representation whose character is the square of the third row is not simple. Its multiplicities are read off with the pairing, and what is left over is the fifth row, a two-dimensional representation that nobody wrote down in advance. There are five conjugacy classes, so there is no sixth row. At the end the two-dimensional representation is identified: its character shows that the Klein four-group acts trivially, so it comes from the two-dimensional representation of $S_3 \cong S_4/K$.
 
@@ -32,7 +34,7 @@ Throughout this section $k$ is a field containing $\mathbb{Q}$, all representati
 
 ^ex-73-1
 
-**Transcription note (board 11/23).** The board writes $|\operatorname{Conj}(\sigma)| = |G|/|Z(\sigma)|$; these notes write $C_G(\sigma)$ for the centralizer and keep $Z(G)$ for the center.
+**Transcription note (Lecture 35, board).** The board writes $|\operatorname{Conj}(\sigma)| = |G|/|Z(\sigma)|$; these notes write $C_G(\sigma)$ for the centralizer and keep $Z(G)$ for the center.
 
 > [!theorem] Lemma §73.1: Every Permutation Is Conjugate to Its Inverse
 > Let $\sigma \in S_n$.
@@ -45,7 +47,7 @@ Throughout this section $k$ is a field containing $\mathbb{Q}$, all representati
 > \langle \chi_V, \chi_W \rangle = \frac{1}{n!}\sum_{i=1}^c |\operatorname{Conj}(g_i)|\,\chi_V(g_i)\,\chi_W(g_i).
 > $$
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^lem-73-1
 
@@ -60,7 +62,7 @@ Throughout this section $k$ is a field containing $\mathbb{Q}$, all representati
 
 *Uses:* [[§11 Disjoint Cycle Decomposition#^thm-11-3|§11.3]], [[§11 Disjoint Cycle Decomposition#^lem-11-2|§11.2]], [[§33 Conjugacy Classes#^thm-33-3|§33.3]], [[§67 Characters of Representations#^prop-67-1|§67.1]], [[§71 The Character Table#^def-71-2|Def. §71.2]], [[§67 Characters of Representations#^cor-67-2|§67.2]]
 
-**Transcription note (board 11/23).** The board computes the sums $\sum_C |C|\,\chi(C)\,\psi(C)$ without the factor $\frac{1}{24}$ and divides by $24$ at the end. Its “$(\chi_2, \chi_2) = 24$” is $\langle \chi_2, \chi_2 \rangle = 1$ in these notes, and its “$96/4 = 24$” is $\langle \chi_2^2, \chi_2^2 \rangle = 4$.
+**Transcription note (Lecture 35, board).** The board computes the sums $\sum_C |C|\,\chi(C)\,\psi(C)$ without the factor $\frac{1}{24}$ and divides by $24$ at the end. Its “$(\chi_2, \chi_2) = 24$” is $\langle \chi_2, \chi_2 \rangle = 1$ in these notes, and its “$96/4 = 24$” is $\langle \chi_2^2, \chi_2^2 \rangle = 4$.
 
 The lecture reads off multiplicities “as in an orthogonal basis”: to write a vector in an orthogonal basis, take dot products with the basis vectors. For characters this is Multiplicities from the Character (Proposition [[§71 The Character Table#^prop-71-11|§71.11]]), valid for every finite group; it is used for the fifth row below.
 
@@ -82,7 +84,7 @@ The lecture reads off multiplicities “as in an orthogonal basis”: to write a
 > \langle \chi_0, \chi_1 \rangle = \tfrac{1}{24}(1 - 6 + 8 + 3 - 6) = 0, \qquad \langle \chi_0, \chi_0 \rangle = \tfrac{1}{24}(1 + 6 + 8 + 3 + 6) = 1.
 > $$
 >
-> *Source: board 11/23*
+> *Source: Lecture 35, board*
 
 ^ex-73-2
 
@@ -98,7 +100,7 @@ The lecture reads off multiplicities “as in an orthogonal basis”: to write a
 > 3. $\chi_{k^4} = (4, 2, 1, 0, 0)$: the value at $\sigma$ is the number of fixed points of $\sigma$.
 > 4. $\chi_2 = \chi_{V_2} = (3, 1, 0, -1, -1)$.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^prop-73-2
 
@@ -119,12 +121,12 @@ The lecture reads off multiplicities “as in an orthogonal basis”: to write a
 
 *Uses:* [[§66 Invariant Vectors#^lem-66-14|§66.14]], [[§67 Characters of Representations#^prop-67-4|§67.4]], [[§66 Invariant Vectors#^cor-66-15|§66.15]]
 
-**Transcription note (board 11/23).** The board writes $V_2$ as $(1, 1, 1, 1)^\perp$, the vectors whose dot product with $(1, 1, 1, 1)$ is zero. This is the same subspace; the notation $U^\perp$ is used in these notes for an inner product over $\mathbb{R}$ (Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-2|§63.2]]) and for the annihilator (Definition [[§69 Dual Representations#^def-69-5|§69.5]]).
+**Transcription note (Lecture 35, board).** The board writes $V_2$ as $(1, 1, 1, 1)^\perp$, the vectors whose dot product with $(1, 1, 1, 1)$ is zero. This is the same subspace; the notation $U^\perp$ is used in these notes for an inner product over $\mathbb{R}$ (Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-2|§63.2]]) and for the annihilator (Definition [[§69 Dual Representations#^def-69-5|§69.5]]).
 
 > [!theorem] Proposition §73.3: $V_2$ Is Simple
 > For the representation $V_2$ of Proposition [[§73 The Character Table of S₄#^prop-73-2|§73.2]], $\langle \chi_2, \chi_2 \rangle = 1$. So $\dim\operatorname{Hom}_{S_4}(V_2, V_2) = 1$ and $V_2$ is simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]). Moreover $\langle \chi_2, \chi_0 \rangle = \langle \chi_2, \chi_1 \rangle = 0$.
 >
-> *Source: board 11/23*
+> *Source: Lecture 35, board*
 
 ^prop-73-3
 
@@ -156,7 +158,7 @@ To find more rows, the lecture multiplies characters.
 > \chi_{\operatorname{Hom}(V, W)}(\sigma) = \chi_V(\sigma)\,\chi_W(\sigma).
 > $$
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^lem-73-4
 
@@ -174,7 +176,7 @@ To find more rows, the lecture multiplies characters.
 > \chi_{\operatorname{Hom}(V^\vee, W)}(g) = \chi_V(g)\,\chi_W(g).
 > $$
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-73-5
 
@@ -196,12 +198,12 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 > 2. $\chi_{\operatorname{Hom}(\mathrm{sign}, V)}(\sigma) = \operatorname{sgn}(\sigma)\,\chi_V(\sigma)$.
 > 3. $\operatorname{Hom}(\mathrm{sign}, V)$ is simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]) if and only if $V$ is simple.
 >
-> *Source: lecture 11/23; parts (1) and (3) not from class*
+> *Source: Lecture 35 · parts (1) and (3) not from lecture*
 
 ^lem-73-6
 
 > [!proof]+ Proof
-> *(Part (2) is from the lecture of 11/23; parts (1) and (3) are filled in.)* **(1)** The sign representation is the vector space $k$ with $\sigma \cdot c = \operatorname{sgn}(\sigma)\,c$. A linear map $\alpha: k \to V$ is determined by the vector $\alpha(1)$, since $\alpha(c) = c\,\alpha(1)$, and every vector of $V$ occurs; so $\alpha \mapsto \alpha(1)$ is linear and bijective. By Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]],
+> *(Part (2) is from Lecture 35; parts (1) and (3) are filled in.)* **(1)** The sign representation is the vector space $k$ with $\sigma \cdot c = \operatorname{sgn}(\sigma)\,c$. A linear map $\alpha: k \to V$ is determined by the vector $\alpha(1)$, since $\alpha(c) = c\,\alpha(1)$, and every vector of $V$ occurs; so $\alpha \mapsto \alpha(1)$ is linear and bijective. By Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]],
 >
 > $$
 > (\sigma \ast \alpha)(1) = \rho_V(\sigma)\big(\alpha(\operatorname{sgn}(\sigma^{-1}) \cdot 1)\big) = \operatorname{sgn}(\sigma^{-1})\,\rho_V(\sigma)\big(\alpha(1)\big) = \operatorname{sgn}(\sigma)\,\rho_V(\sigma)\big(\alpha(1)\big),
@@ -224,7 +226,7 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 > 2. $V_3$ is simple (Definition [[§65 Simple Representations#^def-65-1|§65.1]]), and $\langle \chi_3, \chi_3 \rangle = 1$.
 > 3. $\langle \chi_3, \chi_0 \rangle = \langle \chi_3, \chi_1 \rangle = \langle \chi_3, \chi_2 \rangle = 0$. In particular $V_3 \not\cong V_2$.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^prop-73-7
 
@@ -288,7 +290,7 @@ The board also records $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ for the te
 > \chi_4 = \chi_{V_4} = \chi_2^2 - \chi_0 - \chi_2 - \chi_3 = (2, 0, -1, 2, 0).
 > $$
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^prop-73-8
 
@@ -374,7 +376,7 @@ The lecture points out that the table, and the classification with it, is the sa
 >
 > In matrices: if matrices $\rho(\sigma)$, $\sigma \in S_4$, multiply as the elements of $S_4$ do, then in a suitable basis they are all block diagonal at the same time (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]), with $a_0$ blocks of size $1$ on which $\sigma$ acts by $1$, $a_1$ blocks of size $1$ on which it acts by $\operatorname{sgn}\sigma$, $a_2$ and $a_3$ blocks of size $3$ (the matrices of $\sigma$ on $V_2$ and $V_3$) and $a_4$ blocks of size $2$ (the matrix of $\sigma$ on $V_4$), each in a fixed basis of that simple representation.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^cor-73-10
 
@@ -396,7 +398,7 @@ The representation $V_4$ was found as a leftover inside $\operatorname{Hom}(V_2,
 > 2. $\chi_V(g) = \dim V_+ - \dim V_-$.
 > 3. If $\chi_V(g) = \dim V$, then $\rho_V(g) = \mathrm{id}_V$.
 >
-> *Source: board 11/23*
+> *Source: Lecture 35, board*
 
 ^lem-73-11
 
@@ -424,7 +426,7 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 > [!definition] Definition §73.1: Pullback of a Representation along a Homomorphism
 > Let $\varphi: G \to H$ be a homomorphism of groups and $V$ a representation of $H$, given by $\rho_V: H \to GL(V)$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]]). The **pullback** $\varphi^\ast V$ is the vector space $V$ with $g \in G$ acting by $\rho_V(\varphi(g))$. It is a representation of $G$, because $\rho_V \circ \varphi: G \to GL(V)$ is a homomorphism.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^def-73-1
 
@@ -435,7 +437,7 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 > 2. Every element of $\operatorname{Ker}\varphi$ acts on $\varphi^\ast V$ as the identity.
 > 3. If $\varphi$ is surjective, then $\varphi^\ast V$ and $V$ have the same subrepresentations; so $\varphi^\ast V$ is simple if and only if $V$ is simple.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-73-12
 
@@ -451,14 +453,14 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 > 2. $\rho(S_4) \cong S_4/K \cong S_3$.
 > 3. $V_4 \cong \alpha^\ast U$ (Definition [[§73 The Character Table of S₄#^def-73-1|§73.1]]), where $\alpha: S_4 \to S_3$ is the pair-partition homomorphism (Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]) and $U = \{x \in k^3 : x_1 + x_2 + x_3 = 0\}$ is the two-dimensional simple representation of $S_3$, with character $(2, 0, -1)$ (Examples [[§67 Characters of Representations#^ex-67-1|§67.1]] and [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]]). So $\chi_4(\sigma) = \chi_U(\alpha(\sigma))$, and the values $2$, $0$, $-1$ of $\chi_4$ are those of $\chi_U$.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^prop-73-13
 
 > [!proof]+ Proof
 > *Idea:* the character shows which elements act as the identity; the kernel is $K$, so the representation is one of $S_4/K \cong S_3$, and its character identifies it.
 >
-> *(Board 11/23; the proof of (3) is filled in.)* **(1)** Let $g = (1\,2)(3\,4)$. Then $g^2 = e$ and $\chi_4(g) = 2 = \dim V_4$, so $\rho(g) = \mathrm{id}$ by Lemma [[§73 The Character Table of S₄#^lem-73-11|§73.11]](3). The other two double transpositions have the same character value $2$ and also square to $e$, so they lie in $\operatorname{Ker}\rho$ as well; with $e$ this gives $K \subseteq \operatorname{Ker}\rho$. The elements of the other three classes have $\chi_4 = 0$, $-1$ or $0$, which is not the trace $2$ of the identity, so they are not in the kernel.
+> *(Lecture 35, board; the proof of (3) is filled in.)* **(1)** Let $g = (1\,2)(3\,4)$. Then $g^2 = e$ and $\chi_4(g) = 2 = \dim V_4$, so $\rho(g) = \mathrm{id}$ by Lemma [[§73 The Character Table of S₄#^lem-73-11|§73.11]](3). The other two double transpositions have the same character value $2$ and also square to $e$, so they lie in $\operatorname{Ker}\rho$ as well; with $e$ this gives $K \subseteq \operatorname{Ker}\rho$. The elements of the other three classes have $\chi_4 = 0$, $-1$ or $0$, which is not the trace $2$ of the identity, so they are not in the kernel.
 >
 > **(2)** By the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]), $\rho(S_4) \cong S_4/\operatorname{Ker}\rho = S_4/K$, and $S_4/K \cong S_3$ by Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]: $S_4$ acts on the three ways of splitting $\{1, 2, 3, 4\}$ into two pairs, with kernel $K$. The lecture describes the same action as the conjugation action of $S_4$ on the three double transpositions.
 >
@@ -476,7 +478,7 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 
 ![[m493-73-1.svg]]
 
-*(Board 11/23.)* The representation $V_4$ as a composite: the quotient map $S_4 \to S_4/K \cong S_3$, followed by the two-dimensional representation $U$ of $S_3$. On the board the upper arrow is marked with question marks and the right-hand arrow with $(1, 1, 1)^\perp$.
+*(Lecture 35, board.)* The representation $V_4$ as a composite: the quotient map $S_4 \to S_4/K \cong S_3$, followed by the two-dimensional representation $U$ of $S_3$. On the board the upper arrow is marked with question marks and the right-hand arrow with $(1, 1, 1)^\perp$.
 
 ![[m493-73-4.svg]]
 
@@ -487,7 +489,7 @@ The lecture describes the result as a character of $S_3$ that is pulled back fro
 > [!remark] Remark: Finding Representations in General
 > Building the table of $S_4$ took some creativity: which representations to try, which characters to multiply. The lecture says that this is so in general. Working out the representations of the symmetric groups $S_n$ was a significant achievement, around 1900. For groups such as $GL_2(\mathbb{F}_p)$ and its relatives it was a major achievement of the twentieth century, for which the lecture names Deligne and Lusztig. For a given finite group the representation theory can be computed, but it is not something one usually hands to a computer.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^rem-73-1
 
@@ -496,7 +498,7 @@ The lecture ends with a representation, defined for every finite group, in which
 > [!definition] Definition §73.2: Regular Representation
 > Let $G$ be a finite group. $G$ acts on the set $G$ by left multiplication, $g \star h = gh$; here $g$ is the group element and $h$ the element of the set. The **regular representation** $kG$ is the permutation representation (Definition [[§61 Representations and Subrepresentations#^def-61-2|§61.2]]) of this action: it has the basis $\{e_h : h \in G\}$, and $g \star e_h = e_{gh}$, extended linearly. For example, $g \star (e_h + 17\,e_{h'}) = e_{gh} + 17\,e_{gh'}$. Its dimension is $|G|$.
 >
-> *Source: lecture 11/23*
+> *Source: Lecture 35*
 
 ^def-73-2
 

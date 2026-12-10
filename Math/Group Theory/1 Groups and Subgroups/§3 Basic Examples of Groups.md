@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§2 First Consequences of the Axioms]] · ↑ [[· 1 Groups and Subgroups]] · [[§4 Subgroups]] →
 
+*Stage: groups — The standard groups of the course: $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$, direct products, the multiplicative group $k^\times$ of a field, the symmetric groups $S_n$, and the matrix groups $GL_n(k)$, $SL_n(k)$, $O(n)$ and $SO(n)$, with closure checked for each.*
+
 *Reference: Pinter Ch. 3 (examples of groups), Ch. 7 (groups of permutations), Ch. 4, Ex. G (direct products).*
 
 In each example, associativity is inherited from a known associative operation (arithmetic, function composition); the nontrivial point is *closure* (for $S_X$ and $GL_n$); for $\mathbb{Z}/n\mathbb{Z}$ and $S_X$ and $GL_n$); for $\mathbb{Z}/n\mathbb{Z}$ and $U_n$, built in Chapter [[· 2 Arithmetic Modulo n|Chapter 2]], it is also *well-definedness*.
@@ -15,6 +17,8 @@ In each example, associativity is inherited from a known associative operation (
 > Each of $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ is a group under addition: the operation is $(a, b) \mapsto a + b$ (which lands in the same set, so closure holds); the identity is $0$; the inverse of $a$ is $-a$. Associativity is a basic property of arithmetic. All three are abelian. *(Note: none of them is a group under multiplication — $0$ has no inverse, and in $\mathbb{Z}$ even $2$ has no inverse.)*
 >
 > *Source: WS 1*
+>
+> *Pinter: Chapter 3*
 
 ^def-3-1
 
@@ -25,7 +29,9 @@ In each example, associativity is inherited from a known associative operation (
 >
 > This is a group: identity $(e_G, e_H)$, inverse $(g, h)^{-1} = (g^{-1}, h^{-1})$, and each axiom holds componentwise because it holds in $G$ and in $H$. Iterating gives $G_1 \times \cdots \times G_n$; in particular $\mathbb{Z}^n$, $\mathbb{Q}^n$, $\mathbb{R}^n$ (componentwise addition, identity $(0, \ldots, 0)$) and mixed products like $\mathbb{Z} \times \mathbb{R}$.
 >
-> *Source: WS 1; PS 1.4(1)*
+> *Source: WS 1 · PS 1.4(1)*
+>
+> *Pinter: Chapter 4, Exercise G1*
 
 ^def-3-2
 
@@ -41,7 +47,9 @@ In each example, associativity is inherited from a known associative operation (
 >
 > Examples: $\mathbb{Q}$, $\mathbb{R}$, $\mathbb{C}$; also $\mathbb{Z}/p\mathbb{Z}$ for $p$ prime (see [[§8 Invertibility and Unit Groups#^prop-8-5|the unit-group discussion below]]). Non-examples: $\mathbb{Z}$ (no multiplicative inverses). Fields will be treated properly later in the course; this definition suffices for now.
 >
-> *Source: WS 1 (the term); definition not from class*
+> *Source: WS 1 (the term) · definition not from lecture*
+>
+> *Pinter: Chapter 17*
 
 ^def-3-3
 
@@ -59,7 +67,9 @@ In each example, associativity is inherited from a known associative operation (
 > [!theorem] Proposition §3.1: No Zero Divisors in a Field
 > Let $k$ be a field. Then $a \cdot 0 = 0$ for every $a \in k$, and if $ab = 0$ then $a = 0$ or $b = 0$. In particular the product of two nonzero elements is nonzero.
 >
-> *Source: not from class*
+> *Source: not from lecture*
+>
+> *Pinter: Chapter 17, Theorem 1(i) and the remark that every field is an integral domain*
 
 ^prop-3-1
 
@@ -73,14 +83,16 @@ In each example, associativity is inherited from a known associative operation (
 > [!remark] Remark: Consistency of the Field Axioms
 > With the [[§3 Basic Examples of Groups#^def-3-3|definition of a field]] above, closure of $k \setminus \{0\}$ under multiplication is built into condition (2) ($\cdot$ is a binary operation *on* $k \setminus \{0\}$); so the second half of so the second (no zero divisors) only makes explicit what condition (2) assumes; its real content is $a \cdot 0 = 0$, which comes from distributivity.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-3-1
 
 > [!definition] Definition §3.5: Symmetric Groups $S_X$ and $S_n$
 > For any set $X$, let $S_X$ be the set of bijections $\sigma: X \to X$, with operation composition: $(\sigma \tau)(x) = \sigma(\tau(x))$ (**convention:** apply the right factor first). Then $S_X$ is a group with identity $\operatorname{id}_X$ and inverse the inverse function $\sigma^{-1}$. If $X = \{1, 2, \ldots, n\}$, we call this group the **symmetric group** and denote it $S_n$; it has $n!$ elements and is non-abelian for $n \geq 3$.
 >
-> *Source: WS 1; board 9/2*
+> *Source: WS 1 · Lecture 2, board*
+>
+> *Pinter: Chapter 7*
 
 ^def-3-5
 
@@ -148,7 +160,7 @@ In each example, associativity is inherited from a known associative operation (
 > [!definition] Definition §3.7: Special Linear Group
 > For a field $k$ and $n \geq 1$, the **special linear group** is $SL_n(k) = \{A \in GL_n(k) : \det A = 1\}$.
 >
-> *Source: WS 7; WS 1.7*
+> *Source: WS 7 · WS 1.7*
 
 ^def-3-7
 
@@ -158,7 +170,7 @@ In each example, associativity is inherited from a known associative operation (
 > [!definition] Definition §3.8: Orthogonal Group
 > For $n \geq 1$, the **orthogonal group** is $O(n) = O_n(\mathbb{R}) = \{A \in GL_n(\mathbb{R}) : A^{\mathsf{T}}A = I_n\}$.
 >
-> *Source: WS 4.8; attribution uncertain*
+> *Source: WS 4.8 · attribution uncertain*
 
 ^def-3-8
 
@@ -171,7 +183,7 @@ In each example, associativity is inherited from a known associative operation (
 > [!definition] Definition §3.9: Special Orthogonal Group
 > The **special orthogonal group** is $SO(n) = O(n) \cap SL_n(\mathbb{R})$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
 
 ^def-3-9
 
@@ -200,6 +212,6 @@ Each of $SL_n(k)$, $O(n)$ and $SO(n)$ is a subgroup of the corresponding general
 > [!remark] Remark: $S_n$ and $GL_n(k)$
 > $S_n$ and $GL_n(k)$ are the two fundamental families of non-abelian groups. $S_n$ acts by permuting a finite set; $GL_n(k)$ acts linearly on a vector space. [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-7|Representation theory]] (second half of the course) is precisely the study of homomorphisms $G \to GL_n(k)$, i.e. of realizing abstract groups inside the second family.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-3-2

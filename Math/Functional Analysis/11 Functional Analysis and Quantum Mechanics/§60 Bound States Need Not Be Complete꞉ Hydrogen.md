@@ -9,6 +9,8 @@ tags: [functional-analysis, math556, companion]
 
 *Companion — Thread: dimension. Discrete and continuous spectrum.*
 
+*Companion; not from lecture.*
+
 > [!theorem] Theorem §60.1: Spectrum of the Hydrogen Atom
 > In atomic units, the hydrogen Hamiltonian $H_{\mathrm{hyd}} = -\tfrac12 \Delta - \tfrac{1}{|x|}$ on $L^2(\mathbb{R}^3)$ (spin ignored) is self-adjoint. Its eigenvalues are $E_n = -\tfrac{1}{2n^2}$, $n = 1, 2, \ldots$, with eigenspaces of dimension $n^2$, and its spectrum also contains the continuum $[0, \infty)$, which carries no eigenvectors. In particular the closed linear span $Y_{\mathrm{b}}$ of all eigenfunctions (the bound states) is a proper subspace of $L^2(\mathbb{R}^3)$.
 

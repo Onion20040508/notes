@@ -7,9 +7,11 @@ tags: [group-theory, math493]
 ---
 ← [[§20 Polynomial Rings, Permutation Matrices, and Representations]] · ↑ [[· 5 Homomorphisms at Work꞉ Matrices, Signs, and Unit Groups]] · [[§22 The Structure of Uₙ]] →
 
+*Stage: groups — The sign of a permutation, computed from inversions, from its action on $\Delta$ or as $\det M(\sigma)$, is a homomorphism $S_n \to \{\pm 1\}$. Its kernel is the alternating group $A_n$ of order $n!/2$; transpositions generate $S_n$ and $3$-cycles generate $A_n$.*
+
 *Reference: Pinter Ch. 8 (even and odd permutations).*
 
-*Source: [[493 Problem Set 1#^hw-1-5|PS 1.5]]; class discussion (Wed Sept 9).*
+*Source: [[493 Problem Set 1#^hw-1-5|PS 1.5]]; class discussion (Lecture 4).*
 
 > [!definition] Definition §21.1: Inversions of a Permutation
 > For $\sigma \in S_n$, an **inversion** of $\sigma$ is a pair $(i, j)$ with $1 \leq i < j \leq n$ and $\sigma(i) > \sigma(j)$: a pair whose order is reversed by $\sigma$. The number of inversions is written
@@ -94,7 +96,7 @@ tags: [group-theory, math493]
 > [!definition] Definition §21.2: The Sign; Even and Odd Permutations
 > The **sign** of $\sigma \in S_n$ is $\operatorname{sgn}(\sigma) := \det M(\sigma) = (-1)^{\operatorname{inv}(\sigma)} = \sigma\cdot\Delta/\Delta \in \{\pm 1\}$. A permutation is **even** if $\operatorname{sgn}(\sigma) = 1$ and **odd** if $\operatorname{sgn}(\sigma) = -1$. (The problem sets write $\varepsilon(\sigma)$; the lectures, and these notes, write $\operatorname{sgn}(\sigma)$.)
 >
-> *Source: PS 1.5(2); lecture 9/9*
+> *Source: PS 1.5(2) · Lecture 4*
 
 ^def-21-2
 
@@ -105,7 +107,7 @@ tags: [group-theory, math493]
 > [!theorem] Theorem §21.3: The Sign Is a Homomorphism
 > $\operatorname{sgn}: S_n \to \{\pm 1\}$ is a group [[§15 Homomorphisms#^def-15-1|homomorphism]], where $\{\pm 1\}$ is a group under multiplication.
 >
-> *Source: PS 1.5(2); second proof: review session 10/21*
+> *Source: PS 1.5(2) · Lecture 21 (second proof: review)*
 
 ^thm-21-3
 
@@ -118,7 +120,7 @@ tags: [group-theory, math493]
 
 *Uses:* [[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-5|§20.5]], [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|Def. §21.2]], [[§15 Homomorphisms#^def-15-1|Def. §15.1]], [[§37 Determinants#^ladr-9-49|LADR 9.49]]
 
-> [!proof]+ Second proof, via $\Delta$ (review session 10/21)
+> [!proof]+ Second proof, via $\Delta$ (the review session (Lecture 21))
 > *Idea:* $\Delta$ is a common eigenvector; compute $(\sigma\tau) \cdot \Delta$ in two ways.
 >
 > By [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-2|Three Formulas for the Sign]] and [[§21 The Sign Homomorphism and the Alternating Group#^def-21-2|the definition of the sign]], $\sigma \cdot \Delta = \operatorname{sgn}(\sigma)\,\Delta$ for every $\sigma \in S_n$. The action of $S_n$ on polynomials is compatible with composition and respects products ([[§20 Polynomial Rings, Permutation Matrices, and Representations#^prop-20-1|Compatibility of the Action with Composition]]); since a constant polynomial $c$ is fixed, $\sigma \cdot c = c$, this gives $\sigma \cdot (c f) = (\sigma \cdot c)(\sigma \cdot f) = c\,(\sigma \cdot f)$. Hence
@@ -145,7 +147,9 @@ tags: [group-theory, math493]
 > 2. If $\sigma$ is a product of $m$ transpositions, then $\operatorname{sgn}(\sigma) = (-1)^m$. In particular, the parity of the number of transpositions in any factorization of $\sigma$ is the same for all factorizations, and equals the parity of $\operatorname{inv}(\sigma)$.
 > 3. An $r$-cycle has sign $(-1)^{r-1}$; the sign of a product of disjoint cycles is the product of the signs.
 >
-> *Source: PS 1.5(4); attribution uncertain*
+> *Source: PS 1.5(4) · attribution uncertain*
+>
+> *Pinter: Chapter 8, Theorem 3 (part 2) and Exercise C3 (part 3)*
 
 ^cor-21-4
 
@@ -159,7 +163,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Parity, Settled
 > [[§12 Multiplying and Conjugating Cycles#^rem-12-1|§12]] noted that factorizations into transpositions are far from unique and that “only the parity is an invariant” — deferred to this section. [[§21 The Sign Homomorphism and the Alternating Group#^cor-21-4|Corollary (2)]] is that statement, and the reason it holds is that parity is computed by a function $\operatorname{sgn}$ defined without reference to factorizations (via $\Delta$, inversions, or determinants) which happens to take the value $-1$ on every transposition.
 >
-> *Source: PS 1.5; attribution uncertain*
+> *Source: PS 1.5 · attribution uncertain*
 
 ^rem-21-1
 
@@ -172,7 +176,7 @@ tags: [group-theory, math493]
 >
 > (the first proof of Theorem [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-3|§21.3]]). For $n \geq 2$ its image is $\{\pm 1\} \cong \mathbb{Z}/2\mathbb{Z}$ (it takes both values, e.g. on $e$ and $(1\,2)$), and its kernel is the [[§21 The Sign Homomorphism and the Alternating Group#^def-21-3|alternating group]] $A_n$.
 >
-> *Source: lecture 9/9*
+> *Source: Lecture 4*
 
 ^rem-21-2
 
@@ -180,6 +184,8 @@ tags: [group-theory, math493]
 > The **alternating group** $A_n$ is the [[§15 Homomorphisms#^def-15-3|kernel]] of the sign homomorphism, $A_n := \operatorname{Ker}(\operatorname{sgn}) = \{\sigma \in S_n : \operatorname{sgn}(\sigma) = 1\}$, the subgroup of even permutations.
 >
 > *Source: PS 1.5*
+>
+> *Pinter: Chapter 8*
 
 ^def-21-3
 
@@ -189,7 +195,9 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §21.5: Size of $A_n$
 > For $n \geq 2$, $\operatorname{sgn}$ is surjective and $|A_n| = n!/2$: exactly half the permutations are even.
 >
-> *Source: PS 1.5; attribution uncertain*
+> *Source: PS 1.5 · attribution uncertain*
+>
+> *Pinter: Chapter 8, Exercise G3*
 
 ^prop-21-5
 
@@ -225,6 +233,8 @@ tags: [group-theory, math493]
 > 2. $S_n$ is generated by the adjacent transpositions, and also by the transpositions $(1\,j)$, $2 \leq j \leq n$.
 >
 > *Source: PS 1.5(3)*
+>
+> *Pinter: Chapter 8, Exercise H2 (part 2)*
 
 ^thm-21-7
 
@@ -257,6 +267,8 @@ tags: [group-theory, math493]
 > For $n \geq 3$, the alternating group $A_n$ is generated by the $3$-cycles $(1\,2\,k)$, $3 \leq k \leq n$.
 >
 > *Source: PS 1.5(4)*
+>
+> *Pinter: Chapter 8, Exercise H4*
 
 ^thm-21-9
 
@@ -279,7 +291,7 @@ tags: [group-theory, math493]
 > [!definition] Definition §21.4: Alternating Polynomial
 > A polynomial $f \in \mathbb{Q}[x_1, \ldots, x_n]$ is **alternating** if $\sigma \cdot f = \operatorname{sgn}(\sigma) f$ for every $\sigma \in S_n$: fixed by even permutations and negated by odd ones. (Compare *symmetric*, $\sigma \cdot f = f$ for all $\sigma$; [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-4|Def. §20.4]].) By the [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-2|Three Formulas for the Sign]], $\Delta$ is alternating.
 >
-> *Source: PS 1.5; attribution uncertain*
+> *Source: PS 1.5 · attribution uncertain*
 
 ^def-21-4
 
@@ -288,7 +300,7 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §21.10: $A_n$ Is the Stabilizer of $\Delta$
 > For $\sigma \in S_n$: $\ \sigma \cdot \Delta = \Delta$ if and only if $\sigma \in A_n$.
 >
-> *Source: PS 1.5; attribution uncertain*
+> *Source: PS 1.5 · attribution uncertain*
 
 ^cor-21-10
 
@@ -305,6 +317,6 @@ tags: [group-theory, math493]
 > [!remark] Remark: The Origin of the Names
 > This is the historical origin of the names: the symmetric group is attached to the [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-4|symmetric polynomials]], and the alternating group is the stabilizer of the alternating polynomial $\Delta$ (whose square, the discriminant, is symmetric). The homomorphism $\operatorname{sgn}$ is also the first nontrivial [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-7|representation]] of $S_n$ into $GL_1 = \mathbb{Q}^\times$, alongside the [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-8|permutation representation]] $\sigma \mapsto M(\sigma)$ into $GL_n$.
 >
-> *Source: PS 1.5; attribution uncertain*
+> *Source: PS 1.5 · attribution uncertain*
 
 ^rem-21-3

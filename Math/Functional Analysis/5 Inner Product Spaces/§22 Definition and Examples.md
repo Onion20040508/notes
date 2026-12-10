@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: inner products — Length and angle; $\ell^2$ and $L^2$.*
 
+*Lecture 6.*
+
 > [!definition] Definition §22.1: Inner Product; Scalar Product
 > Let $X$ be a linear space over $\mathbb{F}$ and let $(\cdot, \cdot) : X \times X \to \mathbb{F}$ be a function.
 >

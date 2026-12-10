@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: functionals. The spanning criterion turns density into a statement about functionals; with it, separability passes from $X'$ to $X$, and the second dual $X''$ contains $X$.*
 
+*Lectures 14 and 18.*
+
 ## The Spanning Criterion
 
 > [!theorem] Theorem §37.1: Spanning Criterion

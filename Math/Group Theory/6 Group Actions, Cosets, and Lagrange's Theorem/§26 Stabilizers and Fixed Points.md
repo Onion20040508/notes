@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§25 Actions]] · ↑ [[· 6 Group Actions, Cosets, and Lagrange's Theorem]] · [[§27 Orbits]] →
 
+*Stage: actions — The stabilizer of a point is a subgroup, and points in the same orbit have conjugate stabilizers, as the point stabilizers in $S_n$ illustrate.*
+
 *Reference: Pinter Ch. 13, Ex. J.*
 
 > [!definition] Definition §26.1: Stabilizer
@@ -19,13 +21,15 @@ tags: [group-theory, math493]
 > the set of group elements fixing $x$.
 >
 > *Source: WS 4*
+>
+> *Pinter: Chapter 13, Exercise J*
 
 ^def-26-1
 
 > [!remark]- Connections
 > - Stabilizers enter [[§30 Orbit–Stabilizer#^thm-30-3|Orbit–Stabilizer]]; under conjugation the stabilizer is the [[§34 Conjugation as an Action and the Class Equation#^def-34-1|centralizer]].
 > - Called the isotropy subgroup in 591, [[§14 Homogeneous Spaces#^def-14-3|591 Def. §14.3]]; for a [[§13 Group Actions and Orbit Spaces#^def-13-2|continuous action]] on a space whose points are closed it is a closed subgroup, [[§14 Homogeneous Spaces#^thm-14-2|591 Thm. §14.2]].
-> - Used in Quantum Field Theory: the stabilizer of a particle's standard momentum under the Lorentz group is its little group, $SO(3)$ for a massive particle, whose representations are the particle's spin — [[§C8b.2 Particle States and the Little Group#^def-c8b-2-1|QFT Def. §C8b.2.1]], [[§C8b.2 Particle States and the Little Group#^thm-c8b-2-8|QFT Theorem §C8b.2.8]], [[§C8b.2 Particle States and the Little Group#^thm-c8b-2-9|QFT Theorem §C8b.2.9]].
+> - Used in Quantum Field Theory: the stabilizer of a particle's standard momentum under the Lorentz group is its little group, $SO(3)$ for a massive particle, whose representations are the particle's spin — [[§C14.2 Particle States and the Little Group#^def-c14-2-1|QFT Def. §C14.2.1]], [[§C14.2 Particle States and the Little Group#^thm-c14-2-8|QFT Theorem §C14.2.8]], [[§C14.2 Particle States and the Little Group#^thm-c14-2-9|QFT Theorem §C14.2.9]].
 
 > [!definition] Definition §26.2: Fixed Points
 > For $g \in G$, the **fixed points** of $g$ are
@@ -47,6 +51,8 @@ tags: [group-theory, math493]
 > For every $x \in X$, $\operatorname{Stab}(x)$ is a subgroup of $G$. (The worksheet says “of $X$”; this is a typo — the stabilizer is a set of group elements.)
 >
 > *Source: WS 4.4*
+>
+> *Pinter: Chapter 13, Exercise J2*
 
 ^prop-26-1
 
@@ -96,7 +102,7 @@ tags: [group-theory, math493]
 
 > [!remark]- Connections
 > - Used in 591 to show that the topology of a homogeneous space does not depend on the base point: [[§15 The Topology of G∕H and Real Grassmannians#^prop-15-4|591 Prop. §15.4]].
-> - Used in Quantum Field Theory: another standard momentum on the same orbit has a conjugate little group, with the same representations, so the particle does not depend on the choice — [[§C8b.2 Particle States and the Little Group#^rem-c8b-2-1|QFT Remark: What the definition fixes, and what it leaves free]].
+> - Used in Quantum Field Theory: another standard momentum on the same orbit has a conjugate little group, with the same representations, so the particle does not depend on the choice — [[§C14.2 Particle States and the Little Group#^rem-c14-2-1|QFT Remark: What the definition fixes, and what it leaves free]].
 
 > [!theorem] Corollary §26.3: Stabilizers Along an Orbit Are Conjugate
 > If $y = g \star x$ for some $g \in G$ (i.e. $y$ lies in the orbit of $x$, [[§27 Orbits#^def-27-1|Def. §27.1]]), then $\operatorname{Stab}(y) = g \operatorname{Stab}(x) g^{-1}$, and conjugation $c_g$ restricts to an isomorphism $\operatorname{Stab}(x) \to \operatorname{Stab}(y)$. In particular all stabilizers of points in one orbit are isomorphic and have the same order.
@@ -123,7 +129,7 @@ In words: moving the point by $g$ conjugates its stabilizer by $g$.
 >
 > This is Proposition [[§26 Stabilizers and Fixed Points#^prop-26-2|§26.2]] with $x = n$ and $g = \sigma$, since $\sigma \star n = \sigma(n)$. Directly: for $\tau \in S_n$, $\tau(\sigma(n)) = \sigma(n)$ holds if and only if $(\sigma^{-1}\tau\sigma)(n) = n$ (apply $\sigma^{-1}$, resp. $\sigma$, to both sides), i.e. if and only if $\sigma^{-1}\tau\sigma \in H$, i.e. if and only if $\tau = \sigma(\sigma^{-1}\tau\sigma)\sigma^{-1} \in \sigma H \sigma^{-1}$.
 >
-> *Source: WS 4.5; PS 2.1; attribution uncertain*
+> *Source: WS 4.5 · PS 2.1 · attribution uncertain*
 
 ^ex-26-1
 

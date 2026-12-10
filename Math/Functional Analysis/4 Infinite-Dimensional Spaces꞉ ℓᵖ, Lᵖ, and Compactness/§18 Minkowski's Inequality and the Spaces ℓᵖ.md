@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Thread: completeness. The first infinite-dimensional Banach spaces.*
 
+*Lecture 5.*
+
 ## Minkowski's Inequality
 
 The proof of Minkowski's inequality, stated next, runs for $1 < p < \infty$ in two stages: a computation, valid as an inequality in $[0,\infty]$, followed by a cancellation that needs $\|a+b\|_p < \infty$; when that is not yet known, the computation is applied to truncations. The order of the proof follows the lecture.

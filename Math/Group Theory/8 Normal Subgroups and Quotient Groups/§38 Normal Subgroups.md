@@ -7,12 +7,16 @@ tags: [group-theory, math493]
 ---
 ← [[§37 Multiplying Cosets]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§39 Sources of Normal Subgroups]] →
 
+*Stage: quotients — A subgroup $H$ is normal when $gHg^{-1} \subseteq H$ for all $g$. Five equivalent forms are proved, among them that left and right cosets agree and that cosets multiply as sets; a subgroup of order $2$ in $S_3$ is not normal.*
+
 *Reference: Pinter Ch. 14, Exs. D–E.*
 
 > [!definition] Definition §38.1: Normal Subgroup
 > A subgroup $H$ of $G$ is a **normal subgroup** if $gHg^{-1} \subseteq H$ for all $g \in G$, i.e. $ghg^{-1} \in H$ for all $g \in G$ and $h \in H$. This is commonly written $H \trianglelefteq G$.
 >
-> *Source: lecture; WS 6*
+> *Source: Lecture · WS 6*
+>
+> *Pinter: Chapter 14*
 
 ^def-38-1
 
@@ -23,7 +27,9 @@ tags: [group-theory, math493]
 > 1. Every subgroup of an abelian group is normal.
 > 2. In any group $G$, the subgroups $\{e\}$ and $G$ are normal.
 >
-> *Source: lecture*
+> *Source: Lecture*
+>
+> *Pinter: Chapter 14, Exercise D2 (part 1)*
 
 ^prop-38-1
 
@@ -37,7 +43,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Where to Look for Non-Normal Subgroups
 > To find a subgroup that is *not* normal one must therefore look in a non-abelian group, and at a proper nontrivial subgroup.
 >
-> *Source: lecture 9/21*
+> *Source: Lecture 9*
 
 ^rem-38-1
 
@@ -48,7 +54,9 @@ tags: [group-theory, math493]
 > 3. $gH = Hg$ for all $g \in G$;
 > 4. the set of [[§28 Left and Right Cosets#^def-28-2|left cosets]] of $H$ equals the set of right cosets of $H$.
 >
-> *Source: lecture*
+> *Source: Lecture*
+>
+> *Pinter: Chapter 14, Exercises D5 and I3 (parts 1–3)*
 
 ^prop-38-2
 
@@ -67,7 +75,7 @@ tags: [group-theory, math493]
 >
 > **(4) $\Rightarrow$ (3).** Let $g \in G$. By (4), the left coset $gH$ is also a right coset, and it contains $g$. The right cosets partition $G$ ([[§28 Left and Right Cosets#^prop-28-3|§28.3]]), and the one containing $g$ is $Hg$; hence $gH = Hg$.
 >
-> **(1) $\Rightarrow$ (3) directly (lecture 9/25).** Write $N := H$, and let $g \in G$ and $n \in N$. Then $gn = (gng^{-1})g \in Ng$, because $gng^{-1} \in N$; so $gN \subseteq Ng$. Similarly $ng = g(g^{-1}ng) \in gN$, because $g^{-1}ng = g^{-1}n(g^{-1})^{-1} \in N$; so $Ng \subseteq gN$.
+> **(1) $\Rightarrow$ (3) directly (Lecture 11).** Write $N := H$, and let $g \in G$ and $n \in N$. Then $gn = (gng^{-1})g \in Ng$, because $gng^{-1} \in N$; so $gN \subseteq Ng$. Similarly $ng = g(g^{-1}ng) \in gN$, because $g^{-1}ng = g^{-1}n(g^{-1})^{-1} \in N$; so $Ng \subseteq gN$.
 
 ^pf-38-2
 
@@ -79,14 +87,16 @@ tags: [group-theory, math493]
 > [!remark] Remark: Multiplying Sets
 > Here $gH$, $Hg$, $gHg^{-1}$ are subsets of $G$, and “multiplying an equality of subsets by $g$” means applying the bijection $x \mapsto xg$ of $G$ to both sides; this is legitimate for equalities of sets, and preserves inclusions as well.
 >
-> *Source: lecture 9/21; attribution uncertain*
+> *Source: Lecture 9 · attribution uncertain*
 
 ^rem-38-2
 
 > [!theorem] Proposition §38.3: Coset Multiplication Modulo a Normal Subgroup, by Products of Sets
 > Let $N \trianglelefteq G$. If $g_1N = g_1'N$ and $g_2N = g_2'N$, then $g_1g_2N = g_1'g_2'N$. (This is the direction ($\Leftarrow$) of Proposition [[§37 Multiplying Cosets#^prop-37-1|§37.1]], proved here a second way.)
 >
-> *Source: lecture 9/25*
+> *Source: Lecture 11*
+>
+> *Pinter: Chapter 15, Theorem 2*
 
 ^prop-38-3
 
@@ -201,7 +211,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Relation to the Lecture
 > Three of the five conditions have already appeared: (1) is characterization (2) of [[§38 Normal Subgroups#^prop-38-2|Characterizations of Normality]] (lecture), (4) is its characterization (4), and (5) is the well-definedness of coset multiplication ([[§37 Multiplying Cosets#^prop-37-1|§37.1]]). Condition (2) is restated in [[§39 Sources of Normal Subgroups|§39]] as [[§39 Sources of Normal Subgroups#^prop-39-7|Normal Subgroups Are Unions of Conjugacy Classes]]. Condition (3) is new: it phrases normality through the action of $G$ on $G/N$ from Worksheet 5 ([[§31 G Acting on Coset Spaces#^prop-31-1|§31.1]]).
 >
-> *Source: WS 6.1; attribution uncertain*
+> *Source: WS 6.1 · attribution uncertain*
 
 ^rem-38-3
 
@@ -214,6 +224,6 @@ tags: [group-theory, math493]
 >
 > The subgroup $\langle(1\,2\,3)\rangle$ would have been a poor choice for a non-normal example: it has index $2$, and index-$2$ subgroups are always normal ([[§39 Sources of Normal Subgroups#^prop-39-1|below]]). The same computation works with any of the three transposition subgroups.
 >
-> *Source: lecture; WS 6.2(1)*
+> *Source: Lecture · WS 6.2(1)*
 
 ^ex-38-1

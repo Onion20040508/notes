@@ -7,12 +7,16 @@ tags: [group-theory, math493]
 ---
 ← [[§33 Conjugacy Classes]] · ↑ [[· 7 Conjugacy and the Center]] · [[§35 The Center]] →
 
+*Stage: actions — Conjugation is an action whose stabilizers are the centralizers, so class sizes divide $|G|$ and add up to $|G|$ in the class equation. Applications: groups of order $4$ are abelian, and a group with three conjugacy classes has order $3$ or $6$.*
+
 *Reference: Pinter Ch. 13, Ex. I; Ch. 15, Ex. G (the class equation).*
 
 > [!definition] Definition §34.1: Centralizer
 > For $g$ in a group $G$, the **centralizer** of $g$ is $C_G(g) := \{h \in G : hg = gh\}$, the set of elements commuting with $g$. ([[493 Problem Set 3#^hw-3-4|Problem Set 3]] writes $Z(g)$ and [[493 Problem Set 5#^hw-5-2|Problem Set 5]] writes $Z_G(g)$; these notes reserve $Z(G)$ for the [[§33 Conjugacy Classes#^def-33-5|center]].)
 >
 > *Source: PS 3.4*
+>
+> *Pinter: Chapter 13, Exercise I*
 
 ^def-34-1
 
@@ -25,6 +29,8 @@ tags: [group-theory, math493]
 > The corresponding homomorphism $G \to S_G$ ([[§25 Actions#^thm-25-3|§25.3]]) is $h \mapsto c_h$, with image the inner automorphisms ([[§18 Conjugation, Products, and Pointwise Products#^def-18-4|Def. §18.4]]) and kernel $\{h : hgh^{-1} = g \text{ for all } g\} = Z(G)$.
 >
 > *Source: PS 3.4(1)*
+>
+> *Pinter: Chapter 13, Exercise I2 (part 2)*
 
 ^prop-34-1
 
@@ -44,6 +50,8 @@ tags: [group-theory, math493]
 > For every $g$ in a finite group $G$, $|\operatorname{Conj}(g)| = [G : C_G(g)]$ divides $|G|$, and $|\operatorname{Conj}(g)| \cdot |C_G(g)| = |G|$.
 >
 > *Source: PS 3.4(1)*
+>
+> *Pinter: Chapter 13, Exercise I6*
 
 ^cor-34-2
 
@@ -91,7 +99,7 @@ tags: [group-theory, math493]
 >
 > where each summand $[G : C_G(g_i)]$ is a divisor of $|G|$ greater than $1$.
 >
-> *Source: cf. Pinter Ch. 15, Ex. G*
+> *Pinter: Chapter 15, Exercise G2 (with Chapter 13, Exercise I6)*
 
 ^thm-34-4
 
@@ -110,7 +118,7 @@ tags: [group-theory, math493]
 > [!example] Example §34.1: Class Equations of $S_3$ and $S_4$
 > For $S_3$, the classes have sizes $1, 3, 2$ ([[§33 Conjugacy Classes#^ex-33-2|Ex. §33.2]]), so $6 = 1 + 3 + 2$ with $Z(S_3) = \{e\}$; the centralizers have orders $6, 2, 3$. For $S_4$: $24 = 1 + 6 + 3 + 8 + 6$, again with trivial center. In an abelian group every class is a singleton and the equation reads $|G| = |Z(G)|$.
 >
-> *Source: PS 3.4(2); lecture 11/23; attribution uncertain*
+> *Source: PS 3.4(2) · Lecture 35 · attribution uncertain*
 
 ^ex-34-1
 
@@ -139,7 +147,9 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §34.6: Groups of Order $4$ Are Abelian
 > Every group of order $4$ is abelian.
 >
-> *Source: not from class*
+> *Source: not from lecture*
+>
+> *Pinter: Chapter 13, Exercise C3*
 
 ^prop-34-6
 
@@ -153,7 +163,7 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §34.7: Exactly Three Conjugacy Classes: Order $3$ or $6$
 > A finite group with exactly three conjugacy classes has order $3$ or $6$, and both occur: $\mathbb{Z}/3\mathbb{Z}$ and $S_3$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-34-7
 
@@ -170,6 +180,6 @@ tags: [group-theory, math493]
 > [!remark] Remark: Reading Chapter 7 Through Actions
 > Everything in this chapter is an orbit or stabilizer computation for a conjugation action: the conjugacy classes of $S_n$ are the orbits of $S_n$ on itself, [[§33 Conjugacy Classes#^thm-33-3|classified by cycle type]]; the conjugacy class of a matrix is its orbit under $GL_n(\mathbb{C})$ acting on $\operatorname{Mat}_n(\mathbb{C})$ by $P \star A = PAP^{-1}$, classified (for distinct eigenvalues) by the [[§33 Conjugacy Classes#^prop-33-4|characteristic polynomial]]; and [[§33 Conjugacy Classes#^prop-33-5|WS 3.5]] (Proposition [[§33 Conjugacy Classes#^prop-33-5|§33.5]], [[§33 Conjugacy Classes|§33]]) and WS [[§35 The Center#^prop-35-1|3.6]] (Proposition [[§35 The Center#^prop-35-1|§35.1]], [[§35 The Center|§35]] below) say, in this language, that the center is the set of fixed points of the action and the kernel of the associated homomorphism.
 >
-> *Source: WS 3.5; WS 3.6; PS 3.4; attribution uncertain*
+> *Source: WS 3.5 · WS 3.6 · PS 3.4 · attribution uncertain*
 
 ^rem-34-2

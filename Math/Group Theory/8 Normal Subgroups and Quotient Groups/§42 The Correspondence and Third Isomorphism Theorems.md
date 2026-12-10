@@ -7,12 +7,14 @@ tags: [group-theory, math493]
 ---
 ← [[§41 The First and Second Isomorphism Theorems]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§43 Simple Groups]] →
 
-*Source: Lecture (Fri Oct 2); Lecture and Worksheet 8 (Mon Oct 5).*
+*Stage: quotients — The correspondence theorem matches the subgroups of $G/N$ with the subgroups of $G$ containing $N$, keeping normality and indices. The third isomorphism theorem says $(G/N)/(K/N) \cong G/K$ for normal $N \subseteq K$.*
+
+*Source: Lecture 14; Lecture 15 and Worksheet 8.*
 
 > [!remark] Remark: Notation $A/N$
-> For any subgroup $A$, the [[§41 The First and Second Isomorphism Theorems#^thm-41-6|Second Isomorphism Theorem]] gives $\pi(A) \cong AN/N$. When $N \subseteq A$, $AN = A$, and $\pi(A) = \{aN : a \in A\}$ is written $A/N$: it is the quotient group $A/N$ (as $N \trianglelefteq A$), sitting inside $G/N$. In this notation, the question of WS 8.4(2) is: if $A/N \trianglelefteq G/N$, i.e. $(gag^{-1})N \in A/N$ for all $g \in G$ and $a \in A$, must $A \trianglelefteq G$? The condition says $gAg^{-1}N \subseteq AN = A$, and since $N = gNg^{-1} \subseteq gAg^{-1}$ the left side is just $gAg^{-1}$; so $gAg^{-1} \subseteq A$ for all $g$, and the answer is yes (lecture 10/5; Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-1|§42.1]](2)).
+> For any subgroup $A$, the [[§41 The First and Second Isomorphism Theorems#^thm-41-6|Second Isomorphism Theorem]] gives $\pi(A) \cong AN/N$. When $N \subseteq A$, $AN = A$, and $\pi(A) = \{aN : a \in A\}$ is written $A/N$: it is the quotient group $A/N$ (as $N \trianglelefteq A$), sitting inside $G/N$. In this notation, the question of WS 8.4(2) is: if $A/N \trianglelefteq G/N$, i.e. $(gag^{-1})N \in A/N$ for all $g \in G$ and $a \in A$, must $A \trianglelefteq G$? The condition says $gAg^{-1}N \subseteq AN = A$, and since $N = gNg^{-1} \subseteq gAg^{-1}$ the left side is just $gAg^{-1}$; so $gAg^{-1} \subseteq A$ for all $g$, and the answer is yes (Lecture 15; Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-1|§42.1]](2)).
 >
-> *Source: WS 8.4(2); lecture 10/5*
+> *Source: WS 8.4(2) · Lecture 15*
 
 ^rem-42-1
 
@@ -21,7 +23,7 @@ tags: [group-theory, math493]
 > 1. $\pi(A)$ is a subgroup of $G/N$.
 > 2. $\pi(A)$ is normal in $G/N$ if and only if $A$ is normal in $G$.
 >
-> *Source: WS 8.4; lecture 10/5*
+> *Source: WS 8.4 · Lecture 15*
 
 ^prop-42-1
 
@@ -48,13 +50,15 @@ tags: [group-theory, math493]
 > 2. $\pi^{-1}(B)$ is normal in $G$ if and only if $B$ is normal in $G/N$.
 >
 > *Source: WS 8.5*
+>
+> *Pinter: Chapter 16, Exercises J1–J2 (part 1)*
 
 ^prop-42-2
 
 > [!proof]+ Proof
 > *Idea:* $\pi^{-1}(B)$ contains $N$ and maps onto $B$, so the previous proposition applies.
 >
-> **(1) (lecture 10/5).** $\pi^{-1}(B) = \{g \in G : \pi(g) \in B\}$. If $n \in N$, then $\pi(n) = e \in B$, so $n \in \pi^{-1}(B)$; in particular $\pi^{-1}(B)$ contains $e$. If $g_1, g_2 \in \pi^{-1}(B)$, then $\pi(g_1g_2) = g_1g_2N = (g_1N)(g_2N) \in B$, since $B$ is a subgroup; so $g_1g_2 \in \pi^{-1}(B)$. Closure under inverses is the same, as $\pi(g^{-1}) = \pi(g)^{-1}$. (This is also a case of Images and Preimages of Subgroups, [[§15 Homomorphisms#^prop-15-4|§15.4]].)
+> **(1) (Lecture 15).** $\pi^{-1}(B) = \{g \in G : \pi(g) \in B\}$. If $n \in N$, then $\pi(n) = e \in B$, so $n \in \pi^{-1}(B)$; in particular $\pi^{-1}(B)$ contains $e$. If $g_1, g_2 \in \pi^{-1}(B)$, then $\pi(g_1g_2) = g_1g_2N = (g_1N)(g_2N) \in B$, since $B$ is a subgroup; so $g_1g_2 \in \pi^{-1}(B)$. Closure under inverses is the same, as $\pi(g^{-1}) = \pi(g)^{-1}$. (This is also a case of Images and Preimages of Subgroups, [[§15 Homomorphisms#^prop-15-4|§15.4]].)
 >
 > **(2).** *(Not from lecture; filled in.)* Let $A := \pi^{-1}(B)$. By (1), $A$ is a subgroup of $G$ containing $N$, so Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-1|§42.1]](2) applies to it: $A \trianglelefteq G$ if and only if $\pi(A) \trianglelefteq G/N$. It remains to show $\pi(A) = B$. If $g \in A$, then $\pi(g) \in B$ by the definition of $A$; so $\pi(A) \subseteq B$. Conversely, let $b \in B$. Since $\pi$ is surjective (Proposition [[§40 Quotient Groups#^prop-40-2|§40.2]]), $b = \pi(g)$ for some $g \in G$; then $\pi(g) \in B$, so $g \in A$ and $b = \pi(g) \in \pi(A)$. Hence $\pi(A) = B$, and therefore $\pi^{-1}(B) = A$ is normal in $G$ if and only if $B = \pi(A)$ is normal in $G/N$.
 
@@ -69,7 +73,7 @@ tags: [group-theory, math493]
 >
 > and they take normal subgroups to normal subgroups. (In the lecture's summary: $\downarrow$ is WS 8.4, [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-1|Proposition §42.1]]; $\uparrow$ is WS 8.5, [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-2|Proposition §42.2]].)
 >
-> *Source: WS 8; lecture 10/5 (stated); proof not from class*
+> *Source: WS 8 · Lecture 15 (stated) · proof not from lecture*
 >
 > *Source: the “third/fourth isomorphism theorem” of WS 8*
 
@@ -148,7 +152,7 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §42.5: Indices Along the Correspondence
 > In the setting of Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|§42.4]], $[A_2 : A_1] = [B_2 : B_1]$: the correspondence preserves indices.
 >
-> *Source: review session 10/21*
+> *Source: Lecture 21 (review session)*
 
 ^cor-42-5
 
@@ -170,7 +174,7 @@ tags: [group-theory, math493]
 >
 > as Corollary [[§42 The Correspondence and Third Isomorphism Theorems#^cor-42-5|§42.5]] predicts.
 >
-> *Source: review session 10/21*
+> *Source: Lecture 21 (review session)*
 
 ^ex-42-1
 
@@ -181,7 +185,9 @@ tags: [group-theory, math493]
 > [!theorem] Theorem §42.6: Third Isomorphism Theorem
 > Let $N \subseteq K$ be [[§38 Normal Subgroups#^def-38-1|normal subgroups]] of $G$ (here $K$ is arbitrary, not the Klein four-group). Then $K/N$ is a normal subgroup of $G/N$ ([[§40 Quotient Groups#^def-40-1|Def. §40.1]]), and $(G/N)/(K/N) \cong G/K$.
 >
-> *Source: named in lecture 10/2; not covered*
+> *Source: named in Lecture 14 · not covered*
+>
+> *Pinter: Chapter 16, Exercise I (there called the second isomorphism theorem)*
 
 ^thm-42-6
 
@@ -217,14 +223,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: The Isomorphism Theorems
 > The lecture's theme: these theorems are about how to work in a quotient that did not come to you as the image of some map. The [[§41 The First and Second Isomorphism Theorems#^thm-41-1|first]] identifies $G/N$ with an image; the [[§41 The First and Second Isomorphism Theorems#^thm-41-6|second]] and [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|third]] compare quotients of subgroups and quotients of quotients.
 >
-> *Source: lecture 10/2*
+> *Source: Lecture 14*
 
 ^rem-42-2
 
 > [!remark] Remark: Naming the Isomorphism Theorems
 > Part (3) of Quotients Along the Correspondence (Proposition [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|§42.4]]) of [[§42 The Correspondence and Third Isomorphism Theorems#^prop-42-4|Proposition §42.4]] with $A_1 = K$ and $A_2 = G$ is the Third Isomorphism Theorem, $G/K \cong (G/N)/(K/N)$, [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|Theorem §42.6]], just above. Worksheet 8 calls the correspondence theorem the “third/fourth isomorphism theorem”; textbooks vary, and many call it the correspondence (or lattice) theorem and number it fourth. Note also that the worksheet's “$N \subset A$” allows $A = N$, which corresponds to the trivial subgroup of $G/N$.
 >
-> *Source: WS 8; attribution uncertain*
+> *Source: WS 8 · attribution uncertain*
 
 ^rem-42-3
 

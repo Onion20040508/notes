@@ -7,12 +7,14 @@ tags: [group-theory, math493]
 ---
 ← [[§7 The Group ℤ∕nℤ]] · ↑ [[· 2 Arithmetic Modulo n]] · [[§9 Unique Factorization and the Chinese Remainder Theorem]] →
 
+*Stage: groups — A class $[a]$ is invertible modulo $n$ exactly when $\gcd(a, n) = 1$, and the extended Euclidean algorithm finds the inverse. The invertible classes form the unit group $U_n$ of order $\varphi(n)$, and $\mathbb{Z}/n\mathbb{Z}$ is a field exactly when $n$ is prime.*
+
 *Reference: Pinter Ch. 22 (greatest common divisors), Ch. 23, Thm. 1 (linear congruences).*
 
 > [!definition] Definition §8.1: Greatest Common Divisor; Coprime
 > For integers $a, b$ not both zero, the **greatest common divisor** $\gcd(a, b)$ is the largest positive integer dividing both $a$ and $b$. We say $a$ and $b$ are **coprime** (or **relatively prime**) if $\gcd(a, b) = 1$, i.e. they share no factor other than $1$. For example, $\gcd(12, 18) = 6$; $\gcd(3, 8) = 1$; $\gcd(2, 8) = 2$; $\gcd(a, p) = 1$ for every prime $p$ and every $a \in \{1, \ldots, p-1\}$.
 >
-> *Source: WS 1; PS 1.6*
+> *Source: WS 1 · PS 1.6*
 
 ^def-8-1
 
@@ -26,7 +28,7 @@ tags: [group-theory, math493]
 >
 > i.e. $ax = 1 + kn$ for some $k \in \mathbb{Z}$: some multiple of $a$ is one more than a multiple of $n$. Such an $x$ is called an **inverse of $a$ modulo $n$**, and $[x]$ is written $[a]^{-1}$. An invertible class is also called a **unit** modulo $n$.
 >
-> *Source: PS 1.6(1); board 9/2*
+> *Source: PS 1.6(1) · Lecture 2, board*
 
 ^def-8-2
 
@@ -38,14 +40,14 @@ tags: [group-theory, math493]
 >
 > Modulo $8$: $3 \cdot 3 = 9 \equiv 1$, $\ 5 \cdot 5 = 25 \equiv 1$, $\ 7 \cdot 7 = 49 \equiv 1$, so $[3], [5], [7]$ are each their own inverse. But $[2]$ is *not* invertible: the multiples of $2$ modulo $8$ are $2, 4, 6, 0, 2, 4, 6, 0, \ldots$ — all even, while $1 + 8k$ is always odd — so $2x \equiv 1 \pmod 8$ has no solution. The same argument rules out $[4]$ and $[6]$, and $[0]$ is never invertible. The invertible classes modulo $8$ are exactly $\{[1], [3], [5], [7]\}$.
 >
-> *Source: board 9/2; attribution uncertain*
+> *Source: Lecture 2, board · attribution uncertain*
 
 ^ex-8-1
 
 > [!remark] Remark: Why Integers Have No Inverses but Classes Can
 > In $\mathbb{Z}$ itself, $2x = 1$ has no solution, so $(\mathbb{Z}, \cdot)$ is not a group. Passing to classes modulo $n$ relaxes “$= 1$” to “$= 1 + kn$”, and $2 \cdot 3 = 6 = 1 + 5$ is now good enough modulo $5$. Nothing has been added to $\mathbb{Z}$; rather, $1$ has been identified with all its translates $1 + 5k$, and one of them happens to be a multiple of $2$. This is why modular arithmetic can turn multiplication into a group operation while ordinary integer multiplication never can.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-8-1
 
@@ -55,6 +57,8 @@ tags: [group-theory, math493]
 > *Source: PS 1.6(1)*
 >
 > *Source: PS 1.6(1)*
+>
+> *Pinter: Chapter 23*
 
 ^prop-8-1
 
@@ -140,7 +144,7 @@ tags: [group-theory, math493]
 >
 > So $7 \cdot (-11) \equiv 1 \pmod{26}$, and $[7]^{-1} = [-11] = [15]$. Check: $7 \cdot 15 = 105 = 4 \cdot 26 + 1$. For small moduli, trial multiplication is faster (as in the mod-$8$ table), but this algorithm is the general method.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-8-3
 
@@ -152,7 +156,7 @@ tags: [group-theory, math493]
 >
 > **Non-invertible coefficient.** Consider $4x \equiv b \pmod 6$. Here $\gcd(4, 6) = 2$, so $[4]$ is not invertible and the equation is not guaranteed a unique solution. The values of $4x \bmod 6$ for $x = 0, \ldots, 5$ are $0, 4, 2, 0, 4, 2$. So $4x \equiv 1$ has *no* solution, while $4x \equiv 2$ has *two* solutions, $x \equiv 2$ and $x \equiv 5$. Both failures — nonexistence and nonuniqueness — are exactly what the absence of an inverse permits; an invertible coefficient rules out both.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-8-4
 
@@ -162,7 +166,9 @@ tags: [group-theory, math493]
 > [!definition] Definition §8.3: Euler's Totient Function
 > For $n \geq 1$, **Euler's totient** $\varphi(n)$ is the number of integers $a$ with $1 \leq a \leq n$ and $\gcd(a, n) = 1$, i.e. the number of invertible classes modulo $n$. Once $U_n$ is defined [[§8 Invertibility and Unit Groups#^def-8-4|below]], $\varphi(n) = |U_n|$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
+>
+> *Pinter: Chapter 23*
 
 ^def-8-3
 
@@ -177,7 +183,9 @@ tags: [group-theory, math493]
 >
 > By Proposition [[§8 Invertibility and Unit Groups#^prop-8-2|§8.2]] below, $U_n$ is an abelian group under this multiplication, with identity $[1]$; it is called the **unit group modulo $n$**. By the [[§8 Invertibility and Unit Groups#^prop-8-1|Invertibility Criterion]], $U_n$ is precisely the set of classes that are invertible (“units”) modulo $n$: $U_n$ is what remains of $\mathbb{Z}/n\mathbb{Z}$ after discarding every class that has no multiplicative inverse. For example, $U_5 = \{[1],[2],[3],[4]\}$, $U_6 = \{[1],[5]\}$, $U_8 = \{[1],[3],[5],[7]\}$, and $U_p = \{[1], \ldots, [p-1]\}$ for $p$ prime.
 >
-> *Source: WS 1; PS 1.6(2)*
+> *Source: WS 1 · PS 1.6(2)*
+>
+> *Pinter: Chapter 23*
 
 ^def-8-4
 
@@ -187,6 +195,8 @@ tags: [group-theory, math493]
 > *Source: PS 1.6(2)*
 >
 > *Source: PS 1.6(2)*
+>
+> *Pinter: Chapter 23*
 
 ^prop-8-2
 
@@ -218,14 +228,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: Computing Inverses in $U_n$
 > The proof is constructive: the extended Euclidean algorithm computes the Bézout coefficients, hence the inverse (as in Example [[§8 Invertibility and Unit Groups#^ex-8-3|§8.3]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-8-2
 
 > [!example] Example §8.5: The Inverse of $[3]$ in $U_{10}$
 > $U_{10} = \{[1], [3], [7], [9]\}$, the classes of the $a \in \{1, \ldots, 10\}$ with $\gcd(a, 10) = 1$. Since $3 \cdot 7 = 21 = 2 \cdot 10 + 1 \equiv 1 \pmod{10}$, we have $[3][7] = [1]$, and $[7][3] = [1]$ as $U_{10}$ is abelian; by Uniqueness of Inverses, $[3]^{-1} = [7]$. The extended Euclidean algorithm finds the same inverse: $10 = 3 \cdot 3 + 1$ gives $1 = 10 - 3 \cdot 3$, so $3 \cdot (-3) \equiv 1 \pmod{10}$ and $[3]^{-1} = [-3] = [7]$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-8-5
 
@@ -259,7 +269,7 @@ tags: [group-theory, math493]
 > [!theorem] Lemma §8.3: Euclid's Lemma
 > Let $p$ be prime and $a, b \in \mathbb{Z}$. If $p \mid ab$, then $p \mid a$ or $p \mid b$. More generally, for $c \in \mathbb{Z}$: if $\gcd(c, a) = 1$ and $c \mid ab$, then $c \mid b$.
 >
-> *Source: cf. Pinter Ch. 22*
+> *Pinter: Chapter 22, Euclid’s lemma and Exercise C2*
 
 ^lem-8-3
 
@@ -275,7 +285,7 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §8.4: Multiplication by a Nonzero Class Permutes the Nonzero Classes Modulo $p$
 > Let $p$ be prime and $a \in \mathbb{Z}$ with $p \nmid a$. Then $[x] \mapsto [a][x]$ is a bijection of $\{[1], \ldots, [p-1]\}$ onto itself. In particular $[a]$ is invertible modulo $p$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-8-4
 
@@ -296,14 +306,16 @@ tags: [group-theory, math493]
 > [!remark] Remark: Finiteness Plus Cancellation
 > This is a second proof of ($\Leftarrow$) of the [[§8 Invertibility and Unit Groups#^prop-8-1|Invertibility Criterion]] for prime moduli, and it exposes the real reason inverses exist. In $\mathbb{Z}$ the argument collapses: the multiples $2, 4, 6, \ldots$ are all distinct, but there are infinitely many slots, so nothing forces one of them to be $1$. *Finiteness plus cancellation forces inverses.*
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-8-3
 
 > [!theorem] Proposition §8.5: $\mathbb{Z}/n\mathbb{Z}$ Is a Field if and only if $n$ Is Prime
 > For $n \geq 2$, $\mathbb{Z}/n\mathbb{Z}$ with its addition and multiplication is a field if and only if $n$ is prime. For $p$ prime this field is written $\mathbb{F}_p$, and $\mathbb{F}_p^\times = U_p = \mathbb{Z}/p\mathbb{Z} \setminus \{[0]\}$.
 >
-> *Source: lecture 9/30 (stated); proof not from class; attribution uncertain*
+> *Source: Lecture 13 (stated) · proof not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 23 (the “if” direction)*
 
 ^prop-8-5
 

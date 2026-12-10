@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§47 Commutators]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§49 The Derived Series]] →
 
+*Stage: structure — A group is solvable if a chain of subgroups, each normal in the next, joins $\{e\}$ to it with abelian quotients. Subgroups and quotients of solvable groups are solvable, $G$ is solvable when $N$ and $G/N$ are, and $S_3$, $S_4$ and $p$-groups are solvable.*
+
 *Reference: not covered in the Pinter chapters used so far.*
 
 > [!definition] Definition §48.1: Solvable Group
@@ -23,14 +25,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: Normal in the Next Term Only
 > Each $G_{j-1}$ is required to be normal in $G_j$, not in $G$. For example, in the chain for $S_4$ [[§48 Solvable Groups#^prop-48-2|below]], $K$ is normal in $A_4$ (and happens to be normal in $S_4$ as well), but in general the terms of such a chain need not be normal in $G$. Normality is not transitive: $A \trianglelefteq B \trianglelefteq C$ does not imply $A \trianglelefteq C$ (Example [[§39 Sources of Normal Subgroups#^ex-39-4|§39.4]], PS 6.1).
 >
-> *Source: WS 9; board 10/9; PS 6.1*
+> *Source: WS 9 · Lecture 17, board · PS 6.1*
 
 ^rem-48-1
 
 > [!theorem] Proposition §48.1: Abelian Groups Are Solvable
 > Every abelian group $G$ is [[§48 Solvable Groups#^def-48-1|solvable]], via the chain $\{e\} \trianglelefteq G$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
 
 ^prop-48-1
 
@@ -82,7 +84,7 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §48.3: Subgroups of Solvable Groups Are Solvable
 > If $G$ is [[§48 Solvable Groups#^def-48-1|solvable]] and $S \leq G$, then $S$ is solvable.
 >
-> *Source: WS 9.2; lecture 10/7, 10/9*
+> *Source: WS 9.2 · Lectures 16, 17*
 
 ^prop-48-3
 
@@ -99,7 +101,7 @@ tags: [group-theory, math493]
 >
 > *Abelian quotients.* The composite $\alpha: S \cap G_j \hookrightarrow G_j \twoheadrightarrow G_j/G_{j-1}$ is a homomorphism with kernel $(S \cap G_j) \cap G_{j-1} = S \cap G_{j-1}$ (Restricting a Homomorphism, [[§41 The First and Second Isomorphism Theorems#^lem-41-5|Lemma §41.5]]). By the First Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-1|Theorem §41.1]]), $(S \cap G_j)/(S \cap G_{j-1}) \cong \operatorname{Im}\alpha$, a subgroup of the abelian group $G_j/G_{j-1}$, hence abelian.
 >
-> *Second proof of the abelian step (lecture 10/9).* By Abelian Quotients and Commutators ([[§47 Commutators#^prop-47-13|Proposition §47.13]]), it suffices to show that every commutator of $S \cap G_j$ lies in $S \cap G_{j-1}$. Let $g, h \in S \cap G_j$. Then $ghg^{-1}h^{-1} \in G_{j-1}$, because $g, h \in G_j$ and $G_j/G_{j-1}$ is [[§1 The Definition of a Group#^def-1-2|abelian]]; and $ghg^{-1}h^{-1} \in S$, because $g, h \in S$. Hence $ghg^{-1}h^{-1} \in S \cap G_{j-1}$.
+> *Second proof of the abelian step (Lecture 17).* By Abelian Quotients and Commutators ([[§47 Commutators#^prop-47-13|Proposition §47.13]]), it suffices to show that every commutator of $S \cap G_j$ lies in $S \cap G_{j-1}$. Let $g, h \in S \cap G_j$. Then $ghg^{-1}h^{-1} \in G_{j-1}$, because $g, h \in G_j$ and $G_j/G_{j-1}$ is [[§1 The Definition of a Group#^def-1-2|abelian]]; and $ghg^{-1}h^{-1} \in S$, because $g, h \in S$. Hence $ghg^{-1}h^{-1} \in S \cap G_{j-1}$.
 >
 > *Third proof of the abelian step (Second Isomorphism Theorem).* *(Not from lecture; from the student's worksheet solutions.)* Apply the Second Isomorphism Theorem ([[§41 The First and Second Isomorphism Theorems#^thm-41-6|Theorem §41.6]]) in the group $G_j$, with the subgroup $S \cap G_j$ in the role of $H$ and the normal subgroup $G_{j-1}$ in the role of $N$. Since $(S \cap G_j) \cap G_{j-1} = S \cap G_{j-1}$,
 >
@@ -116,7 +118,7 @@ tags: [group-theory, math493]
 >
 > $$ \{e\} = \pi(G_0) \;\leq\; \pi(G_1) \;\leq\; \cdots \;\leq\; \pi(G_N) = Q. $$
 >
-> *Source: WS 9.3; lecture 10/9*
+> *Source: WS 9.3 · Lecture 17*
 
 ^prop-48-4
 
@@ -153,7 +155,7 @@ tags: [group-theory, math493]
 >
 > So each quotient of the chain for $S$ is (isomorphic to) a *subgroup* of the corresponding quotient for $G$, and each quotient of the chain for $Q$ is a *quotient* (homomorphic image) of it. Since subgroups and homomorphic images of abelian groups are abelian, this proves the abelian steps of WS 9.2 and WS 9.3 once more ([[§48 Solvable Groups#^prop-48-3|Proposition §48.3]], [[§48 Solvable Groups#^prop-48-4|Proposition §48.4]]).
 >
-> *Source: lecture 10/9*
+> *Source: Lecture 17*
 
 ^prop-48-5
 
@@ -174,7 +176,7 @@ tags: [group-theory, math493]
 > \pi(G_j) \cong G_j/(G_j \cap N) \cong G_jN/N \qquad\text{and}\qquad \pi(G_j)/\pi(G_{j-1}) \cong (G_jN/N)\big/(G_{j-1}N/N) \cong G_jN/G_{j-1}N.
 > $$
 >
-> *Source: lecture 10/9*
+> *Source: Lecture 17*
 
 ^prop-48-6
 
@@ -196,14 +198,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: The Trap: Do Not Cancel $N$
 > For $Q = G/N$, Proposition [[§48 Solvable Groups#^prop-48-6|§48.6]] describes the pieces of the chain for $Q$: $\pi(G_j)/\pi(G_{j-1}) \cong G_jN/G_{j-1}N$. It is tempting to “cancel $N$” and conclude $\pi(G_j)/\pi(G_{j-1}) \cong G_j/G_{j-1}$. This is false in general (Example [[§48 Solvable Groups#^ex-48-1|§48.1]]). The correct relation is the surjection of part (2) of Subquotients: An Injection and a Surjection (Proposition [[§48 Solvable Groups#^prop-48-5|§48.5]]): $G_j/G_{j-1}$ maps *onto* $\pi(G_j)/\pi(G_{j-1})$, with a kernel that can be nontrivial. The lecture's advice: rather than chase isomorphism-theorem formulas, write down the obviously well-defined injection or surjection.
 >
-> *Source: lecture 10/9*
+> *Source: Lecture 17*
 
 ^rem-48-2
 
 > [!example] Example §48.1: Cancelling $N$ Fails for $N = G$
 > Take $N = G$. Then $Q = G/G$ is the trivial group, so every $\pi(G_j)$ is trivial and every quotient $\pi(G_j)/\pi(G_{j-1})$ is trivial (consistently with Proposition [[§48 Solvable Groups#^prop-48-6|§48.6]]: $G_jN/G_{j-1}N = G/G$). But $G_j/G_{j-1}$ need not be trivial: for $G = S_3$ with the chain $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$ (Proposition [[§48 Solvable Groups#^prop-48-2|§48.2]]), $G_1/G_0 \cong A_3 \cong \mathbb{Z}/3\mathbb{Z}$. So $\pi(G_1)/\pi(G_0) \not\cong G_1/G_0$. The surjection $G_j/G_{j-1} \twoheadrightarrow \pi(G_j)/\pi(G_{j-1})$ of Proposition [[§48 Solvable Groups#^prop-48-5|§48.5]](2) here has all of $G_j/G_{j-1}$ as its kernel.
 >
-> *Source: lecture 10/9*
+> *Source: Lecture 17*
 
 ^ex-48-1
 
@@ -271,7 +273,7 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §48.8: Solvability Is Decided by $N$ and $G/N$
 > Let $N \trianglelefteq G$. Then $G$ is solvable if and only if $N$ and $G/N$ are solvable.
 >
-> *Source: not from class; PS 9.1 with WS 9.2–9.3*
+> *Source: PS 9.1 with WS 9.2–9.3 · not from lecture*
 
 ^cor-48-8
 
@@ -291,14 +293,14 @@ tags: [group-theory, math493]
 >
 > the chain of Proposition [[§48 Solvable Groups#^prop-48-2|§48.2]], with quotients $K$, $A_4/K \cong A_3 \cong \mathbb{Z}/3\mathbb{Z}$ and $S_4/A_4 \cong S_3/A_3 \cong \mathbb{Z}/2\mathbb{Z}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-48-2
 
 > [!theorem] Corollary §48.9: $p$-Groups Are Solvable
 > Let $p$ be prime and $|G| = p^k$ with $k \geq 0$. Then $G$ is solvable.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-48-9
 

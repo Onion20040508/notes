@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: functionals. Bounded sesquilinear forms are bounded operators in disguise; Lax–Milgram extends the Riesz representation to forms that are not symmetric.*
 
+*Lectures 10 and 11.*
+
 > [!example] Example §32.1: Bilinear Forms on $\mathbb{R}^n$ are Matrices
 > Let $B : \mathbb{R}^n \times \mathbb{R}^n \to \mathbb{R}$ be bilinear (linear in each variable). Then $B(x, y) = (x, Ay)$ for the matrix $A = \bigl( B(e_i, e_j) \bigr)_{i,j}$.
 

@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: functionals. Linear functionals generalize to linear maps between normed spaces; the bounded functionals of [[§26 Bounded Linear Functionals and the Riesz Representation Theorem|§26]] are the case $Y = \mathbb{F}$.*
 
+*Lectures 9 and 10.*
+
 Throughout, $(X, \|\cdot\|_X)$ and $(Y, \|\cdot\|_Y)$ are normed linear spaces over the same field $\mathbb{F}$; neither needs to be complete (completeness plays no role for continuity, since only sequences that already converge are involved).
 
 > [!definition] Definition §30.1: Continuous Linear Map

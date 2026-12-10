@@ -7,33 +7,35 @@ tags: [group-theory, math493]
 ---
 ← [[§42 The Correspondence and Third Isomorphism Theorems]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§44 Conjugacy in a Normal Subgroup]] →
 
+*Stage: quotients — A simple group has no normal subgroups other than $\{e\}$ and itself. The abelian simple groups are the cyclic groups of prime order, and $A_n$ is simple for $n \geq 5$; the groups $PSL_n(F)$ are stated, without proof, to be simple apart from two exceptions.*
+
 *Reference: Not treated in Pinter.*
 
 > [!remark] Remark: The Picture So Far
 > Groups and subgroups produce sets with actions: a subgroup $H$ gives the set $G/H$, with $G \curvearrowright G/H$. Conversely, whenever $G$ acts on a set $X$, the set breaks up into orbits, $X = \bigsqcup_i O_i$, and each $O_i$ is in natural bijection with $G/H_i$, where $H_i$ is the stabilizer of a point of $O_i$ ([[§30 Orbit–Stabilizer#^prop-30-2|§30.2]]). When $N$ is normal, $G/N$ is itself a group ([[§40 Quotient Groups#^thm-40-1|§40.1]]), and every homomorphic image of $G$ is of this form, $\operatorname{Im}\varphi \cong G/\operatorname{Ker}\varphi$ ([[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]). This suggests a strategy: to understand $G$, look for a normal subgroup $N$; understand $N$ and $G/N$; and understand how they are put together. Simple groups are the groups on which this strategy gives nothing, because they cannot be broken into smaller pieces this way.
 >
-> *Source: lecture 9/28*
+> *Source: Lecture 12*
 
 ^rem-43-1
 
 > [!definition] Definition §43.1: Simple Group
 > A group $G$ is **simple** if it has exactly two normal subgroups, $\{e_G\}$ and $G$. Equivalently, $G \neq \{e\}$ and the only normal subgroups of $G$ are $\{e\}$ and $G$. The trivial group is not simple, since it has only one normal subgroup.
 >
-> *Source: lecture 9/21, 9/28; WS 7*
+> *Source: Lectures 9, 12 · WS 7*
 
 ^def-43-1
 
 > [!remark] Remark: Why Simple Groups Matter
 > The classification of finite simple groups is one of the landmark theorems of mathematics. Its significance is that simple groups are the basic building blocks: in a precise sense, every finite group is assembled from simple pieces, via normal subgroups and the quotient groups constructed from them. The trivial group is excluded by convention, much as $1$ is excluded from the primes.
 >
-> *Source: lecture 9/21, 9/30*
+> *Source: Lectures 9, 13*
 
 ^rem-43-2
 
 > [!theorem] Theorem §43.1: Abelian Simple Groups
 > An abelian group $G$ is simple if and only if $G \cong \mathbb{Z}/p\mathbb{Z}$ for a prime $p$.
 >
-> *Source: lecture; ($\Leftarrow$) is WS 7.3*
+> *Source: Lecture · ($\Leftarrow$) is WS 7.3*
 
 ^thm-43-1
 
@@ -68,7 +70,7 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 > [!theorem] Corollary §43.2: $S_n$ Is Not Simple for $n \geq 3$
 > For $n \geq 3$, $A_n$ is a proper nontrivial normal subgroup of $S_n$; hence $S_n$ is not simple.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-43-2
 
@@ -82,14 +84,14 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 > [!remark] Remark: Where the Interesting Simple Groups Are
 > For abelian groups simplicity is only a question of whether any proper nontrivial subgroup exists, since every subgroup is normal; [[§43 Simple Groups#^thm-43-1|the theorem]] shows the answer is “no” exactly for prime order. Non-abelian simple groups are far subtler, since non-normal subgroups do not count against simplicity. The smallest example is [[§43 Simple Groups#^thm-43-7|identified below]].
 >
-> *Source: lecture 9/21*
+> *Source: Lecture 9*
 
 ^rem-43-3
 
 > [!theorem] Proposition §43.3: Homomorphisms out of a Simple Group
 > Let $G$ be simple and $H$ any group. Every homomorphism $\omega: G \to H$ is either injective or trivial.
 >
-> *Source: WS 7.1; lecture 9/28*
+> *Source: WS 7.1 · Lecture 12*
 
 ^prop-43-3
 
@@ -105,7 +107,7 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 > [!theorem] Proposition §43.4: Homomorphisms into a Simple Group
 > The analogous statement for homomorphisms *into* a simple group is false: $\omega: \mathbb{Z}/3\mathbb{Z} \to A_5$, $\omega([k]) = (1\,2\,3)^k$, is a homomorphism into the simple group $A_5$ that is neither surjective nor trivial.
 >
-> *Source: WS 7.2; lecture 9/28*
+> *Source: WS 7.2 · Lecture 12*
 
 ^prop-43-4
 
@@ -121,14 +123,14 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 > [!remark] Remark: Why 7.1 Does Not Dualize
 > The proof of [[§43 Simple Groups#^prop-43-3|WS 7.1]] works because kernels are always normal. The analogous argument for [[§43 Simple Groups#^prop-43-4|WS 7.2]] would need the image to be normal in $H$, and images need not be ([[§39 Sources of Normal Subgroups#^prop-39-3|WS 6.5]], §39). The following corollary records what survives.
 >
-> *Source: WS 7.1; WS 7.2; WS 6.5; lecture 9/28; attribution uncertain*
+> *Source: WS 7.1 · WS 7.2 · WS 6.5 · Lecture 12 · attribution uncertain*
 
 ^rem-43-4
 
 > [!theorem] Corollary §43.5: A Normal Image in a Simple Group
 > Let $H$ be simple and $\omega: G \to H$ a homomorphism whose image is normal in $H$. Then $\omega$ is surjective or trivial.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-43-5
 
@@ -155,7 +157,7 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 > [!proof]+ Proof
 > *Idea:* $|N|$ is $1$ plus a sum of class sizes, and must divide $60$.
 >
-> *(Worked in class, Wed Sept 30.)* Let $N \trianglelefteq A_5$. Then $N$ is a union of conjugacy classes of $A_5$ ([[§39 Sources of Normal Subgroups#^prop-39-7|Normal Subgroups Are Unions of Conjugacy Classes]], §39), and it contains the class $\{e\}$. So $|N| = 1 + s$, where $s$ is a sum of some of the numbers $20, 15, 12, 12$. The possible values of $1 + s$ are
+> *(Worked in class, Lecture 13.)* Let $N \trianglelefteq A_5$. Then $N$ is a union of conjugacy classes of $A_5$ ([[§39 Sources of Normal Subgroups#^prop-39-7|Normal Subgroups Are Unions of Conjugacy Classes]], §39), and it contains the class $\{e\}$. So $|N| = 1 + s$, where $s$ is a sum of some of the numbers $20, 15, 12, 12$. The possible values of $1 + s$ are
 >
 > $$ 1,\ 13,\ 16,\ 21,\ 25,\ 28,\ 33,\ 36,\ 40,\ 45,\ 48,\ 60. $$
 >
@@ -171,7 +173,7 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 > [!theorem] Theorem §43.7: $A_5$ Is the Smallest Non-Abelian Simple Group
 > Every non-abelian simple group has order at least $60 = |A_5|$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^thm-43-7
 
@@ -183,14 +185,14 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 > [!remark] Remark: The Strategy
 > Let $N \trianglelefteq A_n$ with $N \neq \{e\}$; the aim is $N = A_n$. First goal: some $3$-cycle $(i\,j\,k)$ lies in $N$. Second goal: every $3$-cycle lies in $N$. Big goal: $N = A_n$, which then follows because $A_n$ is generated by $3$-cycles (Generators of $A_n$, [[§21 The Sign Homomorphism and the Alternating Group#^thm-21-9|§21.9]]). The argument starts from an arbitrary $g \in N$ with $g \neq e$. On Sept 30 the lecture added the missing link: for $n \geq 5$ the $3$-cycles form a single conjugacy class of $A_n$ ($3$-Cycles Are Conjugate in $A_n$ for $n \geq 5$, [[§43 Simple Groups#^lem-43-8|§43.8]]), so one $3$-cycle in $N$ brings all of them.
 >
-> *Source: lecture 9/28*
+> *Source: Lecture 12*
 
 ^rem-43-5
 
 > [!theorem] Lemma §43.8: $3$-Cycles Are Conjugate in $A_n$ for $n \geq 5$
 > Let $n \geq 5$, and let $(i\,j\,k)$ and $(i'\,j'\,k')$ be $3$-cycles. Then there is $g \in A_n$ with $g\,(i\,j\,k)\,g^{-1} = (i'\,j'\,k')$. So the $3$-cycles form a single conjugacy class of $A_n$, not only of $S_n$.
 >
-> *Source: lecture 9/30*
+> *Source: Lecture 13*
 
 ^lem-43-8
 
@@ -215,14 +217,14 @@ The second proof names the proper subgroups, $\langle g^2 \rangle$ and $\langle 
 >
 > Hence $A_n$ is simple for every $n \geq 5$.
 >
-> *Source: WS 7.5; lecture 9/28, 9/30*
+> *Source: WS 7.5 · Lectures 12, 13*
 
 ^thm-43-9
 
 > [!proof]+ Proof
 > *Idea:* [[§47 Commutators#^def-47-1|Commutator]] $h \in N$ of $g$ and a $3$-cycle moves $\leq 6$ points; reduce it to a $3$-cycle.
 >
-> *(Lecture 9/30 proved (1)–(3), the case $(a\,b)(c\,d)$ of (4), and (5). The cases of a $5$-cycle and of two $3$-cycles in (4) were left to a PDF on the course page; they are computed here. The PDF's own route is in the remark after this proof, [[§43 Simple Groups#^rem-43-6|Remark (the course handout)]].)* Since $N$ is normal, $sxs^{-1} \in N$ for every $s \in A_n$ and $x \in N$.
+> *(Lecture 13 proved (1)–(3), the case $(a\,b)(c\,d)$ of (4), and (5). The cases of a $5$-cycle and of two $3$-cycles in (4) were left to a PDF on the course page; they are computed here. The PDF's own route is in the remark after this proof, [[§43 Simple Groups#^rem-43-6|Remark (the course handout)]].)* Since $N$ is normal, $sxs^{-1} \in N$ for every $s \in A_n$ and $x \in N$.
 >
 > **(1)** As $g \neq e$, choose $i$ with $g(i) \neq i$, and then $j, k$ with $i, j, k$ distinct and $j, k \notin \{i, g(i)\}$ (possible since $n \geq 4$). By [[§12 Multiplying and Conjugating Cycles#^prop-12-1|Conjugation Relabels a Cycle]], $g\,(i\,j\,k)\,g^{-1} = (g(i)\ g(j)\ g(k))$. This $3$-cycle sends $g(i) \mapsto g(j)$, whereas $(i\,j\,k)$ fixes $g(i)$, because $g(i) \notin \{i, j, k\}$; and $g(j) \neq g(i)$. So $g\,(i\,j\,k)\,g^{-1} \neq (i\,j\,k)$, i.e. $(i\,j\,k)$ does not commute with $g$.
 >
@@ -313,21 +315,21 @@ The next example uses The Pair-Partition Homomorphism $\alpha: S_4 \to S_3$ (Pro
 > [!example] Example §43.1: In $A_4$, $(1\,2\,3)$ and $(1\,3\,2)$ Are Not Conjugate
 > The restriction $\alpha|_{A_4}: A_4 \to A_3$ is a homomorphism into an abelian group, so it is constant on conjugacy classes: $\alpha(gxg^{-1}) = \alpha(g)\alpha(x)\alpha(g)^{-1} = \alpha(x)$ for $g, x \in A_4$. (Such homomorphisms are the *characters* of Definition [[§46 Characters#^def-46-1|§46.1]] in Chapter [[· 9 Commutators, Solvable Groups and the Sylow Theorems|Chapter 9]]; this is Proposition [[§46 Characters#^prop-46-1|§46.1]] there.) Now $\alpha((1\,2\,3)) \neq e$, because $(1\,2\,3) \notin K$, and $\alpha((1\,3\,2)) = \alpha((1\,2\,3))^{-1}$. In a group of order $3$ no non-identity element equals its own inverse, so the two images differ, and $(1\,2\,3)$ and $(1\,3\,2)$ are not conjugate in $A_4$ (although they are conjugate in $S_4$). So the lemma on $3$-cycles fails for $n = 4$.
 >
-> *Source: lecture 9/30*
+> *Source: Lecture 13*
 
 ^ex-43-1
 
 > [!remark] Remark: Why $n \geq 5$
 > The proof for $A_n$ ([[§43 Simple Groups#^thm-43-9|§43.9]]) used $n \geq 5$ twice: the $(a\,b)(c\,d)$ case needs a fifth point, and the lemma on $3$-cycles ([[§43 Simple Groups#^lem-43-8|§43.8]]) needs two points outside a $3$-cycle. For $n = 4$ both fail for a real reason: $A_4$ has the extra normal subgroup $K$.
 >
-> *Source: lecture 9/30*
+> *Source: Lecture 13*
 
 ^rem-43-7
 
 > [!theorem] Corollary §43.10: Which $A_n$ Are Simple
 > $A_n$ is simple if and only if $n = 3$ or $n \geq 5$.
 >
-> *Source: WS 7.5; lecture 9/30*
+> *Source: WS 7.5 · Lecture 13*
 
 ^cor-43-10
 
@@ -347,7 +349,7 @@ The next example uses The Pair-Partition Homomorphism $\alpha: S_4 \to S_3$ (Pro
 >
 > with the usual rules for adding and multiplying complex numbers, is a field with $9$ elements. It is *not* $\mathbb{Z}/9\mathbb{Z}$, which is not a field: $[3][3] = [0]$.
 >
-> *Source: lecture 9/30*
+> *Source: Lecture 13*
 
 ^ex-43-2
 
@@ -361,7 +363,7 @@ The next example uses The Pair-Partition Homomorphism $\alpha: S_4 \to S_3$ (Pro
 > [!theorem] Theorem §43.11: Classification of Finite Fields
 > Every finite field has $q = p^m$ elements for some prime $p$ and $m \geq 1$, and for every prime power $q$ there is exactly one field with $q$ elements up to isomorphism, written $\mathbb{F}_q$. Thus $\{\text{finite fields}\}/{\cong} \longleftrightarrow \{\text{prime powers}\}$.
 >
-> *Source: stated in lecture 9/30*
+> *Source: stated in Lecture 13*
 
 ^thm-43-11
 
@@ -373,7 +375,7 @@ The next example uses The Pair-Partition Homomorphism $\alpha: S_4 \to S_3$ (Pro
 > [!remark] Remark: Why Finite Fields Here
 > The classification is stated without proof in the course. It explains the notation $\mathbb{F}_q$ in the projective special linear groups $PSL_n(\mathbb{F}_q)$ [[§43 Simple Groups#^def-43-2|below]], one of the three main families of simple groups: the $\mathbb{Z}/p\mathbb{Z}$, the $A_n$ ($n \geq 5$), and the $PSL_n(F)$.
 >
-> *Source: lecture 9/30*
+> *Source: Lecture 13*
 
 ^rem-43-8
 
@@ -387,7 +389,7 @@ The next example uses The Pair-Partition Homomorphism $\alpha: S_4 \to S_3$ (Pro
 > [!theorem] Theorem §43.12: $PSL_n(F)$ Is Simple
 > Let $F$ be a field and $n \geq 2$. Then $PSL_n(F)$ is simple, except for $PSL_2(\mathbb{F}_2)$ and $PSL_2(\mathbb{F}_3)$. (For $n = 1$, $PSL_1(F)$ is trivial and hence not simple.)
 >
-> *Source: WS 7; lecture 9/28*
+> *Source: WS 7 · Lecture 12*
 
 ^thm-43-12
 

@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§38 Normal Subgroups]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§40 Quotient Groups]] →
 
+*Stage: quotients — Where normal subgroups come from: subgroups of index $2$, kernels, preimages of normal subgroups, the normal core inside a subgroup of finite index, and unions of conjugacy classes. Examples include the Klein four-group in $S_4$, and normality is not transitive.*
+
 *Reference: Pinter Ch. 14.*
 
 ## Subgroups of Index Two
@@ -14,7 +16,9 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §39.1: Subgroups of Index $2$ Are Normal
 > If $H$ is a subgroup of $G$ with $[G : H] = 2$, then $H$ is normal in $G$.
 >
-> *Source: lecture; second proof PS 8.2*
+> *Source: Lecture · second proof PS 8.2*
+>
+> *Pinter: Chapter 14, Exercise E1*
 
 ^prop-39-1
 
@@ -54,7 +58,7 @@ tags: [group-theory, math493]
 > 1. In $S_3$, the subgroup $\langle (1\,2\,3) \rangle$ has order $3$, hence index $6/3 = 2$ by [[§29 The Index and Lagrange's Theorem#^thm-29-2|Lagrange]], so it is normal. *(Not from lecture; from the student's worksheet solutions.)* Alternatively, $\langle (1\,2\,3) \rangle = \{e\} \cup \{(1\,2\,3), (1\,3\,2)\}$ is a union of conjugacy classes of $S_3$ ([[§34 Conjugation as an Action and the Class Equation#^ex-34-1|Ex. §34.1]]), hence normal by [[§38 Normal Subgroups#^thm-38-4|Theorem §38.4]], (1) $\Leftrightarrow$ (2).
 > 2. For every $n \geq 2$, $[S_n : A_n] = 2$ ([[§21 The Sign Homomorphism and the Alternating Group#^prop-21-5|§21.5]]: $|A_n| = n!/2$), so $A_n$ is a normal subgroup of $S_n$.
 >
-> *Source: lecture; WS 6.2(2)*
+> *Source: Lecture · WS 6.2(2)*
 
 ^ex-39-1
 
@@ -63,7 +67,9 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §39.2: Kernels Are Normal
 > If $\varphi: G_1 \to G_2$ is a group homomorphism, then $\operatorname{Ker}(\varphi)$ is a normal subgroup of $G_1$.
 >
-> *Source: lecture; WS 6.4*
+> *Source: Lecture · WS 6.4*
+>
+> *Pinter: Chapter 14, Theorem 2(i)*
 
 ^prop-39-2
 
@@ -91,19 +97,19 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 > 2. $SL_n(\mathbb{R}) = \operatorname{Ker}(\det) \trianglelefteq GL_n(\mathbb{R})$.
 > 3. For $G$ acting on $X$, the kernel of $G \to S_X$ — the elements acting trivially on every point — is normal; for the conjugation action this kernel is the center, so $Z(G) \trianglelefteq G$ ([[§34 Conjugation as an Action and the Class Equation#^prop-34-1|§34.1]]).
 >
-> *Source: lecture 9/21; WS 6.3(3); item 3 not from class; attribution uncertain*
+> *Source: Lecture 9 · WS 6.3(3) · item 3 not from lecture · attribution uncertain*
 
 ^ex-39-2
 
 > [!theorem] Proposition §39.3: Images Need Not Be Normal
 > The image of a homomorphism need not be a normal subgroup of the target. For example, the inclusion $\iota: \langle (1\,2) \rangle \to S_3$ is a homomorphism whose image $\{e, (1\,2)\}$ is not normal in $S_3$.
 >
-> *Source: WS 6.5; lecture 9/25*
+> *Source: WS 6.5 · Lecture 11*
 
 ^prop-39-3
 
 > [!proof]+ Proof
-> The inclusion is a homomorphism because the operation of $\langle (1\,2) \rangle$ is that of $S_3$. Its image $\{e, (1\,2)\}$ is not normal: $(1\,3)(1\,2)(1\,3)^{-1} = (2\,3) \notin \{e, (1\,2)\}$ (A Non-Normal Subgroup of $S_3$, [[§38 Normal Subgroups#^ex-38-1|Ex. §38.1]]). The lecture of Fri Sept 25 used the same example in the form $\mathbb{Z}/2\mathbb{Z} \to S_3$, $a \mapsto (1\,2)^a$ ([[§41 The First and Second Isomorphism Theorems#^ex-41-1|Ex. §41.1]]).
+> The inclusion is a homomorphism because the operation of $\langle (1\,2) \rangle$ is that of $S_3$. Its image $\{e, (1\,2)\}$ is not normal: $(1\,3)(1\,2)(1\,3)^{-1} = (2\,3) \notin \{e, (1\,2)\}$ (A Non-Normal Subgroup of $S_3$, [[§38 Normal Subgroups#^ex-38-1|Ex. §38.1]]). Lecture 11 used the same example in the form $\mathbb{Z}/2\mathbb{Z} \to S_3$, $a \mapsto (1\,2)^a$ ([[§41 The First and Second Isomorphism Theorems#^ex-41-1|Ex. §41.1]]).
 
 ^pf-39-3
 
@@ -145,7 +151,7 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 > [!theorem] Theorem §39.5: A Normal Subgroup Inside a Subgroup of Finite Index
 > Let $H$ be a subgroup of $G$ with $[G : H] = n$ finite. Then there is a normal subgroup $N$ of $G$ with $N \subseteq H \subseteq G$ and $[G : N] \leq n!$.
 >
-> *Source: PS 3.2; PS 4.3*
+> *Source: PS 3.2 · PS 4.3*
 
 ^thm-39-5
 
@@ -176,7 +182,9 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 > 2. $N$ is the largest normal subgroup of $G$ contained in $H$: if $M \trianglelefteq G$ and $M \subseteq H$, then $M \subseteq N$. (So $N$ is the *normal core* of $H$.)
 > 3. $[G : N]$ divides $n!$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
+>
+> *Pinter: Chapter 16, Exercise G3 (part 1)*
 
 ^prop-39-6
 
@@ -197,7 +205,7 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 > [!theorem] Proposition §39.7: Normal Subgroups Are Unions of Conjugacy Classes
 > A subgroup $H$ of $G$ is normal if and only if $H$ is a union of conjugacy classes of $G$, i.e. if and only if $h \in H$ implies $\operatorname{Conj}(h) \subseteq H$. This is (1) $\Leftrightarrow$ (2) of Five Characterizations of Normality (Theorem [[§38 Normal Subgroups#^thm-38-4|§38.4]]).
 >
-> *Source: cf. Pinter Ch. 14*
+> *Pinter: Chapter 14*
 
 ^prop-39-7
 
@@ -218,14 +226,14 @@ The converse also holds: every normal subgroup is the kernel of a homomorphism, 
 >
 > the identity together with the three products of two [[§11 Disjoint Cycle Decomposition#^def-11-1|disjoint]] [[§10 Cycle Notation and the Group S₃#^def-10-2|transpositions]]. The letter $K$ is for Klein; the group is also often written $V$, for the German *Vierergruppe* (four-group).
 >
-> *Source: lecture 9/30*
+> *Source: Lecture 13*
 
 ^def-39-1
 
 > [!theorem] Proposition §39.8: $K$ Is an Abelian Subgroup of $S_4$
 > $K$ is an [[§1 The Definition of a Group#^def-1-2|abelian]] [[§4 Subgroups#^def-4-1|subgroup]] of $S_4$, isomorphic to $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-39-8
 
@@ -241,7 +249,7 @@ So $K \cong U_8$ ([[§16 Isomorphisms#^prop-16-8|Proposition §16.8]]): the Klei
 > [!example] Example §39.3: Normal Subgroups of $S_3$ and $S_4$
 > (For $S_3$, compare the lattice in [[§13 Subgroups of S₃#^prop-13-1|the figure of §13]].) In the language of [[· 7 Conjugacy and the Center|Chapter 7]]: $G$ acts on itself by conjugation, the orbits are the conjugacy classes, and a subgroup is normal precisely when it is a union of orbits — stable under the action. This gives a quick normality test once the conjugacy classes are known. In $S_3$ the classes are $\{e\}$, the three transpositions, and the two $3$-cycles ([[§34 Conjugation as an Action and the Class Equation#^ex-34-1|Ex. §34.1]]), so a normal subgroup must be a union of these containing $e$ with order dividing $6$: the only options are $\{e\}$, $\{e, (1\,2\,3), (1\,3\,2)\}$, and $S_3$, confirming that $\{e, (1\,2)\}$ is not normal. In $S_4$, with class sizes $1, 6, 3, 8, 6$, a normal subgroup has order a sum of class sizes including the $1$ and dividing $24$; this singles out $\{e\}$, $1 + 3 = 4$ (the Klein four-group $K$ of [[§39 Sources of Normal Subgroups#^def-39-1|Definition §39.1]], $K = \{e, (1\,2)(3\,4), (1\,3)(2\,4), (1\,4)(2\,3)\}$), $1 + 3 + 8 = 12$ ($A_4$), and $S_4$, and each is indeed a normal subgroup.
 >
-> *Source: WS 6.2; lecture 9/30; attribution uncertain*
+> *Source: WS 6.2 · Lecture 13 · attribution uncertain*
 
 ^ex-39-3
 

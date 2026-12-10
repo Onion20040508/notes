@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: functionals. A density between two measures is the Riesz representer of a bounded functional on an $L^2$ space.*
 
+*Lecture 12.*
+
 The Radon–Nikodym theorem, whose measure-theoretic proof is difficult, follows quickly from the [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|Riesz representation theorem]]; it will be needed later. For those who have taken measure theory the definitions are a review.
 
 > [!definition] Definition §35.1: $\sigma$-Algebra

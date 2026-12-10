@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: inner products — Threads: dimension, completeness. Countable support, Bessel and Parseval: bases in infinite dimensions.*
 
+*Lecture 8.*
+
 ## Orthonormal Sets
 
 > [!definition] Definition §27.1: Orthogonal and Orthonormal Sets

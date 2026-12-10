@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: functionals. The bounded functionals on a space form a Banach space; on a Hilbert space it is the space itself.*
 
+*Lectures 10 and 13.*
+
 > [!definition] Definition §31.1: Dual Space
 > Let $X$ be a normed linear space over $\mathbb{F}$. The set of bounded linear functionals on $X$,
 >

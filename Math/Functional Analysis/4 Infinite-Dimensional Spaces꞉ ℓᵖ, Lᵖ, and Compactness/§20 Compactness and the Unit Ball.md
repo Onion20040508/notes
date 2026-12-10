@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Thread: dimension. The first structural difference between finite and infinite dimension.*
 
+*Lecture 6.*
+
 The spaces of this chapter are the first infinite-dimensional normed spaces available, so they are the first place where infinite dimension can be seen to make a difference. Here is the most basic such difference. In $\mathbb{R}^n$ a bounded sequence has a convergent subsequence, and this one fact carries much of classical analysis: it is how maxima are shown to be attained, how solutions of equations are extracted from approximating sequences, how limits are produced when no formula for them is available. It fails in every infinite-dimensional normed space, and the failure is not marginal — the closed unit ball, the most basic bounded set there is, is never compact.
 
 ## Sequential Compactness

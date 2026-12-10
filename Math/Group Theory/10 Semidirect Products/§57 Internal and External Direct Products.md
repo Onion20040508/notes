@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§56 Simple Groups of Small Order]] · ↑ [[· 10 Semidirect Products]] · [[§58 Semidirect Products]] →
 
+*Stage: structure — When two normal subgroups intersect trivially and together give all of $G$, then $G$ is isomorphic to their direct product. The criterion is also given in counting form, $|N_1|\,|N_2| = |G|$.*
+
 *Reference: Pinter Ch. 4, Ex. G (direct products).*
 
 > [!remark] Remark: Two Meanings of “Direct Sum”
@@ -16,7 +18,7 @@ tags: [group-theory, math493]
 >
 > Strictly, the elements of the external direct sum are ordered pairs and the elements of $V$ are not, so in the internal situation one should write $V \cong L_1 \oplus L_2$. The same distinction appears for groups, and it causes the most confusion for semidirect products. The distinction is kept for now, but most authors do not keep it, and the course will soon stop keeping it as well. (Compare embedded versus abstract manifolds.)
 >
-> *Source: lecture 10/26*
+> *Source: Lecture 23*
 
 ^rem-57-1
 
@@ -27,7 +29,9 @@ tags: [group-theory, math493]
 > [!definition] Definition §57.1: Internal Direct Product
 > Let $G$ be a group and $N_1, N_2$ [[§38 Normal Subgroups#^def-38-1|normal subgroups]] of $G$ with $N_1 \cap N_2 = \{e\}$ and $G = N_1N_2$. Then $G$ is the **internal direct product** of $N_1$ and $N_2$. By contrast, the **external direct product** $N_1 \times N_2$ is the group of pairs with componentwise multiplication (Definition [[§3 Basic Examples of Groups#^def-3-2|§3.2]]); it is built from $N_1$ and $N_2$ without any ambient group.
 >
-> *Source: lecture 10/26; WS 11*
+> *Source: Lecture 23 · WS 11*
+>
+> *Pinter: Chapter 14, Exercise H*
 
 ^def-57-1
 
@@ -40,14 +44,16 @@ tags: [group-theory, math493]
 >
 > is an isomorphism. In particular $G \cong N_1 \times N_2$.
 >
-> *Source: WS 11.1; PS 4.2; lecture 10/26*
+> *Source: WS 11.1 · PS 4.2 · Lecture 23*
+>
+> *Pinter: Chapter 14, Exercises H2–H3*
 
 ^thm-57-1
 
 > [!proof]+ Proof
 > *Idea:* the two factors commute, so multiplying out is a homomorphism; trivial intersection makes it injective, and $G = N_1N_2$ makes it onto.
 >
-> *(Done on the boards 10/26; written out here.)* The elements commute by Normal Subgroups with Trivial Intersection Commute (Proposition [[§47 Commutators#^prop-47-9|§47.9]], PS 4.2).
+> *(Done on the boards in Lecture 23; written out here.)* The elements commute by Normal Subgroups with Trivial Intersection Commute (Proposition [[§47 Commutators#^prop-47-9|§47.9]], PS 4.2).
 >
 > *Homomorphism.* Using $n_2 n_1' = n_1' n_2$ and the componentwise product of $N_1 \times N_2$ (Definition [[§3 Basic Examples of Groups#^def-3-2|§3.2]]),
 >
@@ -72,7 +78,7 @@ For finite $G$ the theorem is also Internal Direct Products (Lemma [[§54 p-Grou
 > G/(N_1 \cap N_2) \cong N_1/(N_1 \cap N_2) \times N_2/(N_1 \cap N_2).
 > $$
 >
-> *Source: PS 7.4, closing remark (stated); proof not from class*
+> *Source: PS 7.4, closing remark (stated) · proof not from lecture*
 
 ^cor-57-2
 
@@ -94,14 +100,14 @@ For finite $G$ the theorem is also Internal Direct Products (Lemma [[§54 p-Grou
 > [!remark] Remark: Two Forms of the Criterion
 > Internal Direct Products (Lemma [[§54 p-Groups and Sylow Subgroups#^lem-54-7|§54.7]], from PS 6.3(5)) is the finite version: commuting subgroups $H, L$ with $H \cap L = \{e\}$ and $|H|\,|L| = |G|$. For finite $G$ and normal $N_1, N_2$ with $N_1 \cap N_2 = \{e\}$, its counting condition is equivalent to $G = N_1N_2$ (Lemma [[§57 Internal and External Direct Products#^lem-57-3|§57.3]]). The theorem above needs no finiteness.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-57-2
 
 > [!theorem] Lemma §57.3: $G = N_1N_2$ Versus $|N_1|\,|N_2| = |G|$
 > Let $G$ be finite and $N_1, N_2 \trianglelefteq G$ with $N_1 \cap N_2 = \{e\}$. Then $G = N_1N_2$ if and only if $|N_1|\,|N_2| = |G|$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-57-3
 

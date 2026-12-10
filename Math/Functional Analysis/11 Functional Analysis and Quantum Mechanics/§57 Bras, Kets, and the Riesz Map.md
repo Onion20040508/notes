@@ -9,6 +9,8 @@ tags: [functional-analysis, math556, companion]
 
 *Companion — Thread: functionals. Bras as elements of the dual space.*
 
+*Companion; not from lecture.*
+
 > [!remark] Remark: Conventions
 > Mathematics and physics put the conjugate on different slots of the inner product. In these notes $(x, y)$ is linear in $x$ and conjugate-linear in $y$ (Definition [[§22 Definition and Examples#^def-22-1|§22.1]]); Dirac's $\langle y | x \rangle$ is linear in $x$ and conjugate-linear in $y$. The dictionary, used throughout this chapter, is
 >

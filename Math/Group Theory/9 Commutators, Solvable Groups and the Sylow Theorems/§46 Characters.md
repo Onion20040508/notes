@@ -7,12 +7,14 @@ tags: [group-theory, math493]
 ---
 ← [[§45 S₃, S₄, A₄ and A₅]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§47 Commutators]] →
 
+*Stage: structure — Here a character is a homomorphism from $G$ to an abelian group. Characters are constant on conjugacy classes, so they cannot tell conjugates apart, and a common eigenvector of a representation yields one, such as the sign character.*
+
 *Reference: Not treated in Pinter (characters in this sense).*
 
 > [!definition] Definition §46.1: Character
 > Let $G$ be a group and $A$ an *abelian* group. A homomorphism $\chi: G \to A$ is called a **character** of $G$. The most common case is $A = k^\times$ for a field $k$.
 >
-> *Source: lecture; PS 2*
+> *Source: Lecture · PS 2*
 
 ^def-46-1
 
@@ -22,7 +24,7 @@ tags: [group-theory, math493]
 > 3. For any $G$ and $A$, the **trivial character** $g \mapsto e_A$.
 > 4. If $G$ is abelian, the identity map $G \to G$ is a character; so is any homomorphism between abelian groups, e.g. $\mathbb{Z}/4\mathbb{Z} \to U_5$, $k \mapsto 2^k$ ([[§16 Isomorphisms#^prop-16-7|§16.7]]).
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^ex-46-1
 
@@ -32,14 +34,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: Why Characters
 > A character takes the non-commutative multiplication of $G$ and maps it into a commutative group, where computation is much easier. The price is information: as shown below, a character cannot distinguish [[§18 Conjugation, Products, and Pointwise Products#^def-18-3|conjugate elements]] and sends every commutator to $e_A$, so it sees only the “abelian part” of $G$.
 >
-> *Source: lecture 9/23*
+> *Source: Lecture 10*
 
 ^rem-46-1
 
 > [!remark] Remark: The Word “Character”
 > The definition is explicitly provisional: the word is used in a somewhat different sense later in the course. The later meaning, in representation theory, is the *trace* function $g \mapsto \operatorname{tr}\rho(g)$ of a representation $\rho: G \to GL_n(k)$ (The Character of a Representation, Definition [[§67 Characters of Representations#^def-67-1|§67.1]]); for $1$-dimensional representations $\rho: G \to GL_1(k) = k^\times$ the two notions agree, since the trace of a $1 \times 1$ matrix is its entry.
 >
-> *Source: lecture 9/23; lecture 11/9*
+> *Source: Lecture 10 · Lecture 29*
 
 ^rem-46-2
 
@@ -66,7 +68,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Where Commutativity of $A$ Is Needed
 > The middle step swaps $\chi(g)$ past $\chi(h^{-1})$, which requires $A$ abelian. For a homomorphism into a non-abelian target the conclusion fails (Example [[§46 Characters#^ex-46-2|§46.2]]). What survives in general is only that a homomorphism carries conjugates to conjugates (Lemma [[§46 Characters#^lem-46-2|§46.2]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-46-3
 
@@ -75,7 +77,7 @@ tags: [group-theory, math493]
 > - *$(1\,2)$ and $(1\,3)$ are conjugate.* With $h = (2\,3)$, Conjugation Relabels the Entries (Lemma [[§33 Conjugacy Classes#^lem-33-1|§33.1]]) gives $h\,(1\,2)\,h^{-1} = (h(1)\ h(2)) = (1\,3)$.
 > - *Their values differ.* $\operatorname{id}((1\,2)) = (1\,2) \neq (1\,3) = \operatorname{id}((1\,3))$, since $(1\,2)$ fixes $3$ and $(1\,3)$ does not.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-46-2
 
@@ -88,7 +90,7 @@ tags: [group-theory, math493]
 >
 > In particular $\varphi$ maps each conjugacy class of $G$ into a conjugacy class of $H$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-46-2
 
@@ -108,7 +110,7 @@ tags: [group-theory, math493]
 >
 > is a group homomorphism, i.e. a character of $G$.
 >
-> *Source: lecture; PS 2.3(1)*
+> *Source: Lecture · PS 2.3(1)*
 
 ^thm-46-3
 
@@ -146,20 +148,20 @@ tags: [group-theory, math493]
 >
 > This is the lecture's explanation of a fact that is a genuine surprise from the inversion-count definition $\operatorname{sgn}(\sigma) = (-1)^{\#\{(i,j) : i < j,\ \sigma(i) > \sigma(j)\}}$ alone: counting inversions gives no visible reason for $\operatorname{sgn}(\sigma\tau) = \operatorname{sgn}(\sigma)\operatorname{sgn}(\tau)$, but reading the sign as an eigenvalue on the common eigenvector $\Delta$ makes multiplicativity automatic.
 >
-> *Source: lecture; PS 2.3(2)*
+> *Source: Lecture · PS 2.3(2)*
 
 ^ex-46-3
 
 > [!remark] Remark: One-Dimensional Representations
 > A character $G \to k^\times = GL_1(k)$ is precisely a $1$-dimensional representation of $G$. [[§46 Characters#^thm-46-3|The theorem]] says that a line in $V$ fixed by all of $G$ (a common eigenvector spans one) carves a $1$-dimensional representation out of a larger one. For $S_n$ acting on polynomials, the line spanned by $\Delta$ gives the sign (Example [[§46 Characters#^ex-46-3|§46.3]]); the line spanned by any symmetric polynomial gives the trivial character $\sigma \mapsto 1$ (Example [[§46 Characters#^ex-46-4|§46.4]]). Decomposing a representation into irreducible pieces, of which these lines are the simplest (for a non-abelian group not every representation splits into lines), is the central problem of the second half of the course (Chapter [[· 11 Representations and Maschke's Theorem|Chapter 11]]).
 >
-> *Source: lecture 11/9; the rest not from class; attribution uncertain*
+> *Source: Lecture 29 · the rest not from lecture · attribution uncertain*
 
 ^rem-46-4
 
 > [!example] Example §46.4: Symmetric Polynomials and the Trivial Character
 > Let $V$ be a space of polynomials in $x_1, \ldots, x_n$ over $k$ that is stable under permuting the variables, for instance the homogeneous polynomials of a fixed degree $d$, with $S_n$ acting by permuting variables. Let $f \in V$ be a nonzero symmetric polynomial (Definition [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-4|§20.4]]); for example $f = (x_1 + \cdots + x_n)^d$ in degree $d$. By definition $\sigma \cdot f = f = 1 \cdot f$ for every $\sigma \in S_n$, so $f$ is a common eigenvector with $\lambda(\sigma) = 1$ for all $\sigma$. The character of Theorem [[§46 Characters#^thm-46-3|§46.3]] is therefore the trivial character $\sigma \mapsto 1$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
 
 ^ex-46-4

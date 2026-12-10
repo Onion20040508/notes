@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§27 Orbits]] · ↑ [[· 6 Group Actions, Cosets, and Lagrange's Theorem]] · [[§29 The Index and Lagrange's Theorem]] →
 
+*Stage: actions — The cosets of a subgroup $H$ are the classes of congruence modulo $H$ and the orbits of $H$ acting by multiplication. Left and right cosets can differ, as in $S_3$, but $gH \mapsto Hg^{-1}$ is a bijection between them.*
+
 *Reference: Pinter Ch. 13.*
 
 > [!definition] Definition §28.1: Congruence Modulo a Subgroup
@@ -14,21 +16,21 @@ tags: [group-theory, math493]
 > 1. $g_1$ is **left congruent** to $g_2$ modulo $H$, written $g_1 \equiv_\ell g_2 \pmod H$, if $g_1^{-1} g_2 \in H$;
 > 2. $g_1$ is **right congruent** to $g_2$ modulo $H$, written $g_1 \equiv_r g_2 \pmod H$, if $g_1 g_2^{-1} \in H$.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
 
 ^def-28-1
 
 > [!remark] Remark: Why Two Definitions, and When They Agree
 > Since $H$ is a subgroup, $g_1 g_2^{-1} \in H \iff g_2 g_1^{-1} \in H$ (closure under inverses), so the right relation is symmetric in the two elements as expected. In an abelian group the two relations coincide (Lemma [[§28 Left and Right Cosets#^lem-28-1|§28.1]]); in general they differ. For $\mathbb{Z}$ and $n\mathbb{Z}$ both are ordinary congruence (Example [[§28 Left and Right Cosets#^ex-28-1|§28.1]]).
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
 
 ^rem-28-1
 
 > [!theorem] Lemma §28.1: Left and Right Congruence Agree in Abelian Groups
 > Let $G$ be abelian and $H \leq G$. Then for $g_1, g_2 \in G$: $g_1 \equiv_\ell g_2 \pmod H$ if and only if $g_1 \equiv_r g_2 \pmod H$.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
 
 ^lem-28-1
 
@@ -42,7 +44,7 @@ tags: [group-theory, math493]
 > [!example] Example §28.1: Congruence Modulo $n\mathbb{Z}$
 > Let $G = (\mathbb{Z}, +)$ and $H = n\mathbb{Z}$. In additive notation $g_1^{-1}g_2$ is $-g_1 + g_2$ and $g_1g_2^{-1}$ is $g_1 - g_2$. So $g_1 \equiv_\ell g_2 \pmod{n\mathbb{Z}}$ means $-g_1 + g_2 \in n\mathbb{Z}$, i.e. $n \mid g_2 - g_1$, i.e. $g_1 \equiv g_2 \pmod n$; and $g_1 \equiv_r g_2 \pmod{n\mathbb{Z}}$ means $n \mid g_1 - g_2$, the same condition (as Lemma [[§28 Left and Right Cosets#^lem-28-1|§28.1]] predicts, $\mathbb{Z}$ being abelian). Both relations are ordinary congruence modulo $n$.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
 
 ^ex-28-1
 
@@ -58,7 +60,9 @@ tags: [group-theory, math493]
 >
 > The set of left cosets is written $G/H$, and the set of right cosets $H \backslash G$.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
+>
+> *Pinter: Chapter 13*
 
 ^def-28-2
 
@@ -73,7 +77,7 @@ tags: [group-theory, math493]
 > 1. $H$ acts on $G$ on the right by multiplication, $g \star h := gh$; its orbits are the left cosets $gH$, so $G/H$ is the orbit space of this right action — consistent with the notation $X/G$ above ([[§27 Orbits#^def-27-2|Def. §27.2]]).
 > 2. $H$ acts on $G$ on the left by $h \star g := hg$; its orbits are the right cosets $Hg$, and the orbit space is $H \backslash G$.
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^prop-28-2
 
@@ -97,7 +101,9 @@ tags: [group-theory, math493]
 >
 > In particular $G$ is the disjoint union of the distinct left cosets, and also of the distinct right cosets.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
+>
+> *Pinter: Chapter 12, Exercises D1–D2; Chapter 13, Theorem 1; Chapter 15, Theorem 5(i)*
 
 ^prop-28-3
 
@@ -133,7 +139,7 @@ tags: [group-theory, math493]
 >
 > These are different sets, though both contain $(1\,3)$ and both have two elements.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
 
 ^ex-28-2
 
@@ -147,7 +153,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Normal Subgroups
 > In many important cases the two decompositions coincide, i.e. $gH = Hg$ for every $g$; such a subgroup is called *[[§38 Normal Subgroups#^def-38-1|normal]]*, and these are exactly the subgroups for which the set of cosets inherits a group structure. See [[· 8 Normal Subgroups and Quotient Groups|Chapter 8]]; the example [[§28 Left and Right Cosets#^ex-28-2|Left and Right Cosets Differ in S₃]] is the standard non-normal one.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
 
 ^rem-28-2
 
@@ -168,7 +174,7 @@ tags: [group-theory, math493]
 >
 > i.e. $g \equiv_\ell g' \pmod H$ if and only if $g^{-1} \equiv_r (g')^{-1} \pmod H$. Consequently the number of left cosets equals the number of right cosets, and the index may equivalently be defined using right cosets.
 >
-> *Source: lecture exercise*
+> *Source: Lecture exercise*
 
 ^prop-28-4
 
@@ -187,14 +193,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: This Is WS 4.1
 > By [[§28 Left and Right Cosets#^prop-28-2|Cosets Are Orbits]], $G/H$ is the orbit space of the right action of $H$ on $G$ by multiplication, and $H\backslash G$ that of the left action. The inversion map $\iota: G \to G$, $\iota(x) = x^{-1}$, satisfies $\iota(gh) = h^{-1}\iota(g)$: it turns right multiplication by $h$ into left multiplication by $h^{-1}$, which is the right action that WS 4.1 ([[§25 Actions#^prop-25-1|§25.1]]) makes from the left action of $H$ by multiplication. That conversion inverts the acting element and does not change the orbits, which are still the right cosets $Hx$. So $\iota$ carries the right-$H$-orbit $gH$ onto the left-$H$-orbit $\iota(gH) = Hg^{-1}$, and the bijection above is the map $\iota$ induces on orbits, which is why the inverse is unavoidable.
 >
-> *Source: WS 4.1; lecture 9/11*
+> *Source: WS 4.1 · Lecture 5*
 
 ^rem-28-3
 
 > [!example] Example §28.3: The Map $gH \mapsto Hg$ Is Not Well Defined
 > The obvious-looking assignment $gH \mapsto Hg$ is *not* well defined: in [[§28 Left and Right Cosets#^ex-28-2|Left and Right Cosets Differ in S₃]], $(1\,3)H = \{(1\,3), (1\,2\,3)\}$ equals $(1\,2\,3)H$ (both contain $(1\,2\,3)$, and [[§28 Left and Right Cosets#^prop-28-3|cosets are equal or disjoint]]), but $H(1\,3) = \{(1\,3), (1\,3\,2)\}$ and $H(1\,2\,3) = \{(1\,2\,3), (2\,3)\}$ are different. Passing to the inverse is what repairs this.
 >
-> *Source: lecture 9/11*
+> *Source: Lecture 5*
 
 ^ex-28-3
 

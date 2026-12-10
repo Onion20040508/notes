@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§74 The Groups Q₈ and A₄]] · ↑ [[· 13 The Regular Representation]] · [[§76 The Peter–Weyl Theorem]] →
 
-*Source: Lecture and Worksheet 19 (Mon Nov 30): the recap, WS 19.1–19.4, and the hexagon example, from the board page, the printed worksheet and the two transcripts (beginning and end of the lecture).*
+*Stage: characters — The regular representation $\mathbb{C}G$ contains each simple representation with multiplicity equal to its dimension, so the squares of the dimensions of the simple representations add up to $|G|$. $S_3$ acting on a hexagon gives a concrete model.*
+
+*Source: Lecture 36 and Worksheet 19: the recap, WS 19.1–19.4, and the hexagon example, from the board page, the printed worksheet and the two transcripts (beginning and end of the lecture).*
 
 The lecture opened with a summary of what is known about representations of a finite group $G$ over a field of characteristic $0$, and of what is still missing.
 
@@ -26,14 +28,14 @@ The lecture opened with a summary of what is known about representations of a fi
 >
 > (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]] and Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]; for any field containing $\mathbb{Q}$, Proposition [[§71 The Character Table#^prop-71-11|§71.11]]).
 >
-> *Source: lecture 11/30*
+> *Source: Lecture 36*
 
 ^rem-75-1
 
 > [!remark] Remark: Tensor Products and Characters
 > On tensor products, which the course has met only in outline (see the remark *Tensor Products (Overview)* in [[§69 Dual Representations|§69]]), the lecture added $\chi_{V \otimes W}(g) = \chi_V(g)\,\chi_W(g)$ and explained the factor $\chi_V(g^{-1})$ in the character of $\operatorname{Hom}(V, W)$ by $\operatorname{Hom}(V, W) \cong V^\vee \otimes W$: the dual contributes the inverse, the tensor product the product. This is not proved in these notes; the product formula is proved for $\operatorname{Hom}(V^\vee, W)$ in place of $V \otimes W$ (Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]]).
 >
-> *Source: lecture 11/30*
+> *Source: Lecture 36*
 
 ^rem-75-2
 
@@ -43,13 +45,13 @@ The lecture opened with a summary of what is known about representations of a fi
 > 1. the number of simple representations, up to isomorphism, *equals* the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§71 The Character Table#^ex-71-1|§71.1]], Theorem [[§73 The Character Table of S₄#^thm-73-9|§73.9]]);
 > 2. the columns of the character table are orthogonal.
 >
-> This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]): the first was proved in this way in class on 12/7 (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)), and the second is the subject of WS 20.2–20.3 (Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|§79.7]], which also has a proof independent of Worksheet 20). The main tool is the regular representation.
+> This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]): the first was proved in this way in Lecture 39 (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)), and the second is the subject of WS 20.2–20.3 (Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|§79.7]], which also has a proof independent of Worksheet 20). The main tool is the regular representation.
 >
-> *Source: lecture 11/30*
+> *Source: Lecture 36*
 
 ^rem-75-3
 
-The regular representation was defined at the end of the lecture of 11/23 (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]); Worksheet 19 defines it again, over $\mathbb{C}$, and writes it $\mathbb{C}G$. On the board the general construction is recalled first (Definition [[§61 Representations and Subrepresentations#^def-61-2|§61.2]]): if $G$ acts on a set $X$ by $h \star x$, then $\mathbb{C}X$ has the basis $\{e_x : x \in X\}$, indexed by the set that is acted on, and $h \star \sum_x a_xe_x = \sum_x a_xe_{h \star x}$; the group moves the basis vectors, and the coefficients go along. For $X = G$ with $h \star g = hg$ this is
+The regular representation was defined at the end of Lecture 35 (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]); Worksheet 19 defines it again, over $\mathbb{C}$, and writes it $\mathbb{C}G$. On the board the general construction is recalled first (Definition [[§61 Representations and Subrepresentations#^def-61-2|§61.2]]): if $G$ acts on a set $X$ by $h \star x$, then $\mathbb{C}X$ has the basis $\{e_x : x \in X\}$, indexed by the set that is acted on, and $h \star \sum_x a_xe_x = \sum_x a_xe_{h \star x}$; the group moves the basis vectors, and the coefficients go along. For $X = G$ with $h \star g = hg$ this is
 
 $$
 h \star \sum_{g \in G} a_g e_g = \sum_{g \in G} a_g e_{hg}.
@@ -68,7 +70,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 > \chi_{\mathbb{C}G}(h) = \begin{cases} |G| & \text{if } h = e, \\ 0 & \text{if } h \neq e. \end{cases}
 > $$
 >
-> *Source: WS 19.1; worksheet session 11/30*
+> *Source: WS 19.1 · Lecture 36 (worksheet session)*
 
 ^prop-75-1
 
@@ -91,7 +93,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 > \dim\operatorname{Hom}_G(S, \mathbb{C}G) = \dim S.
 > $$
 >
-> *Source: WS 19.2; worksheet session 11/30*
+> *Source: WS 19.2 · Lecture 36 (worksheet session)*
 
 ^prop-75-2
 
@@ -113,7 +115,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 > [!theorem] Corollary §75.3: Homomorphisms into the Regular Representation
 > Let $G$ be a finite group and $V$ a finite-dimensional complex representation of $G$. Then $\dim\operatorname{Hom}_G(V, \mathbb{C}G) = \dim V$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-75-3
 
@@ -137,7 +139,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 >
 > (Definitions [[§70 Schur's Lemma and Multiplicities#^def-70-1|§70.1]] and [[§70 Schur's Lemma and Multiplicities#^def-70-2|§70.2]]). So every simple representation of $G$ occurs in $\mathbb{C}G$, with multiplicity equal to its dimension.
 >
-> *Source: WS 19.3; worksheet session 11/30*
+> *Source: WS 19.3 · Lecture 36 (worksheet session)*
 
 ^prop-75-4
 
@@ -162,7 +164,7 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 
 *Uses:* [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]], [[§72 Representations of Cyclic Groups#^cor-72-6|§72.6]], [[§67 Characters of Representations#^lem-67-5|§67.5]], [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]], [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]], [[§70 Schur's Lemma and Multiplicities#^lem-70-2|§70.2]]
 
-The lecture of 12/2 named the use of this result: simple representations are defined abstractly, and the regular representation is one concrete place in which all of them are found. If a simple representation of $G$ exists, it occurs inside $\mathbb{C}G$.
+Lecture 37 named the use of this result: simple representations are defined abstractly, and the regular representation is one concrete place in which all of them are found. If a simple representation of $G$ exists, it occurs inside $\mathbb{C}G$.
 
 > [!theorem] Corollary §75.5: The Sum of the Squares of the Dimensions
 > Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Then
@@ -172,7 +174,7 @@ The lecture of 12/2 named the use of this result: simple representations are def
 > |G| = \sum_{i=1}^r (\dim S_i)^2 = \sum_{i=1}^r \dim\operatorname{Hom}(S_i, S_i).
 > $$
 >
-> *Source: WS 19.4; worksheet session 11/30*
+> *Source: WS 19.4 · Lecture 36 (worksheet session)*
 
 ^cor-75-5
 
@@ -194,7 +196,7 @@ The lecture of 12/2 named the use of this result: simple representations are def
 > *$S_3$ thread:* previous Example [[§71 The Character Table#^ex-71-1|§71.1]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]].
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]; next Example [[§75 The Regular Representation and Its Decomposition#^ex-75-4|§75.4]].
 >
-> *Source: board 11/30 (for $S_3$); not from class*
+> *Source: Lecture 36, board (for $S_3$) · not from lecture*
 
 ^ex-75-1
 
@@ -208,7 +210,7 @@ The lecture of 12/2 named the use of this result: simple representations are def
 > 1. *$A_4$.* The four simple representations have the dimensions $1$, $1$, $1$, $3$ (Corollary [[§74 The Groups Q₈ and A₄#^cor-74-11|§74.11]]), and $12 = 1^2 + 1^2 + 1^2 + 3^2$.
 > 2. *$Q_8$.* The representation $W$ is simple of dimension $2$ (Proposition [[§74 The Groups Q₈ and A₄#^prop-74-3|§74.3]]) and the trivial representation is simple of dimension $1$. The squares of the dimensions of the remaining simple representations add up to $8 - 4 - 1 = 3$, and a square of a positive integer that is at most $3$ is $1$. So there are exactly three more simple representations, all one-dimensional: $Q_8$ has five simple complex representations, of dimensions $1$, $1$, $1$, $1$, $2$, and $W$ is its only simple representation of dimension greater than $1$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-75-2
 
@@ -225,7 +227,7 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 >
 > is an isomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) from the regular representation to the permutation representation $\mathbb{C}X$ (Definition [[§61 Representations and Subrepresentations#^def-61-2|§61.2]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-75-6
 
@@ -258,13 +260,13 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 > The dimensions are $1 + 1 + 2 + 2 = 6$: the trivial and the sign representation occur once, and $U$ occurs twice, as WS 19.3 predicts for the dimensions $1$, $1$, $2$ (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-4|§75.4]]). The board adds WS 19.4 for this example: $6 = 1^2 + 1^2 + 2^2$.
 > *$S_3$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]]; next Example [[§76 The Peter–Weyl Theorem#^ex-76-1|§76.1]].
 >
-> *Source: lecture 11/30*
+> *Source: Lecture 36*
 
 ^ex-75-3
 
 ![[m493-74-1.svg]]
 
-*(Board 11/30.)* The four subrepresentations of $\mathbb{C}S_3$ in Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]], as numbers written at the vertices of the hexagon. The top edge of each hexagon is short.
+*(Lecture 36, board.)* The four subrepresentations of $\mathbb{C}S_3$ in Example [[§75 The Regular Representation and Its Decomposition#^ex-75-3|§75.3]], as numbers written at the vertices of the hexagon. The top edge of each hexagon is short.
 
 *(Not from class.)* Why the hexagon is not regular: a regular hexagon has twelve symmetries, and its reflections in the lines through opposite vertices fix two vertices each. With short and long edges alternating, a reflection through a vertex would exchange a short and a long edge, so only six symmetries remain: the rotations by $0^\circ$, $120^\circ$, $240^\circ$ and the reflections in the lines through the midpoints of opposite edges. None of them except the identity fixes a vertex, so they act on the six vertices as $S_3$ acts on itself.
 
@@ -275,7 +277,7 @@ To see the regular representation of $S_3$ geometrically, the lecture uses a set
 > \mathbb{C}^{\text{vertices}} = L \oplus \mathbb{C}\sigma \oplus U_s \oplus U_\ell.
 > $$
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-75-7
 
@@ -311,14 +313,14 @@ Over $\mathbb{C}$ every simple representation $S$ occurs in the regular represen
 >
 > where $S$ runs over the simple representations of $G$ over $k$, one from each isomorphism class. In particular every simple representation occurs in $kG$, and $\dim\operatorname{Hom}_G(S, S)$ divides $\dim S$.
 >
-> *Source: PS 12.2(1); board 12/9*
+> *Source: PS 12.2(1) · Lecture 40, board*
 
 ^prop-75-8
 
 > [!proof]+ Proof
 > \setlength{\emergencystretch}{2em}*Idea:* as over $\mathbb{C}$, $\dim\operatorname{Hom}_G(S, kG) = \dim S$; but a summand $S^{\oplus a}$ contributes $a\dim\operatorname{Hom}_G(S, S)$, not $a$.
 >
-> *(As submitted.)* **Decomposing $kG$.** Since $k \supseteq \mathbb{Q}$, $|G| = 1 + \dots + 1 \neq 0$ in $k$, and $kG$ is finite-dimensional. By Maschke's theorem and its corollary on decomposition into simple representations (lecture of 11/16), there are simple representations $S_1, \dots, S_r$ of $G$ over $k$, with $S_i \not\cong S_j$ for $i \neq j$, and integers $a_1, \dots, a_r \geq 1$ such that
+> *(As submitted.)* **Decomposing $kG$.** Since $k \supseteq \mathbb{Q}$, $|G| = 1 + \dots + 1 \neq 0$ in $k$, and $kG$ is finite-dimensional. By Maschke's theorem and its corollary on decomposition into simple representations (Lecture 32), there are simple representations $S_1, \dots, S_r$ of $G$ over $k$, with $S_i \not\cong S_j$ for $i \neq j$, and integers $a_1, \dots, a_r \geq 1$ such that
 >
 > $$
 > kG \cong S_1^{\oplus a_1} \oplus \dots \oplus S_r^{\oplus a_r} . \tag{12.2.1}
@@ -382,7 +384,7 @@ The divisibility is the equation $a_id_i = \dim S_i$ of the proof. Over $\mathbb
 > with $G$ acting trivially on $U_+$, by $j \mapsto (-1)^j$ on $U_-$, and with $1$ acting on $W$ by the rotation by $\pi/2$ in the basis $(e_0 - e_2, e_1 - e_3)$; all three are simple.
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§75 The Regular Representation and Its Decomposition#^ex-75-1|§75.1]]; next Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]].
 >
-> *Source: PS 12.2(2); board 12/9*
+> *Source: PS 12.2(2) · Lecture 40, board*
 
 ^ex-75-4
 
@@ -455,4 +457,4 @@ The divisibility is the equation $a_id_i = \dim S_i$ of the proof. Over $\mathbb
 
 These are the three simple real representations of $\mathbb{Z}/4\mathbb{Z}$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]), each once. That matches Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-8|§75.8]]: the rotation representation $W$ has $\dim\operatorname{Hom}_G(W, W) = 2$ (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]), so its multiplicity is $2/2 = 1$, while the one-dimensional ones have $1/1 = 1$.
 
-**A second proof that there are no other simple real representations (board 12/9).** Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-8|§75.8]] also gives the list of Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]] without the case analysis of its proof. Write $\mathbb{R}G \cong \bigoplus_S S^{\oplus a_S}$ as there, with every simple real representation $S$ occurring, $a_S \geq 1$. The three simple representations $U_+$, $U_-$, $W$ are pairwise non-isomorphic (their characters differ, Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]), so they contribute at least $1 + 1 + 2 = 4 = \dim \mathbb{R}G$ to the dimension. A fourth simple representation $S$, isomorphic to none of them, would add at least $\dim S \geq 1$, which is too much. So every simple real representation of $\mathbb{Z}/4\mathbb{Z}$ is isomorphic to $U_+$, $U_-$ or $W$.
+**A second proof that there are no other simple real representations (Lecture 40, board).** Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-8|§75.8]] also gives the list of Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]] without the case analysis of its proof. Write $\mathbb{R}G \cong \bigoplus_S S^{\oplus a_S}$ as there, with every simple real representation $S$ occurring, $a_S \geq 1$. The three simple representations $U_+$, $U_-$, $W$ are pairwise non-isomorphic (their characters differ, Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]), so they contribute at least $1 + 1 + 2 = 4 = \dim \mathbb{R}G$ to the dimension. A fourth simple representation $S$, isomorphic to none of them, would add at least $\dim S \geq 1$, which is too much. So every simple real representation of $\mathbb{Z}/4\mathbb{Z}$ is isomorphic to $U_+$, $U_-$ or $W$.

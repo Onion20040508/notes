@@ -84,5 +84,5 @@ Level B starts quantum statistics from occupation numbers directly ([[§B10.1 Bo
 ^cau-c4b-1-1
 
 > [!remark]- Connections
-> - The many-body states $\{n_\ell\}$ are the Fock states of second quantization — [[§C12.2★ Second Quantization#^def-c12-2-1|QM Def. §C12.2.1]]; in QFT the quanta of the field are particles and one mode holds any number of them — [[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-1|QFT Theorem §C2a.4.1]], [[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-2|QFT Theorem §C2a.4.2]].
+> - The many-body states $\{n_\ell\}$ are the Fock states of second quantization — [[§C12.2★ Second Quantization#^def-c12-2-1|QM Def. §C12.2.1]]; in QFT the quanta of the field are particles and one mode holds any number of them — [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-1|QFT Theorem §C3.4.1]], [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-2|QFT Theorem §C3.4.2]].
 > - Statistics enters in the next step, one orbital at a time — [[§C4b.2 One Orbital in the Grand Ensemble|§C4b.2]].

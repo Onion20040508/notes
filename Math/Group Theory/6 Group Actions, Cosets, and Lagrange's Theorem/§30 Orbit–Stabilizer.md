@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§29 The Index and Lagrange's Theorem]] · ↑ [[· 6 Group Actions, Cosets, and Lagrange's Theorem]] · [[§31 G Acting on Coset Spaces]] →
 
+*Stage: actions — The orbit of $x$ is in bijection with the cosets of its stabilizer, so $|G| = |Gx| \cdot |\operatorname{Stab}(x)|$. Applications: point stabilizers in $S_n$, the product formula for $|AB|$, and Burnside's lemma for counting orbits.*
+
 *Reference: Pinter Ch. 13, Ex. J.*
 
 > [!theorem] Proposition §30.1: When Two Group Elements Move $x$ to the Same Place
@@ -16,6 +18,8 @@ tags: [group-theory, math493]
 > 3. $g_1\operatorname{Stab}(x) = g_2\operatorname{Stab}(x)$.
 >
 > *Source: WS 5.1*
+>
+> *Pinter: Chapter 13, Exercise J4*
 
 ^prop-30-1
 
@@ -38,6 +42,8 @@ tags: [group-theory, math493]
 > is well defined and bijective.
 >
 > *Source: WS 5.2*
+>
+> *Pinter: Chapter 13, Exercise J5*
 
 ^prop-30-2
 
@@ -82,6 +88,8 @@ tags: [group-theory, math493]
 > in the sense of Lagrange's theorem ([[§29 The Index and Lagrange's Theorem#^thm-29-2|§29.2]]): the left side is finite iff both factors are, and then equality holds. In particular, for finite $G$ the size of every orbit divides $|G|$.
 >
 > *Source: WS 5.3*
+>
+> *Pinter: Chapter 13, Exercises J5–J6*
 
 ^thm-30-3
 
@@ -107,7 +115,7 @@ tags: [group-theory, math493]
 > [!example] Example §30.1: A Group of Order 8 Acting on a Four-Petal Figure
 > Let $X$ be the four-petal figure drawn in lecture (four congruent petals along the coordinate axes), and $G$ its group of symmetries: the four rotations by multiples of $90^\circ$ and the four reflections (in the two axes and the two diagonals), so $|G| = 8$. Let $x_1$ be the tip of the top petal. Its orbit is the set of the four tips, $Gx_1 = \{x_1, x_2, x_3, x_4\}$, since rotations carry the top petal to each of the others. Its stabilizer consists of the symmetries fixing the top tip: the identity and the reflection in the vertical axis, so $\operatorname{Stab}(x_1) = \{e, r_v\}$. Consistently with the [[§30 Orbit–Stabilizer#^thm-30-3|orbit–stabilizer theorem]], $8 = 2 \cdot 4$. The center of the figure, by contrast, is fixed by everything: its orbit is a single point and its stabilizer is all of $G$, again $8 = 8 \cdot 1$.
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^ex-30-1
 
@@ -121,7 +129,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Where Orbit–Stabilizer Has Already Appeared
 > Two instances: the cosets of the point stabilizer in $S_n$ ([[§30 Orbit–Stabilizer#^cor-30-5|next subsection]]), where the orbit of $n$ is all of $\{1, \ldots, n\}$ and $n! = (n-1)! \cdot n$; and the conjugacy classes of a group ([[· 7 Conjugacy and the Center|Chapter 7]]), which are the orbits of the conjugation action, so that their sizes divide $|G|$ — e.g. $1, 6, 3, 8, 6$ in $S_4$.
 >
-> *Source: PS 2.1; PS 3.4(1); attribution uncertain*
+> *Source: PS 2.1 · PS 3.4(1) · attribution uncertain*
 
 ^rem-30-2
 
@@ -181,7 +189,7 @@ tags: [group-theory, math493]
 > n! = |S_n| = |H| \cdot [S_n : H] = (n-1)!\cdot n.
 > $$
 >
-> *Source: PS 2.1; attribution uncertain*
+> *Source: PS 2.1 · attribution uncertain*
 
 ^cor-30-5
 
@@ -205,14 +213,14 @@ tags: [group-theory, math493]
 > [!remark] Remark: Why the Bijection $G/H \to H\backslash G$ Uses $g^{-1}$
 > This example explains the shape of the map in [[§28 Left and Right Cosets#^prop-28-4|§28.4]]. Left cosets of the stabilizer record $\alpha(n)$; right cosets record $\alpha^{-1}(n)$. The two decompositions of $S_n$ are therefore genuinely different — they sort permutations by different data — but they are matched by the operation $\alpha \mapsto \alpha^{-1}$, which converts one datum into the other. This is exactly why the natural bijection is $gH \mapsto Hg^{-1}$ and not $gH \mapsto Hg$.
 >
-> *Source: PS 2.1; lecture 9/11*
+> *Source: PS 2.1 · Lecture 5*
 
 ^rem-30-3
 
 > [!remark] Remark: As an Instance of Orbit–Stabilizer
 > This example is the orbit–stabilizer theorem for $G = S_n$ acting on $X = \{1, \ldots, n\}$ and $x = n$: the proposition is WS 5.1's criterion for this action, the corollary is the orbit bijection $G/\operatorname{Stab}(n) \to Gn = X$ together with $|S_n| = |\operatorname{Stab}(n)| \cdot |X|$, and the “why $g^{-1}$” remark is the inversion map $g \mapsto g^{-1}$ of [[§28 Left and Right Cosets|§28]] read off in a concrete case. It was proved on Problem Set 2 before the general theory, which is why it appears here with its own direct proofs.
 >
-> *Source: PS 2.1; WS 5.1; WS 5.2; attribution uncertain*
+> *Source: PS 2.1 · WS 5.1 · WS 5.2 · attribution uncertain*
 
 ^rem-30-4
 
@@ -328,14 +336,14 @@ For subgroups $A, B \leq G$ the product set $AB = \{ab : a \in A,\ b \in B\}$ is
 > [!remark] Remark: The Submitted Proof Is Orbit–Stabilizer for One Action
 > The submitted proof uses no group action, but it reproves, for the action $(a, b) \star x = axb^{-1}$, the two facts on which the orbit–stabilizer theorem rests. Its map $\Phi(g) = (a_1g, g^{-1}b_1)$ is the bijection $\operatorname{Stab}(e) \to \{h : h \star e = c\}$, $s \mapsto (a_1, b_1^{-1})\,s$, written with $b$ in place of $b^{-1}$; its surjectivity step, $a_1^{-1}a_2 = b_1b_2^{-1} \in A \cap B$, is the implication (1) $\Rightarrow$ (2) of When Two Group Elements Move $x$ to the Same Place (Proposition [[§30 Orbit–Stabilizer#^prop-30-1|§30.1]]). Part (2), partitioning $A \times B$ into the sets $R_c$ of equal size, is the counting step: the group is cut into the fibres of $h \mapsto h \star e$, each a coset of the stabilizer. So the theorem is not *used* there; its proof is *repeated* for this one action, with $A \cap B$ in place of $\operatorname{Stab}(e)$. Naming the action replaces both steps by one citation.
 >
-> *Source: PS 8.1; attribution uncertain*
+> *Source: PS 8.1 · attribution uncertain*
 
 ^rem-30-5
 
 > [!example] Example §30.3: $AB$ Need Not Be a Subgroup
 > In $S_3$ take $A = \{e, (1\,3)\}$ and $B = \{e, (1\,2)\}$, as in The Index Need Not Divide (Example [[§29 The Index and Lagrange's Theorem#^ex-29-6|§29.6]]). Then $A \cap B = \{e\}$, and the formula gives $|AB| = 2 \cdot 2 / 1 = 4$: indeed $AB = \{e, (1\,2), (1\,3), (1\,3)(1\,2)\}$ with $(1\,3)(1\,2) = (1\,2\,3)$. Since $4 \nmid 6$, $AB$ is not a subgroup of $S_3$. When $A$ or $B$ is normal, $AB$ is a subgroup, and the formula is the order count $|HN| = |H| \cdot |N| / |H \cap N|$ behind the Second Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-6|§41.6]], later). Example [[§41 The First and Second Isomorphism Theorems#^ex-41-3|§41.3]] (PS 4.1(1)) takes the same two subgroups in the other order and shows instead that $AB$ is not closed under inverses.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-30-3
 
@@ -372,7 +380,7 @@ For subgroups $A, B \leq G$ the product set $AB = \{ab : a \in A,\ b \in B\}$ is
 > 2. *The cube on its faces.* Among the $24$ rotations ([[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]]): the identity fixes $6$ faces; the $6$ rotations by $\pm 90^\circ$ and the $3$ by $180^\circ$ about face axes each fix $2$; the $8$ rotations about body diagonals and the $6$ about edge axes fix none. So $\frac{1}{24}(6 + 9 \cdot 2) = 1$ orbit, as it must be.
 > 3. *Conjugation.* For $G$ acting on itself by conjugation, $\operatorname{Fix}(g) = C_G(g) = \{h : hg = gh\}$, the centralizer of $g$ ([[§34 Conjugation as an Action and the Class Equation#^def-34-1|Def. §34.1]]), and the orbits are the conjugacy classes, so the number of conjugacy classes is the average size of a centralizer, $\frac{1}{|G|}\sum_g |C_G(g)|$. For $S_3$: $\frac{1}{6}(6 + 2 + 2 + 2 + 3 + 3) = 3$.
 >
-> *Source: PS 3.3; attribution uncertain*
+> *Source: PS 3.3 · attribution uncertain*
 
 ^ex-30-4
 

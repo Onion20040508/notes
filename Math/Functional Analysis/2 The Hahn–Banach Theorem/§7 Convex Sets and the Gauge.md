@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Thread: convexity. Convex sets and positive homogeneous subadditive functions are two descriptions of one object.*
 
+*Lectures 2 and 3.*
+
 The three functions $p_1, p_2, p_3$ on $\mathbb{R}^n$ ([[§5 Statement and Motivation#^ex-5-1|Ex. §5.1]]) each came with a convex set $\{p < 1\}$ ([[§5 Statement and Motivation#^ex-5-2|Ex. §5.2]]). This is the beginning of a two-way correspondence between positive homogeneous subadditive functions and convex sets, which is what makes [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] a geometric theorem.
 
 ## From $p$ to a Convex Set

@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: completeness. Existence, uniqueness and stability for a bounded linear equation; the first two are algebra, the third needs completeness.*
 
+*Lecture 15.*
+
 > [!remark] Remark: Midterm Remarks
 > Two problems from the midterm.
 >

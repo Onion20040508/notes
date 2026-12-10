@@ -7,9 +7,11 @@ tags: [group-theory, math493]
 ---
 ← [[§68 Homomorphisms Between Representations]] · ↑ [[· 12 Characters]] · [[§70 Schur's Lemma and Multiplicities]] →
 
-*Source: Lecture (Fri Nov 13); Problem Set 10, Problem 10.2 (submitted). Reference: Axler, *Linear Algebra Done Right*, Section 3F (duality).*
+*Stage: characters — The dual representation $V^\vee$ lets $g$ act on linear functionals by precomposing with $g^{-1}$. Its character is $g \mapsto \chi_V(g^{-1})$, real representations of a finite group are self-dual, and $V$ is simple exactly when $V^\vee$ is.*
 
-The formula $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]) has two parts: the inverse in $\chi_V(g^{-1})$, and the product. This section explains the inverse. The function $g \mapsto \chi_V(g^{-1})$ is itself a character, the character of the dual representation $V^\vee$ (Proposition [[§69 Dual Representations#^prop-69-5|§69.5]]). The product comes from tensor products, which the lecture of 11/13 only described briefly (the last subsection of this section); the course will mostly use $\operatorname{Hom}$ instead.
+*Source: Lecture 31; Problem Set 10, Problem 10.2 (submitted). Reference: Axler, *Linear Algebra Done Right*, Section 3F (duality).*
+
+The formula $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]) has two parts: the inverse in $\chi_V(g^{-1})$, and the product. This section explains the inverse. The function $g \mapsto \chi_V(g^{-1})$ is itself a character, the character of the dual representation $V^\vee$ (Proposition [[§69 Dual Representations#^prop-69-5|§69.5]]). The product comes from tensor products, which Lecture 31 only described briefly (the last subsection of this section); the course will mostly use $\operatorname{Hom}$ instead.
 
 ## Dual Spaces and Dual Bases
 
@@ -22,7 +24,7 @@ The formula $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ (Pr
 >
 > the vector space of linear maps $V \to k$. It is the space $\operatorname{Hom}(V, W)$ of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]] for $W = k$.
 >
-> *Source: lecture 11/13*
+> *Source: Lecture 31*
 
 ^def-69-1
 
@@ -42,7 +44,7 @@ Axler writes $V'$ for the dual space and calls its elements linear functionals; 
 >
 > So $e_j^\ast$ extracts the coefficient of $e_j$. In particular $e_j^\ast(e_i) = 1$ if $i = j$, and $e_j^\ast(e_i) = 0$ if $i \neq j$.
 >
-> *Source: lecture 11/13*
+> *Source: Lecture 31*
 
 ^def-69-2
 
@@ -56,7 +58,7 @@ Axler writes $V'$ for the dual space and calls its elements linear functionals; 
 > 2. Every $f \in V^\vee$ is $f = \sum_{j=1}^n f(e_j)\,e_j^\ast$.
 > 3. $e_1^\ast, \ldots, e_n^\ast$ is a basis of $V^\vee$. In particular $V^\vee$ is finite-dimensional, and $\dim V^\vee = \dim V$.
 >
-> *Source: lecture 11/13 (stated); the proof is not from class*
+> *Source: Lecture 31 (stated) · the proof is not from lecture*
 
 ^prop-69-1
 
@@ -95,7 +97,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > 1. For the standard basis $(1, 0)$, $(0, 1)$ the first dual basis vector is $(x, y) \mapsto x$. So $e_1^\ast$ changes when $e_2$ is changed and $e_1$ is kept: the map $e_j^\ast$ depends on the whole basis, not only on $e_j$.
 > 2. Written as rows, $e_1^\ast = (1, -1)$ and $e_2^\ast = (0, 1)$. These are the rows of the inverse of the matrix $P = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ whose columns are $e_1$, $e_2$: the equations $e_j^\ast(e_i) = 1$ or $0$ say that (row $j$) times (column $i$ of $P$) is the $(j, i)$ entry of the identity matrix.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-69-1
 
@@ -108,7 +110,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > The dual space itself needs no inner product or other extra structure on $V$. The dot product above is the standard symmetric bilinear form $\langle x, y \rangle = \sum_i x_iy_i$ on $k^n$. It is used only as a way of writing coordinates; positive definiteness (which is part of the definition of an inner product, Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-1|§63.1]]) plays no role.
 >
-> *Source: lecture 11/13*
+> *Source: Lecture 31*
 
 ^rem-69-1
 
@@ -123,7 +125,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > that is, $\varphi^\vee(w^\vee) = w^\vee \circ \varphi$. It goes in the direction opposite to $\varphi$. The symbols can be combined in only one way: $\varphi$ takes a vector of $V$ and returns a vector of $W$, and a vector of $W$ is what $w^\vee$ takes.
 >
-> *Source: lecture 11/13*
+> *Source: Lecture 31*
 
 ^def-69-3
 
@@ -132,7 +134,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 
 ![[m493-69-2.svg]]
 
-*(Board 11/13.)* A linear map $\varphi$ and its dual map $\varphi^\vee$ (Definition [[§69 Dual Representations#^def-69-3|§69.3]]), which goes the other way.
+*(Lecture 31, board.)* A linear map $\varphi$ and its dual map $\varphi^\vee$ (Definition [[§69 Dual Representations#^def-69-3|§69.3]]), which goes the other way.
 
 > [!theorem] Proposition §69.2: Duals Reverse Composition
 > Let $U \xrightarrow{\alpha} V \xrightarrow{\beta} W$ be linear maps of $k$-vector spaces, and let $\varphi: V \to W$ be linear.
@@ -142,7 +144,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > 3. $(\mathrm{Id}_V)^\vee = \mathrm{Id}_{V^\vee}$.
 > 4. If $\varphi$ is invertible, then $\varphi^\vee$ is invertible, and $(\varphi^\vee)^{-1} = (\varphi^{-1})^\vee$.
 >
-> *Source: lecture 11/13; parts (1) and (4) are not from class*
+> *Source: Lecture 31 · parts (1) and (4) are not from lecture*
 
 ^prop-69-2
 
@@ -151,7 +153,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > **(1)** *(Not from class.)* $\varphi^\vee(w^\vee) = w^\vee \circ \varphi$ is a composite of the linear maps $V \xrightarrow{\varphi} W \xrightarrow{w^\vee} k$, so it is linear. For $w_1^\vee, w_2^\vee \in W^\vee$ and $a, b \in k$, the maps $(aw_1^\vee + bw_2^\vee) \circ \varphi$ and $a(w_1^\vee \circ \varphi) + b(w_2^\vee \circ \varphi)$ both have the value $a\,w_1^\vee(\varphi(v)) + b\,w_2^\vee(\varphi(v))$ at every $v \in V$. So $\varphi^\vee(aw_1^\vee + bw_2^\vee) = a\varphi^\vee(w_1^\vee) + b\varphi^\vee(w_2^\vee)$.
 >
-> **(2)** *(Lecture 11/13.)* For $w^\vee \in W^\vee$,
+> **(2)** *(Lecture 31.)* For $w^\vee \in W^\vee$,
 >
 > $$
 > (\beta \circ \alpha)^\vee(w^\vee) = w^\vee \circ \beta \circ \alpha = (w^\vee \circ \beta) \circ \alpha = \alpha^\vee(w^\vee \circ \beta) = \alpha^\vee\big(\beta^\vee(w^\vee)\big).
@@ -168,7 +170,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 
 ![[m493-69-3.svg]]
 
-*(Board 11/13.)* Proposition [[§69 Dual Representations#^prop-69-2|§69.2]](2): the dual of the composite $\beta \circ \alpha$ is the composite of the duals in the opposite order. In the language of category theory, which the course does not use, the dual is a contravariant functor.
+*(Lecture 31, board.)* Proposition [[§69 Dual Representations#^prop-69-2|§69.2]](2): the dual of the composite $\beta \circ \alpha$ is the composite of the duals in the opposite order. In the language of category theory, which the course does not use, the dual is a contravariant functor.
 
 > [!theorem] Proposition §69.3: The Dual Map Has the Transpose Matrix
 > Let $V$ have the basis $v_1, \ldots, v_m$ and $W$ the basis $w_1, \ldots, w_n$. Let $\varphi: V \to W$ be linear with matrix $A$ in these bases: $A$ is the $n \times m$ matrix with
@@ -185,7 +187,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > That is, in the dual bases $w_1^\ast, \ldots, w_n^\ast$ of $W^\vee$ and $v_1^\ast, \ldots, v_m^\ast$ of $V^\vee$ (Definition [[§69 Dual Representations#^def-69-2|§69.2]]), the matrix of $\varphi^\vee$ is the transpose $A^T$, an $m \times n$ matrix.
 >
-> *Source: board 11/13*
+> *Source: Lecture 31, board*
 
 ^prop-69-3
 
@@ -211,7 +213,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > [!remark]- Connections
 > - Linear Algebra: [[§12 Duality#^ladr-3-132|LADR 3.132]]; Differentiable Manifolds: [[§21 Linear Algebra Toolkit#^prop-21-4|591 Prop. §21.4]](2).
 
-**Transcription note.** The handwritten notes of 11/13 have $\varphi(w_j) = \sum_j A_{ji}w_i$, the first version on the board. Since $\varphi$ is defined on $V$, the board was corrected, after a question, to $\varphi(v_i) = \sum_j A_{ji}w_j$, the formula of the proposition. The board writes $v_i^\vee$ and $w_j^\vee$ for the dual basis vectors. These notes write $v_i^\ast$ and $w_j^\ast$, as in Definition [[§69 Dual Representations#^def-69-2|§69.2]], and keep $\vee$ for dual spaces, for dual maps, and for an arbitrary element $w^\vee$ of $W^\vee$.
+**Transcription note.** The handwritten notes of Lecture 31 have $\varphi(w_j) = \sum_j A_{ji}w_i$, the first version on the board. Since $\varphi$ is defined on $V$, the board was corrected, after a question, to $\varphi(v_i) = \sum_j A_{ji}w_j$, the formula of the proposition. The board writes $v_i^\vee$ and $w_j^\vee$ for the dual basis vectors. These notes write $v_i^\ast$ and $w_j^\ast$, as in Definition [[§69 Dual Representations#^def-69-2|§69.2]], and keep $\vee$ for dual spaces, for dual maps, and for an arbitrary element $w^\vee$ of $W^\vee$.
 
 > [!example] Example §69.2: A Dual Map in Coordinates
 > Let $\varphi: k^3 \to k^2$ be multiplication by $A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{pmatrix}$, and let $w^\vee = a\,e_1^\ast + b\,e_2^\ast \in (k^2)^\vee$, the row $(a \ \ b)$ (the remark *Duals in Coordinates*). Then $\varphi^\vee(w^\vee) = w^\vee \circ \varphi$ is the map $v \mapsto (a \ \ b)\,Av$, that is, the row
@@ -228,7 +230,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > as Proposition [[§69 Dual Representations#^prop-69-3|§69.3]] says.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-69-2
 
@@ -249,7 +251,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > This is the representation $\operatorname{Hom}(V, k)$ of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]] for the trivial action of $G$ on $k$, since then $g \ast \alpha = \alpha \circ \rho_V(g^{-1})$.
 >
-> *Source: lecture 11/13; the last sentence is not from class*
+> *Source: Lecture 31 · the last sentence is not from lecture*
 
 ^def-69-4
 
@@ -263,7 +265,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > 2. The rule $g \ast f := \rho_V(g^{-1})^\vee(f)$ of Definition [[§69 Dual Representations#^def-69-4|§69.4]] is a left action of $G$ on $V^\vee$ by linear maps. So $V^\vee$ is a representation of $G$.
 > 3. Let $V$ be finite-dimensional, and let $M$ be the matrix of $\rho_V(g)$ in a basis of $V$. In the dual basis, the matrix of $\rho_{V^\vee}(g)$ is $(M^{-1})^T$, the inverse transpose of $M$.
 >
-> *Source: board 11/13*
+> *Source: Lecture 31, board*
 
 ^prop-69-4
 
@@ -299,7 +301,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > \chi_{V^\vee}(g) = \chi_V(g^{-1}).
 > $$
 >
-> *Source: board 11/13*
+> *Source: Lecture 31, board*
 
 ^prop-69-5
 
@@ -327,12 +329,12 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > 1. If $k = \mathbb{R}$, then $\chi_{V^\vee} = \chi_V$.
 > 2. If $k = \mathbb{C}$, then $\chi_{V^\vee} = \overline{\chi_V}$.
 >
-> *Source: lecture 11/13 (stated)*
+> *Source: Lecture 31 (stated)*
 
 ^cor-69-6
 
 > [!proof]+ Proof
-> By Proposition [[§69 Dual Representations#^prop-69-5|§69.5]], $\chi_{V^\vee}(g) = \chi_V(g^{-1})$. Over $\mathbb{R}$ this is $\chi_V(g)$ (WS 16.3, Proposition [[§67 Characters of Representations#^prop-67-8|§67.8]]), and over $\mathbb{C}$ it is $\overline{\chi_V(g)}$ (WS 16.5, Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]). The lecture of 11/13 recalled these two statements without proof; their proofs in these notes are filled in.
+> By Proposition [[§69 Dual Representations#^prop-69-5|§69.5]], $\chi_{V^\vee}(g) = \chi_V(g^{-1})$. Over $\mathbb{R}$ this is $\chi_V(g)$ (WS 16.3, Proposition [[§67 Characters of Representations#^prop-67-8|§67.8]]), and over $\mathbb{C}$ it is $\overline{\chi_V(g)}$ (WS 16.5, Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]). Lecture 31 recalled these two statements without proof; their proofs in these notes are filled in.
 
 ^pf-69-6
 
@@ -347,7 +349,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > is an isomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) onto the dual representation (Definition [[§69 Dual Representations#^def-69-4|§69.4]]). So $V \cong V^\vee$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-69-7
 
@@ -370,7 +372,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > 1. For the [[§61 Representations and Subrepresentations#^ex-61-1|trivial]] and the sign representation, $\chi(g) = \pm 1$ and $\chi(g)^{-1} = \chi(g)$: each of them has the same character as its dual.
 > 2. Let $G = \mathbb{Z}/3\mathbb{Z}$ and $k = \mathbb{C}$, with $\chi(j) = \omega^j$, $\omega = e^{2\pi i/3}$. The dual has the character $j \mapsto \omega^{-j} = \overline{\omega^j}$, the complex conjugate of $\chi$, as in Corollary [[§69 Dual Representations#^cor-69-6|§69.6]](2). Here $V^\vee$ is not isomorphic to $V$. An isomorphism of representations $\varphi: V \to V^\vee$ (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) would satisfy $\varphi(\omega v) = \omega^{-1}\varphi(v)$ for the generator, that is, $\omega\,\varphi(v) = \omega^{-1}\varphi(v)$; with $\varphi(v) \neq 0$ this gives $\omega^2 = 1$, which is false.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-69-3
 
@@ -383,7 +385,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 > Over $\mathbb{C}$ a representation need not be self-dual: for $\mathbb{Z}/3\mathbb{Z}$, the dual of the representation with character $j \mapsto \omega^j$ has character $j \mapsto \omega^{-j}$ (Example [[§69 Dual Representations#^ex-69-3|§69.3]](2)).
 > *$S_3$ thread:* previous Example [[§68 Homomorphisms Between Representations#^ex-68-2|§68.2]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-69-4
 
@@ -396,7 +398,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > The inverse belongs to $V^\vee$ alone and appears without $W$. It is forced by the requirement that the action on the dual space be a left action: whenever a group acts on a vector space by matrices, the action on the dual space, as a left action, is by the inverse transposes.
 >
-> *Source: lecture 11/13*
+> *Source: Lecture 31*
 
 ^rem-69-2
 
@@ -418,7 +420,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* next Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-69-5
 
@@ -439,7 +441,7 @@ Dual spaces of infinite-dimensional vector spaces are left aside in this course.
 >
 > a subset of the dual space $V^\vee$ (Definition [[§69 Dual Representations#^def-69-1|§69.1]]).
 >
-> *Source: PS 10.2, which defines $U^\perp$ without giving it a name; Axler calls it the annihilator and writes $U^0$*
+> *Source: PS 10.2, which defines $U^\perp$ without giving it a name · Axler calls it the annihilator and writes $U^0$*
 
 ^def-69-5
 
@@ -591,7 +593,7 @@ The submitted proof of the first direction assumes a subrepresentation $U$ with 
 ## A Word on Tensor Products
 
 > [!remark] Remark: Tensor Products (Overview)
-> The lecture of 11/13 described tensor products only in outline, without proofs. There are several ways to put two vector spaces $V$ and $W$ together.
+> Lecture 31 described tensor products only in outline, without proofs. There are several ways to put two vector spaces $V$ and $W$ together.
 >
 > 1. The [[§62 Direct Sums and Maschke's Theorem#^def-62-1|direct sum]] $V \oplus W$ adds dimensions. A basis of it is the disjoint union of a basis of $V$ and a basis of $W$.
 > 2. $\operatorname{Hom}(V, W)$ multiplies dimensions ([[§68 Homomorphisms Between Representations|§68]]).
@@ -607,7 +609,7 @@ The submitted proof of the first direction assumes a subrepresentation $U$ with 
 >
 > Tensor products are where the product in $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$ comes from, but the course will almost always use $\operatorname{Hom}$ instead (the product of two characters is handled by Lemma [[§73 The Character Table of S₄#^lem-73-5|§73.5]], with $\operatorname{Hom}(V^\vee, W)$ in place of $V \otimes W$). Tensor products are essential in quantum mechanics and quantum computing: the state space of several qubits is a tensor product with one factor for each qubit.
 >
-> *Source: lecture 11/13; overview only*
+> *Source: Lecture 31 · overview only*
 
 ^rem-69-3
 

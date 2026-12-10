@@ -44,28 +44,28 @@ Over $\mathbb{C}$ the averaging argument of [[§63 Invariant Inner Products and 
 >
 > Authors disagree about which variable carries the complex conjugate; here it is the second (the remark *Which Variable Is Conjugate-Linear* at the end of this section compares the two conventions).
 >
-> *Source: board 11/6; MATH 420 slides*
+> *Source: Lecture 28, board · MATH 420 slides*
 
 ^def-64-1
 
 > [!definition] Definition §64.2: Hermitian Form
 > A sesquilinear form $\langle\ ,\ \rangle$ on a complex vector space $V$ (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-1|§64.1]]) is **Hermitian** if $\langle u, v \rangle = \overline{\langle v, u \rangle}$ for all $u, v \in V$. Then $\langle u, u \rangle \in \mathbb{R}$ for every $u$, since $\langle u, u \rangle$ equals its own complex conjugate. Hermitian is the complex counterpart of symmetric.
 >
-> *Source: board 11/6; MATH 420 slides*
+> *Source: Lecture 28, board · MATH 420 slides*
 
 ^def-64-2
 
 > [!definition] Definition §64.3: Positive Definite Hermitian Form
 > A Hermitian form $\langle\ ,\ \rangle$ on $V$ (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-2|§64.2]]) is **positive definite** if $\langle u, u \rangle > 0$ for every $u \neq 0$; the inequality makes sense because $\langle u, u \rangle$ is real. A positive definite Hermitian form is the complex counterpart of an inner product (Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-1|§63.1]]).
 >
-> *Source: board 11/6; MATH 420 slides*
+> *Source: Lecture 28, board · MATH 420 slides*
 
 ^def-64-3
 
 > [!theorem] Lemma §64.1: No Bilinear Form on a Complex Space Is Positive Definite
 > Let $V \neq \{0\}$ be a complex vector space. There is no bilinear form $\langle\ ,\ \rangle$ on $V$ with $\langle v, v \rangle$ a positive real number for every $v \neq 0$.
 >
-> *Source: lecture 11/6*
+> *Source: Lecture 28*
 
 ^lem-64-1
 
@@ -79,7 +79,7 @@ Over $\mathbb{C}$ the averaging argument of [[§63 Invariant Inner Products and 
 > [!remark] Remark: Why Not Bilinear, and Unitary Matrices
 > A bilinear form on a complex vector space cannot be positive definite (Lemma [[§64 Sesquilinear and Hermitian Forms#^lem-64-1|§64.1]]). Positive definite Hermitian forms are the complex replacement for inner products. The whole theory carries over, with complex conjugates in the right places: orthonormal bases exist (Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]] below), and, in an orthonormal basis, the matrices preserving the form are the **unitary** matrices, $\bar M^T M = I$, that is $M^\dagger M = I$ (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-4|§64.4]]), the analogue of orthogonal matrices (compare the unitary group $U_n(\mathbb{C})$ in the remark *Where the Groups of Lie Type Come From* in [[§56 Simple Groups of Small Order|§56]]). The averaging argument of Propositions [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]] and [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]] works verbatim: a finite group acting on a finite-dimensional complex vector space preserves a positive definite Hermitian form and acts by unitary matrices in a suitable basis (Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-5|§64.5]] below), and Maschke's theorem over $\mathbb{C}$ follows in the same way (it is also the case $k = \mathbb{C}$ of Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]). This is a side topic of the course; the MATH 420 slides on complex inner products, posted on Canvas, are worked out in the rest of this section.
 >
-> *Source: lecture 11/6*
+> *Source: Lecture 28*
 
 ^rem-64-1
 
@@ -167,7 +167,7 @@ The rest of the section works out the complex theory along the MATH 420 slides o
 > \langle x, x \rangle = x^\dagger Q x = 3\,|5 + 3i|^2 + 7 \cdot |{-3}|^2 + 2 \operatorname{Re}\!\big(\overline{(5 + 3i)}\,(5 + 3i)(-3)\big) = 3 \cdot 34 + 63 - 204 = -39 < 0.
 > $$
 >
-> *Source: MATH 420 slides; the vector $x$ not from the slides*
+> *Source: MATH 420 slides · the vector $x$ not from the slides*
 
 ^ex-64-2
 
@@ -274,7 +274,7 @@ The rest of the section works out the complex theory along the MATH 420 slides o
 >
 > is a positive definite Hermitian form with $\langle gv, gw \rangle = \langle v, w \rangle$ for all $g \in G$, and in a basis that is orthonormal for it every $\rho_V(g)$ is a unitary matrix, $M^\dagger M = I$ (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-4|§64.4]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-64-5
 
@@ -286,7 +286,7 @@ The rest of the section works out the complex theory along the MATH 420 slides o
 *Uses:* [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]], [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]], [[§64 Sesquilinear and Hermitian Forms#^ex-64-3|Ex. §64.3]], [[§64 Sesquilinear and Hermitian Forms#^prop-64-4|§64.4]], [[§64 Sesquilinear and Hermitian Forms#^def-64-1|Def. §64.1]]
 
 > [!remark] Remark: Which Variable Is Conjugate-Linear
-> These notes follow the board of 11/6: $\langle\ ,\ \rangle$ is linear in the first variable and conjugate-linear in the second (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-1|§64.1]]). The MATH 420 slides on complex inner products, posted for this course, use the opposite convention: a form $B$ with $B(v, cw) = c\,B(v, w)$ and $B(cv, w) = \bar c\,B(v, w)$. The two are related by $B(v, w) = \langle w, v \rangle$, and the translation changes nothing else:
+> These notes follow the board of Lecture 28: $\langle\ ,\ \rangle$ is linear in the first variable and conjugate-linear in the second (Definition [[§64 Sesquilinear and Hermitian Forms#^def-64-1|§64.1]]). The MATH 420 slides on complex inner products, posted for this course, use the opposite convention: a form $B$ with $B(v, cw) = c\,B(v, w)$ and $B(cv, w) = \bar c\,B(v, w)$. The two are related by $B(v, w) = \langle w, v \rangle$, and the translation changes nothing else:
 > - $B$ is Hermitian, or positive definite, exactly when $\langle\ ,\ \rangle$ is, and for Hermitian forms $B(v, w) = 0$ exactly when $\langle v, w \rangle = 0$, so orthogonality means the same;
 > - on $\mathbb{C}^n$ the two use the same matrix $Q$: $B(x, y) = x^\dagger Q y$ and $\langle x, y \rangle = y^\dagger Q x$ (Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-2|§64.2]]);
 > - the standard form of Example [[§64 Sesquilinear and Hermitian Forms#^ex-64-3|§64.3]] is $B(p, q) = \bar p_1 q_1 + \cdots + \bar p_n q_n$;

@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§13 Subgroups of S₃]] · ↑ [[· 4 Homomorphisms and Isomorphisms]] · [[§15 Homomorphisms]] →
 
+*Stage: groups — The multiplication table of a finite group, written out for $\mathbb{Z}/4\mathbb{Z}$, $\mathbb{Z}/6\mathbb{Z}$, $U_5$, $U_7$, $U_8$ and $S_3$, as data for comparing groups.*
+
 *Reference: Pinter Ch. 3 (group tables), Ch. 9 (isomorphism).*
 
 > [!definition] Definition §14.1: Multiplication Table
@@ -14,7 +16,9 @@ tags: [group-theory, math493]
 >
 > When the group operation is composition of functions ($\sigma\tau = \sigma \circ \tau$, right factor first), the two conventions combine as follows: *the element from the top row (the column label) is applied first; the element from the left column (the row label) is applied second.* E.g. in the $S_3$ table ([[§14 Multiplication Tables#^ex-14-5|Ex. §14.5]]), row $(1\,2)$, column $(2\,3)$ holds $(1\,2)(2\,3) = (1\,2\,3)$, computed by applying $(2\,3)$ first.
 >
-> *Source: WS 2; lecture 9/2*
+> *Source: WS 2 · Lecture 2*
+>
+> *Pinter: Chapter 3*
 
 ^def-14-1
 

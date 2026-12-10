@@ -9,11 +9,11 @@ tags: [quantum-field-theory, level-c]
 ---
 ← [[§CB.22★ The Poincaré Group and Induced Representations]] · ↑ [[· CB Lie Groups, Lie Algebras and Representations]]
 
-*Sources (planned for the proofs; each to be checked against the text when the proof is written): P. Woit, Quantum Theory, Groups and Representations, Ch. 30 (§30.1 "The Grassmann algebra of polynomials on anticommuting generators") (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · the user's PHY 513 notes, Ch. 3 §3.3 (derivatives from one side) · Henneaux & Teitelboim, Quantization of Gauge Systems (as cited in [[§C5b.1 Canonical Quantization of the Dirac Field|§C5b.1]]) · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44 (left and right derivatives, Berezin integration, linear change of variables, Gaussian integrals; checked for Theorem §CB.23.9) · Linear Algebra (LADR) §36–§37 · the rest written here.*
+*Sources (planned for the proofs; each to be checked against the text when the proof is written): P. Woit, Quantum Theory, Groups and Representations, Ch. 30 (§30.1 "The Grassmann algebra of polynomials on anticommuting generators") (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · the user's PHY 513 notes, Ch. 3 §3.3 (derivatives from one side) · Henneaux & Teitelboim, Quantization of Gauge Systems (as cited in [[§C8.1 Canonical Quantization of the Dirac Field|§C8.1]]) · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44 (left and right derivatives, Berezin integration, linear change of variables, Gaussian integrals; checked for Theorem §CB.23.9) · Linear Algebra (LADR) §36–§37 · the rest written here.*
 
-*Deferred section: the skeleton is complete; the proofs are to be written together with the path integral for fermions (QFT C11, Lecture 26; not yet written).*
+*Deferred section: the skeleton is complete; the proofs are to be written together with the path integral for fermions (QFT C16, Lecture 26; not yet written).*
 
-What are anticommuting "numbers", how does one differentiate and integrate with respect to them, and why does a fermionic Gaussian integral give a determinant? A Grassmann algebra is the exterior algebra ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-14|Def. §CB.8.14]]) of a space of generators — equivalently, the Clifford algebra of the zero quadratic form ([[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-6|Def. §CB.12.6]]). The classical Dirac field with Grassmann-odd components and its graded bracket ([[§C5b.1 Canonical Quantization of the Dirac Field#^def-c5b-1-4|★ Def. §C5b.1.4]]) already use it; fermionic path integrals will use Berezin integration.
+What are anticommuting "numbers", how does one differentiate and integrate with respect to them, and why does a fermionic Gaussian integral give a determinant? A Grassmann algebra is the exterior algebra ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-14|Def. §CB.8.14]]) of a space of generators — equivalently, the Clifford algebra of the zero quadratic form ([[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-6|Def. §CB.12.6]]). The classical Dirac field with Grassmann-odd components and its graded bracket ([[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]]) already use it; fermionic path integrals will use Berezin integration.
 
 ## The algebra
 
@@ -33,8 +33,8 @@ What are anticommuting "numbers", how does one differentiate and integrate with 
 ^thm-cb-23-2
 
 > [!proof]- Proof (to be filled)
-> *To be filled (deferred with C11).*
-> <!-- searched: Woit qmbook §30.1 (basis stated, no proof); Srednicki §44 (expansion eq. (44.10), no proof); deferred with C11. Pointer for when it is written (QC 2026-11-09): the basis of each exterior power and dim Λ^k W = C(n,k) are proved in Theorem §CB.8.13, 1 (proof steps 3–6), so part 1 (dim = Σ_k C(n,k) = 2^n) follows once the product of ΛW is defined (Def. §CB.8.12); Theorem §CB.23.9 (proved) already rests on part 1 -->
+> *To be filled (deferred with C16).*
+> <!-- searched: Woit qmbook §30.1 (basis stated, no proof); Srednicki §44 (expansion eq. (44.10), no proof); deferred with C16. Pointer for when it is written (QC 2026-11-09): the basis of each exterior power and dim Λ^k W = C(n,k) are proved in Theorem §CB.8.13, 1 (proof steps 3–6), so part 1 (dim = Σ_k C(n,k) = 2^n) follows once the product of ΛW is defined (Def. §CB.8.12); Theorem §CB.23.9 (proved) already rests on part 1 -->
 
 ^pf-cb-23-2
 
@@ -54,7 +54,7 @@ What are anticommuting "numbers", how does one differentiate and integrate with 
 
 > [!proof]- Proof (to be filled)
 > *To be filled (on basis elements: moving $\theta_J$ past $\theta_I$ takes $|I||J|$ transpositions).*
-> <!-- searched: Woit qmbook §30.1 (anticommutation of generators only); Srednicki §44 (stated in passing) — no source with a proof; deferred with C11 -->
+> <!-- searched: Woit qmbook §30.1 (anticommutation of generators only); Srednicki §44 (stated in passing) — no source with a proof; deferred with C16 -->
 
 ^pf-cb-23-4
 
@@ -63,14 +63,14 @@ What are anticommuting "numbers", how does one differentiate and integrate with 
 > [!definition] Definition §CB.23.5: Left Derivative
 > The **left derivative** $\partial^L_i = \partial^L/\partial\theta_i$ is the linear map $\Lambda_n \to \Lambda_n$ with $\partial^L_i(\theta_iX) = X$ and $\partial^L_iX = 0$ for every $X$ in the subalgebra generated by the $\theta_j$, $j \ne i$; on a product, first move $\theta_i$ to the left end (with the signs of [[§CB.23 Grassmann Algebras#^thm-cb-23-4|Theorem §CB.23.4]]), then remove it.
 >
-> *Source (planned): Woit, Ch. 30 · [[§C5b.1 Canonical Quantization of the Dirac Field#^cau-c5b-1-3|§C5b.1, ★ Caution: Which side a Grassmann derivative acts from]]*
+> *Source (planned): Woit, Ch. 30 · [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-3|§C8.1, ★ Caution: Which side a Grassmann derivative acts from]]*
 
 ^def-cb-23-5
 
 > [!definition] Definition §CB.23.6: Right Derivative
 > The **right derivative** $\partial^R_i$ is defined likewise with $\theta_i$ moved to the right end: $\partial^R_i(X\theta_i) = X$, $\partial^R_iX = 0$ for $X$ free of $\theta_i$.
 >
-> *Source (planned): [[§C5b.1 Canonical Quantization of the Dirac Field#^cau-c5b-1-3|§C5b.1, ★ Caution: Which side a Grassmann derivative acts from]]*
+> *Source (planned): [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-3|§C8.1, ★ Caution: Which side a Grassmann derivative acts from]]*
 
 ^def-cb-23-6
 
@@ -85,23 +85,23 @@ What are anticommuting "numbers", how does one differentiate and integrate with 
 ^thm-cb-23-7
 
 > [!proof]- Proof (to be filled)
-> *To be filled (deferred with C11).*
-> <!-- searched: Woit qmbook §30.1 (Leibniz rule and repeated derivative zero stated for monomials, no proof); Srednicki §44, eqs. (44.5)–(44.6), (44.11) (left and right derivatives, n = 1 example) — no source with a proof; deferred with C11 -->
+> *To be filled (deferred with C16).*
+> <!-- searched: Woit qmbook §30.1 (Leibniz rule and repeated derivative zero stated for monomials, no proof); Srednicki §44, eqs. (44.5)–(44.6), (44.11) (left and right derivatives, n = 1 example) — no source with a proof; deferred with C16 -->
 
 ^pf-cb-23-7
 
-The course's graded bracket and the side of the derivative, in [[§C5b.1 Canonical Quantization of the Dirac Field|§C5b.1]]:
+The course's graded bracket and the side of the derivative, in [[§C8.1 Canonical Quantization of the Dirac Field|§C8.1]]:
 
-![[§C5b.1 Canonical Quantization of the Dirac Field#^cau-c5b-1-3]]
+![[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-3]]
 
-![[§C5b.1 Canonical Quantization of the Dirac Field#^def-c5b-1-4]]
+![[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4]]
 
 ## Berezin integration
 
 > [!definition] Definition §CB.23.8: Berezin Integral
 > The **Berezin integral** over $\theta_i$ is the left derivative: $\int d\theta_i\,f = \partial^L_if$ ([[§CB.23 Grassmann Algebras#^def-cb-23-5|Def. §CB.23.5]]); so $\int d\theta\,1 = 0$, $\int d\theta\,\theta = 1$. Multiple integrals are iterated, the rightmost $d\theta$ acting first: $\int d^n\theta\,f = \int d\theta_n\cdots\int d\theta_1\,f$, normalized by $\int d^n\theta\,\theta_1\theta_2\cdots\theta_n = 1$.
 >
-> *Source: P. Woit, Quantum Theory, Groups and Representations, §30.1 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf): $\int F\,d\xi_1\cdots d\xi_n = \frac{\partial}{\partial\xi_n}\cdots\frac{\partial}{\partial\xi_1}F$, the coefficient of $\xi_1\cdots\xi_n$ · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eq. (44.13) and below: $d^n\psi = d\psi_n\cdots d\psi_1$, $\int d\psi_i\,\psi_j = \delta_{ij}$ — the same orientation and normalization · to be matched to the course's conventions when C11 is written*
+> *Source: P. Woit, Quantum Theory, Groups and Representations, §30.1 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf): $\int F\,d\xi_1\cdots d\xi_n = \frac{\partial}{\partial\xi_n}\cdots\frac{\partial}{\partial\xi_1}F$, the coefficient of $\xi_1\cdots\xi_n$ · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eq. (44.13) and below: $d^n\psi = d\psi_n\cdots d\psi_1$, $\int d\psi_i\,\psi_j = \delta_{ij}$ — the same orientation and normalization · to be matched to the course's conventions when C16 is written*
 
 ^def-cb-23-8
 
@@ -146,7 +146,7 @@ The course's graded bracket and the side of the derivative, in [[§C5b.1 Canonic
 > **What the proof shows.**
 > - Only the top-degree component of $f$ matters; a linear substitution preserves degrees and multiplies the top monomial by $\det A$.
 > - Invertibility of $A$ was not used in the computation; it is needed only for the $\theta'$ to be generators again (so that $d^n\theta'$ is a Berezin integral of the same kind).
-> - Used next: the Gaussian integral (Theorem §CB.23.10) and, later, the fermionic path integral (QFT C11, Lecture 26; not yet written).
+> - Used next: the Gaussian integral (Theorem §CB.23.10) and, later, the fermionic path integral (QFT C16, Lecture 26; not yet written).
 
 ^pf-cb-23-9
 
@@ -159,16 +159,16 @@ The course's graded bracket and the side of the derivative, in [[§C5b.1 Canonic
 > \int\prod_{i=1}^n d\bar\theta_i\,d\theta_i\;\exp\Bigl(-\sum_{i,j}\bar\theta_iM_{ij}\theta_j\Bigr) = \det M .
 > $$
 >
-> *Source (planned): Woit, Ch. 30 (to be checked) · Peskin & Schroeder, §9.5 (to be checked when C11 is written) · written here*
+> *Source (planned): Woit, Ch. 30 (to be checked) · Peskin & Schroeder, §9.5 (to be checked when C16 is written) · written here*
 
 ^thm-cb-23-10
 
 > [!proof]- Proof (to be filled)
-> *To be filled with C11 (deferred). For $n = 1$: $e^{-m\bar\theta\theta} = 1 - m\bar\theta\theta$ and $\int d\bar\theta\,d\theta\,\bar\theta\theta = \partial^L_{\bar\theta}\partial^L_\theta(-\theta\bar\theta) = \partial^L_{\bar\theta}(-\bar\theta) = -1$, so the integral is $m$. Sourced proof for general $n$: M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eqs. (44.28)–(44.37), by the singular value decomposition of $M$ and the change of variables of [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]] applied to $\theta$ and $\bar\theta$ separately; Srednicki's form is $\int d^n\chi\,d^n\bar\chi\,e^{\chi^\dagger M\chi} = \det M$ with $d^n\chi\,d^n\bar\chi = d\chi_nd\bar\chi_n\cdots d\chi_1d\bar\chi_1$ (there $\int d\chi\,d\bar\chi\,\bar\chi\chi = +1$, here $\int d\bar\theta\,d\theta\,\bar\theta\theta = -1$; the opposite signs of the exponents compensate). Alternative route: expand the exponential; only $\frac{(-1)^n}{n!}(\bar\theta M\theta)^n = (-1)^n\det M\prod_i\bar\theta_i\theta_i$ reaches the top degree.*
+> *To be filled with C16 (deferred). For $n = 1$: $e^{-m\bar\theta\theta} = 1 - m\bar\theta\theta$ and $\int d\bar\theta\,d\theta\,\bar\theta\theta = \partial^L_{\bar\theta}\partial^L_\theta(-\theta\bar\theta) = \partial^L_{\bar\theta}(-\bar\theta) = -1$, so the integral is $m$. Sourced proof for general $n$: M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eqs. (44.28)–(44.37), by the singular value decomposition of $M$ and the change of variables of [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]] applied to $\theta$ and $\bar\theta$ separately; Srednicki's form is $\int d^n\chi\,d^n\bar\chi\,e^{\chi^\dagger M\chi} = \det M$ with $d^n\chi\,d^n\bar\chi = d\chi_nd\bar\chi_n\cdots d\chi_1d\bar\chi_1$ (there $\int d\chi\,d\bar\chi\,\bar\chi\chi = +1$, here $\int d\bar\theta\,d\theta\,\bar\theta\theta = -1$; the opposite signs of the exponents compensate). Alternative route: expand the exponential; only $\frac{(-1)^n}{n!}(\bar\theta M\theta)^n = (-1)^n\det M\prod_i\bar\theta_i\theta_i$ reaches the top degree.*
 > <!-- searched: Srednicki §44 (proof, convention differs; not short); Woit qmbook Ch. 30 (no Gaussian integral); PS §9.5 (scanned PDF, not checked) -->
 
 ^pf-cb-23-10
 
 > [!remark]- Connections
 > - Theorem §CB.23.2, 2 places Grassmann algebras at the degenerate end of the Clifford family: Clifford algebras quantize anticommuting variables ($\{\psi, \psi^\dagger\} = 1$, the canonical anticommutation relations, are a Clifford relation, Woit Ch. 28), Grassmann algebras are their classical limit.
-> - **Used in**: Definition §CB.23.5, Definition §CB.23.6 — the left and right derivatives that read a fermion vertex off the Lagrangian: [[§C6c.11 Feynman Rules from the Lagrangian|§C6c.11]] (cited in [[§C6c.11 Feynman Rules from the Lagrangian#^der-c6c-11-3|Derivation §C6c.11.3]]; Mathematical background). The ★ boxes of §C5b.1 embedded above use this vocabulary without citing it, so Definitions §CB.23.1–§CB.23.6 and Theorem §CB.23.7 are their mathematical home: [[§C5b.1 Canonical Quantization of the Dirac Field#^def-c5b-1-4|★ Def. §C5b.1.4]], [[§C5b.1 Canonical Quantization of the Dirac Field#^cau-c5b-1-3|§C5b.1, ★ Caution: Which side a Grassmann derivative acts from]], [[§C5b.1 Canonical Quantization of the Dirac Field#^thm-c5b-1-4|★ Theorem §C5b.1.4]]. Definition §CB.23.8–Theorem §CB.23.10 are for fermionic path integrals, QFT C11 (planned).
+> - **Used in**: Definition §CB.23.5, Definition §CB.23.6 — the left and right derivatives that read a fermion vertex off the Lagrangian: [[§C11.11 Feynman Rules from the Lagrangian|§C11.11]] (cited in [[§C11.11 Feynman Rules from the Lagrangian#^der-c11-11-3|Derivation §C11.11.3]]; Mathematical background). The ★ boxes of §C8.1 embedded above use this vocabulary without citing it, so Definitions §CB.23.1–§CB.23.6 and Theorem §CB.23.7 are their mathematical home: [[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]], [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-3|§C8.1, ★ Caution: Which side a Grassmann derivative acts from]], [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-4|★ Theorem §C8.1.4]]. Definition §CB.23.8–Theorem §CB.23.10 are for fermionic path integrals, QFT C16 (planned).

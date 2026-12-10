@@ -9,6 +9,8 @@ tags: [functional-analysis, math556, companion]
 
 *Companion — Thread: dimension. Why $|x\rangle$ is not a vector, and what $\int |x\rangle\langle x|\,dx$ means.*
 
+*Companion; not from lecture.*
+
 Physics also writes $\int |x\rangle\langle x|\,dx = \mathbf{1}$, with an uncountable family $\{|x\rangle\}_{x \in \mathbb{R}^n}$, while the energy eigenstates of a confined system form a countable basis. This section shows that there is no conflict in dimension, because the $|x\rangle$ are not vectors of the Hilbert space, and says what the continuous identity means.
 
 ## Every Orthonormal Set in L² is Countable
@@ -95,7 +97,7 @@ Orthonormal vectors are all at distance $\sqrt{2}$ from one another, so balls of
 
 > [!remark]- Connections
 > - The idealization this rules out is the delta function of ODEs, [[§30 Impulse Functions#^def-30-3|331 Def. §30.3]], defined there as a limit of unit pulses (with worked examples).
-> - Used in Quantum Field Theory: the same obstruction for a one-particle state of sharp momentum, which is not normalizable, and the wave packets and smeared fields that replace it — [[§C2a.4 Particles and Relativistic Normalization#^cau-c2a-4-1|QFT Caution: Plane-wave states are not normalizable]], [[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-5|QFT Theorem §C2a.4.5]], [[§C2a.4 Particles and Relativistic Normalization#^thm-c2a-4-7|QFT Theorem §C2a.4.7]].
+> - Used in Quantum Field Theory: the same obstruction for a one-particle state of sharp momentum, which is not normalizable, and the wave packets and smeared fields that replace it — [[§C3.4 Particles and Relativistic Normalization#^cau-c3-4-1|QFT Caution: Plane-wave states are not normalizable]], [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-5|QFT Theorem §C3.4.5]], [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-7|QFT Theorem §C3.4.7]].
 
 > [!remark] Remark: What $|x_0\rangle$ Would Have to Be
 > In Dirac notation a position eigenstate is characterized by $\langle x_0 | \varphi \rangle = \varphi(x_0)$, i.e. $(\varphi, |x_0\rangle) = \varphi(x_0)$. Proposition [[§59 Position Eigenstates and Continuous Resolutions#^prop-59-4|§59.4]] says no element of $L^2$ does this: the functional $\varphi \mapsto \varphi(x_0)$ is unbounded in the $L^2$ norm, so by the [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^thm-26-5|Riesz theorem]] it is not a bra, and $|x_0\rangle$ is not a ket. (Point evaluation is not even well defined on $L^2$, whose elements are functions up to sets of measure zero.) The “wavefunction” of $|x_0\rangle$ would be $\delta(x - x_0)$, and the physicists' normalization $\langle x | x' \rangle = \delta(x - x')$ in place of $1$ is the symptom. Proposition [[§59 Position Eigenstates and Continuous Resolutions#^prop-59-3|§59.3]] says the same thing from the operator side: multiplication by $x$ has no eigenvalues at all. In the terms of [[§49 The Resolvent and the Spectrum|§49]]: on $L^2[0,1]$ every $\lambda_0 \in [0,1]$ belongs to the continuous spectrum of multiplication by the variable, and none to the point spectrum (Example [[§49 The Resolvent and the Spectrum#^ex-49-4|§49.4]]).

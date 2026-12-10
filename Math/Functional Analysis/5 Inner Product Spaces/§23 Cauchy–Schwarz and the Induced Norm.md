@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: inner products — Thread: convexity. Every inner product induces a norm.*
 
+*Lectures 6 and 7.*
+
 ## The Cauchy–Schwarz Inequality
 
 > [!remark] Note: Notation

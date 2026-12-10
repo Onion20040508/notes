@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§26 Stabilizers and Fixed Points]] · ↑ [[· 6 Group Actions, Cosets, and Lagrange's Theorem]] · [[§28 Left and Right Cosets]] →
 
+*Stage: actions — The orbits of an action partition the set, and an action is transitive when there is only one orbit.*
+
 *Reference: Pinter Ch. 13, Ex. J.*
 
 > [!definition] Definition §27.1: Orbit
@@ -19,6 +21,8 @@ tags: [group-theory, math493]
 > the set of points reachable from $x$.
 >
 > *Source: WS 4*
+>
+> *Pinter: Chapter 13, Exercise J*
 
 ^def-27-1
 
@@ -35,7 +39,7 @@ tags: [group-theory, math493]
 >
 > for a right action, whose orbits are the sets $xG := \{ x \star g : g \in G \}$, it is written $X / G := \{ xG : x \in X \}$, like a quotient. The group is written on the side from which it acts. Example: the orbits of $O_3(\mathbb{R})$ on $\mathbb{R}^3$ are the spheres about the origin, including $\{0\}$ (WS 4.8, Proposition [[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-2|§32.2]] below), so $O_3 \backslash \mathbb{R}^3 \leftrightarrow \mathbb{R}_{\geq 0}$ via the radius.
 >
-> *Source: WS 4; lecture*
+> *Source: WS 4 · Lecture*
 
 ^def-27-2
 
@@ -57,6 +61,8 @@ tags: [group-theory, math493]
 > Let $G$ act on $X$ and $x, y \in X$. Then either $Gx = Gy$ or $Gx \cap Gy = \varnothing$. Hence $X$ is the disjoint union of the distinct orbits.
 >
 > *Source: WS 4.6*
+>
+> *Pinter: Chapter 13, Exercise J1; Chapter 12, Theorem*
 
 ^prop-27-1
 
@@ -80,6 +86,8 @@ tags: [group-theory, math493]
 > The relation “$x \sim y$ iff $y = g \star x$ for some $g \in G$” is an [[§24 Equivalence Relations and Partitions#^def-24-1|equivalence relation]] on $X$, and its equivalence classes are the orbits.
 >
 > *Source: PS 3.3*
+>
+> *Pinter: Chapter 13, Exercise J1*
 
 ^prop-27-2
 

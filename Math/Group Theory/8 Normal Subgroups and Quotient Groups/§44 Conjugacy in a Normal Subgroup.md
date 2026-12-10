@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§43 Simple Groups]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§45 S₃, S₄, A₄ and A₅]] →
 
+*Stage: quotients — Two elements of a normal subgroup $N$ that are conjugate in $G$ need not be conjugate in $N$. A criterion says exactly when they are, and it explains how the conjugacy classes of $S_5$ split in $A_5$.*
+
 *Source: Problem Set 5, Problem 2. PS 5 writes $Z_G(g)$ for the centralizer $C_G(g)$ ([[§34 Conjugation as an Action and the Class Equation#^def-34-1|Def. §34.1]]).*
 
 Two elements of a [[§38 Normal Subgroups#^def-38-1|normal subgroup]] $N$ that are conjugate in $G$ need not be conjugate in $N$: conjugating within $N$ allows fewer conjugators. The criterion below says exactly when they are, and explains how a conjugacy class of $S_5$ splits in $A_5$.
@@ -64,7 +66,7 @@ Two elements of a [[§38 Normal Subgroups#^def-38-1|normal subgroup]] $N$ that a
 >
 > With the identity this gives $1 + 20 + 15 + 12 + 12 = 60$, the worksheet's table.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-44-1
 

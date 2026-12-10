@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: functionals. Hahn–Banach with a multiple of the norm as dominating function: there are enough bounded functionals to compute norms and distances, and the dual of $\ell^p$ is $\ell^{p'}$.*
 
+*Lecture 13.*
+
 Recall ([[§31 Dual Spaces|§31]]) that for a normed linear space $X$ over $\mathbb{F} = \mathbb{R}$ or $\mathbb{C}$ the [[§31 Dual Spaces#^def-31-1|dual space]] $X'$ consists of the bounded linear functionals $\ell : X \to \mathbb{F}$, with
 
 $$

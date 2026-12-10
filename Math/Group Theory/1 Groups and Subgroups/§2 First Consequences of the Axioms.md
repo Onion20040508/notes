@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§1 The Definition of a Group]] · ↑ [[· 1 Groups and Subgroups]] · [[§3 Basic Examples of Groups]] →
 
+*Stage: groups — What the axioms alone give: cancellation, a unique identity and unique inverses, $(gh)^{-1} = h^{-1}g^{-1}$, one-sided inverses being enough, and unique solutions of $ax = b$, so every row and column of a group table is a permutation.*
+
 *Source: WS 1.1–1.4*
 
 *Reference: Pinter Ch. 4, Thms. 1–3.*
@@ -17,6 +19,8 @@ tags: [group-theory, math493]
 > 2. **(Mixed hypothesis — the worksheet's second part)** If $g h_1 = h_2 g$, then $h_2 = g h_1 g^{-1}$. In general this does *not* force $h_1 = h_2$ (see the example [[§2 First Consequences of the Axioms#^ex-2-1|The Mixed Hypothesis Does Not Cancel]], below); rather, $h_1 = h_2$ holds if and only if $g h_1 = h_1 g$, i.e. iff $g$ and $h_1$ commute.
 >
 > *Source: WS 1.1*
+>
+> *Pinter: Chapter 4, Theorem 1 (part 1)*
 
 ^prop-2-1
 
@@ -77,6 +81,8 @@ tags: [group-theory, math493]
 > $G$ contains exactly one element $e$ obeying condition (1) of the [[§1 The Definition of a Group#^def-1-1|definition of a group]].
 >
 > *Source: WS 1.2*
+>
+> *Pinter: Chapter 4*
 
 ^prop-2-2
 
@@ -96,6 +102,8 @@ tags: [group-theory, math493]
 > For each $g \in G$, there is exactly one element $g^{-1} \in G$ obeying condition (2) of the [[§1 The Definition of a Group#^def-1-1|definition of a group]].
 >
 > *Source: WS 1.3*
+>
+> *Pinter: Chapter 4*
 
 ^prop-2-3
 
@@ -126,6 +134,8 @@ tags: [group-theory, math493]
 > For all $g, h \in G$:  $(gh)^{-1} = h^{-1} g^{-1}$.
 >
 > *Source: WS 1.4*
+>
+> *Pinter: Chapter 4, Theorem 3(i)*
 
 ^prop-2-4
 
@@ -150,7 +160,9 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §2.5: Inverse of a Product of $n$ Elements
 > For $g_1, \ldots, g_n \in G$:  $(g_1 g_2 \cdots g_n)^{-1} = g_n^{-1} \cdots g_2^{-1} g_1^{-1}$.
 >
-> *Source: WS 1.4; the n-fold case not from class*
+> *Source: WS 1.4 · the n-fold case not from lecture*
+>
+> *Pinter: Chapter 4*
 
 ^cor-2-5
 
@@ -164,7 +176,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Socks and Shoes
 > The order reversal is forced in non-abelian groups: to undo “put on socks, then shoes,” remove shoes first.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-2-3
 
@@ -173,7 +185,7 @@ tags: [group-theory, math493]
 > 1. If $ab = e$, then $b = a^{-1}$ and $a = b^{-1}$. Consequently $ab = e$ implies $ba = e$.
 > 2. $(a^{-1})^{-1} = a$.
 >
-> *Source: cf. Pinter Ch. 4, Thm. 2–3*
+> *Pinter: Chapter 4, Theorem 2, Theorem 3(ii) and Exercise D1*
 
 ^prop-2-6
 
@@ -189,7 +201,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Why One-Sided Suffices Here but Not in General
 > In a group, checking $ab = e$ alone certifies $b = a^{-1}$; the other equation $ba = e$ comes free. This is special to groups (it uses that $a$ already *has* a two-sided inverse). In monoids — e.g. functions $X \to X$ under composition for infinite $X$ — a one-sided inverse need not be two-sided (Example [[§2 First Consequences of the Axioms#^ex-2-2|§2.2]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-2-4
 
@@ -202,7 +214,7 @@ tags: [group-theory, math493]
 >
 > **No right inverse.** Suppose $r \colon \mathbb{N} \to \mathbb{N}$ satisfied $s \circ r = \operatorname{id}_{\mathbb{N}}$. Then $n_0 = s(r(n_0)) = r(n_0) + 1 \geq n_0 + 1$, a contradiction. In particular the left inverse $t$ is not two-sided: $s(t(n_0)) = n_0 + 1 \neq n_0$, so $s \circ t \neq \operatorname{id}_{\mathbb{N}}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-2-2
 
@@ -216,7 +228,7 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §2.7: Unique Solvability of Linear Equations
 > Let $a, b \in G$. The equation $ax = b$ has exactly one solution $x \in G$, namely $x = a^{-1} b$; and $xa = b$ has exactly one solution, namely $x = b a^{-1}$.
 >
-> *Source: cf. Pinter Ch. 4*
+> *Pinter: Chapter 4, Theorem 1 and Exercise B6*
 
 ^prop-2-7
 
@@ -230,7 +242,9 @@ tags: [group-theory, math493]
 > [!theorem] Corollary §2.8: Latin Square Property
 > In the multiplication table of a finite group, every element appears exactly once in each row and exactly once in each column; that is, the table is a *Latin square*.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 4, Exercise F2 (rows)*
 
 ^cor-2-8
 

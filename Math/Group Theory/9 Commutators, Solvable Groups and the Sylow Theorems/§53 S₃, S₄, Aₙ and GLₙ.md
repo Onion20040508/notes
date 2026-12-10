@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§52 The Jordan–Hölder Theorem]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§54 p-Groups and Sylow Subgroups]] →
 
+*Stage: structure — The running examples so far gathered group by group: characters and commutators of $S_3$, $S_4$, $A_4$, $A_n$ and $GL_n$, which of them are solvable, and their composition factors.*
+
 *The recurring groups as Chapter 9 saw them: characters take values in abelian groups, so they cannot separate conjugates and they kill commutators; the solvable groups are those built from abelian pieces; and composition series break any finite group into simple pieces, the composition factors. Each part gathers the chapter's items about one group, in order.*
 
 ## The Symmetric Group S₃

@@ -72,7 +72,7 @@ The main results of [[§41 The Open Mapping Theorem and Its Consequences|§41]] 
 > [!theorem] Corollary §42.3: The General Form Forces $M$ Onto
 > Let $X$ be a Banach space, $Y$ a normed linear space, and $M \in \mathcal{L}(X, Y)$ with $R(M)$ of the second category in $Y$. Then $M$ is onto. Together with Theorem [[§42 Uniform Boundedness and Approximation#^thm-42-2|§42.2]]: *if $X$ is Banach and $R(M)$ is of the second category, then $M$ is onto and open.*
 >
-> *Source: not from lecture · HW9, Problem 4 (for $Y$ Banach) · filled in*
+> *Source: HW9, Problem 4 (for $Y$ Banach) · not from lecture · filled in*
 
 ^cor-42-3
 

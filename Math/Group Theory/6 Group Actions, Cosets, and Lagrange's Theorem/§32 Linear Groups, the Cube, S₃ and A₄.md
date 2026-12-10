@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§31 G Acting on Coset Spaces]] · ↑ [[· 6 Group Actions, Cosets, and Lagrange's Theorem]] · [[§33 Conjugacy Classes]] →
 
+*Stage: actions — Actions in examples: $GL_3(\mathbb{R})$ and $O_3(\mathbb{R})$ on $\mathbb{R}^3$, and the rotations of the cube, whose group is $S_4$. The section then gathers the chapter's facts about $S_3$, $S_4$, $A_4$, $K$, $U_n$, $GL_n$ and the cube.*
+
 *Reference: Not treated in Pinter.*
 
 > [!theorem] Proposition §32.1: $GL_3(\mathbb{R})$ Acting on $\mathbb{R}^3$
@@ -32,7 +34,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: $GL_3$ versus $O_3$
 > Both stabilizers are “matrices with first column $e_1$,” but in $O_3$ orthonormality of the columns additionally forces the first *row* to be $(1,0,0)$, killing the block $b$ and restricting $B$ to $O_2$. Correspondingly the $GL_3$-orbit of $e_1$ is all nonzero vectors, while the $O_3$-orbit is only the unit sphere: a smaller group has smaller orbits and, by [[§30 Orbit–Stabilizer#^thm-30-3|orbit–stabilizer]], the two effects are linked through $|G| = |Gx|\cdot|\operatorname{Stab}(x)|$ (here in the infinite form $G/\operatorname{Stab}(x) \leftrightarrow Gx$).
 >
-> *Source: WS 4.7; WS 4.8*
+> *Source: WS 4.7 · WS 4.8*
 
 ^rem-32-1
 
@@ -138,7 +140,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Choosing the Set $X$
 > The first three rows are orbits of the action on the cube itself, $X = C$; the fourth is not, since no point of $C$ “is” a colour — the colour row uses a different set, $X = \{\text{the three colours}\}$. A group does not come with one set attached: the same $G$ acts on many sets, and each choice exposes different structure. Different orbits of a single action also behave differently, which is why the worksheet asks about three separate points rather than about “the orbit of the cube”.
 >
-> *Source: WS 4.9; lecture 9/18; attribution uncertain*
+> *Source: WS 4.9 · Lecture 8 · attribution uncertain*
 
 ^rem-32-2
 
@@ -159,14 +161,14 @@ tags: [group-theory, math493]
 > [!example] Example §32.1: A Non-Faithful Action: Colours
 > The action on the three colours (pairs of opposite faces) is not faithful: every $180^\circ$ rotation about a face axis carries each pair of opposite faces to itself, so these non-identity rotations lie in the kernel of $G \to S_3$.
 >
-> *Source: lecture 9/18; attribution uncertain*
+> *Source: Lecture 8 · attribution uncertain*
 
 ^ex-32-1
 
 > [!theorem] Theorem §32.5: The Rotation Group of the Cube Is $S_4$
 > The action of the rotation group $G$ of the cube on its four body diagonals gives an isomorphism $G \cong S_4$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^thm-32-5
 
@@ -201,7 +203,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: The Cleanest Description
 > The identification $G \cong S_4$ is the cleanest description of the rotation group. In the other direction, the representation $V_3$ of $S_4$ lets $S_4$ act by the $24$ rotations of the cube, by explicit matrices (Example [[§73 The Character Table of S₄#^ex-73-3|§73.3]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-32-3
 

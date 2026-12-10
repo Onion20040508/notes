@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Thread: convexity. A norm is a symmetric gauge (Proposition [[§11 Normed Linear Spaces#^prop-11-1|§11.1]]); with it come distance, convergence and closed sets.*
 
+*Lecture 4.*
+
 > [!remark] Note: Notation
 > On the board norms are written $|x|$. These notes use $\|x\|$, reserving $|\cdot|$ for the modulus of a scalar; the two appear side by side in the homogeneity axiom.
 

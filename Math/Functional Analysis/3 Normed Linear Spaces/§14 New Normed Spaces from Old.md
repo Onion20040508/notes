@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Thread: dimension. In finite dimensions all norms are equivalent (Theorem [[§14 New Normed Spaces from Old#^thm-14-4|§14.4]]); subspaces, direct sums and quotients acquire norms.*
 
+*Lecture 4.*
+
 The constructions of [[· 1 Linear Spaces|Chapter 1]] — subspaces, direct sums, quotients — each acquire a natural norm. The first two are immediate; the quotient requires a hypothesis and a proof.
 
 ## Equivalent Norms

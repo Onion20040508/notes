@@ -7,13 +7,17 @@ tags: [group-theory, math493]
 ---
 ← [[§9 Unique Factorization and the Chinese Remainder Theorem]] · ↑ [[· 3 Permutations]] · [[§11 Disjoint Cycle Decomposition]] →
 
+*Stage: groups — Two-line notation and cycle notation for permutations, with $S_3$ written out in full as the first non-abelian group. Products are composed right factor first.*
+
 *Reference: Pinter Ch. 7, Ch. 8.*
 
 > [!definition] Definition §10.1: Two-Line Notation
 > A permutation $\sigma \in S_n$ is determined by the list $\sigma(1), \ldots, \sigma(n)$. **Two-line notation** records this as
 > $\sigma = \begin{pmatrix} 1 & 2 & \cdots & n \\ \sigma(1) & \sigma(2) & \cdots & \sigma(n) \end{pmatrix}$.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 6*
 
 ^def-10-1
 
@@ -23,7 +27,9 @@ tags: [group-theory, math493]
 > [!definition] Definition §10.2: Cycle Notation
 > **Cycle notation** writes $(a_1\ a_2\ \cdots\ a_r)$ for the permutation sending $a_1 \mapsto a_2 \mapsto \cdots \mapsto a_r \mapsto a_1$ and fixing every other element, where $a_1, \ldots, a_r$ are distinct; such a permutation is an **$r$-cycle**, and a $2$-cycle $(a\ b)$ is called a **transposition**. The identity is written $e$ (Worksheet 1 writes $1$; some authors write $()$). A cycle can be started at any of its entries: $(1\,2\,3) = (2\,3\,1) = (3\,1\,2)$.
 >
-> *Source: WS 2; board 9/2*
+> *Source: WS 2 · Lecture 2, board*
+>
+> *Pinter: Chapter 8*
 
 ^def-10-2
 
@@ -79,7 +85,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Convention Warning
 > “Right factor first” is the function-composition convention used in this course: the operation on $S_n$ is defined by $(f \circ g)(j) = f(g(j))$, and $(1\,2)(2\,3) = (1\,2\,3)$ is computed by applying $(2\,3)$ first. Some authors — particularly in combinatorics — compose left to right, writing $x^{\sigma\tau} = (x^\sigma)^\tau$; under that convention every product above is reversed, e.g. $(1\,2)(2\,3)$ would equal $(1\,3\,2)$. When reading any source on permutations, locate its convention before trusting a single computation.
 >
-> *Source: lecture 9/2; the other convention not from class*
+> *Source: Lecture 2 · the other convention not from lecture*
 
 ^rem-10-1
 

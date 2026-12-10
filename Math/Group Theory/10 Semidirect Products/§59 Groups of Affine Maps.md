@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§58 Semidirect Products]] · ↑ [[· 10 Semidirect Products]] · [[§60 Groups of Order pq as Semidirect Products]] →
 
+*Stage: structure — Groups of affine maps $x \mapsto gx + \lambda$ are semidirect products: the translations form the normal subgroup and the linear parts act on them. Examples are the affine group, the symmetries of $\mathbb{Z}$ in $\mathbb{R}$, and a wallpaper group.*
+
 *Source: Problem Set 9, Problem 9.5 (submitted). The examples after the proposition are not from class.*
 
 Semidirect products appear concretely as groups of affine maps $x \mapsto gx + \lambda$ of a vector space: the translations form the normal subgroup, and the linear parts act on them.
@@ -114,7 +116,7 @@ The injectivity step shows that an element of $\Gamma$ determines its pair: $\la
 >
 > 3. $\Gamma$ is the internal semidirect product of $T$ and $G_0$ (Definition [[§58 Semidirect Products#^def-58-1|§58.1]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^prop-59-2
 
@@ -156,14 +158,14 @@ By (2), the conjugation action of $G_0$ on $T$ (Proposition [[§58 Semidirect Pr
 >
 > with $-1$ acting by $x \mapsto -x$, as in Example [[§58 Semidirect Products#^ex-58-4|§58.4]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-59-1
 
 > [!example] Example §59.2: The Symmetries of $\mathbb{Z}$ in $\mathbb{R}$
 > Take $V = \mathbb{R}$, $G = \{\pm 1\} \subseteq GL_1(\mathbb{R})$ and $L = \mathbb{Z}$, so that $\pm\mathbb{Z} = \mathbb{Z}$. Then $\Gamma$ consists of the translations $x \mapsto x + n$ and the maps $x \mapsto -x + n$, $n \in \mathbb{Z}$. The map $x \mapsto -x + n$ is the reflection of $\mathbb{R}$ in the point $n/2$, since it fixes $n/2$ and sends $n/2 + t$ to $n/2 - t$. By Proposition [[§59 Groups of Affine Maps#^prop-59-1|§59.1]], $\Gamma \cong \mathbb{Z} \rtimes \mathbb{Z}/2\mathbb{Z}$, with the generator of $\mathbb{Z}/2\mathbb{Z}$ acting by $n \mapsto -n$. This group is not abelian. By Proposition [[§59 Groups of Affine Maps#^prop-59-2|§59.2]](2), conjugating the translation $t(x) = x + 1$ by the reflection $s(x) = -x$ gives $sts^{-1} = t^{-1}$, the translation by $-1$. These are the symmetries of the integer points of the line, the infinite analogue of the symmetries of a regular polygon.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-59-2
 
@@ -196,7 +198,7 @@ By (2), the conjugation action of $G_0$ on $T$ (Proposition [[§58 Semidirect Pr
 >
 > the lattice points and the centres of the two kinds of triangles of the lattice, those pointing up and those pointing down.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-59-3
 

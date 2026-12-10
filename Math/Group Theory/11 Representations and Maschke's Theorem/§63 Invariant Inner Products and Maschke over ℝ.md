@@ -58,7 +58,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!theorem] Proposition §63.1: Direct Sum of a Subspace and Its Orthogonal Complement
 > Let $W$ be a finite-dimensional real vector space with an inner product and $U \subseteq W$ a subspace. Then $W = U \oplus U^\perp$.
 >
-> *Source: WS 14.4; board 11/4*
+> *Source: WS 14.4 · Lecture 27, board*
 
 ^prop-63-1
 
@@ -98,7 +98,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!theorem] Proposition §63.2: Orthogonal Complements of Subrepresentations
 > Let $W$ be a real representation of $G$ with an inner product preserved by $G$ (Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-3|§63.3]]), and let $U$ be a subrepresentation. Then $U^\perp$ is a subrepresentation.
 >
-> *Source: WS 14.5; board 11/4*
+> *Source: WS 14.5 · Lecture 27, board*
 
 ^prop-63-2
 
@@ -123,7 +123,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 ^cor-63-3
 
 > [!proof]+ Proof
-> *(Lecture 11/4.)* $W = U \oplus U^\perp$ by Proposition [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-1|§63.1]], and $U^\perp$ is a subrepresentation by Proposition [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-2|§63.2]].
+> *(Lecture 27.)* $W = U \oplus U^\perp$ by Proposition [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-1|§63.1]], and $U^\perp$ is a subrepresentation by Proposition [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-2|§63.2]].
 
 ^pf-63-3
 
@@ -134,7 +134,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!remark] Remark: Physical Meaning
 > That $G$ preserves an inner product means that $G$ acts by orthogonal matrices, which preserve lengths and angles: a natural condition for symmetries of objects in space. The lecture noted that physicists also meet symmetries of space-time, which preserve a form that is not positive definite. The remaining step is to show that for a *finite* group such an inner product always exists, even if the given one is not preserved.
 >
-> *Source: lecture 11/4*
+> *Source: Lecture 27*
 
 ^rem-63-1
 
@@ -154,7 +154,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!theorem] Proposition §63.4: Averaging Gives an Inner Product
 > $\langle\ ,\ \rangle$ (Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-4|§63.4]]) is an inner product on $W$.
 >
-> *Source: WS 14.7; presented by students 11/6*
+> *Source: WS 14.7 · presented by students in Lecture 28*
 
 ^prop-63-4
 
@@ -182,7 +182,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!theorem] Proposition §63.5: $G$ Preserves the Averaged Inner Product
 > $\langle hv, hw \rangle = \langle v, w \rangle$ for all $h \in G$ and $v, w \in W$.
 >
-> *Source: WS 14.8; presented by a student 11/6*
+> *Source: WS 14.8 · presented by a student in Lecture 28*
 
 ^prop-63-5
 
@@ -199,7 +199,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 
 ^pf-63-5
 
-**Transcription note (board 11/6).** The handwritten notes write $\langle g'u, g'v \rangle = \sum_{g} \langle g'gu, g'gv \rangle = \sum_{k} \langle ku, kv \rangle$, with the new brackets inside the sum and the bijection $g \mapsto hg$. By Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-4|§63.4]] the terms are $\big((gg')u, (gg')v\big)$, with the original inner product, and the re-indexing uses right multiplication by $g'$; left multiplication is also a bijection of $G$, but it is not the one that occurs here.
+**Transcription note (Lecture 28, board).** The handwritten notes write $\langle g'u, g'v \rangle = \sum_{g} \langle g'gu, g'gv \rangle = \sum_{k} \langle ku, kv \rangle$, with the new brackets inside the sum and the bijection $g \mapsto hg$. By Definition [[§63 Invariant Inner Products and Maschke over ℝ#^def-63-4|§63.4]] the terms are $\big((gg')u, (gg')v\big)$, with the original inner product, and the re-indexing uses right multiplication by $g'$; left multiplication is also a bijection of $G$, but it is not the one that occurs here.
 
 ![[m493-60-4.svg]]
 
@@ -208,14 +208,14 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!remark] Remark: Symmetrizing
 > Propositions [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-4|§63.4]] and [[§63 Invariant Inner Products and Maschke over ℝ#^prop-63-5|§63.5]] are an instance of a general *symmetrizing* construction: given something with less symmetry than wanted, add it up over the group (in other contexts, multiply or average it), and the result is invariant. They also show the benefit of treating symmetric bilinear forms as objects in their own right, rather than always working with one favourite dot product: the inner product that does the work here is not the one chosen at the start.
 >
-> *Source: lecture 11/6*
+> *Source: Lecture 28*
 
 ^rem-63-2
 
 > [!theorem] Corollary §63.6: Maschke's Theorem over $\mathbb{R}$
 > Let $G$ be finite and $W$ a finite-dimensional real representation of $G$. Every subrepresentation $U$ of $W$ has a complementary subrepresentation $V$, with $W = U \oplus V$.
 >
-> *Source: WS 14; lecture 11/6*
+> *Source: WS 14 · Lecture 28*
 
 ^cor-63-6
 
@@ -231,7 +231,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > [!theorem] Corollary §63.7: Finite Groups Act by Orthogonal Matrices
 > Let $G$ be a finite group and $W$ a finite-dimensional real representation of $G$. Then $G$ preserves some inner product on $W$, and in a suitable basis every $\rho(g)$ is an orthogonal matrix: $M^T M = I$. In words: a finite group may always be taken to act by rotations and reflections.
 >
-> *Source: lecture 11/6*
+> *Source: Lecture 28*
 
 ^cor-63-7
 
@@ -266,7 +266,7 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > $(1\,2)$ swaps the first two coordinates, so it negates $b_1$ and fixes $b_2$: it is the reflection in the line $\mathbb{R}b_2$. For $(1\,2\,3)$, which sends $(x_1, x_2, x_3)$ to $(x_3, x_1, x_2)$: $gb_1 = \tfrac{1}{\sqrt2}(0, 1, -1) = -\tfrac12 b_1 + \tfrac{\sqrt3}{2} b_2$ and $gb_2 = \tfrac{1}{\sqrt6}(-2, 1, 1) = -\tfrac{\sqrt3}{2} b_1 - \tfrac12 b_2$ (the coefficients are the dot products with $b_1$ and $b_2$), so $(1\,2\,3)$ is the rotation by $120^\circ$.
 > *$S_3$ thread:* previous Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-1|§62.1]]; next Example [[§65 Simple Representations#^ex-65-1|§65.1]].
 >
-> *Source: lecture 11/6; the matrices not from class*
+> *Source: Lecture 28 · the matrices not from lecture*
 
 ^ex-63-1
 
@@ -278,6 +278,6 @@ Over $\mathbb{R}$, Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's T
 > - *Other fields.* Maschke's theorem in full (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]) needs only $|G| \neq 0$ in $k$; for $S_3$, of order $6$, this excludes the fields of characteristic $2$ and $3$. Its proof (Problem Set 9) averages an idempotent instead of an inner product, and Examples [[§62 Direct Sums and Maschke's Theorem#^ex-62-3|§62.3]] and [[§62 Direct Sums and Maschke's Theorem#^ex-62-4|§62.4]] show what goes wrong for an infinite group or when $|G| = 0$ in $k$ (both in [[§62 Direct Sums and Maschke's Theorem|§62]]).
 > - *Compact Lie groups.* Beyond this course, which has no manifold prerequisite: for a compact [[§60 Lie Groups and Left-Invariant Vector Fields#^def-60-1|Lie group]] the same proof works, with the sum over $G$ replaced by an integral over $G$ against an invariant measure.
 >
-> *Source: lecture 11/6*
+> *Source: Lecture 28*
 
 ^rem-63-3

@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Thread: completeness. Cauchy sequences, Banach spaces, and the completion.*
 
+*Lecture 4.*
+
 ## Complete Spaces and Banach Spaces
 
 > [!definition] Definition §12.1: Complete Metric Space

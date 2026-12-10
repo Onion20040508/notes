@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§50 Composition Series]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§52 The Jordan–Hölder Theorem]] →
 
-*Source: Worksheet 12, WS 12.1–12.3 (Wed Oct 28) and WS 12.4–12.5 (Fri Oct 30), with the lectures of both days. The approach is taken from Ravi Vakil's *Foundations of Algebraic Geometry* (WS 12). Everything here prepares the proof of the Jordan–Hölder theorem in [[§52 The Jordan–Hölder Theorem|§52]].*
+*Stage: structure — Two composition series of $G$ are intersected into a grid of subgroups, and the quotients along its edges are compared square by square. This is the machinery for the proof of the Jordan–Hölder theorem.*
+
+*Source: Worksheet 12, WS 12.1–12.3 (Lecture 24) and WS 12.4–12.5 (Lecture 25), with the lectures of both days. The approach is taken from Ravi Vakil's *Foundations of Algebraic Geometry* (WS 12). Everything here prepares the proof of the Jordan–Hölder theorem in [[§52 The Jordan–Hölder Theorem|§52]].*
 
 Throughout this section, $G$ is a group with two composition series (Definition [[§50 Composition Series#^def-50-2|§50.2]])
 
@@ -26,14 +28,14 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 >
 > arranged in a rectangular grid as on the worksheet: $i$ increasing to the right (east) and $j$ increasing upwards (north), so $Z_{00}$ is the bottom left corner and $Z_{mn} = G$ the top right.
 >
-> *Source: WS 12; lecture 10/28*
+> *Source: WS 12 · Lecture 24*
 
 ^def-51-1
 
 > [!theorem] Lemma §51.1: Intersections in the Grid
 > $Z_{ab} \cap Z_{cd} = Z_{\min(a,c)\,\min(b,d)}$. In particular $Z_{i0} = Z_{0j} = \{e\}$, $Z_{in} = X_i$ and $Z_{mj} = Y_j$.
 >
-> *Source: WS 12; lecture 10/28*
+> *Source: WS 12 · Lecture 24*
 
 ^lem-51-1
 
@@ -52,7 +54,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 > [!proof]+ Proof
 > *Idea:* conjugating by $z \in X_i \cap Y_j$ preserves $X_{i-1}$ (normal in $X_i$) and $Y_j$ (a group containing $z$).
 >
-> *(Worksheet session 10/28.)* Let $z \in Z_{ij} = X_i \cap Y_j$ and $w \in Z_{(i-1)j} = X_{i-1} \cap Y_j$. Then $zwz^{-1} \in X_{i-1}$, because $X_{i-1} \trianglelefteq X_i$ and $z \in X_i$; and $zwz^{-1} \in Y_j$, because $z, w \in Y_j$. So $zwz^{-1} \in Z_{(i-1)j}$. The second statement is symmetric.
+> *(the worksheet session of Lecture 24.)* Let $z \in Z_{ij} = X_i \cap Y_j$ and $w \in Z_{(i-1)j} = X_{i-1} \cap Y_j$. Then $zwz^{-1} \in X_{i-1}$, because $X_{i-1} \trianglelefteq X_i$ and $z \in X_i$; and $zwz^{-1} \in Y_j$, because $z, w \in Y_j$. So $zwz^{-1} \in Z_{(i-1)j}$. The second statement is symmetric.
 
 ^pf-51-2
 
@@ -65,7 +67,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 >
 > A trivial $H_{ij}$ or $V_{ij}$ means that the two groups at the ends of the edge are equal; the worksheet labels such an edge “$=$”.
 >
-> *Source: WS 12; lecture 10/28*
+> *Source: WS 12 · Lecture 24*
 
 ^def-51-2
 
@@ -90,7 +92,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 > [!proof]+ Proof
 > *Idea:* the bottom row and left column are trivial, the right column and top row are the two series.
 >
-> *(Worksheet session 10/28.)* By Lemma [[§51 The Grid of Intersections#^lem-51-1|§51.1]], $Z_{i0} = \{e\}$ and $Z_{mj} = Y_j$, so the first path is $\{e\}, \ldots, \{e\}$ ($m + 1$ times) followed by $Y_1, \ldots, Y_n$: its quotients are trivial $m$ times, then $Y_j/Y_{j-1} = T_j$, each simple. The second is symmetric, with $Z_{0j} = \{e\}$ and $Z_{in} = X_i$.
+> *(the worksheet session of Lecture 24.)* By Lemma [[§51 The Grid of Intersections#^lem-51-1|§51.1]], $Z_{i0} = \{e\}$ and $Z_{mj} = Y_j$, so the first path is $\{e\}, \ldots, \{e\}$ ($m + 1$ times) followed by $Y_1, \ldots, Y_n$: its quotients are trivial $m$ times, then $Y_j/Y_{j-1} = T_j$, each simple. The second is symmetric, with $Z_{0j} = \{e\}$ and $Z_{in} = X_i$.
 
 ^pf-51-3
 
@@ -103,7 +105,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 >
 > Similarly, with the roles of $X$ and $Y$ exchanged: $V_{(i-1)j}$ injects into $V_{ij}$ as a normal subgroup, and in each row $j$ there is $i_0$ with $V_{ij}$ trivial for $i < i_0$ and $V_{ij} \cong T_j$ for $i \geq i_0$.
 >
-> *Source: WS 12.3; board 10/28*
+> *Source: WS 12.3 · Lecture 24, board*
 
 ^prop-51-4
 
@@ -151,7 +153,7 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 >
 > By Proposition [[§51 The Grid of Intersections#^prop-51-4|§51.4]], a nontrivial bottom edge forces a nontrivial top edge, and a nontrivial left edge forces a nontrivial right edge. So (bottom, top) is $(=, =)$, $(=, S_i)$ or $(S_i, S_i)$, and (left, right) is $(=, =)$, $(=, T_j)$ or $(T_j, T_j)$: a priori there are $3 \times 3 = 9$ kinds of square, drawn below.
 >
-> *Source: WS 12.4–12.5; lecture 10/30*
+> *Source: WS 12.4–12.5 · Lecture 25*
 
 ^rem-51-2
 
@@ -169,14 +171,14 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 >
 > In words: across one square, the horizontal edges cannot change from trivial to $S_i$ unless the vertical edges also change from trivial to $T_j$, and conversely. (Worksheet hint: think about $Z_{ij}/Z_{(i-1)(j-1)} = D/A$.)
 >
-> *Source: WS 12.4; lecture 10/30*
+> *Source: WS 12.4 · Lecture 25*
 
 ^prop-51-5
 
 > [!proof]+ Proof
 > *Idea:* in (a), $D/A$ is the simple group $T_j$, and $C$ gives a normal subgroup $C/A$ of it that is neither trivial nor everything; (b) is the mirror image, and (c), (d) are degenerate.
 >
-> *(Board 10/30.)* Throughout, a trivial quotient means equal groups: $B/A$ trivial means $B = A$, and so on.
+> *(Lecture 25, board.)* Throughout, a trivial quotient means equal groups: $B/A$ trivial means $B = A$, and so on.
 >
 > **(a), Step 1: $D/A$ is simple.** Since $B = A$, the quotient $D/A$ is the quotient $D/B$, which is $T_j$, a simple group.
 >
@@ -209,21 +211,21 @@ with simple quotients $S_i = X_i/X_{i-1}$ and $T_j = Y_j/Y_{j-1}$.
 >
 > so $|S_i| = 1$, impossible for a simple group. The quotient argument above works for infinite groups too. One can also compare $(D/A)/(B/A) \cong D/B$ and $(D/A)/(C/A) \cong D/C$ (Third Isomorphism Theorem, Theorem [[§42 The Correspondence and Third Isomorphism Theorems#^thm-42-6|§42.6]]), which is the same argument in other words. In the crossing square the count gives only $|S_i| = |T_j|$: this suggests the isomorphism of the next proposition, but does not prove it.
 >
-> *Source: lecture 10/30*
+> *Source: Lecture 25*
 
 ^rem-51-3
 
 > [!theorem] Proposition §51.6: The Crossing Square
 > Suppose a square has bottom and left edges trivial ($B = A$ and $C = A$), top edge $D/C \cong S_i$ and right edge $D/B \cong T_j$: the crossing square (v). Then $S_i \cong T_j$. (Worksheet hint: think about $Z_{ij}/Z_{(i-1)(j-1)}$.)
 >
-> *Source: WS 12.5; lecture 10/30*
+> *Source: WS 12.5 · Lecture 25*
 
 ^prop-51-6
 
 > [!proof]+ Proof
 > *Idea:* the two trivial edges say that $A$, $B$ and $C$ are one subgroup, so the two nontrivial edges are literally the same quotient.
 >
-> *(Board 10/30.)* Since $B = A$ and $C = A$, the three corners $A$, $B$, $C$ are the same subgroup of $D$. So the right edge $D/B$ and the top edge $D/C$ are the same group of cosets, and
+> *(Lecture 25, board.)* Since $B = A$ and $C = A$, the three corners $A$, $B$, $C$ are the same subgroup of $D$. So the right edge $D/B$ and the top edge $D/C$ are the same group of cosets, and
 >
 > $$
 > T_j \cong D/B = D/C \cong S_i.

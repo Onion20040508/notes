@@ -7,12 +7,16 @@ tags: [group-theory, math493]
 ---
 ← [[§15 Homomorphisms]] · ↑ [[· 4 Homomorphisms and Isomorphisms]] · [[§17 Cyclic Groups]] →
 
+*Stage: groups — Isomorphic groups are the same group with relabelled elements, and isomorphism is an equivalence relation. Invariants such as element orders, commutativity and the center tell groups apart: $\mathbb{Z}/4\mathbb{Z} \cong U_5$ and $U_7 \cong \mathbb{Z}/6\mathbb{Z}$, but $U_8 \not\cong \mathbb{Z}/4\mathbb{Z}$ and $\mathbb{Z}/6\mathbb{Z} \not\cong S_3$.*
+
 *Reference: Pinter Ch. 9.*
 
 > [!definition] Definition §16.1: Isomorphism; Isomorphic Groups
 > A bijective group homomorphism is called an **isomorphism**, and two groups are called **isomorphic** if there is an isomorphism between them. We write $G \cong H$ if $G$ and $H$ are isomorphic.
 >
-> *Source: WS 2; lecture 9/2*
+> *Source: WS 2 · Lecture 2*
+>
+> *Pinter: Chapter 9*
 
 ^def-16-1
 
@@ -24,7 +28,9 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §16.1: The Inverse of an Isomorphism Is an Isomorphism
 > Let $\varphi: G \to H$ be a bijective group homomorphism. Then the inverse map $\varphi^{-1}: H \to G$ is also a group homomorphism (hence an isomorphism). Consequently the definition of isomorphism need not require anything of $\varphi^{-1}$.
 >
-> *Source: lecture 9/2*
+> *Source: Lecture 2*
+>
+> *Pinter: Chapter 9, Exercise A2*
 
 ^prop-16-1
 
@@ -38,7 +44,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Contrast with Topology
 > This is a genuinely algebraic phenomenon. “Preserves the operation” is an *equation* between elements, and a bijection transports equations in both directions. Continuity is not an equation, and a continuous bijection need not have a continuous inverse (Example [[§16 Isomorphisms#^ex-16-1|§16.1]]). That is why a homeomorphism must be *defined* as a continuous bijection with continuous inverse, whereas a group isomorphism is simply a bijective homomorphism.
 >
-> *Source: lecture 9/2; attribution uncertain*
+> *Source: Lecture 2 · attribution uncertain*
 
 ^rem-16-1
 
@@ -62,7 +68,9 @@ tags: [group-theory, math493]
 > 1. If $\varphi: G \to H$ and $\psi: H \to K$ are homomorphisms, then $\psi \circ \varphi: G \to K$ is a homomorphism. If both are isomorphisms, so is $\psi \circ \varphi$.
 > 2. Isomorphism of groups is an [[§24 Equivalence Relations and Partitions#^def-24-1|equivalence relation]]: $G \cong G$; $G \cong H$ implies $H \cong G$; and $G \cong H$, $H \cong K$ imply $G \cong K$.
 >
-> *Source: WS 2; attribution uncertain*
+> *Source: WS 2 · attribution uncertain*
+>
+> *Pinter: Chapter 14, Exercise C1 (part 1); Chapter 9, Exercises A1–A3*
 
 ^prop-16-2
 
@@ -76,14 +84,16 @@ tags: [group-theory, math493]
 > [!remark] Remark: What Isomorphic Means
 > An isomorphism $\varphi: G \to H$ is a relabeling of the elements of $G$ by elements of $H$ under which the multiplication table of $G$ becomes the multiplication table of $H$: if $g_1 g_2 = g_3$ in $G$, then $\varphi(g_1)\varphi(g_2) = \varphi(g_3)$ in $H$. Isomorphic groups are the same group with different names for the elements; any property expressible purely in terms of the group operation (being abelian, the number of elements $x$ with $x^2 = e$, the existence of an element of a given order, …) is shared by isomorphic groups. Such properties are therefore the tools for *proving* two groups are *not* isomorphic.
 >
-> *Source: WS 2; attribution uncertain*
+> *Source: WS 2 · attribution uncertain*
 
 ^rem-16-2
 
 > [!definition] Definition §16.2: Commuting Elements
 > For $g_1, g_2 \in G$, we say $g_1$ and $g_2$ **commute** if $g_1 g_2 = g_2 g_1$. Thus a group is abelian (Definition [[§1 The Definition of a Group#^def-1-2|§1.2]]), also called commutative, iff all pairs of its elements commute. E.g. $\mathbb{Z}/6\mathbb{Z}$ is commutative; $S_3$ is not, since $(1\,2)(2\,3) = (1\,2\,3) \neq (1\,3\,2) = (2\,3)(1\,2)$.
 >
-> *Source: WS 2.6; WS 3*
+> *Source: WS 2.6 · WS 3*
+>
+> *Pinter: Chapter 4, Exercise C*
 
 ^def-16-2
 
@@ -95,6 +105,8 @@ tags: [group-theory, math493]
 > Consequently: $S_3 \not\cong \mathbb{Z}/6\mathbb{Z}$, and $\mathbb{Z}/4\mathbb{Z} \not\cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$.
 >
 > *Source: WS 2.6*
+>
+> *Pinter: Chapter 14, Exercises G1 and G4*
 
 ^prop-16-3
 
@@ -128,7 +140,9 @@ tags: [group-theory, math493]
 > 2. If $g$ has finite order $n$, then $\varphi(g)^n = e_H$; hence $\varphi(g)$ has finite order, and its order divides $n$.
 > 3. If $\varphi$ is injective (in particular, an isomorphism), then $\varphi(g)$ has the same order as $g$ (finite or infinite).
 >
-> *Source: lecture 9/4; attribution uncertain*
+> *Source: Lecture 3 · attribution uncertain*
+>
+> *Pinter: Chapter 14, Exercise F1 (part 2)*
 
 ^prop-16-4
 
@@ -153,7 +167,7 @@ tags: [group-theory, math493]
 > 4. for each $n$, $G$ and $H$ have the same number of elements of order $n$;
 > 5. $G$ is cyclic iff $H$ is cyclic; more precisely, for $g \in G$, $G = \langle g \rangle$ iff $H = \langle \varphi(g) \rangle$.
 >
-> *Source: lecture 9/4; attribution uncertain*
+> *Source: Lecture 3 · attribution uncertain*
 
 ^prop-16-5
 
@@ -172,7 +186,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Using Invariants
 > To prove $G \not\cong H$, exhibit one of these quantities on which they differ. [[§16 Isomorphisms#^prop-16-3|WS 2.6]] used (2) and (3) with $n = 2$; [[§16 Isomorphisms#^prop-16-8|WS 2.7(1)]] used (3) with $n = 2$, or equivalently (5). Any property expressible purely in terms of the group operation is preserved in this way, by the same mechanism: transport the property through $\varphi$ or $\varphi^{-1}$ using the homomorphism identity. Conversely, matching invariants never *prove* isomorphism; for that one must construct the map, as in [[§16 Isomorphisms#^prop-16-7|WS 2.5]], [[§16 Isomorphisms#^prop-16-8|2.7(2)]], [[§16 Isomorphisms#^prop-16-10|2.8]].
 >
-> *Source: WS 2.5; WS 2.6*
+> *Source: WS 2.5 · WS 2.6*
 
 ^rem-16-3
 
@@ -217,7 +231,7 @@ Both parts of the proposition give non-isomorphism tests.
 >
 > the first pair settling both $(1\,2)$ and $(2\,3)$. As $6 \neq 1$, this re-proves $\mathbb{Z}/6\mathbb{Z} \not\cong S_3$ without invoking commutativity directly.
 >
-> *Source: PS 2.2(1); WS 2.6(1)*
+> *Source: PS 2.2(1) · WS 2.6(1)*
 
 ^ex-16-2
 
@@ -230,7 +244,7 @@ Both parts of the proposition give non-isomorphism tests.
 >
 > So $\mathbb{Z}/5\mathbb{Z}$ is isomorphic to neither $\mathbb{Z}/4\mathbb{Z}$ nor $U_8$ (which here also follows from $|\mathbb{Z}/5\mathbb{Z}| = 5 \neq 4$).
 >
-> *Source: PS 2.2(2); attribution uncertain*
+> *Source: PS 2.2(2) · attribution uncertain*
 
 ^ex-16-3
 
@@ -268,7 +282,7 @@ Both parts of the proposition give non-isomorphism tests.
 > [!remark] Remark: Reading the Isomorphism off the Tables
 > Relabel the $\mathbb{Z}/4\mathbb{Z}$ table by $0 \to 1$, $1 \to 2$, $2 \to 4$, $3 \to 3$ and reorder rows and columns to $1, 2, 3, 4$; the result is the $U_5$ table. One spot check: $1 + 3 = 0$ in $\mathbb{Z}/4\mathbb{Z}$ corresponds to $2 \cdot 3 = 6 \equiv 1$ in $U_5$. The isomorphism turns multiplication modulo $5$ into addition of exponents modulo $4$ — a finite version of the logarithm, and the reason $U_5$ “looks like” a cyclic group: it is generated by $2$.
 >
-> *Source: WS 2.5; lecture 9/2*
+> *Source: WS 2.5 · Lecture 2*
 
 ^rem-16-4
 
@@ -343,6 +357,8 @@ Both parts of the proposition give non-isomorphism tests.
 > 2. $\mathbb{Q}^\times \cong \mathbb{Z}^{\oplus\infty} \times \mathbb{Z}/2\mathbb{Z}$, where $\mathbb{Z}^{\oplus\infty}$ is the group of integer sequences $(a_1, a_2, \ldots)$ with only finitely many nonzero terms, under componentwise addition.
 >
 > *Source: WS 2.8*
+>
+> *Pinter: Chapter 9, Exercise G4 (part 1)*
 
 ^prop-16-10
 

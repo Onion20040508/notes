@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: maps — Thread: functionals. A boundary value problem for a PDE becomes the representation of a bounded functional by a coercive form.*
 
+*Lecture 12.*
+
 Throughout, a *bounded domain* is a bounded open set $\Omega \subset \mathbb{R}^n$, and functions are real-valued (the unknown is a temperature, which is real). $C^2(\overline{\Omega})$ denotes the functions whose derivatives up to order $2$ exist on $\Omega$ and extend continuously to $\overline{\Omega}$, as in Example [[§30 Boundedness and Continuity#^ex-30-1|§30.1]].
 
 > [!definition] Definition §34.1: The Dirichlet Problem

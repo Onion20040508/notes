@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Thread: completeness. The completion of a normed space is a Banach space, and in practice it can be written down as a concrete space.*
 
+*Lectures 4 and 6.*
+
 ## Completion of a Normed Linear Space
 
 For a normed linear space $X$, the completion $\overline{X}$ as a metric space should again be a normed linear space, with $X$ sitting inside it as a subspace and with the original norm. The natural candidate for the norm of a class is the limit of the norms of a representative.

@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§61 Representations and Subrepresentations]] · ↑ [[· 11 Representations and Maschke's Theorem]] · [[§63 Invariant Inner Products and Maschke over ℝ]] →
 
-*Source: Lecture and Worksheet 14 (Wed Nov 4).*
+*Stage: representations — Maschke's theorem: for a finite group and a field in which $|G| \neq 0$, every subrepresentation has a complementary subrepresentation. The proof averages an idempotent over $G$, and shear matrices show that neither hypothesis can be dropped.*
+
+*Source: Lecture 27 and Worksheet 14.*
 
 > [!definition] Definition §62.1: Internal Direct Sum of Subspaces
 > Let $W$ be a vector space and $U$, $V$ subspaces of $W$. $W$ is the **direct sum**, or **internal direct sum**, of $U$ and $V$, written $W = U \oplus V$, if
@@ -52,7 +54,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 > All three are matrices of the same linear map in different bases, so they have the same trace ($0$), determinant ($1$) and characteristic polynomial (the remark *Checking Answers in Different Bases* in [[§61 Representations and Subrepresentations|§61]]). The lecture's slogan: in a first linear algebra course one diagonalizes a single matrix; here one wants to *block diagonalize a representation*, all the matrices $\rho(g)$ at once, and a direct sum decomposition into subrepresentations does exactly that.
 > *$S_3$ thread:* previous Example [[§61 Representations and Subrepresentations#^ex-61-3|§61.3]]; next Example [[§63 Invariant Inner Products and Maschke over ℝ#^ex-63-1|§63.1]].
 >
-> *Source: lecture 11/4*
+> *Source: Lecture 27*
 
 ^ex-62-1
 
@@ -74,7 +76,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 > [!proof]+ Proof
 > *Idea:* $U + V = W$ gives spanning; $U \cap V = \{0\}$ splits a dependence relation into one in $U$ and one in $V$.
 >
-> *(Worksheet session 11/4.)* *Spanning:* every $w \in W$ is $u + v$ with $u \in U$, $v \in V$, and $u$, $v$ are combinations of the $u_i$, $v_j$. *Independence:* if $\sum a_i u_i + \sum b_j v_j = 0$, then $\sum a_i u_i = -\sum b_j v_j \in U \cap V = \{0\}$, so $\sum a_i u_i = 0 = \sum b_j v_j$, and all $a_i, b_j$ vanish because each list is independent.
+> *(the worksheet session of Lecture 27.)* *Spanning:* every $w \in W$ is $u + v$ with $u \in U$, $v \in V$, and $u$, $v$ are combinations of the $u_i$, $v_j$. *Independence:* if $\sum a_i u_i + \sum b_j v_j = 0$, then $\sum a_i u_i = -\sum b_j v_j \in U \cap V = \{0\}$, so $\sum a_i u_i = 0 = \sum b_j v_j$, and all $a_i, b_j$ vanish because each list is independent.
 
 ^pf-62-1
 
@@ -87,7 +89,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 >
 > where $\rho_U(g)$ and $\rho_V(g)$ are the matrices in the bases $(u_i)$ and $(v_j)$.
 >
-> *Source: WS 14.2; lecture 11/4*
+> *Source: WS 14.2 · Lecture 27*
 
 ^prop-62-2
 
@@ -109,7 +111,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 >
 > the upper left block is the matrix of $\rho_U(g)$ in the basis $(u_i)$, and the lower left block is zero; the upper right block need not be zero.
 >
-> *Source: WS 14.3; lecture 11/4*
+> *Source: WS 14.3 · Lecture 27*
 
 ^prop-62-3
 
@@ -133,7 +135,7 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 > 2. The lower right block of $\rho_W(g)$ is the matrix of $g$ acting on $W/U$, in the basis $v_1 + U, \ldots, v_n + U$.
 > 3. If $V$ is a subrepresentation with $W = U \oplus V$, then $v \mapsto v + U$ is an isomorphism of representations $V \to W/U$ (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]).
 >
-> *Source: board 11/4; the quotient action not from class*
+> *Source: Lecture 27, board · the quotient action not from lecture*
 
 ^prop-62-4
 
@@ -151,20 +153,20 @@ This is the internal direct sum of the remark *Two Meanings of “Direct Sum”*
 > [!remark] Remark: The Lower Right Block
 > The board labels the lower right block $\rho_{W/U}$ (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-4|§62.4]]). So a subrepresentation alone gives a block triangular form with blocks $\rho_U$ and $\rho_{W/U}$, and a complementary subrepresentation $V$ is what kills the block $\ast$; then $V \cong W/U$ as representations.
 >
-> *Source: board 11/4*
+> *Source: Lecture 27, board*
 
 ^rem-62-1
 
 ## Idempotents
 
-*Source: Problem Set 9, Problems 9.2 and 9.3(1) (submitted); Worksheet 15 (Mon Nov 9).*
+*Source: Problem Set 9, Problems 9.2 and 9.3(1) (submitted); Worksheet 15 (Lecture 29).*
 
 Maschke's theorem is proved by building a projection onto $U$ that commutes with $G$. The linear algebra behind it is the theory of idempotents, which Problem Set 9 and Worksheet 15 both start from.
 
 > [!definition] Definition §62.2: Idempotent
 > Let $V$ be a vector space. A linear map $\pi: V \to V$ is **idempotent** if $\pi^2 = \pi$, i.e. $\pi(\pi(v)) = \pi(v)$ for all $v \in V$.
 >
-> *Source: PS 9.2; WS 15*
+> *Source: PS 9.2 · WS 15*
 
 ^def-62-2
 
@@ -194,7 +196,7 @@ Maschke's theorem is proved by building a projection onto $U$ that commutes with
 > V = \operatorname{Ker}(\pi) \oplus \operatorname{Im}(\pi), \qquad v = \big(v - \pi(v)\big) + \pi(v).
 > $$
 >
-> *Source: PS 9.2; WS 15.1*
+> *Source: PS 9.2 · WS 15.1*
 
 ^prop-62-6
 
@@ -231,7 +233,7 @@ Maschke's theorem is proved by building a projection onto $U$ that commutes with
 >
 > So the decomposition of Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]] is $v = (\mathrm{id}_V - \pi)(v) + \pi(v)$, with the roles of the two idempotents exchanged when $\pi$ is replaced by $\mathrm{id}_V - \pi$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-62-7
 
@@ -249,7 +251,7 @@ Maschke's theorem is proved by building a projection onto $U$ that commutes with
 > [!example] Example §62.2: An Idempotent That Is Not an Orthogonal Projection
 > On $\mathbb{R}^2$ let $\pi(x, y) = (x - y, 0)$. Then $\pi(\pi(x, y)) = \pi(x - y, 0) = (x - y, 0)$, so $\pi$ is idempotent, with image the $x$-axis and kernel the line $y = x$. Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]] splits $(x, y) = (y, y) + (x - y, 0)$. The kernel is not perpendicular to the image, so $\pi$ is not the orthogonal projection onto the $x$-axis for the dot product ([[§63 Invariant Inner Products and Maschke over ℝ|§63]]). An idempotent is a projection onto its image *along* its kernel, and the kernel can be any complement of the image.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-62-2
 
@@ -286,7 +288,7 @@ Such a $P$ depends on the choice of the extra basis vectors $e_{m+1}, \ldots, e_
 > [!remark] Remark: Which Statements Need a Basis
 > An Idempotent Splits the Space (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-6|§62.6]], WS 15.1) needs no finite-dimensionality: its proof never chooses a basis. The converse construction, every subspace is the image of an idempotent (Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-8|§62.8]]), chooses a basis of $W$ extending one of $U$. In infinite dimensions this needs some form of the axiom of choice: the submitted proof uses Zorn's lemma, and that every vector space has a basis is in fact equivalent to the axiom of choice (Blass, 1984; not from class). In finite dimensions this is no issue.
 >
-> *Source: lecture 11/9, while clarifying the problem set*
+> *Source: Lecture 29, while clarifying the problem set*
 
 ^rem-62-2
 
@@ -331,7 +333,7 @@ Such a $P$ depends on the choice of the extra basis vectors $e_{m+1}, \ldots, e_
 > [!theorem] Theorem §62.10: Maschke's Theorem
 > Let $G$ be a finite group and $k$ a field in which $|G| \neq 0$. Let $W$ be a finite-dimensional representation of $G$ over $k$ and $U \subseteq W$ a subrepresentation. Then there is a subrepresentation $V \subseteq W$ with $W = U \oplus V$.
 >
-> *Source: WS 14; lecture 11/4; proof PS 9.3*
+> *Source: WS 14 · Lecture 27 · proof PS 9.3*
 
 ^thm-62-10
 
@@ -370,7 +372,7 @@ For $k = \mathbb{R}$ there is a second, geometric proof, by averaging an inner p
 
 “$|G| \neq 0$ in $k$” means that $1 + 1 + \cdots + 1$ ($|G|$ terms) is not $0$ in $k$, that is, the characteristic of $k$ does not divide $|G|$; it holds for every finite group when $k = \mathbb{Q}$, $\mathbb{R}$ or $\mathbb{C}$. *(Not from class.)* By Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]], the theorem says that every subrepresentation can be split off, so that all the matrices $\rho_W(g)$ become block diagonal at once. For $S_3$ acting on $k\{1,2,3\}$ the condition means $6 \neq 0$ in $k$; compare Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]], where the decomposition $U_1 \oplus U_2$ fails when $3 = 0$, and the remark *Why This Is “Tricky”* in [[§61 Representations and Subrepresentations|§61]].
 
-**Transcription note (board 11/4).** The board states the theorem with “let $V$ be a finite dim rep of $G$ over $k$, let $U \subseteq V$ be a subrep”; the representation is $W$, as in the conclusion “$\exists$ subrep $V \subseteq W$ s.t. $W = U \oplus V$” and on the worksheet.
+**Transcription note (Lecture 27, board).** The board states the theorem with “let $V$ be a finite dim rep of $G$ over $k$, let $U \subseteq V$ be a subrep”; the representation is $W$, as in the conclusion “$\exists$ subrep $V \subseteq W$ s.t. $W = U \oplus V$” and on the worksheet.
 
 ## When Maschke's Theorem Fails
 
@@ -407,12 +409,12 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 > [!example] Example §62.4: Maschke Fails When $|G| = 0$ in $k$
 > Let $p$ be prime, $G = \mathbb{Z}/p\mathbb{Z}$ and $\mathbb{F} = \mathbb{Z}/p\mathbb{Z}$, and define $\rho: G \to GL_2(\mathbb{F})$ by the same matrices $\rho(x) = \left(\begin{smallmatrix} 1 & x \\ 0 & 1 \end{smallmatrix}\right)$, now with $x \in \mathbb{F}$; the product rule above shows again that $\rho$ is a homomorphism. Then $\mathbb{F}e_1$ is a subrepresentation of $\mathbb{F}^2$, but there is no subrepresentation $V$ with $\mathbb{F}^2 = \mathbb{F}e_1 \oplus V$. Here $G$ is finite, but $|G| = p = 0$ in $\mathbb{F}$.
 >
-> *Source: PS 9.4(2); lecture 11/20*
+> *Source: PS 9.4(2) · Lecture 34*
 
 ^ex-62-4
 
 > [!proof]+ Proof
-> *(As submitted; recalled at the end of the lecture of 11/20 ([[§72 Representations of Cyclic Groups|§72]]).)* *$\mathbb{F}e_1$ is a subrepresentation.* $\mathbb{F}e_1$ is a subspace of $\mathbb{F}^2$, and for $x \in \mathbb{Z}/p\mathbb{Z}$ and $a \in \mathbb{F}$,
+> *(As submitted; recalled at the end of Lecture 34 ([[§72 Representations of Cyclic Groups|§72]]).)* *$\mathbb{F}e_1$ is a subrepresentation.* $\mathbb{F}e_1$ is a subspace of $\mathbb{F}^2$, and for $x \in \mathbb{Z}/p\mathbb{Z}$ and $a \in \mathbb{F}$,
 >
 > $$
 > \rho(x)\begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}\begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} a \\ 0 \end{pmatrix} \in \mathbb{F}e_1.
@@ -429,7 +431,7 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 ^pf-ex-62-4
 
 > [!proof]+ Second proof of both examples (block diagonal form)
-> *(Recalled at the end of the lecture of 11/20 ([[§72 Representations of Cyclic Groups|§72]]).)* Let $k$ be $\mathbb{R}$ or $\mathbb{F}$, and suppose $k^2 = ke_1 \oplus V$ with $V$ a subrepresentation, say $V = kv$. By Bases of a Direct Sum (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]]), $(e_1, v)$ is a basis of $k^2$, and by Direct Sums Give Block Diagonal Matrices (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]) the matrix of $\rho(1)$ in this basis is diagonal: $\rho(1)e_1 = e_1$ and $\rho(1)v = cv$ for some $c \in k$. The trace does not depend on the basis (the remark *Checking Answers in Different Bases* in [[§61 Representations and Subrepresentations|§61]]), and in the standard basis $\operatorname{Tr}\rho(1) = 1 + 1$. So $1 + c = 1 + 1$, and $c = 1$. Then $\rho(1)$ fixes both basis vectors, so $\rho(1) = I$. But $\rho(1) = \left(\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\right) \neq I$, since $1 \neq 0$ in $k$. In other words, a complement would make the shear $\rho(1)$ diagonalizable, and a diagonalizable matrix whose eigenvalues are all $1$ is $I$.
+> *(Recalled at the end of Lecture 34 ([[§72 Representations of Cyclic Groups|§72]]).)* Let $k$ be $\mathbb{R}$ or $\mathbb{F}$, and suppose $k^2 = ke_1 \oplus V$ with $V$ a subrepresentation, say $V = kv$. By Bases of a Direct Sum (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-1|§62.1]]), $(e_1, v)$ is a basis of $k^2$, and by Direct Sums Give Block Diagonal Matrices (Proposition [[§62 Direct Sums and Maschke's Theorem#^prop-62-2|§62.2]]) the matrix of $\rho(1)$ in this basis is diagonal: $\rho(1)e_1 = e_1$ and $\rho(1)v = cv$ for some $c \in k$. The trace does not depend on the basis (the remark *Checking Answers in Different Bases* in [[§61 Representations and Subrepresentations|§61]]), and in the standard basis $\operatorname{Tr}\rho(1) = 1 + 1$. So $1 + c = 1 + 1$, and $c = 1$. Then $\rho(1)$ fixes both basis vectors, so $\rho(1) = I$. But $\rho(1) = \left(\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\right) \neq I$, since $1 \neq 0$ in $k$. In other words, a complement would make the shear $\rho(1)$ diagonalizable, and a diagonalizable matrix whose eigenvalues are all $1$ is $I$.
 
 ^pf-ex-62-4-2
 
@@ -438,7 +440,7 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 > [!example] Example §62.5: Maschke's Condition Is Not Necessary: $S_3$ over $\mathbb{F}_2$
 > Over $\mathbb{F}_2$, $|S_3| = 6 = 0$, so Maschke's theorem does not apply. Still, the permutation representation $\mathbb{F}_2\{1, 2, 3\}$ is the direct sum of the subrepresentations $U_1 = \mathbb{F}_2(1, 1, 1)$ and $U_2 = \{x_1 + x_2 + x_3 = 0\}$, because $3 = 1 \neq 0$ in $\mathbb{F}_2$ (Proposition [[§61 Representations and Subrepresentations#^prop-61-3|§61.3]]). So the condition $|G| \neq 0$ in $k$ is sufficient for every subrepresentation to have a complement, not necessary for a given one.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-62-5
 
@@ -449,6 +451,6 @@ Neither hypothesis of Maschke's theorem can be dropped: one shear matrix gives a
 > [!remark] Remark: Where Each Hypothesis Is Used
 > In the proof of Maschke's theorem, $G$ finite makes $\sum_{h \in G}$ a finite sum, and $|G| \neq 0$ in $k$ allows the division by $|G|$ that gives $\pi(u) = u$ in Step 2. For $G = \mathbb{Z}$ there is no finite average to take. For $G = \mathbb{Z}/p\mathbb{Z}$ over $\mathbb{F}_p$ the sum $\sum_h h^{-1}P(hu) = p \cdot u$ is $0$ for every $u \in U$. In both cases the examples show that no other construction can help either.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-62-3

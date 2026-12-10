@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Threads: dimension. The vocabulary of the course; only finite sums exist ([[§1 Linear Spaces#Linear Span|§1]]).*
 
+*Lecture 1.*
+
 ## Definition and Examples
 
 Throughout, $\mathbb{F}$ denotes the scalar field, which is always $\mathbb{R}$ or $\mathbb{C}$.

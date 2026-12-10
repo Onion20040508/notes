@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Thread: completeness. Function spaces; $L^p$ as the completion of $C[a,b]$.*
 
+*Lecture 6.*
+
 ## Definition and the Integral Inequalities
 
 The second way to go to infinite dimensions is to index by a continuum: a function $f$ on $[a, b]$ assigns to each $x$ a value $f(x)$, and functions can be added and scaled, so the functions on $[a,b]$ form a linear space. The analogue of $\sum_i |a_i|^p$ is an integral.

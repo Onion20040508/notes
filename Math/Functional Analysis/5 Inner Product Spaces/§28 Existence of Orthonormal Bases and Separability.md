@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: inner products — Thread: dimension. Every Hilbert space has an orthonormal basis; the countable ones are exactly the bases of separable spaces.*
 
+*Lecture 9.*
+
 Both examples of [[§27 Orthonormal Sets and Bases|§27]] (Example [[§27 Orthonormal Sets and Bases#^ex-27-1|§27.1]] and Theorem [[§27 Orthonormal Sets and Bases#^thm-27-11|§27.11]]) have *countable* orthonormal bases. The next results show that every Hilbert space has an orthonormal basis — which by itself is of little use, because there are too many — and, more usefully, that the countable ones are exactly the bases of [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|separable]] spaces.
 
 > [!remark] Remark: The Idea: Keep Adding Orthogonal Directions

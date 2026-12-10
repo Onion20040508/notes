@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§69 Dual Representations]] · ↑ [[· 12 Characters]] · [[§71 The Character Table]] →
 
-*Source: Lecture and Worksheet 17, *Dimensions of hom spaces, and Schur's lemma* (Mon Nov 16): WS 17.1–17.5; Problem Set 10, Problem 10.3 (submitted), in the last subsection. Reference: Axler, *Linear Algebra Done Right* (existence of eigenvalues).*
+*Stage: characters — Schur's lemma: a homomorphism between simple representations is zero or an isomorphism, and over $\mathbb{C}$ the endomorphisms of a simple representation are scalars. So multiplicities of simple summands are dimensions of hom spaces, and the character tests simplicity.*
+
+*Source: Lecture and Worksheet 17, *Dimensions of hom spaces, and Schur's lemma* (Lecture 32): WS 17.1–17.5; Problem Set 10, Problem 10.3 (submitted), in the last subsection. Reference: Axler, *Linear Algebra Done Right* (existence of eigenvalues).*
 
 Throughout this section, unless something else is said, $G$ is a finite group, $k$ is a field containing $\mathbb{Q}$, and all representations are finite-dimensional representations of $G$ over $k$. Under these hypotheses there are two main results so far. The first is Maschke's theorem (Theorem [[§62 Direct Sums and Maschke's Theorem#^thm-62-10|§62.10]]), by which every representation is a direct sum of simple representations (Corollary [[§65 Simple Representations#^cor-65-4|§65.4]]). The second is the formula
 
@@ -38,11 +40,11 @@ The formulas of Worksheet 17 contain sums such as $V \oplus V$. The direct sum o
 >
 > For $r = 0$ it is the zero space $\{0\}$.
 >
-> *Source: lecture 11/16*
+> *Source: Lecture 32*
 
 ^def-70-1
 
-*Source note.* Lecture 11/16, for $r$ copies of one representation; the general case is not from class.
+*Source note.* Lecture 32, for $r$ copies of one representation; the general case is not from class.
 
 > [!remark]- Connections
 > - Linear Algebra: as a vector space this is the product $V_1 \times \cdots \times V_r$ of [[§11 Products and Quotients of Vector Spaces#^ladr-3-87|LADR 3.87]]; here $G$ acts on it as well.
@@ -59,7 +61,7 @@ The external direct sum is a representation of $G$: the vector space axioms, the
 >
 > is the external direct sum (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-1|§70.1]]) of $a$ copies of $V$, a representation of $G$. In particular $V^{\oplus 0} = \{0\}$ and $V^{\oplus 1} = V$.
 >
-> *Source: lecture 11/16*
+> *Source: Lecture 32*
 
 ^def-70-2
 
@@ -74,7 +76,7 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 >
 > defined on the external direct sum (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-1|§70.1]]), is an isomorphism of $G$-representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-70-1
 
@@ -98,7 +100,7 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 >
 > is an isomorphism of representations between the external direct sums (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-1|§70.1]]). In particular, if $S_i \cong T_i$ for each $i$, then $S_1^{\oplus a_1} \oplus \cdots \oplus S_r^{\oplus a_r} \cong T_1^{\oplus a_1} \oplus \cdots \oplus T_r^{\oplus a_r}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-70-2
 
@@ -117,12 +119,12 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 >
 > In particular $\dim V^{\oplus a} = a\dim V$ and $\chi_{V^{\oplus a}} = a\,\chi_V$.
 >
-> *Source: not from class; WS 18.2*
+> *Source: WS 18.2 · not from lecture*
 
 ^prop-70-3
 
 > [!proof]+ Proof
-> *(The lecture of 11/9 proved the case of an internal direct sum of two subrepresentations (Proposition [[§67 Characters of Representations#^prop-67-4|§67.4]]); for two summands this is WS 18.2.)* *Idea:* in a basis of $E$ made from bases of the $V_i$, every $g$ acts by a block diagonal matrix.
+> *(Lecture 29 proved the case of an internal direct sum of two subrepresentations (Proposition [[§67 Characters of Representations#^prop-67-4|§67.4]]); for two summands this is WS 18.2.)* *Idea:* in a basis of $E$ made from bases of the $V_i$, every $g$ acts by a block diagonal matrix.
 >
 > *(Not from class; filled in.)* For $v \in V_i$ let $\iota_i(v) \in E$ be the tuple with $v$ in position $i$ and $0$ in all other positions. Then $(v_1, \ldots, v_r) = \iota_1(v_1) + \cdots + \iota_r(v_r)$.
 >
@@ -155,7 +157,7 @@ The underlying set of $V^{\oplus a}$ is the set $V^a$ of $a$-tuples. The notatio
 >
 > with $r = 0$ when $V = \{0\}$.
 >
-> *Source: lecture 11/16*
+> *Source: Lecture 32*
 
 ^cor-70-4
 
@@ -195,7 +197,7 @@ The next proposition is stated for external direct sums. For an internal direct 
 > \dim\operatorname{Hom}_G\Big(\bigoplus_{i=1}^m V_i^{\oplus a_i},\ \bigoplus_{j=1}^n W_j^{\oplus b_j}\Big) = \sum_{i=1}^m\sum_{j=1}^n a_ib_j\,\dim\operatorname{Hom}_G(V_i, W_j).
 > $$
 >
-> *Source: WS 17.1; worksheet session 11/16*
+> *Source: WS 17.1 · Lecture 32 (worksheet session)*
 
 ^prop-70-5
 
@@ -276,7 +278,7 @@ By (2), it is enough to understand $\operatorname{Hom}_G(S, T)$ for two simple r
 > 2. A homomorphism of $G$-representations $\alpha: V \to S$ is either surjective or zero.
 > 3. If $S$ and $T$ are both simple, a homomorphism of $G$-representations $\alpha: S \to T$ is either an [[§61 Representations and Subrepresentations#^def-61-5|isomorphism]] or zero.
 >
-> *Source: WS 17.2; worksheet session 11/16*
+> *Source: WS 17.2 · Lecture 32 (worksheet session)*
 
 ^prop-70-6
 
@@ -305,7 +307,7 @@ By (2), it is enough to understand $\operatorname{Hom}_G(S, T)$ for two simple r
 > [!theorem] Corollary §70.7: Non-Isomorphic Simple Representations Have Only the Zero Homomorphism
 > Let $S$ and $T$ be [[§65 Simple Representations#^def-65-1|simple]] representations of a group $G$ over the same field, with $S \not\cong T$. Then $\operatorname{Hom}_G(S, T) = \{0\}$ (Definition [[§68 Homomorphisms Between Representations#^def-68-2|§68.2]]): the only homomorphism of $G$-representations $S \to T$ is zero.
 >
-> *Source: WS 17.3, the first step; worksheet session 11/16*
+> *Source: WS 17.3, the first step · Lecture 32 (worksheet session)*
 
 ^cor-70-7
 
@@ -323,7 +325,7 @@ By (2), it is enough to understand $\operatorname{Hom}_G(S, T)$ for two simple r
 > \dim\operatorname{Hom}_G\Big(\bigoplus_{i=1}^r S_i^{\oplus a_i},\ \bigoplus_{j=1}^r S_j^{\oplus b_j}\Big) = \sum_{i=1}^r a_ib_i\,\dim\operatorname{Hom}_G(S_i, S_i).
 > $$
 >
-> *Source: WS 17.3; worksheet session 11/16; review 12/9*
+> *Source: WS 17.3 · Lecture 32 (worksheet session) · Lecture 40 (review)*
 
 ^prop-70-8
 
@@ -357,7 +359,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 >
 > the set of multiples of the identity. In particular $\dim\operatorname{Hom}_G(S, S) = 1$.
 >
-> *Source: WS 17.4; board 11/16; review 12/9*
+> *Source: WS 17.4 · Lecture 32, board · Lecture 40 (review)*
 
 ^prop-70-9
 
@@ -395,7 +397,7 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 > \dim\operatorname{Hom}_G\Big(\bigoplus_{i=1}^r S_i^{\oplus a_i},\ \bigoplus_{j=1}^r S_j^{\oplus b_j}\Big) = \sum_{i=1}^r a_ib_i.
 > $$
 >
-> *Source: WS 17.5; lecture 11/16*
+> *Source: WS 17.5 · Lecture 32*
 
 ^cor-70-10
 
@@ -411,13 +413,13 @@ Over the complex numbers the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ are al
 *(Not from lecture; figure added.)* Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]] for three simple representations with multiplicities $a = (2, 1, 3)$ in the source and $b = (1, 2, 2)$ in the target. A homomorphism between the two direct sums is a “matrix” with one entry for each pair (copy in the source, copy in the target), by the second proof of Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-5|§70.5]](1) applied one summand at a time. An entry between copies of different $S_i$ is zero (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-7|§70.7]]). An entry between two copies of the same $S_i$ is an element of $\operatorname{Hom}_G(S_i, S_i)$, which over $\mathbb{C}$ is one complex number times the identity (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]). So the dimension is the number of cells in the coloured blocks, $2 \cdot 1 + 1 \cdot 2 + 3 \cdot 2 = 10$, the dot product of $a$ and $b$.
 
 > [!remark] Remark: Over Other Fields the Weights Stay
-> The proof of Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]] needs an eigenvalue of $\alpha$ in the ground field. Over $\mathbb{R}$ a linear map need not have a real eigenvalue, and for a simple real representation $S$ the number $\dim\operatorname{Hom}_G(S, S)$ can be larger than $1$. The lecture of 11/18 gave an example, the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ on $\mathbb{R}^2$, where the number is $2$ (Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]); the proofs are Problem 10.4 of Problem Set 10 (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]). So over $\mathbb{R}$, and over a general field containing $\mathbb{Q}$, the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ of Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]] must be kept.
+> The proof of Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]] needs an eigenvalue of $\alpha$ in the ground field. Over $\mathbb{R}$ a linear map need not have a real eigenvalue, and for a simple real representation $S$ the number $\dim\operatorname{Hom}_G(S, S)$ can be larger than $1$. Lecture 33 gave an example, the rotation representation of $\mathbb{Z}/4\mathbb{Z}$ on $\mathbb{R}^2$, where the number is $2$ (Example [[§72 Representations of Cyclic Groups#^ex-72-5|§72.5]]); the proofs are Problem 10.4 of Problem Set 10 (Example [[§72 Representations of Cyclic Groups#^ex-72-4|§72.4]]). So over $\mathbb{R}$, and over a general field containing $\mathbb{Q}$, the weights $\dim\operatorname{Hom}_G(S_i, S_i)$ of Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-8|§70.8]] must be kept.
 >
-> *Source: lecture 11/16; lecture 11/18; PS 10.4*
+> *Source: Lecture 32 · Lecture 33 · PS 10.4*
 
 ^rem-70-1
 
-*Source note.* Lecture 11/16: over $\mathbb{C}$ the weights need not be tracked; the example is from the lecture of 11/18 and PS 10.4.
+*Source note.* Lecture 32: over $\mathbb{C}$ the weights need not be tracked; the example is from Lecture 33 and PS 10.4.
 
 ## The Characters of $S_3$ and a Simplicity Test
 
@@ -454,7 +456,7 @@ For simple representations these two phenomena are general:
 > 1. If $S \not\cong T$, then $\displaystyle\sum_{g \in G} \chi_S(g^{-1})\,\chi_T(g) = 0$.
 > 2. $\displaystyle\sum_{g \in G} \chi_S(g^{-1})\,\chi_S(g) = |G| \cdot \dim\operatorname{Hom}_G(S, S)$. If $k = \mathbb{C}$, this is $|G|$.
 >
-> *Source: lecture 11/16*
+> *Source: Lecture 32*
 
 ^prop-70-11
 
@@ -476,7 +478,7 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > [!theorem] Lemma §70.12: A Simplicity Test
 > Let $G$ be a finite group, $k$ a field containing $\mathbb{Q}$, and $V$ a finite-dimensional representation of $G$ over $k$. If $\dim\operatorname{Hom}_G(V, V) = 1$, then $V$ is [[§65 Simple Representations#^def-65-1|simple]].
 >
-> *Source: board 11/16; review 12/9*
+> *Source: Lecture 32, board · Lecture 40 (review)*
 
 ^lem-70-12
 
@@ -511,12 +513,12 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > [!theorem] Corollary §70.13: Simplicity over $\mathbb{C}$
 > Let $G$ be a finite group and $V$ a finite-dimensional representation of $G$ over $\mathbb{C}$. Then $V$ is [[§65 Simple Representations#^def-65-1|simple]] if and only if $\dim\operatorname{Hom}_G(V, V) = 1$.
 >
-> *Source: WS 17.4; board 11/16; review 12/9*
+> *Source: WS 17.4 · Lecture 32, board · Lecture 40 (review)*
 
 ^cor-70-13
 
 > [!proof]+ Proof
-> *(The two directions are WS 17.4 and the lemma of the board 11/16.)* If $V$ is simple, then $\dim\operatorname{Hom}_G(V, V) = 1$ by Schur's Lemma over $\mathbb{C}$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]). The converse is Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]] for $k = \mathbb{C}$.
+> *(The two directions are WS 17.4 and the lemma of the Lecture 32, board.)* If $V$ is simple, then $\dim\operatorname{Hom}_G(V, V) = 1$ by Schur's Lemma over $\mathbb{C}$ (Proposition [[§70 Schur's Lemma and Multiplicities#^prop-70-9|§70.9]]). The converse is Lemma [[§70 Schur's Lemma and Multiplicities#^lem-70-12|§70.12]] for $k = \mathbb{C}$.
 
 ^pf-70-13
 
@@ -536,7 +538,7 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 > That these three are all the simple representations of $S_3$ follows from Worksheet 18 (Example [[§71 The Character Table#^ex-71-1|§71.1]]).
 > *$S_3$ thread:* previous Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]]; next Example [[§70 Schur's Lemma and Multiplicities#^ex-70-3|§70.3]].
 >
-> *Source: lecture 11/16; parts (2) and (3) not from class*
+> *Source: Lecture 32 · parts (2) and (3) not from lecture*
 
 ^ex-70-2
 
@@ -555,13 +557,13 @@ In Example [[§70 Schur's Lemma and Multiplicities#^ex-70-1|§70.1]] the argumen
 >
 > *$S_3$ thread:* previous Example [[§70 Schur's Lemma and Multiplicities#^ex-70-2|§70.2]]; next Example [[§71 The Character Table#^ex-71-1|§71.1]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-70-3
 
 ## An Application: $\operatorname{Hom}(V, W)$ as a Representation of $G \times H$
 
-*Source: Problem Set 10, Problem 10.3 (submitted); the action was announced in the lecture of Fri Nov 13. In the submitted proofs, “(1)”, “(2)”, “(3)” are Propositions [[§70 Schur's Lemma and Multiplicities#^prop-70-14|§70.14]], [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]] and [[§70 Schur's Lemma and Multiplicities#^prop-70-16|§70.16]].*
+*Source: Problem Set 10, Problem 10.3 (submitted); the action was announced in Lecture 31. In the submitted proofs, “(1)”, “(2)”, “(3)” are Propositions [[§70 Schur's Lemma and Multiplicities#^prop-70-14|§70.14]], [[§70 Schur's Lemma and Multiplicities#^prop-70-15|§70.15]] and [[§70 Schur's Lemma and Multiplicities#^prop-70-16|§70.16]].*
 
 In this subsection $G$ and $H$ are finite groups, $V$ is a finite-dimensional representation of $G$ and $W$ a finite-dimensional representation of $H$, over the same field. As in the problem set, $X$ stands for $\operatorname{Hom}(V, W)$, the vector space of linear maps $V \to W$.
 
@@ -572,13 +574,13 @@ In this subsection $G$ and $H$ are finite groups, $V$ is a finite-dimensional re
 > (g, h) \ast \alpha = \rho_W(h) \circ \alpha \circ \rho_V(g^{-1}).
 > $$
 >
-> *Source: PS 10.3; lecture 11/13 (announced); review 12/9*
+> *Source: PS 10.3 · Lecture 31 (announced) · Lecture 40 (review)*
 
 ^def-70-3
 
 For $H = G$, the elements $(g, g)$ act by $\rho_W(g) \circ \alpha \circ \rho_V(g^{-1})$, which is the action of $G$ on $\operatorname{Hom}(V, W)$ of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]].
 
-The inverse on the $V$ side is needed (board 12/9). The map $\alpha$ takes its input in $V$, so $g$ can only act before $\alpha$, by composing on the right. Without the inverse, $\alpha \circ \rho_V(g_1g_2) = \big(\alpha \circ \rho_V(g_1)\big) \circ \rho_V(g_2)$: the rule $\alpha \mapsto \alpha \circ \rho_V(g)$ applies $g_1$ first and then $g_2$, so it is a right action (Definition [[§25 Actions#^def-25-2|§25.2]]). Replacing $g$ by $g^{-1}$ turns it into a left action, as in A Left Action Gives a Right Action (Proposition [[§25 Actions#^prop-25-1|§25.1]]).
+The inverse on the $V$ side is needed (Lecture 40, board). The map $\alpha$ takes its input in $V$, so $g$ can only act before $\alpha$, by composing on the right. Without the inverse, $\alpha \circ \rho_V(g_1g_2) = \big(\alpha \circ \rho_V(g_1)\big) \circ \rho_V(g_2)$: the rule $\alpha \mapsto \alpha \circ \rho_V(g)$ applies $g_1$ first and then $g_2$, so it is a right action (Definition [[§25 Actions#^def-25-2|§25.2]]). Replacing $g$ by $g^{-1}$ turns it into a left action, as in A Left Action Gives a Right Action (Proposition [[§25 Actions#^prop-25-1|§25.1]]).
 
 > [!theorem] Proposition §70.14: $\operatorname{Hom}(V, W)$ Is a Representation of $G \times H$
 > The rule of Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]] is an action of $G \times H$ on $X = \operatorname{Hom}(V, W)$ by linear maps. So $X$ is a representation of $G \times H$.
@@ -617,7 +619,7 @@ The inverse on the $V$ side is needed (board 12/9). The map $\alpha$ takes its i
 > \chi_X(g, h) = \chi_V(g^{-1})\,\chi_W(h).
 > $$
 >
-> *Source: PS 10.3(2); review 12/9*
+> *Source: PS 10.3(2) · Lecture 40 (review)*
 
 ^prop-70-15
 
@@ -648,7 +650,7 @@ The inverse on the $V$ side is needed (board 12/9). The map $\alpha$ takes its i
 
 *Uses:* [[§68 Homomorphisms Between Representations#^lem-68-4|§68.4]]
 
-For $H = G$ and the diagonal elements $(g, g)$, the proposition gives $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$, the character of WS 16.2 (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]). The computation is the same, with the two matrices coming from the two different groups (board 12/9).
+For $H = G$ and the diagonal elements $(g, g)$, the proposition gives $\chi_{\operatorname{Hom}(V, W)}(g) = \chi_V(g^{-1})\,\chi_W(g)$, the character of WS 16.2 (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]). The computation is the same, with the two matrices coming from the two different groups (Lecture 40, board).
 
 > [!theorem] Proposition §70.16: $\dim\operatorname{Hom}_{G \times H}(X, X)$ Is a Product
 > Let the field contain $\mathbb{Q}$, and let $X = \operatorname{Hom}(V, W)$ with the action of Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]]. Then

@@ -354,7 +354,7 @@ It is important that $\ell$ is *bounded*, and that $K$ is *closed* and convex. T
 > \operatorname{Re} \ell(x_0) > a > \operatorname{Re} \ell(x) \qquad \text{for all } x \in K .
 > $$
 >
-> *Source: posed in Lecture 20 · HW11, Problem 7 · filled in*
+> *Source: Lecture 20 · HW11, Problem 7 · filled in*
 
 ^cor-43-9
 
@@ -552,7 +552,7 @@ Mazur's theorem for $e_n \rightharpoonup 0$ in $\ell^2$ (Example [[§43 Weak Con
 >
 > *Conclusion.* The constant function $\frac12$ is not the zero element of $L^1([0, 2\pi])$, and weak limits are unique (Proposition [[§43 Weak Convergence#^prop-43-1|§43.1]](2)). So $f_n g_n$ does not converge weakly to $f_0 g_0 = 0$ in $L^1([0, 2\pi])$, although $f_n \rightharpoonup f_0$ and $g_n \rightharpoonup g_0$ in $L^2([0, 2\pi])$. The same computation shows that $f_n \rightharpoonup 0$ does not imply $f_n^2 \rightharpoonup 0^2$.
 >
-> *Source: question in class · HW10, Problem 2 · filled in*
+> *Source: HW10, Problem 2 · question in class · filled in*
 
 ^ex-43-6
 

@@ -7,14 +7,16 @@ tags: [group-theory, math493]
 ---
 ← [[§36 S₃, S₄ and GLₙ]] · ↑ [[· 8 Normal Subgroups and Quotient Groups]] · [[§38 Normal Subgroups]] →
 
+*Stage: quotients — When does $(g_1H)(g_2H) = (g_1g_2)H$ give a well-defined product of cosets? Exactly when $gHg^{-1} \subseteq H$ for every $g \in G$, the condition that will define normal subgroups.*
+
 *Reference: Pinter Ch. 15.*
 
 > [!remark] Remark: Motivation: Quotients
 > A recurring construction throughout mathematics: impose an [[§24 Equivalence Relations and Partitions#^def-24-1|equivalence relation]] on an object and try to transport its structure to the set of equivalence classes. In topology this produces [[§13 Quotient Topology#^def-13-3|quotient spaces]] (590 notes); in algebra it sometimes works and sometimes does not, and it is important to understand exactly when. Here the object is a group $G$, the equivalence relation is left congruence modulo a subgroup $H$ ([[§28 Left and Right Cosets#^def-28-1|Def. §28.1]]), and the classes are the left cosets $gH$, forming the set $G/H$. The model case is $G = \mathbb{Z}$, $H = n\mathbb{Z}$, where the classes are residue classes and $\mathbb{Z}/n\mathbb{Z}$ inherits addition ([[§7 The Group ℤ∕nℤ#^prop-7-1|§7.1]]).
 >
-> *Vector spaces (lecture 9/25).* For a vector space $V$ and a subspace $W$ there is a [[§11 Products and Quotients of Vector Spaces#^ladr-3-99|quotient space]] $V/W$ in which the vectors of $W$ are set to zero. The construction is the same as for groups; it is easier only because addition of vectors is commutative, so every subspace plays the role of a normal subgroup. For groups one must distinguish subgroups from normal subgroups.
+> *Vector spaces (Lecture 11).* For a vector space $V$ and a subspace $W$ there is a [[§11 Products and Quotients of Vector Spaces#^ladr-3-99|quotient space]] $V/W$ in which the vectors of $W$ are set to zero. The construction is the same as for groups; it is easier only because addition of vectors is commutative, so every subspace plays the role of a normal subgroup. For groups one must distinguish subgroups from normal subgroups.
 >
-> *Source: lecture 9/21, 9/25*
+> *Source: Lectures 9, 11*
 
 ^rem-37-1
 
@@ -29,7 +31,9 @@ Since the right side is computed from the chosen representatives $g_1, g_2$, thi
 >
 > $$ gHg^{-1} \subseteq H \quad \text{for all } g \in G, \qquad \text{where } gHg^{-1} := \{ghg^{-1} : h \in H\}. $$
 >
-> *Source: lecture*
+> *Source: Lecture*
+>
+> *Pinter: Chapter 15, Theorem 2 (the “if” direction)*
 
 ^prop-37-1
 
@@ -46,7 +50,7 @@ Since the right side is computed from the chosen representatives $g_1, g_2$, thi
 >
 > ($\Rightarrow$) Suppose the operation is well defined, and let $g \in G$, $h \in H$. Take $u_1 = e$, $u_2 = h$, and $v_1 = v_2 = g^{-1}$. The hypotheses hold ($u_1^{-1}u_2 = h \in H$, $v_1^{-1}v_2 = e \in H$), so the conclusion gives $v_1^{-1}(u_1^{-1}u_2)v_1 = ghg^{-1} \in H$.
 >
-> A second proof of ($\Leftarrow$), from lecture 9/25, multiplies cosets as sets; it needs [[§38 Normal Subgroups|§38]] and is given there, as Proposition [[§38 Normal Subgroups#^prop-38-3|§38.3]].
+> A second proof of ($\Leftarrow$), from Lecture 11, multiplies cosets as sets; it needs [[§38 Normal Subgroups|§38]] and is given there, as Proposition [[§38 Normal Subgroups#^prop-38-3|§38.3]].
 
 ^pf-37-1
 

@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: norms — Tools. The inequalities that make $\|\cdot\|_p$ a norm: Young, then Hölder ([[§17 Hölder's Inequality for Sequences|§17]]), then Minkowski ([[§18 Minkowski's Inequality and the Spaces ℓᵖ|§18]]).*
 
+*Lecture 3.*
+
 > [!theorem] Proposition §16.1: Cauchy–Schwarz in $\mathbb{R}^n$
 > For $x, y \in \mathbb{R}^n$, with $\|x\| = \bigl(x_1^2 + \cdots + x_n^2\bigr)^{1/2}$,
 >

@@ -7,9 +7,11 @@ tags: [group-theory, math493]
 ---
 ← [[§77 Frobenius's Group Determinant]] · ↑ [[· 13 The Regular Representation]] · [[§79 Consequences of the Peter–Weyl Theorem]] →
 
+*Stage: characters — If every character takes the same value at $g_1$ and $g_2$, then $g_1$ and $g_2$ are conjugate. Hence the simple complex characters form a basis of the class functions, and their number equals the number of conjugacy classes; over $\mathbb{R}$ this can fail.*
+
 *Source: Problem Set 11, Problem 11.3 (submitted). In the submitted proofs, “part ($k$)” means part ($k$) of Problem 11.3, and (11.3.1) is the numbered equation of the submission.*
 
-Conjugate elements have the same character value in every representation (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). Problem 11.3 proves the converse over $\mathbb{C}$: if two elements have the same character value in every representation, they are conjugate. The lecture of 11/30 described this as essentially the first of the two missing facts (the remark [[§75 The Regular Representation and Its Decomposition#^rem-75-3|The Two Facts Still Missing]] in [[§75 The Regular Representation and Its Decomposition|§75]]); that fact is deduced from it at the end of this section (Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]).
+Conjugate elements have the same character value in every representation (WS 18.1, Proposition [[§67 Characters of Representations#^prop-67-1|§67.1]](2)). Problem 11.3 proves the converse over $\mathbb{C}$: if two elements have the same character value in every representation, they are conjugate. Lecture 36 described this as essentially the first of the two missing facts (the remark [[§75 The Regular Representation and Its Decomposition#^rem-75-3|The Two Facts Still Missing]] in [[§75 The Regular Representation and Its Decomposition|§75]]); that fact is deduced from it at the end of this section (Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]).
 
 Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of order $m$, and $\zeta = e^{2\pi i/m}$. As in the problem set, the letter $e$ is used in two ways: for the identity of $G$, and for an exponent of $g_1$; and $\phi$, $\phi_r$ denote functions $G \to \mathbb{C}$, not the maps $\phi_V$ of [[§76 The Peter–Weyl Theorem|§76]]; in [[§78 Characters Separate Conjugacy Classes|§78]]–[[§78 Characters Separate Conjugacy Classes|§78]] the letter $r$ indexes cosets, and only in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]] is it the number of simple representations.
 
@@ -89,7 +91,7 @@ Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of orde
 > [!theorem] Lemma §78.2: $\mathbb{C}^G$ Is the Regular Representation
 > For $g \in G$ let $\delta_g \in \mathbb{C}^G$ be the function with $\delta_g(g) = 1$ and $\delta_g(h) = 0$ for $h \neq g$. Then $x \ast \delta_g = \delta_{xg}$ for all $x, g \in G$, and the linear map $\mathbb{C}G \to \mathbb{C}^G$ with $e_g \mapsto \delta_g$ is an isomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]) from the regular representation (Definition [[§73 The Character Table of S₄#^def-73-2|§73.2]]) to $\mathbb{C}^G$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-1|§78.1]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^lem-78-2
 
@@ -101,7 +103,7 @@ Throughout this section $G$ is a finite group, $g_1 \in G$ is an element of orde
 > [!remark] Remark: $\mathbb{C}G$ versus Functions on $G$
 > For finite $G$, an element $\sum_g a_ge_g$ of $\mathbb{C}G$ carries the same data as the function $G \to \mathbb{C}$, $g \mapsto a_g$, an element of $\mathbb{C}^G$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-1|§78.1]]; as representations, $\mathbb{C}^G \cong \mathbb{C}G$ by Lemma [[§78 Characters Separate Conjugacy Classes#^lem-78-2|§78.2]]). For infinite $G$ the two differ: $\mathbb{C}G$ consists of the *finite* sums $\sum_g a_ge_g$, while $\mathbb{C}^G$ consists of all functions $G \to \mathbb{C}$. An infinite group usually carries more structure, such as a topology or the structure of a Lie group, and one then works with continuous or smooth functions on it. The notation $\mathbb{C}G$ keeps this distinction in view.
 >
-> *Source: lecture 12/4*
+> *Source: Lecture 38*
 
 ^rem-78-1
 
@@ -278,7 +280,7 @@ $G$ acts on the set $G/\langle g_1 \rangle$ of left cosets by $g \star h\langle 
 >
 > *$S_3$ thread:* previous Example [[§77 Frobenius's Group Determinant#^ex-77-2|§77.2]]; next Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-1|§79.1]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-78-1
 
@@ -336,7 +338,7 @@ Only the $m$ representations $V_0, \ldots, V_{m-1}$ are used in the proof, not a
 > [!theorem] Corollary §78.7: Conjugate Exactly When All Characters Agree
 > Let $G$ be a finite group and $g_1, g_2 \in G$. Then $g_1$ and $g_2$ are conjugate if and only if $\chi_V(g_1) = \chi_V(g_2)$ for every finite-dimensional complex representation $V$ of $G$; and also if and only if $\chi_S(g_1) = \chi_S(g_2)$ for every finite-dimensional simple complex representation $S$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-78-7
 
@@ -355,14 +357,14 @@ The proof of the next theorem multiplies characters. That a product of two chara
 > 1. the characters $\chi_{S_1}, \ldots, \chi_{S_r}$ form a basis of the space $\operatorname{Cl}(G)$ of complex class functions (Definition [[§71 The Character Table#^def-71-1|§71.1]]);
 > 2. $r = c$.
 >
-> *Source: lecture 11/30 (stated as still missing); part (2) proved in class 12/7 (WS 20.1(4)); this proof not from class*
+> *Source: Lecture 36 (stated as still missing) · part (2) proved in Lecture 39 (WS 20.1(4)) · this proof not from lecture*
 
 ^thm-78-8
 
 > [!proof]+ Proof
 > *Idea:* the span of all characters is closed under products and separates the conjugacy classes, so it contains the function that is $1$ on one class and $0$ on the others.
 >
-> *(The lecture of 11/30 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The proof of (2) given in class, through the Peter–Weyl theorem, is Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4).)* Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
+> *(Lecture 36 said that Problem 11.3 gives essentially this fact; the deduction is written out here. The proof of (2) given in class, through the Peter–Weyl theorem, is Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4).)* Let $A \subseteq \operatorname{Cl}(G)$ be the span of the characters of all finite-dimensional complex representations of $G$.
 >
 > *Step 1: $A$ is spanned by $\chi_{S_1}, \ldots, \chi_{S_r}$, and $\dim A = r$.* Every representation is isomorphic to a direct sum $\bigoplus_i S_i^{\oplus a_i}$ (Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-4|§70.4]]), so its character is $\sum_i a_i\chi_{S_i}$ (Proposition [[§71 The Character Table#^prop-71-11|§71.11]](1)). The characters $\chi_{S_i}$ are linearly independent (WS 18.4(1), Proposition [[§71 The Character Table#^prop-71-8|§71.8]]).
 >
@@ -388,6 +390,6 @@ So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor
 > $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes, but up to isomorphism only three simple real representations: the trivial one, the sign-like one $j \mapsto (-1)^j$, and the rotation representation on $\mathbb{R}^2$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). So Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]] fails over $\mathbb{R}$. Its proof uses $\mathbb{C}$ through Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], where the $m$-th roots of unity are needed.
 > *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-78-2

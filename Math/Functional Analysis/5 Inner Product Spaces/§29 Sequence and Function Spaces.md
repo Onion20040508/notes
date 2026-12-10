@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: inner products — Examples revisited. The spaces of Chapter 5, with the separable and non-separable examples.*
 
+*Examples from the chapter's lectures, collected here.*
+
 ## ℝⁿ and ℂⁿ
 
 The dot product is the model inner product, with the conjugate on the second slot over $\mathbb{C}$. Being finite-dimensional, $\mathbb{R}^n$ and $\mathbb{C}^n$ are Hilbert spaces, and for $n \ge 2$ the norm $\|\cdot\|_p$ comes from an inner product only for $p = 2$. In $\mathbb{R}^n$ a complete orthonormal set is a basis ([[§27 Orthonormal Sets and Bases#^rem-27-1|remark]]); [[§27 Orthonormal Sets and Bases|the section on orthonormal bases]] asks what replaces this in a Hilbert space.

@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§78 Characters Separate Conjugacy Classes]] · ↑ [[· 13 The Regular Representation]]
 
-*Source: Worksheet 20, the last worksheet (printed sheet). Problem 20.1 was done in class on Mon Dec 7, in the worksheet session and then on the board (board page and transcript). Problems 20.2–20.3 were not done in class (the last two classes were review); their proofs are written out here, not from class.*
+*Stage: characters — Comparing invariants of the diagonal subgroup on both sides of Peter–Weyl shows again that the number of simple representations equals the number of conjugacy classes. It also gives column orthogonality: $\sum_i \chi_{S_i}(h_1)\overline{\chi_{S_i}(h_2)}$ is $|C_G(h_1)|$ or $0$.*
+
+*Source: Worksheet 20, the last worksheet (printed sheet). Problem 20.1 was done in class in Lecture 39, in the worksheet session and then on the board (board page and transcript). Problems 20.2–20.3 were not done in class (the last two classes were review); their proofs are written out here, not from class.*
 
 Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once; $\sum_S$ denotes the sum over $S = S_1, \ldots, S_r$. The Peter–Weyl theorem (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]]) is an isomorphism
 
@@ -28,7 +30,7 @@ of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2
 >
 > It is a subgroup isomorphic to $G$, through $g \mapsto (g, g)$: $(g, g)(h, h) = (gh, gh)$ and $(g, g)^{-1} = (g^{-1}, g^{-1})$ in the direct product (Definition [[§3 Basic Examples of Groups#^def-3-2|§3.2]]).
 >
-> *Source: WS 20.1; lecture 12/7*
+> *Source: WS 20.1 · Lecture 39*
 
 ^def-79-1
 
@@ -39,7 +41,7 @@ of representations of $G \times G$, where $G \times G$ acts on $G$ by $(h_1, h_2
 > W^H = \{w \in W : \rho_W(h)(w) = w \text{ for all } h \in H\}.
 > $$
 >
-> *Source: lecture 12/7*
+> *Source: Lecture 39*
 
 ^def-79-2
 
@@ -54,7 +56,7 @@ In this section $\Gamma = G \times G$ and $H = \Delta$. The first lemma was writ
 >
 > the subspace of the tuples $(v_1, \ldots, v_n)$ with $v_j \in V_j^H$ for every $j$. If the $V_j$ are finite-dimensional, then $\dim\,(V_1 \oplus \cdots \oplus V_n)^H = \dim V_1^H + \cdots + \dim V_n^H$.
 >
-> *Source: board 12/7*
+> *Source: Lecture 39, board*
 
 ^lem-79-1
 
@@ -71,7 +73,7 @@ In this section $\Gamma = G \times G$ and $H = \Delta$. The first lemma was writ
 > 1. $T(V^H) \subseteq W^H$.
 > 2. If $T$ is an isomorphism of representations (Definition [[§61 Representations and Subrepresentations#^def-61-5|§61.5]]), then $T$ restricts to an isomorphism of vector spaces $V^H \to W^H$. In particular $\dim V^H = \dim W^H$ when these are finite.
 >
-> *Source: used on the board 12/7; statement and proof not from class*
+> *Source: used on the Lecture 39, board · statement and proof not from lecture*
 
 ^lem-79-2
 
@@ -91,7 +93,7 @@ In this section $\Gamma = G \times G$ and $H = \Delta$. The first lemma was writ
 >
 > of $\mathbb{C}G$.
 >
-> *Source: lecture 12/7; the name is not from class*
+> *Source: Lecture 39 · the name is not from lecture*
 
 ^def-79-3
 
@@ -103,7 +105,7 @@ In this section $\Gamma = G \times G$ and $H = \Delta$. The first lemma was writ
 > 3. An element $\sum_x a_xe_x$ of $\mathbb{C}G$ lies in $(\mathbb{C}G)^\Delta$ if and only if $a_{hxh^{-1}} = a_x$ for all $x, h \in G$, that is, if and only if $x \mapsto a_x$ is constant on conjugacy classes. The class sums (Definition [[§79 Consequences of the Peter–Weyl Theorem#^def-79-3|§79.3]]) form a basis of $(\mathbb{C}G)^\Delta$, so $\dim (\mathbb{C}G)^\Delta = c$.
 > 4. The Peter–Weyl map restricts to an isomorphism of vector spaces $(\mathbb{C}G)^\Delta \to \bigoplus_{i=1}^r \mathbb{C}\,\mathrm{Id}_{S_i}$, so $\dim (\mathbb{C}G)^\Delta = r$. Hence $r = c$: over $\mathbb{C}$, the number of isomorphism classes of simple representations of $G$ equals the number of conjugacy classes of $G$.
 >
-> *Source: WS 20.1; lecture 12/7*
+> *Source: WS 20.1 · Lecture 39*
 
 ^prop-79-3
 
@@ -165,7 +167,7 @@ Part (4) is the proof given in class that the character table is square. [[§78 
 > 3. The $r \times r$ matrix $M = (M_{ij})$ is invertible, and so is the character table (Definition [[§67 Characters of Representations#^def-67-2|§67.2]]) $X = \big(\chi_{S_i}(g_j)\big)_{i, j}$.
 > 4. For each $i$ there is exactly one $\varepsilon_i \in (\mathbb{C}G)^\Delta$ with $\phi_{S_j}(\varepsilon_i) = \delta_{ij}\,\mathrm{Id}_{S_j}$ for all $j$, and $\varepsilon_1, \ldots, \varepsilon_r$ is a basis of $(\mathbb{C}G)^\Delta$.
 >
-> *Source: lecture 12/7 (parts (1) and (4), and that the character table is a change of basis); formula and proofs not from class*
+> *Source: Lecture 39 (parts (1) and (4), and that the character table is a change of basis) · formula and proofs not from lecture*
 
 ^prop-79-4
 
@@ -199,7 +201,7 @@ Part (4) is the proof given in class that the character table is square. [[§78 
 > [!remark] Remark: Two Bases of the $\Delta$-Invariants
 > The proof that $r = c$ describes the one space $(\mathbb{C}G)^\Delta$ in two ways. In the coordinates of $\mathbb{C}G$ it consists of the combinations of class sums. In terms of the simple representations it consists of the elements that act on every $S_i$ by a scalar, with the basis $\varepsilon_1, \ldots, \varepsilon_r$ of elements that act by $1$ on one $S_i$ and by $0$ on the others (Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-4|§79.4]](1), (4)). The two bases are of very different kinds, and the theorem says that they have the same number of elements. The character table is the change of basis between them, up to the factors $|C_j|$ and $1/\dim S_i$ (Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-4|§79.4]](2)–(3)).
 >
-> *Source: lecture 12/7*
+> *Source: Lecture 39*
 
 ^rem-79-1
 
@@ -226,7 +228,7 @@ Part (4) is the proof given in class that the character table is square. [[§78 
 >
 > *$S_3$ thread:* previous Example [[§78 Characters Separate Conjugacy Classes#^ex-78-1|§78.1]]; next Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-2|§79.2]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-79-1
 
@@ -244,7 +246,7 @@ Part (4) is the proof given in class that the character table is square. [[§78 
 > 3. $\displaystyle\sum_S \chi_S(h_1)\,\chi_S(h_2^{-1}) = 0$.
 > 4. Equivalently, $\sum_S \chi_S(h_1)\,\overline{\chi_S(h_2)} = 0$: in the character table, the columns of $h_1$ and of $h_2$ are orthogonal vectors of $\mathbb{C}^r$ for the standard Hermitian product. This is why (3) is called column orthogonality.
 >
-> *Source: WS 20.2; proofs not from class*
+> *Source: WS 20.2 · proofs not from lecture*
 
 ^prop-79-5
 
@@ -284,7 +286,7 @@ The worksheet's hint for (1) is to compute the character of a permutation repres
 > 2. $\chi_{\mathbb{C}G}(h_1, h_2) = |C_G(h_1)|$.
 > 3. $\displaystyle\sum_S \chi_S(h_1)\,\chi_S(h_2^{-1}) = \frac{|G|}{|C|}$.
 >
-> *Source: WS 20.3; proofs not from class*
+> *Source: WS 20.3 · proofs not from lecture*
 
 ^prop-79-6
 
@@ -318,7 +320,7 @@ The worksheet's hint for (1), “think back to early in the course”, points to
 > \sum_{i=1}^r \chi_{S_i}(h_1)\,\overline{\chi_{S_i}(h_2)} = \begin{cases} |C_G(h_1)| & \text{if } h_1 \text{ and } h_2 \text{ are conjugate,} \\ 0 & \text{otherwise.} \end{cases}
 > $$
 >
-> *Source: WS 20.2–20.3; combined form not from class*
+> *Source: WS 20.2–20.3 · combined form not from lecture*
 
 ^thm-79-7
 
@@ -363,7 +365,7 @@ The worksheet's hint for (1), “think back to early in the course”, points to
 > The class sizes $1$, $3$, $2$ are $6/6$, $6/2$, $6/3$, as Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-6|§79.6]](1) says. The plain dot product of columns works here; for the rows, the orthogonality relation (Proposition [[§71 The Character Table#^prop-71-7|§71.7]]) needs the class sizes as weights.
 > *$S_3$ thread:* previous Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-1|§79.1]].
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-79-2
 

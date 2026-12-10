@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§67 Characters of Representations]] · ↑ [[· 12 Characters]] · [[§69 Dual Representations]] →
 
-*Source: Lecture and Worksheet 16, *Actions on matrix spaces* (Wed Nov 11): WS 16.1, WS 16.2 and the worksheet's theorem. WS 16.3–16.5 (characters at $g^{-1}$ over $\mathbb{R}$ and $\mathbb{C}$) are in the last subsection of [[§67 Characters of Representations|§67]], with Problem 10.1 (Proposition [[§67 Characters of Representations#^prop-67-9|§67.9]]). Reference: Axler, *Linear Algebra Done Right* (matrices of linear maps, eigenvalues, trace).*
+*Stage: characters — $\operatorname{Hom}(V, W)$ is a representation whose invariants are the homomorphisms of representations $\operatorname{Hom}_G(V, W)$. Its character gives $\dim\operatorname{Hom}_G(V, W)$ as the average of $\chi_V(g^{-1})\chi_W(g)$ over $G$.*
+
+*Source: Lecture and Worksheet 16, *Actions on matrix spaces* (Lecture 30): WS 16.1, WS 16.2 and the worksheet's theorem. WS 16.3–16.5 (characters at $g^{-1}$ over $\mathbb{R}$ and $\mathbb{C}$) are in the last subsection of [[§67 Characters of Representations|§67]], with Problem 10.1 (Proposition [[§67 Characters of Representations#^prop-67-9|§67.9]]). Reference: Axler, *Linear Algebra Done Right* (matrices of linear maps, eigenvalues, trace).*
 
 Theorem [[§66 Invariant Vectors#^thm-66-13|§66.13]] computes the dimension of the invariant vectors of any representation from its character. This section applies it to the representation $\operatorname{Hom}(V, W)$, whose invariant vectors are the homomorphisms of representations $V \to W$. The result is a formula for the number of independent homomorphisms between two representations in terms of their characters. Over $\mathbb{R}$ and $\mathbb{C}$ the formula simplifies, because there $\chi_V(g^{-1})$ is $\chi_V(g)$ or its complex conjugate.
 
@@ -20,14 +22,14 @@ Theorem [[§66 Invariant Vectors#^thm-66-13|§66.13]] computes the dimension of 
 > g \ast \alpha = \rho_W(g) \circ \alpha \circ \rho_V(g^{-1}).
 > $$
 >
-> *Source: WS 16; lecture 11/11*
+> *Source: WS 16 · Lecture 30*
 
 ^def-68-1
 
 > [!theorem] Lemma §68.1: The Dimension of $\operatorname{Hom}(V, W)$
 > If $V$ and $W$ are finite-dimensional vector spaces over $k$, then $\dim\operatorname{Hom}(V, W) = \dim V \cdot \dim W$.
 >
-> *Source: board 11/11*
+> *Source: Lecture 30, board*
 
 ^lem-68-1
 
@@ -36,9 +38,9 @@ Theorem [[§66 Invariant Vectors#^thm-66-13|§66.13]] computes the dimension of 
 
 ^pf-68-1
 
-For $n = \dim V$ and $m = \dim W$, the rule $g \ast \alpha = \rho_W(g) \circ \alpha \circ \rho_V(g^{-1})$ is the product of an $m \times m$ matrix, an $m \times n$ matrix and an $n \times n$ matrix *(board 11/13)*.
+For $n = \dim V$ and $m = \dim W$, the rule $g \ast \alpha = \rho_W(g) \circ \alpha \circ \rho_V(g^{-1})$ is the product of an $m \times m$ matrix, an $m \times n$ matrix and an $n \times n$ matrix *(Lecture 31, board)*.
 
-**Transcription note.** Worksheet 16 prints $g \ast \alpha = \rho_V(g) \circ \alpha \circ \rho_W(g^{-1})$. For $\alpha: V \to W$ these maps cannot be composed unless $V = W$: $\rho_W(g^{-1})$ acts on $W$, but $\alpha$ is defined on $V$. With $V$ and $W$ exchanged, as in Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]], the composition makes sense, and the invariant maps are the $\alpha$ with $\alpha \circ \rho_V = \rho_W \circ \alpha$, as the worksheet says next and as the board of 11/11 has it. The exchange also affects WS 16.2 (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]) but not the worksheet's theorem (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). The handwritten notes of 11/11 write $\operatorname{Hom}_G(V, W) = \{\alpha: U \to V \mid \ldots\}$; $\alpha: V \to W$ is meant.
+**Transcription note.** Worksheet 16 prints $g \ast \alpha = \rho_V(g) \circ \alpha \circ \rho_W(g^{-1})$. For $\alpha: V \to W$ these maps cannot be composed unless $V = W$: $\rho_W(g^{-1})$ acts on $W$, but $\alpha$ is defined on $V$. With $V$ and $W$ exchanged, as in Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]], the composition makes sense, and the invariant maps are the $\alpha$ with $\alpha \circ \rho_V = \rho_W \circ \alpha$, as the worksheet says next and as the board of Lecture 30 has it. The exchange also affects WS 16.2 (Proposition [[§68 Homomorphisms Between Representations#^prop-68-5|§68.5]]) but not the worksheet's theorem (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). The handwritten notes of Lecture 30 write $\operatorname{Hom}_G(V, W) = \{\alpha: U \to V \mid \ldots\}$; $\alpha: V \to W$ is meant.
 
 > [!definition] Definition §68.2: $\operatorname{Hom}_G(V, W)$
 > Let $V$ and $W$ be representations of $G$. The set of homomorphisms of $G$-representations $V \to W$ (Definition [[§61 Representations and Subrepresentations#^def-61-4|§61.4]]), that is, of linear maps $\alpha: V \to W$ with
@@ -49,13 +51,13 @@ For $n = \dim V$ and $m = \dim W$, the rule $g \ast \alpha = \rho_W(g) \circ \al
 >
 > is written $\operatorname{Hom}_G(V, W)$.
 >
-> *Source: WS 16; board 11/11*
+> *Source: WS 16 · Lecture 30, board*
 
 ^def-68-2
 
 ![[m493-68-1.svg]]
 
-*(Board 11/11.)* The condition of Definition [[§68 Homomorphisms Between Representations#^def-68-2|§68.2]]: for every $g \in G$ the square commutes, that is, applying $g$ and then $\alpha$ gives the same as applying $\alpha$ and then $g$.
+*(Lecture 30, board.)* The condition of Definition [[§68 Homomorphisms Between Representations#^def-68-2|§68.2]]: for every $g \in G$ the square commutes, that is, applying $g$ and then $\alpha$ gives the same as applying $\alpha$ and then $g$.
 
 > [!theorem] Proposition §68.2: $\operatorname{Hom}(V, W)$ Is a Representation; Its Invariants
 > Let $V$ and $W$ be representations of $G$.
@@ -63,7 +65,7 @@ For $n = \dim V$ and $m = \dim W$, the rule $g \ast \alpha = \rho_W(g) \circ \al
 > 1. The rule of Definition [[§68 Homomorphisms Between Representations#^def-68-1|§68.1]] is an action of $G$ on $\operatorname{Hom}(V, W)$ by linear maps. So $\operatorname{Hom}(V, W)$ is a representation of $G$.
 > 2. Its invariant vectors are exactly the homomorphisms of $G$-representations: $\operatorname{Hom}(V, W)^G = \operatorname{Hom}_G(V, W)$.
 >
-> *Source: WS 16.1; worksheet session 11/11; review 12/9*
+> *Source: WS 16.1 · Lecture 30 (worksheet session) · Lecture 40 (review)*
 
 ^prop-68-2
 
@@ -84,7 +86,7 @@ For $n = \dim V$ and $m = \dim W$, the rule $g \ast \alpha = \rho_W(g) \circ \al
 
 *Uses:* [[§61 Representations and Subrepresentations#^prop-61-1|§61.1]], [[§68 Homomorphisms Between Representations#^def-68-2|Def. §68.2]]
 
-*(Board 12/9.)* So for $\alpha \in \operatorname{Hom}(V, W)$ and $g \in G$, the following four conditions are equivalent:
+*(Lecture 40, board.)* So for $\alpha \in \operatorname{Hom}(V, W)$ and $g \in G$, the following four conditions are equivalent:
 
 1. $\alpha(gv) = g\,\alpha(v)$ for all $v \in V$;
 2. $\alpha \circ \rho_V(g) = \rho_W(g) \circ \alpha$;
@@ -104,7 +106,7 @@ In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(
 >
 > the map of Averaging a Linear Map over $G$ (Lemma [[§62 Direct Sums and Maschke's Theorem#^lem-62-9|§62.9]], with $W$, $W'$ there written $V$, $W$ here). So that lemma is Proposition [[§66 Invariant Vectors#^prop-66-9|§66.9]] for the representation $\operatorname{Hom}(V, W)$: $\pi$ is a homomorphism of representations, and $\pi = P$ when $P$ already is one.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-68-3
 
@@ -126,7 +128,7 @@ In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(
 >
 > More generally, if $G$ acts on $V$ and a second group $H$ acts on $W$, then $G \times H$ acts on $\operatorname{Hom}(V, W)$. This is Problem 10.3 of Problem Set 10; it is worked out in the last subsection of [[§70 Schur's Lemma and Multiplicities|§70]] (Definition [[§70 Schur's Lemma and Multiplicities#^def-70-3|§70.3]]). The inverse on the side of $V$ is explained by the dual representation ([[§69 Dual Representations|§69]]).
 >
-> *Source: lecture 11/13*
+> *Source: Lecture 31*
 
 ^rem-68-1
 
@@ -141,7 +143,7 @@ In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(
 >
 > on the space of $m \times n$ matrices $X$ over $k$. Then $L$ is linear, and $\operatorname{Tr}(L) = \operatorname{Tr}(R)\operatorname{Tr}(S)$.
 >
-> *Source: WS 16.2, the computation; board 11/11*
+> *Source: WS 16.2, the computation · Lecture 30, board*
 
 ^lem-68-4
 
@@ -185,7 +187,7 @@ In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(
 >
 > The six diagonal entries are $R_{11}S_{11}$, $R_{11}S_{22}$, $R_{11}S_{33}$, $R_{22}S_{11}$, $R_{22}S_{22}$, $R_{22}S_{33}$, with sum $(R_{11} + R_{22})(S_{11} + S_{22} + S_{33})$.
 >
-> *Source: board 11/11*
+> *Source: Lecture 30, board*
 
 ^ex-68-1
 
@@ -204,7 +206,7 @@ In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(
 >
 > So the entries of $X$ need not be arranged into a column: the coordinates of $X$ are indexed by the set of pairs $(i, j)$. The trace of a linear map $\mathbb{R}^I \to \mathbb{R}^I$ with matrix $A$ is $\sum_{i \in I} A_{ii}$, the sum over $i$ of the coefficient with which the $i$-th coordinate of the input enters the $i$-th coordinate of the output. It does not depend on the order in which the elements of $I$ are listed. In Example [[§68 Homomorphisms Between Representations#^ex-68-1|§68.1]] the entries are listed row by row only in order to write down a $6 \times 6$ matrix.
 >
-> *Source: lecture 11/11*
+> *Source: Lecture 30*
 
 ^rem-68-2
 
@@ -217,7 +219,7 @@ In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(
 >
 > The notation gives a check of index computations: every index that is summed occurs exactly twice, and the remaining indices are the same on both sides of an equation.
 >
-> *Source: lecture 11/11*
+> *Source: Lecture 30*
 
 ^rem-68-3
 
@@ -231,7 +233,7 @@ In particular $\operatorname{Hom}_G(V, W)$ is a subspace of $\operatorname{Hom}(
 > \chi_{\operatorname{Hom}(V, W)}(g) = \operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = \big(\operatorname{Tr}\rho_W(g)\big)\big(\operatorname{Tr}\rho_V(g^{-1})\big) = \chi_W(g)\,\chi_V(g^{-1}).
 > $$
 >
-> *Source: WS 16.2; board 11/11; review 12/9*
+> *Source: WS 16.2 · Lecture 30, board · Lecture 40 (review)*
 
 ^prop-68-5
 
@@ -253,7 +255,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 >
 > The first form is the board's, the second the worksheet's.
 >
-> *Source: WS 16, theorem; lecture 11/11; review 12/9*
+> *Source: WS 16, theorem · Lecture 30 · Lecture 40 (review)*
 
 ^thm-68-6
 
@@ -275,7 +277,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 > [!theorem] Corollary §68.7: Homomorphisms in Both Directions
 > In the setting of Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]], $\dim \operatorname{Hom}_G(V, W) = \dim \operatorname{Hom}_G(W, V)$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-68-7
 
@@ -313,7 +315,7 @@ Worksheet 16.2 prints $\operatorname{Tr}\rho_{\operatorname{Hom}(V, W)}(g) = (\o
 > 1. If $k = \mathbb{R}$, then $\dim \operatorname{Hom}_G(V, W) = \dfrac{1}{|G|}\displaystyle\sum_{g \in G} \chi_V(g)\,\chi_W(g)$.
 > 2. If $k = \mathbb{C}$, then $\dim \operatorname{Hom}_G(V, W) = \dfrac{1}{|G|}\displaystyle\sum_{g \in G} \chi_V(g)\,\overline{\chi_W(g)} = \dfrac{1}{|G|}\displaystyle\sum_{g \in G} \overline{\chi_V(g)}\,\chi_W(g)$.
 >
-> *Source: WS 16; WS 17*
+> *Source: WS 16 · WS 17*
 
 ^cor-68-8
 

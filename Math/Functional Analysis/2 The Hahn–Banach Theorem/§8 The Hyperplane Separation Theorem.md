@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Threads meet: functionals $\times$ convexity. Hahn–Banach applied to a gauge.*
 
+*Lecture 3.*
+
 This is the first application of [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]], and the reason the theorem was stated with a general $p$ rather than a norm: the $p$ that gets used is the [[§7 Convex Sets and the Gauge#^def-7-2|gauge]] of a convex set. Recall (Definitions [[§5 Statement and Motivation#^def-5-3|§5.3]] and [[§5 Statement and Motivation#^def-5-4|§5.4]]) that for a nonzero linear functional $\ell : X \to \mathbb{R}$ and $c \in \mathbb{R}$, $\{\ell = c\}$ is a hyperplane and $\{\ell < c\}$, $\{\ell > c\}$ are the two half-spaces it bounds; in $\mathbb{R}^n$, with $\ell(x) = a \cdot x$, which side is “$> c$” is determined by the direction of $a$.
 
 > [!theorem] Theorem §8.1: Hyperplane Separation; Geometric Hahn–Banach

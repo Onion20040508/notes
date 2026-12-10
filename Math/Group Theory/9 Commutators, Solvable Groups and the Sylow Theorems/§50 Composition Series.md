@@ -7,7 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§49 The Derived Series]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§51 The Grid of Intersections]] →
 
-*Source: Lecture and Worksheet 12 (Wed Oct 28). Taught after the Sylow theorems and semidirect products, and placed here because a composition series is a subnormal series, like the chains that define solvable groups ([[§48 Solvable Groups|§48]]) and the derived series ([[§49 The Derived Series|§49]]). Reference: not covered in the Pinter chapters used so far.*
+*Stage: structure — A composition series is a subnormal series with simple quotients, a way of taking a group apart into simple pieces. Every finite group has one, while $\mathbb{Z}$ has none.*
+
+*Source: Lecture 24 and Worksheet 12. Taught after the Sylow theorems and semidirect products, and placed here because a composition series is a subnormal series, like the chains that define solvable groups ([[§48 Solvable Groups|§48]]) and the derived series ([[§49 The Derived Series|§49]]). Reference: not covered in the Pinter chapters used so far.*
 
 The course has used the analogy that simple groups are atoms and other groups are molecules built from them. For the analogy to be good, every group should have a well-defined “chemical formula”: a list of simple pieces that does not depend on how the group is taken apart. The Jordan–Hölder theorem says exactly this, for every group that can be taken apart into simple pieces at all, in particular every finite group. This section sets up composition series; [[§51 The Grid of Intersections|§51]] builds the grid of intersections that the proof uses, and [[§52 The Jordan–Hölder Theorem|§52]] states and proves the theorem.
 
@@ -20,35 +22,35 @@ The course has used the analogy that simple groups are atoms and other groups ar
 >
 > in which each $G_{j-1}$ is normal in the next term $G_j$ (not necessarily in $G$). The groups $G_j/G_{j-1}$ are its **quotients** (or subquotients).
 >
-> *Source: lecture 10/28; WS 12*
+> *Source: Lecture 24 · WS 12*
 
 ^def-50-1
 
 > [!definition] Definition §50.2: Composition Series
 > A subnormal series $\{e\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = G$ (Definition [[§50 Composition Series#^def-50-1|§50.1]]) is a **composition series** if every quotient $G_j/G_{j-1}$ is simple (Definition [[§43 Simple Groups#^def-43-1|§43.1]]). One then thinks of $G$ as made from $G_1/G_0, G_2/G_1, \ldots, G_N/G_{N-1}$, its **composition factors**.
 >
-> *Source: lecture 10/28; WS 12*
+> *Source: Lecture 24 · WS 12*
 
 ^def-50-2
 
 > [!definition] Definition §50.3: Quasi-Composition Series
 > A subnormal series is a **quasi-composition series** if every quotient $G_j/G_{j-1}$ is simple or trivial.
 >
-> *Source: lecture 10/28; WS 12*
+> *Source: Lecture 24 · WS 12*
 
 ^def-50-3
 
 > [!remark] Remark: Quasi-Composition Series
 > The term is the lecturer's own and is not standard. (WS 12 says “a composition series where \ldots”; a subnormal series is meant.) A trivial quotient $G_j/G_{j-1}$ just means $G_{j-1} = G_j$, a repeated term, and deleting the repeated terms gives a composition series (Lemma [[§50 Composition Series#^lem-50-1|§50.1]]). Quasi-composition series are convenient in the proof below, where trivial quotients arise naturally.
 >
-> *Source: lecture 10/28*
+> *Source: Lecture 24*
 
 ^rem-50-1
 
 > [!theorem] Lemma §50.1: Deleting Repeated Terms of a Quasi-Composition Series
 > Let $\{e\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = G$ be a quasi-composition series. A quotient $G_j/G_{j-1}$ is trivial if and only if $G_{j-1} = G_j$. Deleting every term equal to its predecessor gives a composition series of $G$ whose quotients are the nontrivial (that is, simple) quotients of the original series, in the same order.
 >
-> *Source: lecture 10/28*
+> *Source: Lecture 24*
 
 ^lem-50-1
 
@@ -62,14 +64,14 @@ The course has used the analogy that simple groups are atoms and other groups ar
 > [!remark] Remark: Relation to Solvable Groups
 > The chain in the definition of a solvable group (Definition [[§48 Solvable Groups#^def-48-1|§48.1]]) is a subnormal series whose quotients are abelian; a composition series is one whose quotients are simple. Since the abelian simple groups are exactly the $\mathbb{Z}/p\mathbb{Z}$ (Theorem [[§43 Simple Groups#^thm-43-1|§43.1]]), the two notions meet: *a finite group is solvable if and only if all of its composition factors are cyclic of prime order* (Proposition [[§52 The Jordan–Hölder Theorem#^prop-52-2|§52.2]], after the Jordan–Hölder theorem, with the examples $S_4$ and $A_5$).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^rem-50-2
 
 > [!theorem] Proposition §50.2: $\mathbb{Z}$ Has No Composition Series
 > Not every group has a composition series: $\mathbb{Z}$ has none.
 >
-> *Source: lecture 10/28*
+> *Source: Lecture 24*
 
 ^prop-50-2
 
@@ -85,14 +87,14 @@ The course has used the analogy that simple groups are atoms and other groups ar
 > [!theorem] Lemma §50.3: Finite Groups Have Composition Series
 > Every finite group $G$ has a composition series.
 >
-> *Source: lecture 10/28*
+> *Source: Lecture 24*
 
 ^lem-50-3
 
 > [!proof]+ Proof
 > *Idea:* split $G$ at a proper nontrivial [[§38 Normal Subgroups#^def-38-1|normal subgroup]] $N$ and stitch a series of $N$ to the preimage of a series of $G/N$.
 >
-> *(Board 10/28.)* Strong induction on $|G|$. If $G$ is trivial, $\{e\} = G_0 = G$ is a composition series (with no quotients); if $G$ is simple, $\{e\} \trianglelefteq G$ is one. Otherwise there is a normal subgroup $N$ with $\{e\} \subsetneq N \subsetneq G$. Then $|N| < |G|$ and $|G/N| < |G|$, so by induction there are composition series
+> *(Lecture 24, board.)* Strong induction on $|G|$. If $G$ is trivial, $\{e\} = G_0 = G$ is a composition series (with no quotients); if $G$ is simple, $\{e\} \trianglelefteq G$ is one. Otherwise there is a normal subgroup $N$ with $\{e\} \subsetneq N \subsetneq G$. Then $|N| < |G|$ and $|G/N| < |G|$, so by induction there are composition series
 >
 > $$
 > \{e\} = N_0 \trianglelefteq N_1 \trianglelefteq \cdots \trianglelefteq N_a = N, \qquad \{e\} = Q_0 \trianglelefteq Q_1 \trianglelefteq \cdots \trianglelefteq Q_b = G/N.

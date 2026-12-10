@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§32 Linear Groups, the Cube, S₃ and A₄]] · ↑ [[· 7 Conjugacy and the Center]] · [[§34 Conjugation as an Action and the Class Equation]] →
 
+*Stage: actions — Conjugacy classes partition a group. In $S_n$ the classes are exactly the cycle types, and for matrices conjugacy is similarity. An element is central exactly when its conjugacy class is a single element.*
+
 *Reference: Pinter Ch. 13, Ex. I.*
 
 > [!definition] Definition §33.1: Conjugacy Class
@@ -19,6 +21,8 @@ tags: [group-theory, math493]
 > the set of all conjugates of $g$ ([[§18 Conjugation, Products, and Pointwise Products#^def-18-3|Def. §18.3]], [[§18 Conjugation, Products, and Pointwise Products#^def-18-2|§18.2]]: $hgh^{-1} = c_h(g)$).
 >
 > *Source: WS 3*
+>
+> *Pinter: Chapter 13, Exercise I1*
 
 ^def-33-1
 
@@ -34,7 +38,7 @@ tags: [group-theory, math493]
 >
 > a **partition** of $n$. For example, in $S_5$: $\lambda\big((1\,2\,3)(4\,5)\big) = (3, 2)$; $\lambda\big((1\,2)(3)(4)(5)\big) = (2,1,1,1)$, usually abbreviated $2\,1^3$; $\lambda(e) = (1,1,1,1,1) = 1^5$.
 >
-> *Source: lecture 11/23; attribution uncertain*
+> *Source: Lecture 35 · attribution uncertain*
 
 ^def-33-2
 
@@ -53,7 +57,9 @@ tags: [group-theory, math493]
 >
 > and the cycles on the right are again disjoint. In particular a permutation and its conjugate have the same cycle type ([[§33 Conjugacy Classes#^def-33-2|Def. §33.2]]).
 >
-> *Source: lecture 9/30 (stated)*
+> *Source: Lecture 13 (stated)*
+>
+> *Pinter: Chapter 8, Exercises E1 and E4*
 
 ^lem-33-1
 
@@ -74,6 +80,8 @@ tags: [group-theory, math493]
 > a set of $\binom{n}{2}$ elements.
 >
 > *Source: WS 3.2*
+>
+> *Pinter: Chapter 8, Exercises E1–E2*
 
 ^prop-33-2
 
@@ -95,7 +103,7 @@ tags: [group-theory, math493]
 > [!theorem] Theorem §33.3: Conjugacy Classes in $S_n$ Are Cycle Types
 > For $\sigma, \sigma' \in S_n$: $\sigma$ and $\sigma'$ are conjugate in $S_n$ if and only if $\lambda(\sigma) = \lambda(\sigma')$. Hence the conjugacy classes of $S_n$ are in bijection with the partitions of $n$.
 >
-> *Source: lecture 11/23 (stated); attribution uncertain*
+> *Source: Lecture 35 (stated) · attribution uncertain*
 
 ^thm-33-3
 
@@ -154,7 +162,7 @@ tags: [group-theory, math493]
 >
 > i.e. $\tau = (1\,2\,5\,4\,3)$, and then $\tau\sigma\tau^{-1} = (\tau(1)\ \tau(2)\ \tau(3))(\tau(4)\ \tau(5)) = (2\,5\,1)(3\,4) = \sigma'$. The conjugating element is not unique: one may start each cycle of $\sigma'$ at any of its entries, and permute cycles of equal length among themselves.
 >
-> *Source: not from class; attribution uncertain*
+> *Source: not from lecture · attribution uncertain*
 
 ^ex-33-1
 
@@ -164,7 +172,7 @@ tags: [group-theory, math493]
 > [!example] Example §33.2: Conjugacy Classes of $S_3$ and $S_4$
 > $S_3$ has three conjugacy classes, by cycle type: $\{e\}$; the three transpositions $\{(1\,2), (1\,3), (2\,3)\}$; the two $3$-cycles $\{(1\,2\,3), (1\,3\,2)\}$. Sizes $1 + 3 + 2 = 6$. In $S_4$ the cycle types are $1^4$, $2\,1^2$, $2^2$, $3\,1$, $4$, with classes of sizes $1, 6, 3, 8, 6$, summing to $24$. Note that the class sizes need not divide each other, but each divides $|S_n|$ — explained by the [[§30 Orbit–Stabilizer#^thm-30-3|orbit–stabilizer theorem]] in [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]].
 >
-> *Source: WS 3.2; lecture 11/23; attribution uncertain*
+> *Source: WS 3.2 · Lecture 35 · attribution uncertain*
 
 ^ex-33-2
 
@@ -174,7 +182,7 @@ tags: [group-theory, math493]
 > [!definition] Definition §33.3: Similar Matrices
 > Two matrices $X, Y \in \operatorname{Mat}_{n \times n}(\mathbb{C})$ are called **similar** if $X = SYS^{-1}$ for some $S \in GL_n(\mathbb{C})$. Thus for $Y \in GL_n(\mathbb{C})$, the conjugacy class of $Y$ in $GL_n(\mathbb{C})$ is exactly the set of invertible matrices similar to $Y$. Similar matrices have the same characteristic polynomial: $\det(xI - SYS^{-1}) = \det(S(xI - Y)S^{-1}) = \det(xI - Y)$.
 >
-> *Source: lecture 9/9*
+> *Source: Lecture 4*
 
 ^def-33-3
 
@@ -207,21 +215,21 @@ tags: [group-theory, math493]
 > [!remark] Remark: What the Argument Uses
 > The direction ($\supseteq$) needed the eigenvalues to be *distinct*, which forced diagonalizability. For a repeated eigenvalue the characteristic polynomial no longer determines the conjugacy class: Examples [[§33 Conjugacy Classes#^ex-33-3|§33.3]] and [[§33 Conjugacy Classes#^ex-33-4|§33.4]]. Conjugacy classes in $GL_n(\mathbb{C})$ are classified in general by Jordan normal form, of which this problem is the diagonalizable case.
 >
-> *Source: WS 3.3; attribution uncertain*
+> *Source: WS 3.3 · attribution uncertain*
 
 ^rem-33-1
 
 > [!example] Example §33.3: The Conjugacy Class of $3I$
 > The diagonal matrix $3I = \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix} \in GL_2(\mathbb{C})$, with the repeated eigenvalue $3$, has conjugacy class $\{3I\}$: for every $S \in GL_2(\mathbb{C})$, $S(3I)S^{-1} = 3\,SS^{-1} = 3I$, since the scalar $3$ can be pulled out of the matrix product. Equivalently, $3I$ commutes with every matrix, so it is [[§33 Conjugacy Classes#^def-33-4|central]] in $GL_2(\mathbb{C})$ (Definition [[§33 Conjugacy Classes#^def-33-4|§33.4]] below).
 >
-> *Source: lecture 9/9; attribution uncertain*
+> *Source: Lecture 4 · attribution uncertain*
 
 ^ex-33-3
 
 > [!example] Example §33.4: Same Characteristic Polynomial as $3I$, Not Similar to It
 > Let $J = \begin{pmatrix} 3 & 1 \\ 0 & 3 \end{pmatrix}$. It is upper triangular, so $\det(xI - J) = (x - 3)^2 = \det(xI - 3I)$, and $\det J = 9 \neq 0$, so $J \in GL_2(\mathbb{C})$. But $J$ is not similar to $3I$: by Example [[§33 Conjugacy Classes#^ex-33-3|§33.3]] the only matrix similar to $3I$ is $3I$ itself, and $J \neq 3I$ (their $(1,2)$ entries are $1$ and $0$).
 >
-> *Source: lecture 9/9; attribution uncertain*
+> *Source: Lecture 4 · attribution uncertain*
 
 ^ex-33-4
 
@@ -239,6 +247,8 @@ tags: [group-theory, math493]
 > The set of all [[§33 Conjugacy Classes#^def-33-4|central elements]] in $G$ is called the **center** of $G$ and written $Z(G)$.
 >
 > *Source: WS 3*
+>
+> *Pinter: Chapter 5, Exercise D3*
 
 ^def-33-5
 
@@ -246,6 +256,8 @@ tags: [group-theory, math493]
 > Let $G$ be a group and $z \in G$. Then $z$ is central in $G$ if and only if $\operatorname{Conj}(z) = \{z\}$.
 >
 > *Source: WS 3.5*
+>
+> *Pinter: Chapter 15, Exercise G1*
 
 ^prop-33-5
 

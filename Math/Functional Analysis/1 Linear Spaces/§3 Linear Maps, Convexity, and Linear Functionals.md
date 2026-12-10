@@ -9,6 +9,8 @@ tags: [functional-analysis, math556]
 
 *Stage: algebra — Threads: functionals, convexity. Introduces the two objects that [[· 2 The Hahn–Banach Theorem|Chapter 2]] connects.*
 
+*Lecture 1.*
+
 ## Linear Maps and Isomorphisms
 
 > [!definition] Definition §3.1: Linear Map

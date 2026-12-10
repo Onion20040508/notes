@@ -7,6 +7,8 @@ tags: [group-theory, math493]
 ---
 ← [[§24 Equivalence Relations and Partitions]] · ↑ [[· 6 Group Actions, Cosets, and Lagrange's Theorem]] · [[§26 Stabilizers and Fixed Points]] →
 
+*Stage: actions — An action of $G$ on a set $X$ is the same as a homomorphism $G \to S_X$. Faithful actions embed $G$ in $S_X$, and left multiplication gives Cayley's theorem: every group is a permutation group, and every finite group is a matrix group.*
+
 *Reference: Pinter Ch. 13, Ex. J (group acting on a set); Ch. 9 (Cayley's theorem).*
 
 ## Definition and Examples
@@ -14,7 +16,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Motivation
 > Groups arise as sets of maps $X \to X$ preserving some structure on $X$, with group multiplication corresponding to composition. An *action* reverses the viewpoint: starting from an abstract group $G$, it specifies how each element of $G$ is to move the points of a set $X$, compatibly with multiplication.
 >
-> *Source: WS 4; attribution uncertain*
+> *Source: WS 4 · attribution uncertain*
 
 ^rem-25-1
 
@@ -48,21 +50,21 @@ tags: [group-theory, math493]
 >
 > The three are not interchangeable. In particular an action is not a function $G \to X$, which would send group elements to points; it is a function $G \times X \to X$, or equivalently a homomorphism $G \to S_X$ (Actions Are Homomorphisms to $S_X$, [[§25 Actions#^thm-25-3|below]]).
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^def-25-3
 
 > [!remark] Remark: Reading the Axiom
 > The first axiom says that “multiply in $G$, then act” equals “act by $g_2$, then act by $g_1$”: the group product becomes composition of the maps $x \mapsto g \star x$. It has the shape of associativity, and for $G$ acting on itself by multiplication it *is* associativity. In a right action the factors act in the written order, $g_2$ first.
 >
-> *Source: WS 4; attribution uncertain*
+> *Source: WS 4 · attribution uncertain*
 
 ^rem-25-2
 
 > [!example] Example §25.1: Why $e \star x = x$ Must Be an Axiom
 > The first axiom does not imply the second. Let $G = \{e\}$ be the trivial group and $X = \{0, 1\}$, and set $e \star 0 = 0$, $e \star 1 = 0$. Then $e \star (e \star x) = 0 = (e \star e) \star x$ for both $x$, so the compatibility axiom holds; but $e \star 1 = 0 \neq 1$, so $e$ does not act as the identity. Such a map is a *monoid action* but not a group action: the second axiom is genuinely independent and must be imposed. (The map $x \mapsto e \star x$ here is idempotent, $\hat e^2 = \hat e$, rather than the identity.)
 >
-> *Source: lecture*
+> *Source: Lecture*
 
 ^ex-25-1
 
@@ -74,7 +76,7 @@ tags: [group-theory, math493]
 > 5. Every group acts on itself by **left multiplication**, $g \star x = gx$ (the axioms are associativity and $ex = x$), and by **conjugation**, $g \star x = gxg^{-1}$ (the axiom is $c_g \circ c_h = c_{gh}$, [[§18 Conjugation, Products, and Pointwise Products#^prop-18-1|§18.1]]).
 > 6. The **trivial action**: $g \star x = x$ for all $g, x$.
 >
-> *Source: WS 4.7; PS 1.5; PS 3.1(1); PS 3.4(1); attribution uncertain*
+> *Source: WS 4.7 · PS 1.5 · PS 3.1(1) · PS 3.4(1) · attribution uncertain*
 
 ^ex-25-2
 
@@ -107,7 +109,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Left and Right Are Interchangeable
 > The proposition (and its mirror image) show that left and right actions carry the same information: inverting the group element converts one into the other. The distinction matters only for bookkeeping the order of composition. Inverting the points of $G$, rather than the acting element, produces the bijection $gH \mapsto Hg^{-1}$ between left and right cosets ([[§28 Left and Right Cosets#^prop-28-4|§28.4]]).
 >
-> *Source: WS 4.1; lecture 9/11*
+> *Source: WS 4.1 · Lecture 5*
 
 ^rem-25-3
 
@@ -201,7 +203,7 @@ tags: [group-theory, math493]
 >
 > **The cube.** For the rotation group of the cube acting on its six faces ([[§32 Linear Groups, the Cube, S₃ and A₄#^prop-32-3|§32.3]]), the $90^\circ$ rotation about the vertical axis fixes the top and bottom faces and cycles the four side faces, so $\varphi$ sends it to a $4$-cycle in $S_6$; the $120^\circ$ rotation about a body diagonal cycles the three faces meeting at one end and the three at the other, giving a product of two disjoint $3$-cycles.
 >
-> *Source: lecture 9/18; attribution uncertain*
+> *Source: Lecture 8 · attribution uncertain*
 
 ^ex-25-3
 
@@ -211,7 +213,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Why the Identity Axiom Is What Lands $\varphi$ in $S_X$
 > [[§25 Actions#^thm-25-3|Part (2)]] never used that $\varphi(g)$ is a *bijection*, only that it is a map $X \to X$ and that composition matches multiplication. One could therefore consider assignments $g \mapsto \hat g$ into all maps $X \to X$ respecting products. The [[§25 Actions#^ex-25-1|lecture's example]] of the trivial group acting on $\{0, 1\}$ by $e \star 0 = e \star 1 = 0$ is exactly such an assignment: it sends $e$ to the map $0 \mapsto 0,\ 1 \mapsto 0$, which satisfies $\hat e \circ \hat e = \hat e$ but is not a bijection, so it is *not* an element of $S_X$. The axiom $e \star x = x$ is precisely what forces $\hat e = \operatorname{id}_X$, and then $\widehat{g^{-1}} \circ \hat g = \hat e = \operatorname{id}_X$ forces every $\hat g$ to be a bijection.
 >
-> *Source: WS 4.3; lecture; attribution uncertain*
+> *Source: WS 4.3 · Lecture · attribution uncertain*
 
 ^rem-25-5
 
@@ -227,14 +229,14 @@ tags: [group-theory, math493]
 > [!definition] Definition §25.4: Kernel of an Action
 > The **kernel** of an action of $G$ on $X$ is the [[§15 Homomorphisms#^def-15-3|kernel]] of the associated homomorphism $\varphi: G \to S_X$, namely $\{g \in G : g \star x = x \text{ for all } x \in X\}$, the elements acting trivially on every point.
 >
-> *Source: lecture 9/18*
+> *Source: Lecture 8*
 
 ^def-25-4
 
 > [!definition] Definition §25.5: Faithful Action
 > The action is **faithful** if its [[§25 Actions#^def-25-4|kernel]] is $\{e\}$, i.e. if only the identity fixes every point.
 >
-> *Source: lecture 9/18*
+> *Source: Lecture 8*
 
 ^def-25-5
 
@@ -244,7 +246,7 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §25.4: Faithful Actions Embed $G$ in $S_X$
 > If $G$ acts faithfully on $X$, then $\varphi: G \to S_X$ is injective and $G \cong \varphi(G) \leq S_X$. If moreover $|X| = n$, then $G$ is isomorphic to a subgroup of $S_n$.
 >
-> *Source: lecture 9/18; PS 3.1(1)*
+> *Source: Lecture 8 · PS 3.1(1)*
 
 ^prop-25-4
 
@@ -259,6 +261,8 @@ tags: [group-theory, math493]
 > Every group $G$ is isomorphic to a subgroup of $S_G$. In particular, a group with $n$ elements is isomorphic to a subgroup of $S_n$.
 >
 > *Source: PS 3.1(1)*
+>
+> *Pinter: Chapter 9 (Cayley’s Theorem)*
 
 ^thm-25-5
 
@@ -303,6 +307,6 @@ tags: [group-theory, math493]
 > [!remark] Remark: Why Cayley's Theorem Matters, and Why It Is Not the End
 > Cayley's theorem says that “abstract group” and “group of permutations” are the same notion: nothing is lost by studying only subgroups of symmetric groups. Its corollary is the first appearance of the idea behind the second half of the course — every finite group has a faithful [[§20 Polynomial Rings, Permutation Matrices, and Representations#^def-20-7|representation]] by matrices. The embedding is, however, very inefficient: a group of order $n$ is placed inside $S_n$, of order $n!$, or into $n \times n$ matrices. Much of representation theory is about finding the small, informative representations instead.
 >
-> *Source: PS 3.1; attribution uncertain*
+> *Source: PS 3.1 · attribution uncertain*
 
 ^rem-25-7

@@ -8,16 +8,16 @@ tags: [chapter, quantum-field-theory]
 # CB Lie Groups, Lie Algebras and Representations
 ← [[· CA Mathematical Methods]] · ↑ [[Quantum Field Theory]]
 
-**Builds on:** [[· C1a Preliminaries|C1a Preliminaries]] (23), [[· C1b Classical Field Theory|C1b Classical Field Theory]] (1), [[· C3 Poincaré Symmetry and Covariant Fields|C3 Poincaré Symmetry and Covariant Fields]] (36), [[· C5a Spinors and the Dirac Equation|C5a Spinors and the Dirac Equation]] (55), [[· C5b The Quantum Spinor Field|C5b The Quantum Spinor Field]] (1), [[· C8b Spin, Helicity and Chirality|C8b Spin, Helicity and Chirality]] (12), [[· C9 Discrete Symmetries and Majorana Fields|C9 Discrete Symmetries and Majorana Fields]] (4), [[· CA Mathematical Methods|CA Mathematical Methods]] (2)
-**Used by:** [[· C1a Preliminaries|C1a Preliminaries]] (21), [[· C1b Classical Field Theory|C1b Classical Field Theory]] (3), [[· C3 Poincaré Symmetry and Covariant Fields|C3 Poincaré Symmetry and Covariant Fields]] (75), [[· C5a Spinors and the Dirac Equation|C5a Spinors and the Dirac Equation]] (71), [[· C5b The Quantum Spinor Field|C5b The Quantum Spinor Field]] (1), [[· C6a Interactions and Correlation Functions|C6a Interactions and Correlation Functions]] (10), [[· C6c Feynman Rules for Amplitudes|C6c Feynman Rules for Amplitudes]] (5), [[· C8b Spin, Helicity and Chirality|C8b Spin, Helicity and Chirality]] (21), [[· C9 Discrete Symmetries and Majorana Fields|C9 Discrete Symmetries and Majorana Fields]] (38)
+**Builds on:** [[· C1 Preliminaries|C1 Preliminaries]] (23), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (1), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (36), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (55), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (1), [[· C14 Spin, Helicity and Chirality|C14 Spin, Helicity and Chirality]] (12), [[· C15 Discrete Symmetries and Majorana Fields|C15 Discrete Symmetries and Majorana Fields]] (4), [[· CA Mathematical Methods|CA Mathematical Methods]] (2)
+**Used by:** [[· C1 Preliminaries|C1 Preliminaries]] (21), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (3), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (75), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (71), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (1), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (10), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (5), [[· C14 Spin, Helicity and Chirality|C14 Spin, Helicity and Chirality]] (21), [[· C15 Discrete Symmetries and Majorana Fields|C15 Discrete Symmetries and Majorana Fields]] (38)
 
 ## Sections
-- [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors]] — statements from §C5a.1 (B2) and §C1a.5 (B3), restatements of REL §B1.2, §B2.2 and QM §B6.1 (CB ordering pass); 513 notes Ch. 1 §1.5, Ch. 8 §8.1; LADR
+- [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors]] — statements from §C7.1 (B2) and §C1.5 (B3), restatements of REL §B1.2, §B2.2 and QM §B6.1 (CB ordering pass); 513 notes Ch. 1 §1.5, Ch. 8 §8.1; LADR
 - [[§CB.1 Matrix Lie Groups, the Exponential Map and Lie Algebras]] — 591 §§11, 25, 49–50; Hall Ch. 2–3; 513 notes Ch. 1 §1.3 (matrix groups, B3), Ch. 7 §7.2
 - [[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover]] — 513 notes Ch. 7 §7.2; QM §C5.1–§C5.2 (restated); Sakurai §§3.1–3.3; 591 §42
 - [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings]] — Hall Ch. 3–5; 590 §§29, 31; 513 notes Ch. 1 §1.3, Ch. 11 §11.1 (components, B3), Ch. 7 §7.2
 - [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification]] — 513 notes Ch. 7 §7.2; Woit §5.5; Etingof
-- [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations]] — 513 notes Ch. 1 §1.6, Ch. 7 §§7.3–7.5; PHY 513 Lecture 7; Problem Sets 4–5; §C1a.7 (restated)
+- [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations]] — 513 notes Ch. 1 §1.6, Ch. 7 §§7.3–7.5; PHY 513 Lecture 7; Problem Sets 4–5; §C1.7 (restated)
 - [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra]] — 513 notes Ch. 7 §7.4; Woit §§21.2, 40.2; Etingof §9.4, Ex. 11.4
 - [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs]] — Smith Ch. 3–4; 513 notes Ch. 7 §7.2
 - [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors]] — LADR §§12, 36, 38; 513 notes Ch. 8 §8.2
@@ -29,13 +29,13 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules]] — Woit §28.1; PS §3.2
 - [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)]] — PHY 513 TA (oral); written here
 - [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half]] — 591 §§40–41; Woit §6.2
-- [[§CB.17 The Lorentz Case I꞉ Spin(1,3), SL(2,C) and the Double Cover]] — 513 notes Ch. 8 §8.2; Woit Ch. 40; Etingof Ex. 11.4; §C5a.4 (Weyl matrices, restated)
+- [[§CB.17 The Lorentz Case I꞉ Spin(1,3), SL(2,C) and the Double Cover]] — 513 notes Ch. 8 §8.2; Woit Ch. 40; Etingof Ex. 11.4; §C7.4 (Weyl matrices, restated)
 - [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)]] — 513 notes Ch. 7 §7.4; Woit Ch. 40
 - [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵]] — PS §§3.2–3.4; Woit §41.2; PHY 513 TA (oral; the TA's theorem, moved here from §CB.14)
 - [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure]] — Yu §9.2.1; PS §3.6; Lecture 12; Schwartz §10.3
 - [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries]] — QM §C8.1★, §C8.3★; Yu §3.3.1
 - [[§CB.22★ The Poincaré Group and Induced Representations]] — Woit Ch. 18, 20, 42; 513 notes Ch. 7 §7.7
-- [[§CB.23 Grassmann Algebras]] — Woit Ch. 30 (deferred to C11)
+- [[§CB.23 Grassmann Algebras]] — Woit Ch. 30 (deferred to C16)
 
 ## Theorems
 - [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors#^thm-cb-0-3|§CB.0.3]] Linear Maps Act by Matrix Multiplication

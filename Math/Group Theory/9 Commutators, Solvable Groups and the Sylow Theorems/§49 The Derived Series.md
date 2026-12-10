@@ -7,12 +7,14 @@ tags: [group-theory, math493]
 ---
 ← [[§48 Solvable Groups]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§50 Composition Series]] →
 
+*Stage: structure — Iterating the commutator subgroup gives the derived series, and a group is solvable exactly when this series reaches $\{e\}$. Since $A_n$ is simple and non-abelian for $n \geq 5$, neither $A_n$ nor $S_n$ is then solvable.*
+
 *Reference: not covered in the Pinter chapters used so far.*
 
 > [!remark] Remark: The Derived Subgroup
 > Worksheet 9 recalls the commutator subgroup $D(G) = [G, G]$ ([[§47 Commutators#^def-47-2|Definition §47.2]]), also called the *derived subgroup*. Its [[§38 Normal Subgroups#^def-38-1|normality]] (WS 9.4) and the commutativity of $G^{\mathrm{ab}} = G/D(G)$ (WS 9.5) were proved in [[§47 Commutators|§47]]: Properties of the Commutator Subgroup ([[§47 Commutators#^prop-47-4|Proposition §47.4]]) and The Abelianization Is Abelian ([[§47 Commutators#^prop-47-6|Proposition §47.6]]).
 >
-> *Source: WS 9; WS 9.4–9.5*
+> *Source: WS 9 · WS 9.4–9.5*
 
 ^rem-49-1
 
@@ -26,20 +28,20 @@ tags: [group-theory, math493]
 > [!theorem] Theorem §49.1: Solvability via the Derived Series
 > $G$ is [[§48 Solvable Groups#^def-48-1|solvable]] if and only if $D_N(G) = \{e\}$ for some $N$.
 >
-> *Source: WS 9.6; lecture 10/9, 10/12*
+> *Source: WS 9.6 · Lectures 17, 18*
 
 ^thm-49-1
 
 > [!proof]+ Proof
 > *Idea:* ($\Leftarrow$) the derived series has abelian quotients; ($\Rightarrow$) $D_k(G) \subseteq G_{N-k}$ by induction.
 >
-> **($\Leftarrow$) (lecture 10/9).** Suppose $D_N(G) = \{e\}$. By Properties of the Commutator Subgroup ([[§47 Commutators#^prop-47-4|Proposition §47.4]]) and The Abelianization Is Abelian ([[§47 Commutators#^prop-47-6|Proposition §47.6]]), applied to the group $D_k(G)$, each $D_{k+1}(G) = D(D_k(G))$ is normal in $D_k(G)$ with abelian quotient $D_k(G)/D_{k+1}(G)$. So
+> **($\Leftarrow$) (Lecture 17).** Suppose $D_N(G) = \{e\}$. By Properties of the Commutator Subgroup ([[§47 Commutators#^prop-47-4|Proposition §47.4]]) and The Abelianization Is Abelian ([[§47 Commutators#^prop-47-6|Proposition §47.6]]), applied to the group $D_k(G)$, each $D_{k+1}(G) = D(D_k(G))$ is normal in $D_k(G)$ with abelian quotient $D_k(G)/D_{k+1}(G)$. So
 >
 > $$ \{e\} = D_N(G) \trianglelefteq D_{N-1}(G) \trianglelefteq \cdots \trianglelefteq D_1(G) \trianglelefteq D_0(G) = G $$
 >
 > is a chain as in [[§48 Solvable Groups#^def-48-1|the definition]], read upwards ($G_j = D_{N-j}(G)$), and $G$ is solvable.
 >
-> **($\Rightarrow$) (lecture 10/12).** Let $\{e\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = G$ be a chain with abelian quotients. We claim that $D_k(G) \subseteq G_{N-k}$ for $k = 0, 1, \ldots, N$; the case $k = N$ gives $D_N(G) \subseteq G_0 = \{e\}$. Two facts are used:
+> **($\Rightarrow$) (Lecture 18).** Let $\{e\} = G_0 \trianglelefteq \cdots \trianglelefteq G_N = G$ be a chain with abelian quotients. We claim that $D_k(G) \subseteq G_{N-k}$ for $k = 0, 1, \ldots, N$; the case $k = N$ gives $D_N(G) \subseteq G_0 = \{e\}$. Two facts are used:
 > 1. if $H \subseteq L$ are subgroups, then $D(H) \subseteq D(L)$: every commutator of elements of $H$ is a commutator of elements of $L$, so the subgroup $D(L)$ contains all the generators of $D(H)$ ([[§47 Commutators#^def-47-2|Definition §47.2]]);
 > 2. if $M \trianglelefteq H$ and $H/M$ is abelian, then $D(H) \subseteq M$ (Abelian Quotients and Commutators, [[§47 Commutators#^prop-47-13|Proposition §47.13]]).
 >
@@ -58,14 +60,14 @@ tags: [group-theory, math493]
 > 2. $S_4 \trianglerighteq A_4 \trianglerighteq K \trianglerighteq \{e\}$. Here $D(A_4) = K$: on one hand $A_4/K \cong \mathbb{Z}/3\mathbb{Z}$ is abelian, so $D(A_4) \subseteq K$ (Abelian Quotients and Commutators, [[§47 Commutators#^prop-47-13|Proposition §47.13]]); on the other hand $(1\,2\,3)(1\,2\,4)(1\,2\,3)^{-1}(1\,2\,4)^{-1} = (1\,2)(3\,4)$, and $D(A_4)$ is [[§47 Commutators#^prop-47-4|normal]] in $A_4$, so it also contains the conjugates $(1\,4)(2\,3)$ and $(1\,3)(2\,4)$ of $(1\,2)(3\,4)$ by $(1\,2\,3)$ and $(1\,3\,2)$, respectively. Finally $D(K) = \{e\}$ since $K$ is abelian.
 > 3. For $n \geq 5$: $D(S_n) = A_n$ and $D(A_n) = A_n$ (Characters of $A_n$ Are Trivial for $n \geq 5$, [[§47 Commutators#^thm-47-11|Theorem §47.11]]), so the series is $S_n \trianglerighteq A_n \trianglerighteq A_n \trianglerighteq \cdots$ and never reaches $\{e\}$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-49-1
 
 > [!theorem] Corollary §49.2: $A_n$ and $S_n$ Are Not Solvable for $n \geq 5$
 > For $n \geq 5$, neither $A_n$ nor $S_n$ is [[§48 Solvable Groups#^def-48-1|solvable]]. Hence $S_n$ is solvable if and only if $n \leq 4$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-49-2
 
@@ -82,7 +84,7 @@ tags: [group-theory, math493]
 > 1. $D_{k+1}(G) \subseteq D_k(G)$ for every $k$, and there is a $k$ with $D_{k+1}(G) = D_k(G)$; for such $k$, $D_j(G) = D_k(G)$ for all $j \geq k$.
 > 2. With $H = D_k(G)$ for such a $k$: if $H = \{e\}$, then $G$ is solvable; otherwise $H$ is a nontrivial group with $D(H) = H$, and $G$ is not solvable.
 >
-> *Source: lecture 10/9*
+> *Source: Lecture 17*
 
 ^prop-49-3
 
@@ -100,6 +102,6 @@ tags: [group-theory, math493]
 > [!remark] Remark: The Derived Series as a Crank
 > The [[§48 Solvable Groups#^def-48-1|definition of solvability]] asks us to hunt for a chain, as in WS 9.1. The [[§49 The Derived Series#^def-49-1|derived series]] is the mechanical alternative: turn the crank $H \mapsto D(H)$ and see whether $\{e\}$ is reached. For a finite group the series either reaches $\{e\}$ (solvable) or gets stuck at a nontrivial group $H$ with $D(H) = H$ (not solvable), by Proposition [[§49 The Derived Series#^prop-49-3|§49.3]]: $S_5 \trianglerighteq A_5 \trianglerighteq A_5 \trianglerighteq \cdots$ (Example [[§49 The Derived Series#^ex-49-1|§49.1]](3)). The lecture noted that infinite groups can instead descend forever without reaching $\{e\}$ ([[§27 Free Groups and Presentations#^def-27-3|free groups]] are an example; not from class).
 >
-> *Source: lecture 10/9*
+> *Source: Lecture 17*
 
 ^rem-49-2

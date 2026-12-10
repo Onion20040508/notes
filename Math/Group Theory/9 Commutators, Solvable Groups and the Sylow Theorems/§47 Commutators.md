@@ -7,12 +7,16 @@ tags: [group-theory, math493]
 ---
 ← [[§46 Characters]] · ↑ [[· 9 Commutators, Solvable Groups and the Sylow Theorems]] · [[§48 Solvable Groups]] →
 
+*Stage: structure — Characters kill commutators, and the commutator subgroup is the smallest normal subgroup with abelian quotient. For $S_n$ it is $A_n$, so every character of $S_n$ factors through the sign; for $n \geq 5$ every character of $A_n$ is trivial.*
+
 *Reference: Pinter Ch. 15 (commutators).*
 
 > [!definition] Definition §47.1: Commutator
 > An element $h \in G$ is a **commutator** if $h = g_1 g_2 g_1^{-1} g_2^{-1}$ for some $g_1, g_2 \in G$. The identity is always a commutator (take $g_1 = g_2 = e$), and $G$ is abelian if and only if $e$ is the only commutator.
 >
 > *Source: PS 2.4*
+>
+> *Pinter: Chapter 15; Chapter 14, Exercise E4*
 
 ^def-47-1
 
@@ -87,7 +91,7 @@ tags: [group-theory, math493]
 > [!definition] Definition §47.2: Commutator Subgroup
 > The **commutator subgroup** of $G$, written $[G,G]$ ([[493 Problem Set 4#^hw-4-4|PS 4.4]] writes $D(G)$), is the [[§4 Subgroups#^def-4-5|subgroup generated]] by all [[§47 Commutators#^def-47-1|commutators]] $aba^{-1}b^{-1}$, $a, b \in G$. (A product of commutators need not itself be a commutator, which is why the generated subgroup is taken.)
 >
-> *Source: PS 4.4; WS 9*
+> *Source: PS 4.4 · WS 9*
 
 ^def-47-2
 
@@ -99,6 +103,8 @@ tags: [group-theory, math493]
 > *Source: (1): PS 4.4(1), WS 9.4*
 >
 > *Source: (1) is PS 4.4(1), WS 9.4*
+>
+> *Pinter: Chapter 14, Exercise E4 (part 1)*
 
 ^prop-47-4
 
@@ -125,7 +131,7 @@ tags: [group-theory, math493]
 > [!theorem] Theorem §47.5: The Commutator Subgroup and Characters of $S_n$
 > For $n \geq 2$, $[S_n, S_n] = A_n$. Consequently every [[§46 Characters#^def-46-1|character]] $\chi: S_n \to A$ is trivial on $A_n$ and is determined by its value $c = \chi(\tau)$ on any transposition $\tau$, which satisfies $c^2 = e_A$: $\chi(\sigma) = e_A$ for even $\sigma$ and $\chi(\sigma) = c$ for odd $\sigma$.
 >
-> *Source: PS 4.5 (the consequence); the equality $[S_n, S_n] = A_n$ combines PS 1.5(4), 2.4 and 4.4*
+> *Source: PS 4.5 (the consequence) · the equality $[S_n, S_n] = A_n$ combines PS 1.5(4), 2.4 and 4.4*
 
 ^thm-47-5
 
@@ -145,7 +151,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: What the Theorem Says About $S_n$
 > In $S_n$ all $3$-cycles are commutators and no transposition is, and [[§47 Commutators#^thm-47-5|the theorem]] shows that characters of $S_n$ can only distinguish even from odd permutations: $\operatorname{sgn}$ is essentially the only nontrivial one.
 >
-> *Source: PS 2.4(3)–(4); PS 4.5*
+> *Source: PS 2.4(3)–(4) · PS 4.5*
 
 ^rem-47-2
 
@@ -162,7 +168,9 @@ tags: [group-theory, math493]
 > [!theorem] Proposition §47.6: The Abelianization Is Abelian
 > $G/[G,G]$ is abelian.
 >
-> *Source: PS 4.4(2); WS 9.5*
+> *Source: PS 4.4(2) · WS 9.5*
+>
+> *Pinter: Chapter 15*
 
 ^prop-47-6
 
@@ -180,7 +188,7 @@ tags: [group-theory, math493]
 > [!example] Example §47.1: The Abelianization of $S_n$
 > For $n \geq 2$, $S_n/[S_n, S_n] = S_n/A_n \cong \{\pm 1\}$: by The Commutator Subgroup and Characters of $S_n$ ([[§47 Commutators#^thm-47-5|§47.5]]), $[S_n, S_n] = A_n$, and the [[§41 The First and Second Isomorphism Theorems#^thm-41-1|First Isomorphism Theorem]] applied to the surjective homomorphism $\operatorname{sgn}$, whose kernel is $A_n$, gives $S_n/A_n \cong \{\pm 1\}$ (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-47-1
 
@@ -191,7 +199,7 @@ tags: [group-theory, math493]
 >
 > is a [[§46 Characters#^def-46-1|character]] of $S_n$, and $a \mapsto \chi_a$ is a bijection from $\{a \in A : a^2 = e_A\}$ onto the set of characters $S_n \to A$, with inverse $\chi \mapsto \chi((1\,2))$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^cor-47-7
 
@@ -205,7 +213,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: The Characters of $S_n$, Completely
 > [[§47 Commutators#^thm-47-5|PS 4.5]] shows every character of $S_n$ is “trivial or the sign in disguise”; [[§47 Commutators#^cor-47-7|the corollary]] shows every such candidate actually occurs. Example [[§47 Commutators#^ex-47-2|§47.2]] works this out for $A = \mathbb{C}^\times$.
 >
-> *Source: PS 4.5; the converse not from class*
+> *Source: PS 4.5 · the converse not from lecture*
 
 ^rem-47-3
 
@@ -214,7 +222,7 @@ tags: [group-theory, math493]
 >
 > By Corollary [[§47 Commutators#^cor-47-7|§47.7]] with $A = \mathbb{C}^\times$, the characters $S_n \to \mathbb{C}^\times$ correspond bijectively to the $a \in \mathbb{C}^\times$ with $a^2 = 1$. In the field $\mathbb{C}$, $a^2 = 1$ means $(a - 1)(a + 1) = 0$, i.e. $a = 1$ or $a = -1$: the square roots of $1$ are $\pm 1$. For $a = 1$, $\chi_1$ is the trivial character. For $a = -1$, $\chi_{-1}$ is $1$ on $A_n$ and $-1$ off $A_n$, which is $\operatorname{sgn}$. These two are different, since $\operatorname{sgn}((1\,2)) = -1$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-47-2
 
@@ -236,6 +244,8 @@ tags: [group-theory, math493]
 > Let $M$ and $N$ be [[§38 Normal Subgroups#^def-38-1|normal subgroups]] of $G$ with $M \cap N = \{e\}$. Then $mn = nm$ for all $m \in M$ and $n \in N$.
 >
 > *Source: PS 4.2*
+>
+> *Pinter: Chapter 14, Exercise H2*
 
 ^prop-47-9
 
@@ -253,7 +263,7 @@ tags: [group-theory, math493]
 > [!remark] Remark: Commutators of Normal Subgroups
 > When $M \cap N = \{e\}$, elements of $M$ commute with elements of $N$ (Lemma [[§47 Commutators#^lem-47-8|§47.8]] and Proposition [[§47 Commutators#^prop-47-9|§47.9]]); this is the first step toward recognizing $G$ as a [[§3 Basic Examples of Groups#^def-3-2|direct product]] $M \times N$ when also $MN = G$, carried out in Internal Direct Products Are Direct Products (Theorem [[§57 Internal and External Direct Products#^thm-57-1|§57.1]], WS 11.1).
 >
-> *Source: PS 4.2; WS 11.1*
+> *Source: PS 4.2 · WS 11.1*
 
 ^rem-47-4
 
@@ -300,14 +310,14 @@ This is the fact used in [[§48 Solvable Groups|§48]]: in a chain with abelian 
 > [!example] Example §47.3: A Nontrivial Character of $A_3$
 > $A_3 = \{e, (1\,2\,3), (1\,3\,2)\} = \langle (1\,2\,3) \rangle \cong \mathbb{Z}/3\mathbb{Z}$ is cyclic, hence abelian. So the identity map $A_3 \to A_3$ is a homomorphism into an abelian group, i.e. a character (Example [[§46 Characters#^ex-46-1|§46.1]](4)), and it is nontrivial because $A_3 \neq \{e\}$. Consistently, $[A_3, A_3] = \{e\} \neq A_3$ (Proposition [[§47 Commutators#^prop-47-4|§47.4]](3)).
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-47-3
 
 > [!example] Example §47.4: A Nontrivial Character of $A_4$
 > Let $\alpha: S_4 \to S_P \cong S_3$ be The Pair-Partition Homomorphism (Proposition [[§41 The First and Second Isomorphism Theorems#^prop-41-3|§41.3]]). Its restriction $\alpha|_{A_4}$ is a homomorphism with kernel $A_4 \cap K = K$, so by the First Isomorphism Theorem (Theorem [[§41 The First and Second Isomorphism Theorems#^thm-41-1|§41.1]]) its image is a subgroup of $S_P \cong S_3$ isomorphic to $A_4/K \cong A_3 \cong \mathbb{Z}/3\mathbb{Z}$ (by that proposition). A subgroup of order $3$ of $S_3$ is generated by a $3$-cycle, and both $3$-cycles lie in $A_3$; so the image is the alternating subgroup, written $A_3$, which is cyclic and hence abelian. So $\alpha|_{A_4}: A_4 \to A_3$ is a character of $A_4$, nontrivial since its image has $3$ elements. By Proposition [[§47 Commutators#^prop-47-4|§47.4]](2), $[A_4, A_4] \subseteq \operatorname{Ker}\alpha|_{A_4} = K \neq A_4$.
 >
-> *Source: not from class*
+> *Source: not from lecture*
 
 ^ex-47-4
 
@@ -343,7 +353,7 @@ The bound $n \geq 5$ in Theorem [[§47 Commutators#^thm-47-11|§47.11]] is sharp
 >
 > So $[G, G] = \langle C \rangle$ is all of $\mathbb{R}^{pr}$. The set $C$ is closed under scaling, $\lambda(AY - XB) = (\lambda A)Y - (\lambda X)B$, and consists of matrices of rank $\leq 2q$; when $2q < \min(p, r)$, as in part (3), it is a thin, cone-shaped subset. In fact $C$ is exactly the set of matrices of rank $\leq 2q$, so that when $2q \geq \min(p, r)$ every element of $[G, G]$ is a commutator (Proposition [[§47 Commutators#^prop-47-12|§47.12]], after the figure).
 >
-> *Source: review session 10/21*
+> *Source: Lecture 21 (review session)*
 
 ^rem-47-6
 
@@ -356,7 +366,7 @@ The bound $n \geq 5$ in Theorem [[§47 Commutators#^thm-47-11|§47.11]] is sharp
 >
 > In particular, if $2q \geq \min(p, r)$, every element of $[G, G]$ is a commutator.
 >
-> *Source: review session 10/21*
+> *Source: Lecture 21 (review session)*
 
 ^prop-47-12
 
@@ -379,7 +389,7 @@ The bound $n \geq 5$ in Theorem [[§47 Commutators#^thm-47-11|§47.11]] is sharp
 
 *The commutators of the group of PS 5.4 form a cone $C$ inside $\mathbb{R}^{pr}$ (sketch, after the review session's picture; the case $2q < \min(p, r)$). The cone is not closed under addition, but its sums fill the whole space, which is $[G,G]$.*
 
-*Lecture, Fri Oct 9.*
+*Lecture 17.*
 
 > [!theorem] Proposition §47.13: Abelian Quotients and Commutators
 > Let $N \trianglelefteq H$ ([[§38 Normal Subgroups#^def-38-1|normal]]). The following are equivalent:
@@ -387,7 +397,9 @@ The bound $n \geq 5$ in Theorem [[§47 Commutators#^thm-47-11|§47.11]] is sharp
 > 2. every [[§47 Commutators#^def-47-1|commutator]] $ghg^{-1}h^{-1}$ ($g, h \in H$) lies in $N$;
 > 3. $D(H) \subseteq N$ ([[§47 Commutators#^def-47-2|commutator subgroup]]).
 >
-> *Source: lecture 10/9*
+> *Source: Lecture 17*
+>
+> *Pinter: Chapter 15 and Exercise C7(a) (parts 1–2)*
 
 ^prop-47-13
 
@@ -414,7 +426,9 @@ The bound $n \geq 5$ in Theorem [[§47 Commutators#^thm-47-11|§47.11]] is sharp
 >
 > So $H^{\mathrm{ab}} = H/D(H)$ is the largest abelian quotient of $H$: for every $N$ as in (2), $hD(H) \mapsto hN$ is a well-defined surjective homomorphism $H^{\mathrm{ab}} \to H/N$.
 >
-> *Source: lecture 10/9; the last paragraph not from class; attribution uncertain*
+> *Source: Lecture 17 · the last paragraph not from lecture · attribution uncertain*
+>
+> *Pinter: Chapter 15 and Exercise C7(a)*
 
 ^cor-47-14
 
