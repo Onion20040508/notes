@@ -9,7 +9,7 @@ tags: [subject, quantum-field-theory]
 ---
 # Quantum Field Theory
 
-Relativistic quantum field theory at the graduate level (**C**, PHY 513, Larsen, Fall 2026; textbook Peskin & Schroeder). Chapters follow the order of Yu Zhao-Huan's lecture notes (余钊焕《量子场论讲义》) and are numbered consecutively, C1–C17 (until 2026-12-09 they kept Yu's chapter numbers: C1a, C1b, C2a, C2b, C3, C4, C5a, C5b, C6a–C6d, C8a, C8b, C9, C11, C12 are now C1–C17, in this order): fields are organized by spin after the Poincaré group, and interactions are treated once for all fields. Each concept has one home: statements are short boxes, derivations are folded under them, explanations are titled remarks, and hidden connections are collected in each note's Connections. Multi-step procedures have their own notes in Procedures/, linked from every place they are carried out. Statements are marked by layer: *principles* (postulated), *theorems* (derived, with a derivation and a *Uses:* line) and *models* (idealized systems). ★ marks material beyond the PHY 513 syllabus; a *draft* banner marks syllabus topics written ahead of the lectures. Relativity is in [[Relativity]], one-particle quantum mechanics in [[Quantum Mechanics]]. Procedures: [[P1 Canonical Quantization]], [[P2 Green's Functions by Contour Integration]], [[P3 Noether's Procedure]], [[P4 Restoring ħ and c]], [[P5 Symmetry Factor of a Diagram]], [[P6 Tree Amplitude from a Lagrangian]], [[P7 From ℳ to σ or Γ]], [[P8 Unpolarized Cross Section from Diagrams]], [[P9 Helicity Amplitudes]]. Reference cards: [[Scalar Field Card]], [[Vector Field Card]], [[Spinor Field Card]]. Two mathematics chapters collect the tools the physics uses: [[· CA Mathematical Methods]] (limits, generalized functions, Fourier transforms, contours, Gaussian and Bessel integrals, iε boundary values, pairings and symmetry factors, the exponential formula) and [[· CB Lie Groups, Lie Algebras and Representations]] (Lie groups and algebras, complexification, representations, Clifford algebras and the spin groups). The course order, lecture by lecture, is in [[PHY 513 Course Log]], the annotated midterm sheet in [[PHY 513 Midterm Cheatsheet]], the midterm review in [[PHY 513 Midterm Review]] with its drills [[PHY 513 PS Drill]] and [[PHY 513 Notes Drill]]; conventions in [[Larsen PHY 513]].
+Relativistic quantum field theory at the graduate level (**C**, PHY 513, Larsen, Fall 2026; textbook Peskin & Schroeder). Chapters follow the order of Yu Zhao-Huan's lecture notes (余钊焕《量子场论讲义》) and are numbered consecutively, C1–C17 (until 2026-12-09 they kept Yu's chapter numbers: C1a, C1b, C2a, C2b, C3, C4, C5a, C5b, C6a–C6d, C8a, C8b, C9, C11, C12 are now C1–C17, in this order): fields are organized by spin after the Poincaré group, and interactions are treated once for all fields. Each concept has one home: statements are short boxes, derivations are folded under them, explanations are titled remarks, and hidden connections are collected in each note's Connections. Multi-step procedures have their own notes in Procedures/, linked from every place they are carried out. Statements are marked by layer: *principles* (postulated), *theorems* (derived, with a derivation and a *Uses:* line) and *models* (idealized systems). ★ marks material beyond the PHY 513 syllabus; a *draft* banner marks syllabus topics written ahead of the lectures. Relativity is in [[Relativity]], one-particle quantum mechanics in [[Quantum Mechanics]]. Procedures: [[P1 Canonical Quantization]], [[P2 Green's Functions by Contour Integration]], [[P3 Noether's Procedure]], [[P4 Restoring ħ and c]], [[P5 Symmetry Factor of a Diagram]], [[P6 Tree Amplitude from a Lagrangian]], [[P7 From ℳ to σ or Γ]], [[P8 Unpolarized Cross Section from Diagrams]], [[P9 Helicity Amplitudes]], [[P10 Lorentz Content of a Field or a Product]]. Reference cards: [[Scalar Field Card]], [[Vector Field Card]], [[Spinor Field Card]]. Two mathematics chapters collect the tools the physics uses: [[· CA Mathematical Methods]] (limits, generalized functions, Fourier transforms, contours, Gaussian and Bessel integrals, iε boundary values, pairings and symmetry factors, the exponential formula) and [[· CB Lie Groups, Lie Algebras and Representations]] (Lie groups and algebras, complexification, representations, Clifford algebras and the spin groups). The course order, lecture by lecture, is in [[PHY 513 Course Log]], the annotated midterm sheet in [[PHY 513 Midterm Cheatsheet]], the midterm review in [[PHY 513 Midterm Review]] with its drills [[PHY 513 PS Drill]] and [[PHY 513 Notes Drill]]; conventions in [[Larsen PHY 513]].
 
 ## Roadmap
 Every free field of the course goes through the same three steps, and the interacting theory is then built once from what they produce. The steps are: a classical field with a Lorentz-invariant action ([[· C2 Classical Field Theory|C2]]); canonical quantization in modes, which gives the particles ([[· C3 The Quantum Scalar Field|C3]] for spin 0, [[· C8 The Quantum Spinor Field|C8]] for spin ½, [[· C6 The Quantum Vector Field|C6]] for the photon); and the two-point functions, which end in the Feynman propagator ([[· C4 Two-Point Functions, Causality and Propagators|C4]] for spin 0). Which fields exist is decided by the representations $(j_+, j_-)$ of the Lorentz algebra ([[· C5 Poincaré Symmetry and Covariant Fields|C5]]): $(0,0)$ is the scalar, $(\tfrac12,0)\oplus(0,\tfrac12)$ the Dirac spinor of [[· C7 Spinors and the Dirac Equation|C7]], $(\tfrac12,\tfrac12)$ the vector. Interactions are developed on the scalar field ([[· C9 Interactions and Correlation Functions|C9]], [[· C11 Feynman Rules for Amplitudes|C11]]), with the observables in [[· C10 The S-Matrix and Observables|C10]]; each further field then adds only its own line factors, the fermions in [[· C12 Feynman Rules for Fermions|C12]] and the photon in [[· C13 Quantum Electrodynamics|C13]], and [[· C14 Spin, Helicity and Chirality|C14]] follows the spin through the amplitudes. The discrete symmetries are in [[· C15 Discrete Symmetries and Majorana Fields|C15]]. The path integral ([[· C16 Path-Integral Quantization|C16]]) reaches the same correlation functions and Feynman rules by a second route. The bands of the figure are the five parts of PHY 513 in lecture order, as in the roadmap of the user's PHY 513 notes (the lecture-by-lecture list is [[PHY 513 Course Log]]); the boxes are the chapters of these notes.
@@ -151,7 +151,7 @@ graph TD
   C2 -->|3| C4
   C3 -->|149| C4
   C1 -->|43| C5
-  C2 -->|27| C5
+  C2 -->|29| C5
   C3 -->|33| C5
   C4 -->|15| C5
   C1 -->|46| C6
@@ -162,7 +162,7 @@ graph TD
   C1 -->|43| C7
   C2 -->|94| C7
   C3 -->|2| C7
-  C5 -->|44| C7
+  C5 -->|52| C7
   C1 -->|4| C8
   C2 -->|26| C8
   C3 -->|95| C8
@@ -248,11 +248,11 @@ graph TD
   C14 -.->|8| C5
   C15 -.->|12| C5
   C6 -.->|5| C5
-  C7 -.->|8| C5
+  C7 -.->|9| C5
   C8 -.->|5| C5
   C9 -.->|3| C5
   CA -.->|9| C5
-  CB -.->|75| C5
+  CB -.->|79| C5
   C11 -.->|1| C6
   C13 -.->|62| C6
   C14 -.->|50| C6
@@ -265,7 +265,7 @@ graph TD
   C15 -.->|7| C7
   C8 -.->|45| C7
   CA -.->|7| C7
-  CB -.->|71| C7
+  CB -.->|75| C7
   C12 -.->|1| C8
   C14 -.->|16| C8
   C15 -.->|13| C8

@@ -313,6 +313,8 @@ Microcausality:
 
 **[[P9 Helicity Amplitudes]]**: project each spinor ($P_R$, $P_L$) or insert explicit helicity spinors → square with traces containing $\gamma^5$ → frame → polarized cross sections → check against the unpolarized average; first instance $e^+e^- \to \mu^+\mu^-$ — [[§C14.7 Polarized Cross Sections for Muon Pair Production#^thm-c14-7-6|Theorem §C14.7.6]], [[§C14.7 Polarized Cross Sections for Muon Pair Production#^thm-c14-7-7|Theorem §C14.7.7]]
 
+**[[P10 Lorentz Content of a Field or a Product]]**: $\bar\psi\otimes\psi = 2(0, 0)\oplus2(\frac12, \frac12)\oplus(1, 0)\oplus(0, 1)$, the sixteen bilinears S, P, V, A, T — [[§C7.6 The Dirac Conjugate and the Bilinears#^thm-c7-6-5|Theorem §C7.6.5]]; two invariant mass terms $\bar\psi\psi$ (scalar) and $\bar\psi\,i\gamma^5\psi$ (pseudoscalar), told apart by parity — [[§C7.6 The Dirac Conjugate and the Bilinears#^ex-c7-6-1|Example §C7.6.1]]
+
 ## 13. Pitfalls
 
 - $\gamma^\mu\partial_\mu = \gamma^0\partial_t + \boldsymbol\gamma\cdot\nabla$, with a plus sign — [[§C7.7 The Dirac Equation and Its Lagrangian#^cau-c7-7-1|§C7.7, Caution: γ^μ∂_μ has a plus sign]]; in the conjugate equation $(\gamma^0\gamma^\mu)^\dagger = \gamma^0\gamma^\mu$, not $\gamma^\mu\gamma^0$ — [[§C7.7 The Dirac Equation and Its Lagrangian#^cau-c7-7-3|§C7.7, Caution: The order of γ⁰ and γ^μ in the conjugate equation]]

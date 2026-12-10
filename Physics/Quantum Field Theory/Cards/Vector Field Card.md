@@ -126,6 +126,8 @@ Relations:
 
 **[[P2 Green's Functions by Contour Integration]]**: componentwise with the numerator $-g^{\mu\nu} + p^\mu p^\nu/m^2$ or $-g^{\mu\nu}$; derivatives outside $\theta(\pm\xi^0)$ produce contact terms — [[§C6.11 Vector-Field Propagators#^thm-c6-11-3|Theorem §C6.11.3]], [[§C6.11 Vector-Field Propagators#^thm-c6-11-6|Theorem §C6.11.6]]
 
+**[[P10 Lorentz Content of a Field or a Product]]**: $A^\mu$ is $(\frac12, \frac12)$; $A^\mu A^\nu$ has one invariant, $A_\mu A^\mu$ (the Proca mass term) — [[§C5.3 How Fields Transform under the Lorentz Group#^ex-c5-3-3|Example §C5.3.3]]; $F = (1, 0)\oplus(0, 1)$ and $F\otimes F$ has two, $F_{\mu\nu}F^{\mu\nu}$ (scalar) and $F_{\mu\nu}\tilde F^{\mu\nu}$ (pseudoscalar) — [[§C5.3 How Fields Transform under the Lorentz Group#^ex-c5-3-4|Example §C5.3.4]]
+
 ## 8. Pitfalls
 
 - Index placement: the canonical pairs are $(A^i, \pi_i)$ with $\pi_i = -E^i$, or $(A_i, \pi^i)$ with $\pi^i = E^i$ — [[§C6.2★ The Proca Field#^cau-c6-2-1|§C6.2★, Caution: Index placement of the momentum across sources]]

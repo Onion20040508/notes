@@ -9,7 +9,7 @@ tags: [chapter, quantum-field-theory]
 ← [[· CA Mathematical Methods]] · ↑ [[Quantum Field Theory]]
 
 **Builds on:** [[· C1 Preliminaries|C1 Preliminaries]] (23), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (1), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (36), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (55), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (1), [[· C14 Spin, Helicity and Chirality|C14 Spin, Helicity and Chirality]] (12), [[· C15 Discrete Symmetries and Majorana Fields|C15 Discrete Symmetries and Majorana Fields]] (4), [[· CA Mathematical Methods|CA Mathematical Methods]] (2)
-**Used by:** [[· C1 Preliminaries|C1 Preliminaries]] (21), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (3), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (75), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (71), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (1), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (10), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (5), [[· C14 Spin, Helicity and Chirality|C14 Spin, Helicity and Chirality]] (21), [[· C15 Discrete Symmetries and Majorana Fields|C15 Discrete Symmetries and Majorana Fields]] (38)
+**Used by:** [[· C1 Preliminaries|C1 Preliminaries]] (21), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (3), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (79), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (75), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (1), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (10), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (5), [[· C14 Spin, Helicity and Chirality|C14 Spin, Helicity and Chirality]] (21), [[· C15 Discrete Symmetries and Majorana Fields|C15 Discrete Symmetries and Majorana Fields]] (38)
 
 ## Sections
 - [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors]] — statements from §C7.1 (B2) and §C1.5 (B3), restatements of REL §B1.2, §B2.2 and QM §B6.1 (CB ordering pass); 513 notes Ch. 1 §1.5, Ch. 8 §8.1; LADR
@@ -23,7 +23,7 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors]] — LADR §§12, 36, 38; 513 notes Ch. 8 §8.2
 - [[§CB.9 Hermitian Forms, Signature and Pseudo-Unitary Groups]] — LADR Ch. 6, 9; 513 notes Ch. 8 §8.1
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers]] — 513 notes Ch. 7 §7.2; QM §B6.3; Woit Ch. 8; Hall Ch. 16–17
-- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin]] — QM §B6.3, §C7.1; Woit §§9.4, 9.6; Hall §17.6; 493 §41; 590 §31
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin]] — 493 §66–§72 (finite-group model); QM §B6.3, §C7.1; Woit §§9.4, 9.6; Hall §17.6; 493 §41; 590 §31
 - [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules]] — Woit Ch. 28; Meinrenken (Clifford) Ch. 1–2
 - [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element]] — Woit Ch. 28–29; written here
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules]] — Woit §28.1; PS §3.2
@@ -135,6 +135,12 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|§CB.10.13]] Integer and Half-Integer Spin: Integration to SU(2) and SO(3)
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^lem-cb-10-14|§CB.10.14]] Polynomials in Two Variables Carry a Representation of GL(2, ℂ)
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|§CB.10.15]] Spin j Is the Symmetric Power Sym²ʲℂ²
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|§CB.11.2]] Properties of Characters
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-3|§CB.11.3]] Invariant Vectors: the Trivial Summands and the Average of the Character
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|§CB.11.4]] The Character of Spin j
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-5|§CB.11.5]] The Haar Measure on the Classes of SU(2)
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-6|§CB.11.6]] Orthogonality of the Characters of SU(2)
+- [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-7|§CB.11.7]] Multiplicities from the Character; the Irreducibility Criterion
 - [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-8|§CB.11.8]] The Weight Count of a Tensor Product
 - [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-9|§CB.11.9]] Clebsch–Gordan Series
 - [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-10|§CB.11.10]] Descent Lemma
@@ -221,6 +227,8 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-14|§CB.18.14]] Complex Conjugation Exchanges the Two Copies
 - [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-15|§CB.18.15]] No Finite-Dimensional Representation Is Unitary
 - [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-16|§CB.18.16]] Which (j₊, j₋) Descend to SO⁺(1,3)
+- [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-17|§CB.18.17]] The Character of (j₊, j₋): Two Rotations through Complex-Conjugate Angles
+- [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-18|§CB.18.18]] Multiplicities and Invariants by Characters of the Compact Form
 - [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-2|§CB.19.2]] γ⁵ Is the Complex Volume Element (of the Opposite Orientation)
 - [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-3|§CB.19.3]] The Dirac Module Restricted to SL(2,ℂ) Is (½, 0) ⊕ (0, ½)
 - [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-4|§CB.19.4]] γ⁵ Commutes with the Spinor Generators and Splits the Dirac Module

@@ -9,9 +9,287 @@ tags: [quantum-field-theory, level-c]
 ---
 ← [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers]] · ↑ [[· CB Lie Groups, Lie Algebras and Representations]] · [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules]] →
 
-*Sources: Quantum Mechanics §B6.3, §C7.1 · P. Woit, Quantum Theory, Groups and Representations, §§9.4, 9.6 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · B. C. Hall, Quantum Theory for Mathematicians, §17.6 · Group Theory (493) and Topology (590), for the descent lemma · the user's PHY 513 notes, Ch. 7 §7.2 (the four-vector example) · the rest written here.*
+*Sources: Group Theory (493) §66–§72 (characters, invariant vectors, Schur and multiplicities for finite groups: the model of the first part) · Quantum Mechanics §B6.3, §C7.1 · P. Woit, Quantum Theory, Groups and Representations, §§9.4, 9.6 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · B. C. Hall, Quantum Theory for Mathematicians, §17.6 · Group Theory (493) and Topology (590), for the descent lemma · the user's PHY 513 notes, Ch. 7 §7.2 (the four-vector example) · the rest written here.*
 
-How do two representations of $SU(2)$ multiply, which representations of a covering group are representations of the quotient, and how is integer spin built from vectors? [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers|§CB.10]] classified the irreducible representations of $\mathfrak{sl}(2, \mathbb C)$ by highest weight ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-6|Theorem §CB.10.6]]), showed that the weight multiplicities determine a representation ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|Theorem §CB.10.7]]) and realized spin $j$ as $\operatorname{Sym}^{2j}\mathbb C^2$ ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|Theorem §CB.10.15]]). This section uses them for the Clebsch–Gordan series as a statement about tensor products, with no inner product (Quantum Mechanics adds angular momenta in [[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients#^thm-c7-1-2|QM Theorem §C7.1.2]]); for the descent lemma, which decides which representations of a covering group come from the quotient; and for the realization of every integer spin on traceless symmetric tensors of the vector representation. The Lorentz group uses all three in [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)|§CB.18]], the three- and four-dimensional forms of the TA's theorem in [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half|§CB.16]] and [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵|§CB.19]].
+How is a representation of $SU(2)$ recognized from its character, how do two representations multiply, which representations of a covering group are representations of the quotient, and how is integer spin built from vectors? [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers|§CB.10]] classified the irreducible representations of $\mathfrak{sl}(2, \mathbb C)$ by highest weight ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-6|Theorem §CB.10.6]]), showed that the weight multiplicities determine a representation ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|Theorem §CB.10.7]]) and realized spin $j$ as $\operatorname{Sym}^{2j}\mathbb C^2$ ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|Theorem §CB.10.15]]). This section first adds characters — the trace of a representation as a class function, the count of invariant vectors as the average of a character, the character of spin $j$, the Haar measure on the classes of $SU(2)$, orthogonality and the multiplicity formula — with the finite-group theory of 493 (§67–§72) as the model at each step. It then uses them for the Clebsch–Gordan series as a statement about tensor products (with a second proof by characters), with no inner product (Quantum Mechanics adds angular momenta in [[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients#^thm-c7-1-2|QM Theorem §C7.1.2]]); for the descent lemma, which decides which representations of a covering group come from the quotient; and for the realization of every integer spin on traceless symmetric tensors of the vector representation. The Lorentz group uses all three in [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)|§CB.18]], the three- and four-dimensional forms of the TA's theorem in [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half|§CB.16]] and [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵|§CB.19]].
+
+## Characters
+
+The finite-group theory of 493 (characters, the average over the group, Schur's lemma and multiplicities) carries over to compact groups with the sum $\frac1{|G|}\sum_g$ replaced by the Haar integral; for $SU(2)$ the integral over a class function reduces to one angle. The comparison of the three settings is [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^rem-cb-7-1|§CB.7, Remark: From finite groups to compact groups]].
+
+> [!definition] Definition §CB.11.1: Character
+> Let $D$ be a finite-dimensional representation of a group $G$ on a complex space $W$ ([[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^def-cb-3-6|Def. §CB.3.6]]; for a matrix Lie group, continuous). Its **character** is the function
+>
+> $$
+> \chi_W : G \to \mathbb C, \qquad \chi_W(g) = \operatorname{tr}D(g) ,
+> $$
+>
+> the trace of the operator $D(g)$ ([[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-51|LADR Def. 8.51]]). For the spin-$j$ representation $V_j$ of $SU(2)$ ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]]) it is written $\chi_j$.
+>
+> *Finite groups:* [[§67 Characters of Representations#^def-67-1|493 Def. §67.1]], the same trace $\chi_V(g) = \operatorname{Tr}\rho_V(g)$ of a representation of any group over any field.
+>
+> *Source: [[§67 Characters of Representations#^def-67-1|493 Def. §67.1]] · P. Woit, Quantum Theory, Groups and Representations, §9.4.2 (characters of $SU(2)$ in the proof of the Clebsch–Gordan series) (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · written here for matrix Lie groups*
+
+^def-cb-11-1
+
+> [!theorem] Theorem §CB.11.2: Properties of Characters
+> Let $W$, $W'$ be finite-dimensional representations of a group $G$ with characters $\chi_W$, $\chi_{W'}$ ([[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^def-cb-11-1|Def. §CB.11.1]]).
+> 1. $\chi_W(hgh^{-1}) = \chi_W(g)$ for all $g, h$: a character is a **class function**, constant on each conjugacy class.
+> 2. $\chi_W(\mathbb 1) = \dim W$.
+> 3. Equivalent representations ([[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^def-cb-3-8|Def. §CB.3.8]]) have the same character.
+> 4. $\chi_{W\oplus W'} = \chi_W + \chi_{W'}$ for the direct sum ([[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^def-cb-4-8|Def. §CB.4.8]]).
+> 5. $\chi_{W\otimes W'} = \chi_W\,\chi_{W'}$ for the tensor product ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-1|Def. §CB.8.1]]).
+> 6. $\chi_{W^\ast}(g) = \chi_W(g^{-1})$ for the dual ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-6|Def. §CB.8.6]]) and $\chi_{\bar W}(g) = \overline{\chi_W(g)}$ for the complex conjugate ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-7|Def. §CB.8.7]]). If $D$ is unitary ([[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^def-cb-7-1|Def. §CB.7.1]]), $\chi_W(g^{-1}) = \overline{\chi_W(g)}$, so $\chi_{W^\ast} = \chi_{\bar W} = \overline{\chi_W}$; for a compact group this holds for every representation ([[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-18|Theorem §CB.7.18]]).
+>
+> *Finite groups:* [[§67 Characters of Representations#^prop-67-1|493 Prop. §67.1]] (parts 1–2), [[§67 Characters of Representations#^lem-67-5|493 Lemma §67.5]] (part 3), [[§67 Characters of Representations#^prop-67-4|493 Prop. §67.4]] (part 4), [[§69 Dual Representations#^prop-69-5|493 Prop. §69.5]] and [[§67 Characters of Representations#^cor-67-7|493 Cor. §67.7]] (part 6, there because every $\rho(g)$ has finite order, here because $D(g)$ is unitary); part 5 appears there as the character of $\operatorname{Hom}(V, W) \cong V^\ast\otimes W$, [[§68 Homomorphisms Between Representations#^prop-68-5|493 Prop. §68.5]].
+>
+> *Source: the 493 statements listed · written here*
+
+^thm-cb-11-2
+
+> [!proof]- Proof
+> *The arguments of 493 §67 and §69, with the trace facts of LADR §33.*
+>
+> **1. Class function.** $D(hgh^{-1}) = D(h)D(g)D(h)^{-1}$, and $\operatorname{tr}(ABA^{-1}) = \operatorname{tr}\bigl((AB)A^{-1}\bigr) = \operatorname{tr}\bigl(A^{-1}(AB)\bigr) = \operatorname{tr}B$ ([[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-49|LADR Thm. 8.49]]).
+>
+> **2. Dimension.** $D(\mathbb 1) = \mathbb 1_W$, whose trace is $\dim W$.
+>
+> **3. Equivalence.** If $D'(g) = SD(g)S^{-1}$ with $S : W \to W'$ invertible, the matrix of $D'(g)$ in the basis $Se_1, \dots, Se_n$ of $W'$ equals the matrix of $D(g)$ in the basis $e_1, \dots, e_n$ of $W$ ($D'(g)Se_k = SD(g)e_k = \sum_lD(g)_{lk}Se_l$), and the trace does not depend on the basis ([[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-50|LADR Thm. 8.50]]).
+>
+> **4. Direct sum.** In a basis adapted to $W\oplus W'$ the matrix of $(D\oplus D')(g)$ is block diagonal with blocks $D(g)$, $D'(g)$; its diagonal is the two diagonals together.
+>
+> **5. Tensor product.** With bases $e_i$ of $W$, $f_k$ of $W'$, the $e_i\otimes f_k$ are a basis of $W\otimes W'$ ([[§38 Tensor Products#^ladr-9-74|LADR Thm. 9.74]]). If $D(g)e_i = \sum_la_{li}e_l$ and $D'(g)f_k = \sum_nb_{nk}f_n$, then $(D\otimes D')(g)(e_i\otimes f_k) = \sum_{l,n}a_{li}b_{nk}\,e_l\otimes f_n$, whose coefficient on $e_i\otimes f_k$ itself is $a_{ii}b_{kk}$. Summing over $i$ and $k$: $\operatorname{tr}(D\otimes D')(g) = \sum_ia_{ii}\sum_kb_{kk} = \chi_W(g)\chi_{W'}(g)$.
+>
+> **6. Dual and conjugate.** In the dual basis the matrix of $D^\ast(g) = D(g^{-1})'$ is the transpose of that of $D(g^{-1})$ (Def. §CB.8.6), with the same diagonal: $\chi_{W^\ast}(g) = \chi_W(g^{-1})$. The matrices of $\bar D(g)$ are the entrywise conjugates (Def. §CB.8.7): $\chi_{\bar W}(g) = \overline{\chi_W(g)}$. If $D(g)$ is unitary, $D(g^{-1}) = D(g)^{-1} = D(g)^\dagger$, and in an orthonormal basis the diagonal of $D(g)^\dagger$ is the conjugate of that of $D(g)$: $\chi_W(g^{-1}) = \overline{\chi_W(g)}$.
+>
+> **What the proof shows**
+> - Characters see a representation only up to equivalence, and they turn $\oplus$ and $\otimes$ into $+$ and $\times$: decomposing a representation becomes decomposing a function.
+> - Part 6 needs unitarity, not compactness as such; for the Lorentz group, whose finite-dimensional representations are not unitary, $\chi_W(g^{-1}) \ne \overline{\chi_W(g)}$ in general (a boost and its inverse have the same real character, [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-17|Theorem §CB.18.17]]).
+
+^pf-cb-11-2
+
+*Uses:* [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^def-cb-11-1|Def. §CB.11.1]], [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^def-cb-3-8|Def. §CB.3.8]], [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^def-cb-4-8|Def. §CB.4.8]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-1|Def. §CB.8.1]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-6|Def. §CB.8.6]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-7|Def. §CB.8.7]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^def-cb-7-1|Def. §CB.7.1]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-18|Theorem §CB.7.18]], [[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-49|LADR Thm. 8.49]], [[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-50|LADR Thm. 8.50]], [[§38 Tensor Products#^ladr-9-74|LADR Thm. 9.74]]
+
+The number of invariant vectors, the question behind every invariant Lagrangian term, is read off from the decomposition and, for a compact group, from the average of the character:
+
+> [!theorem] Theorem §CB.11.3: Invariant Vectors: the Trivial Summands and the Average of the Character
+> Let $D$ be a finite-dimensional representation of a group $G$ on $W$, $W^G = \{w \in W : D(g)w = w \text{ for all } g\}$ its **invariant vectors**, and $\mathbb C$ the trivial representation ($g \mapsto 1$).
+> 1. $\operatorname{Hom}_G(\mathbb C, W) \to W^G$, $T \mapsto T(1)$, is a linear isomorphism (intertwiners, [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^def-cb-7-2|Def. §CB.7.2]]).
+> 2. If $W$ is completely reducible ([[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^def-cb-4-9|Def. §CB.4.9]]), $W \cong S_1\oplus\cdots\oplus S_r$ with irreducible $S_i$, then $\dim W^G$ is the number of $S_i$ equivalent to $\mathbb C$: **the multiplicity of the trivial representation**.
+> 3. If $G$ is a compact matrix Lie group with Haar measure $dg$ ([[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-17|Theorem §CB.7.17]]), then $P = \int_GD(g)\,dg$ is a projection onto $W^G$ commuting with every $D(h)$, and
+>
+> $$
+> \dim W^G = \int_G\chi_W(g)\,dg .
+> $$
+>
+> 4. For compact $G$, $\dim(W^\ast)^G = \dim W^G$. An invariant multilinear form $W_1\times\cdots\times W_k \to \mathbb C$ is an invariant vector of $(W_1\otimes\cdots\otimes W_k)^\ast$, so the number of linearly independent ones is $\dim(W_1\otimes\cdots\otimes W_k)^G$.
+>
+> *Finite groups:* [[§66 Invariant Vectors#^def-66-3|493 Def. §66.3]] (invariant vectors), [[§66 Invariant Vectors#^thm-66-13|493 Thm. §66.13]] ($\dim V^G = \frac1{|G|}\sum_g\operatorname{Tr}\rho_V(g)$, with the averaging operator of [[§66 Invariant Vectors#^def-66-4|493 Def. §66.4]] in place of $P$, [[§66 Invariant Vectors#^prop-66-9|493 Prop. §66.9]]); part 1 is [[§68 Homomorphisms Between Representations#^prop-68-2|493 Prop. §68.2]], 2, with $V$ trivial; part 2 is [[§70 Schur's Lemma and Multiplicities#^cor-70-10|493 Cor. §70.10]] with one summand trivial.
+>
+> *Source: the 493 statements listed · B. C. Hall, An Elementary Introduction to Groups and Representations, Ch. 5 (Haar averaging, as in [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-18|Theorem §CB.7.18]]) (https://arxiv.org/abs/math-ph/0005032) · written here*
+
+^thm-cb-11-3
+
+> [!proof]- Proof
+> *Part 3 is 493's proof of Thm. §66.13 (493 Prop. §66.9–§66.10 and the trace of an idempotent) with $\frac1{|G|}\sum_g$ replaced by $\int_Gdg$; parts 1–2 are 493 §68 and §70 with the intertwiners of [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs|§CB.7]].*
+>
+> **1. Part 1.** An intertwiner $T : \mathbb C \to W$ satisfies $T(1) = T(D_{\mathbb C}(g)1) = D(g)T(1)$, so $T(1) \in W^G$; it is fixed by $T(1)$ because $T(c) = cT(1)$. Conversely $w \in W^G$ defines $T_w(c) = cw$, an intertwiner since $D(g)T_w(c) = cD(g)w = cw = T_w(c)$. The two maps are inverse and linear.
+>
+> **2. Part 2: additivity.** Let $\pi_i : W \to S_i$ be the projections of the decomposition. Each commutes with every $D(g)$ (the summands are invariant, so $D(g)$ is block diagonal), so $T \mapsto (\pi_1T, \dots, \pi_rT)$ is a linear isomorphism $\operatorname{Hom}_G(\mathbb C, W) \to \bigoplus_i\operatorname{Hom}_G(\mathbb C, S_i)$, with inverse $(T_i) \mapsto \sum_iT_i$.
+>
+> **3. Part 2: Schur.** $\mathbb C$ and $S_i$ are irreducible, so a nonzero intertwiner $\mathbb C \to S_i$ is invertible ([[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-4|Theorem §CB.7.4]], 1): $\operatorname{Hom}_G(\mathbb C, S_i) = 0$ unless $S_i \cong \mathbb C$. If $S_i \cong \mathbb C$ by $\phi$, $T \mapsto \phi^{-1}T$ identifies $\operatorname{Hom}_G(\mathbb C, S_i)$ with $\operatorname{Hom}_G(\mathbb C, \mathbb C) = \mathbb C\,\mathbb 1$ (Theorem §CB.7.4, 2), of dimension $1$. With step 2 and part 1, $\dim W^G = \#\{i : S_i \cong \mathbb C\}$.
+>
+> **4. Part 3: P lands in the invariants.** $P$ is the entrywise integral of the continuous matrix function $g \mapsto D(g)$ over the probability measure $dg$. For $h \in G$, by linearity of the integral and left invariance of $dg$,
+>
+> $$
+> D(h)P = \int_GD(h)D(g)\,dg = \int_GD(hg)\,dg = \int_GD(g)\,dg = P ,
+> $$
+>
+> and by right invariance $PD(h) = \int_GD(gh)\,dg = P$. So $D(h)Pw = Pw$: $\operatorname{im}P \subset W^G$, and $P$ commutes with $D(h)$.
+>
+> **5. Part 3: P fixes the invariants.** For $w \in W^G$, $Pw = \int_GD(g)w\,dg = \int_Gw\,dg = w\int_Gdg = w$. With step 4, $P^2w = P(Pw) = Pw$ (since $Pw \in W^G$): $P$ is a projection with image $W^G$.
+>
+> **6. Part 3: the trace.** A projection is diagonal with entries $1$ ($\dim\operatorname{im}P$ times) and $0$ in a basis adapted to $W = \operatorname{im}P\oplus\ker P$, so $\operatorname{tr}P = \dim W^G$. The trace is linear and commutes with the entrywise integral ([[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-56|LADR Thm. 8.56]] for finite sums; for the integral, $\operatorname{tr}P = \sum_k\int D(g)_{kk}\,dg = \int\sum_kD(g)_{kk}\,dg$): $\operatorname{tr}P = \int_G\chi_W(g)\,dg$.
+>
+> **7. Part 4.** By part 3 and [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], 6, $\dim(W^\ast)^G = \int_G\overline{\chi_W(g)}\,dg = \overline{\int_G\chi_W\,dg} = \overline{\dim W^G} = \dim W^G$. A multilinear form $\beta$ on $W_1\times\cdots\times W_k$ is the same as a linear functional on $W_1\otimes\cdots\otimes W_k$ ([[§38 Tensor Products#^ladr-9-92|LADR Thm. 9.92]] with values in $\mathbb C$); it is invariant, $\beta(D_1(g)w_1, \dots, D_k(g)w_k) = \beta(w_1, \dots, w_k)$, iff the functional is fixed by the dual representation $\varphi \mapsto \varphi\circ(D_1\otimes\cdots\otimes D_k)(g^{-1})$ (Def. §CB.8.6).
+>
+> **What the proof shows**
+> - Counting invariants needs only complete reducibility and Schur's lemma (part 2); the character formula (part 3) needs a finite invariant measure, i.e. compactness — the role $\frac1{|G|}$ plays for a finite group.
+> - ⚑ By-product: the number of independent invariant terms that can be built from given fields is the multiplicity of the trivial representation in their tensor product; for the Lorentz group this is the multiplicity of $(0, 0)$ → [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-18|Theorem §CB.18.18]].
+> - Used next: orthogonality of characters (Theorem §CB.11.6, second route) and multiplicities (Theorem §CB.11.7).
+
+^pf-cb-11-3
+
+*Uses:* [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^def-cb-7-2|Def. §CB.7.2]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-4|Theorem §CB.7.4]], [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^def-cb-4-9|Def. §CB.4.9]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-17|Theorem §CB.7.17]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-6|Def. §CB.8.6]], [[§33 Trace꞉ A Connection Between Matrices and Operators#^ladr-8-56|LADR Thm. 8.56]], [[§38 Tensor Products#^ladr-9-92|LADR Thm. 9.92]]
+
+For $SU(2)$ every class contains a rotation about the 3-axis, and the character of spin $j$ is the sum of its weights:
+
+> [!theorem] Theorem §CB.11.4: The Character of Spin j
+> 1. Every $U \in SU(2)$ is conjugate in $SU(2)$ to exactly one $e^{-i\theta\sigma^3/2} = \operatorname{diag}(e^{-i\theta/2}, e^{i\theta/2})$ with $0 \le \theta \le 2\pi$, the **class angle** of $U$ (the angle of the rotation $U$ covers, [[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-2|Theorem §CB.2.2]], 3); $\operatorname{tr}U = 2\cos\frac\theta2$.
+> 2. On the class of angle $\theta$ the character of spin $j$ ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]]) is
+>
+> $$
+> \chi_j(\theta) = \sum_{m=-j}^{j}e^{im\theta} = \frac{\sin\frac{(2j+1)\theta}2}{\sin\frac\theta2} \quad (0 < \theta < 2\pi), \qquad \chi_j(0) = 2j + 1, \qquad \chi_j(2\pi) = (-1)^{2j}(2j + 1) ,
+> $$
+>
+> a real function; $m$ runs over the weights of $V_j$ ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^def-cb-10-2|Def. §CB.10.2]]) in integer steps.
+>
+> *Finite groups:* the analogue of a class angle is the eigenvalue list of $\rho(g)$, roots of unity ([[§67 Characters of Representations#^prop-67-9|493 Prop. §67.9]]); for the cyclic group $\mathbb Z/N\mathbb Z$ the characters are sums of $e^{2\pi ijk/N}$ ([[§72 Representations of Cyclic Groups#^cor-72-6|493 Cor. §72.6]]).
+>
+> *Source: P. Woit, Quantum Theory, Groups and Representations, §9.4.2 (the character of spin $j$ as a sum over weights, used for the Clebsch–Gordan series) · the class angle and the closed form written here*
+
+^thm-cb-11-4
+
+> [!proof]- Proof
+> **1. Diagonalize in SU(2).** $U$ is unitary, so there is an orthonormal basis of eigenvectors ([[§24 Spectral Theorem#^ladr-7-31|LADR Thm. 7.31]], complex spectral theorem), with eigenvalues of modulus $1$ ([[§26 Isometries, Unitary Operators, and Matrix Factorization#^ladr-7-54|LADR Thm. 7.54]]): $V^{-1}UV = \operatorname{diag}(\lambda_1, \lambda_2)$ with $V \in U(2)$. Replacing $V$ by $(\det V)^{-1/2}V$ (either square root) gives $\det V = 1$, so $V \in SU(2)$, and the diagonal matrix is unchanged. $\lambda_1\lambda_2 = \det U = 1$ and $|\lambda_1| = 1$ give $\lambda_2 = \bar\lambda_1$; write $\lambda_1 = e^{-i\theta/2}$ with $0 \le \theta \le 2\pi$ if $\operatorname{Im}\lambda_1 \le 0$. If $\operatorname{Im}\lambda_1 > 0$, conjugate further by $i\sigma^2 = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \in SU(2)$, which exchanges the two diagonal entries: $(i\sigma^2)^{-1}\operatorname{diag}(\lambda, \bar\lambda)(i\sigma^2) = \operatorname{diag}(\bar\lambda, \lambda)$.
+>
+> **2. Uniqueness.** Conjugate matrices have the same trace (Theorem §CB.11.2, 1), and $\operatorname{tr}e^{-i\theta\sigma^3/2} = 2\cos\frac\theta2$ is strictly decreasing on $[0, 2\pi]$; so one class contains one $\theta$. By [[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-2|Theorem §CB.2.2]], 3, with $\hat{\mathbf n} = \hat{\mathbf z}$, $\phi = \theta$: $e^{-i\theta\sigma^3/2}$ covers the rotation by $\theta$ about the 3-axis.
+>
+> **3. The character from the weights.** By Theorem §CB.11.2, 1 it suffices to take $U = e^{-i\theta\sigma^3/2} = e^{-i\theta\tau^3}$, $\tau^3 = \frac12\sigma^3$ ([[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-4|Theorem §CB.2.4]]). For the representation $D$ of $SU(2)$ on $V_j$, $D(e^{-i\theta\tau^3}) = e^{-i\theta D(J^3)}$ ([[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-10|Theorem §CB.3.10]], 1, physicists' form), and in the standard basis $D(J^3)|j, m\rangle = m|j, m\rangle$ ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-3|Theorem §CB.10.3]], 3). So $D(U)$ is diagonal with entries $e^{-im\theta}$, and
+>
+> $$
+> \chi_j(\theta) = \sum_{m=-j}^{j}e^{-im\theta} = \sum_{m=-j}^{j}e^{im\theta} ,
+> $$
+>
+> the second form by relabelling $m \to -m$ (the weights $j, j - 1, \dots, -j$ are symmetric about $0$). Pairing $m$ with $-m$, $\chi_j(\theta) = \sum_m\cos m\theta$ is real.
+>
+> **4. Closed form.** The sum is geometric with ratio $e^{i\theta} \ne 1$ for $0 < \theta < 2\pi$, $2j + 1$ terms, first term $e^{-ij\theta}$:
+>
+> $$
+> \sum_{m=-j}^{j}e^{im\theta} = e^{-ij\theta}\,\frac{1 - e^{i(2j+1)\theta}}{1 - e^{i\theta}} = \frac{e^{-i(j+\frac12)\theta} - e^{i(j+\frac12)\theta}}{e^{-i\theta/2} - e^{i\theta/2}} = \frac{-2i\sin\frac{(2j+1)\theta}2}{-2i\sin\frac\theta2} ,
+> $$
+>
+> multiplying numerator and denominator by $e^{-i\theta/2}$ in the second step.
+>
+> **5. The end points.** At $\theta = 0$ every term is $1$: $\chi_j(0) = 2j + 1 = \dim V_j$ (Theorem §CB.11.2, 2). At $\theta = 2\pi$, $U = -\mathbb 1$ and $e^{2\pi im} = (-1)^{2m} = (-1)^{2j}$ for every weight ($m - j \in \mathbb Z$): $\chi_j(2\pi) = (-1)^{2j}(2j + 1)$, the trace of $D(-\mathbb 1) = (-1)^{2j}\mathbb 1$ (Theorem §CB.10.13, 1).
+>
+> **What the proof shows**
+> - The character of spin $j$ is the generating function of its weights: the coefficient of $e^{im\theta}$ is the multiplicity of the weight $m$. For any representation $W$ of $SU(2)$, $\chi_W(\theta) = \sum_m\dim W_m\,e^{im\theta}$, so the character and the weight multiplicities ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|Theorem §CB.10.7]]) carry the same information.
+> - A class of $SU(2)$ is a rotation angle; the axis is conjugated away. Class functions on $SU(2)$ are functions of one variable $\theta \in [0, 2\pi]$.
+
+^pf-cb-11-4
+
+*Uses:* [[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-2|Theorem §CB.2.2]], [[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-4|Theorem §CB.2.4]], [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-10|Theorem §CB.3.10]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-3|Theorem §CB.10.3]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], [[§24 Spectral Theorem#^ladr-7-31|LADR Thm. 7.31]], [[§26 Isometries, Unitary Operators, and Matrix Factorization#^ladr-7-54|LADR Thm. 7.54]]
+
+> [!theorem] Theorem §CB.11.5: The Haar Measure on the Classes of SU(2)
+> Let $f$ be a continuous class function on $SU(2)$, written $f(\theta)$ through the class angle of [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]] ($0 \le \theta \le 2\pi$). With the Haar measure $dU$ of total mass $1$ ([[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-17|Theorem §CB.7.17]]),
+>
+> $$
+> \int_{SU(2)}f(U)\,dU = \frac1\pi\int_0^{2\pi}f(\theta)\,\sin^2\frac\theta2\,d\theta .
+> $$
+>
+> In $SU(2) \cong S^3$ ([[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-2|Theorem §CB.2.2]], 1) the class of angle $\theta$ is the latitude 2-sphere $x_0 = \cos\frac\theta2$, of radius $\sin\frac\theta2$; the weight $\sin^2\frac\theta2$ is its area up to a constant, largest for $\theta = \pi$ and zero at the two one-point classes $\pm\mathbb 1$.
+>
+> *Finite groups:* a class function is averaged class by class, $\frac1{|G|}\sum_i|\operatorname{Conj}(g_i)|\,\alpha(g_i)$ ([[§71 The Character Table#^lem-71-3|493 Lemma §71.3]]); the weight $\sin^2\frac\theta2$ plays the role of the class size $|\operatorname{Conj}(g_i)|$.
+>
+> *Source: written here (Weyl's integration formula for $SU(2)$), from the round measure of [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^der-cb-7-16|Derivation §CB.7.16]], step 1 · the normalization checked in `qft-C/tools/rep493/verify.py`*
+
+^thm-cb-11-5
+
+> [!proof]- Proof
+> **1. Classes are latitude spheres.** With $U(a, b)$, $a = x_0 + ix_3$ ([[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-2|Theorem §CB.2.2]], 1), $\operatorname{tr}U = a + a^{\ast} = 2x_0$. By [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]], 1, the class of angle $\theta$ is $\{x \in S^3 : x_0 = \cos\frac\theta2\}$, a sphere of radius $\sqrt{1 - x_0^2} = \sin\frac\theta2$ in the hyperplane $x_0 = \cos\frac\theta2$.
+>
+> **2. The Haar measure is the round measure.** The normalized round measure $\mu(A) = \operatorname{vol}_4\{x : 0 < |x| \le 1,\ x/|x| \in A\}/\operatorname{vol}_4(B^4)$ is invariant under left and right multiplication ([[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^der-cb-7-16|Derivation §CB.7.16]], step 1) and is the Haar measure ([[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-17|Theorem §CB.7.17]], step 6). For $f$ the indicator of $A$ this definition reads $\int f\,d\mu = \operatorname{vol}_4(B^4)^{-1}\int_{0<|x|\le1}f(x/|x|)\,d^4x$; both sides are linear in $f$, so the formula holds for simple functions, and for continuous $f$ by uniform approximation.
+>
+> **3. Four-dimensional spherical coordinates.** Put $x = r\,(\cos\psi,\ \sin\psi\sin\alpha\cos\beta,\ \sin\psi\sin\alpha\sin\beta,\ \sin\psi\cos\alpha)$ with $0 < r \le 1$, $0 < \psi, \alpha < \pi$, $0 < \beta < 2\pi$. The four partial derivatives are mutually orthogonal, with lengths $|\partial_rx| = 1$, $|\partial_\psi x| = r$, $|\partial_\alpha x| = r\sin\psi$, $|\partial_\beta x| = r\sin\psi\sin\alpha$ (the last three move along the meridian of $\psi$, then within the 2-sphere of radius $r\sin\psi$, as for spherical coordinates in $\mathbb R^3$, [[§25 Change of Variables on General Domains#^ex-25-3|452 Ex. §25.3]]), so $|\det| = r^3\sin^2\psi\sin\alpha$, and by the change of variables formula ([[§25 Change of Variables on General Domains#^thm-25-6|452 Thm. §25.6]]; the coordinate singularities $\psi, \alpha \in \{0, \pi\}$ form a set of measure zero)
+>
+> $$
+> d^4x = r^3\sin^2\psi\,\sin\alpha\;dr\,d\psi\,d\alpha\,d\beta .
+> $$
+>
+> **4. Integrate a class function.** On the unit sphere $x_0 = \cos\psi$, so by step 1 a class function is $f(x/|x|) = f(\theta)$ with $\theta = 2\psi$. The four integrals separate:
+>
+> $$
+> \int_{0<|x|\le1}f\Bigl(\frac x{|x|}\Bigr)d^4x = \int_0^1r^3dr\int_0^\pi f(2\psi)\sin^2\psi\,d\psi\int_0^\pi\sin\alpha\,d\alpha\int_0^{2\pi}d\beta = \frac14\cdot2\cdot2\pi\int_0^\pi f(2\psi)\sin^2\psi\,d\psi = \pi\int_0^\pi f(2\psi)\sin^2\psi\,d\psi .
+> $$
+>
+> **5. Normalize.** With $f = 1$, $\int_0^\pi\sin^2\psi\,d\psi = \frac\pi2$, so $\operatorname{vol}_4(B^4) = \frac{\pi^2}2$. Dividing, $\int f\,d\mu = \frac2\pi\int_0^\pi f(2\psi)\sin^2\psi\,d\psi$. Substitute $\psi = \frac\theta2$, $d\psi = \frac12d\theta$, limits $0$ and $2\pi$:
+>
+> $$
+> \int_{SU(2)}f(U)\,dU = \frac2\pi\cdot\frac12\int_0^{2\pi}f(\theta)\sin^2\frac\theta2\,d\theta = \frac1\pi\int_0^{2\pi}f(\theta)\sin^2\frac\theta2\,d\theta ,
+> $$
+>
+> and $\frac1\pi\int_0^{2\pi}\sin^2\frac\theta2\,d\theta = \frac1\pi\cdot\pi = 1$.
+>
+> **What the proof shows**
+> - The weight is geometry, not representation theory: the area of the latitude sphere of radius $\sin\frac\theta2$ in $S^3$. Near $\theta = 0$ (rotations by small angles) the classes are small spheres, so little of the group lies there.
+> - Only class functions reduce to one angle; that is enough for characters (Theorem §CB.11.2, 1).
+
+^pf-cb-11-5
+
+*Uses:* [[§CB.2 SU(2) and SO(3) as Matrix Lie Groups꞉ Structure and the Double Cover#^thm-cb-2-2|Theorem §CB.2.2]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^der-cb-7-16|Derivation §CB.7.16]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-17|Theorem §CB.7.17]], [[§25 Change of Variables on General Domains#^thm-25-6|452 Thm. §25.6]], [[§25 Change of Variables on General Domains#^ex-25-3|452 Ex. §25.3]]
+
+> [!theorem] Theorem §CB.11.6: Orthogonality of the Characters of SU(2)
+> For $j, j' \in \frac12\mathbb Z_{\ge0}$, with the characters of [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]] and the measure of [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-5|Theorem §CB.11.5]],
+>
+> $$
+> \int_{SU(2)}\chi_j(U)\,\overline{\chi_{j'}(U)}\,dU = \frac1\pi\int_0^{2\pi}\chi_j(\theta)\,\chi_{j'}(\theta)\,\sin^2\frac\theta2\,d\theta = \delta_{jj'} .
+> $$
+>
+> *Finite groups:* [[§71 The Character Table#^prop-71-7|493 Prop. §71.7]] (the rows of the character table are orthonormal), proved there from [[§68 Homomorphisms Between Representations#^thm-68-6|493 Thm. §68.6]] and Schur's lemma, [[§70 Schur's Lemma and Multiplicities#^prop-70-9|493 Prop. §70.9]] — the second route below.
+>
+> *Source: written here from Theorems §CB.11.4–§CB.11.5 · second route: the proof of 493 Prop. §71.7 with the Haar integral*
+
+^thm-cb-11-6
+
+> [!proof]- Proof
+> **1. Reduce to sines.** The characters are real (Theorem §CB.11.4, 2), and $\chi_j(\theta)\sin\frac\theta2 = \sin\frac{a\theta}2$ with $a = 2j + 1$ for $0 < \theta < 2\pi$; the end points do not change the integral. With $b = 2j' + 1$, by Theorem §CB.11.5 the integral is $\frac1\pi\int_0^{2\pi}\sin\frac{a\theta}2\sin\frac{b\theta}2\,d\theta$.
+>
+> **2. Product to sum.** $\sin A\sin B = \frac12\bigl(\cos(A - B) - \cos(A + B)\bigr)$, so the integral is $\frac1{2\pi}\int_0^{2\pi}\Bigl(\cos\frac{(a-b)\theta}2 - \cos\frac{(a+b)\theta}2\Bigr)d\theta$.
+>
+> **3. Integrate.** $a + b \ge 2$ is an integer: $\int_0^{2\pi}\cos\frac{(a+b)\theta}2\,d\theta = \frac2{a+b}\sin\bigl((a + b)\pi\bigr) = 0$. If $a \ne b$, likewise $\int_0^{2\pi}\cos\frac{(a-b)\theta}2\,d\theta = \frac2{a-b}\sin\bigl((a - b)\pi\bigr) = 0$; if $a = b$ the integrand is $1$ and the integral $2\pi$. So the result is $\frac1{2\pi}\cdot2\pi\,\delta_{ab} = \delta_{jj'}$.
+>
+> **What the proof shows**
+> - The weight $\sin^2\frac\theta2$ of the Haar measure exactly cancels the denominators of the characters: in the variable $\theta$, the $\chi_j\sin\frac\theta2$ are the Fourier sine modes of $[0, 2\pi]$.
+
+^pf-cb-11-6
+
+> [!proof]- Proof (second route: invariant vectors and Schur's lemma)
+> *The route of 493 Prop. §71.7: the dimension of a Hom space as an average of characters.*
+>
+> **1. The integrand is a character.** By [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], 5–6 (every representation of the compact $SU(2)$ is unitary), $\overline{\chi_j}\,\chi_{j'} = \chi_{V_j^\ast}\chi_{V_{j'}} = \chi_{V_j^\ast\otimes V_{j'}}$.
+>
+> **2. Average = invariants = intertwiners.** By [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-3|Theorem §CB.11.3]], 3, $\int\chi_{V_j^\ast\otimes V_{j'}}\,dU = \dim(V_j^\ast\otimes V_{j'})^{SU(2)}$, and by [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-9|Theorem §CB.8.9]] the invariants of $V_j^\ast\otimes V_{j'} \cong \operatorname{Hom}(V_j, V_{j'})$ are the intertwiners: the integral is $\dim\operatorname{Hom}_{SU(2)}(V_j, V_{j'})$.
+>
+> **3. Schur.** $V_j$, $V_{j'}$ are irreducible; for $j \ne j'$ they have different dimensions, so a nonzero intertwiner, being invertible ([[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-4|Theorem §CB.7.4]], 1), cannot exist; for $j = j'$ the intertwiners are the multiples of $\mathbb 1$ (Theorem §CB.7.4, 2), a space of dimension $1$.
+
+^pf-cb-11-6b
+
+*Uses:* [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-5|Theorem §CB.11.5]]; second route: [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-3|Theorem §CB.11.3]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-9|Theorem §CB.8.9]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-4|Theorem §CB.7.4]]
+
+> [!theorem] Theorem §CB.11.7: Multiplicities from the Character; the Irreducibility Criterion
+> Let $W$ be a finite-dimensional representation of $SU(2)$, $W \cong \bigoplus_jV_j^{\oplus m_j}$ ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]], 3).
+> 1. $\chi_W = \sum_jm_j\chi_j$, and the multiplicity of spin $j$ is
+>
+> $$
+> m_j = \int_{SU(2)}\chi_W(U)\,\overline{\chi_j(U)}\,dU = \frac1\pi\int_0^{2\pi}\chi_W(\theta)\,\chi_j(\theta)\,\sin^2\frac\theta2\,d\theta .
+> $$
+>
+> 2. $\int_{SU(2)}|\chi_W|^2\,dU = \sum_jm_j^2$; $W$ is irreducible iff $\int_{SU(2)}|\chi_W|^2\,dU = 1$.
+> 3. Two finite-dimensional representations of $SU(2)$ are equivalent iff they have the same character. The same holds for $SO(3)$ with integer $j$.
+>
+> *Finite groups:* [[§71 The Character Table#^prop-71-11|493 Prop. §71.11]] (multiplicities from the character), [[§71 The Character Table#^cor-71-6|493 Cor. §71.6]] (simplicity iff $\frac1{|G|}\sum_g|\chi_V(g)|^2 = 1$), [[§71 The Character Table#^cor-71-12|493 Cor. §71.12]] (same character, isomorphic); for $\mathbb Z/N\mathbb Z$ explicitly, [[§72 Representations of Cyclic Groups#^prop-72-7|493 Prop. §72.7]].
+>
+> *Source: the 493 statements listed, with the integral of Theorem §CB.11.5 in place of $\frac1{|G|}\sum_g$ · written here*
+
+^thm-cb-11-7
+
+> [!proof]- Proof
+> **1. The character of the sum.** By [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], 3–4, $\chi_W = \sum_jm_j\chi_j$ (a finite sum).
+>
+> **2. Part 1.** Multiply by $\overline{\chi_{j'}}$, integrate, and use the orthogonality of [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-6|Theorem §CB.11.6]] term by term: $\int\chi_W\overline{\chi_{j'}}\,dU = \sum_jm_j\delta_{jj'} = m_{j'}$. The second form is Theorem §CB.11.5, the integrand being a class function (Theorem §CB.11.2, 1) with $\overline{\chi_j} = \chi_j$.
+>
+> **3. Part 2.** $|\chi_W|^2 = \sum_{j,j'}m_jm_{j'}\chi_j\overline{\chi_{j'}}$, so $\int|\chi_W|^2 = \sum_{j,j'}m_jm_{j'}\delta_{jj'} = \sum_jm_j^2$. The $m_j$ are non-negative integers: $\sum_jm_j^2 = 1$ iff exactly one $m_j$ is $1$ and the others are $0$, i.e. iff $W \cong V_j$ for one $j$, which is irreducible ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-3|Theorem §CB.10.3]]).
+>
+> **4. Part 3.** Equivalent representations have the same character (Theorem §CB.11.2, 3). Conversely, equal characters give equal $m_j$ by part 1, and two direct sums with the same summands are equivalent (block-diagonal equivalences). Representations of $SO(3)$ are those of $SU(2)$ with integer $j$ only, composed with the covering (Theorem §CB.10.13, 2–3), and a class of $SO(3)$ is again a rotation angle.
+>
+> **What the proof shows**
+> - Every question about the decomposition of a representation of $SU(2)$ becomes an integral of one variable. The same proof works for any compact group with its Haar measure once the orthogonality of irreducible characters is known (second route of Theorem §CB.11.6 with [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-3|Theorem §CB.11.3]]).
+> - Used next: the Clebsch–Gordan series by characters ([[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^pf-cb-11-9b|Theorem §CB.11.9, second proof]]); the Lorentz group through its compact real form ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-18|Theorem §CB.18.18]]).
+
+^pf-cb-11-7
+
+*Uses:* [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-5|Theorem §CB.11.5]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-6|Theorem §CB.11.6]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-3|Theorem §CB.10.3]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]]
 
 ## The Clebsch–Gordan series
 
@@ -68,11 +346,53 @@ The count of weights in a tensor product, first done in Quantum Mechanics for ad
 > **What the proof shows**
 > - The series is a statement about weights alone; inner products, Hermiticity and the Clebsch–Gordan coefficients are not needed for it (they are needed for the *unitary* change of basis, QM Definition §C7.1.1).
 > - ⚑ By-product: because the argument never uses unitarity, it applies verbatim to each $\mathfrak{sl}(2, \mathbb C)$ factor of the complexified Lorentz algebra, where no invariant inner product exists → [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]].
-> - Woit's character proof (§9.4.2) is the same count written as a product of generating functions: $\chi_{V_{j_1}}\chi_{V_{j_2}} = \sum_j\chi_{V_j}$.
+> - Woit's character proof (§9.4.2) is the same count written as a product of generating functions: $\chi_{V_{j_1}}\chi_{V_{j_2}} = \sum_j\chi_{V_j}$, written out as the second proof below.
 
 ^pf-cb-11-9
 
 *Uses:* [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-2|Def. §CB.8.2]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-3|Theorem §CB.8.3]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-6|Theorem §CB.10.6]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|Theorem §CB.10.7]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|Theorem §CB.10.15]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-8|Lemma §CB.11.8]], [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-10|Theorem §CB.3.10]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|Theorem §CB.10.11]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-12|Theorem §CB.10.12]], [[§38 Tensor Products#^ladr-9-74|LADR Thm. 9.74]]
+
+> [!proof]- Proof (second route: characters)
+> *P. Woit, Quantum Theory, Groups and Representations, §9.4.2 (the proof of the series by characters); the telescoping identity written out here. The finite-group model of this route is the decomposition of a representation by its character, 493 Prop. §71.11.*
+>
+> **1. The character of the product.** By [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], 5, and [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]], the character of $V_{j_1}\otimes V_{j_2}$ on the class of angle $\theta$ is $\chi_{j_1}(\theta)\chi_{j_2}(\theta)$.
+>
+> **2. One character times $e^{i\theta/2} - e^{-i\theta/2}$.** From the weight sum,
+>
+> $$
+> \chi_j(\theta)\bigl(e^{i\theta/2} - e^{-i\theta/2}\bigr) = \sum_{m=-j}^{j}\bigl(e^{i(m+\frac12)\theta} - e^{i(m-\frac12)\theta}\bigr) = e^{i(j+\frac12)\theta} - e^{-i(j+\frac12)\theta} :
+> $$
+>
+> $m + \frac12$ runs over $-j + \frac12, \dots, j + \frac12$ and $m - \frac12$ over $-j - \frac12, \dots, j - \frac12$, so all terms cancel except the top one of the first list and the bottom one of the second.
+>
+> **3. The sum of the claimed characters.** Take $j_1 \ge j_2$ and apply step 2 to each $j$ from $j_1 - j_2$ to $j_1 + j_2$; substitute $j = j_1 + m_2$, $m_2 = -j_2, \dots, j_2$ in integer steps:
+>
+> $$
+> \sum_{j=j_1-j_2}^{j_1+j_2}\chi_j(\theta)\bigl(e^{i\theta/2} - e^{-i\theta/2}\bigr) = \sum_{m_2=-j_2}^{j_2}\bigl(e^{im_2\theta}e^{i(j_1+\frac12)\theta} - e^{-im_2\theta}e^{-i(j_1+\frac12)\theta}\bigr) = \chi_{j_2}(\theta)\bigl(e^{i(j_1+\frac12)\theta} - e^{-i(j_1+\frac12)\theta}\bigr) ,
+> $$
+>
+> using $\sum_{m_2}e^{-im_2\theta} = \sum_{m_2}e^{im_2\theta} = \chi_{j_2}(\theta)$ (the weights are symmetric). By step 2 for $j_1$, the right side is $\chi_{j_2}(\theta)\chi_{j_1}(\theta)\bigl(e^{i\theta/2} - e^{-i\theta/2}\bigr)$.
+>
+> **4. Divide.** For $0 < \theta < 2\pi$, $e^{i\theta/2} - e^{-i\theta/2} = 2i\sin\frac\theta2 \ne 0$, so
+>
+> $$
+> \chi_{j_1}(\theta)\,\chi_{j_2}(\theta) = \sum_{j=|j_1-j_2|}^{j_1+j_2}\chi_j(\theta) ;
+> $$
+>
+> both sides are finite sums of exponentials, continuous in $\theta$, so the identity holds at $\theta = 0, 2\pi$ too. For $j_1 < j_2$ exchange the two factors.
+>
+> **5. Multiplicities.** By [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-7|Theorem §CB.11.7]], 1, and the orthogonality [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-6|Theorem §CB.11.6]], the multiplicity of $V_j$ in $V_{j_1}\otimes V_{j_2}$ is $\sum_{j'=|j_1-j_2|}^{j_1+j_2}\int\chi_{j'}\overline{\chi_j}\,dU$, i.e. $1$ for $j$ in the range and $0$ otherwise; by Theorem §CB.11.7, 3, $V_{j_1}\otimes V_{j_2} \cong \bigoplus_jV_j$ as representations of $SU(2)$.
+>
+> **6. The algebras and SL(2, ℂ).** $SU(2)$ is connected ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|Theorem §CB.10.11]]), so the equivalence of the group representations is one of their algebra representations ([[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-10|Theorem §CB.3.10]], 2), and of the complex-linear extensions to $\mathfrak{sl}(2, \mathbb C)$ ([[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^thm-cb-4-10|Theorem §CB.4.10]]); step 5 of the first proof carries it to $SL(2, \mathbb C)$.
+>
+> **What the proof shows**
+> - Comparing coefficients of $e^{im\theta}$ in step 4 is exactly the weight count of [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^lem-cb-11-8|Lemma §CB.11.8]]: the character is the generating function of the weights (Theorem §CB.11.4, What the proof shows), and multiplying characters convolves the weight lists.
+> - Step 2 is the reason for the closed form $\sin\frac{(2j+1)\theta}2/\sin\frac\theta2$: multiplied by the denominator, a character collapses to its two extreme terms.
+> - Checked for all $j_1, j_2 \le 3$ in `qft-C/tools/rep493/verify.py`.
+
+^pf-cb-11-9b
+
+*Uses (second route):* [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-6|Theorem §CB.11.6]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-7|Theorem §CB.11.7]], [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|Theorem §CB.10.11]], [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-10|Theorem §CB.3.10]], [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^thm-cb-4-10|Theorem §CB.4.10]]
 
 Quantum Mechanics proves the same series for Hermitian angular momenta, with the explicit Clebsch–Gordan coefficients, in [[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients|QM §C7.1]] ([[§C7.1 Addition of Angular Momenta and Clebsch–Gordan Coefficients#^thm-c7-1-2|QM Theorem §C7.1.2]]); Theorem §CB.11.9 is the same statement without an inner product.
 
@@ -174,6 +494,7 @@ Quantum Mechanics proves the same series for Hermitian angular momenta, with the
 The topology behind the descent is [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|Theorem §CB.10.11]] in [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers|§CB.10]].
 
 > [!remark]- Connections
+> - Characters turn the finite-group theory of 493 into one-variable integrals: the class function, the count of invariants as the average of the character, orthogonality and multiplicities carry over with $\frac1{\lvert G\rvert}\sum_g$ replaced by the Haar integral, which for $SU(2)$ is $\frac1\pi\int_0^{2\pi}\sin^2\frac\theta2\,d\theta$ — [[§66 Invariant Vectors#^thm-66-13|493 Thm. §66.13]], [[§71 The Character Table#^prop-71-7|493 Prop. §71.7]], [[§71 The Character Table#^prop-71-11|493 Prop. §71.11]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-5|Theorem §CB.11.5]], [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^rem-cb-7-1|§CB.7, Remark: From finite groups to compact groups]].
 > - Theorem §CB.11.10 is the single mechanism behind three course theorems: integer spin integrates to SO(3) ([[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|Theorem §CB.10.13]]), integer $(j_+, j_-)$ to $SO^+(1,3)$ ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-9|Theorem §CB.18.9]]), and the general tensor/spinor split ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-11|Theorem §CB.18.11]]).
 > - The Clebsch–Gordan series of Theorem §CB.11.9 is used copy by copy for the Lorentz group ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]]) and in the 3D and 4D versions of the TA's theorem (Theorem §CB.16.6, Theorem §CB.19.16).
-> - **Used in**: Lemma §CB.11.8 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-9|Theorem §CB.11.9]]; Theorem §CB.11.9 — [[§C5.1 Index Slots, Rotations and Spin in Field Theory|§C5.1]] (cited in [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-1|Example §C5.1.1]]), [[§C5.3 How Fields Transform under the Lorentz Group|§C5.3]] (cited in [[§C5.3 How Fields Transform under the Lorentz Group#^der-c5-3-7b|Derivation §C5.3.7, second route]]; Mathematical background), [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.17 The Lorentz Case I꞉ Spin(1,3), SL(2,C) and the Double Cover|§CB.17]] (text), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-15|Theorem §CB.19.15]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-16|Theorem §CB.19.16]]; Theorem §CB.11.10 — [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^def-cb-15-23|Def. §CB.15.23]], [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-16|Theorem §CB.18.16]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|Theorem §CB.19.17]]; Theorem §CB.11.11 — [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|Theorem §CB.19.17]].
+> - **Used in**: Definition §CB.11.1 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|Theorem §CB.11.2]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-3|Theorem §CB.11.3]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-17|Theorem §CB.18.17]]; Theorem §CB.11.2 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-3|Theorem §CB.11.3]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|Theorem §CB.11.4]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^pf-cb-11-6b|Theorem §CB.11.6, second proof]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-7|Theorem §CB.11.7]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^pf-cb-11-9b|Theorem §CB.11.9, second proof]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-17|Theorem §CB.18.17]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-18|Theorem §CB.18.18]]; Theorem §CB.11.3 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^pf-cb-11-6b|Theorem §CB.11.6, second proof]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-18|Theorem §CB.18.18]], [[§C5.3 How Fields Transform under the Lorentz Group|§C5.3]] (cited in [[§C5.3 How Fields Transform under the Lorentz Group#^thm-c5-3-9|Theorem §C5.3.9]]; Mathematical background), [[§C7.6 The Dirac Conjugate and the Bilinears|§C7.6]] (Mathematical background); Theorem §CB.11.4 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-5|Theorem §CB.11.5]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-6|Theorem §CB.11.6]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-7|Theorem §CB.11.7]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^pf-cb-11-9b|Theorem §CB.11.9, second proof]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-17|Theorem §CB.18.17]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-18|Theorem §CB.18.18]]; Theorem §CB.11.5 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-6|Theorem §CB.11.6]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-7|Theorem §CB.11.7]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-18|Theorem §CB.18.18]]; Theorem §CB.11.6 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-7|Theorem §CB.11.7]], [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^pf-cb-11-9b|Theorem §CB.11.9, second proof]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-18|Theorem §CB.18.18]]; Theorem §CB.11.7 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^pf-cb-11-9b|Theorem §CB.11.9, second proof]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-17|Theorem §CB.18.17]], [[P10 Lorentz Content of a Field or a Product|P10]] (step 6); Lemma §CB.11.8 — [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-9|Theorem §CB.11.9]]; Theorem §CB.11.9 — [[§C5.1 Index Slots, Rotations and Spin in Field Theory|§C5.1]] (cited in [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-1|Example §C5.1.1]]), [[§C5.3 How Fields Transform under the Lorentz Group|§C5.3]] (cited in [[§C5.3 How Fields Transform under the Lorentz Group#^der-c5-3-7b|Derivation §C5.3.7, second route]]; Mathematical background), [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.17 The Lorentz Case I꞉ Spin(1,3), SL(2,C) and the Double Cover|§CB.17]] (text), [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|Theorem §CB.18.8]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-12|Theorem §CB.18.12]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-15|Theorem §CB.19.15]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-16|Theorem §CB.19.16]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-17|Theorem §CB.18.17]]; Theorem §CB.11.10 — [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^def-cb-15-23|Def. §CB.15.23]], [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-16|Theorem §CB.18.16]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|Theorem §CB.19.17]]; Theorem §CB.11.11 — [[§CB.16 Three Dimensions꞉ Cl(3), Spin(3) = SU(2) and Spin One-Half#^thm-cb-16-6|Theorem §CB.16.6]], [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|Theorem §CB.19.17]].
