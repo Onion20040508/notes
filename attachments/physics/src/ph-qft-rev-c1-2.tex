@@ -1,14 +1,14 @@
 % ADDED figure (2026-12-09): review booklet (final review by technique), block C1, derivation (f): the evolution operators of the master formula strung along the time axis (x^0 > y^0).
 \begin{tikzpicture}[>=Stealth,font=\small]
-  \draw[->,gray,line width=0.6pt] (-0.4,0)--(10.6,0) node[right,black]{\scriptsize time};
-  \foreach \x/\l in {0/-T,3.4/y^0,6.8/x^0,10/T} {\draw[gray] (\x,-0.12)--(\x,0.12); \node[below] at (\x,-0.15){\scriptsize$\l$};}
+  \draw[->,gray,line width=0.6pt] (-0.4,0)--(10.6,0) node[right,black]{\footnotesize time};
+  \foreach \x/\l in {0/-T,3.4/y^0,6.8/x^0,10/T} {\draw[gray] (\x,-0.12)--(\x,0.12); \node[below] at (\x,-0.15){\footnotesize$\l$};}
   \node[figB,circle,fill=figB,inner sep=0pt,minimum size=5pt] at (3.4,0){};
   \node[figB,circle,fill=figB,inner sep=0pt,minimum size=5pt] at (6.8,0){};
-  \node[figB,above] at (3.4,0.15){\scriptsize$\phi_I(y)$}; \node[figB,above] at (6.8,0.15){\scriptsize$\phi_I(x)$};
-  \draw[figO,line width=0.9pt,->] (0.1,0.75)--(3.3,0.75) node[midway,above]{\scriptsize$U(y^0,-T)$};
-  \draw[figO,line width=0.9pt,->] (3.5,0.75)--(6.7,0.75) node[midway,above]{\scriptsize$U(x^0,y^0)$};
-  \draw[figO,line width=0.9pt,->] (6.9,0.75)--(9.9,0.75) node[midway,above]{\scriptsize$U(T,x^0)$};
-  \node[left] at (-0.45,0.35){\scriptsize$|0\rangle$}; \node[right] at (10.0,0.45){\scriptsize$\langle0|$};
+  \node[figB,above] at (3.4,0.15){\footnotesize$\phi_I(y)$}; \node[figB,above] at (6.8,0.15){\footnotesize$\phi_I(x)$};
+  \draw[figO,line width=0.9pt,->] (0.1,0.75)--(3.3,0.75) node[midway,above]{\footnotesize$U(y^0,-T)$};
+  \draw[figO,line width=0.9pt,->] (3.5,0.75)--(6.7,0.75) node[midway,above]{\footnotesize$U(x^0,y^0)$};
+  \draw[figO,line width=0.9pt,->] (6.9,0.75)--(9.9,0.75) node[midway,above]{\footnotesize$U(T,x^0)$};
+  \node[left] at (-0.45,0.35){\footnotesize$|0\rangle$}; \node[right] at (10.0,0.45){\footnotesize$\langle0|$};
   \node at (5,-1.05){$\langle0|\,U(T,x^0)\,\phi_I(x)\,U(x^0,y^0)\,\phi_I(y)\,U(y^0,-T)\,|0\rangle=\langle0|T\{\phi_I(x)\phi_I(y)\exp[-i\textstyle\int_{-T}^{T}dt\,H_I(t)]\}|0\rangle$};
-  \node[gray] at (5,-1.6){\scriptsize the operator string reads right to left along the time axis: later times stand to the left};
+  \node[gray] at (5,-1.65){\footnotesize the operator string reads right to left along the time axis: later times stand to the left};
 \end{tikzpicture}

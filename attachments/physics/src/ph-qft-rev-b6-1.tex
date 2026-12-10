@@ -1,7 +1,7 @@
 % figure (2026-12-09): PHY 513 final review by technique, block B6: what P, T and C do to a one-particle state (position, momentum, spin)
 \begin{tikzpicture}[>=Stealth,font=\small]
-  \def\panel#1#2#3#4#5#6#7{% xshift, particle style, x of dot, momentum direction (+1/-1), spin direction (+1/-1), title, rule
-    \begin{scope}[xshift=#1]
+  \def\panel#1#2#3#4#5#6#7{% shift, particle style, x of dot, momentum direction (+1/-1), spin direction (+1/-1), title, rule
+    \begin{scope}[shift={#1}]
       \draw[gray,->] (-1.5,0)--(1.6,0) node[right,font=\scriptsize]{$x$};
       \draw[gray] (0,-0.08)--(0,0.08); \node[gray,font=\scriptsize,below] at (0,-0.08) {$0$};
       \node[#2] at (#3,0) {};
@@ -12,8 +12,8 @@
       \node[align=center,font=\scriptsize] at (0.05,-0.85) {#7};
     \end{scope}}
   \tikzset{pt/.style={circle,fill=figB,inner sep=0pt,minimum size=7pt},ap/.style={circle,draw=figR,thick,fill=white,inner sep=0pt,minimum size=7pt}}
-  \panel{0cm}{pt}{0.7}{1}{1}{original}{particle $a^{s\dagger}_{\mathbf p}$ at $\mathbf x$}
-  \panel{4.0cm}{pt}{-0.7}{-1}{1}{$\mathcal P$ (unitary)}{$a^s_{\mathbf p}\to\eta_aa^s_{-\mathbf p}$:\\ $\mathbf x\to-\mathbf x$, $\mathbf p\to-\mathbf p$, spin kept}
-  \panel{8.0cm}{pt}{0.7}{-1}{-1}{$\mathcal T$ (antiunitary)}{$a^s_{\mathbf p}\to a^{-s}_{-\mathbf p}$:\\ $\mathbf p\to-\mathbf p$, spin flipped}
-  \panel{12.0cm}{ap}{0.7}{1}{1}{$\mathcal C$ (unitary)}{$a^s\leftrightarrow b^s$:\\ antiparticle, same $\mathbf x$, $\mathbf p$, spin}
+  \panel{(0cm,0cm)}{pt}{0.7}{1}{1}{original}{particle $a^{s\dagger}_{\mathbf p}$ at $\mathbf x$}
+  \panel{(4.6cm,0cm)}{pt}{-0.7}{-1}{1}{$\mathcal P$ (unitary)}{$a^s_{\mathbf p}\to\eta_aa^s_{-\mathbf p}$:\\ $\mathbf x\to-\mathbf x$, $\mathbf p\to-\mathbf p$, spin kept}
+  \panel{(0cm,-3.9cm)}{pt}{0.7}{-1}{-1}{$\mathcal T$ (antiunitary)}{$a^s_{\mathbf p}\to a^{-s}_{-\mathbf p}$:\\ $\mathbf p\to-\mathbf p$, spin flipped}
+  \panel{(4.6cm,-3.9cm)}{ap}{0.7}{1}{1}{$\mathcal C$ (unitary)}{$a^s\leftrightarrow b^s$:\\ antiparticle, same $\mathbf x$, $\mathbf p$, spin}
 \end{tikzpicture}
