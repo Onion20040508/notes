@@ -26,7 +26,7 @@ The labels on the arrows are the bridges. The regular value theorem ([[§7 The R
 Part IV starts again from linear algebra. Stokes' theorem of Calculus III shows that the natural integrands are alternating multilinear forms ([[§73 Stokes' Theorem in Calculus III|§73]]–[[§75 Multilinear Algebra|§75]]), whose product is the wedge product ([[§77 The Wedge Product|§77]]). Placed on the tangent spaces of a manifold, they are the differential forms, with the exterior derivative $d$ and the de Rham cohomology it defines ([[§80 Differential Forms on Manifolds|§80]]–[[§82 De Rham Cohomology|§82]]). Forms and vector fields meet in the contraction, the Lie derivative of forms and Cartan's formula ([[§84 Contraction by Vector Fields|§84]]–[[§87 Cartan's Magic Formula|§87]]), with symplectic geometry as a first application ([[§88 Symplectic and Hamiltonian Vector Fields|§88]]), and these give the homotopy invariance of cohomology ([[§89 Homotopy Invariance of De Rham Cohomology|§89]]). Finally, top-degree forms are integrated over oriented manifolds ([[§90 Orientability|§90]]–[[§92 Orientation Forms|§92]]); integration identifies the top cohomology of a compact, connected, oriented manifold with $\mathbb{R}$ ([[§94 Integration on Top-Degree Cohomology|§94]], [[§95 Injectivity of the Integral on Top-Degree Cohomology|§95]]), and this defines the degree of a map, with its applications ([[§96 The Degree of a Map|§96]], [[§97 Properties of the Degree|§97]]). Stokes' theorem needs manifolds with boundary, modelled on the half-space; at a boundary point the tangent space keeps its dimension and splits into vectors tangent to the boundary, inward and outward ([[§99 Manifolds with Boundary|§99]], [[§100 Tangent Spaces at Boundary Points|§100]]). An orientation of $M$ orients $\partial M$, outward vector first ([[§101 Orientation of Manifolds with Boundary|§101]]); with this orientation Stokes' theorem $\int_M d\omega = \int_{\partial M} \omega$ holds, and applied to degree theory it gives Brouwer's fixed point theorem ([[§102 Stokes' Theorem|§102]], [[§103 Applications of Stokes' Theorem|§103]]).
 
 ![[m591-0-2.svg]]
-*The second map, Parts III and IV (Chapters 7–15): sections of bundles and forms (blue), vector fields and flows (red), linear algebra and analysis (orange). Dashed boxes are entry points from the first map.*
+*The second map, Parts III and IV (Chapters 7–14): sections of bundles and forms (blue), vector fields and flows (red), linear algebra and analysis (orange). Dashed boxes are entry points from the first map.*
 
 The bridges of the second map. One-forms and vector fields are sections of the bundles of Chapter 6. The Lie derivative of a vector field is the bracket ([[§72 Lie Derivatives#^thm-72-5|§72.5]]), which ties the dynamics of Chapter 10 to the algebra of Chapter 8. Cartan's formula $\mathcal{L}_\mathbf{X} = d\,\iota_\mathbf{X} + \iota_\mathbf{X}\, d$ ([[§87 Cartan's Magic Formula#^thm-87-2|§87.2]]) ties the flows to the forms, and it is the reason why homotopic maps induce the same map on cohomology ([[§89 Homotopy Invariance of De Rham Cohomology#^thm-89-5|§89.5]]). A special case of Stokes' theorem, $\int_M d\eta = 0$ ([[§94 Integration on Top-Degree Cohomology#^prop-94-4|§94.4]]), makes the integral a function on cohomology, an isomorphism in top degree ([[§83 The First Cohomology of the Circle#^thm-83-5|§83.5]]). The degree, defined by integrals, is computed by counting the preimages of a regular value ([[§96 The Degree of a Map#^thm-96-6|§96.6]]), and regular values exist by Sard's theorem ([[§63 Sard's Theorem#^thm-63-3|§63.3]]). Stokes' theorem in full ([[§102 Stokes' Theorem#^thm-102-1|§102.1]]) needs the boundary orientation of Chapter 14, and it returns to the degree: a map that extends over $M$ has degree zero on $\partial M$ ([[§103 Applications of Stokes' Theorem#^thm-103-1|§103.1]]). Each section opens with a line placing it on these maps.
 
@@ -48,8 +48,7 @@ graph TD
   C11["11 Multilinear Algebra and the Wedge Product"]
   C12["12 Differential Forms and De Rham Cohomology"]
   C13["13 Orientation and Integration"]
-  C14["14 Manifolds with Boundary"]
-  C15["15 Stokes' Theorem"]
+  C14["14 Manifolds with Boundary and Stokes' Theorem"]
   X1["Topology (590)"]
   X2["Multivariable Analysis (452)"]
   X3["Linear Algebra (LADR)"]
@@ -70,7 +69,6 @@ graph TD
   C11 --> C12
   C12 --> C13
   C13 --> C14
-  C14 --> C15
   C2 -.->|on credit| C1
   C3 -.->|on credit| C1
   C3 -.->|on credit| C2
@@ -84,7 +82,7 @@ graph TD
   C10 -.->|on credit| C8
   C12 -.->|on credit| C7
   C13 -.->|on credit| C12
-  C15 -.->|on credit| C11
+  C14 -.->|on credit| C11
   X4 -.->|9| C2
   X4 -.->|7| C5
   X3 -.->|8| C1
@@ -130,8 +128,7 @@ graph TD
 - [[· 11 Multilinear Algebra and the Wedge Product]]
 - [[· 12 Differential Forms and De Rham Cohomology]]
 - [[· 13 Orientation and Integration]]
-- [[· 14 Manifolds with Boundary]]
-- [[· 15 Stokes' Theorem]]
+- [[· 14 Manifolds with Boundary and Stokes' Theorem]]
 
 ## Planned topics (syllabus)
 Smooth manifolds ✓; tangent and cotangent bundles ✓; submanifolds ✓; immersions and submersions ✓; transversality ✓ ([[§26 Transversality|§26]] in Euclidean space, [[§64 Parametric Transversality|§64]]); vector fields ✓ ([[§56 Vector Fields|§56]]–[[§59 Related Vector Fields|§59]]); Lie groups and algebras ✓ ([[§60 Lie Groups and Left-Invariant Vector Fields|§60]]–[[§61 Lie Group Morphisms and Linear Groups|§61]], the exponential map [[§71 The Exponential Map|§71]]); Sard's theorem ✓ ([[§62 Sets of Measure Zero|§62]]–[[§66 The Whitney Embedding Theorem|§66]], with partitions of unity and the Whitney embedding theorem); integral curves and flows ✓ ([[§67 Integral Curves|§67]]–[[§72 Lie Derivatives|§72]]); differential forms ✓ ([[§75 Multilinear Algebra|§75]]–[[§81 The Exterior Derivative|§81]]); de Rham cohomology ✓ ([[§82 De Rham Cohomology|§82]]–[[§83 The First Cohomology of the Circle|§83]], [[§89 Homotopy Invariance of De Rham Cohomology|§89]]); orientation and integration ✓ ([[§90 Orientability|§90]]–[[§94 Integration on Top-Degree Cohomology|§94]]); degree theory ✓ ([[§95 Injectivity of the Integral on Top-Degree Cohomology|§95]]–[[§97 Properties of the Degree|§97]]); manifolds with boundary ✓ ([[§99 Manifolds with Boundary|§99]]–[[§101 Orientation of Manifolds with Boundary|§101]]); Stokes' theorem ✓ ([[§102 Stokes' Theorem|§102]], with applications [[§103 Applications of Stokes' Theorem|§103]]); what the course did not do: [[§104 What We Did Not Do|§104]].

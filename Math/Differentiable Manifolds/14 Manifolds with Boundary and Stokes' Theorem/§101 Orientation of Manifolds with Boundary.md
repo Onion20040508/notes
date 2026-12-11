@@ -5,7 +5,7 @@ chapter: 14
 section: 101
 tags: [differentiable-manifolds, math591]
 ---
-← [[§100 Tangent Spaces at Boundary Points]] · ↑ [[· 14 Manifolds with Boundary]] · [[§102 Stokes' Theorem]] →
+← [[§100 Tangent Spaces at Boundary Points]] · ↑ [[· 14 Manifolds with Boundary and Stokes' Theorem]] · [[§102 Stokes' Theorem]] →
 
 *Stage: boundary — Orientations of manifolds with boundary are defined exactly as before. An orientation of $M$ induces one on $\partial M$ by the rule “outward-pointing vector first”. On the half-space this rule orients $\partial\mathbb{H}^m = \mathbb{R}^{m-1}$ by $(-1)^m dx^1 \wedge \cdots \wedge dx^{m-1}$, the sign that makes Stokes' theorem come out right.*
 

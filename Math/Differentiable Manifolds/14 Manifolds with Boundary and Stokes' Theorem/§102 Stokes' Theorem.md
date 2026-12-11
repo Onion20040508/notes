@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 15
+chapter: 14
 section: 102
 tags: [differentiable-manifolds, math591]
 ---
-← [[§101 Orientation of Manifolds with Boundary]] · ↑ [[· 15 Stokes' Theorem]] · [[§103 Applications of Stokes' Theorem]] →
+← [[§101 Orientation of Manifolds with Boundary]] · ↑ [[· 14 Manifolds with Boundary and Stokes' Theorem]] · [[§103 Applications of Stokes' Theorem]] →
 
 *Stage: Stokes — For a compactly supported $(m-1)$-form on an oriented manifold with boundary, $\int_M d\omega = \int_{\partial M} \omega$, the boundary carrying its boundary orientation. Partitions of unity reduce the theorem to the half-space, where Fubini and the fundamental theorem of calculus leave exactly one boundary term, and the sign $(-1)^m$ of the boundary orientation makes the two sides agree.*
 

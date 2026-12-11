@@ -315,7 +315,6 @@ Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows 
 \node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=5.0cm, align=center, font=\footnotesize, inner sep=4pt] (DG) at (8.1,-16.1) {\textbf{Degree} \ref*{sec:top-cohomology-injective}--\ref*{sec:degree-applications}\\ $H^m(M) \cong \mathbb{R}$; the degree of a map;\\ Gauss--Bonnet; roots of polynomials};
 \draw[gray!35, dashed] (-2.5,-17.45) -- (11.4,-17.45);
 \node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=6.2cm, align=center, font=\footnotesize, inner sep=4pt] (MB) at (4.6,-18.55) {\textbf{Manifolds with boundary} \ref*{sec:manifolds-boundary}--\ref*{sec:boundary-orientation}\\ the half-space $\mathbb{H}^m$; $\partial M$ and $\operatorname{Int}(M)$;\\ $T_pM$ at boundary points; boundary orientation};
-\draw[gray!35, dashed] (-2.5,-19.65) -- (11.4,-19.65);
 \node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=6.2cm, align=center, font=\footnotesize, inner sep=4pt] (ST) at (4.6,-20.75) {\textbf{Stokes' theorem} \ref*{sec:stokes}--\ref*{sec:what-we-did-not-do}\\ $\int_M d\omega = \int_{\partial M} \omega$;\\ degree zero on boundaries; Brouwer};
 \draw[->, thick, gray!70] (BTg) -- node[pos=0.45, font=\scriptsize, fill=white, inner sep=1.5pt] {sections of $T^*M$} (BF);
 \draw[->, thick, gray!70] (BTg.south) -- node[pos=0.6, font=\scriptsize, fill=white, inner sep=1.5pt] {sections of $TM$} (BTg.south |- LG.north);
@@ -334,8 +333,7 @@ Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows 
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-10.95) {Ch.~11};
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-13.4) {Ch.~12};
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-16.1) {Ch.~13};
-\node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-18.55) {Ch.~14};
-\node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-20.75) {Ch.~15};
+\node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-19.65) {Ch.~14};
 \draw[->, thick, gray!70] (MB) -- node[font=\scriptsize, fill=white, inner sep=1.5pt] {outward vector first} (ST);
 \draw[->, thick, gray!70] (DG.east) -- ++(0.45,0) |- node[pos=0.25, font=\scriptsize, fill=white, inner sep=1.5pt, rotate=90] {degree} (ST.east);
 \draw[->, thick, gray!70] (OI.south) -- node[font=\scriptsize, fill=white, inner sep=1.5pt] {toward Stokes} (OI.south |- MB.north);
@@ -343,7 +341,7 @@ Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows 
 \node[font=\scriptsize, gray!60!black, anchor=north east] at (11.4,-9.65) {Part IV};
 \end{tikzpicture}
 
-\textit{The second map: Parts~III and~IV, Chapters~7--15. Dashed boxes are entry points from the first map.}
+\textit{The second map: Parts~III and~IV, Chapters~7--14. Dashed boxes are entry points from the first map.}
 \end{center}
 
 The bridges of the second map. One-forms and vector fields are sections of the bundles of Chapter~6. The Lie derivative of a vector field is the bracket (Theorem~\ref{thm:lie-derivative-bracket}), which ties the dynamics of Chapter~10 to the algebra of Chapter~8. Cartan's formula $\mathcal{L}_\mathbf{X} = d\,\iota_\mathbf{X} + \iota_\mathbf{X}\, d$ (Theorem~\ref{thm:cartan}) ties the flows to the forms, and it is the reason why homotopic maps induce the same map on cohomology (Theorem~\ref{thm:homotopy-cohomology}). A special case of Stokes' theorem, $\int_M d\eta = 0$ (Proposition~\ref{prop:integral-exact-zero}), makes the integral a function on cohomology, an isomorphism in top degree (Theorem~\ref{thm:top-cohomology}). The degree, defined by integrals, is computed by counting the preimages of a regular value (Theorem~\ref{thm:degree-regular-value}), and regular values exist by Sard's theorem (Theorem~\ref{thm:sard}). Stokes' theorem in full (Theorem~\ref{thm:stokes}) needs the boundary orientation of Chapter~14, and it returns to the degree: a map that extends over $M$ has degree zero on $\partial M$ (Theorem~\ref{thm:degree-extends-zero}). Each section opens with a line placing it on these maps.
@@ -34979,7 +34977,7 @@ For a linear group, $[A, B] = AB - BA$ (Theorem~\ref{thm:linear-group-bracket}),
 
 \chapter{Multilinear Algebra and the Wedge Product}
 
-\textit{Lecture 28. This chapter and the two that follow are differential forms and their integration; Lecture~28 planned them, with Stokes' theorem, to run until Thanksgiving. They need orientations and integrals of forms (\ref{sec:orientability}, \ref{sec:integration-forms}) and, for the general Stokes theorem, manifolds with boundary (Chapter~14); the theorem itself is Chapter~15 (\ref{sec:stokes}). This chapter opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}. The rest of the chapter is the algebra of forms on one vector space: shuffles (\ref{sec:shuffles}), the wedge product and its properties (\ref{sec:wedge-product}, \ref{sec:wedge-properties}), and pullbacks by linear maps (\ref{sec:linear-pullback}).}
+\textit{Lecture 28. This chapter and the two that follow are differential forms and their integration; Lecture~28 planned them, with Stokes' theorem, to run until Thanksgiving. They need orientations and integrals of forms (\ref{sec:orientability}, \ref{sec:integration-forms}) and, for the general Stokes theorem, manifolds with boundary; both are in Chapter~14 (\ref{sec:manifolds-boundary}, \ref{sec:stokes}). This chapter opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}. The rest of the chapter is the algebra of forms on one vector space: shuffles (\ref{sec:shuffles}), the wedge product and its properties (\ref{sec:wedge-product}, \ref{sec:wedge-properties}), and pullbacks by linear maps (\ref{sec:linear-pullback}).}
 
 % ============================================================================
 % SECTION: STOKES' THEOREM IN CALCULUS III
@@ -40427,7 +40425,7 @@ The kernel $\mathcal{K} \subseteq TM$ is a subbundle, and the integrability cond
 
 \chapter{Orientation and Integration}
 
-\textit{Lectures 35--36 and after. Integrating a top-degree form needs a consistent choice of sign, an orientation (\ref{sec:orientability}). On an oriented manifold the integral is defined with positive charts and a partition of unity (\ref{sec:integration-forms}), and orientations are the same thing as nowhere-vanishing top-degree forms, up to positive factors (\ref{sec:orientation-forms}). The general Stokes theorem announced in \ref{sec:stokes-calc3} needs manifolds with boundary (Chapter~14); it is Chapter~15 (\ref{sec:stokes}).}
+\textit{Lectures 35--36 and after. Integrating a top-degree form needs a consistent choice of sign, an orientation (\ref{sec:orientability}). On an oriented manifold the integral is defined with positive charts and a partition of unity (\ref{sec:integration-forms}), and orientations are the same thing as nowhere-vanishing top-degree forms, up to positive factors (\ref{sec:orientation-forms}). The general Stokes theorem announced in \ref{sec:stokes-calc3} needs manifolds with boundary; both are in Chapter~14 (\ref{sec:manifolds-boundary}, \ref{sec:stokes}).}
 
 \section{Orientability}\label{sec:orientability}
 
@@ -42909,15 +42907,15 @@ On the equator $|z| = 1$, the maps $z \mapsto z^k$ and $z \mapsto \bar z^{\,k}$ 
 
 \textbf{Transcription notes (Lecture 38, degree).} (1) The handwritten review writes $H^1(N) \xrightarrow{F^*} H^1(M)$; for maps of $m$-manifolds it is $H^m(N) \to H^m(M)$, as in Definition~\ref{def:degree}. (2) The handwritten proof of Gauss--Bonnet writes $\deg G \cdot \int_S dA_{S^2}$; the area form of the sphere is integrated over the sphere, $\int_{S^2} dA_{S^2} = 4\pi$. (3) It continues ``pick a reg value of $G$, $p \in S^2$, $G^{-1}(g) = \{p_1, \ldots, p_k\}$''. The regular value is $q \in S^2$ and the preimage is $G^{-1}(q)$, as corrected in the lecture after a question; $g$ is the genus, a number, and $p_j$ are the preimage points. (4) The lecture once said that the degree of the Gauss map should be $1$; that is the peanut, and the general statement is $\deg G = 1 - g$, as written on the board. (5) The board first wrote $\mathbb{CP}^2$ and was corrected to $\mathbb{CP}^1$. (6) The first homotopy given for the fundamental theorem of algebra had $\Phi_0 = F_k$; it was corrected aloud to $\Phi_t = (1 - t)\big(z^k + \sum_{j=0}^{k-1} a_j z^j\big) + t\,z^k$, so that $\Phi_0 = F$ and $\Phi_1 = F_k$. The handwritten line $\Phi_t = (1 - t)\big(z^k + t\sum a_j z^j\big) + t\,z^k$ has an extra factor $t$, which would give $\Phi_0 = z^k = F_k$.
 
-Lecture~39 begins the preparation for Stokes' theorem: manifolds with boundary, Chapter~14 (\ref{sec:manifolds-boundary}, \ref{sec:tangent-boundary}, and \ref{sec:boundary-orientation} from Lecture~40). The theorem is Chapter~15 (\ref{sec:stokes}).
+Lecture~39 begins the preparation for Stokes' theorem: manifolds with boundary, Chapter~14 (\ref{sec:manifolds-boundary}, \ref{sec:tangent-boundary}, and \ref{sec:boundary-orientation} from Lecture~40). The theorem itself closes the same chapter (\ref{sec:stokes}).
 
 % ============================================================================
 % Lecture 39 (Wed Dec 9, 2026): manifolds with boundary
 % ============================================================================
 
-\chapter{Manifolds with Boundary}
+\chapter{Manifolds with Boundary and Stokes' Theorem}
 
-\textit{Lecture 39 and after. Stokes' theorem needs manifolds with boundary. The model space becomes the closed half-space $\mathbb{H}^m$; diffeomorphisms of its open subsets carry boundary points to boundary points, so the boundary $\partial M$ of a manifold with boundary is well defined and is a manifold of one dimension less (\ref{sec:manifolds-boundary}). At a boundary point the tangent space still has dimension $m$; it contains $T_p(\partial M)$ as a hyperplane, which separates the inward-pointing from the outward-pointing vectors, and vector fields need to be tangent to the boundary to have flows (\ref{sec:tangent-boundary}). An orientation of $M$ induces the boundary orientation of $\partial M$, outward-pointing vector first (\ref{sec:boundary-orientation}, Lecture~40).}
+\textit{Lecture 39 and after. Stokes' theorem needs manifolds with boundary. The model space becomes the closed half-space $\mathbb{H}^m$; diffeomorphisms of its open subsets carry boundary points to boundary points, so the boundary $\partial M$ of a manifold with boundary is well defined and is a manifold of one dimension less (\ref{sec:manifolds-boundary}). At a boundary point the tangent space still has dimension $m$; it contains $T_p(\partial M)$ as a hyperplane, which separates the inward-pointing from the outward-pointing vectors, and vector fields need to be tangent to the boundary to have flows (\ref{sec:tangent-boundary}). An orientation of $M$ induces the boundary orientation of $\partial M$, outward-pointing vector first (\ref{sec:boundary-orientation}, Lecture~40, the last lecture). With it, Stokes' theorem $\int_M d\omega = \int_{\partial M} \omega$ is proved by reduction to the half-space (\ref{sec:stokes}); applied to degree theory, it shows that a map which extends over $M$ has degree zero on $\partial M$, and gives Brouwer's fixed point theorem (\ref{sec:stokes-applications}). The chapter ends with directions the course did not take (\ref{sec:what-we-did-not-do}).}
 
 \section{Manifolds with Boundary}\label{sec:manifolds-boundary}
 
@@ -43513,10 +43511,6 @@ the last step by the definition of the boundary orientation of $\partial\mathbb{
 % ============================================================================
 % Lecture 40 (Fri Dec 11, 2026), continued: Stokes' theorem and applications
 % ============================================================================
-
-\chapter{Stokes' Theorem}
-
-\textit{Lecture 40, the last lecture. With the boundary orientation of \ref{sec:boundary-orientation}, Stokes' theorem $\int_M d\omega = \int_{\partial M} \omega$ is proved by reduction to the half-space (\ref{sec:stokes}); applied to degree theory, it shows that a map which extends over $M$ has degree zero on $\partial M$, and gives Brouwer's fixed point theorem (\ref{sec:stokes-applications}). The chapter ends with directions the course did not take (\ref{sec:what-we-did-not-do}).}
 
 \section{Stokes' Theorem}\label{sec:stokes}
 

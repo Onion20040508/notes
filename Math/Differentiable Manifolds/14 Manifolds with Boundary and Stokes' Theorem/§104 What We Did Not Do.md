@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 15
+chapter: 14
 section: 104
 tags: [differentiable-manifolds, math591]
 ---
-← [[§103 Applications of Stokes' Theorem]] · ↑ [[· 15 Stokes' Theorem]]
+← [[§103 Applications of Stokes' Theorem]] · ↑ [[· 14 Manifolds with Boundary and Stokes' Theorem]]
 
 *Stage: epilogue — Three directions that start where the course stops: computing de Rham cohomology by the Mayer–Vietoris sequence, Morse theory, and manifolds with more structure, such as complex manifolds, defined by restricting the transition functions.*
 

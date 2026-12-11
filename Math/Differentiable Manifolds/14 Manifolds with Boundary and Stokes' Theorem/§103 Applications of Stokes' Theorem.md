@@ -1,11 +1,11 @@
 ---
 type: section
 subject: "[[Differentiable Manifolds]]"
-chapter: 15
+chapter: 14
 section: 103
 tags: [differentiable-manifolds, math591]
 ---
-← [[§102 Stokes' Theorem]] · ↑ [[· 15 Stokes' Theorem]] · [[§104 What We Did Not Do]] →
+← [[§102 Stokes' Theorem]] · ↑ [[· 14 Manifolds with Boundary and Stokes' Theorem]] · [[§104 What We Did Not Do]] →
 
 *Stage: Stokes — A map to an $(m-1)$-manifold that extends over $M$ has degree zero on a connected boundary $\partial M$; with several boundary components, the degrees add up to zero, the contour deformation of calculus. Consequences: $z \mapsto z^n$ does not extend from the sphere to the ball, and Brouwer's fixed point theorem.*
 

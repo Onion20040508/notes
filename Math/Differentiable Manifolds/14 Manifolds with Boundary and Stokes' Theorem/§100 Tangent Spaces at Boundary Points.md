@@ -5,7 +5,7 @@ chapter: 14
 section: 100
 tags: [differentiable-manifolds, math591]
 ---
-← [[§99 Manifolds with Boundary]] · ↑ [[· 14 Manifolds with Boundary]] · [[§101 Orientation of Manifolds with Boundary]] →
+← [[§99 Manifolds with Boundary]] · ↑ [[· 14 Manifolds with Boundary and Stokes' Theorem]] · [[§101 Orientation of Manifolds with Boundary]] →
 
 *Stage: boundary — At a boundary point, germs, cotangent spaces and tangent spaces are defined as before and have the full dimension $m$. Inside $T_pM$ sits the hyperplane $T_p(\partial M)$, which splits the rest into inward- and outward-pointing vectors. Two-sided curves through a boundary point have velocities tangent to the boundary; one-sided curves give the other directions. Forms and $d$ need no change, but flows of vector fields can fail at the boundary.*
 

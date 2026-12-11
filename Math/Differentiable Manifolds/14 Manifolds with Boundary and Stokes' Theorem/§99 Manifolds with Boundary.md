@@ -5,7 +5,7 @@ chapter: 14
 section: 99
 tags: [differentiable-manifolds, math591]
 ---
-← [[§98 Applications of the Degree]] · ↑ [[· 14 Manifolds with Boundary]] · [[§100 Tangent Spaces at Boundary Points]] →
+← [[§98 Applications of the Degree]] · ↑ [[· 14 Manifolds with Boundary and Stokes' Theorem]] · [[§100 Tangent Spaces at Boundary Points]] →
 
 *Stage: boundary — The model space becomes the closed half-space $\mathbb{H}^m$. Smooth maps on its open subsets are restrictions of smooth maps on open subsets of $\mathbb{R}^m$, and diffeomorphisms carry boundary points to boundary points. Copying the definition of a manifold with $\mathbb{H}^m$ in place of $\mathbb{R}^m$ gives manifolds with boundary; the boundary $\partial M$ is a manifold of one dimension less, with empty boundary, and the interior is an ordinary manifold.*
 
