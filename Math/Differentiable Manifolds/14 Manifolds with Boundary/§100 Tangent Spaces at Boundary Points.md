@@ -5,7 +5,7 @@ chapter: 14
 section: 100
 tags: [differentiable-manifolds, math591]
 ---
-← [[§99 Manifolds with Boundary]] · ↑ [[· 14 Manifolds with Boundary]]
+← [[§99 Manifolds with Boundary]] · ↑ [[· 14 Manifolds with Boundary]] · [[§101 Orientation of Manifolds with Boundary]] →
 
 *Stage: boundary — At a boundary point, germs, cotangent spaces and tangent spaces are defined as before and have the full dimension $m$. Inside $T_pM$ sits the hyperplane $T_p(\partial M)$, which splits the rest into inward- and outward-pointing vectors. Two-sided curves through a boundary point have velocities tangent to the boundary; one-sided curves give the other directions. Forms and $d$ need no change, but flows of vector fields can fail at the boundary.*
 
@@ -259,6 +259,6 @@ With Theorem [[§100 Tangent Spaces at Boundary Points#^thm-100-6|§100.6]]: a v
 
 *(Not from lecture; animation added, vault only.)* [[§100 Tangent Spaces at Boundary Points#^ex-100-1|Example §100.1]] and [[§100 Tangent Spaces at Boundary Points#^thm-100-6|Theorem §100.6]] in motion, on $M = \mathbb{H}^2$. Left: the flow $\varphi_t(x, y) = (x, y - t)$ of $-\partial/\partial y$ exists only while $y - t \ge 0$; a point that reaches $\partial M$ cannot go on (red cross), and points that start on $\partial M$ cannot move forward at all. Right: the flow $\varphi_t(x, y) = (x + t, y e^{-t})$ of the field $\partial/\partial x - y\, \partial/\partial y$, which is tangent to the boundary, stays in $M$ for all $t \ge 0$: boundary points (blue) slide along $\partial M$, and the others approach it without reaching it.
 
-The last topic of the course, Stokes' theorem and its applications, uses this setting.
+The last topic of the course, Stokes' theorem and its applications, uses this setting ([[§101 Orientation of Manifolds with Boundary|§101]]–[[§103 Applications of Stokes' Theorem|§103]]).
 
 **Transcription notes (Lecture 39, tangent spaces).** (1) The handwritten cotangent space reads $T_p^{\ast}M = I_p^2/I_p$; it is the quotient $I_p/I_p^2$ (Definition [[§34 The Cotangent Space from Germs#^def-34-1|§34.1]]), with $I_p = \{[f] \mid f(p) = 0\}$. (2) The handwritten notes write the velocity of a two-sided curve as $\dot\gamma(0) \in T_p\mathbb{R}^{m-1}$: tangent to $\partial\mathbb{H}^m = \mathbb{R}^{m-1}$, i.e. with last component $0$. (3) “Inward pointing vectors in $T_pM$: velocities of such $\gamma : [0, \varepsilon) \to M$”: the velocities of such curves are the inward-pointing vectors together with the vectors tangent to $\partial M$ (curves along the boundary); the inward-pointing vectors are those velocities that are not tangent to $\partial M$, which is how Lee defines them (Proposition [[§100 Tangent Spaces at Boundary Points#^prop-100-5|§100.5]]).

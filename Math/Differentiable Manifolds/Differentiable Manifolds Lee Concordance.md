@@ -120,6 +120,10 @@ Each row is expanded in a **Comparison with Lee** paragraph at the place indicat
 | [[§98 Applications of the Degree\|§98]] Applications of the degree | Chapter 16, Example 16.9 (the area of the sphere); the Gauss–Bonnet theorem and the fundamental theorem of algebra are not in Lee's text |
 | [[§99 Manifolds with Boundary\|§99]] Manifolds with boundary | Chapter 1, *Manifolds with Boundary* and *Smooth Structures on Manifolds with Boundary* (Theorem 1.46, proved differently; Theorem 1.37, not proved; Exercise 1.44); Chapter 2, Theorem 2.18; Chapter 5, Theorem 5.11 |
 | [[§100 Tangent Spaces at Boundary Points\|§100]] Tangent spaces at boundary points | Chapter 3, Lemma 3.11 and Proposition 3.12, *Velocity Vectors of Curves*; Chapter 5, Proposition 5.41; Chapter 9, *Flows and Flowouts on Manifolds with Boundary* (Theorem 9.34, stated, not proved) |
+| [[§101 Orientation of Manifolds with Boundary\|§101]] Orientation of manifolds with boundary | Chapter 15, *Boundary Orientations* (Proposition 15.24, Example 15.26) |
+| [[§102 Stokes' Theorem\|§102]] Stokes' theorem | Chapter 16, *Stokes's Theorem* (Theorem 16.11, Example 16.12, Corollary 16.13) |
+| [[§103 Applications of Stokes' Theorem\|§103]] Applications of Stokes' theorem | Chapter 17, *Degree Theory* (Theorems 17.38 and 17.39) |
+| [[§104 What We Did Not Do\|§104]] What we did not do | Chapter 17, *The Mayer–Vietoris Theorem* (Theorems 17.20 and 17.21) |
 
 ## A.4 Index from Lee to these notes
 
@@ -332,13 +336,16 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Proposition 15.23 | [[§92 Orientation Forms#^ex-92-1\|Ex. §92.1]] |
 | Problem 15-2 | [[§93 Orientation-Preserving Maps#^prop-93-7\|Prop. §93.7]] |
 | Problem 15-3 | [[§93 Orientation-Preserving Maps#^ex-93-1\|Ex. §93.1]] |
+| Proposition 15.24 | [[§101 Orientation of Manifolds with Boundary#^prop-101-1\|Prop. §101.1]], [[§101 Orientation of Manifolds with Boundary#^cor-101-3\|Cor. §101.3]] |
+| Example 15.26 | [[§101 Orientation of Manifolds with Boundary#^lem-101-2\|Lem. §101.2]] |
 | Proposition 16.1 | [[§90 Orientability#^prop-90-2\|Prop. §90.2]] |
 | Proposition 16.3 | [[§91 Integration of Forms on Oriented Manifolds#^thm-91-2\|Thm. §91.2]] |
 | Proposition 16.5 | [[§91 Integration of Forms on Oriented Manifolds#^prop-91-5\|Prop. §91.5]] |
 | Proposition 16.6 | [[§94 Integration on Top-Degree Cohomology#^prop-94-7\|Prop. §94.7]], [[§93 Orientation-Preserving Maps#^cor-93-6\|Cor. §93.6]], [[§94 Integration on Top-Degree Cohomology#^lem-94-8\|Lem. §94.8]] |
 | Proposition 16.8 | [[§98 Applications of the Degree#^lem-98-6\|Lem. §98.6]] |
 | Example 16.9 | [[§98 Applications of the Degree#^lem-98-6\|Lem. §98.6]] |
-| Theorem 16.11 | [[§94 Integration on Top-Degree Cohomology#^lem-94-2\|Lem. §94.2]], [[§94 Integration on Top-Degree Cohomology#^prop-94-4\|Prop. §94.4]] |
+| Theorem 16.11 | [[§94 Integration on Top-Degree Cohomology#^lem-94-2\|Lem. §94.2]], [[§94 Integration on Top-Degree Cohomology#^prop-94-4\|Prop. §94.4]], [[§102 Stokes' Theorem#^thm-102-1\|Thm. §102.1]] |
+| Example 16.12 | [[§102 Stokes' Theorem#^ex-102-1\|Ex. §102.1]] |
 | Corollary 16.13 | [[§94 Integration on Top-Degree Cohomology#^prop-94-4\|Prop. §94.4]], [[§94 Integration on Top-Degree Cohomology#^cor-94-5\|Cor. §94.5]] |
 | Theorem 16.34 | [[§73 Stokes' Theorem in Calculus III#^thm-73-2\|Thm. §73.2]] |
 | Problem 16-5 | [[§97 Properties of the Degree#^prop-97-6\|Prop. §97.6]] |
@@ -362,6 +369,8 @@ Every numbered result of Lee's cited in these notes, in Lee's order, with the bo
 | Theorem 17.35 | [[§96 The Degree of a Map#^def-96-1\|Def. §96.1]], [[§96 The Degree of a Map#^lem-96-4\|Lem. §96.4]], [[§96 The Degree of a Map#^thm-96-6\|Thm. §96.6]], [[§96 The Degree of a Map#^lem-96-5\|Lem. §96.5]] |
 | Proposition 17.36 | [[§97 Properties of the Degree#^prop-97-3\|Prop. §97.3]], [[§97 Properties of the Degree#^prop-97-2\|Prop. §97.2]], [[§97 Properties of the Degree#^lem-97-1\|Lem. §97.1]] |
 | Problem 17-12 | [[§97 Properties of the Degree#^prop-97-4\|Prop. §97.4]], [[§97 Properties of the Degree#^ex-97-5\|Ex. §97.5]] |
+| Theorem 17.38 | [[§103 Applications of Stokes' Theorem#^thm-103-1\|Thm. §103.1]] |
+| Theorem 17.39 | [[§103 Applications of Stokes' Theorem#^thm-103-3\|Thm. §103.3]] |
 | Example 19.1 | [[§59 Related Vector Fields#^ex-59-2\|Ex. §59.2]] |
 | Proposition 19.3 | [[§59 Related Vector Fields#^cor-59-9\|Cor. §59.9]] |
 | Proposition 19.8 | [[§84 Contraction by Vector Fields#^prop-84-8\|Prop. §84.8]] |

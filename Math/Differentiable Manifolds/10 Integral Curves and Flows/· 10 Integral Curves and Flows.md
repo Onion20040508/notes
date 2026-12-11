@@ -38,7 +38,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§67 Integral Curves#^lem-67-5|Lemma §67.5: Integral Curves Under a Diffeomorphism]]: 86 later results
-- [[§68 Local Existence and Uniqueness#^thm-68-1|Theorem §68.1: Local Existence and Uniqueness in Euclidean Space]]: 86 later results
-- [[Local Existence and Uniqueness of Integral Curves|Theorem §68.2: Local Existence and Uniqueness on a Manifold]]: 86 later results
-- [[§67 Integral Curves#^lem-67-4|Lemma §67.4: Translation and Rescaling]]: 82 later results
+- [[§67 Integral Curves#^lem-67-5|Lemma §67.5: Integral Curves Under a Diffeomorphism]]: 87 later results
+- [[§68 Local Existence and Uniqueness#^thm-68-1|Theorem §68.1: Local Existence and Uniqueness in Euclidean Space]]: 87 later results
+- [[Local Existence and Uniqueness of Integral Curves|Theorem §68.2: Local Existence and Uniqueness on a Manifold]]: 87 later results
+- [[§67 Integral Curves#^lem-67-4|Lemma §67.4: Translation and Rescaling]]: 83 later results

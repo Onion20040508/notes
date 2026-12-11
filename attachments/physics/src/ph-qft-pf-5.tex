@@ -1,0 +1,27 @@
+% ADDED figure (2026-12-10): PHY 513 practice final, Exam B Problem 4: e-_R e+_L -> mu-_R mu+_L in the centre-of-mass frame, momenta (black) and spins (blue thick arrows), after Lecture 20 slides 20 and 26-28
+\tikzset{
+  fdl/.style={line width=0.8pt, black},
+  fdx/.style={circle, fill=black, inner sep=0pt, minimum size=3.6pt},
+  fdv/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=5pt},
+  fdlab/.style={font=\scriptsize, inner sep=2.6pt},
+  fdmom/.style={->, >=Stealth, figO, line width=0.6pt},
+  fdS/.style={font=\small},
+  fline/.style={line width=0.8pt, black, postaction={decorate}, decoration={markings, mark=at position 0.56 with {\arrow{Stealth[length=5.5pt, width=4.5pt]}}}},
+  sline/.style={line width=0.8pt, black, dash pattern=on 3.5pt off 2.2pt},
+  hline/.style={line width=0.8pt, figR, double, double distance=1.1pt},
+  pline/.style={line width=0.8pt, black, decorate, decoration={snake, amplitude=1.6pt, segment length=5.2pt}},
+}
+\providecommand{\mom}{}
+\renewcommand{\mom}[5][0.22cm]{\draw[fdmom] ($($(#2)!0.3!(#3)$)!#1!#5:(#3)$) -- ($($(#2)!0.62!(#3)$)!#1!#5:(#3)$); \node[fdlab] at ($($(#2)!0.46!(#3)$)!0.5cm!#5:(#3)$) {$#4$};}
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{sp/.style={-{Stealth[length=5pt]}, figB, line width=1.6pt}}
+  \draw[->, line width=0.9pt] (-4.2,0)--(-0.7,0); \draw[->, line width=0.9pt] (4.2,0)--(0.7,0);
+  \node[below] at (-2.6,-0.05) {$e^-_R$:\ \ $p = (E,0,0,E)$}; \node[below] at (2.7,-0.05) {$e^+_L$:\ \ $p' = (E,0,0,-E)$};
+  \draw[sp] (-3.2,0.35)--(-2.3,0.35); \draw[sp] (2.9,0.35)--(3.8,0.35);
+  \draw[->, line width=0.9pt] (55:0.7)--(55:3.1); \draw[->, line width=0.9pt] (235:0.7)--(235:3.1);
+  \node[left] at ($(55:2.2)+(145:0.25)$) {$\mu^-_R$:\ \ $k$}; \node[right] at ($(235:2.2)+(145:-0.25)$) {$\mu^+_L$:\ \ $k' = (E,-\vec k)$};
+  \draw[sp] ($(55:1.5)+(145:-0.35)$)--($(55:2.4)+(145:-0.35)$); \draw[sp] ($(235:2.4)+(145:0.35)$)--($(235:1.5)+(145:0.35)$);
+  \draw[line width=0.5pt] (1.3,0) arc (0:55:1.3); \node at (27:1.6) {$\theta$};
+  \draw[->, gray] (4.6,-2.4)--(5.5,-2.4) node[right, font=\scriptsize] {$z$}; \draw[->, gray] (4.6,-2.4)--(4.6,-1.5) node[above, font=\scriptsize] {$x$};
+  \node[font=\scriptsize, figB, anchor=west] at (-4.2,1.7) {thick arrows: spin directions};
+\end{tikzpicture}

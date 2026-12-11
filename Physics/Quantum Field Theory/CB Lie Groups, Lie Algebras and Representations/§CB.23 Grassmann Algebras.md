@@ -11,7 +11,7 @@ tags: [quantum-field-theory, level-c]
 
 *Sources (planned for the proofs; each to be checked against the text when the proof is written): P. Woit, Quantum Theory, Groups and Representations, Ch. 30 (§30.1 "The Grassmann algebra of polynomials on anticommuting generators") (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · the user's PHY 513 notes, Ch. 3 §3.3 (derivatives from one side) · Henneaux & Teitelboim, Quantization of Gauge Systems (as cited in [[§C8.1 Canonical Quantization of the Dirac Field|§C8.1]]) · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44 (left and right derivatives, Berezin integration, linear change of variables, Gaussian integrals; checked for Theorem §CB.23.9) · Linear Algebra (LADR) §36–§37 · the rest written here.*
 
-*Deferred section: the skeleton is complete; the proofs are to be written together with the path integral for fermions (QFT C16, Lecture 26; not yet written).*
+*Status (2026-12-09): Theorems §CB.23.2, §CB.23.4, §CB.23.7 and §CB.23.9 are proved (the first three from the exterior algebra of §CB.8, the Clifford algebras of §CB.12–§CB.13 and MATH 591's contraction, Lemma §87.1); the fermionic Gaussian integral, Theorem §CB.23.10, is deferred to the fermionic path integral, not yet written in QFT C18.*
 
 What are anticommuting "numbers", how does one differentiate and integrate with respect to them, and why does a fermionic Gaussian integral give a determinant? A Grassmann algebra is the exterior algebra ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-14|Def. §CB.8.14]]) of a space of generators — equivalently, the Clifford algebra of the zero quadratic form ([[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-6|Def. §CB.12.6]]). The classical Dirac field with Grassmann-odd components and its graded bracket ([[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]]) already use it; fermionic path integrals will use Berezin integration.
 
@@ -28,15 +28,47 @@ What are anticommuting "numbers", how does one differentiate and integrate with 
 > 1. $\theta_i^2 = 0$; the products $\theta_I = \theta_{i_1}\cdots\theta_{i_k}$, $i_1 < \cdots < i_k$, form a basis of $\Lambda_n$ ([[§CB.23 Grassmann Algebras#^def-cb-23-1|Def. §CB.23.1]]), and $\dim\Lambda_n = 2^n$.
 > 2. $\Lambda_n \cong \mathrm{Cl}(\mathbb C^n, 0)$, the Clifford algebra of the zero quadratic form ([[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-6|Def. §CB.12.6]]).
 >
-> *Source (planned): Woit, §30.1 · written here*
+> *Source: Woit, §30.1 (the basis, stated) · proof written here from [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^lem-cb-8-15|Lemma §CB.8.15]] and Theorems §CB.12.7, §CB.13.6 (2026-12-09) · second proof of part 1: [[§75 Multilinear Algebra#^prop-75-6|591 Prop. §75.6]]*
 
 ^thm-cb-23-2
 
-> [!proof]- Proof (to be filled)
-> *To be filled (deferred with C16).*
-> <!-- searched: Woit qmbook §30.1 (basis stated, no proof); Srednicki §44 (expansion eq. (44.10), no proof); deferred with C16. Pointer for when it is written (QC 2026-11-09): the basis of each exterior power and dim Λ^k W = C(n,k) are proved in Theorem §CB.8.13, 1 (proof steps 3–6), so part 1 (dim = Σ_k C(n,k) = 2^n) follows once the product of ΛW is defined (Def. §CB.8.12); Theorem §CB.23.9 (proved) already rests on part 1 -->
+> [!proof]- Proof
+> *Written here (2026-12-09) from results proved in CB; the earlier search (Woit §30.1, basis stated without proof; Srednicki §44, eq. (44.10), no proof) found no source with a proof.*
+>
+> **1. The generators anticommute and square to zero.** The product of $\Lambda_n = \Lambda(\mathbb C^n)$ is $\wedge$ ([[§CB.23 Grassmann Algebras#^def-cb-23-1|Def. §CB.23.1]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-14|Def. §CB.8.14]]). For vectors $w, w' \in \mathbb C^n = \Lambda^1\mathbb C^n$, [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^lem-cb-8-15|Lemma §CB.8.15]], 3 with $k = l = 1$ gives $w'\wedge w = -w\wedge w'$ and $w\wedge w = 0$. With $w = \theta_i$, $w' = \theta_j$: $\theta_j\theta_i = -\theta_i\theta_j$ and $\theta_i^2 = 0$.
+>
+> **2. The basis.** By Lemma §CB.8.15, 2, a product $\theta_{i_1}\cdots\theta_{i_k}$, bracketed in any way, is $P_{\operatorname{sgn}}(\theta_{i_1}\otimes\cdots\otimes\theta_{i_k}) = \theta_{i_1}\wedge\cdots\wedge\theta_{i_k}$, the element of [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-12|Def. §CB.8.12]]. For $i_1 < \cdots < i_k$ these elements form a basis of $\Lambda^k\mathbb C^n$: steps 4–6 of the proof of [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-13|Theorem §CB.8.13]] (with $W = \mathbb C^n$ and the basis $e_i = \theta_i$), as used in step 5 of the proof of Lemma §CB.8.15. Since $\Lambda_n = \bigoplus_{k=0}^n\Lambda^k\mathbb C^n$, the union over $k$ of these bases, i.e. the set of all $\theta_I$ ($\theta_\varnothing = 1$), is a basis of $\Lambda_n$, and
+>
+> $$
+> \dim\Lambda_n = \sum_{k=0}^n\binom nk = (1 + 1)^n = 2^n .
+> $$
+>
+> Part 1 is proved.
+>
+> **3. A homomorphism from the Clifford algebra.** Let $q = 0$ on $V = \mathbb C^n$. It is a quadratic form (its bilinear form is $B = 0$), degenerate, which [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-1|Def. §CB.12.1]] allows; every basis is orthogonal for it. Let $f : \mathbb C^n \to \Lambda_n$ be the inclusion of $\Lambda^1\mathbb C^n = \mathbb C^n$. By step 1, $f(v)^2 = v\wedge v = 0 = q(v)1$ for every $v$. By the universal property, [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^thm-cb-12-7|Theorem §CB.12.7]], there is a unique algebra homomorphism $\tilde f : \mathrm{Cl}(\mathbb C^n, 0) \to \Lambda_n$ with $\tilde f(v) = v$ for $v \in \mathbb C^n$.
+>
+> **4. It is onto.** Write $e_i$ for $\theta_i$ viewed in $\mathrm{Cl}(\mathbb C^n, 0)$ and $e_I = e_{i_1}\cdots e_{i_k}$ for $I = \{i_1 < \cdots < i_k\}$. Since $\tilde f$ is a homomorphism,
+>
+> $$
+> \tilde f(e_I) = \tilde f(e_{i_1})\cdots\tilde f(e_{i_k}) = \theta_{i_1}\cdots\theta_{i_k} = \theta_I, \qquad \tilde f(1) = 1 .
+> $$
+>
+> So the image contains the basis of step 2, and $\tilde f$ is onto.
+>
+> **5. It is injective.** The $2^n$ elements $e_I$ span $\mathrm{Cl}(\mathbb C^n, 0)$: step 1 of the proof of [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-6|Theorem §CB.13.6]] (sort the letters of a word by adjacent swaps, $e_ie_j = -e_je_i$; a word with a repeated letter contains $e_ie_i = q(e_i) = 0$). So $\dim\mathrm{Cl}(\mathbb C^n, 0) \le 2^n$. By the fundamental theorem of linear maps ([[§8 Null Spaces and Ranges#^ladr-3-21|LADR Thm. 3.21]]), $\dim\mathrm{Cl}(\mathbb C^n, 0) = \dim\ker\tilde f + \dim\Lambda_n = \dim\ker\tilde f + 2^n$, so $\dim\ker\tilde f \le 0$: $\tilde f$ is injective. Hence $\tilde f$ is an algebra isomorphism with $e_I \mapsto \theta_I$, and part 2 is proved.
+>
+> **What the proof shows.**
+> - Part 1 is Lemma §CB.8.15 read for $W = \mathbb C^n$: a Grassmann algebra is the exterior algebra with new names, nothing more.
+> - ⚑ By-product: the isomorphism of part 2 carries the Clifford basis $e_I$ of Theorem §CB.13.6 for $q = 0$ to the Grassmann basis $\theta_I$. Theorem §CB.13.6, whose proof uses no nondegeneracy (its last remark), therefore gives a second proof that $\dim\mathrm{Cl}(\mathbb C^n, 0) = 2^n$, and with it of part 1.
 
 ^pf-cb-23-2
+
+> [!proof]- Second proof of part 1 (MATH 591)
+> [[§75 Multilinear Algebra#^prop-75-6|591 Prop. §75.6]] proves that for an $m$-dimensional space $V$ and a basis $(\varepsilon^i)$ of $V^\ast$, the $\varepsilon^A = \varepsilon^{a_1}\wedge\cdots\wedge\varepsilon^{a_k}$, $A = \{a_1 < \cdots < a_k\}$, form a basis of the alternating $k$-forms $\Lambda^kV^\ast$, of dimension $\binom mk$. 591 works over $\mathbb R$; the proof evaluates forms on basis vectors and counts permutations, and works verbatim over $\mathbb C$ ([[§CB.1 Matrix Lie Groups, the Exponential Map and Lie Algebras#^cau-cb-1-1|§CB.1, Caution: How MATH 591 citations are read here (ℝ versus ℂ, linear groups)]]). Take $V = (\mathbb C^n)^\ast$, so that $V^\ast = \mathbb C^n$ with the basis $\varepsilon^i = \theta_i$, and read a tensor $t \in (\mathbb C^n)^{\otimes k}$ as the $k$-linear form $(\lambda_1, \dots, \lambda_k) \mapsto (\lambda_1\otimes\cdots\otimes\lambda_k)(t)$ on $(\mathbb C^n)^\ast$; the antisymmetric tensors $\Lambda^k\mathbb C^n$ ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-12|Def. §CB.8.12]]) are then exactly the alternating forms. The two wedge products differ by a factor ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^cau-cb-8-1|§CB.8, Caution: Two normalizations of the wedge product]]): 591's $\varepsilon^A$ is $k!\,\theta_A$. Multiplying the vectors of a basis by nonzero numbers gives a basis again, so the $\theta_I$ with $|I| = k$ are a basis of $\Lambda^k\mathbb C^n$, and summing over $k$ gives part 1.
+
+^pf-cb-23-2b
+
+*Uses:* [[§CB.23 Grassmann Algebras#^def-cb-23-1|Def. §CB.23.1]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-12|Def. §CB.8.12]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^thm-cb-8-13|Theorem §CB.8.13]] (proof, steps 4–6), [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-14|Def. §CB.8.14]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^lem-cb-8-15|Lemma §CB.8.15]], [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-1|Def. §CB.12.1]], [[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^thm-cb-12-7|Theorem §CB.12.7]], [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-6|Theorem §CB.13.6]] (proof, step 1), [[§8 Null Spaces and Ranges#^ladr-3-21|LADR Thm. 3.21]]; second proof: [[§75 Multilinear Algebra#^prop-75-6|591 Prop. §75.6]]
 
 > [!definition] Definition §CB.23.3: Parity
 > An element of $\Lambda_n$ is **even** (parity $0$) if it is a combination of $\theta_I$ with $|I|$ even and **odd** (parity $1$) if $|I|$ is odd; $\Lambda_n = \Lambda_n^0\oplus\Lambda_n^1$. $|a|$ denotes the parity of a homogeneous element $a$.
@@ -48,15 +80,36 @@ What are anticommuting "numbers", how does one differentiate and integrate with 
 > [!theorem] Theorem §CB.23.4: Supercommutativity
 > For homogeneous $a, b \in \Lambda_n$ ([[§CB.23 Grassmann Algebras#^def-cb-23-3|Def. §CB.23.3]]), $ab = (-1)^{|a||b|}ba$: even elements commute with everything, two odd elements anticommute.
 >
-> *Source (planned): Woit, §30.1*
+> *Source: Woit, §30.1 (anticommutation of the generators) · proof written here from [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^lem-cb-8-15|Lemma §CB.8.15]], 3 (2026-12-09) · the same rule for forms: [[§78 Properties of the Wedge Product#^prop-78-4|591 Prop. §78.4]], 3*
 
 ^thm-cb-23-4
 
-> [!proof]- Proof (to be filled)
-> *To be filled (on basis elements: moving $\theta_J$ past $\theta_I$ takes $|I||J|$ transpositions).*
-> <!-- searched: Woit qmbook §30.1 (anticommutation of generators only); Srednicki §44 (stated in passing) — no source with a proof; deferred with C16 -->
+> [!proof]- Proof
+> *Written here (2026-12-09); the earlier search (Woit §30.1, anticommutation of the generators only; Srednicki §44, stated in passing) found no source with a proof.*
+>
+> **1. Basis elements.** Let $|I| = k$ and $|J| = l$, so $\theta_I \in \Lambda^k\mathbb C^n$ and $\theta_J \in \Lambda^l\mathbb C^n$ ([[§CB.23 Grassmann Algebras#^thm-cb-23-2|Theorem §CB.23.2]], proof step 2). [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^lem-cb-8-15|Lemma §CB.8.15]], 3 gives
+>
+> $$
+> \theta_J\theta_I = (-1)^{kl}\,\theta_I\theta_J .
+> $$
+>
+> (Counted by hand: moving the $l$ generators of $\theta_J$ one by one to the left past the $k$ generators of $\theta_I$ takes $kl$ exchanges of neighbouring generators, each a factor $-1$ by Theorem §CB.23.2, proof step 1.)
+>
+> **2. Homogeneous elements.** Let $a = \sum_Ia_I\theta_I$ and $b = \sum_Jb_J\theta_J$ be homogeneous ([[§CB.23 Grassmann Algebras#^def-cb-23-3|Def. §CB.23.3]]): every $I$ with $a_I \ne 0$ has $|I| \equiv |a|$, and every $J$ with $b_J \ne 0$ has $|J| \equiv |b| \pmod 2$. Then $(-1)^{|I||J|} = (-1)^{|a||b|}$ for every term, and by bilinearity and step 1
+>
+> $$
+> ab = \sum_{I, J}a_Ib_J\,\theta_I\theta_J = \sum_{I, J}a_Ib_J\,(-1)^{|I||J|}\,\theta_J\theta_I = (-1)^{|a||b|}\sum_{I, J}b_Ja_I\,\theta_J\theta_I = (-1)^{|a||b|}\,ba .
+> $$
+>
+> For $|a| = 0$ the sign is $+1$ whatever $b$ is; for $|a| = |b| = 1$ it is $-1$.
+>
+> *Second route (MATH 591).* [[§78 Properties of the Wedge Product#^prop-78-4|591 Prop. §78.4]], 3 is the same rule, $\beta\wedge\alpha = (-1)^{kl}\alpha\wedge\beta$, for 591's product of forms; the rescaling $\Phi$ of [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^cau-cb-8-1|§CB.8, Caution: Two normalizations of the wedge product]] ($k!$ on degree $k$) carries one product to the other, so step 1 follows from 591 as well (proved there over $\mathbb R$, by permutations; verbatim over $\mathbb C$).
+>
+> **What the proof shows.** Supercommutativity is the graded commutativity of the exterior algebra read modulo $2$: only the parities of the degrees enter the sign.
 
 ^pf-cb-23-4
+
+*Uses:* [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^lem-cb-8-15|Lemma §CB.8.15]], [[§CB.23 Grassmann Algebras#^thm-cb-23-2|Theorem §CB.23.2]], [[§CB.23 Grassmann Algebras#^def-cb-23-3|Def. §CB.23.3]]; second route: [[§78 Properties of the Wedge Product#^prop-78-4|591 Prop. §78.4]]
 
 ## Derivatives
 
@@ -80,15 +133,75 @@ What are anticommuting "numbers", how does one differentiate and integrate with 
 > 2. $\partial^L_i\partial^L_j = -\partial^L_j\partial^L_i$, in particular $(\partial^L_i)^2 = 0$;
 > 3. $\partial^R_ia = (-1)^{|a| + 1}\,\partial^L_ia$; e.g. $\partial^L_1(\theta_1\theta_2) = \theta_2$, $\partial^R_1(\theta_1\theta_2) = -\theta_2$.
 >
-> *Source (planned): Woit, Ch. 30 · written here*
+> *Source: Woit, Ch. 30 (the Leibniz rule and $(\partial_i)^2 = 0$ stated for monomials) · part 1: [[§87 Cartan's Magic Formula#^lem-87-1|591 Lemma §87.1]] through the identification of the left derivative with a contraction (proof, step 1) · parts 2–3 and a direct check of part 1 written here (2026-12-09)*
 
 ^thm-cb-23-7
 
-> [!proof]- Proof (to be filled)
-> *To be filled (deferred with C16).*
-> <!-- searched: Woit qmbook §30.1 (Leibniz rule and repeated derivative zero stated for monomials, no proof); Srednicki §44, eqs. (44.5)–(44.6), (44.11) (left and right derivatives, n = 1 example) — no source with a proof; deferred with C16 -->
+> [!proof]- Proof
+> *Written here (2026-12-09). The earlier search (Woit §30.1, statements for monomials; Srednicki §44, eqs. (44.5)–(44.6), (44.11), left and right derivatives with an $n = 1$ example) found no source with a proof; part 1 is a theorem of MATH 591 once the left derivative is recognized as a contraction.*
+>
+> **0. The decomposition with respect to one generator.** Fix $i$ and let $\Lambda^{(i)}$ be the subalgebra generated by the $\theta_j$, $j \ne i$: the span of the $\theta_I$ with $i \notin I$ (a product of such generators is $\pm\theta_I$ with $i \notin I$, or $0$, by [[§CB.23 Grassmann Algebras#^thm-cb-23-2|Theorem §CB.23.2]], proof step 1). A basis element with $i \in I$, where $i$ is the $m$-th letter of $I$, is $\theta_I = (-1)^{m-1}\theta_i\,\theta_{I\setminus\{i\}}$ (move $\theta_i$ to the front past $m - 1$ generators). By the basis of Theorem §CB.23.2, every $a \in \Lambda_n$ is uniquely
+>
+> $$
+> a = A + \theta_iA', \qquad A, A' \in \Lambda^{(i)},
+> $$
+>
+> and [[§CB.23 Grassmann Algebras#^def-cb-23-5|Def. §CB.23.5]] reads $\partial^L_ia = A'$; on a basis element, $\partial^L_i\theta_I = (-1)^{m-1}\theta_{I\setminus\{i\}}$ if $i$ is the $m$-th letter of $I$, and $0$ if $i \notin I$. If $a$ is homogeneous ([[§CB.23 Grassmann Algebras#^def-cb-23-3|Def. §CB.23.3]]), $A$ has parity $|a|$ and $A'$ parity $|a| + 1$ ($\theta_{I\setminus\{i\}}$ has one letter less than $\theta_I$). For homogeneous $X \in \Lambda^{(i)}$, $X\theta_i = (-1)^{|X|}\theta_iX$ ([[§CB.23 Grassmann Algebras#^thm-cb-23-4|Theorem §CB.23.4]]; $\theta_i$ is odd).
+>
+> **1. The left derivative is a contraction.** Let $\Phi$ be the rescaling of [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^cau-cb-8-1|§CB.8, Caution: Two normalizations of the wedge product]]: $\Phi$ multiplies the degree-$k$ part by $k!$ and is an algebra isomorphism from $\Lambda_n$ onto the alternating forms on $(\mathbb C^n)^\ast$ with 591's wedge product ([[§77 The Wedge Product#^def-77-1|591 Def. §77.1]], read over $\mathbb C$; the reading of tensors as forms is that of the second proof of Theorem §CB.23.2). Let $e^1, \dots, e^n$ be the basis of $(\mathbb C^n)^\ast$ dual to $\theta_1, \dots, \theta_n$, so that $\theta_j(e^i) = \delta_{ij}$ when $\theta_j$ is read as a linear form on $(\mathbb C^n)^\ast$, and let $\iota_{e^i}$ be the contraction, $(\iota_{e^i}\omega)(v_2, \dots, v_k) = \omega(e^i, v_2, \dots, v_k)$ ([[§84 Contraction by Vector Fields#^def-84-1|591 Def. §84.1]], at one point). The claim is
+>
+> $$
+> \Phi\bigl(\partial^L_ia\bigr) = \iota_{e^i}\,\Phi(a) \qquad \text{for all } a \in \Lambda_n .
+> $$
+>
+> Both sides are linear in $a$, so it suffices to take $a = \theta_I$, $I = \{i_1 < \cdots < i_k\}$. Then $\Phi(\theta_I) = \theta_{i_1}\wedge\cdots\wedge\theta_{i_k}$ in 591's product ($\Phi$ is multiplicative and the identity on degree $1$), and by [[§78 Properties of the Wedge Product#^lem-78-2|591 Lemma §78.2]]
+>
+> $$
+> \Phi(\theta_I)(v_1, \dots, v_k) = \det\bigl(\theta_{i_a}(v_b)\bigr)_{a, b = 1, \dots, k} .
+> $$
+>
+> Put $v_1 = e^i$: the first column is $\bigl(\theta_{i_a}(e^i)\bigr)_a = (\delta_{i_a i})_a$. If $i \notin I$ it is zero, so $\iota_{e^i}\Phi(\theta_I) = 0 = \Phi(\partial^L_i\theta_I)$. If $i = i_m$, it is the $m$-th unit column; expanding the determinant along it gives $(-1)^{m+1}$ times the determinant with row $m$ and column $1$ deleted, which is $\Phi(\theta_{I\setminus\{i\}})(v_2, \dots, v_k)$ by Lemma §78.2 for the shorter list. So $\iota_{e^i}\Phi(\theta_I) = (-1)^{m-1}\Phi(\theta_{I\setminus\{i\}}) = \Phi(\partial^L_i\theta_I)$ by step 0.
+>
+> **2. Part 1 from MATH 591.** [[§87 Cartan's Magic Formula#^lem-87-1|591 Lemma §87.1]] says $\iota_v(\alpha\wedge\beta) = (\iota_v\alpha)\wedge\beta + (-1)^{|\alpha|}\alpha\wedge(\iota_v\beta)$ for a $k$-form $\alpha$, $|\alpha| = k$. Its proof is pointwise linear algebra (a count of shuffles) and holds verbatim over $\mathbb C$. For homogeneous $a$, every degree component of $\Phi(a)$ has degree $\equiv |a| \pmod 2$, so, adding the identity over these components, $\iota_{e^i}(\Phi(a)\wedge\Phi(b)) = (\iota_{e^i}\Phi(a))\wedge\Phi(b) + (-1)^{|a|}\Phi(a)\wedge\iota_{e^i}\Phi(b)$. With step 1 and the multiplicativity of $\Phi$:
+>
+> $$
+> \Phi\bigl(\partial^L_i(ab)\bigr) = \iota_{e^i}\bigl(\Phi(a)\wedge\Phi(b)\bigr) = \Phi(\partial^L_ia)\wedge\Phi(b) + (-1)^{|a|}\Phi(a)\wedge\Phi(\partial^L_ib) = \Phi\bigl((\partial^L_ia)\,b + (-1)^{|a|}a\,\partial^L_ib\bigr) ,
+> $$
+>
+> and $\Phi$ is injective. Part 1 is proved.
+>
+> **3. Part 1 directly** (the same rule without the identification). With $a = A + \theta_iA'$ and $b = B + \theta_iB'$ as in step 0, multiply out the four terms:
+>
+> $$
+> ab = AB + A\theta_iB' + \theta_iA'B + \theta_iA'\theta_iB' .
+> $$
+>
+> Here $A\theta_iB' = (-1)^{|a|}\theta_iAB'$ and $\theta_iA'\theta_iB' = (-1)^{|A'|}\theta_i\theta_iA'B' = 0$ ($\theta_i^2 = 0$). So $ab = AB + \theta_i\bigl(A'B + (-1)^{|a|}AB'\bigr)$ with $AB, A'B, AB' \in \Lambda^{(i)}$, and $\partial^L_i(ab) = A'B + (-1)^{|a|}AB'$. On the right side of part 1,
+>
+> $$
+> (\partial^L_ia)\,b + (-1)^{|a|}a\,\partial^L_ib = A'B + A'\theta_iB' + (-1)^{|a|}AB' + (-1)^{|a|}\theta_iA'B' ,
+> $$
+>
+> and $A'\theta_iB' = (-1)^{|A'|}\theta_iA'B' = (-1)^{|a|+1}\theta_iA'B'$ cancels the last term. Both sides are $A'B + (-1)^{|a|}AB'$.
+>
+> **4. Part 2.** For $j = i$: $\partial^L_ia = A' \in \Lambda^{(i)}$, so $\partial^L_iA' = 0$. For $j \ne i$, apply step 0 for $\theta_i$ and then for $\theta_j$ to $A$ and $A'$: $a = A + \theta_iB + \theta_jC + \theta_i\theta_jD$ with $A, B, C, D$ in the subalgebra generated by the $\theta_k$, $k \ne i, j$. Term by term, with $\theta_i\theta_jD = -\theta_j\theta_iD$:
+>
+> $$
+> \partial^L_ja = C - \theta_iD, \qquad \partial^L_i\partial^L_ja = -D ; \qquad\quad \partial^L_ia = B + \theta_jD, \qquad \partial^L_j\partial^L_ia = D .
+> $$
+>
+> (In $\partial^L_ja$, the terms $A$ and $\theta_iB$ are free of $\theta_j$; in $\partial^L_ia$, the terms $A$ and $\theta_jC$ are free of $\theta_i$.) Hence $\partial^L_i\partial^L_j = -\partial^L_j\partial^L_i$.
+>
+> **5. Part 3.** For homogeneous $a = A + \theta_iA'$, $|A'| = |a| + 1$, so $\theta_iA' = (-1)^{|a|+1}A'\theta_i$ (Theorem §CB.23.4) and $a = A + (-1)^{|a|+1}A'\theta_i$. [[§CB.23 Grassmann Algebras#^def-cb-23-6|Def. §CB.23.6]] gives $\partial^R_ia = (-1)^{|a|+1}A' = (-1)^{|a|+1}\partial^L_ia$. Example: $a = \theta_1\theta_2 = -\theta_2\theta_1$, $|a| = 0$: $\partial^L_1a = \theta_2$ and $\partial^R_1a = -\theta_2$.
+>
+> **What the proof shows.**
+> - ⚑ The left derivative $\partial^L_i$ is the contraction $\iota_{e^i}$ with the dual basis vector (step 1, through the rescaling $\Phi$); the graded Leibniz rule is the antiderivation property of contraction, the rule behind Cartan's formula in 591.
+> - Left and right derivatives agree on odd elements and differ by a sign on even ones (part 3).
+> - Formulas checked in `qft-C/tools/mathapply/verify.py` (sections A–B: random homogeneous elements for $n = 3, 4, 5$; the contraction identity on every basis element for $n = 4$).
 
 ^pf-cb-23-7
+
+*Uses:* [[§CB.23 Grassmann Algebras#^thm-cb-23-2|Theorem §CB.23.2]], [[§CB.23 Grassmann Algebras#^def-cb-23-3|Def. §CB.23.3]], [[§CB.23 Grassmann Algebras#^thm-cb-23-4|Theorem §CB.23.4]], [[§CB.23 Grassmann Algebras#^def-cb-23-5|Def. §CB.23.5]], [[§CB.23 Grassmann Algebras#^def-cb-23-6|Def. §CB.23.6]], [[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^cau-cb-8-1|§CB.8, Caution: Two normalizations of the wedge product]], [[§77 The Wedge Product#^def-77-1|591 Def. §77.1]], [[§78 Properties of the Wedge Product#^lem-78-2|591 Lemma §78.2]], [[§84 Contraction by Vector Fields#^def-84-1|591 Def. §84.1]], [[§87 Cartan's Magic Formula#^lem-87-1|591 Lemma §87.1]]
 
 The course's graded bracket and the side of the derivative, in [[§C8.1 Canonical Quantization of the Dirac Field|§C8.1]]:
 
@@ -101,12 +214,14 @@ The course's graded bracket and the side of the derivative, in [[§C8.1 Canonica
 > [!definition] Definition §CB.23.8: Berezin Integral
 > The **Berezin integral** over $\theta_i$ is the left derivative: $\int d\theta_i\,f = \partial^L_if$ ([[§CB.23 Grassmann Algebras#^def-cb-23-5|Def. §CB.23.5]]); so $\int d\theta\,1 = 0$, $\int d\theta\,\theta = 1$. Multiple integrals are iterated, the rightmost $d\theta$ acting first: $\int d^n\theta\,f = \int d\theta_n\cdots\int d\theta_1\,f$, normalized by $\int d^n\theta\,\theta_1\theta_2\cdots\theta_n = 1$.
 >
-> *Source: P. Woit, Quantum Theory, Groups and Representations, §30.1 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf): $\int F\,d\xi_1\cdots d\xi_n = \frac{\partial}{\partial\xi_n}\cdots\frac{\partial}{\partial\xi_1}F$, the coefficient of $\xi_1\cdots\xi_n$ · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eq. (44.13) and below: $d^n\psi = d\psi_n\cdots d\psi_1$, $\int d\psi_i\,\psi_j = \delta_{ij}$ — the same orientation and normalization · to be matched to the course's conventions when C16 is written*
+> *Source: P. Woit, Quantum Theory, Groups and Representations, §30.1 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf): $\int F\,d\xi_1\cdots d\xi_n = \frac{\partial}{\partial\xi_n}\cdots\frac{\partial}{\partial\xi_1}F$, the coefficient of $\xi_1\cdots\xi_n$ · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eq. (44.13) and below: $d^n\psi = d\psi_n\cdots d\psi_1$, $\int d\psi_i\,\psi_j = \delta_{ij}$ — the same orientation and normalization · to be matched to the course's conventions when C18 is written*
 
 ^def-cb-23-8
 
 > [!theorem] Theorem §CB.23.9: Linear Change of Variables
 > If $\theta_i = A_{ij}\theta'_j$ with $A \in GL(n, \mathbb C)$, then for every $f \in \Lambda_n$, $\int d^n\theta'\,f(A\theta') = \det(A)\int d^n\theta\,f(\theta)$ ([[§CB.23 Grassmann Algebras#^def-cb-23-8|Def. §CB.23.8]]): the Berezin measure transforms with the inverse of the ordinary Jacobian, $d^n\theta = (\det A)^{-1}d^n\theta'$.
+>
+> *Second route (MATH 591):* Step 6 of the proof is the pullback rule in top degree, [[§79 Pullbacks of Linear Forms#^prop-79-3|591 Prop. §79.3]]: with $\eta_i = \sum_jA_{ij}\theta'_j$ in place of $F^{\ast}\phi^i$, $\eta_1\cdots\eta_n = \det(A)\,\theta'_1\cdots\theta'_n$; in top degree the two normalizations of the wedge product differ by the same factor $n!$ on both sides ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^cau-cb-8-1|§CB.8, Caution: Two normalizations of the wedge product]]).
 >
 > *Source: M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eqs. (44.12)–(44.19) (the linear change of variables, with the same orientation $d^n\psi = d\psi_n\cdots d\psi_1$) · P. Woit, Quantum Theory, Groups and Representations, §30.1 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) (the integral as the top coefficient) · the steps written out here*
 
@@ -146,7 +261,7 @@ The course's graded bracket and the side of the derivative, in [[§C8.1 Canonica
 > **What the proof shows.**
 > - Only the top-degree component of $f$ matters; a linear substitution preserves degrees and multiplies the top monomial by $\det A$.
 > - Invertibility of $A$ was not used in the computation; it is needed only for the $\theta'$ to be generators again (so that $d^n\theta'$ is a Berezin integral of the same kind).
-> - Used next: the Gaussian integral (Theorem §CB.23.10) and, later, the fermionic path integral (QFT C16, Lecture 26; not yet written).
+> - Used next: the Gaussian integral (Theorem §CB.23.10) and, later, the fermionic path integral (QFT C18, Lecture 26; not yet written).
 
 ^pf-cb-23-9
 
@@ -159,16 +274,17 @@ The course's graded bracket and the side of the derivative, in [[§C8.1 Canonica
 > \int\prod_{i=1}^n d\bar\theta_i\,d\theta_i\;\exp\Bigl(-\sum_{i,j}\bar\theta_iM_{ij}\theta_j\Bigr) = \det M .
 > $$
 >
-> *Source (planned): Woit, Ch. 30 (to be checked) · Peskin & Schroeder, §9.5 (to be checked when C16 is written) · written here*
+> *Source (planned): Woit, Ch. 30 (to be checked) · Peskin & Schroeder, §9.5 (to be checked when C18 is written) · written here*
 
 ^thm-cb-23-10
 
 > [!proof]- Proof (to be filled)
-> *To be filled with C16 (deferred). For $n = 1$: $e^{-m\bar\theta\theta} = 1 - m\bar\theta\theta$ and $\int d\bar\theta\,d\theta\,\bar\theta\theta = \partial^L_{\bar\theta}\partial^L_\theta(-\theta\bar\theta) = \partial^L_{\bar\theta}(-\bar\theta) = -1$, so the integral is $m$. Sourced proof for general $n$: M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eqs. (44.28)–(44.37), by the singular value decomposition of $M$ and the change of variables of [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]] applied to $\theta$ and $\bar\theta$ separately; Srednicki's form is $\int d^n\chi\,d^n\bar\chi\,e^{\chi^\dagger M\chi} = \det M$ with $d^n\chi\,d^n\bar\chi = d\chi_nd\bar\chi_n\cdots d\chi_1d\bar\chi_1$ (there $\int d\chi\,d\bar\chi\,\bar\chi\chi = +1$, here $\int d\bar\theta\,d\theta\,\bar\theta\theta = -1$; the opposite signs of the exponents compensate). Alternative route: expand the exponential; only $\frac{(-1)^n}{n!}(\bar\theta M\theta)^n = (-1)^n\det M\prod_i\bar\theta_i\theta_i$ reaches the top degree.*
+> *To be filled with C18 (deferred). For $n = 1$: $e^{-m\bar\theta\theta} = 1 - m\bar\theta\theta$ and $\int d\bar\theta\,d\theta\,\bar\theta\theta = \partial^L_{\bar\theta}\partial^L_\theta(-\theta\bar\theta) = \partial^L_{\bar\theta}(-\bar\theta) = -1$, so the integral is $m$. Sourced proof for general $n$: M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eqs. (44.28)–(44.37), by the singular value decomposition of $M$ and the change of variables of [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]] applied to $\theta$ and $\bar\theta$ separately; Srednicki's form is $\int d^n\chi\,d^n\bar\chi\,e^{\chi^\dagger M\chi} = \det M$ with $d^n\chi\,d^n\bar\chi = d\chi_nd\bar\chi_n\cdots d\chi_1d\bar\chi_1$ (there $\int d\chi\,d\bar\chi\,\bar\chi\chi = +1$, here $\int d\bar\theta\,d\theta\,\bar\theta\theta = -1$; the opposite signs of the exponents compensate). Alternative route: expand the exponential; only $\frac{(-1)^n}{n!}(\bar\theta M\theta)^n = (-1)^n\det M\prod_i\bar\theta_i\theta_i$ reaches the top degree.*
 > <!-- searched: Srednicki §44 (proof, convention differs; not short); Woit qmbook Ch. 30 (no Gaussian integral); PS §9.5 (scanned PDF, not checked) -->
+> <!-- 2026-12-09: 591/556 checked, no home (survey MATH-SURVEY-591-556.md (ii) 8; LADR §37, the permutation formula for det, is the only input) -->
 
 ^pf-cb-23-10
 
 > [!remark]- Connections
 > - Theorem §CB.23.2, 2 places Grassmann algebras at the degenerate end of the Clifford family: Clifford algebras quantize anticommuting variables ($\{\psi, \psi^\dagger\} = 1$, the canonical anticommutation relations, are a Clifford relation, Woit Ch. 28), Grassmann algebras are their classical limit.
-> - **Used in**: Definition §CB.23.5, Definition §CB.23.6 — the left and right derivatives that read a fermion vertex off the Lagrangian: [[§C11.11 Feynman Rules from the Lagrangian|§C11.11]] (cited in [[§C11.11 Feynman Rules from the Lagrangian#^der-c11-11-3|Derivation §C11.11.3]]; Mathematical background). The ★ boxes of §C8.1 embedded above use this vocabulary without citing it, so Definitions §CB.23.1–§CB.23.6 and Theorem §CB.23.7 are their mathematical home: [[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]], [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-3|§C8.1, ★ Caution: Which side a Grassmann derivative acts from]], [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-4|★ Theorem §C8.1.4]]. Definition §CB.23.8–Theorem §CB.23.10 are for fermionic path integrals, QFT C16 (planned).
+> - **Used in**: Definition §CB.23.5, Definition §CB.23.6 — the left and right derivatives that read a fermion vertex off the Lagrangian: [[§C11.11 Feynman Rules from the Lagrangian|§C11.11]] (cited in [[§C11.11 Feynman Rules from the Lagrangian#^der-c11-11-3|Derivation §C11.11.3]]; Mathematical background). The ★ boxes of §C8.1 embedded above use this vocabulary without citing it, so Definitions §CB.23.1–§CB.23.6 and Theorem §CB.23.7 are their mathematical home: [[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]], [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-3|§C8.1, ★ Caution: Which side a Grassmann derivative acts from]], [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-5|★ Theorem §C8.1.5]]. Definition §CB.23.8–Theorem §CB.23.10 are for fermionic path integrals, QFT C18 (planned).

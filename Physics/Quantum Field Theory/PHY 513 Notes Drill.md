@@ -50,7 +50,7 @@ Every quantity has one mass dimension $[Q] = d$: a pure number times $(\text{mas
 
 > [!tip]- Hints: route in the notes
 > - Technique: K8
-> - The table of common quantities: [[§C1.2 Natural Units and Dimensional Analysis#^rem-c1-2-2|§C1.2, Remark: Mass dimensions of common quantities]]; the counting rules Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-3|§C1.2.3]] Rules of Dimensional Counting; the field and density: Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-1|§C2.3.1]] The Action Is Dimensionless, Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-2|§C2.3.2]] Mass Dimension of Fields.
+> - The table of common quantities: [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-2|Corollary §C1.2.2]]; the counting rules Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-4|§C1.2.4]] Rules of Dimensional Counting; the field and density: Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-1|§C2.3.1]] The Action Is Dimensionless, Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-2|§C2.3.2]] Mass Dimension of Fields.
 
 ### [B] Lorentz transformation, active reading
 A Lorentz transformation is a real $4\times4$ matrix with $\Lambda^{\mathsf T}g\Lambda = g$, $g = \operatorname{diag}(1, -1, -1, -1)$; the course reads it actively ($x \mapsto \Lambda x$, one observer), see Definition [[§C1.4 The Lorentz Group#^def-c1-4-1|§C1.4.1]] Lorentz Transformation, Active Reading. *Source: Lecture 1 (Aug 31), slides "The Lorentz Group", "Four - Vectors" · the user's notes Ch. 1 §§1.2–1.3*
@@ -65,7 +65,7 @@ A Lorentz transformation is a real $4\times4$ matrix with $\Lambda^{\mathsf T}g\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14
-> - Readings: [[§C1.4 The Lorentz Group#^cau-c1-4-1|§C1.4, Caution: Active and passive readings]]; the subgroup: [[§C1.4 The Lorentz Group#^rem-c1-4-1|§C1.4, Remark: What "Lorentz invariant" means in field theory]], with the components Theorem [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-12|§CB.3.12]] The Four Components Are the Cosets of SO⁺(1,3).
+> - Readings: [[§C1.4 The Lorentz Group#^cau-c1-4-1|§C1.4, Caution: Active and passive readings]]; the subgroup: [[§C1.4 The Lorentz Group#^def-c1-4-4|Def. §C1.4.4]], with the components Theorem [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-12|§CB.3.12]] The Four Components Are the Cosets of SO⁺(1,3).
 > - Register row "Lorentz transformations" in `Larsen PHY 513`.
 
 ### [B] Active rotation, boost and rapidity
@@ -147,7 +147,7 @@ Field theory measures electromagnetism in Heaviside–Lorentz units with $\hbar 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K8
-> - The dictionary: Theorem [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-5|§C1.8.5]] The SI–Heaviside–Lorentz Dictionary; the charge row of [[§C1.2 Natural Units and Dimensional Analysis#^rem-c1-2-2|§C1.2, Remark: Mass dimensions of common quantities]].
+> - The dictionary: Theorem [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-7|§C1.8.7]] The SI–Heaviside–Lorentz Dictionary; the charge row of [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-2|Corollary §C1.2.2]].
 
 ### [B] Four-potential and field-strength tensor
 $A^\mu = (\Phi, \mathbf A)$, $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$, $F^{0i} = -E^i$, $F^{ij} = -\varepsilon_{ijk}B^k$, gauge invariant under $A^\mu \to A^\mu + \partial^\mu\lambda$, see Definition [[§C1.8 Relativistic Electrodynamics in Index Form#^def-c1-8-2|§C1.8.2]] Four-Potential and Field Tensor in Natural Units. *Source: Lecture 1 (Aug 31), slide "Example: Relativistic Electrodynamics" (Jackson 11.10) · PS2 Problem 4(b) (the identification) · the user's notes Ch. 1 §1.7*
@@ -180,10 +180,10 @@ A quantity of ordinary dimension $M^\alpha L^\beta T^\gamma$ has mass dimension 
 > [!tip]- Hints: route in the notes
 > - Technique: K8
 > - Steps 1–5 of the derivation of Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-1|§C1.2.1]] The Exponent Rule: dimension of $\hbar^ac^b$; match counters; solve; determinant $\ne 0$; checks.
-> - Procedure P4, steps 1 and 4; the structural reason: Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-2|§C1.2.2]] Natural Units Are a Change of Basis Followed by a Quotient.
+> - Procedure P4, steps 1 and 4; the structural reason: Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-3|§C1.2.3]] Natural Units Are a Change of Basis Followed by a Quotient.
 
 ### [B] Natural units as a change of basis and a quotient ★
-$M$, $[\hbar]$, $[c]$ form a basis of the dimension lattice; setting $\hbar = c = 1$ is the projection $(d, a, b) \mapsto d$, which has no canonical inverse, see Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-2|§C1.2.2]] Natural Units Are a Change of Basis Followed by a Quotient with Definition [[§C1.2 Natural Units and Dimensional Analysis#^def-c1-2-3|§C1.2.3]] Dimensions as One-Dimensional Vector Spaces. *Source: the user's notes App. A (after Tao)*
+$M$, $[\hbar]$, $[c]$ form a basis of the dimension lattice; setting $\hbar = c = 1$ is the projection $(d, a, b) \mapsto d$, which has no canonical inverse, see Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-3|§C1.2.3]] Natural Units Are a Change of Basis Followed by a Quotient with Definition [[§C1.2 Natural Units and Dimensional Analysis#^def-c1-2-3|§C1.2.3]] Dimensions as One-Dimensional Vector Spaces. *Source: the user's notes App. A (after Tao)*
 
 ^nd-thm-c1-2-2
 
@@ -195,10 +195,10 @@ $M$, $[\hbar]$, $[c]$ form a basis of the dimension lattice; setting $\hbar = c 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K8
-> - Derivation of Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-2|§C1.2.2]] Natural Units Are a Change of Basis Followed by a Quotient, steps 1–3 (basis matrix with determinant $\pm1$; units of $V_{[\hbar]}$, $V_{[c]}$ identified with $\mathbb R$; fibre a coset).
+> - Derivation of Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-3|§C1.2.3]] Natural Units Are a Change of Basis Followed by a Quotient, steps 1–3 (basis matrix with determinant $\pm1$; units of $V_{[\hbar]}$, $V_{[c]}$ identified with $\mathbb R$; fibre a coset).
 
 ### [B] Rules of dimensional counting ★
-Only equal dimensions add; arguments of transcendental functions are dimensionless; powers multiply dimensions; derivatives divide and integrals multiply by the dimension of their variable ($[\delta^4(x)] = 4$); $[\delta/\delta\phi(x)] = 4 - [\phi]$, see Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-3|§C1.2.3]] Rules of Dimensional Counting. *Source: the user's notes Ch. 2 §2.4, App. A*
+Only equal dimensions add; arguments of transcendental functions are dimensionless; powers multiply dimensions; derivatives divide and integrals multiply by the dimension of their variable ($[\delta^4(x)] = 4$); $[\delta/\delta\phi(x)] = 4 - [\phi]$, see Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-4|§C1.2.4]] Rules of Dimensional Counting. *Source: the user's notes Ch. 2 §2.4, App. A*
 
 ^nd-thm-c1-2-3
 
@@ -210,7 +210,7 @@ Only equal dimensions add; arguments of transcendental functions are dimensionle
 
 > [!tip]- Hints: route in the notes
 > - Technique: K8
-> - Derivation of Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-3|§C1.2.3]] Rules of Dimensional Counting, steps 1–6 (one step per rule, in the vector-space language of Definition [[§C1.2 Natural Units and Dimensional Analysis#^def-c1-2-3|§C1.2.3]] Dimensions as One-Dimensional Vector Spaces).
+> - Derivation of Theorem [[§C1.2 Natural Units and Dimensional Analysis#^thm-c1-2-4|§C1.2.4]] Rules of Dimensional Counting, steps 1–6 (one step per rule, in the vector-space language of Definition [[§C1.2 Natural Units and Dimensional Analysis#^def-c1-2-3|§C1.2.3]] Dimensions as One-Dimensional Vector Spaces).
 
 ### [PS] Annihilation photons: restoring c and a length
 $E_{\text{CM}} = \sqrt{2m_e(E + m_e)}$, each photon carries $\frac12E_{\text{CM}}$, and for $E = 50$ MeV the photons probe tens to hundreds of fermi, see Example [[§C1.2 Natural Units and Dimensional Analysis#^ex-c1-2-1|§C1.2.1]] The Annihilation Photons. *Source: PS1 Problem 4*
@@ -330,21 +330,21 @@ $\varepsilon_{\mu\nu\rho\sigma}A^\mu{}_\alpha A^\nu{}_\beta A^\rho{}_\gamma A^\s
 > - Derivation of Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-5|§C1.5.5]] The Levi-Civita Symbol and the Determinant, steps 1, 2, 4; the identity of Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-4|§C1.5.4]] Contraction Identities of the Levi-Civita Symbol.
 
 ### [PS] Momentum conservation kills ε p₁p₂p₃p₄
-For $\sum_i p_i = 0$, $\varepsilon^{\mu\nu\rho\sigma}p_{1\mu}p_{2\nu}p_{3\rho}p_{4\sigma} = 0$, see Example [[§C1.5 Vectors, Tensors and Index Notation#^ex-c1-5-1|§C1.5.1]] Momentum Conservation Kills ε p₁p₂p₃p₄. *Source: PS1 Problem 3*
+For $\sum_i p_i = 0$, $\varepsilon^{\mu\nu\rho\sigma}p_{1\mu}p_{2\nu}p_{3\rho}p_{4\sigma} = 0$, see Example [[§C1.5 Vectors, Tensors and Index Notation#^ex-c1-5-2|§C1.5.2]] Momentum Conservation Kills ε p₁p₂p₃p₄. *Source: PS1 Problem 3*
 
 ^nd-ex-c1-5-1
 
 → drilled as [[PHY 513 PS Drill#^ps1-3|PS1.3]]
 
 ### [PS] The centre-of-mass momentum from a transverse tensor component
-$p' = m_2p_{\rm lab}/E_{\rm cm}$ from $T_{23}$ of $T_{\mu\nu} = \varepsilon_{\mu\nu\rho\sigma}P^\sigma Q^\rho$ evaluated in two frames, see Example [[§C1.5 Vectors, Tensors and Index Notation#^ex-c1-5-2|§C1.5.2]] The Centre-of-Mass Momentum from a Transverse Component. *Source: PS1 Problem 5(d)*
+$p' = m_2p_{\rm lab}/E_{\rm cm}$ from $T_{23}$ of $T_{\mu\nu} = \varepsilon_{\mu\nu\rho\sigma}P^\sigma Q^\rho$ evaluated in two frames, see Example [[§C1.5 Vectors, Tensors and Index Notation#^ex-c1-5-3|§C1.5.3]] The Centre-of-Mass Momentum from a Transverse Component. *Source: PS1 Problem 5(d)*
 
 ^nd-ex-c1-5-2
 
 → drilled as [[PHY 513 PS Drill#^ps1-5-d|PS1.5(d)]]
 
 ### [A] Trace, symmetric and antisymmetric parts do not mix ★★
-$T^{\mu\nu}$ splits uniquely into a symmetric traceless part (9), an antisymmetric part (6) and a trace part (1), each mapped into itself by every Lorentz transformation, see Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-6|§C1.5.6]] The Trace, Symmetric and Antisymmetric Parts Do Not Mix. *Source: Lecture 1 (Aug 31), slide "Tensors" ("Irreducible parts of two-tensor representation") · the user's notes Ch. 1 §1.5*
+$T^{\mu\nu}$ splits uniquely into a symmetric traceless part (9), an antisymmetric part (6) and a trace part (1), each mapped into itself by every Lorentz transformation, see Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-7|§C1.5.7]] The Trace, Symmetric and Antisymmetric Parts Do Not Mix. *Source: Lecture 1 (Aug 31), slide "Tensors" ("Irreducible parts of two-tensor representation") · the user's notes Ch. 1 §1.5*
 
 ^nd-thm-c1-5-6
 
@@ -357,10 +357,10 @@ $T^{\mu\nu}$ splits uniquely into a symmetric traceless part (9), an antisymmetr
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2, K14
-> - Derivation of Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-6|§C1.5.6]] The Trace, Symmetric and Antisymmetric Parts Do Not Mix, steps 1–4; [[§C1.5 Vectors, Tensors and Index Notation#^cau-c1-5-4|§C1.5, Caution: A tensor is not a product of vectors]]; the complex split: Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-7|§C1.5.7]] Duality Squares to −1 on Antisymmetric Tensors, part 3.
+> - Derivation of Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-7|§C1.5.7]] The Trace, Symmetric and Antisymmetric Parts Do Not Mix, steps 1–4; [[§C1.5 Vectors, Tensors and Index Notation#^cau-c1-5-4|§C1.5, Caution: A tensor is not a product of vectors]]; the complex split: Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-8|§C1.5.8]] Duality Squares to −1 on Antisymmetric Tensors, part 3.
 
 ### [B] Duality squares to −1 on antisymmetric tensors ★
-$(\star A)^{\mu\nu} = \frac12\varepsilon^{\mu\nu\rho\sigma}A_{\rho\sigma}$ satisfies $\star\star = -1$, commutes with proper and anticommutes with improper Lorentz transformations, and over $\mathbb C$ splits the six-dimensional space into the $\pm i$ eigenspaces, see Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-7|§C1.5.7]] Duality Squares to −1 on Antisymmetric Tensors. *Source: the user's notes Ch. 1 §1.5*
+$(\star A)^{\mu\nu} = \frac12\varepsilon^{\mu\nu\rho\sigma}A_{\rho\sigma}$ satisfies $\star\star = -1$, commutes with proper and anticommutes with improper Lorentz transformations, and over $\mathbb C$ splits the six-dimensional space into the $\pm i$ eigenspaces, see Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-8|§C1.5.8]] Duality Squares to −1 on Antisymmetric Tensors. *Source: the user's notes Ch. 1 §1.5*
 
 ^nd-thm-c1-5-7
 
@@ -372,7 +372,7 @@ $(\star A)^{\mu\nu} = \frac12\varepsilon^{\mu\nu\rho\sigma}A_{\rho\sigma}$ satis
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-7|§C1.5.7]] Duality Squares to −1 on Antisymmetric Tensors, steps 1–6; the identity of Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-4|§C1.5.4]] Contraction Identities of the Levi-Civita Symbol.
+> - Derivation of Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-8|§C1.5.8]] Duality Squares to −1 on Antisymmetric Tensors, steps 1–6; the identity of Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-4|§C1.5.4]] Contraction Identities of the Levi-Civita Symbol.
 
 ### [A] Basic derivative identities and plane waves ★★
 $\partial_\mu x^\nu = \delta^\nu{}_\mu$, $\partial_\mu x^\mu = 4$, $\partial_\mu(x^2) = 2x_\mu$, and $\partial_\mu e^{-ik\cdot x} = -ik_\mu e^{-ik\cdot x}$, $\partial^2e^{-ik\cdot x} = -k^2e^{-ik\cdot x}$, see Theorem [[§C1.6 Calculus with Indices#^thm-c1-6-1|§C1.6.1]] Basic Derivative Identities. *Source: Lecture 2 (Sep 2), slides "Derivatives" ("Proof that $\partial_\mu$ transforms like $x_\mu$"), "Plane-Wave Solutions to the Klein Gordon Equation"; Lecture 3 (Sep 9), slide "Solutions to the Klein-Gordon Equation" · the user's notes Ch. 2 §2.3*
@@ -409,7 +409,7 @@ $f(x + a) = \sum_n\frac1{n!}a^{\nu_1}\cdots a^{\nu_n}\partial_{\nu_1}\cdots\part
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C1.6 Calculus with Indices#^thm-c1-6-3|§C1.6.3]] Taylor Expansion in Index Notation, steps 1–5; [[§C1.6 Calculus with Indices#^rem-c1-6-2|§C1.6, Remark: Three expansions, not one]].
+> - Derivation of Theorem [[§C1.6 Calculus with Indices#^thm-c1-6-3|§C1.6.3]] Taylor Expansion in Index Notation, steps 1–5; [[§C1.6 Calculus with Indices#^cau-c1-6-3|§C1.6, Caution: Three Taylor expansions, not one]].
 
 ### [A] Derivatives with respect to a four-vector ★★
 $\partial/\partial a^\mu$ is a covector; $\partial a^\nu/\partial a^\mu = \delta^\nu{}_\mu$, $\partial a_\nu/\partial a^\mu = g_{\mu\nu}$; $\partial(a_\nu a^\nu)/\partial a^\mu = 2a_\mu$, and for $\mathcal L = \frac12\partial_\nu\phi\,\partial^\nu\phi$, $\partial\mathcal L/\partial(\partial_\mu\phi) = \partial^\mu\phi$, see Theorem [[§C1.6 Calculus with Indices#^thm-c1-6-4|§C1.6.4]] Derivatives with Respect to a Four-Vector. *Source: Lecture 3 (Sep 9), slide "Example: the Scalar Field" · the user's notes Ch. 2 §2.3 · **[class exercise, Lecture 3]**: "you double check" the derivative of the kinetic term component by component*
@@ -483,7 +483,7 @@ $F \pm i\tilde F$ are the $\mp i$ eigenvectors of duality, carried by $\mathbf E
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-4|§C1.8.4]] E ± iB: the Self-Dual Halves of F, steps 1–4; Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-7|§C1.5.7]] Duality Squares to −1 on Antisymmetric Tensors.
+> - Derivation of Theorem [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-4|§C1.8.4]] E ± iB: the Self-Dual Halves of F, steps 1–4; Theorem [[§C1.5 Vectors, Tensors and Index Notation#^thm-c1-5-8|§C1.5.8]] Duality Squares to −1 on Antisymmetric Tensors.
 
 ### [A] Lecture 1's boost of E_x ★★
 Under the active boost along $z$, $E'_x = F'_{01} = \Lambda_0{}^0\Lambda_1{}^1F_{01} + \Lambda_0{}^3\Lambda_1{}^1F_{31} = \gamma(E_x + vB_y)$; the slide's $\gamma(E_x - vB_y)$ is the passive sign, see Example [[§C1.8 Relativistic Electrodynamics in Index Form#^ex-c1-8-1|§C1.8.1]] The Lecture's Boost Example, Done with the Active Boost and [[§C1.8 Relativistic Electrodynamics in Index Form#^cau-c1-8-2|§C1.8, Caution: The sign of the v × B term]]. *Source: Lecture 1 (Aug 31), slide "Example: Relativistic Electrodynamics" · the user's notes Ch. 1 §1.7*
@@ -501,7 +501,7 @@ Under the active boost along $z$, $E'_x = F'_{01} = \Lambda_0{}^0\Lambda_1{}^1F_
 > - Example [[§C1.8 Relativistic Electrodynamics in Index Form#^ex-c1-8-1|§C1.8.1]] The Lecture's Boost Example, Done with the Active Boost (one computation); [[§C1.4 The Lorentz Group#^cau-c1-4-1|§C1.4, Caution: Active and passive readings]]; Definition [[§C1.4 The Lorentz Group#^def-c1-4-2|§C1.4.2]] Active Rotation and Boost.
 
 ### [B] The SI–Heaviside–Lorentz dictionary ★
-$\mathbf E_{\rm HL} = \sqrt{\varepsilon_0}\mathbf E_{\rm SI}$, $\mathbf B_{\rm HL} = \mathbf B_{\rm SI}/\sqrt{\mu_0}$, $q_{\rm HL} = q_{\rm SI}/\sqrt{\varepsilon_0}$ turn SI electrodynamics into the rationalized form with $\alpha = e^2/4\pi\hbar c$, see Theorem [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-5|§C1.8.5]] The SI–Heaviside–Lorentz Dictionary. *Source: the user's pre-course notes §1.2; dictionary derived in the vault*
+$\mathbf E_{\rm HL} = \sqrt{\varepsilon_0}\mathbf E_{\rm SI}$, $\mathbf B_{\rm HL} = \mathbf B_{\rm SI}/\sqrt{\mu_0}$, $q_{\rm HL} = q_{\rm SI}/\sqrt{\varepsilon_0}$ turn SI electrodynamics into the rationalized form with $\alpha = e^2/4\pi\hbar c$, see Theorem [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-7|§C1.8.7]] The SI–Heaviside–Lorentz Dictionary. *Source: the user's pre-course notes §1.2; dictionary derived in the vault*
 
 ^nd-thm-c1-8-5
 
@@ -512,7 +512,7 @@ $\mathbf E_{\rm HL} = \sqrt{\varepsilon_0}\mathbf E_{\rm SI}$, $\mathbf B_{\rm H
 
 > [!tip]- Hints: route in the notes
 > - Technique: K8
-> - Derivation of Theorem [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-5|§C1.8.5]] The SI–Heaviside–Lorentz Dictionary, steps 1–5.
+> - Derivation of Theorem [[§C1.8 Relativistic Electrodynamics in Index Form#^thm-c1-8-7|§C1.8.7]] The SI–Heaviside–Lorentz Dictionary, steps 1–5.
 
 ### [A] Checking that boosts and rotations are Lorentz, and that products are ★★
 **[class exercise, Lecture 1]** The boost $B_z(\eta)$ satisfies $\Lambda^{\mathsf T}g\Lambda = g$ by $\cosh^2 - \sinh^2 = 1$ (done on the slide); the rotation "you can check in much the same way" (transcript: "it's actually easier"); a product of two Lorentz matrices is Lorentz. Homes: Definition [[§C1.4 The Lorentz Group#^def-c1-4-1|§C1.4.1]] Lorentz Transformation, Active Reading, Definition [[§C1.4 The Lorentz Group#^def-c1-4-3|§C1.4.3]] Rapidity, Definition [[§CB.1 Matrix Lie Groups, the Exponential Map and Lie Algebras#^def-cb-1-1|§CB.1.1]] Matrix Groups (the group property itself is Relativity's, REL Theorem §B1.2.3, outside the QFT catalogue). *Source: Lecture 1 (Aug 31), slide "Consistency Checks" and transcript · the user's notes Ch. 1 §1.3 (Derivation "Consistency checks on the definition")*
@@ -616,7 +616,7 @@ With any number of particles, "one in, one out" happens in two orderings; at spa
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14
-> - [[§C1.3 Causal Structure and the Causality of a Single Particle#^rem-c1-3-3|§C1.3, Remark: How field theory repairs causality]]; Principle [[§C4.5 Microcausality and the Commutator Function#^pr-c4-5-1|§C4.5.1]] Microcausality, Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Forward and Backward Amplitudes; orbits Theorem [[§C1.4 The Lorentz Group#^thm-c1-4-4|§C1.4.4]] Parity and Time Reversal Permute the Orbits, part 3.
+> - [[§C1.3 Causal Structure and the Causality of a Single Particle#^rem-c1-3-3|§C1.3, Remark: How field theory repairs causality]]; Principle [[§C4.5 Microcausality and the Commutator Function#^pr-c4-5-1|§C4.5.1]] Microcausality, Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Forward and Backward Amplitudes; orbits Theorem [[§C1.4 The Lorentz Group#^thm-c1-4-4|§C1.4.4]] Parity and Time Reversal Permute the Orbits, part 3.
 
 ## Derivations T2
 
@@ -771,10 +771,10 @@ A variation is $\phi_a \to \phi_a + \varepsilon\eta_a$ with $\eta$ a test functi
 - [ ] Q4 **[why]** Why must variations vanish near the boundary of $R$, and why "at the same point"?
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^rem-c2-2-2|§C2.2, Remark: The functional derivative is a distribution]]; test functions Definition [[§CA.2 Generalized Functions#^def-ca-2-1|§CA.2.1]] Test Functions: the Spaces 𝒟 and 𝒮.
+> - [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^lem-c2-2-2|Lemma §C2.2.2]]; test functions Definition [[§CA.2 Generalized Functions#^def-ca-2-1|§CA.2.1]] Test Functions: the Spaces 𝒟 and 𝒮.
 
 ### [B] Stationary action for fields
-A configuration is a classical solution exactly when $\delta S_R[\phi; \eta] = 0$ for every test function $\eta$ supported inside every bounded region $R$, see Principle [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^pr-c2-2-3|§C2.2.3]] Stationary Action for Fields. *Source: Lecture 3 (Sep 9), slide "Lagrangean for Scalar Fields" ("Principle of least action") · the user's notes Ch. 3 §3.3 · PS §2.2*
+A configuration is a classical solution exactly when $\delta S_R[\phi; \eta] = 0$ for every test function $\eta$ supported inside every bounded region $R$, see Principle [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^pr-c2-2-4|§C2.2.4]] Stationary Action for Fields. *Source: Lecture 3 (Sep 9), slide "Lagrangean for Scalar Fields" ("Principle of least action") · the user's notes Ch. 3 §3.3 · PS §2.2*
 
 ^nd-pr-c2-2-3
 
@@ -787,7 +787,7 @@ A configuration is a classical solution exactly when $\delta S_R[\phi; \eta] = 0
 > - [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-2|§C2.2, Caution: Boundary conditions are a choice]].
 
 ### [B] The free real and complex scalar fields
-$\mathcal L = \frac12\partial_\mu\phi\,\partial^\mu\phi - \frac12m^2\phi^2$ (real) and $\mathcal L = \partial_\mu\phi^\ast\partial^\mu\phi - m^2\phi^\ast\phi$ (complex, no $\frac12$), see Model [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^mod-c2-2-6|§C2.2.6]] The Free Real Scalar Field and Model [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^mod-c2-2-7|§C2.2.7]] The Free Complex Scalar Field. *Source: Lecture 2 (Sep 2), slide "Lagrangian and Action for a Scalar Field"; Lecture 3 (Sep 9), slide "Example 2: Charge Conservation" · the user's notes Ch. 2 §2.3*
+$\mathcal L = \frac12\partial_\mu\phi\,\partial^\mu\phi - \frac12m^2\phi^2$ (real) and $\mathcal L = \partial_\mu\phi^\ast\partial^\mu\phi - m^2\phi^\ast\phi$ (complex, no $\frac12$), see Model [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^mod-c2-2-7|§C2.2.7]] The Free Real Scalar Field and Model [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^mod-c2-2-8|§C2.2.8]] The Free Complex Scalar Field. *Source: Lecture 2 (Sep 2), slide "Lagrangian and Action for a Scalar Field"; Lecture 3 (Sep 9), slide "Example 2: Charge Conservation" · the user's notes Ch. 2 §2.3*
 
 ^nd-mod-c2-2-7
 
@@ -798,7 +798,7 @@ $\mathcal L = \frac12\partial_\mu\phi\,\partial^\mu\phi - \frac12m^2\phi^2$ (rea
 - [ ] Q5 **[def]** What is $m$ in the classical model, and what does it become after quantization?
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^rem-c2-2-5|§C2.2, Remark: Kinetic minus potential, read term by term]], [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^rem-c2-2-4|§C2.2, Remark: The mass parameter after quantization]]; the hidden $\frac12$: Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-8|§C2.2.8]] The Complex Field Is Two Real Fields of Equal Mass, step 3.
+> - [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^rem-c2-2-5|§C2.2, Remark: Kinetic minus potential, read term by term]], [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^rem-c2-2-4|§C2.2, Remark: The mass parameter after quantization]]; the hidden $\frac12$: Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] The Complex Field Is Two Real Fields of Equal Mass, step 3.
 
 ### [B] Canonical momentum density
 $\pi_a = \partial\mathcal L/\partial\dot\phi_a$, taken with the fields, spatial derivatives and other velocities fixed; $(\phi_a(\mathbf x), \pi_a(\mathbf x))$ on one slice are the canonical data, see Definition [[§C2.4 Hamiltonian Field Theory#^def-c2-4-1|§C2.4.1]] Canonical Momentum Density. *Source: Lecture 3 (Sep 9), slide "Hamiltonian in Field Theory" ("one per spatial point") · the user's notes Ch. 3 §3.4 · PS (2.4)*
@@ -824,7 +824,7 @@ $\mathcal H = \sum_a\pi_a\dot\phi_a - \mathcal L$ with every velocity eliminated
 - [ ] Q4 **[def]** With several fields, how many momenta and Legendre terms are there?
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.4 Hamiltonian Field Theory#^rem-c2-4-1|§C2.4, Remark: Why a Hamiltonian, and what it costs]], [[§C2.4 Hamiltonian Field Theory#^rem-c2-4-2|§C2.4, Remark: Several fields, and a non-canonical normalization]]; why $H$ is not a scalar: [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-7-1|§C2.7, Remark: Why the 00 component is the Hamiltonian density]].
+> - [[§C2.4 Hamiltonian Field Theory#^rem-c2-4-1|§C2.4, Remark: Why a Hamiltonian, and what it costs]], [[§C2.4 Hamiltonian Field Theory#^rem-c2-4-2|§C2.4, Remark: Several fields, and a non-canonical normalization]]; why $H$ is not a scalar: [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-8-1|§C2.8, Remark: Why the 00 component is the Hamiltonian density]].
 
 ### [B] Poisson bracket of field functionals
 $\{F, G\} = \sum_a\int d^3z\bigl(\frac{\delta F}{\delta\phi_a(\mathbf z)}\frac{\delta G}{\delta\pi_a(\mathbf z)} - \frac{\delta F}{\delta\pi_a(\mathbf z)}\frac{\delta G}{\delta\phi_a(\mathbf z)}\bigr)$, see Definition [[§C2.4 Hamiltonian Field Theory#^def-c2-4-3|§C2.4.3]] Poisson Bracket of Field Functionals. *Source: the user's notes Ch. 3 §3.4*
@@ -849,7 +849,7 @@ Locality: $\mathcal L(x)$ depends on the fields and finitely many derivatives at
 - [ ] Q4 **[why]** "Quantum field theory is a low energy theory; it is mostly determined by symmetry." Explain both halves.
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.3 Mass Dimension, Locality and Power Counting#^rem-c2-3-2|§C2.3, Remark: Why local terms dominate at long distances]], [[§C2.3 Mass Dimension, Locality and Power Counting#^rem-c2-3-1|§C2.3, Remark: The three principles of quantum field theory]]; the consequence: Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-6|§C2.3.6]] Symmetry and Power Counting Fix the Scalar Lagrangian.
+> - [[§C2.3 Mass Dimension, Locality and Power Counting#^ex-c2-3-4|Example §C2.3.4]], [[§C2.3 Mass Dimension, Locality and Power Counting#^rem-c2-3-1|§C2.3, Remark: The three principles of quantum field theory]]; the consequence: Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-6|§C2.3.6]] Symmetry and Power Counting Fix the Scalar Lagrangian.
 
 ### [B] Relevant, marginal and irrelevant terms
 A term $g_{\mathcal O}\mathcal O$ is relevant, marginal or irrelevant as $[g_{\mathcal O}] = 4 - [\mathcal O]$ is positive, zero or negative; irrelevant effects at energy $E$ are suppressed by $(E/\Lambda)^k$, see Definition [[§C2.3 Mass Dimension, Locality and Power Counting#^def-c2-3-1|§C2.3.1]] Relevant, Marginal and Irrelevant Terms. *Source: Lecture 2 (Sep 2), slide "Low Energy Effective Theory" · the user's notes Ch. 2 §2.4*
@@ -955,7 +955,7 @@ If the fields transform by their laws and $\mathcal L$ is a scalar, $S_{gR}[\phi
 > - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-1|§C2.2.1]] A Scalar Lagrangian Density Gives an Invariant Action, steps 1–4; Theorem [[§C1.4 The Lorentz Group#^thm-c1-4-1|§C1.4.1]] Invariant Volume Elements.
 
 ### [A] The variation commutes with derivatives ★★
-At fixed argument, $\delta(\partial_\mu\phi_a) = \partial_\mu(\delta\phi_a)$ and $\delta\mathcal L = \sum_a[\frac{\partial\mathcal L}{\partial\phi_a}\delta\phi_a + \frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}\partial_\mu(\delta\phi_a)]$, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-2|§C2.2.2]] The Variation Commutes with Derivatives. *Source: Lecture 3 (Sep 9), slide "Euler-Lagrange Equations" ("Notes: $\delta(\partial_\mu\phi) = \partial_\mu(\delta\phi)$") · the user's notes Ch. 3 §3.3*
+At fixed argument, $\delta(\partial_\mu\phi_a) = \partial_\mu(\delta\phi_a)$ and $\delta\mathcal L = \sum_a[\frac{\partial\mathcal L}{\partial\phi_a}\delta\phi_a + \frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}\partial_\mu(\delta\phi_a)]$, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-3|§C2.2.3]] The Variation Commutes with Derivatives. *Source: Lecture 3 (Sep 9), slide "Euler-Lagrange Equations" ("Notes: $\delta(\partial_\mu\phi) = \partial_\mu(\delta\phi)$") · the user's notes Ch. 3 §3.3*
 
 ^nd-thm-c2-2-2
 
@@ -966,26 +966,26 @@ At fixed argument, $\delta(\partial_\mu\phi_a) = \partial_\mu(\delta\phi_a)$ and
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-2|§C2.2.2]] The Variation Commutes with Derivatives, steps 1–3; [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^rem-c2-2-3|§C2.2, Remark: When the point moves, the variation no longer commutes with ∂]]; Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-1|§C2.7.1]] Total and Fixed-Argument Variations.
+> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-3|§C2.2.3]] The Variation Commutes with Derivatives, steps 1–3; [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-4|§C2.2, Caution: When the point moves, the variation no longer commutes with ∂]]; Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-1|§C2.8.1]] Total and Fixed-Argument Variations.
 
 ### [A] Euler–Lagrange equations for fields ★★
-$\phi$ is stationary iff $\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)} - \frac{\partial\mathcal L}{\partial\phi_a} = 0$ for each $a$; the functional derivative of $S$ is $\frac{\partial\mathcal L}{\partial\phi_a} - \partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}$, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-4|§C2.2.4]] Euler–Lagrange Equations for Fields. *Source: Lecture 3 (Sep 9), slide "Euler-Lagrange Equations" · the user's notes Ch. 3 §3.3 · PS (2.2)–(2.3)*
+$\phi$ is stationary iff $\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)} - \frac{\partial\mathcal L}{\partial\phi_a} = 0$ for each $a$; the functional derivative of $S$ is $\frac{\partial\mathcal L}{\partial\phi_a} - \partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}$, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-5|§C2.2.5]] Euler–Lagrange Equations for Fields. *Source: Lecture 3 (Sep 9), slide "Euler-Lagrange Equations" · the user's notes Ch. 3 §3.3 · PS (2.2)–(2.3)*
 
 ^nd-thm-c2-2-4
 
 - [ ] Q1 **[state]** State the Euler–Lagrange equations and the functional derivative of the action.
 - [ ] Q2 Differentiate $S_R[\phi + \varepsilon\eta]$ at $\varepsilon = 0$. Why may the derivative pass under the integral?
-- [ ] Q3 Use the product rule on $\Pi^\mu_a\partial_\mu\eta_a$. Which total derivative appears?
+- [ ] Q3 Use the product rule on $\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}\partial_\mu\eta_a$. Which total derivative appears?
 - [ ] Q4 Why does the boundary term vanish (Lecture 3: "we can impose boundary conditions so $\delta\phi = 0$ on the boundary")?
 - [ ] Q5 Localize: why does $\int E_a\eta_a = 0$ for all test functions force $E_a = 0$ pointwise?
 - [ ] Q6 **[why]** "Each step of the derivation is relativistically invariant" (Lecture 3). Why is that, and why is there one equation per real component?
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-4|§C2.2.4]] Euler–Lagrange Equations for Fields, steps 1–7; [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-2|§C2.2, Caution: Boundary conditions are a choice]].
+> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-5|§C2.2.5]] Euler–Lagrange Equations for Fields, steps 1–7; [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-2|§C2.2, Caution: Boundary conditions are a choice]].
 
 ### [B] A total divergence does not change the field equations ★
-$\mathcal L$ and $\mathcal L + \partial_\mu K^\mu$ (local $K$) have the same first variation and the same stationary configurations; for $K^\mu(\phi, x)$ the Euler–Lagrange expressions coincide identically, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-5|§C2.2.5]] A Total Divergence Does Not Change the Field Equations. *Source: PS §2.2 p. 17 · Lecture 3 (Sep 9), slide "Noether's Theorem" ("L is invariant up to a total derivative")*
+$\mathcal L$ and $\mathcal L + \partial_\mu K^\mu$ (local $K$) have the same first variation and the same stationary configurations; for $K^\mu(\phi, x)$ the Euler–Lagrange expressions coincide identically, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-6|§C2.2.6]] A Total Divergence Does Not Change the Field Equations. *Source: PS §2.2 p. 17 · Lecture 3 (Sep 9), slide "Noether's Theorem" ("L is invariant up to a total derivative")*
 
 ^nd-thm-c2-2-5
 
@@ -997,10 +997,10 @@ $\mathcal L$ and $\mathcal L + \partial_\mu K^\mu$ (local $K$) have the same fir
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-5|§C2.2.5]] A Total Divergence Does Not Change the Field Equations, steps 1–4; [[§C2.5 Noether's Theorem#^rem-c2-5-5|§C2.5, Remark: Why a total derivative is allowed]].
+> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-6|§C2.2.6]] A Total Divergence Does Not Change the Field Equations, steps 1–4; [[§C2.6 Noether's Theorem#^thm-c2-6-1|Corollary §C2.6.1]].
 
 ### [A] The Klein–Gordon equation from its Lagrangian ★★
-For $\mathcal L = \frac12\partial_\mu\phi\,\partial^\mu\phi - \frac12m^2\phi^2$: $\partial\mathcal L/\partial\phi = -m^2\phi$, $\partial\mathcal L/\partial(\partial_\mu\phi) = \partial^\mu\phi$, and the Euler–Lagrange equation is $(\partial^2 + m^2)\phi = 0$, see Model [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^mod-c2-2-6|§C2.2.6]] The Free Real Scalar Field and [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-3|§C2.2, Caution: Rename the dummy index before differentiating]]. *Source: Lecture 3 (Sep 9), slide "Example: the Scalar Field" · the user's notes Ch. 3 §3.3 · **[class exercise, Lecture 3]**: "you double check" the derivative of the kinetic term (with Q4 of the four-vector derivatives entry)*
+For $\mathcal L = \frac12\partial_\mu\phi\,\partial^\mu\phi - \frac12m^2\phi^2$: $\partial\mathcal L/\partial\phi = -m^2\phi$, $\partial\mathcal L/\partial(\partial_\mu\phi) = \partial^\mu\phi$, and the Euler–Lagrange equation is $(\partial^2 + m^2)\phi = 0$, see Model [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^mod-c2-2-7|§C2.2.7]] The Free Real Scalar Field and [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-3|§C2.2, Caution: Rename the dummy index before differentiating]]. *Source: Lecture 3 (Sep 9), slide "Example: the Scalar Field" · the user's notes Ch. 3 §3.3 · **[class exercise, Lecture 3]**: "you double check" the derivative of the kinetic term (with Q4 of the four-vector derivatives entry)*
 
 ^nd-mod-c2-2-6
 
@@ -1012,7 +1012,7 @@ For $\mathcal L = \frac12\partial_\mu\phi\,\partial^\mu\phi - \frac12m^2\phi^2$:
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-3|§C2.2, Caution: Rename the dummy index before differentiating]] (the "act of hygiene"); Theorem [[§C1.6 Calculus with Indices#^thm-c1-6-4|§C1.6.4]] Derivatives with Respect to a Four-Vector, part 3; Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-4|§C2.2.4]] Euler–Lagrange Equations for Fields.
+> - [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^cau-c2-2-3|§C2.2, Caution: Rename the dummy index before differentiating]] (the "act of hygiene"); Theorem [[§C1.6 Calculus with Indices#^thm-c1-6-4|§C1.6.4]] Derivatives with Respect to a Four-Vector, part 3; Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-5|§C2.2.5]] Euler–Lagrange Equations for Fields.
 
 ### [PS] The dilaton's nonlinear field equation
 $\mathcal L = -f^2e^{-2\tau}(\partial\tau)^2$ gives $\partial^2\tau = (\partial\tau)^2$, see Example [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^ex-c2-2-1|§C2.2.1]] A Nonlinear Field Equation: the Dilaton. *Source: PS2 Problem 1(b)*
@@ -1029,7 +1029,7 @@ $\mathcal L = \frac12(\partial\phi)^2 - \frac12m^2\phi^2 - \frac{\lambda}{3!}\ph
 → drilled as [[PHY 513 PS Drill#^ps7-1-b|PS7.1(b)]]
 
 ### [B] The complex field is two real fields of equal mass ★
-With $\phi = (\phi_1 + i\phi_2)/\sqrt2$, $\partial_\mu\phi^\ast\partial^\mu\phi - m^2\phi^\ast\phi = \sum_j[\frac12(\partial\phi_j)^2 - \frac12m^2\phi_j^2]$, and the phase $e^{i\alpha}$ is the rotation of $(\phi_1, \phi_2)$ by $\alpha$, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-8|§C2.2.8]] The Complex Field Is Two Real Fields of Equal Mass. *Source: the user's notes Ch. 2 §2.3 · PS §2.2 p. 18*
+With $\phi = (\phi_1 + i\phi_2)/\sqrt2$, $\partial_\mu\phi^\ast\partial^\mu\phi - m^2\phi^\ast\phi = \sum_j[\frac12(\partial\phi_j)^2 - \frac12m^2\phi_j^2]$, and the phase $e^{i\alpha}$ is the rotation of $(\phi_1, \phi_2)$ by $\alpha$, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] The Complex Field Is Two Real Fields of Equal Mass. *Source: the user's notes Ch. 2 §2.3 · PS §2.2 p. 18*
 
 ^nd-thm-c2-2-8
 
@@ -1042,10 +1042,10 @@ With $\phi = (\phi_1 + i\phi_2)/\sqrt2$, $\partial_\mu\phi^\ast\partial^\mu\phi 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-8|§C2.2.8]] The Complex Field Is Two Real Fields of Equal Mass, steps 1–4.
+> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] The Complex Field Is Two Real Fields of Equal Mass, steps 1–4.
 
 ### [B] Field and conjugate as independent variables ★
-With $\partial/\partial\phi = \frac1{\sqrt2}(\partial_1 - i\partial_2)$ and $\partial/\partial\phi^\ast = \frac1{\sqrt2}(\partial_1 + i\partial_2)$, the two real Euler–Lagrange equations hold iff $\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi^\ast)} - \frac{\partial\mathcal L}{\partial\phi^\ast} = 0$ (and its conjugate), see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] Field and Conjugate as Independent Variables. *Source: the user's notes Ch. 2 §2.3, Ch. 3 §3.3 · PS §2.2 p. 18*
+With $\partial/\partial\phi = \frac1{\sqrt2}(\partial_1 - i\partial_2)$ and $\partial/\partial\phi^\ast = \frac1{\sqrt2}(\partial_1 + i\partial_2)$, the two real Euler–Lagrange equations hold iff $\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi^\ast)} - \frac{\partial\mathcal L}{\partial\phi^\ast} = 0$ (and its conjugate), see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-10|§C2.2.10]] Field and Conjugate as Independent Variables. *Source: the user's notes Ch. 2 §2.3, Ch. 3 §3.3 · PS §2.2 p. 18*
 
 ^nd-thm-c2-2-9
 
@@ -1058,7 +1058,7 @@ With $\partial/\partial\phi = \frac1{\sqrt2}(\partial_1 - i\partial_2)$ and $\pa
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] Field and Conjugate as Independent Variables, steps 1–5.
+> - Derivation of Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-10|§C2.2.10]] Field and Conjugate as Independent Variables, steps 1–5.
 
 ### [A] The action is dimensionless ★★
 In natural units $[S] = 0$, so $[\mathcal L] = d$, i.e. $[\mathcal L] = 4$ in four dimensions, see Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-1|§C2.3.1]] The Action Is Dimensionless. *Source: Lecture 2 (Sep 2), slides "Dimensional Analysis" ("Action in units of $\hbar$"), "Mass Dimensions" · the user's notes Ch. 2 §2.4*
@@ -1145,7 +1145,7 @@ A local, Lorentz-invariant polynomial in one real scalar with only relevant and 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K8, K14
-> - Derivation of Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-6|§C2.3.6]] Symmetry and Power Counting Fix the Scalar Lagrangian, steps 1–11; total derivatives Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-5|§C2.2.5]] A Total Divergence Does Not Change the Field Equations; [[§C2.3 Mass Dimension, Locality and Power Counting#^rem-c2-3-4|§C2.3, Remark: Why not contract one derivative with a vector, A^μ∂_μφ]].
+> - Derivation of Theorem [[§C2.3 Mass Dimension, Locality and Power Counting#^thm-c2-3-6|§C2.3.6]] Symmetry and Power Counting Fix the Scalar Lagrangian, steps 1–11; total derivatives Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-6|§C2.2.6]] A Total Divergence Does Not Change the Field Equations; [[§C2.3 Mass Dimension, Locality and Power Counting#^ex-c2-3-5|Example §C2.3.5]].
 
 ### [C] The momentum density is a functional derivative ★
 $\delta L/\delta\dot\phi_a(\mathbf x) = \pi_a(\mathbf x)$; on a lattice of cells, $p_j = \pi(\mathbf x_j)\Delta V$: $\pi$ is momentum per unit volume, see Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-1|§C2.4.1]] The Momentum Density Is a Functional Derivative. *Source: PS §2.2 p. 16 · the user's notes Ch. 3 §3.4*
@@ -1194,7 +1194,7 @@ Stationarity of $\int d^4x(\sum\pi_a\dot\phi_a - \mathcal H)$ gives $\dot\phi_a 
 - [ ] Q6 **[why]** For the free real field, which term of $\dot\pi$ couples neighbouring points?
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-4|§C2.4.4]] Hamilton's Equations for Fields, steps 1–8; Example [[§C2.4 Hamiltonian Field Theory#^ex-c2-4-1|§C2.4.1]] Hamilton's Equations of the Free Real Field.
+> - Derivation of Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-4|§C2.4.4]] Hamilton's Equations for Fields, steps 1–8; Example [[§C2.4 Hamiltonian Field Theory#^ex-c2-4-2|§C2.4.2]] Hamilton's Equations of the Free Real Field.
 
 ### [C] Fundamental Poisson brackets of fields ★
 $\{\phi_a(f), \pi_b(g)\} = \delta_{ab}\int fg$, others zero; in kernel form $\{\phi_a(\mathbf x), \pi_b(\mathbf y)\} = \delta_{ab}\delta^3(\mathbf x - \mathbf y)$; for the complex field $\{\phi, \pi\} = \{\phi^\ast, \pi^\ast\} = \delta^3$, $\{\phi, \pi^\ast\} = 0$, see Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-5|§C2.4.5]] Fundamental Brackets of Fields. *Source: the user's notes Ch. 3 §3.4*
@@ -1228,7 +1228,7 @@ $dF/dt = \{F, H\}$ for functionals without explicit time dependence; in particul
 ## Definitions and conventions T4
 
 ### [B] The instances of δ
-$\delta\phi$ (arbitrary variation at fixed $x$), $\alpha\Delta\phi$ (symmetry variation at fixed $x$), $\delta x^\mu$ (displacement), $\bar\delta\phi = \phi'(x) - \phi(x)$, the total change $\phi'(x') - \phi(x)$, and derived $\delta(\partial\phi)$, $\delta\mathcal L$, $\delta S$, see Definition [[§C2.5 Noether's Theorem#^def-c2-5-1|§C2.5.1]] The Instances of δ. *Source: the user's notes Ch. 3 §3.5 · Yu §1.7.1*
+$\delta\phi$ (arbitrary variation at fixed $x$), $\alpha\Delta\phi$ (symmetry variation at fixed $x$), $\delta x^\mu$ (displacement), $\bar\delta\phi = \phi'(x) - \phi(x)$, the total change $\phi'(x') - \phi(x)$, and derived $\delta(\partial\phi)$, $\delta\mathcal L$, $\delta S$, see Definition [[§C2.5 Continuous Transformations and Their Generators#^def-c2-5-1|§C2.5.1]] The Instances of δ. *Source: the user's notes Ch. 3 §3.5 · Yu §1.7.1*
 
 ^nd-def-c2-5-1
 
@@ -1237,10 +1237,10 @@ $\delta\phi$ (arbitrary variation at fixed $x$), $\alpha\Delta\phi$ (symmetry va
 - [ ] Q3 **[why]** In the lecture's Noether theorem the point never moves. Which instance is $\alpha\Delta\phi$ then?
 
 > [!tip]- Hints: route in the notes
-> - Definition [[§C2.5 Noether's Theorem#^def-c2-5-1|§C2.5.1]] The Instances of δ; Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-1|§C2.7.1]] Total and Fixed-Argument Variations; [[§C2.5 Noether's Theorem#^rem-c2-5-4|§C2.5, Remark: Why the variation passes inside the derivative]].
+> - Definition [[§C2.5 Continuous Transformations and Their Generators#^def-c2-5-1|§C2.5.1]] The Instances of δ; Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-1|§C2.8.1]] Total and Fixed-Argument Variations; [[§C2.5 Continuous Transformations and Their Generators#^thm-c2-5-3|Corollary §C2.5.3]].
 
 ### [B] Continuous transformation, generator, symmetry variation
-A continuous transformation is a family labelled by global, infinitesimal parameters $\alpha^a$; its generators are $\Delta_a\phi_i = \partial\phi'_i(x)/\partial\alpha^a|_0$, and the symmetry variation is $\delta\phi_i = \alpha^a\Delta_a\phi_i$, see Definition [[§C2.5 Noether's Theorem#^def-c2-5-2|§C2.5.2]] Continuous Transformation; Parameters, Definition [[§C2.5 Noether's Theorem#^def-c2-5-3|§C2.5.3]] Generator of a Continuous Transformation and Definition [[§C2.5 Noether's Theorem#^def-c2-5-4|§C2.5.4]] Symmetry Variation. *Source: Lecture 3 (Sep 9), slide "Noether's Theorem" ("$\phi \to \phi + \alpha\Delta\phi$") · the user's notes Ch. 3 §3.5 · PS (2.9)*
+A continuous transformation is a family labelled by global, infinitesimal parameters $\alpha^a$; its generators are $\Delta_a\phi_i = \partial\phi'_i(x)/\partial\alpha^a|_0$, and the symmetry variation is $\delta\phi_i = \alpha^a\Delta_a\phi_i$, see Definition [[§C2.5 Continuous Transformations and Their Generators#^def-c2-5-2|§C2.5.2]] Continuous Transformation; Parameters, Definition [[§C2.5 Continuous Transformations and Their Generators#^def-c2-5-3|§C2.5.3]] Generator of a Continuous Transformation and Definition [[§C2.5 Continuous Transformations and Their Generators#^def-c2-5-4|§C2.5.4]] Symmetry Variation. *Source: Lecture 3 (Sep 9), slide "Noether's Theorem" ("$\phi \to \phi + \alpha\Delta\phi$") · the user's notes Ch. 3 §3.5 · PS (2.9)*
 
 ^nd-def-c2-5-4
 
@@ -1250,10 +1250,10 @@ A continuous transformation is a family labelled by global, infinitesimal parame
 - [ ] Q4 **[why]** Why is nothing lost by working to first order in $\alpha$?
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.5 Noether's Theorem#^rem-c2-5-1|§C2.5, Remark: δ and Δ side by side, and why only first order]], [[§C2.5 Noether's Theorem#^rem-c2-5-2|§C2.5, Remark: The sign of a parameter is a convention]]; Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-3|§C2.5.3]] The First-Order Test Decides the Whole Family.
+> - [[§C2.5 Continuous Transformations and Their Generators#^rem-c2-5-1|§C2.5, Remark: δ and Δ side by side, and why only first order]], [[§C2.5 Continuous Transformations and Their Generators#^cau-c2-5-1|§C2.5, Caution: The sign of a parameter is a convention]]; Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-2|§C2.6.2]] The First-Order Test Decides the Whole Family.
 
 ### [B] Symmetry of the action; the vector 𝒥
-A continuous transformation is a symmetry if, for every configuration, $\delta\mathcal L = \alpha^a\partial_\mu\mathcal J^\mu_a$; this defines $\mathcal J$, and the test has three outcomes: $\delta\mathcal L = 0$ ($\mathcal J = 0$), a nonzero divergence, or not a divergence, see Definition [[§C2.5 Noether's Theorem#^def-c2-5-5|§C2.5.5]] Symmetry of the Action; the Vector 𝒥. *Source: Lecture 3 (Sep 9), slide "Noether's Theorem" ("L is invariant up to a total derivative … The total derivative defines $J^\mu(x)$") · the user's notes Ch. 3 §3.5 · PS (2.10)*
+A continuous transformation is a symmetry if, for every configuration, $\delta\mathcal L = \alpha^a\partial_\mu\mathcal J^\mu_a$; this defines $\mathcal J$, and the test has three outcomes: $\delta\mathcal L = 0$ ($\mathcal J = 0$), a nonzero divergence, or not a divergence, see Definition [[§C2.6 Noether's Theorem#^def-c2-6-1|§C2.6.1]] Symmetry of the Action; the Vector 𝒥. *Source: Lecture 3 (Sep 9), slide "Noether's Theorem" ("L is invariant up to a total derivative … The total derivative defines $J^\mu(x)$") · the user's notes Ch. 3 §3.5 · PS (2.10)*
 
 ^nd-def-c2-5-5
 
@@ -1263,10 +1263,10 @@ A continuous transformation is a symmetry if, for every configuration, $\delta\m
 - [ ] Q4 **[why]** Must the test hold on solutions only, or for every configuration? Why does it matter?
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.5 Noether's Theorem#^rem-c2-5-5|§C2.5, Remark: Why a total derivative is allowed]], [[§C2.5 Noether's Theorem#^rem-c2-5-10|§C2.5, Remark: The three outcomes of the test and their currents]].
+> - [[§C2.6 Noether's Theorem#^thm-c2-6-1|Corollary §C2.6.1]], [[§C2.6 Noether's Theorem#^rem-c2-6-4|§C2.6, Remark: The three outcomes of the test and their currents]].
 
 ### [B] Charge density and Noether charge
-$\rho = j^0$, $Q_V(t) = \int_Vd^3x\,j^0$, $Q = \int d^3x\,j^0$, one charge per parameter, see Definition [[§C2.6 Conserved Charges and Internal Symmetries#^def-c2-6-1|§C2.6.1]] Charge Density and Definition [[§C2.6 Conserved Charges and Internal Symmetries#^def-c2-6-2|§C2.6.2]] Noether Charge. *Source: Lecture 3 (Sep 9), slide "Noether's Charge" · the user's notes Ch. 3 §3.5 · PS (2.13)*
+$\rho = j^0$, $Q_V(t) = \int_Vd^3x\,j^0$, $Q = \int d^3x\,j^0$, one charge per parameter, see Definition [[§C2.7 Conserved Charges and Internal Symmetries#^def-c2-7-1|§C2.7.1]] Charge Density and Definition [[§C2.7 Conserved Charges and Internal Symmetries#^def-c2-7-2|§C2.7.2]] Noether Charge. *Source: Lecture 3 (Sep 9), slide "Noether's Charge" · the user's notes Ch. 3 §3.5 · PS (2.13)*
 
 ^nd-def-c2-6-2
 
@@ -1275,10 +1275,10 @@ $\rho = j^0$, $Q_V(t) = \int_Vd^3x\,j^0$, $Q = \int d^3x\,j^0$, one charge per p
 - [ ] Q3 **[conv]** The Lecture 3 slide writes $\partial_\mu j^\mu = \partial_0j^0 - \vec\nabla\cdot\vec j$. What is the correct sign, and does the conclusion change?
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-1|§C2.6, Caution: The sign in the slides' continuity equation]]; Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-1|§C2.6.1]] Continuity Equation and Conservation of the Charge; the shift charge Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-1|§C2.6.1]] Shift Symmetry of the Massless Field, item 6.
+> - [[§C2.7 Conserved Charges and Internal Symmetries#^cau-c2-7-1|§C2.7, Caution: The sign in the slides' continuity equation]]; Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-1|§C2.7.1]] Continuity Equation and Conservation of the Charge; the shift charge Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-1|§C2.7.1]] Shift Symmetry of the Massless Field, item 6.
 
 ### [B] Symmetry of a transformation that moves the point
-$x \to x + \delta x$, $\phi'_a(x') = \phi_a(x) + \delta\phi_a$ is a symmetry if $\int_{R'}d^4x'\,\mathcal L'(x') = \int_Rd^4x\,\mathcal L(x)$ to first order for every region and configuration, see Definition [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^def-c2-7-1|§C2.7.1]] Symmetry of a Transformation That Moves the Point. *Source: Yu §1.7.1 · the user's notes Ch. 3 §3.5*
+$x \to x + \delta x$, $\phi'_a(x') = \phi_a(x) + \delta\phi_a$ is a symmetry if $\int_{R'}d^4x'\,\mathcal L'(x') = \int_Rd^4x\,\mathcal L(x)$ to first order for every region and configuration, see Definition [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^def-c2-8-1|§C2.8.1]] Symmetry of a Transformation That Moves the Point. *Source: Yu §1.7.1 · the user's notes Ch. 3 §3.5*
 
 ^nd-def-c2-7-1
 
@@ -1287,10 +1287,10 @@ $x \to x + \delta x$, $\phi'_a(x') = \phi_a(x) + \delta\phi_a$ is a symmetry if 
 - [ ] Q3 **[why]** Why is the region also transformed, $R \to R'$?
 
 > [!tip]- Hints: route in the notes
-> - Definition [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^def-c2-7-1|§C2.7.1]] Symmetry of a Transformation That Moves the Point; Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-2|§C2.7.2]] The Volume Element to First Order.
+> - Definition [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^def-c2-8-1|§C2.8.1]] Symmetry of a Transformation That Moves the Point; Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-2|§C2.8.2]] The Volume Element to First Order.
 
 ### [B] Canonical energy–momentum tensor
-$T^\mu{}_\nu = \sum_a\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}\partial_\nu\phi_a - \delta^\mu{}_\nu\mathcal L$, $T^{\mu\nu} = g^{\nu\rho}T^\mu{}_\rho$; $\mu$ the current index, $\nu$ the translation, $a$ the field component, see Definition [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^def-c2-7-2|§C2.7.2]] Canonical Energy–Momentum Tensor. *Source: Lecture 3 (Sep 9), slide "Example 3: Spacetime Translation" · the user's notes Ch. 3 §3.5 · PS (2.17)*
+$T^\mu{}_\nu = \sum_a\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}\partial_\nu\phi_a - \delta^\mu{}_\nu\mathcal L$, $T^{\mu\nu} = g^{\nu\rho}T^\mu{}_\rho$; $\mu$ the current index, $\nu$ the translation, $a$ the field component, see Definition [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^def-c2-8-2|§C2.8.2]] Canonical Energy–Momentum Tensor. *Source: Lecture 3 (Sep 9), slide "Example 3: Spacetime Translation" · the user's notes Ch. 3 §3.5 · PS (2.17)*
 
 ^nd-def-c2-7-2
 
@@ -1299,10 +1299,10 @@ $T^\mu{}_\nu = \sum_a\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}\par
 - [ ] Q3 **[why]** When is $T^{\mu\nu}$ a Lorentz tensor, and when is the canonical one symmetric?
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^cau-c2-7-1|§C2.7, Caution: One picture at a time; the sign of the displacement]]; the table of canonical tensors [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-7-3|§C2.7, Remark: The canonical tensor of the standard fields]].
+> - [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^cau-c2-8-1|§C2.8, Caution: One picture at a time; the sign of the displacement]]; the table of canonical tensors [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-10|Corollary §C2.8.10]].
 
 ### [B] Lorentz charges, angular momentum and boost charges
-$J^{\nu\rho} = \int d^3x\,\mathcal M^{0\nu\rho} = L^{\nu\rho} + S^{\nu\rho}$, see Definition [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^def-c2-8-1|§C2.8.1]] Lorentz Charges; Orbital and Spin Parts; $J^i = \frac12\varepsilon_{ijk}J^{jk}$, $\mathbf J = (J^{23}, J^{31}, J^{12})$; boost charges $K^i = J^{i0}$, see Definition [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^def-c2-8-2|§C2.8.2]] Angular Momentum and Boost Charges. *Source: the user's notes Ch. 3 §3.5 · Yu §1.7.3*
+$J^{\nu\rho} = \int d^3x\,\mathcal M^{0\nu\rho} = L^{\nu\rho} + S^{\nu\rho}$, see Definition [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^def-c2-9-1|§C2.9.1]] Lorentz Charges; Orbital and Spin Parts; $J^i = \frac12\varepsilon_{ijk}J^{jk}$, $\mathbf J = (J^{23}, J^{31}, J^{12})$; boost charges $K^i = J^{i0}$, see Definition [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^def-c2-9-2|§C2.9.2]] Angular Momentum and Boost Charges. *Source: the user's notes Ch. 3 §3.5 · Yu §1.7.3*
 
 ^nd-def-c2-8-1
 
@@ -1311,12 +1311,12 @@ $J^{\nu\rho} = \int d^3x\,\mathcal M^{0\nu\rho} = L^{\nu\rho} + S^{\nu\rho}$, se
 - [ ] Q3 **[conv]** How do Yu's $I^{\mu\nu}$, $J^{\mu\nu\rho}$, $\Theta^{\mu\nu}$ correspond to the notes' $S^{\mu\nu}$, $\mathcal M^{\mu\nu\rho}$, $T_B^{\mu\nu}$?
 
 > [!tip]- Hints: route in the notes
-> - [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^cau-c2-8-1|§C2.8, Caution: Notation in Yu and in the conventions table]]; register row "Lorentz transformations".
+> - [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^cau-c2-9-1|§C2.9, Caution: Notation in Yu and in the conventions table]]; register row "Lorentz transformations".
 
 ## Derivations T4
 
 ### [A] Generators of the standard transformations ★★
-Shift $\Delta\phi = 1$; phase $\Delta\phi = i\phi$, $\Delta\phi^\ast = -i\phi^\ast$; rotation of two real fields $\Delta\phi_1 = -\phi_2$, $\Delta\phi_2 = \phi_1$; translation $x \to x - a$, $\Delta_\nu\phi = \partial_\nu\phi$; Lorentz $\frac12\omega_{\mu\nu}(x^\mu\partial^\nu - x^\nu\partial^\mu)\phi$; scale $\phi + x^\mu\partial_\mu\phi$; and $\Delta(\partial_\mu\phi) = \partial_\mu(\Delta\phi)$, see Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-1|§C2.5.1]] Generators of the Standard Transformations. *Source: Lecture 3 (Sep 9), slides "Example 1: Field Translation", "Example 2: Charge Conservation", "Example 3: Spacetime Translation" · the user's notes Ch. 3 §3.5*
+Shift $\Delta\phi = 1$; phase $\Delta\phi = i\phi$, $\Delta\phi^\ast = -i\phi^\ast$; rotation of two real fields $\Delta\phi_1 = -\phi_2$, $\Delta\phi_2 = \phi_1$; translation $x \to x - a$, $\Delta_\nu\phi = \partial_\nu\phi$; Lorentz $\frac12\omega_{\mu\nu}(x^\mu\partial^\nu - x^\nu\partial^\mu)\phi$; scale $\phi + x^\mu\partial_\mu\phi$; and $\Delta(\partial_\mu\phi) = \partial_\mu(\Delta\phi)$, see Theorem [[§C2.5 Continuous Transformations and Their Generators#^thm-c2-5-2|§C2.5.2]] Generators of the Standard Transformations. *Source: Lecture 3 (Sep 9), slides "Example 1: Field Translation", "Example 2: Charge Conservation", "Example 3: Spacetime Translation" · the user's notes Ch. 3 §3.5*
 
 ^nd-thm-c2-5-1
 
@@ -1329,10 +1329,10 @@ Shift $\Delta\phi = 1$; phase $\Delta\phi = i\phi$, $\Delta\phi^\ast = -i\phi^\a
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Derivation of Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-1|§C2.5.1]] Generators of the Standard Transformations, steps 1–8; [[§C2.5 Noether's Theorem#^rem-c2-5-3|§C2.5, Remark: What step 1 does not decide]].
+> - Derivation of Theorem [[§C2.5 Continuous Transformations and Their Generators#^thm-c2-5-2|§C2.5.2]] Generators of the Standard Transformations, steps 1–8; [[§C2.5 Continuous Transformations and Their Generators#^cau-c2-5-2|§C2.5, Caution: A generator is not yet a symmetry]].
 
 ### [A] Two routes to δℒ ★★
-$\delta\mathcal L$ at fixed $x$ is given by substituting the transformed fields (finite or truncated) or by the chain rule $\alpha^a\sum_i[\frac{\partial\mathcal L}{\partial\phi_i}\Delta_a\phi_i + \frac{\partial\mathcal L}{\partial(\partial_\mu\phi_i)}\partial_\mu\Delta_a\phi_i]$, summed over every independent field variable; neither uses the equations of motion, see Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-2|§C2.5.2]] Two Routes to δℒ. *Source: Lecture 3 (Sep 9), slide "Noether's Theorem" ("Vary Lagrangean explicitly") · the user's notes Ch. 3 §3.5*
+$\delta\mathcal L$ at fixed $x$ is given by substituting the transformed fields (finite or truncated) or by the chain rule $\alpha^a\sum_i[\frac{\partial\mathcal L}{\partial\phi_i}\Delta_a\phi_i + \frac{\partial\mathcal L}{\partial(\partial_\mu\phi_i)}\partial_\mu\Delta_a\phi_i]$, summed over every independent field variable; neither uses the equations of motion, see Theorem [[§C2.5 Continuous Transformations and Their Generators#^thm-c2-5-4|§C2.5.4]] Two Routes to δℒ. *Source: Lecture 3 (Sep 9), slide "Noether's Theorem" ("Vary Lagrangean explicitly") · the user's notes Ch. 3 §3.5*
 
 ^nd-thm-c2-5-2
 
@@ -1344,17 +1344,17 @@ $\delta\mathcal L$ at fixed $x$ is given by substituting the transformed fields 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Derivation of Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-2|§C2.5.2]] Two Routes to δℒ, steps 1–5; [[§C2.5 Noether's Theorem#^rem-c2-5-8|§C2.5, Remark: What the sum over fields runs over]].
+> - Derivation of Theorem [[§C2.5 Continuous Transformations and Their Generators#^thm-c2-5-4|§C2.5.4]] Two Routes to δℒ, steps 1–5; [[§C2.6 Noether's Theorem#^ex-c2-6-1|Example §C2.6.1]].
 
 ### [PS] δℒ for the complex scalar phase, by both routes
-$\phi \to e^{i\alpha}\phi$ leaves $\partial_\mu\phi^\ast\partial^\mu\phi - m^2\phi^\ast\phi - V(\phi^\ast\phi)$ invariant: four chain-rule terms cancel in pairs, see Example [[§C2.5 Noether's Theorem#^ex-c2-5-1|§C2.5.1]] δℒ for the Complex Scalar Phase, by Both Routes. *Source: PS2 Problem 3(c)*
+$\phi \to e^{i\alpha}\phi$ leaves $\partial_\mu\phi^\ast\partial^\mu\phi - m^2\phi^\ast\phi - V(\phi^\ast\phi)$ invariant: four chain-rule terms cancel in pairs, see Example [[§C2.5 Continuous Transformations and Their Generators#^ex-c2-5-1|§C2.5.1]] δℒ for the Complex Scalar Phase, by Both Routes. *Source: PS2 Problem 3(c)*
 
 ^nd-ex-c2-5-1
 
 → drilled as [[PHY 513 PS Drill#^ps2-3-c|PS2.3(c)]]
 
 ### [B] δℒ for the Dirac phase, by both routes ★
-For $\mathcal L = \bar\psi(i\gamma^\mu\partial_\mu - m)\psi$ and $\psi \to e^{i\alpha}\psi$, $\bar\psi \to e^{-i\alpha}\bar\psi$: route 1 gives $\delta\mathcal L = 0$ at once; route 2 needs the $\partial\mathcal L/\partial\bar\psi$ term although $\mathcal L$ has no $\partial\bar\psi$; the current is $-\bar\psi\gamma^\mu\psi$, see Example [[§C2.5 Noether's Theorem#^ex-c2-5-2|§C2.5.2]] δℒ for the Dirac Phase, by Both Routes. *Source: PS §3.4 p. 51 · the user's notes Ch. 3 §3.5, Ch. 8 · read after Model [[§C7.7 The Dirac Equation and Its Lagrangian#^mod-c7-7-3|§C7.7.3]] The Free Dirac Field*
+For $\mathcal L = \bar\psi(i\gamma^\mu\partial_\mu - m)\psi$ and $\psi \to e^{i\alpha}\psi$, $\bar\psi \to e^{-i\alpha}\bar\psi$: route 1 gives $\delta\mathcal L = 0$ at once; route 2 needs the $\partial\mathcal L/\partial\bar\psi$ term although $\mathcal L$ has no $\partial\bar\psi$; the current is $-\bar\psi\gamma^\mu\psi$, see Example [[§C2.5 Continuous Transformations and Their Generators#^ex-c2-5-2|§C2.5.2]] δℒ for the Dirac Phase, by Both Routes. *Source: PS §3.4 p. 51 · the user's notes Ch. 3 §3.5, Ch. 8 · read after Model [[§C7.7 The Dirac Equation and Its Lagrangian#^mod-c7-7-3|§C7.7.3]] The Free Dirac Field*
 
 ^nd-ex-c2-5-2
 
@@ -1366,10 +1366,10 @@ For $\mathcal L = \bar\psi(i\gamma^\mu\partial_\mu - m)\psi$ and $\psi \to e^{i\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Example [[§C2.5 Noether's Theorem#^ex-c2-5-2|§C2.5.2]] δℒ for the Dirac Phase, by Both Routes, items (a)–(d); Theorem [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-3|§C7.9.3]] The Vector Current.
+> - Example [[§C2.5 Continuous Transformations and Their Generators#^ex-c2-5-2|§C2.5.2]] δℒ for the Dirac Phase, by Both Routes, items (a)–(d); Theorem [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-3|§C7.9.3]] The Vector Current.
 
 ### [C] The first-order test decides the whole family ★
-If the first-order test holds for every configuration of a one-parameter group $T_\alpha$, then $\mathcal L[T_\alpha\phi] = \mathcal L[\phi] + \partial_\mu K^\mu_\alpha$ with $K_\alpha = \int_0^\alpha d\beta\,\mathcal J[T_\beta\phi]$; $\delta\mathcal L = 0$ for all configurations gives exact invariance, see Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-3|§C2.5.3]] The First-Order Test Decides the Whole Family. *Source: the user's notes Ch. 3 §3.5 ("finite transformations are compositions of small ones")*
+If the first-order test holds for every configuration of a one-parameter group $T_\alpha$, then $\mathcal L[T_\alpha\phi] = \mathcal L[\phi] + \partial_\mu K^\mu_\alpha$ with $K_\alpha = \int_0^\alpha d\beta\,\mathcal J[T_\beta\phi]$; $\delta\mathcal L = 0$ for all configurations gives exact invariance, see Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-2|§C2.6.2]] The First-Order Test Decides the Whole Family. *Source: the user's notes Ch. 3 §3.5 ("finite transformations are compositions of small ones")*
 
 ^nd-thm-c2-5-3
 
@@ -1380,10 +1380,10 @@ If the first-order test holds for every configuration of a one-parameter group $
 - [ ] Q5 **[why]** Why must the test hold for every configuration, not only for $\phi$?
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-3|§C2.5.3]] The First-Order Test Decides the Whole Family, steps 1–5.
+> - Derivation of Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-2|§C2.6.2]] The First-Order Test Decides the Whole Family, steps 1–5.
 
 ### [A] Noether's theorem ★★
-For a symmetry with $\mathcal J^\mu_a$, $j^\mu_a = \sum_i\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_i)}\Delta_a\phi_i - \mathcal J^\mu_a$ satisfies $\partial_\mu j^\mu_a = -\sum_i[\frac{\partial\mathcal L}{\partial\phi_i} - \partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_i)}]\Delta_a\phi_i$ off shell, hence $\partial_\mu j^\mu_a = 0$ on shell, see Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-4|§C2.5.4]] Noether's Theorem. *Source: Lecture 3 (Sep 9), slides "Noether's Theorem" (both) · the user's notes Ch. 3 §3.5 · PS (2.11)–(2.12)*
+For a symmetry with $\mathcal J^\mu_a$, $j^\mu_a = \sum_i\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_i)}\Delta_a\phi_i - \mathcal J^\mu_a$ satisfies $\partial_\mu j^\mu_a = -\sum_i[\frac{\partial\mathcal L}{\partial\phi_i} - \partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_i)}]\Delta_a\phi_i$ off shell, hence $\partial_\mu j^\mu_a = 0$ on shell, see Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-3|§C2.6.3]] Noether's Theorem. *Source: Lecture 3 (Sep 9), slides "Noether's Theorem" (both) · the user's notes Ch. 3 §3.5 · PS (2.11)–(2.12)*
 
 ^nd-thm-c2-5-4
 
@@ -1397,10 +1397,10 @@ For a symmetry with $\mathcal J^\mu_a$, $j^\mu_a = \sum_i\frac{\partial\mathcal 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Derivation of Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-4|§C2.5.4]] Noether's Theorem, steps 1–9; [[§C2.5 Noether's Theorem#^rem-c2-5-6|§C2.5, Remark: The action principle's computation, run backwards]]; P3, steps 1–5.
+> - Derivation of Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-3|§C2.6.3]] Noether's Theorem, steps 1–9; [[§C2.6 Noether's Theorem#^rem-c2-6-2|§C2.6, Remark: The action principle's computation, run backwards]]; P3, steps 1–5.
 
 ### [B] The divergence of the current when the test fails ★
-If $\delta\mathcal L = \alpha(\partial_\mu\mathcal J^\mu + X)$, the would-be current $j^\mu = \sum_i\pi^\mu_i\Delta\phi_i - \mathcal J^\mu$ has $\partial_\mu j^\mu = X$ on shell, see Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-5|§C2.5.5]] The Divergence of the Current When the Test Fails. *Source: the user's notes Ch. 3 §3.5 (Example 1 with a mass)*
+If $\delta\mathcal L = \alpha(\partial_\mu\mathcal J^\mu + X)$, the would-be current $j^\mu = \sum_i\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_i)}\Delta\phi_i - \mathcal J^\mu$ has $\partial_\mu j^\mu = X$ on shell, see Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-4|§C2.6.4]] The Divergence of the Current When the Test Fails. *Source: the user's notes Ch. 3 §3.5 (Example 1 with a mass)*
 
 ^nd-thm-c2-5-5
 
@@ -1411,10 +1411,10 @@ If $\delta\mathcal L = \alpha(\partial_\mu\mathcal J^\mu + X)$, the would-be cur
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Derivation of Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-5|§C2.5.5]] The Divergence of the Current When the Test Fails, steps 1–7; [[§C2.5 Noether's Theorem#^rem-c2-5-10|§C2.5, Remark: The three outcomes of the test and their currents]].
+> - Derivation of Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-4|§C2.6.4]] The Divergence of the Current When the Test Fails, steps 1–7; [[§C2.6 Noether's Theorem#^rem-c2-6-4|§C2.6, Remark: The three outcomes of the test and their currents]].
 
 ### [B] Continuity equation and conservation of the charge ★★
-$\partial_\mu j^\mu = 0$ is $\partial_t\rho + \nabla\cdot\mathbf j = 0$; $dQ_V/dt = -\oint_{\partial V}\mathbf j\cdot d\mathbf S$; $Q$ is constant if $|\mathbf j|$ falls off faster than $1/r^2$, see Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-1|§C2.6.1]] Continuity Equation and Conservation of the Charge. *Source: Lecture 3 (Sep 9), slide "Noether's Charge" · the user's notes Ch. 3 §3.5*
+$\partial_\mu j^\mu = 0$ is $\partial_t\rho + \nabla\cdot\mathbf j = 0$; $dQ_V/dt = -\oint_{\partial V}\mathbf j\cdot d\mathbf S$; $Q$ is constant if $|\mathbf j|$ falls off faster than $1/r^2$, see Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-1|§C2.7.1]] Continuity Equation and Conservation of the Charge. *Source: Lecture 3 (Sep 9), slide "Noether's Charge" · the user's notes Ch. 3 §3.5*
 
 ^nd-thm-c2-6-1
 
@@ -1426,10 +1426,10 @@ $\partial_\mu j^\mu = 0$ is $\partial_t\rho + \nabla\cdot\mathbf j = 0$; $dQ_V/d
 - [ ] Q6 **[why]** "Simplest setting: no flux at infinity." What fall-off is needed for $Q$, and what for moments such as $J^{\nu\rho}$?
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-1|§C2.6.1]] Continuity Equation and Conservation of the Charge, steps 1–5; [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-1|§C2.6, Caution: The sign in the slides' continuity equation]]; moments: Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-3|§C2.8.3]] The Centre of Energy Moves Uniformly.
+> - Derivation of Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-1|§C2.7.1]] Continuity Equation and Conservation of the Charge, steps 1–5; [[§C2.7 Conserved Charges and Internal Symmetries#^cau-c2-7-1|§C2.7, Caution: The sign in the slides' continuity equation]]; moments: Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-3|§C2.9.3]] The Centre of Energy Moves Uniformly.
 
 ### [B] Improvement terms ★
-For antisymmetric $B^{\nu\mu}$, $\partial_\mu\partial_\nu B^{\nu\mu} = 0$ identically, so $j + \partial_\nu B^{\nu\mu}$ is conserved with the same charge if $B^{i0}$ falls off, see Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-2|§C2.6.2]] Improvement Terms. *Source: PS2 Problem 4(d) (statement) · the user's notes Ch. 3 §3.5*
+For antisymmetric $B^{\nu\mu}$, $\partial_\mu\partial_\nu B^{\nu\mu} = 0$ identically, so $j + \partial_\nu B^{\nu\mu}$ is conserved with the same charge if $B^{i0}$ falls off, see Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-2|§C2.7.2]] Improvement Terms. *Source: PS2 Problem 4(d) (statement) · the user's notes Ch. 3 §3.5*
 
 ^nd-thm-c2-6-2
 
@@ -1440,10 +1440,10 @@ For antisymmetric $B^{\nu\mu}$, $\partial_\mu\partial_\nu B^{\nu\mu} = 0$ identi
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-2|§C2.6.2]] Improvement Terms, steps 1–4; [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-2|§C2.6, Caution: What the theorem does and does not say]].
+> - Derivation of Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-2|§C2.7.2]] Improvement Terms, steps 1–4; [[§C2.7 Conserved Charges and Internal Symmetries#^cau-c2-7-2|§C2.7, Caution: What the theorem does and does not say]].
 
 ### [A] Shift symmetry of the massless field ★★
-For $\mathcal L = \frac12(\partial\phi)^2$, $\phi \to \phi + \alpha$ has $\Delta\phi = 1$, $\mathcal J = 0$, $j^\mu = \partial^\mu\phi$, conserved by the massless equation; with a mass, $\delta\mathcal L = -\alpha m^2\phi$ is not a divergence, see Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-1|§C2.6.1]] Shift Symmetry of the Massless Field. *Source: Lecture 3 (Sep 9), slide "Example 1: Field Translation" ("Check current conservation") · the user's notes Ch. 3 §3.5*
+For $\mathcal L = \frac12(\partial\phi)^2$, $\phi \to \phi + \alpha$ has $\Delta\phi = 1$, $\mathcal J = 0$, $j^\mu = \partial^\mu\phi$, conserved by the massless equation; with a mass, $\delta\mathcal L = -\alpha m^2\phi$ is not a divergence, see Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-1|§C2.7.1]] Shift Symmetry of the Massless Field. *Source: Lecture 3 (Sep 9), slide "Example 1: Field Translation" ("Check current conservation") · the user's notes Ch. 3 §3.5*
 
 ^nd-ex-c2-6-1
 
@@ -1455,10 +1455,10 @@ For $\mathcal L = \frac12(\partial\phi)^2$, $\phi \to \phi + \alpha$ has $\Delta
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-1|§C2.6.1]] Shift Symmetry of the Massless Field, items 1–6 and "With a mass"; Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-5|§C2.5.5]] The Divergence of the Current When the Test Fails.
+> - Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-1|§C2.7.1]] Shift Symmetry of the Massless Field, items 1–6 and "With a mass"; Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-4|§C2.6.4]] The Divergence of the Current When the Test Fails.
 
 ### [A] The U(1) current of the complex scalar field: checking conservation ★★
-$j^\mu = i(\phi\partial^\mu\phi^\ast - \phi^\ast\partial^\mu\phi)$ for $\mathcal L = \partial_\mu\phi^\ast\partial^\mu\phi - m^2\phi^\ast\phi - V(\phi^\ast\phi)$ is conserved on solutions for every $m$ and $V$; its charge is the number charge, and a positive-frequency solution has $j^0 < 0$ in this sign, see Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-3|§C2.6.3]] The U(1) Current of the Complex Scalar Field. *Source: Lecture 3 (Sep 9), slide "Example 2: Charge Conservation" ("Check current conservation using equation of motion: HW") and transcript ("you can show … use the massive [Klein–Gordon] equation … it happens to cancel") · the user's notes Ch. 3 §3.5 ("This verification is a homework problem") · **[class exercise, Lecture 3]**: PS2 asks only for the current, not the check*
+$j^\mu = i(\phi\partial^\mu\phi^\ast - \phi^\ast\partial^\mu\phi)$ for $\mathcal L = \partial_\mu\phi^\ast\partial^\mu\phi - m^2\phi^\ast\phi - V(\phi^\ast\phi)$ is conserved on solutions for every $m$ and $V$; its charge is the number charge, and a positive-frequency solution has $j^0 < 0$ in this sign, see Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-4|§C2.7.4]] The U(1) Current of the Complex Scalar Field. *Source: Lecture 3 (Sep 9), slide "Example 2: Charge Conservation" ("Check current conservation using equation of motion: HW") and transcript ("you can show … use the massive [Klein–Gordon] equation … it happens to cancel") · the user's notes Ch. 3 §3.5 ("This verification is a homework problem") · **[class exercise, Lecture 3]**: PS2 asks only for the current, not the check*
 
 ^nd-thm-c2-6-3
 
@@ -1472,10 +1472,10 @@ $j^\mu = i(\phi\partial^\mu\phi^\ast - \phi^\ast\partial^\mu\phi)$ for $\mathcal
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Derivation of Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-3|§C2.6.3]] The U(1) Current of the Complex Scalar Field, steps 5–6; [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-3|§C2.6, Caution: Sign and normalization of the U(1) current]]; register row "Complex-field charge"; the quantum charge Definition [[§C3.5 The Complex Scalar Field and Its Charge#^def-c3-5-1|§C3.5.1]] The U(1) Charge Operator.
+> - Derivation of Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-4|§C2.7.4]] The U(1) Current of the Complex Scalar Field, steps 5–6; [[§C2.7 Conserved Charges and Internal Symmetries#^cau-c2-7-3|§C2.7, Caution: Sign and normalization of the U(1) current]]; register row "Complex-field charge"; the quantum charge Definition [[§C3.5 The Complex Scalar Field and Its Charge#^def-c3-5-1|§C3.5.1]] The U(1) Charge Operator.
 
 ### [B] Two real fields: one rotation or two shifts ★
-For two real fields of equal mass the rotation gives one current $\phi_1\partial^\mu\phi_2 - \phi_2\partial^\mu\phi_1$, equal to the U(1) current; for $m = 0$ two shifts give two more, see Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-2|§C2.6.2]] Two Real Fields: One Rotation or Two Shifts. *Source: the user's notes Ch. 3 §3.5*
+For two real fields of equal mass the rotation gives one current $\phi_1\partial^\mu\phi_2 - \phi_2\partial^\mu\phi_1$, equal to the U(1) current; for $m = 0$ two shifts give two more, see Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-2|§C2.7.2]] Two Real Fields: One Rotation or Two Shifts. *Source: the user's notes Ch. 3 §3.5*
 
 ^nd-ex-c2-6-2
 
@@ -1486,10 +1486,10 @@ For two real fields of equal mass the rotation gives one current $\phi_1\partial
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-2|§C2.6.2]] Two Real Fields: One Rotation or Two Shifts (a)–(b); [[§C2.5 Noether's Theorem#^rem-c2-5-7|§C2.5, Remark: Several fields, several parameters]].
+> - Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-2|§C2.7.2]] Two Real Fields: One Rotation or Two Shifts (a)–(b); [[§C2.6 Noether's Theorem#^thm-c2-6-3|Theorem §C2.6.3]].
 
 ### [B] A mass splitting breaks the phase symmetry ★
-Adding $-\frac\lambda2(\phi^2 + \phi^{\ast2})$ splits the masses, $m_{1,2}^2 = m^2 \pm \lambda$; $\delta\mathcal L = -i\alpha\lambda(\phi^2 - \phi^{\ast2})$ is not a divergence, and $\partial_\mu j^\mu = 2\lambda\phi_1\phi_2$ on shell, see Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-3|§C2.6.3]] A Mass Splitting Breaks the Phase Symmetry. *Source: written in the vault as an illustration of Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-5|§C2.5.5]] The Divergence of the Current When the Test Fails*
+Adding $-\frac\lambda2(\phi^2 + \phi^{\ast2})$ splits the masses, $m_{1,2}^2 = m^2 \pm \lambda$; $\delta\mathcal L = -i\alpha\lambda(\phi^2 - \phi^{\ast2})$ is not a divergence, and $\partial_\mu j^\mu = 2\lambda\phi_1\phi_2$ on shell, see Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-4|§C2.7.4]] A Mass Splitting Breaks the Phase Symmetry. *Source: written in the vault as an illustration of Theorem [[§C2.6 Noether's Theorem#^thm-c2-6-4|§C2.6.4]] The Divergence of the Current When the Test Fails*
 
 ^nd-ex-c2-6-3
 
@@ -1502,10 +1502,10 @@ Adding $-\frac\lambda2(\phi^2 + \phi^{\ast2})$ splits the masses, $m_{1,2}^2 = m
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-3|§C2.6.3]] A Mass Splitting Breaks the Phase Symmetry, items 1–7.
+> - Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-4|§C2.7.4]] A Mass Splitting Breaks the Phase Symmetry, items 1–7.
 
 ### [C] Total and fixed-argument variations ★
-$\bar\delta\phi = \delta\phi - (\partial_\mu\phi)\delta x^\mu$; $\bar\delta$ commutes with $\partial_\mu$, while $\delta(\partial_\mu\phi) = \partial_\mu(\delta\phi) - (\partial_\nu\phi)\partial_\mu(\delta x^\nu)$, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-1|§C2.7.1]] Total and Fixed-Argument Variations. *Source: Yu §1.7.1 · the user's notes Ch. 3 §3.5*
+$\bar\delta\phi = \delta\phi - (\partial_\mu\phi)\delta x^\mu$; $\bar\delta$ commutes with $\partial_\mu$, while $\delta(\partial_\mu\phi) = \partial_\mu(\delta\phi) - (\partial_\nu\phi)\partial_\mu(\delta x^\nu)$, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-1|§C2.8.1]] Total and Fixed-Argument Variations. *Source: Yu §1.7.1 · the user's notes Ch. 3 §3.5*
 
 ^nd-thm-c2-7-1
 
@@ -1516,10 +1516,10 @@ $\bar\delta\phi = \delta\phi - (\partial_\mu\phi)\delta x^\mu$; $\bar\delta$ com
 - [ ] Q5 **[why]** Why does Noether's proof for Lorentz transformations need $\bar\delta$ rather than $\delta$?
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-1|§C2.7.1]] Total and Fixed-Argument Variations, steps 1–7.
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-1|§C2.8.1]] Total and Fixed-Argument Variations, steps 1–7.
 
 ### [C] The volume element to first order ★
-$d^4x' = [1 + \partial_\mu(\delta x^\mu)]d^4x$; the correction vanishes for translations and Lorentz transformations, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-2|§C2.7.2]] The Volume Element to First Order. *Source: Yu §1.7.1*
+$d^4x' = [1 + \partial_\mu(\delta x^\mu)]d^4x$; the correction vanishes for translations and Lorentz transformations, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-2|§C2.8.2]] The Volume Element to First Order. *Source: Yu §1.7.1*
 
 ^nd-thm-c2-7-2
 
@@ -1529,10 +1529,10 @@ $d^4x' = [1 + \partial_\mu(\delta x^\mu)]d^4x$; the correction vanishes for tran
 - [ ] Q4 **[why]** What is the correction for a scale transformation $\delta x^\mu = -\alpha x^\mu$?
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-2|§C2.7.2]] The Volume Element to First Order, steps 1–4; ★ Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-5|§C2.8.5]] The Dilatation Current of the Scalar Field for Q4.
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-2|§C2.8.2]] The Volume Element to First Order, steps 1–4; ★ Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-6|§C2.9.6]] The Dilatation Current of the Scalar Field for Q4.
 
 ### [B] Noether's theorem, general form ★
-If the point-moving transformation is a symmetry, $j^\mu = \sum_a\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}\bar\delta\phi_a + \mathcal L\,\delta x^\mu$ is conserved on shell, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-3|§C2.7.3]] Noether's Theorem, General Form. *Source: Yu §1.7.1 · the user's notes Ch. 3 §3.5*
+If the point-moving transformation is a symmetry, $j^\mu = \sum_a\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}\bar\delta\phi_a + \mathcal L\,\delta x^\mu$ is conserved on shell, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-3|§C2.8.3]] Noether's Theorem, General Form. *Source: Yu §1.7.1 · the user's notes Ch. 3 §3.5*
 
 ^nd-thm-c2-7-3
 
@@ -1544,10 +1544,10 @@ If the point-moving transformation is a symmetry, $j^\mu = \sum_a\frac{\partial\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-3|§C2.7.3]] Noether's Theorem, General Form, steps 1–8.
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-3|§C2.8.3]] Noether's Theorem, General Form, steps 1–8.
 
 ### [A] Translation invariance conserves the energy–momentum tensor ★★
-If $\mathcal L$ depends on $x$ only through the fields, translations are a symmetry with $\mathcal J^\mu{}_\nu = \delta^\mu{}_\nu\mathcal L$, the currents are $T^\mu{}_\nu$, and $\partial_\mu T^{\mu\nu} = 0$ on shell, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-5|§C2.7.5]] Translation Invariance Conserves the Energy–Momentum Tensor. *Source: Lecture 3 (Sep 9), slide "Example 3: Spacetime Translation" (in the transcript: "the last example that I didn't get to" — left to the slides) · the user's notes Ch. 3 §3.5 · PS §2.2 p. 19*
+If $\mathcal L$ depends on $x$ only through the fields, translations are a symmetry with $\mathcal J^\mu{}_\nu = \delta^\mu{}_\nu\mathcal L$, the currents are $T^\mu{}_\nu$, and $\partial_\mu T^{\mu\nu} = 0$ on shell, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-5|§C2.8.5]] Translation Invariance Conserves the Energy–Momentum Tensor. *Source: Lecture 3 (Sep 9), slide "Example 3: Spacetime Translation" (in the transcript: "the last example that I didn't get to" — left to the slides) · the user's notes Ch. 3 §3.5 · PS §2.2 p. 19*
 
 ^nd-thm-c2-7-5
 
@@ -1560,10 +1560,10 @@ If $\mathcal L$ depends on $x$ only through the fields, translations are a symme
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-5|§C2.7.5]] Translation Invariance Conserves the Energy–Momentum Tensor, steps 1–7; [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^rem-c2-8-2|§C2.8, Remark: Index moves for the electromagnetic tensor]], item 1; [[§C2.5 Noether's Theorem#^rem-c2-5-10|§C2.5, Remark: The three outcomes of the test and their currents]].
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-5|§C2.8.5]] Translation Invariance Conserves the Energy–Momentum Tensor, steps 1–7; [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^rem-c2-9-2|§C2.9, Remark: Index moves for the electromagnetic tensor]], item 1; [[§C2.6 Noether's Theorem#^rem-c2-6-4|§C2.6, Remark: The three outcomes of the test and their currents]].
 
 ### [A] Energy and momentum of a field ★★
-$P^\nu = \int d^3x\,T^{0\nu}$; $T^{00} = \sum\pi_a\dot\phi_a - \mathcal L = \mathcal H$, $H = P^0$, $T^{0i} = \sum\pi_a\partial^i\phi_a$, $\mathbf P = -\int d^3x\sum\pi_a\nabla\phi_a$, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-6|§C2.7.6]] Energy and Momentum of a Field. *Source: Lecture 3 (Sep 9), slide "Energy Density" · the user's notes Ch. 3 §3.5 · PS (2.18)–(2.19)*
+$P^\nu = \int d^3x\,T^{0\nu}$; $T^{00} = \sum\pi_a\dot\phi_a - \mathcal L = \mathcal H$, $H = P^0$, $T^{0i} = \sum\pi_a\partial^i\phi_a$, $\mathbf P = -\int d^3x\sum\pi_a\nabla\phi_a$, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-6|§C2.8.6]] Energy and Momentum of a Field. *Source: Lecture 3 (Sep 9), slide "Energy Density" · the user's notes Ch. 3 §3.5 · PS (2.18)–(2.19)*
 
 ^nd-thm-c2-7-6
 
@@ -1575,10 +1575,10 @@ $P^\nu = \int d^3x\,T^{0\nu}$; $T^{00} = \sum\pi_a\dot\phi_a - \mathcal L = \mat
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-6|§C2.7.6]] Energy and Momentum of a Field, steps 1–4; [[§C2.4 Hamiltonian Field Theory#^cau-c2-4-1|§C2.4, Caution: What the conjugate momentum is not]]; [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-7-2|§C2.7, Remark: Why P is the momentum]].
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-6|§C2.8.6]] Energy and Momentum of a Field, steps 1–4; [[§C2.4 Hamiltonian Field Theory#^cau-c2-4-1|§C2.4, Caution: What the conjugate momentum is not]]; [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-8-2|§C2.8, Remark: Why P is the momentum]].
 
 ### [A] The real scalar field's energy–momentum tensor ★★
-$T^{\mu\nu} = \partial^\mu\phi\,\partial^\nu\phi - g^{\mu\nu}\mathcal L$, symmetric; $T^{00} = \frac12\dot\phi^2 + \frac12(\nabla\phi)^2 + \frac12m^2\phi^2 = \mathcal H$; $\partial_\mu T^{\mu\nu} = (\partial^2 + m^2)\phi\,\partial^\nu\phi$, see Example [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^ex-c2-7-1|§C2.7.1]] The Real Scalar Field's Energy–Momentum Tensor. *Source: Lecture 3 (Sep 9), slides "Example 3: Spacetime Translation", "Energy Density" · the user's notes Ch. 3 §3.5*
+$T^{\mu\nu} = \partial^\mu\phi\,\partial^\nu\phi - g^{\mu\nu}\mathcal L$, symmetric; $T^{00} = \frac12\dot\phi^2 + \frac12(\nabla\phi)^2 + \frac12m^2\phi^2 = \mathcal H$; $\partial_\mu T^{\mu\nu} = (\partial^2 + m^2)\phi\,\partial^\nu\phi$, see Example [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^ex-c2-8-1|§C2.8.1]] The Real Scalar Field's Energy–Momentum Tensor. *Source: Lecture 3 (Sep 9), slides "Example 3: Spacetime Translation", "Energy Density" · the user's notes Ch. 3 §3.5*
 
 ^nd-ex-c2-7-1
 
@@ -1590,10 +1590,10 @@ $T^{\mu\nu} = \partial^\mu\phi\,\partial^\nu\phi - g^{\mu\nu}\mathcal L$, symmet
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2, K12
-> - Example [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^ex-c2-7-1|§C2.7.1]] The Real Scalar Field's Energy–Momentum Tensor, items 1–5; Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-2|§C2.4.2]] Hamiltonian Density of the Free Real Field.
+> - Example [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^ex-c2-8-1|§C2.8.1]] The Real Scalar Field's Energy–Momentum Tensor, items 1–5; Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-2|§C2.4.2]] Hamiltonian Density of the Free Real Field.
 
 ### [C] Energy and momentum of the free real scalar field ★
-$H = \int d^3x[\frac12\pi^2 + \frac12(\nabla\phi)^2 + \frac12m^2\phi^2]$, $\mathbf P = -\int d^3x\,\pi\nabla\phi$, together $P^\mu$, conserved for fields falling off at infinity, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-7|§C2.7.7]] Energy and Momentum of the Free Real Scalar Field. *Source: Lecture 3 (Sep 9), slide "Energy Density" · the user's notes Ch. 3 §3.5 · PS (2.17)–(2.19)*
+$H = \int d^3x[\frac12\pi^2 + \frac12(\nabla\phi)^2 + \frac12m^2\phi^2]$, $\mathbf P = -\int d^3x\,\pi\nabla\phi$, together $P^\mu$, conserved for fields falling off at infinity, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-7|§C2.8.7]] Energy and Momentum of the Free Real Scalar Field. *Source: Lecture 3 (Sep 9), slide "Energy Density" · the user's notes Ch. 3 §3.5 · PS (2.17)–(2.19)*
 
 ^nd-thm-c2-7-7
 
@@ -1603,10 +1603,10 @@ $H = \int d^3x[\frac12\pi^2 + \frac12(\nabla\phi)^2 + \frac12m^2\phi^2]$, $\math
 - [ ] Q4 **[why]** On a real plane wave, show that the averaged momentum density points along $\mathbf k$.
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-7|§C2.7.7]] Energy and Momentum of the Free Real Scalar Field, steps 1–7; [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-7-2|§C2.7, Remark: Why P is the momentum]].
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-7|§C2.8.7]] Energy and Momentum of the Free Real Scalar Field, steps 1–7; [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-8-2|§C2.8, Remark: Why P is the momentum]].
 
 ### [C] Energy and momentum of the free complex scalar field ★
-$H = \int d^3x(\pi^\ast\pi + \nabla\phi^\ast\cdot\nabla\phi + m^2\phi^\ast\phi)$, $\mathbf P = -\int d^3x(\pi\nabla\phi + \pi^\ast\nabla\phi^\ast)$, one term per canonical pair, real, and the sum of the two real momenta, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-8|§C2.7.8]] Energy and Momentum of the Free Complex Scalar Field. *Source: the user's notes Ch. 3 §3.4–3.5*
+$H = \int d^3x(\pi^\ast\pi + \nabla\phi^\ast\cdot\nabla\phi + m^2\phi^\ast\phi)$, $\mathbf P = -\int d^3x(\pi\nabla\phi + \pi^\ast\nabla\phi^\ast)$, one term per canonical pair, real, and the sum of the two real momenta, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-8|§C2.8.8]] Energy and Momentum of the Free Complex Scalar Field. *Source: the user's notes Ch. 3 §3.4–3.5*
 
 ^nd-thm-c2-7-8
 
@@ -1617,10 +1617,10 @@ $H = \int d^3x(\pi^\ast\pi + \nabla\phi^\ast\cdot\nabla\phi + m^2\phi^\ast\phi)$
 - [ ] Q5 **[why]** Which momentum is conjugate to $\phi$, and why does that make $\pi\nabla\phi$ contain $\dot\phi^\ast$?
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-8|§C2.7.8]] Energy and Momentum of the Free Complex Scalar Field, steps 1–7.
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-8|§C2.8.8]] Energy and Momentum of the Free Complex Scalar Field, steps 1–7.
 
 ### [C] The field momentum generates spatial translations ★
-$\{\phi_a(\mathbf x), \mathbf P\} = -\nabla\phi_a$, $\{\pi_a, \mathbf P\} = -\nabla\pi_a$, covariantly $\{\phi_a, P^\mu\} = \partial^\mu\phi_a$; $a_\mu P^\mu$ generates $\phi(x) \to \phi(x + \varepsilon a)$; $\{\mathbf P, H\} = 0$, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-9|§C2.7.9]] The Field Momentum Generates Spatial Translations. *Source: the user's notes Ch. 3 §§3.4–3.5 · CM analogue*
+$\{\phi_a(\mathbf x), \mathbf P\} = -\nabla\phi_a$, $\{\pi_a, \mathbf P\} = -\nabla\pi_a$, covariantly $\{\phi_a, P^\mu\} = \partial^\mu\phi_a$; $a_\mu P^\mu$ generates $\phi(x) \to \phi(x + \varepsilon a)$; $\{\mathbf P, H\} = 0$, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-9|§C2.8.9]] The Field Momentum Generates Spatial Translations. *Source: the user's notes Ch. 3 §§3.4–3.5 · CM analogue*
 
 ^nd-thm-c2-7-9
 
@@ -1631,10 +1631,10 @@ $\{\phi_a(\mathbf x), \mathbf P\} = -\nabla\phi_a$, $\{\pi_a, \mathbf P\} = -\na
 - [ ] Q5 **[why]** Why is $\{\mathbf P, H\} = 0$ exactly when $\mathcal H$ has no explicit $\mathbf x$ dependence?
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-9|§C2.7.9]] The Field Momentum Generates Spatial Translations, steps 1–7.
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-9|§C2.8.9]] The Field Momentum Generates Spatial Translations, steps 1–7.
 
 ### [B] The Lorentz current ★
-Under $\Lambda = 1 + \omega$ the current is $\frac12\omega_{\nu\rho}\mathcal M^{\mu\nu\rho}$ with $\mathcal M^{\mu\nu\rho} = x^\nu T^{\mu\rho} - x^\rho T^{\mu\nu} + \mathcal S^{\mu\nu\rho}$, $\mathcal S^{\mu\nu\rho} = \sum_a\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}(S^{\nu\rho})_a{}^b\phi_b$: six conserved currents, see Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-1|§C2.8.1]] The Lorentz Current. *Source: the user's notes Ch. 3 §3.5 (Example 4) · Yu §1.7.3*
+Under $\Lambda = 1 + \omega$ the current is $\frac12\omega_{\nu\rho}\mathcal M^{\mu\nu\rho}$ with $\mathcal M^{\mu\nu\rho} = x^\nu T^{\mu\rho} - x^\rho T^{\mu\nu} + \mathcal S^{\mu\nu\rho}$, $\mathcal S^{\mu\nu\rho} = \sum_a\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}(S^{\nu\rho})_a{}^b\phi_b$: six conserved currents, see Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-1|§C2.9.1]] The Lorentz Current. *Source: the user's notes Ch. 3 §3.5 (Example 4) · Yu §1.7.3*
 
 ^nd-thm-c2-8-1
 
@@ -1647,10 +1647,10 @@ Under $\Lambda = 1 + \omega$ the current is $\frac12\omega_{\nu\rho}\mathcal M^{
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12, K2
-> - Derivation of Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-1|§C2.8.1]] The Lorentz Current, steps 1–9; the general form Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-3|§C2.7.3]] Noether's Theorem, General Form.
+> - Derivation of Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-1|§C2.9.1]] The Lorentz Current, steps 1–9; the general form Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-3|§C2.8.3]] Noether's Theorem, General Form.
 
 ### [B] The antisymmetric part of T is a divergence ★
-On shell $T^{\nu\rho} - T^{\rho\nu} = -\partial_\mu\mathcal S^{\mu\nu\rho}$; the orbital current is conserved alone iff $T$ is symmetric, see Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-2|§C2.8.2]] The Antisymmetric Part of T Is a Divergence. *Source: the user's notes Ch. 3 §3.5 ("Conservation is easy to check and instructive") · Yu Exercise 1.10(a)*
+On shell $T^{\nu\rho} - T^{\rho\nu} = -\partial_\mu\mathcal S^{\mu\nu\rho}$; the orbital current is conserved alone iff $T$ is symmetric, see Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-2|§C2.9.2]] The Antisymmetric Part of T Is a Divergence. *Source: the user's notes Ch. 3 §3.5 ("Conservation is easy to check and instructive") · Yu Exercise 1.10(a)*
 
 ^nd-thm-c2-8-2
 
@@ -1661,10 +1661,10 @@ On shell $T^{\nu\rho} - T^{\rho\nu} = -\partial_\mu\mathcal S^{\mu\nu\rho}$; the
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-2|§C2.8.2]] The Antisymmetric Part of T Is a Divergence, steps 1–4.
+> - Derivation of Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-2|§C2.9.2]] The Antisymmetric Part of T Is a Divergence, steps 1–4.
 
 ### [B] Angular momentum and boost charges of the scalar field ★
-$\mathbf J = \int d^3x\,\mathbf x\times\boldsymbol{\mathcal P}$ with $\boldsymbol{\mathcal P} = -\pi\nabla\phi$, all orbital; $K^i = \int d^3x\,x^i\mathcal H - tP^i$, see Example [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^ex-c2-8-1|§C2.8.1]] Angular Momentum and Boost Charges of the Scalar Field. *Source: the user's notes Ch. 3 §3.5 · Yu §1.7.3*
+$\mathbf J = \int d^3x\,\mathbf x\times\boldsymbol{\mathcal P}$ with $\boldsymbol{\mathcal P} = -\pi\nabla\phi$, all orbital; $K^i = \int d^3x\,x^i\mathcal H - tP^i$, see Example [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^ex-c2-9-1|§C2.9.1]] Angular Momentum and Boost Charges of the Scalar Field. *Source: the user's notes Ch. 3 §3.5 · Yu §1.7.3*
 
 ^nd-ex-c2-8-1
 
@@ -1675,10 +1675,10 @@ $\mathbf J = \int d^3x\,\mathbf x\times\boldsymbol{\mathcal P}$ with $\boldsymbo
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Example [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^ex-c2-8-1|§C2.8.1]] Angular Momentum and Boost Charges of the Scalar Field; [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^rem-c2-8-1|§C2.8, Remark: What the boost charges are]].
+> - Example [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^ex-c2-9-1|§C2.9.1]] Angular Momentum and Boost Charges of the Scalar Field; [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^rem-c2-9-1|§C2.9, Remark: What the boost charges are]].
 
 ### [C] The centre of energy moves uniformly ★
-For a scalar with $T^{\mu\nu}$ falling off faster than $1/r^3$, $P^i = H\,dX^i_E/dt$ with $X^i_E = \frac1H\int x^i\mathcal H$, see Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-3|§C2.8.3]] The Centre of Energy Moves Uniformly. *Source: the user's notes Ch. 3 §3.5 · Yu (1.249)–(1.252)*
+For a scalar with $T^{\mu\nu}$ falling off faster than $1/r^3$, $P^i = H\,dX^i_E/dt$ with $X^i_E = \frac1H\int x^i\mathcal H$, see Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-3|§C2.9.3]] The Centre of Energy Moves Uniformly. *Source: the user's notes Ch. 3 §3.5 · Yu (1.249)–(1.252)*
 
 ^nd-thm-c2-8-3
 
@@ -1688,10 +1688,10 @@ For a scalar with $T^{\mu\nu}$ falling off faster than $1/r^3$, $P^i = H\,dX^i_E
 - [ ] Q4 **[why]** What does the theorem become for slow matter?
 
 > [!tip]- Hints: route in the notes
-> - Derivation of Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-3|§C2.8.3]] The Centre of Energy Moves Uniformly, steps 1–4.
+> - Derivation of Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-3|§C2.9.3]] The Centre of Energy Moves Uniformly, steps 1–4.
 
 ### [B] The Belinfante tensor ★
-$K^{\lambda\mu\nu} = \frac12(\mathcal S^{\lambda\mu\nu} + \mathcal S^{\mu\nu\lambda} + \mathcal S^{\nu\mu\lambda})$ is antisymmetric in $\lambda\mu$, and $T_B = T + \partial_\lambda K^{\lambda\mu\nu}$ is symmetric, conserved, has the same $P^\nu$, and its orbital current carries the total $J$, see Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-4|§C2.8.4]] The Belinfante Tensor. *Source: the user's notes Ch. 3 §3.5 · Yu Exercise 1.10*
+$K^{\lambda\mu\nu} = \frac12(\mathcal S^{\lambda\mu\nu} + \mathcal S^{\mu\nu\lambda} + \mathcal S^{\nu\mu\lambda})$ is antisymmetric in $\lambda\mu$, and $T_B = T + \partial_\lambda K^{\lambda\mu\nu}$ is symmetric, conserved, has the same $P^\nu$, and its orbital current carries the total $J$, see Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-4|§C2.9.4]] The Belinfante Tensor. *Source: the user's notes Ch. 3 §3.5 · Yu Exercise 1.10*
 
 ^nd-thm-c2-8-4
 
@@ -1703,17 +1703,17 @@ $K^{\lambda\mu\nu} = \frac12(\mathcal S^{\lambda\mu\nu} + \mathcal S^{\mu\nu\lam
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Derivation of Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-4|§C2.8.4]] The Belinfante Tensor, steps 1–7; Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-2|§C2.6.2]] Improvement Terms; [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^cau-c2-8-1|§C2.8, Caution: Notation in Yu and in the conventions table]].
+> - Derivation of Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-4|§C2.9.4]] The Belinfante Tensor, steps 1–7; Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-2|§C2.7.2]] Improvement Terms; [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^cau-c2-9-1|§C2.9, Caution: Notation in Yu and in the conventions table]].
 
 ### [PS] The electromagnetic energy–momentum tensor
-Canonical $T^{\mu\nu} = -F^{\mu\lambda}\partial^\nu A_\lambda + \frac14g^{\mu\nu}F^2$; with $K^{\lambda\mu\nu} = F^{\mu\lambda}A^\nu$, $T_B^{\mu\nu} = -F^{\mu\lambda}F^\nu{}_\lambda + \frac14g^{\mu\nu}F^2$, $T_B^{00} = \frac12(\mathbf E^2 + \mathbf B^2)$, $T_B^{0i} = (\mathbf E\times\mathbf B)^i$, see Example [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^ex-c2-8-2|§C2.8.2]] The Electromagnetic Field. *Source: PS2 Problem 4(c)–(e)*
+Canonical $T^{\mu\nu} = -F^{\mu\lambda}\partial^\nu A_\lambda + \frac14g^{\mu\nu}F^2$; with $K^{\lambda\mu\nu} = F^{\mu\lambda}A^\nu$, $T_B^{\mu\nu} = -F^{\mu\lambda}F^\nu{}_\lambda + \frac14g^{\mu\nu}F^2$, $T_B^{00} = \frac12(\mathbf E^2 + \mathbf B^2)$, $T_B^{0i} = (\mathbf E\times\mathbf B)^i$, see Example [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^ex-c2-9-2|§C2.9.2]] The Electromagnetic Field. *Source: PS2 Problem 4(c)–(e)*
 
 ^nd-ex-c2-8-2
 
 → drilled as [[PHY 513 PS Drill#^ps2-4-c|PS2.4(c)]], [[PHY 513 PS Drill#^ps2-4-d|PS2.4(d)]] and [[PHY 513 PS Drill#^ps2-4-e|PS2.4(e)]]
 
 ### [B] The dilatation current of the scalar field ★
-**[exercise in the user's notes, Ch. 3]** "Scale transformation (not a symmetry when $m \ne 0$, but a good exercise)." With $\Delta\phi = \phi + x^\mu\partial_\mu\phi$, $\delta\mathcal L = \alpha\partial_\nu(x^\nu\mathcal L) + \alpha m^2\phi^2$: for $m = 0$ a symmetry with $\mathcal J^\mu = x^\mu\mathcal L$ and current $x_\nu T^{\mu\nu} + \phi\partial^\mu\phi$; for $m \ne 0$ broken by the mass, see ★ Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-5|§C2.8.5]] The Dilatation Current of the Scalar Field. *Source: the user's notes Ch. 3 §3.5 (the exercise is the user's notes', not Larsen's)*
+**[exercise in the user's notes, Ch. 3]** "Scale transformation (not a symmetry when $m \ne 0$, but a good exercise)." With $\Delta\phi = \phi + x^\mu\partial_\mu\phi$, $\delta\mathcal L = \alpha\partial_\nu(x^\nu\mathcal L) + \alpha m^2\phi^2$: for $m = 0$ a symmetry with $\mathcal J^\mu = x^\mu\mathcal L$ and current $x_\nu T^{\mu\nu} + \phi\partial^\mu\phi$; for $m \ne 0$ broken by the mass, see ★ Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-6|§C2.9.6]] The Dilatation Current of the Scalar Field. *Source: the user's notes Ch. 3 §3.5 (the exercise is the user's notes', not Larsen's)*
 
 ^nd-thm-c2-8-5
 
@@ -1726,7 +1726,7 @@ Canonical $T^{\mu\nu} = -F^{\mu\lambda}\partial^\nu A_\lambda + \frac14g^{\mu\nu
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12, K8
-> - ★ Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-5|§C2.8.5]] The Dilatation Current of the Scalar Field; Theorem [[§C2.5 Noether's Theorem#^thm-c2-5-1|§C2.5.1]] Generators of the Standard Transformations (scale row); the not-a-divergence argument of Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-1|§C2.6.1]] Shift Symmetry of the Massless Field.
+> - ★ Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-6|§C2.9.6]] The Dilatation Current of the Scalar Field; Theorem [[§C2.5 Continuous Transformations and Their Generators#^thm-c2-5-2|§C2.5.2]] Generators of the Standard Transformations (scale row); the not-a-divergence argument of Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-1|§C2.7.1]] Shift Symmetry of the Massless Field.
 
 # T5. Canonical quantization of the scalar: modes, H, P, Q, states
 
@@ -1762,7 +1762,7 @@ A Hermitian field $\hat\phi(\mathbf x)$ and momentum density $\hat\pi(\mathbf x)
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2 (index calculus) for the sign of $\mathbf P$.
-> - Step 1: the classical boxes recalled in [[§C3.1 Canonical Quantization of Fields|§C3.1]] Canonical Quantization of Fields: Definition [[§C2.4 Hamiltonian Field Theory#^def-c2-4-1|§C2.4.1]] Canonical Momentum Density, Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-2|§C2.4.2]] Hamiltonian Density of the Free Real Field, Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-7|§C2.7.7]] Energy and Momentum of the Free Real Scalar Field.
+> - Step 1: the classical boxes recalled in [[§C3.1 Canonical Quantization of Fields|§C3.1]] Canonical Quantization of Fields: Definition [[§C2.4 Hamiltonian Field Theory#^def-c2-4-1|§C2.4.1]] Canonical Momentum Density, Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-2|§C2.4.2]] Hamiltonian Density of the Free Real Field, Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-7|§C2.8.7]] Energy and Momentum of the Free Real Scalar Field.
 > - Step 2: ordering of $\hat H$ fixed later by Definition [[§C3.3 Energy, Momentum and the Zero-Point Energy#^def-c3-3-1|§C3.3.1]] Normal Ordering; $\hat{\mathbf P}$ by Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-5|§C3.3.5]] Momentum in Mode Form.
 > - Step 3: "a momentum with no time in sight": [[§C3.1 Canonical Quantization of Fields#^rem-c3-1-3|§C3.1, Remark: A momentum with no time in sight]].
 
@@ -1780,9 +1780,9 @@ $[\hat\phi_a(\mathbf x), \hat\pi_b(\mathbf y)] = i\delta_{ab}\delta^3(\mathbf x 
 
 > [!tip]- Hints: route in the notes
 > - Technique: none (postulate).
-> - Step 1: [[§C3.1 Canonical Quantization of Fields#^rem-c3-1-2|§C3.1, Remark: Why a delta function, and not a Kronecker delta]] for the cells.
-> - Step 2: [[§C4.1 Heisenberg Fields#^cau-c4-1-1|§C4.1, Caution: Equal times only]]; unequal times are Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|§C4.5.11]] Commutators at Unequal Times.
-> - Step 3: fermions, Principle [[§C8.1 Canonical Quantization of the Dirac Field#^pr-c8-1-6|§C8.1.6]] Equal-Time Canonical Anticommutation Relations.
+> - Step 1: [[§C3.1 Canonical Quantization of Fields#^ex-c3-1-1|Example §C3.1.1]] for the cells.
+> - Step 2: [[§C4.1 Heisenberg Fields#^cau-c4-1-1|§C4.1, Caution: Equal times only]]; unequal times are Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-1|§C4.6.1]] Commutators at Unequal Times.
+> - Step 3: fermions, Principle [[§C8.1 Canonical Quantization of the Dirac Field#^pr-c8-1-7|§C8.1.7]] Equal-Time Canonical Anticommutation Relations.
 
 ### [A] The oscillator in natural units [class exercise, Lecture 4]
 
@@ -1813,7 +1813,7 @@ $\hat\phi(f) = \int d^3x\,f(\mathbf x)\hat\phi(\mathbf x)$, $\hat\pi(g)$ likewis
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: Definition [[§CA.2 Generalized Functions#^def-ca-2-1|§CA.2.1]] Test Functions: the Spaces 𝒟 and 𝒮 for $\mathcal S$; Theorem [[§C3.1 Canonical Quantization of Fields#^thm-c3-1-3|§C3.1.3]] The Canonical Relations Are Identities after Smearing for the smeared canonical relations; Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-7|§C3.4.7]] The Smeared Field Creates a State; the Field at a Point Does Not for the norm of $\hat\phi(\mathbf x)|0\rangle$.
+> - Step 1: Definition [[§CA.2 Generalized Functions#^def-ca-2-1|§CA.2.1]] Test Functions: the Spaces 𝒟 and 𝒮 for $\mathcal S$; Theorem [[§C3.1 Canonical Quantization of Fields#^thm-c3-1-3|§C3.1.3]] The Canonical Relations Are Identities after Smearing for the smeared canonical relations; Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-8|§C3.4.8]] The Smeared Field Creates a State; the Field at a Point Does Not for the norm of $\hat\phi(\mathbf x)|0\rangle$.
 
 ### [B] Split exponentials and relabelling
 
@@ -1905,12 +1905,12 @@ $|\mathbf p\rangle = \sqrt{2E_{\mathbf p}}\,\hat a^\dagger_{\mathbf p}|0\rangle$
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14 (Lorentz-invariance argument).
-> - Step 1: [[§C3.4 Particles and Relativistic Normalization#^cau-c3-4-2|§C3.4, Caution: The slides' normalization drops the (2π)³]]; Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-4|§C3.4.4]] Invariance of the Relativistic Normalization; [[§C3.4 Particles and Relativistic Normalization#^rem-c3-4-3|§C3.4, Remark: Sharp momentum or sharp position; why √(2E_p)]].
+> - Step 1: [[§C3.4 Particles and Relativistic Normalization#^cau-c3-4-2|§C3.4, Caution: The slides' normalization drops the (2π)³]]; Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-5|§C3.4.5]] Invariance of the Relativistic Normalization; [[§C3.4 Particles and Relativistic Normalization#^rem-c3-4-3|§C3.4, Remark: Sharp momentum or sharp position; why √(2E_p)]].
 > - Step 2: [[§C3.4 Particles and Relativistic Normalization#^cau-c3-4-1|§C3.4, Caution: Plane-wave states are not normalizable]]; Definition [[§C3.4 Particles and Relativistic Normalization#^def-c3-4-3|§C3.4.3]] One-Particle Wave Packet.
 
 ### [B] Invariant measure and one-particle completeness
 
-$\int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}} = \int\frac{d^4p}{(2\pi)^4}2\pi\delta(p^2 - m^2)\theta(p^0)$ and $\mathbb 1_{1\text{-particle}} = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}|\mathbf p\rangle\langle\mathbf p|$, see Definition [[§C3.4 Particles and Relativistic Normalization#^def-c3-4-2|§C3.4.2]] Invariant Measure (the measure) and Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-5|§C3.4.5]] The Overlap of Momentum States Is a Distribution; One-Particle Completeness part 3 (completeness). *Source: Lecture 4 (Sep 14), slide "Details on Normalization (HW)" · PS §2.3, eqs. (2.39)–(2.40) · the user's notes Ch. 4 §4.9*
+$\int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}} = \int\frac{d^4p}{(2\pi)^4}2\pi\delta(p^2 - m^2)\theta(p^0)$ and $\mathbb 1_{1\text{-particle}} = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}|\mathbf p\rangle\langle\mathbf p|$, see Definition [[§C3.4 Particles and Relativistic Normalization#^def-c3-4-2|§C3.4.2]] Invariant Measure (the measure) and Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-6|§C3.4.6]] The Overlap of Momentum States Is a Distribution; One-Particle Completeness part 3 (completeness). *Source: Lecture 4 (Sep 14), slide "Details on Normalization (HW)" · PS §2.3, eqs. (2.39)–(2.40) · the user's notes Ch. 4 §4.9*
 
 ^nd-def-c3-4-2
 
@@ -1920,7 +1920,7 @@ $\int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}} = \int\frac{d^4p}{(2\pi)^4}2\pi\delta
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13 ($\delta(f(x))$).
-> - Step 1: the equivalence of the two forms is Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-3|§C3.4.3]] The Invariant Measure (→ drilled as [[PHY 513 PS Drill#^ps3-1|PS3.1]]); the completeness check is step 4 of the derivation of Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-4|§C3.4.4]] Invariance of the Relativistic Normalization.
+> - Step 1: the equivalence of the two forms is Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-4|§C3.4.4]] The Invariant Measure (→ drilled as [[PHY 513 PS Drill#^ps3-1|PS3.1]]); the completeness check is step 4 of the derivation of Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-5|§C3.4.5]] Invariance of the Relativistic Normalization.
 
 ### [B] One-particle wave packet
 
@@ -1934,7 +1934,7 @@ For $g \in \mathcal S(\mathbb R^3)$, $|g\rangle = \int\frac{d^3p}{(2\pi)^3\,2E_{
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Step 1: Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-5|§C3.4.5]] The Overlap of Momentum States Is a Distribution; One-Particle Completeness parts 1–3.
+> - Step 1: Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-6|§C3.4.6]] The Overlap of Momentum States Is a Distribution; One-Particle Completeness parts 1–3.
 
 ### [PS] The free complex scalar quantum field
 
@@ -1959,7 +1959,7 @@ $\hat Q = \frac i2\int d^3x\,:\!(\hat\phi^\dagger\hat\pi^\dagger - \hat\pi\hat\p
 > - Technique: K12 (Noether recipe) for the comparison.
 > - Step 1: [[§C3.5 The Complex Scalar Field and Its Charge#^cau-c3-5-1|§C3.5, Caution: Normalization and sign of the charge]]; register row "Complex-field charge".
 > - Step 2: [[§C3.5 The Complex Scalar Field and Its Charge#^rem-c3-5-2|§C3.5, Remark: Why the vacuum must be neutral]] (a charged vacuum).
-> - Step 3: the mode form is Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|§C3.5.6]] The Charge Counts Particles Minus Antiparticles (→ drilled as [[PHY 513 PS Drill#^ps3-2-c|PS3.2(c)]]).
+> - Step 3: the mode form is Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-7|§C3.5.7]] The Charge Counts Particles Minus Antiparticles (→ drilled as [[PHY 513 PS Drill#^ps3-2-c|PS3.2(c)]]).
 
 ### [B] Coherent state of the field
 
@@ -2031,7 +2031,7 @@ Every real solution of $(\partial^2 + m^2)\phi = 0$ is $\phi = \int\frac{d^3p}{(
 > - Technique: K9.
 > - Step 1: derivation steps 1–4 (plane waves, general solution, change of variables, reality); steps 5–7 (momentum density, fixed time, quantize).
 > - Step 2: [[§C3.2 Mode Expansion and the Mode Algebra#^rem-c3-2-2|§C3.2, Remark: Posited or derived]] (posited or derived); the ansatz is verified by the second route of Theorem [[§C3.2 Mode Expansion and the Mode Algebra#^thm-c3-2-6|§C3.2.6]] The Mode Algebra.
-> - Step 3: normalization: Definition [[§C3.4 Particles and Relativistic Normalization#^def-c3-4-1|§C3.4.1]] Relativistic Normalization, Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-6|§C3.4.6]] The Field Creates a Particle at a Point; register row "Mode expansion".
+> - Step 3: normalization: Definition [[§C3.4 Particles and Relativistic Normalization#^def-c3-4-1|§C3.4.1]] Relativistic Normalization, Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-7|§C3.4.7]] The Field Creates a Particle at a Point; register row "Mode expansion".
 
 ### [B] Conservation and orthonormality of the modes ★
 
@@ -2090,7 +2090,7 @@ The equal-time relations hold if and only if $[\hat a_{\mathbf p}, \hat a^\dagge
 > - Technique: K9, K11.
 > - Step 1: second-route derivation, steps 1–4 (write both fields; expand all four terms; integrate the delta; the other two relations).
 > - Step 2: the first-route steps (extracted operators, KG product) are the PS3.3(c) drill; "the algebra is orthonormality in operator form".
-> - Step 3: Q6: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|§C4.5.5]] The Free Field Is Microcausal.
+> - Step 3: Q6: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] The Free Field Is Microcausal.
 
 ### [B] The mode algebra smeared ★
 
@@ -2234,7 +2234,7 @@ $\hat a^\dagger_{\mathbf p_1}\hat a^\dagger_{\mathbf p_2}|0\rangle = \hat a^\dag
 
 ### [PS] The invariant measure [class exercise, Lecture 4]
 
-For proper orthochronous Lorentz transformations, $\theta(p^0)$ is invariant on the mass shell and $\int\frac{d^3p}{2E_{\mathbf p}}F = \int d^4p\,\delta(p^2 - m^2)\theta(p^0)F$, so $d^3p/2E_{\mathbf p}$ is invariant, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-3|§C3.4.3]] The Invariant Measure. Lecture 4: "there's an exercise to do there in relativistic kinematics"; slide "Details on Normalization (HW)". *Source: Lecture 4 (Sep 14), slide and transcript · Problem Set 3, Problem 1*
+For proper orthochronous Lorentz transformations, $\theta(p^0)$ is invariant on the mass shell and $\int\frac{d^3p}{2E_{\mathbf p}}F = \int d^4p\,\delta(p^2 - m^2)\theta(p^0)F$, so $d^3p/2E_{\mathbf p}$ is invariant, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-4|§C3.4.4]] The Invariant Measure. Lecture 4: "there's an exercise to do there in relativistic kinematics"; slide "Details on Normalization (HW)". *Source: Lecture 4 (Sep 14), slide and transcript · Problem Set 3, Problem 1*
 
 ^nd-thm-c3-4-3
 
@@ -2242,7 +2242,7 @@ For proper orthochronous Lorentz transformations, $\theta(p^0)$ is invariant on 
 
 ### [B] Invariance of the relativistic normalization ★
 
-$2E_{\mathbf p}\delta^3(\mathbf p - \mathbf q)$ is Lorentz invariant, hence so are $\langle\mathbf p|\mathbf q\rangle$ and the one-particle resolution of the identity; $\delta^3(\mathbf p - \mathbf q)$ alone is not, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-4|§C3.4.4]] Invariance of the Relativistic Normalization. *Source: PS §2.3, eqs. (2.34)–(2.36), (2.39) · Yu eqs. (2.155)–(2.157) · the user's notes Ch. 4 §4.9*
+$2E_{\mathbf p}\delta^3(\mathbf p - \mathbf q)$ is Lorentz invariant, hence so are $\langle\mathbf p|\mathbf q\rangle$ and the one-particle resolution of the identity; $\delta^3(\mathbf p - \mathbf q)$ alone is not, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-5|§C3.4.5]] Invariance of the Relativistic Normalization. *Source: PS §2.3, eqs. (2.34)–(2.36), (2.39) · Yu eqs. (2.155)–(2.157) · the user's notes Ch. 4 §4.9*
 
 ^nd-thm-c3-4-4
 
@@ -2258,7 +2258,7 @@ $2E_{\mathbf p}\delta^3(\mathbf p - \mathbf q)$ is Lorentz invariant, hence so a
 
 ### [B] The overlap of momentum states is a distribution ★
 
-$\langle g|h\rangle = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}\bar gh$; $\langle\mathbf p|\mathbf q\rangle$ is the kernel; $\langle\mathbf p|\mathbf p\rangle$ has no value; $\langle\mathbf p|g\rangle = g(\mathbf p)$ and completeness holds between wave packets, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-5|§C3.4.5]] The Overlap of Momentum States Is a Distribution; One-Particle Completeness. *Source: the user's notes Ch. 4 §4.8–4.9 · Yu, Exercise 2.3*
+$\langle g|h\rangle = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}\bar gh$; $\langle\mathbf p|\mathbf q\rangle$ is the kernel; $\langle\mathbf p|\mathbf p\rangle$ has no value; $\langle\mathbf p|g\rangle = g(\mathbf p)$ and completeness holds between wave packets, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-6|§C3.4.6]] The Overlap of Momentum States Is a Distribution; One-Particle Completeness. *Source: the user's notes Ch. 4 §4.8–4.9 · Yu, Exercise 2.3*
 
 ^nd-thm-c3-4-5
 
@@ -2272,7 +2272,7 @@ $\langle g|h\rangle = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}\bar gh$; $\langl
 
 ### [B] The field creates a particle at a point ★
 
-$\hat\phi(\mathbf x)|0\rangle = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}e^{-i\mathbf p\cdot\mathbf x}|\mathbf p\rangle$, $\langle0|\hat\phi(\mathbf x)|\mathbf p\rangle = e^{i\mathbf p\cdot\mathbf x}$; with time dependence $\langle0|\hat\phi(x)|\mathbf p\rangle = e^{-ip\cdot x}$, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-6|§C3.4.6]] The Field Creates a Particle at a Point. *Source: PS §2.3, eqs. (2.41)–(2.42) · the user's notes Ch. 4 §4.9*
+$\hat\phi(\mathbf x)|0\rangle = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}e^{-i\mathbf p\cdot\mathbf x}|\mathbf p\rangle$, $\langle0|\hat\phi(\mathbf x)|\mathbf p\rangle = e^{i\mathbf p\cdot\mathbf x}$; with time dependence $\langle0|\hat\phi(x)|\mathbf p\rangle = e^{-ip\cdot x}$, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-7|§C3.4.7]] The Field Creates a Particle at a Point. *Source: PS §2.3, eqs. (2.41)–(2.42) · the user's notes Ch. 4 §4.9*
 
 ^nd-thm-c3-4-6
 
@@ -2287,7 +2287,7 @@ $\hat\phi(\mathbf x)|0\rangle = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}e^{-i\m
 
 ### [B] The smeared field creates a state; the field at a point does not ★
 
-$\hat\phi(f)|0\rangle = |\tilde f\rangle$ with finite norm $\int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}|\tilde f|^2$; as $f$ narrows to a point the norm diverges like $\Lambda^2/8\pi^2$, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-7|§C3.4.7]] The Smeared Field Creates a State; the Field at a Point Does Not. *Source: the user's notes Ch. 4 §4.8–4.9*
+$\hat\phi(f)|0\rangle = |\tilde f\rangle$ with finite norm $\int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}|\tilde f|^2$; as $f$ narrows to a point the norm diverges like $\Lambda^2/8\pi^2$, see Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-8|§C3.4.8]] The Smeared Field Creates a State; the Field at a Point Does Not. *Source: the user's notes Ch. 4 §4.8–4.9*
 
 ^nd-thm-c3-4-7
 
@@ -2318,7 +2318,7 @@ $[\hat a_{\mathbf p}, \hat a^\dagger_{\mathbf q}] = [\hat b_{\mathbf p}, \hat b^
 
 ### [PS] Hamiltonian of the complex field
 
-$\hat H = \int\frac{d^3p}{(2\pi)^3}E_{\mathbf p}(\hat a^\dagger\hat a + \hat b^\dagger\hat b) + 2E_0$: two species of mass $m$, see Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-4|§C3.5.4]] Hamiltonian of the Complex Field.
+$\hat H = \int\frac{d^3p}{(2\pi)^3}E_{\mathbf p}(\hat a^\dagger\hat a + \hat b^\dagger\hat b) + 2E_0$: two species of mass $m$, see Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-5|§C3.5.5]] Hamiltonian of the Complex Field.
 
 ^nd-thm-c3-5-4
 
@@ -2326,7 +2326,7 @@ $\hat H = \int\frac{d^3p}{(2\pi)^3}E_{\mathbf p}(\hat a^\dagger\hat a + \hat b^\
 
 ### [B] Momentum of the complex field ★
 
-$\hat{\mathbf P} = -\int d^3x\,(\hat\pi\nabla\hat\phi + \hat\pi^\dagger\nabla\hat\phi^\dagger) = \int\frac{d^3p}{(2\pi)^3}\mathbf p\,(\hat a^\dagger_{\mathbf p}\hat a_{\mathbf p} + \hat b^\dagger_{\mathbf p}\hat b_{\mathbf p})$, with no constant, see Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-5|§C3.5.5]] Momentum of the Complex Field. *Source: the user's notes Ch. 4 §4.7 · Yu eq. (2.216)*
+$\hat{\mathbf P} = -\int d^3x\,(\hat\pi\nabla\hat\phi + \hat\pi^\dagger\nabla\hat\phi^\dagger) = \int\frac{d^3p}{(2\pi)^3}\mathbf p\,(\hat a^\dagger_{\mathbf p}\hat a_{\mathbf p} + \hat b^\dagger_{\mathbf p}\hat b_{\mathbf p})$, with no constant, see Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|§C3.5.6]] Momentum of the Complex Field. *Source: the user's notes Ch. 4 §4.7 · Yu eq. (2.216)*
 
 ^nd-thm-c3-5-5
 
@@ -2342,7 +2342,7 @@ $\hat{\mathbf P} = -\int d^3x\,(\hat\pi\nabla\hat\phi + \hat\pi^\dagger\nabla\ha
 
 ### [PS] The charge counts particles minus antiparticles
 
-$\hat Q = \frac12\int\frac{d^3p}{(2\pi)^3}(\hat a^\dagger_{\mathbf p}\hat a_{\mathbf p} - \hat b^\dagger_{\mathbf p}\hat b_{\mathbf p})$, conserved, see Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|§C3.5.6]] The Charge Counts Particles Minus Antiparticles.
+$\hat Q = \frac12\int\frac{d^3p}{(2\pi)^3}(\hat a^\dagger_{\mathbf p}\hat a_{\mathbf p} - \hat b^\dagger_{\mathbf p}\hat b_{\mathbf p})$, conserved, see Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-7|§C3.5.7]] The Charge Counts Particles Minus Antiparticles.
 
 ^nd-thm-c3-5-6
 
@@ -2350,7 +2350,7 @@ $\hat Q = \frac12\int\frac{d^3p}{(2\pi)^3}(\hat a^\dagger_{\mathbf p}\hat a_{\ma
 
 ### [B] Particles and antiparticles ★
 
-$\hat a^\dagger_{\mathbf p}|0\rangle$ and $\hat b^\dagger_{\mathbf p}|0\rangle$ have the same energy and momentum and opposite charges $\pm\frac12$; a real field admits no phase symmetry, so its quanta are their own antiparticles, see Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-7|§C3.5.7]] Particles and Antiparticles. *Source: the user's notes Ch. 4 §4.7–4.8 · Yu eqs. (2.212)–(2.216)*
+$\hat a^\dagger_{\mathbf p}|0\rangle$ and $\hat b^\dagger_{\mathbf p}|0\rangle$ have the same energy and momentum and opposite charges $\pm\frac12$; a real field admits no phase symmetry, so its quanta are their own antiparticles, see Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-9|§C3.5.9]] Particles and Antiparticles. *Source: the user's notes Ch. 4 §4.7–4.8 · Yu eqs. (2.212)–(2.216)*
 
 ^nd-thm-c3-5-7
 
@@ -2492,7 +2492,7 @@ $D_W(x - y) \equiv \langle0|\hat\phi(x)\hat\phi(y)|0\rangle$, the amplitude for 
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: [[§C4.5 Microcausality and the Commutator Function#^cau-c4-5-1|§C4.5, Caution: One letter, four objects]]; register row "Green's functions"; [[§C3.4 Particles and Relativistic Normalization#^rem-c3-4-2|§C3.4, Remark: Why ¦0⟩ is the vacuum]] (Poincaré-invariant vacuum).
+> - Step 1: [[§C4.5 Microcausality and the Commutator Function#^cau-c4-5-1|§C4.5, Caution: One letter, four objects]]; register row "Green's functions"; [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-3|Corollary §C3.4.3]] (Poincaré-invariant vacuum).
 
 ### [B] Microcausality
 
@@ -2520,7 +2520,7 @@ $iD(x - y) \equiv \langle0|[\hat\phi(x), \hat\phi(y)]|0\rangle$ (Pauli–Jordan 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Step 1: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-2|§C4.5.2]] The Field Commutator Is a c-Number; [[§C4.5 Microcausality and the Commutator Function#^cau-c4-5-1|§C4.5, Caution: One letter, four objects]].
+> - Step 1: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-3|§C4.5.3]] The Field Commutator Is a c-Number; [[§C4.5 Microcausality and the Commutator Function#^cau-c4-5-1|§C4.5, Caution: One letter, four objects]].
 
 ### [B] Hadamard function
 
@@ -2552,7 +2552,7 @@ PS's $D(x - y)$ is the vault's $D_W$; PS name neither $D$ nor $D_1$; Yu's $D_{\m
 
 ### [B] Scalar field with a classical source
 
-$\mathcal L = \frac12(\partial\phi)^2 - \frac12m^2\phi^2 + j\phi$, so $(\partial^2 + m^2)\phi = j$, with $j$ external, smooth and of finite duration, see Model [[§C4.6 Green's Functions and Contours#^mod-c4-6-1|§C4.6.1]] Scalar Field with a Classical Source. *Source: Lecture 6 (Sep 21), slide "External Sources" · PS §2.4, eqs. (2.61)–(2.62) · the user's notes Ch. 6 §6.1*
+$\mathcal L = \frac12(\partial\phi)^2 - \frac12m^2\phi^2 + j\phi$, so $(\partial^2 + m^2)\phi = j$, with $j$ external, smooth and of finite duration, see Model [[§C4.7 Green's Functions and Contours#^mod-c4-7-1|§C4.7.1]] Scalar Field with a Classical Source. *Source: Lecture 6 (Sep 21), slide "External Sources" · PS §2.4, eqs. (2.61)–(2.62) · the user's notes Ch. 6 §6.1*
 
 ^nd-mod-c4-6-1
 
@@ -2561,12 +2561,12 @@ $\mathcal L = \frac12(\partial\phi)^2 - \frac12m^2\phi^2 + j\phi$, so $(\partial
 - [ ] Q3 **[why]** What does "external" mean here, and what will replace $j$ later?
 
 > [!tip]- Hints: route in the notes
-> - Technique: none (Euler–Lagrange, Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-4|§C2.2.4]] Euler–Lagrange Equations for Fields).
+> - Technique: none (Euler–Lagrange, Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-5|§C2.2.5]] Euler–Lagrange Equations for Fields).
 > - Step 1: the model box; Lecture 6, "Beyond free fields: interactions".
 
 ### [B] Green's function of the Klein–Gordon operator
 
-$(\partial_x^2 + m^2)D_C(x - y) = -i\delta^4(x - y)$; then $\phi = \phi_0 + i\int d^4y\,D_C(x - y)j(y)$ solves the sourced equation for every $j$, see Definition [[§C4.6 Green's Functions and Contours#^def-c4-6-1|§C4.6.1]] Green's Function of the Klein–Gordon Operator. *Source: Lecture 6 (Sep 21), slide "Definition of Green's Functions" ("Proof: act with … and use linearity") · PS §2.4, eq. (2.56) · Problem Set 4, Problem 0 · the user's notes Ch. 6 §6.1*
+$(\partial_x^2 + m^2)D_C(x - y) = -i\delta^4(x - y)$; then $\phi = \phi_0 + i\int d^4y\,D_C(x - y)j(y)$ solves the sourced equation for every $j$, see Definition [[§C4.7 Green's Functions and Contours#^def-c4-7-1|§C4.7.1]] Green's Function of the Klein–Gordon Operator. *Source: Lecture 6 (Sep 21), slide "Definition of Green's Functions" ("Proof: act with … and use linearity") · PS §2.4, eq. (2.56) · Problem Set 4, Problem 0 · the user's notes Ch. 6 §6.1*
 
 ^nd-def-c4-6-1
 
@@ -2578,12 +2578,12 @@ $(\partial_x^2 + m^2)D_C(x - y) = -i\delta^4(x - y)$; then $\phi = \phi_0 + i\in
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: [[§C4.6 Green's Functions and Contours#^rem-c4-6-1|§C4.6, Remark: What a Green's "function" is, and why it is not unique]] (the check, non-uniqueness); Definition [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^def-ca-7-1|§CA.7.1]] Fundamental Solution; Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-8|§CA.7.8]] Convolution with a Fundamental Solution Solves the Sourced Equation.
+> - Step 1: [[§C4.7 Green's Functions and Contours#^lem-c4-7-2|Lemma §C4.7.2]] (the check, non-uniqueness); Definition [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^def-ca-7-1|§CA.7.1]] Fundamental Solution; Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-8|§CA.7.8]] Convolution with a Fundamental Solution Solves the Sourced Equation.
 > - Step 2: the Dirac normalization: P2, "Pitfalls" (the Dirac normalization is $+i\delta^4$).
 
 ### [B] The Green's function of a contour
 
-For a contour $C$ in the $p^0$-plane that follows the real axis except near $p^0 = \pm E_{\mathbf p}$, $D_C(\xi) = \int\frac{d^3p}{(2\pi)^3}e^{i\mathbf p\cdot\boldsymbol\xi}\int_C\frac{dp^0}{2\pi}\frac{ie^{-ip^0\xi^0}}{(p^0)^2 - E_{\mathbf p}^2}$, see Definition [[§C4.6 Green's Functions and Contours#^def-c4-6-2|§C4.6.2]] The Green's Function of a Contour. *Source: Lecture 6 (Sep 21), slides "Important Mathematical Limitation", "Green's functions and Complex Contours" · the user's notes Ch. 6 §6.4*
+For a contour $C$ in the $p^0$-plane that follows the real axis except near $p^0 = \pm E_{\mathbf p}$, $D_C(\xi) = \int\frac{d^3p}{(2\pi)^3}e^{i\mathbf p\cdot\boldsymbol\xi}\int_C\frac{dp^0}{2\pi}\frac{ie^{-ip^0\xi^0}}{(p^0)^2 - E_{\mathbf p}^2}$, see Definition [[§C4.7 Green's Functions and Contours#^def-c4-7-2|§C4.7.2]] The Green's Function of a Contour. *Source: Lecture 6 (Sep 21), slides "Important Mathematical Limitation", "Green's functions and Complex Contours" · the user's notes Ch. 6 §6.4*
 
 ^nd-def-c4-6-2
 
@@ -2593,11 +2593,11 @@ For a contour $C$ in the $p^0$-plane that follows the real axis except near $p^0
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13 (contours).
-> - Step 1: [[§C4.6 Green's Functions and Contours#^rem-c4-6-2|§C4.6, Remark: The pole problem; two problems that are one]] (the pole problem); P2, steps 2–3.
+> - Step 1: [[§C4.7 Green's Functions and Contours#^rem-c4-7-2|§C4.7, Remark: The pole problem; two problems that are one]] (the pole problem); P2, steps 2–3.
 
 ### [B] Principal-value Green's function
 
-$\bar D \equiv \frac12(D_R + D_A)$, the average of the retarded and advanced functions, itself a Green's function, see Definition [[§C4.6 Green's Functions and Contours#^def-c4-6-3|§C4.6.3]] Principal-Value Green's Function. *Source: the user's notes Ch. 6 §6.11*
+$\bar D \equiv \frac12(D_R + D_A)$, the average of the retarded and advanced functions, itself a Green's function, see Definition [[§C4.7 Green's Functions and Contours#^def-c4-7-3|§C4.7.3]] Principal-Value Green's Function. *Source: the user's notes Ch. 6 §6.11*
 
 ^nd-def-c4-6-3
 
@@ -2607,11 +2607,11 @@ $\bar D \equiv \frac12(D_R + D_A)$, the average of the retarded and advanced fun
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-5|§C4.8.5]] Relations in the Two-Point Family part 1; table in [[§C4.8 Wick Rotation and the Two-Point Family#^rem-c4-8-2|§C4.8, Remark: The two-point functions at a glance]].
+> - Step 1: Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-6|§C4.9.6]] Relations in the Two-Point Family part 1; table in [[§C4.9 Wick Rotation and the Two-Point Family#^rem-c4-9-2|§C4.9, Remark: The two-point functions at a glance]].
 
 ### [B] Time-ordered product
 
-$T\{\hat\phi(x)\hat\phi(y)\} \equiv \theta(x^0 - y^0)\hat\phi(x)\hat\phi(y) + \theta(y^0 - x^0)\hat\phi(y)\hat\phi(x)$, the later operator to the left, with $\theta(0) = \frac12$, see Definition [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^def-c4-7-1|§C4.7.1]] Time-Ordered Product. *Source: Lecture 6 (Sep 21), slide "Green's Functions and Boundary Conditions" · PS §2.4, eq. (2.60) · Yu eq. (6.108) · the user's notes Ch. 5 §5.6*
+$T\{\hat\phi(x)\hat\phi(y)\} \equiv \theta(x^0 - y^0)\hat\phi(x)\hat\phi(y) + \theta(y^0 - x^0)\hat\phi(y)\hat\phi(x)$, the later operator to the left, with $\theta(0) = \frac12$, see Definition [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^def-c4-8-1|§C4.8.1]] Time-Ordered Product. *Source: Lecture 6 (Sep 21), slide "Green's Functions and Boundary Conditions" · PS §2.4, eq. (2.60) · Yu eq. (6.108) · the user's notes Ch. 5 §5.6*
 
 ^nd-def-c4-7-1
 
@@ -2622,11 +2622,11 @@ $T\{\hat\phi(x)\hat\phi(y)\} \equiv \theta(x^0 - y^0)\hat\phi(x)\hat\phi(y) + \t
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-1|§C4.7, Caution: The step function at zero]] (the step function at zero); [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-3|§C4.7, Caution: Names for the time-ordered product]] (names); [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^rem-c4-7-1|§C4.7, Remark: Why the later operator stands to the left]] (why later to the left).
+> - Step 1: [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-8-1|§C4.8, Caution: The step function at zero]] (the step function at zero); [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-8-3|§C4.8, Caution: Names for the time-ordered product]] (names); [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^rem-c4-8-1|§C4.8, Remark: Why the later operator stands to the left]] (why later to the left).
 
 ### [B] Anti-time-ordered product
 
-$\bar T\{\hat\phi(x)\hat\phi(y)\} \equiv \theta(y^0 - x^0)\hat\phi(x)\hat\phi(y) + \theta(x^0 - y^0)\hat\phi(y)\hat\phi(x)$, the earlier operator to the left, see Definition [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^def-c4-7-2|§C4.7.2]] Anti-Time-Ordered Product. *Source: the user's notes Ch. 6 §6.11*
+$\bar T\{\hat\phi(x)\hat\phi(y)\} \equiv \theta(y^0 - x^0)\hat\phi(x)\hat\phi(y) + \theta(x^0 - y^0)\hat\phi(y)\hat\phi(x)$, the earlier operator to the left, see Definition [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^def-c4-8-2|§C4.8.2]] Anti-Time-Ordered Product. *Source: the user's notes Ch. 6 §6.11*
 
 ^nd-def-c4-7-2
 
@@ -2636,11 +2636,11 @@ $\bar T\{\hat\phi(x)\hat\phi(y)\} \equiv \theta(y^0 - x^0)\hat\phi(x)\hat\phi(y)
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-3|§C4.7.3]] The Anti-Feynman Function; Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-5|§C4.8.5]] Relations in the Two-Point Family part 2.
+> - Step 1: Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-3|§C4.8.3]] The Anti-Feynman Function; Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-6|§C4.9.6]] Relations in the Two-Point Family part 2.
 
 ### [B] Signs that slip
 
-$D_F(x - y) = D_R(x - y) + D_W(y - x)$ (arguments exchanged); $(\partial^2 + m^2)e^{-ip\cdot x} = (m^2 - p^2)e^{-ip\cdot x}$; closing a contour upward is always counterclockwise, see [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-2|§C4.7, Caution: Signs that slip]]. *Source: Lecture 6 (Sep 21), slides "Evaluation of the Feynman Propagator", "Green's Functions and Boundary Conditions" · the user's notes Ch. 6 §6.7*
+$D_F(x - y) = D_R(x - y) + D_W(y - x)$ (arguments exchanged); $(\partial^2 + m^2)e^{-ip\cdot x} = (m^2 - p^2)e^{-ip\cdot x}$; closing a contour upward is always counterclockwise, see [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-8-2|§C4.8, Caution: Signs that slip]]. *Source: Lecture 6 (Sep 21), slides "Evaluation of the Feynman Propagator", "Green's Functions and Boundary Conditions" · the user's notes Ch. 6 §6.7*
 
 ^nd-cau-c4-7-2
 
@@ -2654,7 +2654,7 @@ $D_F(x - y) = D_R(x - y) + D_W(y - x)$ (arguments exchanged); $(\partial^2 + m^2
 
 ### [B] Euclidean propagator
 
-$D_E(x_E) \equiv \int\frac{d^4p_E}{(2\pi)^4}\frac{e^{ip_E\cdot x_E}}{p_E^2 + m^2}$ with $x_E = (\tau, \mathbf x)$, Euclidean products; its denominator never vanishes, see Definition [[§C4.8 Wick Rotation and the Two-Point Family#^def-c4-8-1|§C4.8.1]] Euclidean Propagator. *Source: Lecture 6 (Sep 21), slide "Another perspective: the Euclidean Green's Function" · the user's notes Ch. 2 §2.2, Ch. 6 §6.10*
+$D_E(x_E) \equiv \int\frac{d^4p_E}{(2\pi)^4}\frac{e^{ip_E\cdot x_E}}{p_E^2 + m^2}$ with $x_E = (\tau, \mathbf x)$, Euclidean products; its denominator never vanishes, see Definition [[§C4.9 Wick Rotation and the Two-Point Family#^def-c4-9-1|§C4.9.1]] Euclidean Propagator. *Source: Lecture 6 (Sep 21), slide "Another perspective: the Euclidean Green's Function" · the user's notes Ch. 2 §2.2, Ch. 6 §6.10*
 
 ^nd-def-c4-8-1
 
@@ -2665,7 +2665,7 @@ $D_E(x_E) \equiv \int\frac{d^4p_E}{(2\pi)^4}\frac{e^{ip_E\cdot x_E}}{p_E^2 + m^2
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: Theorem [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-1|§C4.3.1]] The Wightman Function at Imaginary Time; [[§C4.8 Wick Rotation and the Two-Point Family#^rem-c4-8-1|§C4.8, Remark: Why the Feynman contour is singled out]].
+> - Step 1: Theorem [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-1|§C4.3.1]] The Wightman Function at Imaginary Time; [[§C4.9 Wick Rotation and the Two-Point Family#^rem-c4-9-1|§C4.9, Remark: Why the Feynman contour is singled out]].
 
 ### [B] Test functions: the spaces 𝒟 and 𝒮
 
@@ -2679,7 +2679,7 @@ $\mathcal D(\mathbb R^n)$: smooth functions vanishing outside a bounded set; $\m
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: the definition; Theorem [[§CA.2 Generalized Functions#^thm-ca-2-1|§CA.2.1]] Regular and Singular Tempered Distributions part 1 (density of $\mathcal D$ in $\mathcal S$); Theorem [[§C4.9 Particle Production by a Classical Source#^thm-c4-9-1|§C4.9.1]] The Source Is a Test Function; Why $\bar N$ Is Finite.
+> - Step 1: the definition; Theorem [[§CA.2 Generalized Functions#^thm-ca-2-1|§CA.2.1]] Regular and Singular Tempered Distributions part 1 (density of $\mathcal D$ in $\mathcal S$); Theorem [[§C4.10 Particle Production by a Classical Source#^thm-c4-10-1|§C4.10.1]] The Source Is a Test Function; Why $\bar N$ Is Finite.
 
 ### [B] Generalized function; tempered distribution
 
@@ -2707,7 +2707,7 @@ $\operatorname{supp}T$ is the complement of the largest open set on which $T$ va
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: the definition's examples; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] Microcausality as a Support Statement; Theorem [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-6|§C4.3.6]] The Wightman Function as a Distribution: Off the Cone and on It part 1.
+> - Step 1: the definition's examples; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Microcausality as a Support Statement; Theorem [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-6|§C4.3.6]] The Wightman Function as a Distribution: Off the Cone and on It part 1.
 
 ### [B] Derivative of a generalized function; product with a smooth function
 
@@ -2735,7 +2735,7 @@ $T_\varepsilon \to T$ means $T_\varepsilon[\varphi] \to T[\varphi]$ for every te
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: Theorem [[§CA.2 Generalized Functions#^thm-ca-2-5|§CA.2.5]] Distributional Limits; Theorem [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-2|§CA.4.2]] The Fourier Transform of Tempered Distributions part 2; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-9|§C4.7.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′.
+> - Step 1: Theorem [[§CA.2 Generalized Functions#^thm-ca-2-5|§CA.2.5]] Distributional Limits; Theorem [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-2|§CA.4.2]] The Fourier Transform of Tempered Distributions part 2; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-9|§C4.8.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′.
 
 ### [B] Linear change of variables; invariant distribution
 
@@ -2763,7 +2763,7 @@ For a test function $\varphi$, $\mathcal P\int\frac{\varphi(s)}{s}ds \equiv \lim
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-2|§CA.7.2]] Sokhotski–Plemelj Formula; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Commutator and Hadamard Functions of the Massless Field ($D_1$ massless); Definition [[§C4.6 Green's Functions and Contours#^def-c4-6-3|§C4.6.3]] Principal-Value Green's Function.
+> - Step 1: Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-2|§CA.7.2]] Sokhotski–Plemelj Formula; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|§C4.5.11]] Commutator and Hadamard Functions of the Massless Field ($D_1$ massless); Definition [[§C4.7 Green's Functions and Contours#^def-c4-7-3|§C4.7.3]] Principal-Value Green's Function.
 
 ### [B] Operator-valued distribution
 
@@ -2914,7 +2914,7 @@ If $(\partial^2 + m^2)f = 0$ then $\tilde f(p) = 2\pi\delta(p^2 - m^2)g(p)$ and 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13 ($\delta(f(x))$).
-> - Step 1: derivation steps 1–5; Theorem [[§CA.2 Generalized Functions#^thm-ca-2-6|§CA.2.6]] Composition of δ with a Function part 2; Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-2|§C4.6.2]] A Green's Function Lives off the Shell.
+> - Step 1: derivation steps 1–5; Theorem [[§CA.2 Generalized Functions#^thm-ca-2-6|§CA.2.6]] Composition of δ with a Function part 2; Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-3|§C4.7.3]] A Green's Function Lives off the Shell.
 
 ### [A] Time dependence of the modes; the covariant mode expansion ★★
 
@@ -2992,7 +2992,7 @@ $\langle0|\hat\phi(f)\hat\phi(g)|0\rangle = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathb
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: derivation steps 1–6; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-4|§C4.7.4]] The Feynman Propagator as a Distribution: the Products θ·D_W.
+> - Step 1: derivation steps 1–6; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-4|§C4.8.4]] The Feynman Propagator as a Distribution: the Products θ·D_W.
 
 ### [A] Lorentz invariance of the Wightman function ★★
 
@@ -3007,7 +3007,7 @@ For every $\Lambda \in SO^+(1,3)$, $D_W[f\circ\Lambda^{-1}] = D_W[f]$; off the l
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14 (Lorentz-invariance arguments).
-> - Step 1: derivation steps 1–4; Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-3|§C3.4.3]] The Invariant Measure; Theorem [[§CA.2 Generalized Functions#^thm-ca-2-7|§CA.2.7]] Invariant Distributions on the Mass Shell and the Light Cone.
+> - Step 1: derivation steps 1–4; Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-4|§C3.4.4]] The Invariant Measure; Theorem [[§CA.2 Generalized Functions#^thm-ca-2-7|§CA.2.7]] Invariant Distributions on the Mass Shell and the Light Cone.
 
 ### [PS] The Wightman function is a homogeneous solution; reversal is conjugation
 
@@ -3136,7 +3136,7 @@ For $r > |t|$, $U = \frac{im^2t}{2\pi^2\rho^2}K_2(m\rho)$ with $\rho = \sqrt{r^2
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
 > - Step 1: derivation steps 1–3 of Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-2|§C4.4.2]] The Relativistic Amplitude in the Lower Half-Plane ($U$ in the lower half-plane), then steps 1–4 of Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-3|§C4.4.3]] The Relativistic Amplitude at Spacelike Separation; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|§CA.6.4]] Properties of $K_\nu$ part 1.
-> - Step 2: resolution: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Forward and Backward Amplitudes; Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-4|§C4.4.4]] The Spacelike Amplitude at Large Distance for the asymptotics.
+> - Step 2: resolution: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Forward and Backward Amplitudes; Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-4|§C4.4.4]] The Spacelike Amplitude at Large Distance for the asymptotics.
 
 ### [B] The spacelike amplitude at large distance ★
 
@@ -3184,7 +3184,7 @@ Restoring $\hbar$ and $c$: $U = \frac{im^2c^3t}{2\pi^2\hbar^2\rho^2}K_2(mc\rho/\
 
 ### [A] The field commutator is a c-number ★★
 
-$[\hat\phi(x), \hat\phi(y)] = D_W(x - y) - D_W(y - x) = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}(e^{-ip\cdot(x - y)} - e^{ip\cdot(x - y)}) = iD(x - y)$, the same number in every state, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-2|§C4.5.2]] The Field Commutator Is a c-Number. *Source: Lecture 5 (Sep 16), transcript ("the commutator, formed from opposite operator orderings") · PS §2.4, eq. (2.53) · the user's notes Ch. 5 §5.5*
+$[\hat\phi(x), \hat\phi(y)] = D_W(x - y) - D_W(y - x) = \int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}(e^{-ip\cdot(x - y)} - e^{ip\cdot(x - y)}) = iD(x - y)$, the same number in every state, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-3|§C4.5.3]] The Field Commutator Is a c-Number. *Source: Lecture 5 (Sep 16), transcript ("the commutator, formed from opposite operator orderings") · PS §2.4, eq. (2.53) · the user's notes Ch. 5 §5.5*
 
 ^nd-thm-c4-5-2
 
@@ -3199,7 +3199,7 @@ $[\hat\phi(x), \hat\phi(y)] = D_W(x - y) - D_W(y - x) = \int\frac{d^3p}{(2\pi)^3
 
 ### [B] The commutator and Hadamard functions as distributions ★
 
-$iD = D_W(\xi) - D_W(-\xi)$ and $D_1 = D_W(\xi) + D_W(-\xi)$ in $\mathcal S'$, real, with transforms $\tilde D = -2\pi i\operatorname{sgn}(p^0)\delta(p^2 - m^2)$, $\tilde D_1 = 2\pi\delta(p^2 - m^2)$; both solve the homogeneous equation, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-4|§C4.5.4]] The Commutator and Hadamard Functions as Distributions. *Source: the user's notes Ch. 5 §5.5, §5.7 · Problem Set 4, Problem 2*
+$iD = D_W(\xi) - D_W(-\xi)$ and $D_1 = D_W(\xi) + D_W(-\xi)$ in $\mathcal S'$, real, with transforms $\tilde D = -2\pi i\operatorname{sgn}(p^0)\delta(p^2 - m^2)$, $\tilde D_1 = 2\pi\delta(p^2 - m^2)$; both solve the homogeneous equation, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|§C4.5.5]] The Commutator and Hadamard Functions as Distributions. *Source: the user's notes Ch. 5 §5.5, §5.7 · Problem Set 4, Problem 2*
 
 ^nd-thm-c4-5-4
 
@@ -3214,7 +3214,7 @@ $iD = D_W(\xi) - D_W(-\xi)$ and $D_1 = D_W(\xi) + D_W(-\xi)$ in $\mathcal S'$, r
 
 ### [A] The free field is microcausal ★★
 
-$D(\xi) = 0$ for $\xi^2 < 0$, while inside the cone $D$ does not vanish identically, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|§C4.5.5]] The Free Field Is Microcausal. *Source: Lecture 5 (Sep 16), transcript ("the commutator … vanishes at spacelike separation and provides the causality condition") · PS §2.4, eq. (2.53), Fig. 2.4 · the user's notes Ch. 5 §5.5*
+$D(\xi) = 0$ for $\xi^2 < 0$, while inside the cone $D$ does not vanish identically, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] The Free Field Is Microcausal. *Source: Lecture 5 (Sep 16), transcript ("the commutator … vanishes at spacelike separation and provides the causality condition") · PS §2.4, eq. (2.53), Fig. 2.4 · the user's notes Ch. 5 §5.5*
 
 ^nd-thm-c4-5-5
 
@@ -3231,7 +3231,7 @@ $D(\xi) = 0$ for $\xi^2 < 0$, while inside the cone $D$ does not vanish identica
 
 ### [B] Microcausality as a support statement ★
 
-$\operatorname{supp}D \subseteq \{\xi^2 \ge 0\}$; equivalently $[\hat\phi(f), \hat\phi(g)] = 0$ for test functions with spacelike-separated supports, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] Microcausality as a Support Statement; exactly, the support is the cone surface for $m = 0$ and the whole closed cone for $m > 0$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-10|§C4.5.10]] The Support of D Exactly. *Source: the user's notes Ch. 5 §5.5, App. A §A.4*
+$\operatorname{supp}D \subseteq \{\xi^2 \ge 0\}$; equivalently $[\hat\phi(f), \hat\phi(g)] = 0$ for test functions with spacelike-separated supports, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Microcausality as a Support Statement; exactly, the support is the cone surface for $m = 0$ and the whole closed cone for $m > 0$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-13|§C4.5.13]] The Support of D Exactly. *Source: the user's notes Ch. 5 §5.5, App. A §A.4*
 
 ^nd-thm-c4-5-6
 
@@ -3241,11 +3241,11 @@ $\operatorname{supp}D \subseteq \{\xi^2 \ge 0\}$; equivalently $[\hat\phi(f), \h
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14.
-> - Step 1: derivation steps 1–2; Definition [[§CA.2 Generalized Functions#^def-ca-2-6|§CA.2.6]] Support and Singular Support; the exact support: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-10|§C4.5.10]] The Support of D Exactly and its derivation.
+> - Step 1: derivation steps 1–2; Definition [[§CA.2 Generalized Functions#^def-ca-2-6|§CA.2.6]] Support and Singular Support; the exact support: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-13|§C4.5.13]] The Support of D Exactly and its derivation.
 
 ### [B] Forward and backward amplitudes ★
 
-$U(t, \mathbf x) + U(-t, \mathbf x) = -2\partial_tD$, which vanishes outside the cone, and $U(t, \mathbf x) - U(-t, \mathbf x) = 2i\partial_tD_1$; outside the cone $U = i\partial_tD_1$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Forward and Backward Amplitudes. *Source: the user's notes Ch. 2 §2.2 (Caution "Particles moving backward in time") · Lecture 2 (Sep 2), slide "Resolution in Quantum Field Theory"*
+$U(t, \mathbf x) + U(-t, \mathbf x) = -2\partial_tD$, which vanishes outside the cone, and $U(t, \mathbf x) - U(-t, \mathbf x) = 2i\partial_tD_1$; outside the cone $U = i\partial_tD_1$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Forward and Backward Amplitudes. *Source: the user's notes Ch. 2 §2.2 (Caution "Particles moving backward in time") · Lecture 2 (Sep 2), slide "Resolution in Quantum Field Theory"*
 
 ^nd-thm-c4-5-7
 
@@ -3259,7 +3259,7 @@ $U(t, \mathbf x) + U(-t, \mathbf x) = -2\partial_tD$, which vanishes outside the
 
 ### [PS] Commutator and Hadamard functions of the massless field
 
-$D = -\frac{1}{2\pi}\operatorname{sgn}(\xi^0)\delta(\xi^2) = -\frac{1}{4\pi r}[\delta(t - r) - \delta(t + r)]$, $D_1 = -\frac{1}{2\pi^2}\mathcal P\frac{1}{\xi^2}$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Commutator and Hadamard Functions of the Massless Field.
+$D = -\frac{1}{2\pi}\operatorname{sgn}(\xi^0)\delta(\xi^2) = -\frac{1}{4\pi r}[\delta(t - r) - \delta(t + r)]$, $D_1 = -\frac{1}{2\pi^2}\mathcal P\frac{1}{\xi^2}$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|§C4.5.11]] Commutator and Hadamard Functions of the Massless Field.
 
 ^nd-thm-c4-5-8
 
@@ -3267,7 +3267,7 @@ $D = -\frac{1}{2\pi}\operatorname{sgn}(\xi^0)\delta(\xi^2) = -\frac{1}{4\pi r}[\
 
 ### [PS] Commutator and Hadamard functions of the massive field
 
-Outside the cone $D = 0$, $D_1 = \frac{mK_1(mr)}{2\pi^2r}$; inside, $D = \operatorname{sgn}(\xi^0)\frac{mJ_1(m\tau)}{4\pi\tau}$, $D_1 = \frac{mY_1(m\tau)}{4\pi\tau}$; on the cone the massless delta, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-9|§C4.5.9]] Commutator and Hadamard Functions of the Massive Field. The inside-the-cone forms follow from Theorem [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-4|§C4.3.4]] The Wightman Function at Timelike Separation by the same relations.
+Outside the cone $D = 0$, $D_1 = \frac{mK_1(mr)}{2\pi^2r}$; inside, $D = \operatorname{sgn}(\xi^0)\frac{mJ_1(m\tau)}{4\pi\tau}$, $D_1 = \frac{mY_1(m\tau)}{4\pi\tau}$; on the cone the massless delta, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-12|§C4.5.12]] Commutator and Hadamard Functions of the Massive Field. The inside-the-cone forms follow from Theorem [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-4|§C4.3.4]] The Wightman Function at Timelike Separation by the same relations.
 
 ^nd-thm-c4-5-9
 
@@ -3275,7 +3275,7 @@ Outside the cone $D = 0$, $D_1 = \frac{mK_1(mr)}{2\pi^2r}$; inside, $D = \operat
 
 ### [B] Commutators at unequal times ★
 
-$[\hat\phi(x), \hat\phi(y)] = iD(x - y)$, $[\hat\phi(x), \hat\pi(y)] = i\partial_{y^0}D(x - y)$, $[\hat\pi(x), \hat\pi(y)] = i\partial_{x^0}\partial_{y^0}D(x - y)$, reducing to the canonical relations at equal times, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|§C4.5.11]] Commutators at Unequal Times. This answers the question left open in Lecture 5 ("how commutators behave at different times"). *Source: Lecture 5 (Sep 16), transcript · the user's notes Ch. 5 §5.7*
+$[\hat\phi(x), \hat\phi(y)] = iD(x - y)$, $[\hat\phi(x), \hat\pi(y)] = i\partial_{y^0}D(x - y)$, $[\hat\pi(x), \hat\pi(y)] = i\partial_{x^0}\partial_{y^0}D(x - y)$, reducing to the canonical relations at equal times, see Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-1|§C4.6.1]] Commutators at Unequal Times. This answers the question left open in Lecture 5 ("how commutators behave at different times"). *Source: Lecture 5 (Sep 16), transcript · the user's notes Ch. 5 §5.7*
 
 ^nd-thm-c4-5-11
 
@@ -3291,7 +3291,7 @@ $[\hat\phi(x), \hat\phi(y)] = iD(x - y)$, $[\hat\phi(x), \hat\pi(y)] = i\partial
 
 ### [B] Commutators at unequal times as distributions ★
 
-At fixed $t = x^0 - y^0$ the three kernels are tempered distributions in $\mathbf x - \mathbf y$ with spatial transforms $-\sin(E_{\mathbf p}t)/E_{\mathbf p}$, $\cos(E_{\mathbf p}t)$, $-E_{\mathbf p}\sin(E_{\mathbf p}t)$ (times $i$); as $t \to 0$ they tend to $0$, $i\delta^3$, $0$ in $\mathcal S'$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-12|§C4.5.12]] Commutators at Unequal Times as Distributions. *Source: the user's notes Ch. 5 §5.7*
+At fixed $t = x^0 - y^0$ the three kernels are tempered distributions in $\mathbf x - \mathbf y$ with spatial transforms $-\sin(E_{\mathbf p}t)/E_{\mathbf p}$, $\cos(E_{\mathbf p}t)$, $-E_{\mathbf p}\sin(E_{\mathbf p}t)$ (times $i$); as $t \to 0$ they tend to $0$, $i\delta^3$, $0$ in $\mathcal S'$, see Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-2|§C4.6.2]] Commutators at Unequal Times as Distributions. *Source: the user's notes Ch. 5 §5.7*
 
 ^nd-thm-c4-5-12
 
@@ -3305,7 +3305,7 @@ At fixed $t = x^0 - y^0$ the three kernels are tempered distributions in $\mathb
 
 ### [B] Cauchy data of the commutator function ★
 
-$D$ is the unique solution of $(\partial^2 + m^2)D = 0$ with $D(0, \boldsymbol\xi) = 0$, $\partial_0D(0, \boldsymbol\xi) = -\delta^3(\boldsymbol\xi)$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-13|§C4.5.13]] Cauchy Data of the Commutator Function. *Source: the user's notes Ch. 5 §5.7*
+$D$ is the unique solution of $(\partial^2 + m^2)D = 0$ with $D(0, \boldsymbol\xi) = 0$, $\partial_0D(0, \boldsymbol\xi) = -\delta^3(\boldsymbol\xi)$, see Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-3|§C4.6.3]] Cauchy Data of the Commutator Function. *Source: the user's notes Ch. 5 §5.7*
 
 ^nd-thm-c4-5-13
 
@@ -3320,7 +3320,7 @@ $D$ is the unique solution of $(\partial^2 + m^2)D = 0$ with $D(0, \boldsymbol\x
 
 ### [B] The commutator function propagates the field ★
 
-$\hat\phi(x) = -\int d^3y\,[D(x - y)\hat\pi(y) - \partial_{y^0}D(x - y)\hat\phi(y)]$ for every $y^0$; since $D$ vanishes outside the cone, $\hat\phi(x)$ is fixed by data inside the backward cone of $x$, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-14|§C4.5.14]] The Commutator Function Propagates the Field. *Source: the user's notes Ch. 5 §5.7*
+$\hat\phi(x) = -\int d^3y\,[D(x - y)\hat\pi(y) - \partial_{y^0}D(x - y)\hat\phi(y)]$ for every $y^0$; since $D$ vanishes outside the cone, $\hat\phi(x)$ is fixed by data inside the backward cone of $x$, see Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-4|§C4.6.4]] The Commutator Function Propagates the Field. *Source: the user's notes Ch. 5 §5.7*
 
 ^nd-thm-c4-5-14
 
@@ -3331,11 +3331,11 @@ $\hat\phi(x) = -\int d^3y\,[D(x - y)\hat\pi(y) - \partial_{y^0}D(x - y)\hat\phi(
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Step 1: derivation steps 1–4; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-13|§C4.5.13]] Cauchy Data of the Commutator Function; [[§C4.5 Microcausality and the Commutator Function#^rem-c4-5-5|§C4.5, Remark: Microcausality and the domain of dependence are one statement]].
+> - Step 1: derivation steps 1–4; Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-3|§C4.6.3]] Cauchy Data of the Commutator Function; [[§C4.6 Commutators at Unequal Times#^rem-c4-6-1|§C4.6, Remark: Microcausality and the domain of dependence are one statement]].
 
 ### [A] A Green's function lives off the shell ★★
 
-For a tempered Green's function, $(m^2 - p^2)\tilde D_C(p) = -i$, so $\tilde D_C = \frac{i}{p^2 - m^2}$ wherever $p^2 \neq m^2$; on the shell the equation does not determine it, see Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-2|§C4.6.2]] A Green's Function Lives off the Shell. *Source: Lecture 6 (Sep 21), slide "Green's Functions: Explicit Form" · PS §2.4, pp. 29–30 · the user's notes Ch. 6 §6.3–6.4*
+For a tempered Green's function, $(m^2 - p^2)\tilde D_C(p) = -i$, so $\tilde D_C = \frac{i}{p^2 - m^2}$ wherever $p^2 \neq m^2$; on the shell the equation does not determine it, see Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-3|§C4.7.3]] A Green's Function Lives off the Shell. *Source: Lecture 6 (Sep 21), slide "Green's Functions: Explicit Form" · PS §2.4, pp. 29–30 · the user's notes Ch. 6 §6.3–6.4*
 
 ^nd-thm-c4-6-2
 
@@ -3347,11 +3347,11 @@ For a tempered Green's function, $(m^2 - p^2)\tilde D_C(p) = -i$, so $\tilde D_C
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
 > - Step 1: derivation steps 1–2; P2, step 1; Theorem [[§CA.4 Fourier Transforms and Fourier Tricks#^thm-ca-4-4|§CA.4.4]] Rules of the Fourier Transform part 2.
-> - Step 2: Theorem [[§C4.1 Heisenberg Fields#^thm-c4-1-3|§C4.1.3]] Free Fields Live on the Mass Shell; [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-2|§C4.7, Caution: Signs that slip]].
+> - Step 2: Theorem [[§C4.1 Heisenberg Fields#^thm-c4-1-3|§C4.1.3]] Free Fields Live on the Mass Shell; [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-8-2|§C4.8, Caution: Signs that slip]].
 
 ### [A] Contours are boundary conditions ★★
 
-Every contour passing the two poles gives a Green's function, and two contours give Green's functions that differ by a homogeneous solution built from on-shell waves: choosing a contour is choosing a boundary condition, see Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-3|§C4.6.3]] Contours Are Boundary Conditions. *Source: Lecture 6 (Sep 21), slides "Green's functions and Complex Contours", "Green's Functions and Boundary Conditions" ("DF and DR differ only by a homogenous solution") · PS §2.4, p. 31 · the user's notes Ch. 6 §6.8*
+Every contour passing the two poles gives a Green's function, and two contours give Green's functions that differ by a homogeneous solution built from on-shell waves: choosing a contour is choosing a boundary condition, see Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-4|§C4.7.4]] Contours Are Boundary Conditions. *Source: Lecture 6 (Sep 21), slides "Green's functions and Complex Contours", "Green's Functions and Boundary Conditions" ("DF and DR differ only by a homogenous solution") · PS §2.4, p. 31 · the user's notes Ch. 6 §6.8*
 
 ^nd-thm-c4-6-3
 
@@ -3368,7 +3368,7 @@ Every contour passing the two poles gives a Green's function, and two contours g
 
 ### [B] Each contour is a fundamental solution ★
 
-$D_C$ is a tempered distribution; at fixed $\mathbf p$, $\tilde D_C = \frac{i}{(p^0 - E_{\mathbf p} + i0\sigma_+)(p^0 + E_{\mathbf p} + i0\sigma_-)}$, and $(\partial^2 + m^2)D_C = -i\delta^4$ in $\mathcal S'$; every tempered fundamental solution is $D_C + H$ with $H$ on the shell, see Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-4|§C4.6.4]] Each Contour Is a Fundamental Solution. *Source: the user's notes Ch. 6 §6.2, §6.8–6.9*
+$D_C$ is a tempered distribution; at fixed $\mathbf p$, $\tilde D_C = \frac{i}{(p^0 - E_{\mathbf p} + i0\sigma_+)(p^0 + E_{\mathbf p} + i0\sigma_-)}$, and $(\partial^2 + m^2)D_C = -i\delta^4$ in $\mathcal S'$; every tempered fundamental solution is $D_C + H$ with $H$ on the shell, see Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-5|§C4.7.5]] Each Contour Is a Fundamental Solution. *Source: the user's notes Ch. 6 §6.2, §6.8–6.9*
 
 ^nd-thm-c4-6-4
 
@@ -3382,7 +3382,7 @@ $D_C$ is a tempered distribution; at fixed $\mathbf p$, $\tilde D_C = \frac{i}{(
 
 ### [A] The retarded Green's function ★★
 
-The contour $C_R$ passing above both poles gives $D_R(\xi) = \theta(\xi^0)[D_W(\xi) - D_W(-\xi)] = \theta(\xi^0)iD(\xi)$, zero unless $x$ is in the causal future of $y$; mode by mode $\theta(t)(-i\sin E_{\mathbf p}t)/E_{\mathbf p}$, see Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|§C4.6.5]] The Retarded Green's Function. *Source: Lecture 6 (Sep 21), slides "Retarded Contour: Qualitative Behavior", "Retarded Green's Function: Explicit Evaluation" · PS §2.4, eqs. (2.54)–(2.56) · the user's notes Ch. 6 §6.6*
+The contour $C_R$ passing above both poles gives $D_R(\xi) = \theta(\xi^0)[D_W(\xi) - D_W(-\xi)] = \theta(\xi^0)iD(\xi)$, zero unless $x$ is in the causal future of $y$; mode by mode $\theta(t)(-i\sin E_{\mathbf p}t)/E_{\mathbf p}$, see Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-6|§C4.7.6]] The Retarded Green's Function. *Source: Lecture 6 (Sep 21), slides "Retarded Contour: Qualitative Behavior", "Retarded Green's Function: Explicit Evaluation" · PS §2.4, eqs. (2.54)–(2.56) · the user's notes Ch. 6 §6.6*
 
 ^nd-thm-c4-6-5
 
@@ -3398,11 +3398,11 @@ The contour $C_R$ passing above both poles gives $D_R(\xi) = \theta(\xi^0)[D_W(\
 > - Technique: K13 (contours, residues).
 > - Step 1: derivation steps 1–5 (P2, steps 2–6); step 6 (P2, step 7); step 7 (operator form).
 > - Step 2: residues Theorem [[§CA.5 Contour Integration#^thm-ca-5-4|§CA.5.4]] Computing Residues part 3; closing Theorem [[§CA.5 Contour Integration#^thm-ca-5-6|§CA.5.6]] Closing the Contour: the ML Estimate and Jordan's Lemma; orientation Theorem [[§CA.5 Contour Integration#^thm-ca-5-9|§CA.5.9]] Working Rules for Contour Integrals part 1.
-> - Step 3: [[§C4.6 Green's Functions and Contours#^rem-c4-6-3|§C4.6, Remark: Retarded means late; the sign of the exponent carries causality]]; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|§C4.5.5]] The Free Field Is Microcausal.
+> - Step 3: [[§C4.7 Green's Functions and Contours#^rem-c4-7-3|§C4.7, Remark: Retarded means late]]; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] The Free Field Is Microcausal.
 
 ### [B] The product θ(ξ⁰)D is defined; retarded means supported in the future ★
 
-$\theta(\xi^0)D$ is defined slice by slice since $D$ is smooth in $\xi^0$ with values in $\mathcal S'(\mathbb R^3)$; it equals the contour's $D_R/i$; $D_R$ is the only tempered fundamental solution vanishing for $\xi^0 < 0$; for $m = 0$, $D_R = -\frac{i}{4\pi r}\delta(\xi^0 - r)$, see Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-6|§C4.6.6]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future. *Source: the user's notes Ch. 6 §6.6, §6.2, App. A §A.4*
+$\theta(\xi^0)D$ is defined slice by slice since $D$ is smooth in $\xi^0$ with values in $\mathcal S'(\mathbb R^3)$; it equals the contour's $D_R/i$; $D_R$ is the only tempered fundamental solution vanishing for $\xi^0 < 0$; for $m = 0$, $D_R = -\frac{i}{4\pi r}\delta(\xi^0 - r)$, see Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-7|§C4.7.7]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future. *Source: the user's notes Ch. 6 §6.6, §6.2, App. A §A.4*
 
 ^nd-thm-c4-6-6
 
@@ -3417,7 +3417,7 @@ $\theta(\xi^0)D$ is defined slice by slice since $D$ is smooth in $\xi^0$ with v
 
 ### [A] The advanced Green's function ★ [class exercise, Lecture 6]
 
-The contour $C_A$ passing below both poles gives $D_A(\xi) = -\theta(-\xi^0)iD(\xi) = D_R(-\xi)$, zero unless $x$ is in the causal past of $y$, see Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-7|§C4.6.7]] The Advanced Green's Function. Lecture 6 computed $D_R$ and $D_F$ and left the other contours as practice: "the key steps that you want to practice at home … assume something about this, then see what sign the exponential must have to be damped". *Source: Lecture 6 (Sep 21), transcript · the user's notes Ch. 6 §6.8, §6.11*
+The contour $C_A$ passing below both poles gives $D_A(\xi) = -\theta(-\xi^0)iD(\xi) = D_R(-\xi)$, zero unless $x$ is in the causal past of $y$, see Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-8|§C4.7.8]] The Advanced Green's Function. Lecture 6 computed $D_R$ and $D_F$ and left the other contours as practice: "the key steps that you want to practice at home … assume something about this, then see what sign the exponential must have to be damped". *Source: Lecture 6 (Sep 21), transcript · the user's notes Ch. 6 §6.8, §6.11*
 
 ^nd-thm-c4-6-7
 
@@ -3432,7 +3432,7 @@ The contour $C_A$ passing below both poles gives $D_A(\xi) = -\theta(-\xi^0)iD(\
 
 ### [A] Practise the contour choice for every contour [class exercise, Lecture 6]
 
-For each of the four contours (retarded, advanced, Feynman, anti-Feynman) and each sign of $t$: decide where $e^{-ip^0t}$ decays, close there, check the arc, collect the enclosed residues with the orientation sign, and recognize the result in terms of $D_W(\pm\xi)$. Larsen: "See if you can get the contour to make the whole thing go away. If not, where is the spot that obstruction?"; the transcript summary lists it as the action item. No single box; the procedure is P2 and the four results are Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|§C4.6.5]] The Retarded Green's Function, Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-7|§C4.6.7]] The Advanced Green's Function, Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-2|§C4.7.2]] The Feynman Propagator, Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-3|§C4.7.3]] The Anti-Feynman Function. *Source: Lecture 6 (Sep 21), transcript and summary*
+For each of the four contours (retarded, advanced, Feynman, anti-Feynman) and each sign of $t$: decide where $e^{-ip^0t}$ decays, close there, check the arc, collect the enclosed residues with the orientation sign, and recognize the result in terms of $D_W(\pm\xi)$. Larsen: "See if you can get the contour to make the whole thing go away. If not, where is the spot that obstruction?"; the transcript summary lists it as the action item. No single box; the procedure is P2 and the four results are Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-6|§C4.7.6]] The Retarded Green's Function, Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-8|§C4.7.8]] The Advanced Green's Function, Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-2|§C4.8.2]] The Feynman Propagator, Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-3|§C4.8.3]] The Anti-Feynman Function. *Source: Lecture 6 (Sep 21), transcript and summary*
 
 ^nd-cx-6-1
 
@@ -3445,11 +3445,11 @@ For each of the four contours (retarded, advanced, Feynman, anti-Feynman) and ea
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
 > - Step 1: P2, steps 2–6 and its "Instances" table.
-> - Step 2: orientation Theorem [[§CA.5 Contour Integration#^thm-ca-5-9|§CA.5.9]] Working Rules for Contour Integrals part 1; [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-2|§C4.7, Caution: Signs that slip]].
+> - Step 2: orientation Theorem [[§CA.5 Contour Integration#^thm-ca-5-9|§CA.5.9]] Working Rules for Contour Integrals part 1; [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-8-2|§C4.8, Caution: Signs that slip]].
 
 ### [B] Properties of time ordering ★
 
-$T\{\hat\phi(x)\hat\phi(y)\}$ is symmetric; at equal times it gives $\hat\phi\hat\phi$ (ambiguous for $\hat\phi\hat\pi$); it is frame independent because of microcausality; $\partial_{x^0}T\{\hat A(x)\hat B(y)\} = T\{\partial_0\hat A\hat B\} + \delta(x^0 - y^0)[\hat A(x), \hat B(y)]$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-1|§C4.7.1]] Properties of Time Ordering. *Source: the user's notes Ch. 5 §5.6, Ch. 6 §6.7 · Yu eqs. (6.108)–(6.113)*
+$T\{\hat\phi(x)\hat\phi(y)\}$ is symmetric; at equal times it gives $\hat\phi\hat\phi$ (ambiguous for $\hat\phi\hat\pi$); it is frame independent because of microcausality; $\partial_{x^0}T\{\hat A(x)\hat B(y)\} = T\{\partial_0\hat A\hat B\} + \delta(x^0 - y^0)[\hat A(x), \hat B(y)]$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-1|§C4.8.1]] Properties of Time Ordering. *Source: the user's notes Ch. 5 §5.6, Ch. 6 §6.7 · Yu eqs. (6.108)–(6.113)*
 
 ^nd-thm-c4-7-1
 
@@ -3460,11 +3460,11 @@ $T\{\hat\phi(x)\hat\phi(y)\}$ is symmetric; at equal times it gives $\hat\phi\ha
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14 (microcausality), K11.
-> - Step 1: derivation steps 1–5; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|§C4.5.5]] The Free Field Is Microcausal; $\theta' = \delta$, Theorem [[§CA.2 Generalized Functions#^thm-ca-2-4|§CA.2.4]] Every Generalized Function Is Differentiable.
+> - Step 1: derivation steps 1–5; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] The Free Field Is Microcausal; $\theta' = \delta$, Theorem [[§CA.2 Generalized Functions#^thm-ca-2-4|§CA.2.4]] Every Generalized Function Is Differentiable.
 
 ### [A] The Feynman propagator by contour integration ★★
 
-The Feynman contour, below $-E_{\mathbf p}$ and above $+E_{\mathbf p}$, gives $D_F(\xi) = \theta(\xi^0)D_W(\xi) + \theta(-\xi^0)D_W(-\xi) = \langle0|T\{\hat\phi(x)\hat\phi(y)\}|0\rangle$; $D_F$ is even, invariant, and $D_F = D_R + D_W(-\xi)$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-2|§C4.7.2]] The Feynman Propagator. The operator side ($\theta D_W + \theta D_W$ is the time-ordered product) → drilled as [[PHY 513 PS Drill#^ps4-4-a|PS4.4(a)]]. *Source: Lecture 6 (Sep 21), slides "The Feynman Propagator", "Evaluation of the Feynman Propagator", "Green's Functions and Boundary Conditions" · PS §2.4, eqs. (2.59)–(2.60) · the user's notes Ch. 6 §6.7*
+The Feynman contour, below $-E_{\mathbf p}$ and above $+E_{\mathbf p}$, gives $D_F(\xi) = \theta(\xi^0)D_W(\xi) + \theta(-\xi^0)D_W(-\xi) = \langle0|T\{\hat\phi(x)\hat\phi(y)\}|0\rangle$; $D_F$ is even, invariant, and $D_F = D_R + D_W(-\xi)$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-2|§C4.8.2]] The Feynman Propagator. The operator side ($\theta D_W + \theta D_W$ is the time-ordered product) → drilled as [[PHY 513 PS Drill#^ps4-4-a|PS4.4(a)]]. *Source: Lecture 6 (Sep 21), slides "The Feynman Propagator", "Evaluation of the Feynman Propagator", "Green's Functions and Boundary Conditions" · PS §2.4, eqs. (2.59)–(2.60) · the user's notes Ch. 6 §6.7*
 
 ^nd-thm-c4-7-2
 
@@ -3479,11 +3479,11 @@ The Feynman contour, below $-E_{\mathbf p}$ and above $+E_{\mathbf p}$, gives $D
 > [!tip]- Hints: route in the notes
 > - Technique: K13, K14.
 > - Step 1: derivation steps 1–4 (set up, $t > 0$, $t < 0$, relabel; P2, steps 2–6); step 5 (operator side); step 6 (properties).
-> - Step 2: [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-2|§C4.7, Caution: Signs that slip]]; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-1|§C4.7.1]] Properties of Time Ordering part 3 for invariance.
+> - Step 2: [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-8-2|§C4.8, Caution: Signs that slip]]; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-1|§C4.8.1]] Properties of Time Ordering part 3 for invariance.
 
 ### [A] The anti-Feynman function ★ [class exercise, Lecture 6]
 
-The contour above $-E_{\mathbf p}$ and below $+E_{\mathbf p}$ gives $D_{\bar F}(\xi) = -\theta(\xi^0)D_W(-\xi) - \theta(-\xi^0)D_W(\xi) = -\langle0|\bar T\{\hat\phi(x)\hat\phi(y)\}|0\rangle$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-3|§C4.7.3]] The Anti-Feynman Function. One of the contours left to practise in Lecture 6. *Source: Lecture 6 (Sep 21), transcript · the user's notes Ch. 6 §6.8, §6.11*
+The contour above $-E_{\mathbf p}$ and below $+E_{\mathbf p}$ gives $D_{\bar F}(\xi) = -\theta(\xi^0)D_W(-\xi) - \theta(-\xi^0)D_W(\xi) = -\langle0|\bar T\{\hat\phi(x)\hat\phi(y)\}|0\rangle$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-3|§C4.8.3]] The Anti-Feynman Function. One of the contours left to practise in Lecture 6. *Source: Lecture 6 (Sep 21), transcript · the user's notes Ch. 6 §6.8, §6.11*
 
 ^nd-thm-c4-7-3
 
@@ -3493,11 +3493,11 @@ The contour above $-E_{\mathbf p}$ and below $+E_{\mathbf p}$ gives $D_{\bar F}(
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation steps 1–3; Definition [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^def-c4-7-2|§C4.7.2]] Anti-Time-Ordered Product.
+> - Step 1: derivation steps 1–3; Definition [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^def-c4-8-2|§C4.8.2]] Anti-Time-Ordered Product.
 
 ### [B] The Feynman propagator as a distribution: the products θ·D_W ★
 
-$D_W(\pm\xi)$ is smooth in $\xi^0$ with values in $\mathcal S'(\mathbb R^3)$, so $\theta(\pm\xi^0)D_W(\pm\xi)$ are defined slice by slice and $D_F \in \mathcal S'(\mathbb R^4)$; at $\xi = 0$ the slice definition is the unique extension that is a fundamental solution, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-4|§C4.7.4]] The Feynman Propagator as a Distribution: the Products θ·D_W. *Source: the user's notes Ch. 5 §5.6, Ch. 6 §6.2, §6.7*
+$D_W(\pm\xi)$ is smooth in $\xi^0$ with values in $\mathcal S'(\mathbb R^3)$, so $\theta(\pm\xi^0)D_W(\pm\xi)$ are defined slice by slice and $D_F \in \mathcal S'(\mathbb R^4)$; at $\xi = 0$ the slice definition is the unique extension that is a fundamental solution, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-4|§C4.8.4]] The Feynman Propagator as a Distribution: the Products θ·D_W. *Source: the user's notes Ch. 5 §5.6, Ch. 6 §6.2, §6.7*
 
 ^nd-thm-c4-7-4
 
@@ -3507,11 +3507,11 @@ $D_W(\pm\xi)$ is smooth in $\xi^0$ with values in $\mathcal S'(\mathbb R^3)$, so
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation steps 1–4; Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-6|§C4.6.6]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future for the same argument with $D$.
+> - Step 1: derivation steps 1–4; Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-7|§C4.7.7]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future for the same argument with $D$.
 
 ### [PS] The free Schwinger–Dyson equation
 
-For distinct times, $(\partial_x^2 + m^2)T\{\hat\phi(x)\hat\phi(y_1)\cdots\hat\phi(y_n)\} = -i\sum_k\delta^4(x - y_k)T\{\cdots\widehat{\hat\phi(y_k)}\cdots\}$; for $n = 1$, $(\partial^2 + m^2)D_F = -i\delta^4$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-5|§C4.7.5]] The Free Schwinger–Dyson Equation. The general-$n$ case repeats the $n = 1$ computation between consecutive times.
+For distinct times, $(\partial_x^2 + m^2)T\{\hat\phi(x)\hat\phi(y_1)\cdots\hat\phi(y_n)\} = -i\sum_k\delta^4(x - y_k)T\{\cdots\widehat{\hat\phi(y_k)}\cdots\}$; for $n = 1$, $(\partial^2 + m^2)D_F = -i\delta^4$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-5|§C4.8.5]] The Free Schwinger–Dyson Equation. The general-$n$ case repeats the $n = 1$ computation between consecutive times.
 
 ^nd-thm-c4-7-5
 
@@ -3519,7 +3519,7 @@ For distinct times, $(\partial_x^2 + m^2)T\{\hat\phi(x)\hat\phi(y_1)\cdots\hat\p
 
 ### [B] Contractions: normal ordering against time ordering ★
 
-$\hat\phi(x)\hat\phi(y) = :\!\hat\phi(x)\hat\phi(y)\!: + D_W(x - y)$ and $T\{\hat\phi(x)\hat\phi(y)\} = :\!\hat\phi(x)\hat\phi(y)\!: + D_F(x - y)$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-6|§C4.7.6]] Contractions: Normal Ordering against Time Ordering. *Source: the user's notes Ch. 6 §6.7 ("a first look at Wick's theorem") · Yu eqs. (6.132)–(6.133)*
+$\hat\phi(x)\hat\phi(y) = :\!\hat\phi(x)\hat\phi(y)\!: + D_W(x - y)$ and $T\{\hat\phi(x)\hat\phi(y)\} = :\!\hat\phi(x)\hat\phi(y)\!: + D_F(x - y)$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-6|§C4.8.6]] Contractions: Normal Ordering against Time Ordering. *Source: the user's notes Ch. 6 §6.7 ("a first look at Wick's theorem") · Yu eqs. (6.132)–(6.133)*
 
 ^nd-thm-c4-7-6
 
@@ -3535,7 +3535,7 @@ $\hat\phi(x)\hat\phi(y) = :\!\hat\phi(x)\hat\phi(y)\!: + D_W(x - y)$ and $T\{\ha
 
 ### [B] Normal ordering removes the coincident singularity ★
 
-Between wave-packet states $:\!\hat\phi(x)\hat\phi(y)\!:$ has smooth matrix elements, including at $x = y$, so $:\!\hat\phi^2\!:$ is defined; the whole coincident singularity sits in the c-number $D_W$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-7|§C4.7.7]] Normal Ordering Removes the Coincident Singularity. *Source: the user's notes Ch. 6 §6.2, §6.7*
+Between wave-packet states $:\!\hat\phi(x)\hat\phi(y)\!:$ has smooth matrix elements, including at $x = y$, so $:\!\hat\phi^2\!:$ is defined; the whole coincident singularity sits in the c-number $D_W$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-7|§C4.8.7]] Normal Ordering Removes the Coincident Singularity. *Source: the user's notes Ch. 6 §6.2, §6.7*
 
 ^nd-thm-c4-7-7
 
@@ -3549,7 +3549,7 @@ Between wave-packet states $:\!\hat\phi(x)\hat\phi(y)\!:$ has smooth matrix elem
 
 ### [A] The iε prescriptions ★★ [class exercise, Lecture 6]
 
-Moving the poles off the real axis is equivalent to deforming the contour: $\tilde D_F = \frac{i}{p^2 - m^2 + i\varepsilon}$, $\tilde D_{\bar F} = \frac{i}{p^2 - m^2 - i\varepsilon}$, $\tilde D_R = \frac{i}{(p^0 + i\varepsilon)^2 - E_{\mathbf p}^2}$, $\tilde D_A = \frac{i}{(p^0 - i\varepsilon)^2 - E_{\mathbf p}^2}$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-10|§C4.7.10]] The $i\varepsilon$ Prescriptions. Larsen left the pole positions to the class: "It's up to you to go and say, oh, where do I have my zeros?". *Source: Lecture 6 (Sep 21), slides "Deforming Integrand: the Feynman Propagator", "Relativistic Form of Feynman Propagator"; transcript · PS §2.4, eq. (2.59) · Yu eq. (6.210) · the user's notes Ch. 6 §6.9*
+Moving the poles off the real axis is equivalent to deforming the contour: $\tilde D_F = \frac{i}{p^2 - m^2 + i\varepsilon}$, $\tilde D_{\bar F} = \frac{i}{p^2 - m^2 - i\varepsilon}$, $\tilde D_R = \frac{i}{(p^0 + i\varepsilon)^2 - E_{\mathbf p}^2}$, $\tilde D_A = \frac{i}{(p^0 - i\varepsilon)^2 - E_{\mathbf p}^2}$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-10|§C4.8.10]] The $i\varepsilon$ Prescriptions. Larsen left the pole positions to the class: "It's up to you to go and say, oh, where do I have my zeros?". *Source: Lecture 6 (Sep 21), slides "Deforming Integrand: the Feynman Propagator", "Relativistic Form of Feynman Propagator"; transcript · PS §2.4, eq. (2.59) · Yu eq. (6.210) · the user's notes Ch. 6 §6.9*
 
 ^nd-thm-c4-7-10
 
@@ -3566,7 +3566,7 @@ Moving the poles off the real axis is equivalent to deforming the contour: $\til
 
 ### [B] The iε prescription is a limit in 𝒮′ ★
 
-For $\varepsilon > 0$, $i/(p^2 - m^2 + i\varepsilon)$ is a bounded smooth function; as $\varepsilon \to 0^+$ it tends to $i\mathcal P\frac{1}{p^2 - m^2} + \pi\delta(p^2 - m^2)$ in $\mathcal S'$, independently of how the infinitesimal is written, and its transform is the contour's $D_F$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-9|§C4.7.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′. *Source: the user's notes Ch. 6 §6.9*
+For $\varepsilon > 0$, $i/(p^2 - m^2 + i\varepsilon)$ is a bounded smooth function; as $\varepsilon \to 0^+$ it tends to $i\mathcal P\frac{1}{p^2 - m^2} + \pi\delta(p^2 - m^2)$ in $\mathcal S'$, independently of how the infinitesimal is written, and its transform is the contour's $D_F$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-9|§C4.8.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′. *Source: the user's notes Ch. 6 §6.9*
 
 ^nd-thm-c4-7-9
 
@@ -3580,7 +3580,7 @@ For $\varepsilon > 0$, $i/(p^2 - m^2 + i\varepsilon)$ is a bounded smooth functi
 
 ### [B] Differences on the mass shell ★
 
-$\tilde D_F - \tilde D_{\bar F} = 2\pi\delta(p^2 - m^2)$, $\tilde D_R - \tilde D_A = 2\pi\operatorname{sgn}(p^0)\delta(p^2 - m^2)$, $\tilde D_W = 2\pi\theta(p^0)\delta(p^2 - m^2)$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-11|§C4.7.11]] Differences on the Mass Shell. *Source: the user's notes Ch. 6 §6.9*
+$\tilde D_F - \tilde D_{\bar F} = 2\pi\delta(p^2 - m^2)$, $\tilde D_R - \tilde D_A = 2\pi\operatorname{sgn}(p^0)\delta(p^2 - m^2)$, $\tilde D_W = 2\pi\theta(p^0)\delta(p^2 - m^2)$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-11|§C4.8.11]] Differences on the Mass Shell. *Source: the user's notes Ch. 6 §6.9*
 
 ^nd-thm-c4-7-11
 
@@ -3594,7 +3594,7 @@ $\tilde D_F - \tilde D_{\bar F} = 2\pi\delta(p^2 - m^2)$, $\tilde D_R - \tilde D
 
 ### [A] Wick rotation of a momentum integral ★★
 
-If $F$ is analytic in the first and third quadrants of the $p^0$-plane and decays fast enough, the real $p^0$ axis can be rotated counterclockwise onto $p^0 = ip_4$ without crossing a Feynman pole, and $\int\frac{d^4p}{(2\pi)^4}\frac{iF(p)}{p^2 - m^2 + i\varepsilon} = \int\frac{d^4p_E}{(2\pi)^4}\frac{F(ip_4, \mathbf p)}{p_E^2 + m^2}$, see Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-1|§C4.8.1]] Wick Rotation of a Momentum Integral. *Source: Lecture 6 (Sep 21), slide "Another perspective: the Euclidean Green's Function" ("rotate 90° counter-clockwise") · the user's notes Ch. 6 §6.10*
+If $F$ is analytic in the first and third quadrants of the $p^0$-plane and decays fast enough, the real $p^0$ axis can be rotated counterclockwise onto $p^0 = ip_4$ without crossing a Feynman pole, and $\int\frac{d^4p}{(2\pi)^4}\frac{iF(p)}{p^2 - m^2 + i\varepsilon} = \int\frac{d^4p_E}{(2\pi)^4}\frac{F(ip_4, \mathbf p)}{p_E^2 + m^2}$, see Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-1|§C4.9.1]] Wick Rotation of a Momentum Integral. *Source: Lecture 6 (Sep 21), slide "Another perspective: the Euclidean Green's Function" ("rotate 90° counter-clockwise") · the user's notes Ch. 6 §6.10*
 
 ^nd-thm-c4-8-1
 
@@ -3608,11 +3608,11 @@ If $F$ is analytic in the first and third quadrants of the $p^0$-plane and decay
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
 > - Step 1: derivation steps 1–4; Cauchy Theorem [[§CA.5 Contour Integration#^thm-ca-5-2|§CA.5.2]] Cauchy's Theorem; Deformation of Contours.
-> - Step 2: P2, "Pitfalls" (Wick rotation with a time); Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-2|§C4.8.2]] The Feynman Function at Imaginary Time.
+> - Step 2: P2, "Pitfalls" (Wick rotation with a time); Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-2|§C4.9.2]] The Feynman Function at Imaginary Time.
 
 ### [B] The Feynman function at imaginary time ★
 
-With $t = -i\tau$, $\tau > 0$, $D_F(-i\tau, \boldsymbol\xi) = D_E(\tau, \boldsymbol\xi)$, see Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-2|§C4.8.2]] The Feynman Function at Imaginary Time. *Source: Lecture 6 (Sep 21) · the user's notes Ch. 6 §6.10*
+With $t = -i\tau$, $\tau > 0$, $D_F(-i\tau, \boldsymbol\xi) = D_E(\tau, \boldsymbol\xi)$, see Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-2|§C4.9.2]] The Feynman Function at Imaginary Time. *Source: Lecture 6 (Sep 21) · the user's notes Ch. 6 §6.10*
 
 ^nd-thm-c4-8-2
 
@@ -3626,7 +3626,7 @@ With $t = -i\tau$, $\tau > 0$, $D_F(-i\tau, \boldsymbol\xi) = D_E(\tau, \boldsym
 
 ### [B] The Feynman function in position space ★
 
-$D_F(\xi) = \frac{mK_1(ms)}{4\pi^2s}$ with $s = \sqrt{-\xi^2 + i\varepsilon}$ for all real $\xi$; even, real at spacelike separation, with the same branch for both signs of $\xi^0$: the infinitesimal Wick rotation $t \to t(1 - i\varepsilon)$, see Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-3|§C4.8.3]] The Feynman Function in Position Space. *Source: the user's notes Ch. 6 §6.10*
+$D_F(\xi) = \frac{mK_1(ms)}{4\pi^2s}$ with $s = \sqrt{-\xi^2 + i\varepsilon}$ for all real $\xi$; even, real at spacelike separation, with the same branch for both signs of $\xi^0$: the infinitesimal Wick rotation $t \to t(1 - i\varepsilon)$, see Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-3|§C4.9.3]] The Feynman Function in Position Space. *Source: the user's notes Ch. 6 §6.10*
 
 ^nd-thm-c4-8-3
 
@@ -3640,7 +3640,7 @@ $D_F(\xi) = \frac{mK_1(ms)}{4\pi^2s}$ with $s = \sqrt{-\xi^2 + i\varepsilon}$ fo
 
 ### [A] The late-time field of a classical source ★★
 
-$\hat\phi(x) = \hat\phi_0(x) + i\int d^4y\,D_R(x - y)j(y)$; after the source has acted, $\hat\phi$ is free with $\hat b_{\mathbf p} = \hat a_{\mathbf p} + \frac{i\tilde j(p)}{\sqrt{2E_{\mathbf p}}}|_{p^0 = E_{\mathbf p}}$, and $[\hat b_{\mathbf p}, \hat b^\dagger_{\mathbf q}] = (2\pi)^3\delta^3(\mathbf p - \mathbf q)$, see Theorem [[§C4.9 Particle Production by a Classical Source#^thm-c4-9-2|§C4.9.2]] The Late-Time Field. *Source: Lecture 6 (Sep 21), slides "Particle Production by Classical Source I–II" · PS §2.4, eqs. (2.63)–(2.64) · the user's notes Ch. 6 §6.13*
+$\hat\phi(x) = \hat\phi_0(x) + i\int d^4y\,D_R(x - y)j(y)$; after the source has acted, $\hat\phi$ is free with $\hat b_{\mathbf p} = \hat a_{\mathbf p} + \frac{i\tilde j(p)}{\sqrt{2E_{\mathbf p}}}|_{p^0 = E_{\mathbf p}}$, and $[\hat b_{\mathbf p}, \hat b^\dagger_{\mathbf q}] = (2\pi)^3\delta^3(\mathbf p - \mathbf q)$, see Theorem [[§C4.10 Particle Production by a Classical Source#^thm-c4-10-2|§C4.10.2]] The Late-Time Field. *Source: Lecture 6 (Sep 21), slides "Particle Production by Classical Source I–II" · PS §2.4, eqs. (2.63)–(2.64) · the user's notes Ch. 6 §6.13*
 
 ^nd-thm-c4-9-2
 
@@ -3653,11 +3653,11 @@ $\hat\phi(x) = \hat\phi_0(x) + i\int d^4y\,D_R(x - y)j(y)$; after the source has
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9, K13.
-> - Step 1: derivation steps 1–6; Definition [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|§CA.4.1]] Fourier Transform in Space and Spacetime; [[§C4.9 Particle Production by a Classical Source#^rem-c4-9-2|§C4.9, Remark: The boundary condition was physics]] (the boundary condition was physics).
+> - Step 1: derivation steps 1–6; Definition [[§CA.4 Fourier Transforms and Fourier Tricks#^def-ca-4-1|§CA.4.1]] Fourier Transform in Space and Spacetime; [[§C4.10 Particle Production by a Classical Source#^rem-c4-10-2|§C4.10, Remark: The boundary condition was physics]] (the boundary condition was physics).
 
 ### [B] The final state is a coherent state ★
 
-$\hat b_{\mathbf p}|0\rangle = \frac{i\tilde j(p)}{\sqrt{2E_{\mathbf p}}}|0\rangle$: the in-vacuum is a coherent state of the out-particles with $\eta_{\mathbf p} = i\tilde j(E_{\mathbf p}, \mathbf p)$, and the number produced is Poisson distributed, see Theorem [[§C4.9 Particle Production by a Classical Source#^thm-c4-9-3|§C4.9.3]] The Final State Is a Coherent State. *Source: the user's notes Ch. 6 §6.13*
+$\hat b_{\mathbf p}|0\rangle = \frac{i\tilde j(p)}{\sqrt{2E_{\mathbf p}}}|0\rangle$: the in-vacuum is a coherent state of the out-particles with $\eta_{\mathbf p} = i\tilde j(E_{\mathbf p}, \mathbf p)$, and the number produced is Poisson distributed, see Theorem [[§C4.10 Particle Production by a Classical Source#^thm-c4-10-3|§C4.10.3]] The Final State Is a Coherent State. *Source: the user's notes Ch. 6 §6.13*
 
 ^nd-thm-c4-9-3
 
@@ -3671,7 +3671,7 @@ $\hat b_{\mathbf p}|0\rangle = \frac{i\tilde j(p)}{\sqrt{2E_{\mathbf p}}}|0\rang
 
 ### [A] Energy and number of particles produced ★★
 
-$\Delta E = \int\frac{d^3p}{(2\pi)^3}\frac12|\tilde j(p)|^2$ and $\bar N = \int\frac{d^3p}{(2\pi)^3}\frac{|\tilde j(p)|^2}{2E_{\mathbf p}}$, $p^0 = E_{\mathbf p}$, see Theorem [[§C4.9 Particle Production by a Classical Source#^thm-c4-9-4|§C4.9.4]] Energy and Number of Particles Produced. *Source: Lecture 6 (Sep 21), slide "Particle Production by Classical Source: Interpretation" · PS §2.4, eqs. (2.65)–(2.66) · the user's notes Ch. 6 §6.13*
+$\Delta E = \int\frac{d^3p}{(2\pi)^3}\frac12|\tilde j(p)|^2$ and $\bar N = \int\frac{d^3p}{(2\pi)^3}\frac{|\tilde j(p)|^2}{2E_{\mathbf p}}$, $p^0 = E_{\mathbf p}$, see Theorem [[§C4.10 Particle Production by a Classical Source#^thm-c4-10-4|§C4.10.4]] Energy and Number of Particles Produced. *Source: Lecture 6 (Sep 21), slide "Particle Production by Classical Source: Interpretation" · PS §2.4, eqs. (2.65)–(2.66) · the user's notes Ch. 6 §6.13*
 
 ^nd-thm-c4-9-4
 
@@ -3683,11 +3683,11 @@ $\Delta E = \int\frac{d^3p}{(2\pi)^3}\frac12|\tilde j(p)|^2$ and $\bar N = \int\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9, K11.
-> - Step 1: derivation steps 1–4; [[§C4.9 Particle Production by a Classical Source#^rem-c4-9-1|§C4.9, Remark: Only the on-shell part of the source radiates]] (only the on-shell part radiates).
+> - Step 1: derivation steps 1–4; [[§C4.10 Particle Production by a Classical Source#^thm-c4-10-5|Corollary §C4.10.5]] (only the on-shell part radiates).
 
 ### [B] The source is a test function; why N̄ is finite ★
 
-For $j \in \mathcal D(\mathbb R^4)$, $\tilde j \in \mathcal S$, so $\bar N$ and $\Delta E$ are finite; $\bar N = \|\hat\phi_0(j)|0\rangle\|^2$; an instantaneous point source produces infinitely many particles, see Theorem [[§C4.9 Particle Production by a Classical Source#^thm-c4-9-1|§C4.9.1]] The Source Is a Test Function; Why $\bar N$ Is Finite. *Source: the user's notes Ch. 6 §6.13, §6.2 · Problem Set 4, Problem 0*
+For $j \in \mathcal D(\mathbb R^4)$, $\tilde j \in \mathcal S$, so $\bar N$ and $\Delta E$ are finite; $\bar N = \|\hat\phi_0(j)|0\rangle\|^2$; an instantaneous point source produces infinitely many particles, see Theorem [[§C4.10 Particle Production by a Classical Source#^thm-c4-10-1|§C4.10.1]] The Source Is a Test Function; Why $\bar N$ Is Finite. *Source: the user's notes Ch. 6 §6.13, §6.2 · Problem Set 4, Problem 0*
 
 ^nd-thm-c4-9-1
 
@@ -3701,7 +3701,7 @@ For $j \in \mathcal D(\mathbb R^4)$, $\tilde j \in \mathcal S$, so $\bar N$ and 
 
 ### [B] A point source switched on and off ★
 
-For $j = g\delta^3(\mathbf x)e^{-t^2/2T^2}/\sqrt{2\pi}T$, $\bar N = \frac{g^2m^2}{16\pi^2}e^{-z}[K_1(z) - K_0(z)]$ with $z = \frac12m^2T^2$; sudden switching gives $\bar N \simeq g^2/8\pi^2T^2$, adiabatic switching an exponentially small $\bar N$, see Example [[§C4.9 Particle Production by a Classical Source#^ex-c4-9-1|§C4.9.1]] A Point Source Switched On and Off. *Source: worked in the vault from the user's notes Ch. 6 §6.13 and PS eq. (2.66)*
+For $j = g\delta^3(\mathbf x)e^{-t^2/2T^2}/\sqrt{2\pi}T$, $\bar N = \frac{g^2m^2}{16\pi^2}e^{-z}[K_1(z) - K_0(z)]$ with $z = \frac12m^2T^2$; sudden switching gives $\bar N \simeq g^2/8\pi^2T^2$, adiabatic switching an exponentially small $\bar N$, see Example [[§C4.10 Particle Production by a Classical Source#^ex-c4-10-1|§C4.10.1]] A Point Source Switched On and Off. *Source: worked in the vault from the user's notes Ch. 6 §6.13 and PS eq. (2.66)*
 
 ^nd-ex-c4-9-1
 
@@ -3784,7 +3784,7 @@ If $\operatorname{supp}T \subseteq \{a\}$ then $T = \sum_{|\alpha| \le N}c_\alph
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-6|§C4.6.6]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future; Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|§CA.7.7]] Fundamental Solutions Differ by Homogeneous Solutions part 3.
+> - Step 1: Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-7|§C4.7.7]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future; Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|§CA.7.7]] Fundamental Solutions Differ by Homogeneous Solutions part 3.
 
 ### [C] Integration by parts; the gradient of a delta function ★
 
@@ -3812,7 +3812,7 @@ Every generalized function has derivatives of all orders; $\theta' = \delta$ and
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: derivation; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-1|§C4.7.1]] Properties of Time Ordering part 4; P2, step 7.
+> - Step 1: derivation; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-1|§C4.8.1]] Properties of Time Ordering part 4; P2, step 7.
 
 ### [C] Distributional limits; nascent delta functions ★
 
@@ -3855,7 +3855,7 @@ $\theta(\pm p^0)\delta(p^2 - m^2)$ acts as $\varphi \mapsto \int d^3p\,\varphi(\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13, K14.
-> - Step 1: derivation; Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-3|§C3.4.3]] The Invariant Measure.
+> - Step 1: derivation; Theorem [[§C3.4 Particles and Relativistic Normalization#^thm-c3-4-4|§C3.4.4]] The Invariant Measure.
 
 ### [C] Products with disjoint singular supports ★
 
@@ -3869,7 +3869,7 @@ $gT$ is defined for smooth $g$; $ST$ is defined when the singular supports are d
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: derivation; Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-6|§C4.6.6]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future part 2.
+> - Step 1: derivation; Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-7|§C4.7.7]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future part 2.
 
 ### [C] Products without a value: θ·δ, δ² and δ(0) ★
 
@@ -3883,7 +3883,7 @@ With smooth regularizations, $\theta_\varepsilon\delta_\varepsilon \to c\delta$ 
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: derivation; Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-3|§C3.3.3]] δ³(0) Has No Value; in a Box It Is the Volume; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-1|§C4.7.1]] Properties of Time Ordering; [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-1|§C4.7, Caution: The step function at zero]].
+> - Step 1: derivation; Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-3|§C3.3.3]] δ³(0) Has No Value; in a Box It Is the Volume; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-1|§C4.8.1]] Properties of Time Ordering; [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-8-1|§C4.8, Caution: The step function at zero]].
 
 ### [C] Box regularization of δ³(0) ★
 
@@ -3939,7 +3939,7 @@ $\tilde T[\varphi] \equiv T[\tilde\varphi]$ is a bijection of $\mathcal S'$, con
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-9|§C4.7.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′ part 3.
+> - Step 1: derivation; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-9|§C4.8.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′ part 3.
 
 ### [C] Plane waves integrate to a delta function ★
 
@@ -3968,7 +3968,7 @@ Plane waves give deltas; $\partial_\mu \leftrightarrow -ip_\mu$, so $\partial^2 
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: derivation; [[§CA.4 Fourier Transforms and Fourier Tricks#^rem-ca-4-1|§CA.4, Remark: A linear equation becomes algebra]]; [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-7-2|§C4.7, Caution: Signs that slip]].
+> - Step 1: derivation; [[§CA.4 Fourier Transforms and Fourier Tricks#^rem-ca-4-1|§CA.4, Remark: A linear equation becomes algebra]]; [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^cau-c4-8-2|§C4.8, Caution: Signs that slip]].
 
 ### [C] Translation, phase, and the rules in 𝒮′ ★
 
@@ -4297,7 +4297,7 @@ $F_\varepsilon = 1/(-(t - i\varepsilon)^2 + r^2)$ converges in $\mathcal S'(\mat
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Commutator and Hadamard Functions of the Massless Field, steps 2–5.
+> - Step 1: derivation; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|§C4.5.11]] Commutator and Hadamard Functions of the Massless Field, steps 2–5.
 
 ### [B] Damping factors: the transform of the step function ★
 
@@ -4340,7 +4340,7 @@ Two fundamental solutions differ by a homogeneous solution, and conversely; for 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation; Theorem [[§CA.2 Generalized Functions#^thm-ca-2-2|§CA.2.2]] Distributions Supported at a Point; Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-6|§C4.6.6]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future.
+> - Step 1: derivation; Theorem [[§CA.2 Generalized Functions#^thm-ca-2-2|§CA.2.2]] Distributions Supported at a Point; Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-7|§C4.7.7]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future.
 
 ### [C] Convolution with a fundamental solution solves the sourced equation ★
 
@@ -4354,7 +4354,7 @@ For a test-function source $j$, $\phi(x) = iG[j(x - \cdot)]$ is smooth and $P(\p
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: derivation; Definition [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^def-ca-7-1|§CA.7.1]] Fundamental Solution; Definition [[§C4.6 Green's Functions and Contours#^def-c4-6-1|§C4.6.1]] Green's Function of the Klein–Gordon Operator.
+> - Step 1: derivation; Definition [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^def-ca-7-1|§CA.7.1]] Fundamental Solution; Definition [[§C4.7 Green's Functions and Contours#^def-c4-7-1|§C4.7.1]] Green's Function of the Klein–Gordon Operator.
 
 ### [PS] Basic contour integrals and Lorentzian integrals
 
@@ -4382,7 +4382,7 @@ The six $4\times4$ matrices $(\mathcal J^{\alpha\beta})^\mu{}_\nu = i(g^{\alpha\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2 (index calculus and dummy renaming)
-> - The definition and both exponentials: Definition [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^def-c1-7-1|§C1.7.1]] Generators of the Vector Representation; the factor ½ and the antisymmetry of ω: [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^rem-c1-7-1|§C1.7, Remark: The factor ½ and why ω may be taken antisymmetric]].
+> - The definition and both exponentials: Definition [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^def-c1-7-1|§C1.7.1]] Generators of the Vector Representation; the factor ½ and the antisymmetry of ω: [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^lem-c1-7-2|Lemma §C1.7.2]].
 > - Label versus matrix entry, and PS's both-lower form: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^cau-c5-1-1|§C5.1, Caution: Four spacetime indices in two roles]].
 
 ### [B] Rotation and boost generators
@@ -4394,13 +4394,13 @@ $J_i = \frac12\varepsilon_{ijk}\mathcal J^{jk}$, $K_i = \mathcal J^{0i}$, so tha
 - [ ] Q1 **[def]** Define $\mathbf J$ and $\mathbf K$ from the six $\mathcal J^{\mu\nu}$, and the angles $\boldsymbol\theta$ and rapidities $\boldsymbol\eta$ from $\omega_{\mu\nu}$.
 - [ ] Q2 Rewrite $-\frac i2\omega_{\mu\nu}\mathcal J^{\mu\nu}$ in terms of $\boldsymbol\theta\cdot\mathbf J$ and $\boldsymbol\eta\cdot\mathbf K$: which terms of the double sum combine, and where does the $\frac12$ go?
 - [ ] Q3 **[conv]** Problem Set 5 defines $K_i$ with the other index order. Which one, what does it do to the sign of the boost parameter, and which of $\mathbf J_\pm$ does it exchange?
-- [ ] Q4 **[conv]** The Noether boost charge of §C2.8 is written $K^i \equiv J^{i0}$. How is it related to the generator $K_i$ here and to the Hilbert-space $\hat K^i$?
+- [ ] Q4 **[conv]** The Noether boost charge of §C2.9 is written $K^i \equiv J^{i0}$. How is it related to the generator $K_i$ here and to the Hilbert-space $\hat K^i$?
 - [ ] Q5 **[why]** Why can the antisymmetric pair $jk$ be traded for one index in three dimensions, while the pair $0i$ of a boost has no such partner?
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2 (index calculus)
-> - Regrouping: Definition [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^def-c1-7-2|§C1.7.2]] Rotation and Boost Generators; one index for a pair: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^rem-c5-1-2|§C5.1, Remark: Why rotations felt simpler]].
-> - Signs of K across sources: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]], [[Larsen PHY 513|register: Lorentz transformations]]; the Noether boost charge: Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-6|§C5.5.6]] The Noether Charges Are the Generators (last line).
+> - Regrouping: Definition [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^def-c1-7-2|§C1.7.2]] Rotation and Boost Generators; one index for a pair: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^lem-c5-1-1|Lemma §C5.1.1]].
+> - Signs of K across sources: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]], [[Larsen PHY 513|register: Lorentz transformations]]; the Noether boost charge: Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-7|§C5.5.7]] The Noether Charges Are the Generators (last line).
 
 ### [B] Which ω is a rotation by θ
 
@@ -4430,7 +4430,7 @@ An index names a slot, a vector space on which a Lorentz transformation acts by 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Definition [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^def-c5-1-1|§C5.1.1]] Index Slots; the table of symbols: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^rem-c5-1-1|§C5.1, Remark: One symbol for each realization of the generators]]; two roles of spacetime indices: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^cau-c5-1-1|§C5.1, Caution: Four spacetime indices in two roles]]; Dirac indices: [[§C7.5 Chirality and Weyl Spinors#^rem-c7-5-4|§C7.5, Remark: What each Dirac index labels]].
+> - Definition [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^def-c5-1-1|§C5.1.1]] Index Slots; the table of symbols: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^def-c5-1-2|Def. §C5.1.2]]; two roles of spacetime indices: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^cau-c5-1-1|§C5.1, Caution: Four spacetime indices in two roles]]; Dirac indices: [[§C7.5 Chirality and Weyl Spinors#^rem-c7-5-4|§C7.5, Remark: What each Dirac index labels]].
 
 ### [B] Generators of a representation
 
@@ -4460,7 +4460,7 @@ Six matrices $D(\mathcal J^{\mu\nu}) = -D(\mathcal J^{\nu\mu})$ on a complex spa
 
 > [!tip]- Hints: route in the notes
 > - Technique: K16 (identifying a representation)
-> - Definition [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^def-cb-5-8|§CB.5.8]] Representation of the Lorentz Algebra; the two qualifiers: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^rem-c5-1-4|§C5.1, Remark: "One representation for each dimension" needs two qualifiers]]; two inequivalent four-dimensional representations: Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-5|§CB.19.5]] The Dirac Representation Is Not the Vector Representation.
+> - Definition [[§CB.5 The Lorentz Algebra꞉ Generators and Commutation Relations#^def-cb-5-8|§CB.5.8]] Representation of the Lorentz Algebra; the two qualifiers: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-1|Example §C5.1.1]]; two inequivalent four-dimensional representations: Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-5|§CB.19.5]] The Dirac Representation Is Not the Vector Representation.
 
 ### [B] Orbital generators
 
@@ -4540,7 +4540,7 @@ $V = \mathbb C^{2j_++1}\otimes\mathbb C^{2j_-+1}$ with $\mathbf J_+ = \mathbf J^
 
 > [!tip]- Hints: route in the notes
 > - Technique: K16
-> - Definition [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^def-cb-18-3|§CB.18.3]] The Representation (j₊, j₋); neither label is the spin: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c5-2-3|§C5.2, Remark: Neither label is the spin]]; rotation content: Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|§CB.18.8]] Rotation Content and the Sign of a 2π Rotation; the catalogue of the course's fields: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c5-2-4|§C5.2, Remark: The representations met in the course]].
+> - Definition [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^def-cb-18-3|§CB.18.3]] The Representation (j₊, j₋); neither label is the spin: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-4|§C5.2, Caution: Neither label is the spin]]; rotation content: Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-8|§CB.18.8]] Rotation Content and the Sign of a 2π Rotation; the catalogue of the course's fields: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c5-2-4|§C5.2, Remark: The representations met in the course]].
 
 ### [B] Acting as spin j
 
@@ -4647,7 +4647,7 @@ $U^{-1}(\Lambda, a)\,\hat\Phi_a(x)\,U(\Lambda, a) = D(\Lambda)_a{}^b\,\hat\Phi_b
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14
-> - Principle [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^pr-c5-5-1|§C5.5.1]] Covariance of Quantum Fields; both forms for the scalar: Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-5|§C5.5.5]] The Free Scalar Field Transforms as a Scalar; principle or theorem: [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^rem-c5-5-1|§C5.5, Remark: Principle or theorem]]; the side of the inverse for P, C, T: [[§C15.3 Parity on States, Spinors and the Dirac Field#^cau-c15-3-1|§C15.3, Caution: Which side the inverse is on, and the names of the phases]].
+> - Principle [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^pr-c5-5-1|§C5.5.1]] Covariance of Quantum Fields; both forms for the scalar: Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-6|§C5.5.6]] The Free Scalar Field Transforms as a Scalar; principle or theorem: [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^rem-c5-5-1|§C5.5, Remark: Principle or theorem]]; the side of the inverse for P, C, T: [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-1|§C17.3, Caution: Which side the inverse is on, and the names of the phases]].
 
 ### [B] The algebra decomposes; it is not "reducible"
 
@@ -4662,7 +4662,7 @@ Reducibility is a property of a representation; the true statement is that the c
 
 > [!tip]- Hints: route in the notes
 > - Technique: K3 (Lorentz commutators by index contraction)
-> - [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-1|§C5.2, Caution: The algebra decomposes; it is not "reducible"]]; Theorem [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^thm-cb-6-1|§CB.6.1]] The Split of the Complexified Lorentz Algebra; $\mathfrak{so}(4)$: Theorem [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^thm-cb-6-4|§CB.6.4]] The Euclidean 𝔰𝔬(4) Splits Already over ℝ; two real forms: Theorem [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^thm-cb-6-5|§CB.6.5]] 𝔰𝔬(1,3) and 𝔰𝔬(4) Are Two Real Forms of One Complex Algebra; the minus sign: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^rem-c5-2-1|§C5.2, Remark: Two boosts make a rotation]].
+> - [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-1|§C5.2, Caution: The algebra decomposes; it is not "reducible"]]; Theorem [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^thm-cb-6-1|§CB.6.1]] The Split of the Complexified Lorentz Algebra; $\mathfrak{so}(4)$: Theorem [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^thm-cb-6-4|§CB.6.4]] The Euclidean 𝔰𝔬(4) Splits Already over ℝ; two real forms: Theorem [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^thm-cb-6-5|§CB.6.5]] 𝔰𝔬(1,3) and 𝔰𝔬(4) Are Two Real Forms of One Complex Algebra; the minus sign: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-2|Corollary §C5.2.2]].
 
 ### [B] Which one is (½, 0) depends on the sign of K
 
@@ -4677,7 +4677,7 @@ With $K_i = \mathcal J^{0i}$ (these notes, PS) $(\frac12, 0)$ is PS's $\psi_L$; 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K16
-> - [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]]; the second route of the label question: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-9b|Derivation §C5.2.9, second route]] (convention bullet); the same swap for $\mathbf E \mp i\mathbf B$: [[§C5.3 How Fields Transform under the Lorentz Group#^cau-c5-3-1|§C5.3, Caution: Which half of F is called (1, 0)]].
+> - [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]]; the second route of the label question: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-10b|Derivation §C5.2.10, second route]] (convention bullet); the same swap for $\mathbf E \mp i\mathbf B$: [[§C5.3 How Fields Transform under the Lorentz Group#^cau-c5-3-1|§C5.3, Caution: Which half of F is called (1, 0)]].
 
 ## Derivations T7
 
@@ -4700,7 +4700,7 @@ For a path $\Lambda(s) = \mathbb 1 + s\omega + O(s^2)$ in $O(1,3)$, $\omega_{\mu
 
 ### [A] The generators reproduce ω ★★
 
-As matrices on $v^\nu$, $-\frac i2\omega_{\alpha\beta}(\mathcal J^{\alpha\beta})^\mu{}_\nu = \omega^\mu{}_\nu$, so $\Lambda = e^\omega$ and $\delta v^\mu = \omega^\mu{}_\nu v^\nu$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-2|§C1.7.2]] The Generators Reproduce ω. *Source: Lecture 7, slide "Vector Representation" ($\delta v^\alpha = -\frac i2\omega_{\mu\nu}(\mathcal J^{\mu\nu})^\alpha{}_\beta v^\beta$) · the user's notes Ch. 7 (Derivation "What the vector generators do")*
+As matrices on $v^\nu$, $-\frac i2\omega_{\alpha\beta}(\mathcal J^{\alpha\beta})^\mu{}_\nu = \omega^\mu{}_\nu$, so $\Lambda = e^\omega$ and $\delta v^\mu = \omega^\mu{}_\nu v^\nu$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-3|§C1.7.3]] The Generators Reproduce ω. *Source: Lecture 7, slide "Vector Representation" ($\delta v^\alpha = -\frac i2\omega_{\mu\nu}(\mathcal J^{\mu\nu})^\alpha{}_\beta v^\beta$) · the user's notes Ch. 7 (Derivation "What the vector generators do")*
 
 ^nd-thm-c1-7-2
 
@@ -4712,11 +4712,11 @@ As matrices on $v^\nu$, $-\frac i2\omega_{\alpha\beta}(\mathcal J^{\alpha\beta})
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Steps 1–3 of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-2|Derivation §C1.7.2]]; step 4 converts the Hermitian form; step 5 exponentiates.
+> - Steps 1–3 of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-3|Derivation §C1.7.3]]; step 4 converts the Hermitian form; step 5 exponentiates.
 
 ### [A] Rotations and boosts as exponentials ★★
 
-$e^{\theta M^{12}}$ is the rotation by $\theta$ about $z$ ($\cos$, $\sin$ in the $(1,2)$ block, $(M^{12})^2 = -\mathbb 1$ there) and $e^{\eta M^{03}}$ the boost to rapidity $\eta$ along $z$ ($\cosh$, $\sinh$ in the $(0,3)$ block, $(M^{03})^2 = +\mathbb 1$ there), see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-3|§C1.7.3]] Rotations and Boosts as Exponentials. The finite $4\times4$ matrices along the axes are also Problem Set 6, Problem 4(a), (c). *Source: Lecture 7, slides "Example: Rotation around z-axis", "Example: Boost Along x-axis" · the user's notes Ch. 1 §1.6, Ch. 7*
+$e^{\theta M^{12}}$ is the rotation by $\theta$ about $z$ ($\cos$, $\sin$ in the $(1,2)$ block, $(M^{12})^2 = -\mathbb 1$ there) and $e^{\eta M^{03}}$ the boost to rapidity $\eta$ along $z$ ($\cosh$, $\sinh$ in the $(0,3)$ block, $(M^{03})^2 = +\mathbb 1$ there), see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-4|§C1.7.4]] Rotations and Boosts as Exponentials. The finite $4\times4$ matrices along the axes are also Problem Set 6, Problem 4(a), (c). *Source: Lecture 7, slides "Example: Rotation around z-axis", "Example: Boost Along x-axis" · the user's notes Ch. 1 §1.6, Ch. 7*
 
 ^nd-thm-c1-7-3
 
@@ -4729,12 +4729,12 @@ $e^{\theta M^{12}}$ is the rotation by $\theta$ about $z$ ($\cos$, $\sin$ in the
 
 > [!tip]- Hints: route in the notes
 > - Technique: K4 (exponentiating a generator)
-> - Steps 1–3 (rotation) and 4–5 (boost) of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-3|Derivation §C1.7.3]]; step 6 for the other axes.
+> - Steps 1–3 (rotation) and 4–5 (boost) of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-4|Derivation §C1.7.4]]; step 6 for the other axes.
 > - The slide's label: [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^cau-c1-7-1|§C1.7, Caution: Which ω is a rotation by θ]].
 
 ### [B] Every exponential is proper orthochronous ★
 
-For every real antisymmetric $\omega_{\mu\nu}$, $\Lambda = e^\omega$ lies in $SO^+(1,3)$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-4|§C1.7.4]] Every Exponential Is Proper Orthochronous. *Source: the user's notes Ch. 7 · Yu §4.1, eqs. (4.9)–(4.12)*
+For every real antisymmetric $\omega_{\mu\nu}$, $\Lambda = e^\omega$ lies in $SO^+(1,3)$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-5|§C1.7.5]] Every Exponential Is Proper Orthochronous. *Source: the user's notes Ch. 7 · Yu §4.1, eqs. (4.9)–(4.12)*
 
 ^nd-thm-c1-7-4
 
@@ -4745,11 +4745,11 @@ For every real antisymmetric $\omega_{\mu\nu}$, $\Lambda = e^\omega$ lies in $SO
 
 > [!tip]- Hints: route in the notes
 > - Technique: K4
-> - Steps 1–3 of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-4|Derivation §C1.7.4]] (Lorentz), step 4 (Jacobi's formula), step 5 (a path from the identity).
+> - Steps 1–3 of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-5|Derivation §C1.7.5]] (Lorentz), step 4 (Jacobi's formula), step 5 (a path from the identity).
 
 ### [A] The generators as 4×4 matrices; rotations Hermitian, boosts not ★
 
-$(J_k)^l{}_m = -i\varepsilon_{klm}$ with zero time row and column; $K_k = i(E_{0k} + E_{k0})$: each $J_k$ is $i$ times a real antisymmetric matrix (Hermitian), each $K_k$ is $i$ times a real symmetric matrix (anti-Hermitian), see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-5|§C1.7.5]] The Rotation and Boost Generators as 4×4 Matrices. **[class exercise, Lecture 7]** ("this one here … becomes symmetric. Thing to check it out"). *Source: Lecture 7 transcript (Sep 23), the boost example · PS eqs. (3.20)–(3.21) · Problem Set 6, Problem 4*
+$(J_k)^l{}_m = -i\varepsilon_{klm}$ with zero time row and column; $K_k = i(E_{0k} + E_{k0})$: each $J_k$ is $i$ times a real antisymmetric matrix (Hermitian), each $K_k$ is $i$ times a real symmetric matrix (anti-Hermitian), see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-7|§C1.7.7]] The Rotation and Boost Generators as 4×4 Matrices. **[class exercise, Lecture 7]** ("this one here … becomes symmetric. Thing to check it out"). *Source: Lecture 7 transcript (Sep 23), the boost example · PS eqs. (3.20)–(3.21) · Problem Set 6, Problem 4*
 
 ^nd-thm-c1-7-5
 
@@ -4761,24 +4761,24 @@ $(J_k)^l{}_m = -i\varepsilon_{klm}$ with zero time row and column; $K_k = i(E_{0
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Steps 2–3 of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-5|Derivation §C1.7.5]] (entries), step 4 (Hermiticity), step 5 (eigenvectors).
+> - Steps 2–3 of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-7|Derivation §C1.7.7]] (entries), step 4 (Hermiticity), step 5 (eigenvectors).
 > - Not unitary: [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^rem-c1-7-2|§C1.7, Remark: Hermitian generators do not make boosts unitary]], Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-15|§CB.18.15]] No Finite-Dimensional Representation Is Unitary.
 
 ### [PS] The rotation matrices in the vector representation
 
-$R_z(\theta)$ and Rodrigues' formula for $R_{\hat{\mathbf n}}(\theta)$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-6|§C1.7.6]] The Rotation Matrices in the Vector Representation. → drilled as [[PHY 513 PS Drill#^ps6-4-c|PS6.4(c)]] (and the 2π rotation as [[PHY 513 PS Drill#^ps6-4-d|PS6.4(d)]]).
+$R_z(\theta)$ and Rodrigues' formula for $R_{\hat{\mathbf n}}(\theta)$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-8|§C1.7.8]] The Rotation Matrices in the Vector Representation. → drilled as [[PHY 513 PS Drill#^ps6-4-c|PS6.4(c)]] (and the 2π rotation as [[PHY 513 PS Drill#^ps6-4-d|PS6.4(d)]]).
 
 ^nd-thm-c1-7-6
 
 ### [PS] The boost matrices in the vector representation
 
-$\Lambda_z(\eta)$ and the boost along $\hat{\mathbf n}$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-7|§C1.7.7]] The Boost Matrices in the Vector Representation. → drilled as [[PHY 513 PS Drill#^ps6-4-a|PS6.4(a)]].
+$\Lambda_z(\eta)$ and the boost along $\hat{\mathbf n}$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-9|§C1.7.9]] The Boost Matrices in the Vector Representation. → drilled as [[PHY 513 PS Drill#^ps6-4-a|PS6.4(a)]].
 
 ^nd-thm-c1-7-7
 
 ### [B] The four-vector under rotations is 0 ⊕ 1 ★★
 
-Restricted to rotations, the vector representation leaves $e_0$ invariant ($J_k = 0$ on it, spin 0) and acts on the spatial components by the spin-1 matrices $(J_k)^l{}_m = -i\varepsilon_{klm}$, see Example [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-1|§C5.1.1]] The Four-Vector under Rotations Is 0 ⊕ 1. *Source: Lecture 7, slide "Spinors and Rotation" ("Unlike a 4-vector under rotation: spin-0 (time) and spin-1 (space)") · the user's notes Ch. 7 §7.3*
+Restricted to rotations, the vector representation leaves $e_0$ invariant ($J_k = 0$ on it, spin 0) and acts on the spatial components by the spin-1 matrices $(J_k)^l{}_m = -i\varepsilon_{klm}$, see Example [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-2|§C5.1.2]] The Four-Vector under Rotations Is 0 ⊕ 1. *Source: Lecture 7, slide "Spinors and Rotation" ("Unlike a 4-vector under rotation: spin-0 (time) and spin-1 (space)") · the user's notes Ch. 7 §7.3*
 
 ^nd-ex-c5-1-1
 
@@ -4790,7 +4790,7 @@ Restricted to rotations, the vector representation leaves $e_0$ invariant ($J_k 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K16 (identifying a representation)
-> - The computation is in the box Example [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-1|§C5.1.1]] The Four-Vector under Rotations Is 0 ⊕ 1; $\mathbf J^2 = \operatorname{diag}(0, 2, 2, 2)$ is step 3 of [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^pf-cb-18-7|proof of Theorem §CB.18.7]]; irreducible under boosts: first bullet of "What the proof shows" there.
+> - The computation is in the box Example [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^ex-c5-1-2|§C5.1.2]] The Four-Vector under Rotations Is 0 ⊕ 1; $\mathbf J^2 = \operatorname{diag}(0, 2, 2, 2)$ is step 3 of [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^pf-cb-18-7|proof of Theorem §CB.18.7]]; irreducible under boosts: first bullet of "What the proof shows" there.
 
 ### [C] The Lorentz algebra from the group law ★
 
@@ -4935,7 +4935,7 @@ $D(e^\omega) = e^{-i\boldsymbol\theta\cdot\mathbf J - i\boldsymbol\eta\cdot\math
 
 > [!tip]- Hints: route in the notes
 > - Technique: K4 (exponentiating a generator)
-> - Steps 1–3 of [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^der-cb-6-3|Derivation §CB.6.3]]; step 4 for rotations and boosts; the $(\frac12, 0)$ case: step 3 of [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-8|Derivation §C5.2.8]].
+> - Steps 1–3 of [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^der-cb-6-3|Derivation §CB.6.3]]; step 4 for rotations and boosts; the $(\frac12, 0)$ case: step 3 of [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-9|Derivation §C5.2.9]].
 
 ### [B] (j₊, j₋) is irreducible ★
 
@@ -4973,13 +4973,13 @@ Every representation of the Lorentz algebra on a finite-dimensional complex spac
 
 ### [PS] The (½, 0) and (0, ½) representations
 
-The table of $\mathbf J_\pm$, $\mathbf J$, $\mathbf K$ and $D(e^\omega)$ on $(\frac12, 0)$ and $(0, \frac12)$, matching PS's $\psi_L$, $\psi_R$, see Theorem [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-8|§C5.2.8]] The Representations (½, 0) and (0, ½). → drilled as [[PHY 513 PS Drill#^ps5-1-b|PS5.1(b)]].
+The table of $\mathbf J_\pm$, $\mathbf J$, $\mathbf K$ and $D(e^\omega)$ on $(\frac12, 0)$ and $(0, \frac12)$, matching PS's $\psi_L$, $\psi_R$, see Theorem [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-9|§C5.2.9]] The Representations (½, 0) and (0, ½). → drilled as [[PHY 513 PS Drill#^ps5-1-b|PS5.1(b)]].
 
 ^nd-thm-c5-2-8
 
 ### [B] The vector representation is (½, ½): Casimirs and classification ★★
 
-In the basis $(v^0, v^1, v^2, v^3)$, $\mathbf J^2 = \operatorname{diag}(0, 2, 2, 2)$, $\mathbf K^2 = -\operatorname{diag}(3, 1, 1, 1)$, $\mathbf J\cdot\mathbf K = \mathbf K\cdot\mathbf J = 0$, so $\mathbf J_\pm^2 = \frac34\mathbb 1$; with the classification and the dimension count, the vector representation is equivalent to $(\frac12, \frac12)$ by an invertible intertwiner, see Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-7|§CB.18.7]] The Vector Representation Is (½, ½) (the course's form Theorem [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-9|§C5.2.9]] The Vector Representation Is (½, ½)). *Source: the user's notes Ch. 7 §7.3, §7.4.3 · Yu §4.2.2 · the rigor fix of 2026-10-13 (the user's request)*
+In the basis $(v^0, v^1, v^2, v^3)$, $\mathbf J^2 = \operatorname{diag}(0, 2, 2, 2)$, $\mathbf K^2 = -\operatorname{diag}(3, 1, 1, 1)$, $\mathbf J\cdot\mathbf K = \mathbf K\cdot\mathbf J = 0$, so $\mathbf J_\pm^2 = \frac34\mathbb 1$; with the classification and the dimension count, the vector representation is equivalent to $(\frac12, \frac12)$ by an invertible intertwiner, see Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-7|§CB.18.7]] The Vector Representation Is (½, ½) (the course's form Theorem [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-10|§C5.2.10]] The Vector Representation Is (½, ½)). *Source: the user's notes Ch. 7 §7.3, §7.4.3 · Yu §4.2.2 · the rigor fix of 2026-10-13 (the user's request)*
 
 ^nd-thm-cb-18-7
 
@@ -4994,7 +4994,7 @@ In the basis $(v^0, v^1, v^2, v^3)$, $\mathbf J^2 = \operatorname{diag}(0, 2, 2,
 > [!tip]- Hints: route in the notes
 > - Technique: K16 (Casimirs + classification)
 > - Steps 1–2 of [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^pf-cb-18-7|proof of Theorem §CB.18.7]] (generators), steps 3–5 (squares and mixed products), step 6 (Casimirs), step 7 (i)–(iv) (identification with Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-6|§CB.18.6]] Every Finite-Dimensional Representation Is a Sum of (j₊, j₋) and Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-5|§CB.18.5]] (j₊, j₋) Is Irreducible).
-> - The course's $4\times4$ computation: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-9|Derivation §C5.2.9]]; components, not states: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-3|§C5.2, Caution: Components, not states]].
+> - The course's $4\times4$ computation: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-10|Derivation §C5.2.10]]; components, not states: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-3|§C5.2, Caution: Components, not states]].
 
 ### [B] The vector representation is (½, ½): the explicit intertwiner ★★
 
@@ -5017,7 +5017,7 @@ $T(v) = (v_\mu\sigma^\mu)\,i\sigma^2$, read in $\mathbb C^2\otimes\mathbb C^2$ t
 
 ### [PS] Labels of a four-vector and of a left-handed Weyl spinor
 
-The short-response route: dimension $4$, then the $2\pi$ rotation decides $(\frac12, \frac12)$; $\psi_L$ is $(\frac12, 0)$, see [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-9b|Derivation §C5.2.9, second route]]. → drilled as [[PHY 513 PS Drill#^ps7-1-d|PS7.1(d)]].
+The short-response route: dimension $4$, then the $2\pi$ rotation decides $(\frac12, \frac12)$; $\psi_L$ is $(\frac12, 0)$, see [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-10b|Derivation §C5.2.10, second route]]. → drilled as [[PHY 513 PS Drill#^ps7-1-d|PS7.1(d)]].
 
 ^nd-der-c5-2-9b
 
@@ -5067,7 +5067,7 @@ $A'^\mu(x) = \Lambda^\mu{}_\nu A^\nu(\Lambda^{-1}x)$, generators $\mathcal J^{\m
 > [!tip]- Hints: route in the notes
 > - Technique: K2
 > - Steps 1–2 of [[§C5.3 How Fields Transform under the Lorentz Group#^der-c5-3-5|Derivation §C5.3.5]], steps 3–5 (lower components, inverse transpose, equivalence through $g$); the gradient: Example [[§C5.3 How Fields Transform under the Lorentz Group#^ex-c5-3-1|§C5.3.1]] The Gradient of a Scalar Field.
-> - Invariant Lagrangians: [[§C5.3 How Fields Transform under the Lorentz Group#^rem-c5-3-5|§C5.3, Remark: Invariant Lagrangians are (0, 0) pieces]].
+> - Invariant Lagrangians: [[§C5.3 How Fields Transform under the Lorentz Group#^thm-c5-3-9|Theorem §C5.3.9]].
 
 ### [B] The field strength is (1, 0) ⊕ (0, 1) ★
 
@@ -5088,7 +5088,7 @@ $\delta\mathbf E = \boldsymbol\theta\times\mathbf E - \boldsymbol\eta\times\math
 
 ### [C] Parity exchanges the two copies ★
 
-The parity automorphism $\mathbf J \mapsto \mathbf J$, $\mathbf K \mapsto -\mathbf K$ preserves the algebra and swaps $\mathbf J_+ \leftrightarrow \mathbf J_-$; on four-vectors it is conjugation by $\mathcal P = \operatorname{diag}(1, -1, -1, -1)$, and a parity-invariant field contains $(j_+, j_-)$ and $(j_-, j_+)$ with equal multiplicity, see Theorem [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-10|§C5.2.10]] Parity on Four-Vectors; Parity-Invariant Fields Contain Both Copies and Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-13|§CB.18.13]] The Parity Automorphism Exchanges the Two Copies. *Source: the user's notes Ch. 7 §7.4.6 · Lecture 8 transcript (both Weyl halves needed for a mass)*
+The parity automorphism $\mathbf J \mapsto \mathbf J$, $\mathbf K \mapsto -\mathbf K$ preserves the algebra and swaps $\mathbf J_+ \leftrightarrow \mathbf J_-$; on four-vectors it is conjugation by $\mathcal P = \operatorname{diag}(1, -1, -1, -1)$, and a parity-invariant field contains $(j_+, j_-)$ and $(j_-, j_+)$ with equal multiplicity, see Theorem [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^thm-c5-2-11|§C5.2.11]] Parity on Four-Vectors; Parity-Invariant Fields Contain Both Copies and Theorem [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^thm-cb-18-13|§CB.18.13]] The Parity Automorphism Exchanges the Two Copies. *Source: the user's notes Ch. 7 §7.4.6 · Lecture 8 transcript (both Weyl halves needed for a mass)*
 
 ^nd-thm-c5-2-10
 
@@ -5099,7 +5099,7 @@ The parity automorphism $\mathbf J \mapsto \mathbf J$, $\mathbf K \mapsto -\math
 
 > [!tip]- Hints: route in the notes
 > - Technique: K16
-> - Steps 1–3 of [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^der-cb-18-13|Derivation §CB.18.13]], step 4 (equal multiplicity); the vector case: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-10|Derivation §C5.2.10]].
+> - Steps 1–3 of [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^der-cb-18-13|Derivation §CB.18.13]], step 4 (equal multiplicity); the vector case: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^der-c5-2-11|Derivation §C5.2.11]].
 
 ### [C] Complex conjugation exchanges the two copies ★
 
@@ -5150,7 +5150,7 @@ All ten generators $\hat J^{\mu\nu}$, $\hat P^\mu$ of a unitary $U(\Lambda, a)$ 
 
 ### [C] The Poincaré algebra ★
 
-$U^{-1}\hat P^\rho U = \Lambda^\rho{}_\mu\hat P^\mu$ and the tensor law of $\hat J$ give $[\hat J^{\mu\nu}, \hat P^\rho] = i(g^{\nu\rho}\hat P^\mu - g^{\mu\rho}\hat P^\nu)$, $[\hat P^\mu, \hat P^\nu] = 0$; in three-dimensional form $[\hat K^i, \hat P^j] = -i\delta_{ij}\hat H$, $[\hat K^i, \hat H] = -i\hat P^i$, see Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-8|§C5.4.8]] The Poincaré Algebra and Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-7|§C5.4.7]] How the Generators Transform. *Source: the user's notes Ch. 7 §7.6 · Yu §3.2*
+$U^{-1}\hat P^\rho U = \Lambda^\rho{}_\mu\hat P^\mu$ and the tensor law of $\hat J$ give $[\hat J^{\mu\nu}, \hat P^\rho] = i(g^{\nu\rho}\hat P^\mu - g^{\mu\rho}\hat P^\nu)$, $[\hat P^\mu, \hat P^\nu] = 0$; in three-dimensional form $[\hat K^i, \hat P^j] = -i\delta_{ij}\hat H$, $[\hat K^i, \hat H] = -i\hat P^i$, see Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-9|§C5.4.9]] The Poincaré Algebra and Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-7|§C5.4.7]] How the Generators Transform. *Source: the user's notes Ch. 7 §7.6 · Yu §3.2*
 
 ^nd-thm-c5-4-8
 
@@ -5162,12 +5162,12 @@ $U^{-1}\hat P^\rho U = \Lambda^\rho{}_\mu\hat P^\mu$ and the tensor law of $\hat
 
 > [!tip]- Hints: route in the notes
 > - Technique: K3
-> - Steps 1–6 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-7|Derivation §C5.4.7]] (how the generators transform); Steps 1–3 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-8|Derivation §C5.4.8]] ($[\hat J, \hat P]$), step 4 ($[\hat P, \hat P]$), step 5 (three-dimensional form).
-> - Conservation with explicit time dependence: [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^rem-c5-4-4|§C5.4, Remark: What the algebra says: conservation, and no boost quantum number]].
+> - Steps 1–6 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-7|Derivation §C5.4.7]] (how the generators transform); Steps 1–3 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-9|Derivation §C5.4.9]] ($[\hat J, \hat P]$), step 4 ($[\hat P, \hat P]$), step 5 (three-dimensional form).
+> - Conservation with explicit time dependence: [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-10|Corollary §C5.4.10]].
 
 ### [B] P² is a Casimir; an invariant vacuum has zero momentum ★
 
-$\hat P^2$ commutes with all ten generators and is Poincaré invariant; a Lorentz-invariant vacuum eigenvector of $\hat P^\mu$ has $p_0^\mu = 0$, so the generators are the normal-ordered $\hat H$, $\hat{\mathbf P}$, see Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-9|§C5.4.9]] P² Is a Casimir Operator and Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-10|§C5.4.10]] An Invariant Vacuum Has Zero Four-Momentum. *Source: the user's notes Ch. 7 §7.6*
+$\hat P^2$ commutes with all ten generators and is Poincaré invariant; a Lorentz-invariant vacuum eigenvector of $\hat P^\mu$ has $p_0^\mu = 0$, so the generators are the normal-ordered $\hat H$, $\hat{\mathbf P}$, see Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-11|§C5.4.11]] P² Is a Casimir Operator and Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-12|§C5.4.12]] An Invariant Vacuum Has Zero Four-Momentum. *Source: the user's notes Ch. 7 §7.6*
 
 ^nd-thm-c5-4-9
 
@@ -5178,11 +5178,11 @@ $\hat P^2$ commutes with all ten generators and is Poincaré invariant; a Lorent
 
 > [!tip]- Hints: route in the notes
 > - Technique: K3, K14
-> - Steps 1–3 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-9|Derivation §C5.4.9]]; Steps 1–4 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-10|Derivation §C5.4.10]].
+> - Steps 1–3 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-11|Derivation §C5.4.11]]; Steps 1–4 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-12|Derivation §C5.4.12]].
 
 ### [B] Lorentz transformations of a quantum field: orbital plus spin ★
 
-From the covariance law, $[\hat\Phi_a(x), \hat J^{\mu\nu}] = L^{\mu\nu}\hat\Phi_a(x) + D(\mathcal J^{\mu\nu})_a{}^b\hat\Phi_b(x)$ and $[\hat\Phi_a(x), \hat P^\mu] = i\partial^\mu\hat\Phi_a(x)$, see Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-3|§C5.5.3]] Lorentz Transformations of a Field: Orbital plus Spin and Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-2|§C5.5.2]] Translations of a Field; the Heisenberg Equation. *Source: the user's notes Ch. 7 §7.6*
+From the covariance law, $[\hat\Phi_a(x), \hat J^{\mu\nu}] = L^{\mu\nu}\hat\Phi_a(x) + D(\mathcal J^{\mu\nu})_a{}^b\hat\Phi_b(x)$ and $[\hat\Phi_a(x), \hat P^\mu] = i\partial^\mu\hat\Phi_a(x)$, see Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-4|§C5.5.4]] Lorentz Transformations of a Field: Orbital plus Spin and Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-3|§C5.5.3]] Translations of a Field; the Heisenberg Equation. *Source: the user's notes Ch. 7 §7.6*
 
 ^nd-thm-c5-5-3
 
@@ -5194,12 +5194,12 @@ From the covariance law, $[\hat\Phi_a(x), \hat J^{\mu\nu}] = L^{\mu\nu}\hat\Phi_
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14
-> - Steps 1–5 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-3|Derivation §C5.5.3]]; translations: Steps 1–6 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-2|Derivation §C5.5.2]].
+> - Steps 1–5 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-4|Derivation §C5.5.4]]; translations: Steps 1–6 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-3|Derivation §C5.5.3]].
 > - The meeting point: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-3|§C5.2, Caution: Components, not states]].
 
 ### [B] The free scalar field carries a unitary representation ★
 
-On wave packets, $(U(\Lambda, a)g)(\mathbf p) = e^{ip\cdot a}g(\Lambda^{-1}\mathbf p)$ is a unitary representation of the Poincaré group, $U(\Lambda, a)\lvert\mathbf p\rangle = e^{i(\Lambda p)\cdot a}\lvert\Lambda\mathbf p\rangle$; it extends to Fock space with an invariant vacuum, and the mode operators transform with the factor $\sqrt{E_{\Lambda\mathbf p}/E_{\mathbf p}}$, see Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-4|§C5.5.4]] The Free Scalar Field Carries a Unitary Representation. *Source: the user's notes Ch. 7 §7.6 · Lecture 4 (relativistic normalization)*
+On wave packets, $(U(\Lambda, a)g)(\mathbf p) = e^{ip\cdot a}g(\Lambda^{-1}\mathbf p)$ is a unitary representation of the Poincaré group, $U(\Lambda, a)\lvert\mathbf p\rangle = e^{i(\Lambda p)\cdot a}\lvert\Lambda\mathbf p\rangle$; it extends to Fock space with an invariant vacuum, and the mode operators transform with the factor $\sqrt{E_{\Lambda\mathbf p}/E_{\mathbf p}}$, see Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-5|§C5.5.5]] The Free Scalar Field Carries a Unitary Representation. *Source: the user's notes Ch. 7 §7.6 · Lecture 4 (relativistic normalization)*
 
 ^nd-thm-c5-5-4
 
@@ -5212,12 +5212,12 @@ On wave packets, $(U(\Lambda, a)g)(\mathbf p) = e^{ip\cdot a}g(\Lambda^{-1}\math
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9 (mode substitution), K14
-> - Step 1 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-4|Derivation §C5.5.4]] (invariant measure), steps 2–3 (norm, unitarity), step 4 (composition), steps 5–6 (kernel form, Fock space), step 7 (mode operators).
+> - Step 1 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-5|Derivation §C5.5.5]] (invariant measure), steps 2–3 (norm, unitarity), step 4 (composition), steps 5–6 (kernel form, Fock space), step 7 (mode operators).
 > - Components, not states: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-3|§C5.2, Caution: Components, not states]].
 
 ### [B] The Noether charges are the generators ★
 
-For the free real scalar the normal-ordered Noether charges $\hat P^\mu = \int d^3x\,\hat T^{0\mu}$ and $\hat J^{\mu\nu} = \int d^3x\,\hat{\mathcal M}^{0\mu\nu}$ satisfy $[\hat\phi, \hat P^\mu] = i\partial^\mu\hat\phi$ and $[\hat\phi, \hat J^{\mu\nu}] = L^{\mu\nu}\hat\phi$, so they are the generators of Definition [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^def-c5-4-1|§C5.4.1]] Generators of Quantum Poincaré Transformations; the boost generator is $\hat K^i = \hat J^{0i} = t\hat P^i - \int d^3x\,x^i\hat T^{00} = -\hat K^i_{\rm N}$, see Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-6|§C5.5.6]] The Noether Charges Are the Generators. *Source: the user's notes Ch. 7 §7.6 · Lecture 3 (Noether charges)*
+For the free real scalar the normal-ordered Noether charges $\hat P^\mu = \int d^3x\,\hat T^{0\mu}$ and $\hat J^{\mu\nu} = \int d^3x\,\hat{\mathcal M}^{0\mu\nu}$ satisfy $[\hat\phi, \hat P^\mu] = i\partial^\mu\hat\phi$ and $[\hat\phi, \hat J^{\mu\nu}] = L^{\mu\nu}\hat\phi$, so they are the generators of Definition [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^def-c5-4-1|§C5.4.1]] Generators of Quantum Poincaré Transformations; the boost generator is $\hat K^i = \hat J^{0i} = t\hat P^i - \int d^3x\,x^i\hat T^{00} = -\hat K^i_{\rm N}$, see Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-7|§C5.5.7]] The Noether Charges Are the Generators. *Source: the user's notes Ch. 7 §7.6 · Lecture 3 (Noether charges)*
 
 ^nd-thm-c5-5-6
 
@@ -5230,8 +5230,8 @@ For the free real scalar the normal-ordered Noether charges $\hat P^\mu = \int d
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11 ((anti)commutator algebra), K12
-> - Steps 1–2 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-6|Derivation §C5.5.6]], step 3 (momentum), steps 4–5 (rotations, boosts), step 6 (generators), step 7 (boost dictionary).
-> - Normal ordering and the vacuum: Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-10|§C5.4.10]] An Invariant Vacuum Has Zero Four-Momentum; [[Larsen PHY 513|register: Quantum Poincaré transformations]].
+> - Steps 1–2 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-7|Derivation §C5.5.7]], step 3 (momentum), steps 4–5 (rotations, boosts), step 6 (generators), step 7 (boost dictionary).
+> - Normal ordering and the vacuum: Theorem [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-12|§C5.4.12]] An Invariant Vacuum Has Zero Four-Momentum; [[Larsen PHY 513|register: Quantum Poincaré transformations]].
 
 # T8. Spinors, the Dirac equation and its solutions
 
@@ -5370,7 +5370,7 @@ $\bar\psi \equiv \psi^\dagger\gamma^0$, a row; not the Hermitian conjugate; basi
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7 (conjugating bilinears)
-> - Definition [[§C7.2 The Dirac Form#^def-c7-2-2|§C7.2.2]] The Dirac Conjugate; why $\psi^\dagger\psi$ fails: [[§C7.6 The Dirac Conjugate and the Bilinears#^rem-c7-6-1|§C7.6, Remark: Why ψ†ψ is not a scalar]]; changes of basis: Theorem [[§C7.2 The Dirac Form#^thm-c7-2-3|§C7.2.3]] Which Changes of Basis Preserve ψ̄; $\gamma^0$ in two roles: [[§C7.2 The Dirac Form#^rem-c7-2-1|§C7.2, Remark: γ⁰ in two roles]].
+> - Definition [[§C7.2 The Dirac Form#^def-c7-2-2|§C7.2.2]] The Dirac Conjugate; why $\psi^\dagger\psi$ fails: [[§C7.3 The Lorentz Action on Spinor Space#^thm-c7-3-6|Corollary §C7.3.6]]; changes of basis: Theorem [[§C7.2 The Dirac Form#^thm-c7-2-3|§C7.2.3]] Which Changes of Basis Preserve ψ̄; $\gamma^0$ in two roles: [[§C7.2 The Dirac Form#^cau-c7-2-1|§C7.2, Caution: γ⁰ in two roles: operator and matrix of the Dirac form]].
 
 ### [B] Fermion bilinear
 
@@ -5399,7 +5399,7 @@ $\mathsf S = \bar\psi\psi$, $\mathsf P = \bar\psi i\gamma^5\psi$, $\mathsf V^\mu
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7
-> - Definition [[§C7.6 The Dirac Conjugate and the Bilinears#^def-c7-6-2|§C7.6.2]] The Matrices σ^μν, Definition [[§C7.6 The Dirac Conjugate and the Bilinears#^def-c7-6-3|§C7.6.3]] The Sixteen Bilinears; normalizations: [[§C7.6 The Dirac Conjugate and the Bilinears#^cau-c7-6-1|§C7.6, Caution: Three normalizations of σ^μν]]; reality and the $i$: Theorem [[§C7.6 The Dirac Conjugate and the Bilinears#^thm-c7-6-4|§C7.6.4]] The Bilinears Are Real; basis of $4\times4$ matrices: Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-8|§C7.13.8]] Every Product of γ's Reduces to the Standard Basis, Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-14|§CB.19.14]] Cl(1,3) ≅ ΛV as a Representation; the Sixteen Bilinears.
+> - Definition [[§C7.6 The Dirac Conjugate and the Bilinears#^def-c7-6-2|§C7.6.2]] The Matrices σ^μν, Definition [[§C7.6 The Dirac Conjugate and the Bilinears#^def-c7-6-3|§C7.6.3]] The Sixteen Bilinears; normalizations: [[§C7.6 The Dirac Conjugate and the Bilinears#^cau-c7-6-1|§C7.6, Caution: Three normalizations of σ^μν]]; reality and the $i$: Theorem [[§C7.6 The Dirac Conjugate and the Bilinears#^thm-c7-6-4|§C7.6.4]] The Bilinears Are Real; basis of $4\times4$ matrices: Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-10|§C7.13.10]] Every Product of γ's Reduces to the Standard Basis, Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-14|§CB.19.14]] Cl(1,3) ≅ ΛV as a Representation; the Sixteen Bilinears.
 
 ### [B] The matrix γ⁵
 
@@ -5444,7 +5444,7 @@ $(i\gamma^\mu\partial_\mu - m)\psi(x) = 0$, four coupled first-order linear PDEs
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5
-> - Definition [[§C7.7 The Dirac Equation and Its Lagrangian#^def-c7-7-1|§C7.7.1]] The Dirac Equation; the plus sign: [[§C7.7 The Dirac Equation and Its Lagrangian#^cau-c7-7-1|§C7.7, Caution: γ^μ∂_μ has a plus sign]]; what covariance shows: [[§C7.7 The Dirac Equation and Its Lagrangian#^rem-c7-7-1|§C7.7, Remark: What covariance shows and what it does not]]; the mass: Theorem [[§C7.7 The Dirac Equation and Its Lagrangian#^thm-c7-7-8|§C7.7.8]] Every Dirac Solution Solves the Klein–Gordon Equation.
+> - Definition [[§C7.7 The Dirac Equation and Its Lagrangian#^def-c7-7-1|§C7.7.1]] The Dirac Equation; the plus sign: [[§C7.7 The Dirac Equation and Its Lagrangian#^cau-c7-7-1|§C7.7, Caution: γ^μ∂_μ has a plus sign]]; what covariance shows: [[§C7.7 The Dirac Equation and Its Lagrangian#^rem-c7-7-1|§C7.7, Remark: What covariance shows and what it does not]]; the mass: Theorem [[§C7.7 The Dirac Equation and Its Lagrangian#^thm-c7-7-9|§C7.7.9]] Every Dirac Solution Solves the Klein–Gordon Equation.
 
 ### [B] Feynman slash
 
@@ -5548,7 +5548,7 @@ An orthonormal basis $\xi^s$ of $\mathbb C^2$ ($\xi^{r\dagger}\xi^s = \delta^{rs
 
 > [!tip]- Hints: route in the notes
 > - Technique: K10 (orthogonality of u, v)
-> - Definition [[§C7.10 Plane-Wave Solutions꞉ the Eigenvalue Problem, the Rest Frame and the Boost#^def-c7-10-3|§C7.10.3]] Spin Basis; η: [[§C7.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^cau-c7-11-1|§C7.11, Caution: η means two things]], [[Larsen PHY 513|register: Flipped labels]]; the L12 choice: Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-5|§C15.6.5]] The Antiparticle Two-Spinors η^s = ξ^{−s}.
+> - Definition [[§C7.10 Plane-Wave Solutions꞉ the Eigenvalue Problem, the Rest Frame and the Boost#^def-c7-10-3|§C7.10.3]] Spin Basis; η: [[§C7.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^cau-c7-11-1|§C7.11, Caution: η means two things]], [[Larsen PHY 513|register: Flipped labels]]; the L12 choice: Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-5|§C17.6.5]] The Antiparticle Two-Spinors η^s = ξ^{−s}.
 
 ### [B] Normalization of the spinors
 
@@ -5582,9 +5582,9 @@ The unique positive-semidefinite square roots, $\sqrt{p\cdot\sigma} = \sqrt{E - 
 
 ### [B] Helicity of a Dirac spinor
 
-For $\mathbf p \ne 0$, $h = \hat{\mathbf p}\cdot\mathbf S = \frac12\operatorname{diag}(\hat{\mathbf p}\cdot\boldsymbol\sigma, \hat{\mathbf p}\cdot\boldsymbol\sigma)$; $h = +\frac12$ is called right-handed, $-\frac12$ left-handed, see Definition [[§C14.5 Helicity Spinors and the Massless Limit#^def-c14-5-1|§C14.5.1]] Helicity of a Dirac Spinor. *Source: Problem Set 5, Problem 6 (statement) · the user's notes Ch. 9 §9.4*
+For $\mathbf p \ne 0$, $h = \hat{\mathbf p}\cdot\mathbf S = \frac12\operatorname{diag}(\hat{\mathbf p}\cdot\boldsymbol\sigma, \hat{\mathbf p}\cdot\boldsymbol\sigma)$; $h = +\frac12$ is called right-handed, $-\frac12$ left-handed, see Definition [[§C7.14 Helicity and Chirality of Dirac Spinors#^def-c7-14-1|§C7.14.1]] Helicity of a Dirac Spinor. *Source: Problem Set 5, Problem 6 (statement) · the user's notes Ch. 9 §9.4*
 
-^nd-def-c14-5-1
+^nd-def-c16-5-1
 
 - [ ] Q1 **[def]** Define the helicity operator on Dirac spinors.
 - [ ] Q2 **[conv]** Both helicity and chirality use the words "left-handed" and "right-handed". Which operator defines each?
@@ -5592,13 +5592,13 @@ For $\mathbf p \ne 0$, $h = \hat{\mathbf p}\cdot\mathbf S = \frac12\operatorname
 
 > [!tip]- Hints: route in the notes
 > - Technique: K1
-> - Definition [[§C14.5 Helicity Spinors and the Massless Limit#^def-c14-5-1|§C14.5.1]] Helicity of a Dirac Spinor; frame dependence: [[§C14.5 Helicity Spinors and the Massless Limit#^rem-c14-5-1|§C14.5, Remark: The helicity of a massive particle depends on the frame]]; helicity becomes chirality: Theorem [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-4|§C14.5.4]] The Massless and High-Energy Limit: Helicity Becomes Chirality.
+> - Definition [[§C7.14 Helicity and Chirality of Dirac Spinors#^def-c7-14-1|§C7.14.1]] Helicity of a Dirac Spinor; frame dependence: [[§C7.14 Helicity and Chirality of Dirac Spinors#^thm-c7-14-6|Corollary §C7.14.6]]; helicity becomes chirality: Theorem [[§C7.14 Helicity and Chirality of Dirac Spinors#^thm-c7-14-7|§C7.14.7]] The Massless and High-Energy Limit: Helicity Becomes Chirality.
 
 ### [B] Helicity two-spinors
 
-$\xi_\pm(\hat{\mathbf p})$: normalized eigenvectors of $\hat{\mathbf p}\cdot\boldsymbol\sigma$ with eigenvalues $\pm1$, each fixed up to a phase, see Definition [[§C14.5 Helicity Spinors and the Massless Limit#^def-c14-5-2|§C14.5.2]] Helicity Two-Spinors. → their explicit form is drilled as [[PHY 513 PS Drill#^ps5-6|PS5.6]].
+$\xi_\pm(\hat{\mathbf p})$: normalized eigenvectors of $\hat{\mathbf p}\cdot\boldsymbol\sigma$ with eigenvalues $\pm1$, each fixed up to a phase, see Definition [[§C7.14 Helicity and Chirality of Dirac Spinors#^def-c7-14-2|§C7.14.2]] Helicity Two-Spinors. → their explicit form is drilled as [[PHY 513 PS Drill#^ps5-6|PS5.6]].
 
-^nd-def-c14-5-2
+^nd-def-c16-5-2
 
 - [ ] Q1 **[def]** Define $\xi_\pm(\hat{\mathbf p})$.
 - [ ] Q2 **[why]** Why can no phase convention make $\xi_\pm$ continuous on the whole sphere of directions?
@@ -5606,7 +5606,7 @@ $\xi_\pm(\hat{\mathbf p})$: normalized eigenvectors of $\hat{\mathbf p}\cdot\bol
 
 > [!tip]- Hints: route in the notes
 > - Technique: K4 (projectors)
-> - Definition [[§C14.5 Helicity Spinors and the Massless Limit#^def-c14-5-2|§C14.5.2]] Helicity Two-Spinors; [[§C14.5 Helicity Spinors and the Massless Limit#^cau-c14-5-1|§C14.5, Caution: No phase convention is smooth on the whole sphere]]; numbers: step 2 of [[§C14.5 Helicity Spinors and the Massless Limit#^der-c14-5-2|Derivation §C14.5.2]].
+> - Definition [[§C7.14 Helicity and Chirality of Dirac Spinors#^def-c7-14-2|§C7.14.2]] Helicity Two-Spinors; [[§C7.14 Helicity and Chirality of Dirac Spinors#^cau-c7-14-1|§C7.14, Caution: No phase convention is smooth on the whole sphere]]; numbers: step 2 of [[§C7.14 Helicity and Chirality of Dirac Spinors#^der-c7-14-4|Derivation §C7.14.4]].
 
 ### [B] Three different transformations of a spinor
 
@@ -5749,7 +5749,7 @@ $S^{ij} = \frac12\varepsilon^{ijk}\operatorname{diag}(\sigma^k, \sigma^k)$, $S^{
 > [!tip]- Hints: route in the notes
 > - Technique: K5
 > - Step 1 of [[§C7.3 The Lorentz Action on Spinor Space#^der-c7-3-2|Derivation §C7.3.2]] (block form), step 2 (rotations), step 3 (boosts), step 4 ($\mathbf J$, $\mathbf K$); all six as matrices: Example [[§C7.3 The Lorentz Action on Spinor Space#^ex-c7-3-1|§C7.3.1]] The Six Spinor Generators as 4×4 Matrices.
-> - The factor ½ and half angles: [[§C7.3 The Lorentz Action on Spinor Space#^rem-c7-3-1|§C7.3, Remark: Why half the angle]].
+> - The factor ½ and half angles: [[§C7.3 The Lorentz Action on Spinor Space#^thm-c7-3-4|Corollary §C7.3.4]].
 
 ### [B] The Dirac representation is (½, 0) ⊕ (0, ½) ★★
 
@@ -5836,7 +5836,7 @@ $\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ for th
 > [!tip]- Hints: route in the notes
 > - Technique: K4, K11
 > - Step 1 of [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^der-cb-19-7|Derivation §CB.19.7]] (infinitesimal), steps 2–4 (two curves, the same ODE, uniqueness); second route: Steps 1–3 of [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^der-cb-19-7b|Derivation §CB.19.7, second route]].
-> - The lecture's three forms: [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^rem-c7-4-2|§C7.4, Remark: The lecture's form of the covariance]]; "numbers": [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^rem-c7-4-3|§C7.4, Remark: Why γ is fixed under a Lorentz transformation but not under a change of basis]].
+> - The lecture's three forms: [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^cau-c7-4-2|§C7.4, Caution: The lecture's forms of the covariance of γ^μ have the opposite sign of ω]]; "numbers": [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^rem-c7-4-3|§C7.4, Remark: Why γ is fixed under a Lorentz transformation but not under a change of basis]].
 
 ### [A] The Dirac equation is covariant ★★
 
@@ -5931,7 +5931,7 @@ $\bar\psi i\gamma^5\psi$ and $\bar\psi\gamma^\mu\gamma^5\psi$ transform like a s
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7
-> - Steps 1–3 of [[§C7.6 The Dirac Conjugate and the Bilinears#^der-c7-6-3|Derivation §C7.6.3]]; parity: Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|§C15.4.4]] The Sixteen Bilinears under Parity.
+> - Steps 1–3 of [[§C7.6 The Dirac Conjugate and the Bilinears#^der-c7-6-3|Derivation §C7.6.3]]; parity: Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-4|§C17.4.4]] The Sixteen Bilinears under Parity.
 
 ### [B] The bilinears are real ★
 
@@ -6020,7 +6020,7 @@ Varying $\bar\psi$ gives $(i\gamma^\mu\partial_\mu - m)\psi = 0$; varying $\psi$
 
 ### [A] Why the i ★★
 
-Without the $i$, the two field equations would be $(\slashed\partial - m)\psi = 0$ and, after conjugation, $\gamma^0(\slashed\partial + m)\psi = 0$, forcing $m\psi = 0$; with the $i$, conjugation supplies the reconciling sign and makes $\mathcal L$ real, see [[§C7.7 The Dirac Equation and Its Lagrangian#^rem-c7-7-2|§C7.7, Remark: Why the i]]. *Source: Lecture 8 transcript ("This is a place where you would see that I needed my i") · the user's notes Ch. 8*
+Without the $i$, the two field equations would be $(\slashed\partial - m)\psi = 0$ and, after conjugation, $\gamma^0(\slashed\partial + m)\psi = 0$, forcing $m\psi = 0$; with the $i$, conjugation supplies the reconciling sign and makes $\mathcal L$ real, see [[§C7.7 The Dirac Equation and Its Lagrangian#^thm-c7-7-8|Theorem §C7.7.8]]. *Source: Lecture 8 transcript ("This is a place where you would see that I needed my i") · the user's notes Ch. 8*
 
 ^nd-rem-c7-7-2
 
@@ -6031,7 +6031,7 @@ Without the $i$, the two field equations would be $(\slashed\partial - m)\psi = 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7
-> - [[§C7.7 The Dirac Equation and Its Lagrangian#^rem-c7-7-2|§C7.7, Remark: Why the i]]; steps 5–6 of [[§C7.7 The Dirac Equation and Its Lagrangian#^der-c7-7-6|Derivation §C7.7.6]] without the factor $i$; reality: Theorem [[§C7.7 The Dirac Equation and Its Lagrangian#^thm-c7-7-7|§C7.7.7]] The Dirac Lagrangian Is Real up to a Divergence.
+> - [[§C7.7 The Dirac Equation and Its Lagrangian#^thm-c7-7-8|Theorem §C7.7.8]]; steps 5–6 of [[§C7.7 The Dirac Equation and Its Lagrangian#^der-c7-7-6|Derivation §C7.7.6]] without the factor $i$; reality: Theorem [[§C7.7 The Dirac Equation and Its Lagrangian#^thm-c7-7-7|§C7.7.7]] The Dirac Lagrangian Is Real up to a Divergence.
 
 ### [B] The Dirac Lagrangian is real up to a divergence ★
 
@@ -6050,7 +6050,7 @@ $\mathcal L^\ast = \mathcal L - i\partial_\mu(\bar\psi\gamma^\mu\psi)$ off shell
 
 ### [A] Every Dirac solution solves Klein–Gordon ★★
 
-$(-i\slashed\partial - m)(i\slashed\partial - m) = \partial^2 + m^2$, so each component of a Dirac solution obeys $(\partial^2 + m^2)\psi_a = 0$: $m^2$ is the mass squared; the converse fails, see Theorem [[§C7.7 The Dirac Equation and Its Lagrangian#^thm-c7-7-8|§C7.7.8]] Every Dirac Solution Solves the Klein–Gordon Equation. *Source: Lecture 8, slide "Klein-Gordon Equation from Dirac Equation" and transcript*
+$(-i\slashed\partial - m)(i\slashed\partial - m) = \partial^2 + m^2$, so each component of a Dirac solution obeys $(\partial^2 + m^2)\psi_a = 0$: $m^2$ is the mass squared; the converse fails, see Theorem [[§C7.7 The Dirac Equation and Its Lagrangian#^thm-c7-7-9|§C7.7.9]] Every Dirac Solution Solves the Klein–Gordon Equation. *Source: Lecture 8, slide "Klein-Gordon Equation from Dirac Equation" and transcript*
 
 ^nd-thm-c7-7-8
 
@@ -6062,7 +6062,7 @@ $(-i\slashed\partial - m)(i\slashed\partial - m) = \partial^2 + m^2$, so each co
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5
-> - Steps 1–4 of [[§C7.7 The Dirac Equation and Its Lagrangian#^der-c7-7-8|Derivation §C7.7.8]], step 5 (sign of m), step 6 (converse fails).
+> - Steps 1–4 of [[§C7.7 The Dirac Equation and Its Lagrangian#^der-c7-7-9|Derivation §C7.7.9]], step 5 (sign of m), step 6 (converse fails).
 > - The count: [[§C7.7 The Dirac Equation and Its Lagrangian#^rem-c7-7-3|§C7.7, Remark: Eight candidates, four solutions]].
 
 ### [A] The Dirac equation in two-component form ★★
@@ -6127,7 +6127,7 @@ The positive-frequency solutions of the left-handed Weyl equation have spin agai
 
 > [!tip]- Hints: route in the notes
 > - Technique: K1, K7
-> - [[§C7.8 The Weyl Form and the Weyl Equations#^rem-c7-8-1|§C7.8, Remark: Why "left-handed"]]; Theorem [[§C7.8 The Weyl Form and the Weyl Equations#^thm-c7-8-4|§C7.8.4]] Weyl Plane Waves Have Fixed Helicity; helicity becomes chirality: Theorem [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-4|§C14.5.4]] The Massless and High-Energy Limit: Helicity Becomes Chirality; frame dependence: [[§C14.5 Helicity Spinors and the Massless Limit#^rem-c14-5-1|§C14.5, Remark: The helicity of a massive particle depends on the frame]]; the sign of K: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]].
+> - [[§C7.8 The Weyl Form and the Weyl Equations#^rem-c7-8-1|§C7.8, Remark: Why "left-handed"]]; Theorem [[§C7.8 The Weyl Form and the Weyl Equations#^thm-c7-8-4|§C7.8.4]] Weyl Plane Waves Have Fixed Helicity; helicity becomes chirality: Theorem [[§C7.14 Helicity and Chirality of Dirac Spinors#^thm-c7-14-7|§C7.14.7]] The Massless and High-Energy Limit: Helicity Becomes Chirality; frame dependence: [[§C7.14 Helicity and Chirality of Dirac Spinors#^thm-c7-14-6|Corollary §C7.14.6]]; the sign of K: [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]].
 
 ### [B] The Dirac equation keeps its form when ψ and γ change together ★
 
@@ -6191,7 +6191,7 @@ The phase rotation $\psi \to e^{i\alpha}\psi$ leaves $\mathcal L$ invariant; wit
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Steps 1–4 of [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^der-c7-9-3|Derivation §C7.9.3]], step 5 (direct check), step 6 (charge); sign convention: [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-3|§C2.6, Caution: Sign and normalization of the U(1) current]].
+> - Steps 1–4 of [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^der-c7-9-3|Derivation §C7.9.3]], step 5 (direct check), step 6 (charge); sign convention: [[§C2.7 Conserved Charges and Internal Symmetries#^cau-c2-7-3|§C2.7, Caution: Sign and normalization of the U(1) current]].
 
 ### [B] The axial current ★
 
@@ -6575,15 +6575,15 @@ For $m > 0$, $\frac1{2m}\sum_s(u^s\bar u^s - v^s\bar v^s) = \mathbb 1$; $\Lambda
 
 ### [PS] The helicity two-spinors
 
-$\xi_\pm(\hat{\mathbf p})$ in polar angles with the stated phase convention, see Theorem [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-1|§C14.5.1]] The Helicity Two-Spinors. → drilled as [[PHY 513 PS Drill#^ps5-6|PS5.6]].
+$\xi_\pm(\hat{\mathbf p})$ in polar angles with the stated phase convention, see Theorem [[§C7.14 Helicity and Chirality of Dirac Spinors#^thm-c7-14-3|§C7.14.3]] The Helicity Two-Spinors. → drilled as [[PHY 513 PS Drill#^ps5-6|PS5.6]].
 
-^nd-thm-c14-5-1
+^nd-thm-c16-5-1
 
 ### [B] Helicity spinors u± ★
 
-With $\xi^s = \xi_\pm(\hat{\mathbf p})$ the roots act as numbers: $u_\pm = (\sqrt{E \mp \lvert\mathbf p\rvert}\,\xi_\pm, \sqrt{E \pm \lvert\mathbf p\rvert}\,\xi_\pm)$, $hu_\pm = \pm\frac12u_\pm$; with $\omega_\lambda = \sqrt{E + \lambda\lvert\mathbf p\rvert}$, $u_\lambda = (\omega_{-\lambda}\xi_\lambda, \omega_\lambda\xi_\lambda)$, see Theorem [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-2|§C14.5.2]] Helicity Spinors u±. *Source: Problem Set 5, Problem 6 (context) · Yu (the helicity basis) · the user's notes Ch. 9 §9.4*
+With $\xi^s = \xi_\pm(\hat{\mathbf p})$ the roots act as numbers: $u_\pm = (\sqrt{E \mp \lvert\mathbf p\rvert}\,\xi_\pm, \sqrt{E \pm \lvert\mathbf p\rvert}\,\xi_\pm)$, $hu_\pm = \pm\frac12u_\pm$; with $\omega_\lambda = \sqrt{E + \lambda\lvert\mathbf p\rvert}$, $u_\lambda = (\omega_{-\lambda}\xi_\lambda, \omega_\lambda\xi_\lambda)$, see Theorem [[§C7.14 Helicity and Chirality of Dirac Spinors#^thm-c7-14-4|§C7.14.4]] Helicity Spinors u±. *Source: Problem Set 5, Problem 6 (context) · Yu (the helicity basis) · the user's notes Ch. 9 §9.4*
 
-^nd-thm-c14-5-2
+^nd-thm-c16-5-2
 
 - [ ] Q1 **[state]** Write $u_\pm$ in the helicity basis.
 - [ ] Q2 What are $p\cdot\sigma\,\xi_\pm$ and $p\cdot\bar\sigma\,\xi_\pm$?
@@ -6593,13 +6593,13 @@ With $\xi^s = \xi_\pm(\hat{\mathbf p})$ the roots act as numbers: $u_\pm = (\sqr
 
 > [!tip]- Hints: route in the notes
 > - Technique: K4 (projectors)
-> - Steps 1–4 of [[§C14.5 Helicity Spinors and the Massless Limit#^der-c14-5-2|Derivation §C14.5.2]]; names: [[§C7.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^cau-c7-11-2|§C7.11, Caution: Names for the plane-wave spinors]].
+> - Steps 1–4 of [[§C7.14 Helicity and Chirality of Dirac Spinors#^der-c7-14-4|Derivation §C7.14.4]]; names: [[§C7.11 The Spinors u(p), v(p) and Their Dirac Conjugates#^cau-c7-11-2|§C7.11, Caution: Names for the plane-wave spinors]].
 
 ### [B] The v spinors in the helicity basis ★
 
-With $\eta^s = \lambda\xi_{-\lambda}$, $v_\lambda = (\lambda\omega_\lambda\xi_{-\lambda}, -\lambda\omega_{-\lambda}\xi_{-\lambda})$ and $hv_\lambda = -\frac\lambda2v_\lambda$ (Yu's choice), see Theorem [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-3|§C14.5.3]] The v Spinors in the Helicity Basis. *Source: Yu (the helicity basis) · the user's notes Ch. 9*
+With $\eta^s = \lambda\xi_{-\lambda}$, $v_\lambda = (\lambda\omega_\lambda\xi_{-\lambda}, -\lambda\omega_{-\lambda}\xi_{-\lambda})$ and $hv_\lambda = -\frac\lambda2v_\lambda$ (Yu's choice), see Theorem [[§C7.14 Helicity and Chirality of Dirac Spinors#^thm-c7-14-5|§C7.14.5]] The v Spinors in the Helicity Basis. *Source: Yu (the helicity basis) · the user's notes Ch. 9*
 
-^nd-thm-c14-5-3
+^nd-thm-c16-5-3
 
 - [ ] Q1 **[state]** Write $v_\lambda$ and its helicity.
 - [ ] Q2 Act with the roots on $\xi_{-\lambda}$ and insert.
@@ -6608,13 +6608,13 @@ With $\eta^s = \lambda\xi_{-\lambda}$, $v_\lambda = (\lambda\omega_\lambda\xi_{-
 
 > [!tip]- Hints: route in the notes
 > - Technique: K4
-> - Steps 1–4 of [[§C14.5 Helicity Spinors and the Massless Limit#^der-c14-5-3|Derivation §C14.5.3]]; Lecture 12's choice: Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-5|§C15.6.5]] The Antiparticle Two-Spinors η^s = ξ^{−s}.
+> - Steps 1–4 of [[§C7.14 Helicity and Chirality of Dirac Spinors#^der-c7-14-5|Derivation §C7.14.5]]; Lecture 12's choice: Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-5|§C17.6.5]] The Antiparticle Two-Spinors η^s = ξ^{−s}.
 
 ### [B] The massless and high-energy limit: helicity becomes chirality ★
 
-At $m = 0$, $u_+ = \sqrt{2E}(0, \xi_+)$, $u_- = \sqrt{2E}(\xi_-, 0)$ and $\gamma^5u_\pm = \pm u_\pm$; for $E \gg m$ the other half is suppressed by $m/2E$, see Theorem [[§C14.5 Helicity Spinors and the Massless Limit#^thm-c14-5-4|§C14.5.4]] The Massless and High-Energy Limit: Helicity Becomes Chirality. *Source: PS §3.3 · the user's notes Ch. 9*
+At $m = 0$, $u_+ = \sqrt{2E}(0, \xi_+)$, $u_- = \sqrt{2E}(\xi_-, 0)$ and $\gamma^5u_\pm = \pm u_\pm$; for $E \gg m$ the other half is suppressed by $m/2E$, see Theorem [[§C7.14 Helicity and Chirality of Dirac Spinors#^thm-c7-14-7|§C7.14.7]] The Massless and High-Energy Limit: Helicity Becomes Chirality. *Source: PS §3.3 · the user's notes Ch. 9*
 
-^nd-thm-c14-5-4
+^nd-thm-c16-5-4
 
 - [ ] Q1 **[state]** State the massless limit of $u_\pm$ and their chirality.
 - [ ] Q2 Which of $\sqrt{E \mp \lvert\mathbf p\rvert}$ vanishes at $m = 0$?
@@ -6623,7 +6623,7 @@ At $m = 0$, $u_+ = \sqrt{2E}(0, \xi_+)$, $u_- = \sqrt{2E}(\xi_-, 0)$ and $\gamma
 
 > [!tip]- Hints: route in the notes
 > - Technique: K1
-> - Steps 1–4 of [[§C14.5 Helicity Spinors and the Massless Limit#^der-c14-5-4|Derivation §C14.5.4]]; [[§C14.5 Helicity Spinors and the Massless Limit#^rem-c14-5-2|§C14.5, Remark: The mass is what connects the two chiral blocks]]; why "left-handed": [[§C7.8 The Weyl Form and the Weyl Equations#^rem-c7-8-1|§C7.8, Remark: Why "left-handed"]].
+> - Steps 1–4 of [[§C7.14 Helicity and Chirality of Dirac Spinors#^der-c7-14-7|Derivation §C7.14.7]]; [[§C7.14 Helicity and Chirality of Dirac Spinors#^rem-c7-14-3|§C7.14, Remark: The mass is what connects the two chiral blocks]]; why "left-handed": [[§C7.8 The Weyl Form and the Weyl Equations#^rem-c7-8-1|§C7.8, Remark: Why "left-handed"]].
 
 ### [B] Slash algebra ★
 
@@ -6642,13 +6642,13 @@ $\gamma^\mu\slashed a = 2a^\mu - \slashed a\gamma^\mu$, $\slashed a\slashed b + 
 
 ### [PS] Contraction identities, γ⁵ identities, Gordon
 
-$\gamma_\mu\gamma^\mu = 4$ etc. (Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-2|§C7.13.2]] Contraction Identities) → drilled as [[PHY 513 PS Drill#^ps5-2|PS5.2]] and [[PHY 513 PS Drill#^ps7-1-c|PS7.1(c)]]; properties of $\gamma^5$ (Theorem [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|§CB.13.15]] Algebraic Properties of γ⁵) → drilled as [[PHY 513 PS Drill#^ps5-5-a|PS5.5(a)]], [[PHY 513 PS Drill#^ps5-5-b|PS5.5(b)]]; $\gamma^5$ as the antisymmetric product and duality (Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-5|§C7.13.5]] γ⁵ as a Totally Antisymmetric Product, Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-6|§C7.13.6]] The Antisymmetric Product of Three γ's, Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-7|§C7.13.7]] γ⁵ Dualizes σ^μν) → drilled as [[PHY 513 PS Drill#^ps5-5-c|PS5.5(c)]], [[PHY 513 PS Drill#^ps5-5-d|PS5.5(d)]]; the Gordon identity (Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-9|§C7.13.9]] The Gordon Identity) → drilled as [[PHY 513 PS Drill#^ps5-3|PS5.3]].
+$\gamma_\mu\gamma^\mu = 4$ etc. (Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-3|§C7.13.3]] Contraction Identities) → drilled as [[PHY 513 PS Drill#^ps5-2|PS5.2]] and [[PHY 513 PS Drill#^ps7-1-c|PS7.1(c)]]; properties of $\gamma^5$ (Theorem [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-15|§CB.13.15]] Algebraic Properties of γ⁵) → drilled as [[PHY 513 PS Drill#^ps5-5-a|PS5.5(a)]], [[PHY 513 PS Drill#^ps5-5-b|PS5.5(b)]]; $\gamma^5$ as the antisymmetric product and duality (Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-7|§C7.13.7]] γ⁵ as a Totally Antisymmetric Product, Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-8|§C7.13.8]] The Antisymmetric Product of Three γ's, Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-9|§C7.13.9]] γ⁵ Dualizes σ^μν) → drilled as [[PHY 513 PS Drill#^ps5-5-c|PS5.5(c)]], [[PHY 513 PS Drill#^ps5-5-d|PS5.5(d)]]; the Gordon identity (Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-11|§C7.13.11]] The Gordon Identity) → drilled as [[PHY 513 PS Drill#^ps5-3|PS5.3]].
 
 ^nd-thm-c7-13-2
 
 ### [B] Traces of γ matrices ★
 
-$\operatorname{tr}\mathbb 1 = 4$; traces of an odd number of $\gamma$'s vanish; $\operatorname{tr}(\gamma^\mu\gamma^\nu) = 4g^{\mu\nu}$; $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma) = 4(g^{\mu\nu}g^{\rho\sigma} - g^{\mu\rho}g^{\nu\sigma} + g^{\mu\sigma}g^{\nu\rho})$, see Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-3|§C7.13.3]] Traces of γ Matrices. *Source: Lecture 9, slide "Solution of The Dirac Equation: Step 2" ($\operatorname{tr}(\gamma^\mu p_\mu) = 0$) · Yu §7.1, §8.2.2 · PS §5.1 (statements)*
+$\operatorname{tr}\mathbb 1 = 4$; traces of an odd number of $\gamma$'s vanish; $\operatorname{tr}(\gamma^\mu\gamma^\nu) = 4g^{\mu\nu}$; $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma) = 4(g^{\mu\nu}g^{\rho\sigma} - g^{\mu\rho}g^{\nu\sigma} + g^{\mu\sigma}g^{\nu\rho})$, see Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-4|§C7.13.4]] Traces of γ Matrices. *Source: Lecture 9, slide "Solution of The Dirac Equation: Step 2" ($\operatorname{tr}(\gamma^\mu p_\mu) = 0$) · Yu §7.1, §8.2.2 · PS §5.1 (statements)*
 
 ^nd-thm-c7-13-3
 
@@ -6660,11 +6660,11 @@ $\operatorname{tr}\mathbb 1 = 4$; traces of an odd number of $\gamma$'s vanish; 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5 (traces)
-> - [[§C7.13 Gamma-Matrix Technology#^der-c7-13-3|Derivation §C7.13.3]]; basis independence: Theorem [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors#^thm-cb-0-16|§CB.0.16]] Trace, Determinant and Eigenvalues Do Not Depend on the Basis.
+> - [[§C7.13 Gamma-Matrix Technology#^der-c7-13-4|Derivation §C7.13.4]]; basis independence: Theorem [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors#^thm-cb-0-16|§CB.0.16]] Trace, Determinant and Eigenvalues Do Not Depend on the Basis.
 
 ### [B] Traces with γ⁵ ★
 
-$\operatorname{tr}\gamma^5 = 0$, $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^5) = 0$, $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma\gamma^5) = -4i\varepsilon^{\mu\nu\rho\sigma}$ with $\varepsilon^{0123} = +1$; convention-free $\operatorname{tr}(\gamma^0\gamma^1\gamma^2\gamma^3\gamma^5) = -4i$, see Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-4|§C7.13.4]] Traces with γ⁵. *Source: Yu §8.2.2 · PS §5.1 (statements)*
+$\operatorname{tr}\gamma^5 = 0$, $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^5) = 0$, $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma\gamma^5) = -4i\varepsilon^{\mu\nu\rho\sigma}$ with $\varepsilon^{0123} = +1$; convention-free $\operatorname{tr}(\gamma^0\gamma^1\gamma^2\gamma^3\gamma^5) = -4i$, see Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-6|§C7.13.6]] Traces with γ⁵. *Source: Yu §8.2.2 · PS §5.1 (statements)*
 
 ^nd-thm-c7-13-4
 
@@ -6675,11 +6675,11 @@ $\operatorname{tr}\gamma^5 = 0$, $\operatorname{tr}(\gamma^\mu\gamma^\nu\gamma^5
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5
-> - [[§C7.13 Gamma-Matrix Technology#^der-c7-13-4|Derivation §C7.13.4]]; [[§C7.13 Gamma-Matrix Technology#^cau-c7-13-1|§C7.13, Caution: The sign of the ε trace across sources]]; [[Larsen PHY 513|register: Levi-Civita]].
+> - [[§C7.13 Gamma-Matrix Technology#^der-c7-13-6|Derivation §C7.13.6]]; [[§C7.13 Gamma-Matrix Technology#^cau-c7-13-1|§C7.13, Caution: The sign of the ε trace across sources]]; [[Larsen PHY 513|register: Levi-Civita]].
 
 ### [B] Every product of γ's reduces to the standard basis ★
 
-A product of $n$ $\gamma$'s is a unique combination, with coefficients from $g$ and $\varepsilon$, of $\mathbb 1$, $\gamma^\mu$, $\sigma^{\mu\nu}$, $\gamma^\mu\gamma^5$, $\gamma^5$, only of the parity of $n$, see Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-8|§C7.13.8]] Every Product of γ's Reduces to the Standard Basis. *Source: Problem Set 5, Problem 5 (closing paragraph of the statement) · the user's notes Ch. 9 §9.6*
+A product of $n$ $\gamma$'s is a unique combination, with coefficients from $g$ and $\varepsilon$, of $\mathbb 1$, $\gamma^\mu$, $\sigma^{\mu\nu}$, $\gamma^\mu\gamma^5$, $\gamma^5$, only of the parity of $n$, see Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-10|§C7.13.10]] Every Product of γ's Reduces to the Standard Basis. *Source: Problem Set 5, Problem 5 (closing paragraph of the statement) · the user's notes Ch. 9 §9.6*
 
 ^nd-thm-c7-13-8
 
@@ -6690,7 +6690,7 @@ A product of $n$ $\gamma$'s is a unique combination, with coefficients from $g$ 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5
-> - [[§C7.13 Gamma-Matrix Technology#^der-c7-13-8|Derivation §C7.13.8]]; three and four: Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-5|§C7.13.5]] γ⁵ as a Totally Antisymmetric Product, Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-6|§C7.13.6]] The Antisymmetric Product of Three γ's; basis: Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-14|§CB.19.14]] Cl(1,3) ≅ ΛV as a Representation; the Sixteen Bilinears.
+> - [[§C7.13 Gamma-Matrix Technology#^der-c7-13-10|Derivation §C7.13.10]]; three and four: Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-7|§C7.13.7]] γ⁵ as a Totally Antisymmetric Product, Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-8|§C7.13.8]] The Antisymmetric Product of Three γ's; basis: Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-14|§CB.19.14]] Cl(1,3) ≅ ΛV as a Representation; the Sixteen Bilinears.
 
 # T9. Quantization of the Dirac field
 
@@ -6715,7 +6715,7 @@ The course writes $\hat\psi$, $\hat a^s_{\mathbf p}$, $\hat b^s_{\mathbf p}$ wit
 
 ### [B] Equal-time canonical anticommutation relations
 
-The Dirac field is quantized by $\{\hat\psi_a(\mathbf x), \hat\psi^\dagger_b(\mathbf y)\} = \delta_{ab}\delta^3(\mathbf x - \mathbf y)$, $\{\hat\psi, \hat\psi\} = \{\hat\psi^\dagger, \hat\psi^\dagger\} = 0$, equivalently $\{\hat\psi_a, \hat\pi_b\} = i\delta_{ab}\delta^3$ with $\hat\pi = i\hat\psi^\dagger$, see Principle [[§C8.1 Canonical Quantization of the Dirac Field#^pr-c8-1-6|§C8.1.6]] Equal-Time Canonical Anticommutation Relations. *Source: Lecture 10 (Oct 5), slides 5–6, 23 · the user's notes Ch. 10 §10.1 · PS §3.5 · Yu (5.238)–(5.239)*
+The Dirac field is quantized by $\{\hat\psi_a(\mathbf x), \hat\psi^\dagger_b(\mathbf y)\} = \delta_{ab}\delta^3(\mathbf x - \mathbf y)$, $\{\hat\psi, \hat\psi\} = \{\hat\psi^\dagger, \hat\psi^\dagger\} = 0$, equivalently $\{\hat\psi_a, \hat\pi_b\} = i\delta_{ab}\delta^3$ with $\hat\pi = i\hat\psi^\dagger$, see Principle [[§C8.1 Canonical Quantization of the Dirac Field#^pr-c8-1-7|§C8.1.7]] Equal-Time Canonical Anticommutation Relations. *Source: Lecture 10 (Oct 5), slides 5–6, 23 · the user's notes Ch. 10 §10.1 · PS §3.5 · Yu (5.238)–(5.239)*
 
 ^nd-pr-c8-1-6
 
@@ -6731,11 +6731,11 @@ The Dirac field is quantized by $\{\hat\psi_a(\mathbf x), \hat\psi^\dagger_b(\ma
 > - Momentum form ⇔ field form: Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-1|§C8.1.1]] The Conjugate Momentum Field of the Dirac Field, part 3.
 > - Why strange: [[§C8.1 Canonical Quantization of the Dirac Field#^rem-c8-1-4|§C8.1, Remark: Larsen's puzzle, a field–field relation that is canonical]] and [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-2|§C8.1, Caution: The provisional commutator quantization, and why it is strange]].
 > - The two problems: Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-3|§C8.3.3]] Commutators Allow No Positive Norm with Positive Energy (positivity) and Theorem [[§C8.7 Wightman Functions, the Anticommutator Function and Microcausality#^thm-c8-7-5|§C8.7.5]] A Dirac Field with Commutators Is Not Causal (causality).
-> - Smearing: Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-8|§C8.1.8]] The Anticommutators Are Identities after Smearing; Smeared Fermi Fields Are Bounded.
+> - Smearing: Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-9|§C8.1.9]] The Anticommutators Are Identities after Smearing; Smeared Fermi Fields Are Bounded.
 
 ### [B] The spin–statistics theorem as the course states it
 
-Fields of integer spin are quantized with commutators (bosons), fields of half-odd-integer spin with anticommutators (fermions), given locality, Lorentz invariance, positivity and causal propagation; stated, not proved, see Principle [[§C8.1 Canonical Quantization of the Dirac Field#^pr-c8-1-7|§C8.1.7]] The Spin–Statistics Theorem. *Source: Lecture 10 (Oct 5), slide 7 ("The proof is complicated") · PS §3.5, pp. 57–58*
+Fields of integer spin are quantized with commutators (bosons), fields of half-odd-integer spin with anticommutators (fermions), given locality, Lorentz invariance, positivity and causal propagation; stated, not proved, see Principle [[§C8.1 Canonical Quantization of the Dirac Field#^pr-c8-1-8|§C8.1.8]] The Spin–Statistics Theorem. *Source: Lecture 10 (Oct 5), slide 7 ("The proof is complicated") · PS §3.5, pp. 57–58*
 
 ^nd-pr-c8-1-7
 
@@ -6799,7 +6799,7 @@ $:\!X\!:$ puts creation operators left of annihilation operators with a factor $
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Uses: Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-5|§C8.3.5]] The Hamiltonian of the Dirac Field (energy), Theorem [[§C8.5 The U(1) Charge, Particles and Antiparticles#^thm-c8-5-3|§C8.5.3]] The Charge Counts Fermions Minus Antifermions and [[§C8.5 The U(1) Charge, Particles and Antiparticles#^rem-c8-5-1|§C8.5, ★ Remark: The vacuum charge, and why the order is forced]] (charge).
+> - Uses: Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-5|§C8.3.5]] The Hamiltonian of the Dirac Field (energy), Theorem [[§C8.5 The U(1) Charge, Particles and Antiparticles#^thm-c8-5-3|§C8.5.3]] The Charge Counts Fermions Minus Antifermions and [[§C8.5 The U(1) Charge, Particles and Antiparticles#^thm-c8-5-4|★ Corollary §C8.5.4]] (charge).
 
 ### [B] The Dirac vacuum and the fermionic Fock space
 
@@ -6814,7 +6814,7 @@ There is a unique normalized $|0\rangle$ with $\hat a^s_{\mathbf p}|0\rangle = \
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Positivity: Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-3|§C8.3.3]] Commutators Allow No Positive Norm with Positive Energy; empty vs filled: [[§C8.3 Energy, Momentum and the Zero-Point Energy#^rem-c8-3-4|§C8.3, Remark: Empty and filled are labels]].
+> - Positivity: Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-3|§C8.3.3]] Commutators Allow No Positive Norm with Positive Energy; empty vs filled: [[§C8.3 Energy, Momentum and the Zero-Point Energy#^ex-c8-3-1|Example §C8.3.1]].
 
 ### [B] The U(1) charge of the Dirac field
 
@@ -6828,7 +6828,7 @@ $\hat Q = \int d^3x\,\hat{\bar\psi}\gamma^0\hat\psi = \int d^3x\,\hat\psi^\dagge
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12 (Noether recipe).
-> - Current: Theorem [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-3|§C7.9.3]] The Vector Current; sign: [[§C2.6 Conserved Charges and Internal Symmetries#^cau-c2-6-3|§C2.6, Caution: Sign and normalization of the U(1) current]].
+> - Current: Theorem [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-3|§C7.9.3]] The Vector Current; sign: [[§C2.7 Conserved Charges and Internal Symmetries#^cau-c2-7-3|§C2.7, Caution: Sign and normalization of the U(1) current]].
 
 ### [B] Time-ordered product of fermion fields
 
@@ -6877,12 +6877,12 @@ $\pi_\psi = \partial\mathcal L/\partial\dot\psi = i\psi^\dagger$, $\pi_{\bar\psi
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
 > - Steps 1–6 of the derivation under Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-1|§C8.1.1]] The Conjugate Momentum Field of the Dirac Field; the recalled momenta Theorem [[§C7.9 Canonical Structure and Noether Currents of the Dirac Field#^thm-c7-9-1|§C7.9.1]] Canonical Momenta of the Dirac Field.
-> - Partner field: [[§C8.1 Canonical Quantization of the Dirac Field#^rem-c8-1-2|§C8.1, Remark: ψ† or ψ̄ as the partner field, one canonical structure]]; first-order system: [[§C8.1 Canonical Quantization of the Dirac Field#^rem-c8-1-3|§C8.1, Remark: A first-order system: the momentum is ψ† itself]].
-> - Not a velocity, not $\bar\psi$, not the field momentum: [[§C8.1 Canonical Quantization of the Dirac Field#^rem-c8-1-5|§C8.1, Remark: What the conjugate momentum is not, for spinors]].
+> - Partner field: [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-2|Corollary §C8.1.2]]; first-order system: [[§C8.1 Canonical Quantization of the Dirac Field#^rem-c8-1-3|§C8.1, Remark: A first-order system: the momentum is ψ† itself]].
+> - Not a velocity, not $\bar\psi$, not the field momentum: [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-4|§C8.1, Caution: What the conjugate momentum is not, for spinors]].
 
 ### [B] Hamilton's equations of the Dirac field ★
 
-With $H[\psi, \pi] = \int d^3x\,(-i\pi)H_{\rm s.p.}\psi$, Hamilton's equations are $\dot\psi = -iH_{\rm s.p.}\psi$ and its adjoint: one complex equation, the Dirac equation, see Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-3|§C8.1.3]] Hamilton's Equations of the Dirac Field. *Source: PS §3.5, eqs. (3.84)–(3.85) · the user's notes Ch. 10*
+With $H[\psi, \pi] = \int d^3x\,(-i\pi)H_{\rm s.p.}\psi$, Hamilton's equations are $\dot\psi = -iH_{\rm s.p.}\psi$ and its adjoint: one complex equation, the Dirac equation, see Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-4|§C8.1.4]] Hamilton's Equations of the Dirac Field. *Source: PS §3.5, eqs. (3.84)–(3.85) · the user's notes Ch. 10*
 
 ^nd-thm-c8-1-3
 
@@ -6893,11 +6893,11 @@ With $H[\psi, \pi] = \int d^3x\,(-i\pi)H_{\rm s.p.}\psi$, Hamilton's equations a
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2 (index calculus).
-> - Steps 1–6 of the derivation under Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-3|§C8.1.3]] Hamilton's Equations of the Dirac Field; $H_{\rm s.p.}$: Definition [[§C7.7 The Dirac Equation and Its Lagrangian#^def-c7-7-4|§C7.7.4]] Single-Particle Hamiltonian.
+> - Steps 1–6 of the derivation under Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-4|§C8.1.4]] Hamilton's Equations of the Dirac Field; $H_{\rm s.p.}$: Definition [[§C7.7 The Dirac Equation and Its Lagrangian#^def-c7-7-4|§C7.7.4]] Single-Particle Hamiltonian.
 
 ### [A] Fields ⇔ oscillators: the mode algebra ★★ [class exercise, Lecture 10]
 
-$\{\hat a^r_{\mathbf p}, \hat a^{s\dagger}_{\mathbf q}\} = \{\hat b^r_{\mathbf p}, \hat b^{s\dagger}_{\mathbf q}\} = (2\pi)^3\delta^{rs}\delta^3(\mathbf p - \mathbf q)$, all others zero, is equivalent to the equal-time field anticommutators, see Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-4|§C8.2.4]] The Mode Algebra of the Dirac Field. *Source: Lecture 10 (Oct 5), slides 12–13 (oscillators ⇒ fields); the converse left ("technically, we should also go the other way around … you did that in an exercise for the scalar fields"); transcript: "strongly encouraged to write down these guys at home without looking at your notes"*
+$\{\hat a^r_{\mathbf p}, \hat a^{s\dagger}_{\mathbf q}\} = \{\hat b^r_{\mathbf p}, \hat b^{s\dagger}_{\mathbf q}\} = (2\pi)^3\delta^{rs}\delta^3(\mathbf p - \mathbf q)$, all others zero, is equivalent to the equal-time field anticommutators, see Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-5|§C8.2.5]] The Mode Algebra of the Dirac Field. *Source: Lecture 10 (Oct 5), slides 12–13 (oscillators ⇒ fields); the converse left ("technically, we should also go the other way around … you did that in an exercise for the scalar fields"); transcript: "strongly encouraged to write down these guys at home without looking at your notes"*
 
 ^nd-thm-c8-2-4
 
@@ -6911,7 +6911,7 @@ $\{\hat a^r_{\mathbf p}, \hat a^{s\dagger}_{\mathbf q}\} = \{\hat b^r_{\mathbf p
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9 (relabel $\mathbf p \to -\mathbf p$), K10 (extraction), K11.
-> - Slides' direction: second route under Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-4|§C8.2.4]] The Mode Algebra of the Dirac Field, steps 1–5; spin sums Theorem [[§C7.12 Normalization and Spin Sums#^thm-c7-12-7|§C7.12.7]] The Spin Sum over u, Theorem [[§C7.12 Normalization and Spin Sums#^thm-c7-12-8|§C7.12.8]] The Spin Sum over v; "one thing at a time": [[§C8.2 Mode Expansion and the Anticommutator Algebra#^rem-c8-2-6|§C8.2, Remark: One thing at a time]].
+> - Slides' direction: second route under Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-5|§C8.2.5]] The Mode Algebra of the Dirac Field, steps 1–5; spin sums Theorem [[§C7.12 Normalization and Spin Sums#^thm-c7-12-7|§C7.12.7]] The Spin Sum over u, Theorem [[§C7.12 Normalization and Spin Sums#^thm-c7-12-8|§C7.12.8]] The Spin Sum over v; "one thing at a time": [[§C8.2 Mode Expansion and the Anticommutator Algebra#^rem-c8-2-6|§C8.2, Remark: One thing at a time]].
 > - Converse: first route, steps 1–5, with Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-3|§C8.2.3]] Mode Extraction.
 
 ### [A] The conjugate fields ψ† and ψ̄ in modes ★★
@@ -6928,7 +6928,7 @@ $\hat\psi^\dagger = \int\frac{d^3p}{(2\pi)^3}\frac{1}{\sqrt{2E_{\mathbf p}}}\sum
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9.
-> - Steps 1–5 under Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-2|§C8.2.2]] The Conjugate Fields ψ† and ψ̄; interchange: [[§C8.2 Mode Expansion and the Anticommutator Algebra#^rem-c8-2-2|§C8.2, Remark: ψ̄ is ψ with particles and antiparticles interchanged]]; made explicit by charge conjugation, Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-3|§C15.7.3]] Charge Conjugation through the Dirac Conjugate.
+> - Steps 1–5 under Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-2|§C8.2.2]] The Conjugate Fields ψ† and ψ̄; interchange: [[§C8.2 Mode Expansion and the Anticommutator Algebra#^rem-c8-2-2|§C8.2, Remark: ψ̄ is ψ with particles and antiparticles interchanged]]; made explicit by charge conjugation, Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-3|§C17.7.3]] Charge Conjugation through the Dirac Conjugate.
 
 ### [A] Mode extraction ★ [class exercise, Lecture 10]
 
@@ -6944,11 +6944,11 @@ $\hat a^s_{\mathbf p} = \frac{1}{\sqrt{2E_{\mathbf p}}}\int d^3x\,e^{ip\cdot x}u
 
 > [!tip]- Hints: route in the notes
 > - Technique: K10 (extracting mode operators: $u^\dagger$, $v^\dagger$ orthogonality).
-> - Steps 1–6 under Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-3|§C8.2.3]] Mode Extraction; orthogonality Theorem [[§C7.12 Normalization and Spin Sums#^thm-c7-12-1|§C7.12.1]] u†u = 2E; positive product [[§C8.2 Mode Expansion and the Anticommutator Algebra#^rem-c8-2-5|§C8.2, Remark: A positive inner product]].
+> - Steps 1–6 under Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-3|§C8.2.3]] Mode Extraction; orthogonality Theorem [[§C7.12 Normalization and Spin Sums#^thm-c7-12-1|§C7.12.1]] u†u = 2E; positive product [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-4|Corollary §C8.2.4]].
 
 ### [B] Commutators give the antiparticle modes a negative algebra ★
 
-With the bosonic rule $[\hat\psi_a, \hat\psi^\dagger_b] = \delta_{ab}\delta^3$, the modes obey $[\hat a, \hat a^\dagger] = +(2\pi)^3\delta\delta$ but $[\hat b, \hat b^\dagger] = -(2\pi)^3\delta\delta$, see Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-5|§C8.2.5]] Commutators Give the Antiparticle Modes a Negative Algebra. *Source: Lecture 10 (Oct 5), slide 6 · PS §3.5, eqs. (3.86)–(3.90)*
+With the bosonic rule $[\hat\psi_a, \hat\psi^\dagger_b] = \delta_{ab}\delta^3$, the modes obey $[\hat a, \hat a^\dagger] = +(2\pi)^3\delta\delta$ but $[\hat b, \hat b^\dagger] = -(2\pi)^3\delta\delta$, see Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-6|§C8.2.6]] Commutators Give the Antiparticle Modes a Negative Algebra. *Source: Lecture 10 (Oct 5), slide 6 · PS §3.5, eqs. (3.86)–(3.90)*
 
 ^nd-thm-c8-2-5
 
@@ -6960,7 +6960,7 @@ With the bosonic rule $[\hat\psi_a, \hat\psi^\dagger_b] = \delta_{ab}\delta^3$, 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K10, K11.
-> - Steps 1–3 under Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-5|§C8.2.5]] Commutators Give the Antiparticle Modes a Negative Algebra; "one algebraic fact": [[§C8.2 Mode Expansion and the Anticommutator Algebra#^rem-c8-2-7|§C8.2, Remark: One algebraic fact]].
+> - Steps 1–3 under Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-6|§C8.2.6]] Commutators Give the Antiparticle Modes a Negative Algebra; "one algebraic fact": [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-7|Corollary §C8.2.7]].
 
 ### [A] The single-particle Hamiltonian on plane waves ★★
 
@@ -7010,7 +7010,7 @@ With commutators, either the antiparticle states have negative norm (if $\hat b$
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–6 under Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-3|§C8.3.3]] Commutators Allow No Positive Norm with Positive Energy, using Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-5|§C8.2.5]] Commutators Give the Antiparticle Modes a Negative Algebra and Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-2|§C8.3.2]] The Hamiltonian in Modes, before Any Algebra.
+> - Steps 1–6 under Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-3|§C8.3.3]] Commutators Allow No Positive Norm with Positive Energy, using Theorem [[§C8.2 Mode Expansion and the Anticommutator Algebra#^thm-c8-2-6|§C8.2.6]] Commutators Give the Antiparticle Modes a Negative Algebra and Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-2|§C8.3.2]] The Hamiltonian in Modes, before Any Algebra.
 
 ### [A] The Hamiltonian of the Dirac field ★★
 
@@ -7030,7 +7030,7 @@ With anticommutators, $\hat H = \sum_s\int\frac{d^3p}{(2\pi)^3}E_{\mathbf p}(\ha
 
 ### [B] The fermionic zero-point energy ★
 
-$E_0^{(\rm D)} = -2V\int\frac{d^3p}{(2\pi)^3}E_{\mathbf p} = -4E_0$ with $V = (2\pi)^3\delta^3(\mathbf 0)$: $-\frac12E_{\mathbf p}$ per fermionic mode, see Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-6|§C8.3.6]] The Fermionic Zero-Point Energy Is Negative. *Source: Lecture 10 (Oct 5), transcript ("B B dagger … plus delta function … some infinity sitting in here") · Yu (5.269)*
+$E_0^{(\rm D)} = -2V\int\frac{d^3p}{(2\pi)^3}E_{\mathbf p} = -4E_0$ with $V = (2\pi)^3\delta^3(\mathbf 0)$: $-\frac12E_{\mathbf p}$ per fermionic mode, see Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-7|§C8.3.7]] The Fermionic Zero-Point Energy Is Negative. *Source: Lecture 10 (Oct 5), transcript ("B B dagger … plus delta function … some infinity sitting in here") · Yu (5.269)*
 
 ^nd-thm-c8-3-6
 
@@ -7042,11 +7042,11 @@ $E_0^{(\rm D)} = -2V\int\frac{d^3p}{(2\pi)^3}E_{\mathbf p} = -4E_0$ with $V = (2
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–3 under Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-6|§C8.3.6]] The Fermionic Zero-Point Energy Is Negative; scalar Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-4|§C3.3.4]] The Zero-Point Energy; names [[§C3.3 Energy, Momentum and the Zero-Point Energy#^cau-c3-3-1|§C3.3, Caution: Names for the zero-point energy]].
+> - Steps 1–3 under Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-7|§C8.3.7]] The Fermionic Zero-Point Energy Is Negative; scalar Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-4|§C3.3.4]] The Zero-Point Energy; names [[§C3.3 Energy, Momentum and the Zero-Point Energy#^cau-c3-3-1|§C3.3, Caution: Names for the zero-point energy]].
 
 ### [B] Momentum of the Dirac field ★
 
-$\hat{\mathbf P} = \int d^3x\,\hat\psi^\dagger(-i\nabla)\hat\psi = \sum_s\int\frac{d^3p}{(2\pi)^3}\mathbf p\,(\hat a^{s\dagger}\hat a^s + \hat b^{s\dagger}\hat b^s)$, with no constant, see Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-7|§C8.3.7]] Momentum of the Dirac Field. *Source: PS §3.5, eq. (3.105) · Yu (5.219)*
+$\hat{\mathbf P} = \int d^3x\,\hat\psi^\dagger(-i\nabla)\hat\psi = \sum_s\int\frac{d^3p}{(2\pi)^3}\mathbf p\,(\hat a^{s\dagger}\hat a^s + \hat b^{s\dagger}\hat b^s)$, with no constant, see Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-9|§C8.3.9]] Momentum of the Dirac Field. *Source: PS §3.5, eq. (3.105) · Yu (5.219)*
 
 ^nd-thm-c8-3-7
 
@@ -7057,11 +7057,11 @@ $\hat{\mathbf P} = \int d^3x\,\hat\psi^\dagger(-i\nabla)\hat\psi = \sum_s\int\fr
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9.
-> - Steps 1–3 under Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-7|§C8.3.7]] Momentum of the Dirac Field; translations: Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-9|§C8.1.9]] The Field Momentum Generates Translations of ψ.
+> - Steps 1–3 under Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-9|§C8.3.9]] Momentum of the Dirac Field; translations: Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-10|§C8.1.10]] The Field Momentum Generates Translations of ψ.
 
 ### [B] Ladder relations ★
 
-$[AB, C] = A\{B, C\} - \{A, C\}B$ gives $[\hat H, \hat a^{s\dagger}_{\mathbf p}] = E_{\mathbf p}\hat a^{s\dagger}_{\mathbf p}$, $[\hat H, \hat b^{s\dagger}_{\mathbf p}] = E_{\mathbf p}\hat b^{s\dagger}_{\mathbf p}$, and the same with $\hat{\mathbf P}$ and $\mathbf p$, see Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-8|§C8.3.8]] Ladder Relations. *Source: Lecture 10 (Oct 5), slide 20 (one-particle states carry $E_{\mathbf p}$, $\mathbf p$)*
+$[AB, C] = A\{B, C\} - \{A, C\}B$ gives $[\hat H, \hat a^{s\dagger}_{\mathbf p}] = E_{\mathbf p}\hat a^{s\dagger}_{\mathbf p}$, $[\hat H, \hat b^{s\dagger}_{\mathbf p}] = E_{\mathbf p}\hat b^{s\dagger}_{\mathbf p}$, and the same with $\hat{\mathbf P}$ and $\mathbf p$, see Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-10|§C8.3.10]] Ladder Relations. *Source: Lecture 10 (Oct 5), slide 20 (one-particle states carry $E_{\mathbf p}$, $\mathbf p$)*
 
 ^nd-thm-c8-3-8
 
@@ -7072,7 +7072,7 @@ $[AB, C] = A\{B, C\} - \{A, C\}B$ gives $[\hat H, \hat a^{s\dagger}_{\mathbf p}]
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–5 under Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-8|§C8.3.8]] Ladder Relations.
+> - Steps 1–5 under Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-10|§C8.3.10]] Ladder Relations.
 
 ### [A] One-particle states and their normalization ★★
 
@@ -7089,7 +7089,7 @@ $|\mathbf p, s\rangle = \sqrt{2E_{\mathbf p}}\,\hat a^{s\dagger}_{\mathbf p}|0\r
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–3 of the derivation under Theorem [[§C8.4 Fermions, Fock Space and the Pauli Principle#^thm-c8-4-1|§C8.4.1]] Fermions and Antifermions; ladder relations Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-8|§C8.3.8]] Ladder Relations.
+> - Steps 1–3 of the derivation under Theorem [[§C8.4 Fermions, Fock Space and the Pauli Principle#^thm-c8-4-1|§C8.4.1]] Fermions and Antifermions; ladder relations Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-10|§C8.3.10]] Ladder Relations.
 > - Relativistic normalization: Definition [[§C3.4 Particles and Relativistic Normalization#^def-c3-4-1|§C3.4.1]] Relativistic Normalization.
 
 ### [A] Fermi–Dirac statistics and the Pauli principle ★★
@@ -7122,7 +7122,7 @@ At rest, $\hat J_z\hat a^{s\dagger}_{\mathbf 0}|0\rangle = \sum_r(\xi^{r\dagger}
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–6 under Theorem [[§C8.4 Fermions, Fock Space and the Pauli Principle#^thm-c8-4-3|§C8.4.3]] Dirac Quanta Have Spin One-Half; the choice: Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-5|§C15.6.5]] The Antiparticle Two-Spinors η^s = ξ^{−s} and Theorem [[§C15.8 Physical Spin versus Wave-Function Spin#^thm-c15-8-3|§C15.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin.
+> - Steps 1–6 under Theorem [[§C8.4 Fermions, Fock Space and the Pauli Principle#^thm-c8-4-3|§C8.4.3]] Dirac Quanta Have Spin One-Half; the choice: Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-5|§C17.6.5]] The Antiparticle Two-Spinors η^s = ξ^{−s} and Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-3|§C17.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin.
 
 ### [PS] Charge in modes and fermions minus antifermions ★
 
@@ -7134,7 +7134,7 @@ $\hat Q = \sum_s\int\frac{d^3p}{(2\pi)^3}(\hat a^{s\dagger}\hat a^s + \hat b^s\h
 
 ### [B] Particles and antiparticles carry opposite charge ★
 
-$[\hat Q, \hat a^{s\dagger}_{\mathbf p}] = \hat a^{s\dagger}_{\mathbf p}$, $[\hat Q, \hat b^{s\dagger}_{\mathbf p}] = -\hat b^{s\dagger}_{\mathbf p}$, $[\hat Q, \hat\psi] = -\hat\psi$; one-particle states have charge $\pm1$, see Theorem [[§C8.5 The U(1) Charge, Particles and Antiparticles#^thm-c8-5-4|§C8.5.4]] Particles and Antiparticles Carry Opposite Charge. *Source: PS §3.5, p. 62 · the user's notes Ch. 10*
+$[\hat Q, \hat a^{s\dagger}_{\mathbf p}] = \hat a^{s\dagger}_{\mathbf p}$, $[\hat Q, \hat b^{s\dagger}_{\mathbf p}] = -\hat b^{s\dagger}_{\mathbf p}$, $[\hat Q, \hat\psi] = -\hat\psi$; one-particle states have charge $\pm1$, see Theorem [[§C8.5 The U(1) Charge, Particles and Antiparticles#^thm-c8-5-5|§C8.5.5]] Particles and Antiparticles Carry Opposite Charge. *Source: PS §3.5, p. 62 · the user's notes Ch. 10*
 
 ^nd-thm-c8-5-4
 
@@ -7146,7 +7146,7 @@ $[\hat Q, \hat a^{s\dagger}_{\mathbf p}] = \hat a^{s\dagger}_{\mathbf p}$, $[\ha
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–7 under Theorem [[§C8.5 The U(1) Charge, Particles and Antiparticles#^thm-c8-5-4|§C8.5.4]] Particles and Antiparticles Carry Opposite Charge; [[§C8.5 The U(1) Charge, Particles and Antiparticles#^rem-c8-5-2|§C8.5, Remark: Destroying a particle is not creating an antiparticle]].
+> - Steps 1–7 under Theorem [[§C8.5 The U(1) Charge, Particles and Antiparticles#^thm-c8-5-5|§C8.5.5]] Particles and Antiparticles Carry Opposite Charge; [[§C8.5 The U(1) Charge, Particles and Antiparticles#^cau-c8-5-1|§C8.5, Caution: Destroying a particle is not creating an antiparticle]].
 
 ### [B] The classical Dirac energy is unbounded below ★
 
@@ -7178,7 +7178,7 @@ With $\hat H$ of the Dirac field, $e^{i\hat Ht}\hat a^s_{\mathbf p}e^{-i\hat Ht}
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11 (ladder relations), K9.
-> - Steps 1–4 under Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-1|§C8.6.1]] Time Dependence of the Modes; the Covariant Mode Expansion; ladder relations Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-8|§C8.3.8]] Ladder Relations.
+> - Steps 1–4 under Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-1|§C8.6.1]] Time Dependence of the Modes; the Covariant Mode Expansion; ladder relations Theorem [[§C8.3 Energy, Momentum and the Zero-Point Energy#^thm-c8-3-10|§C8.3.10]] Ladder Relations.
 
 ### [B] The Heisenberg equation is the Dirac equation ★
 
@@ -7194,11 +7194,11 @@ With the equal-time anticommutators and $\hat H = \int\hat\psi^\dagger H_{\rm s.
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–5 under Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-2|§C8.6.2]] The Heisenberg Equation Is the Dirac Equation; [[§C8.6 The Heisenberg Dirac Field#^rem-c8-6-1|§C8.6, Remark: The field equation does not choose the statistics]]; time dependence of the modes Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-1|§C8.6.1]] Time Dependence of the Modes; the Covariant Mode Expansion.
+> - Steps 1–5 under Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-2|§C8.6.2]] The Heisenberg Equation Is the Dirac Equation; [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-3|Corollary §C8.6.3]]; time dependence of the modes Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-1|§C8.6.1]] Time Dependence of the Modes; the Covariant Mode Expansion.
 
 ### [B] One-particle wave functions ★
 
-$\langle0|\hat\psi(x)|\mathbf p, s\rangle = u^s(p)e^{-ip\cdot x}$ and $\langle0|\hat{\bar\psi}(x)|\mathbf p, s\rangle^c = \bar v^s(p)e^{-ip\cdot x}$, see Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-3|§C8.6.3]] Positive and Negative Frequency; One-Particle Wave Functions. *Source: the user's notes Ch. 10 · used for external fermion lines later (PS §4.7)*
+$\langle0|\hat\psi(x)|\mathbf p, s\rangle = u^s(p)e^{-ip\cdot x}$ and $\langle0|\hat{\bar\psi}(x)|\mathbf p, s\rangle^c = \bar v^s(p)e^{-ip\cdot x}$, see Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-4|§C8.6.4]] Positive and Negative Frequency; One-Particle Wave Functions. *Source: the user's notes Ch. 10 · used for external fermion lines later (PS §4.7)*
 
 ^nd-thm-c8-6-3
 
@@ -7209,7 +7209,7 @@ $\langle0|\hat\psi(x)|\mathbf p, s\rangle = u^s(p)e^{-ip\cdot x}$ and $\langle0|
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–4 under Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-3|§C8.6.3]] Positive and Negative Frequency; One-Particle Wave Functions.
+> - Steps 1–4 under Theorem [[§C8.6 The Heisenberg Dirac Field#^thm-c8-6-4|§C8.6.4]] Positive and Negative Frequency; One-Particle Wave Functions.
 
 ### [B] Dirac Wightman functions from the scalar one ★
 
@@ -7287,7 +7287,7 @@ $S_C = (i\slashed\partial + m)D_C$ satisfies $(i\slashed\partial_x - m)S_C(x - y
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5, K13.
-> - Steps 1–5 under Theorem [[§C8.8 Green's Functions and the Dirac Feynman Propagator#^thm-c8-8-1|§C8.8.1]] Green's Functions of the Dirac Operator; scalar Definition [[§C4.6 Green's Functions and Contours#^def-c4-6-1|§C4.6.1]] Green's Function of the Klein–Gordon Operator.
+> - Steps 1–5 under Theorem [[§C8.8 Green's Functions and the Dirac Feynman Propagator#^thm-c8-8-1|§C8.8.1]] Green's Functions of the Dirac Operator; scalar Definition [[§C4.7 Green's Functions and Contours#^def-c4-7-1|§C4.7.1]] Green's Function of the Klein–Gordon Operator.
 
 ### [B] The Dirac Feynman propagator ★
 
@@ -7323,7 +7323,7 @@ $\tilde S^\varepsilon_F \to i(\slashed p + m)\mathcal P\frac{1}{p^2 - m^2} + \pi
 
 ### [B] The anticommutators are identities after smearing ★
 
-$\{\hat\psi(f), \hat\psi^\dagger(g)\} = \langle f, g\rangle$; $\hat\psi(f)^2 = 0$ and $\|\hat\psi(f)\| = \|f\|_{L^2}$: smeared Fermi fields are bounded, unlike Bose fields, see Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-8|§C8.1.8]] The Anticommutators Are Identities after Smearing; Smeared Fermi Fields Are Bounded. *Source: the user's notes Ch. 10 (distributions justified)*
+$\{\hat\psi(f), \hat\psi^\dagger(g)\} = \langle f, g\rangle$; $\hat\psi(f)^2 = 0$ and $\|\hat\psi(f)\| = \|f\|_{L^2}$: smeared Fermi fields are bounded, unlike Bose fields, see Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-9|§C8.1.9]] The Anticommutators Are Identities after Smearing; Smeared Fermi Fields Are Bounded. *Source: the user's notes Ch. 10 (distributions justified)*
 
 ^nd-thm-c8-1-8
 
@@ -7334,11 +7334,11 @@ $\{\hat\psi(f), \hat\psi^\dagger(g)\} = \langle f, g\rangle$; $\hat\psi(f)^2 = 0
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–5 under Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-8|§C8.1.8]] The Anticommutators Are Identities after Smearing; Smeared Fermi Fields Are Bounded; Definition [[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-5|§C8.1.5]] Smeared Dirac Field on a Time Slice; scalar Theorem [[§C3.1 Canonical Quantization of Fields#^thm-c3-1-3|§C3.1.3]] The Canonical Relations Are Identities after Smearing.
+> - Steps 1–5 under Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-9|§C8.1.9]] The Anticommutators Are Identities after Smearing; Smeared Fermi Fields Are Bounded; Definition [[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-5|§C8.1.5]] Smeared Dirac Field on a Time Slice; scalar Theorem [[§C3.1 Canonical Quantization of Fields#^thm-c3-1-3|§C3.1.3]] The Canonical Relations Are Identities after Smearing.
 
 ### [B] The field momentum generates translations of ψ ★
 
-$[\hat\psi_a(\mathbf x), \hat{\mathbf P}] = -i\nabla\hat\psi_a(\mathbf x)$, commutators although the fields anticommute, because $\hat{\mathbf P}$ is bilinear, see Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-9|§C8.1.9]] The Field Momentum Generates Translations of ψ. *Source: written in the notes (scalar analogue: Yu §3.2)*
+$[\hat\psi_a(\mathbf x), \hat{\mathbf P}] = -i\nabla\hat\psi_a(\mathbf x)$, commutators although the fields anticommute, because $\hat{\mathbf P}$ is bilinear, see Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-10|§C8.1.10]] The Field Momentum Generates Translations of ψ. *Source: written in the notes (scalar analogue: Yu §3.2)*
 
 ^nd-thm-c8-1-9
 
@@ -7349,7 +7349,7 @@ $[\hat\psi_a(\mathbf x), \hat{\mathbf P}] = -i\nabla\hat\psi_a(\mathbf x)$, comm
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11, K2.
-> - Steps 1–5 under Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-9|§C8.1.9]] The Field Momentum Generates Translations of ψ; covariant law Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-2|§C5.5.2]] Translations of a Field; the Heisenberg Equation.
+> - Steps 1–5 under Theorem [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-10|§C8.1.10]] The Field Momentum Generates Translations of ψ; covariant law Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-3|§C5.5.3]] Translations of a Field; the Heisenberg Equation.
 
 ### [B] The free fields of the course obey spin–statistics ★
 
@@ -7372,9 +7372,9 @@ The Dirac field admits no commutator quantization with positive norms and bounde
 
 ### [A] Discrete Lorentz transformations and the four sectors [class exercise, Lecture 11]
 
-A Lorentz transformation is discrete if it cannot be joined to the identity by a continuous path; the four sectors are $\mathcal I$, $\mathcal P = \operatorname{diag}(1, -1, -1, -1)$, $\mathcal T = \operatorname{diag}(-1, 1, 1, 1)$ and $\mathcal P\mathcal T = -\mathbb 1$, separated by $\det\Lambda$ and the sign of $\Lambda^0{}_0$, see Definition [[§C15.1 Discrete Lorentz Transformations#^def-c15-1-1|§C15.1.1]] Discrete Lorentz Transformation. *Source: Lecture 11 (Oct 7), slides 5–7; transcript: "you can try to persuade yourself" (no rotation flips all three axes; $\Lambda^0{}_0 \ge 1$ for boosts and their products) · PS §3.6, p. 64*
+A Lorentz transformation is discrete if it cannot be joined to the identity by a continuous path; the four sectors are $\mathcal I$, $\mathcal P = \operatorname{diag}(1, -1, -1, -1)$, $\mathcal T = \operatorname{diag}(-1, 1, 1, 1)$ and $\mathcal P\mathcal T = -\mathbb 1$, separated by $\det\Lambda$ and the sign of $\Lambda^0{}_0$, see Definition [[§C17.1 Discrete Lorentz Transformations#^def-c17-1-1|§C17.1.1]] Discrete Lorentz Transformation. *Source: Lecture 11 (Oct 7), slides 5–7; transcript: "you can try to persuade yourself" (no rotation flips all three axes; $\Lambda^0{}_0 \ge 1$ for boosts and their products) · PS §3.6, p. 64*
 
-^nd-def-c15-1-1
+^nd-def-c17-1-1
 
 - [ ] Q1 **[def]** Define a discrete Lorentz transformation and list the four sectors with their matrices.
 - [ ] Q2 **[class exercise]** Why can no rotation send $\mathbf x \to -\mathbf x$ in three dimensions? Use the determinant, and say why an integer-valued continuous function cannot jump.
@@ -7385,14 +7385,14 @@ A Lorentz transformation is discrete if it cannot be joined to the identity by a
 
 > [!tip]- Hints: route in the notes
 > - Technique: K1 (invariants).
-> - Two invariants: [[§C15.1 Discrete Lorentz Transformations#^rem-c15-1-2|§C15.1, Remark: What Lecture 11 adds to the four pieces]]; determinants: [[§C15.1 Discrete Lorentz Transformations#^cau-c15-1-2|§C15.1, Caution: Slide 7's determinants]]; dimensions: [[§C15.1 Discrete Lorentz Transformations#^cau-c15-1-1|§C15.1, Caution: Parity depends on the number of space dimensions]].
+> - Two invariants: [[§C17.1 Discrete Lorentz Transformations#^rem-c17-1-2|§C17.1, Remark: What Lecture 11 adds to the four pieces]]; determinants: [[§C17.1 Discrete Lorentz Transformations#^cau-c17-1-2|§C17.1, Caution: Slide 7's determinants]]; dimensions: [[§C17.1 Discrete Lorentz Transformations#^cau-c17-1-1|§C17.1, Caution: Parity depends on the number of space dimensions]].
 > - Components of $O(1,3)$: Theorem [[§CB.3 Homomorphisms, Representations, the Identity Component and Coverings#^thm-cb-3-12|§CB.3.12]] The Four Components Are the Cosets of SO⁺(1,3).
 
 ### [B] Parity matrix, parity images and their identities
 
-$\mathcal P^\mu{}_\nu = \operatorname{diag}(1, -1, -1, -1)$, $\tilde x = (t, -\mathbf x)$, $\tilde p = (p^0, -\mathbf p)$, with $\mathcal P^2 = \mathbb 1$, $\tilde p\cdot\tilde q = p\cdot q$, $\tilde p\cdot x = p\cdot\tilde x$, the chain rule for $f(\tilde x)$ and $E_{-\mathbf p} = E_{\mathbf p}$, see Definition [[§C15.1 Discrete Lorentz Transformations#^def-c15-1-2|§C15.1.2]] Parity Matrix and Parity Images and Theorem [[§C15.1 Discrete Lorentz Transformations#^thm-c15-1-1|§C15.1.1]] Identities of the Parity Matrix. *Source: Lecture 11 (Oct 7), slides 12, 14 ("$\tilde px = p\tilde x$") · PS §3.6, p. 65*
+$\mathcal P^\mu{}_\nu = \operatorname{diag}(1, -1, -1, -1)$, $\tilde x = (t, -\mathbf x)$, $\tilde p = (p^0, -\mathbf p)$, with $\mathcal P^2 = \mathbb 1$, $\tilde p\cdot\tilde q = p\cdot q$, $\tilde p\cdot x = p\cdot\tilde x$, the chain rule for $f(\tilde x)$ and $E_{-\mathbf p} = E_{\mathbf p}$, see Definition [[§C17.1 Discrete Lorentz Transformations#^def-c17-1-2|§C17.1.2]] Parity Matrix and Parity Images and Theorem [[§C17.1 Discrete Lorentz Transformations#^thm-c17-1-1|§C17.1.1]] Identities of the Parity Matrix. *Source: Lecture 11 (Oct 7), slides 12, 14 ("$\tilde px = p\tilde x$") · PS §3.6, p. 65*
 
-^nd-def-c15-1-2
+^nd-def-c17-1-2
 
 - [ ] Q1 **[def]** Define $\mathcal P^\mu{}_\nu$, $\tilde x$ and $\tilde p$. Is $\tilde p$ on shell when $p$ is?
 - [ ] Q2 Prove $\tilde p\cdot x = p\cdot\tilde x$ in components.
@@ -7401,13 +7401,13 @@ $\mathcal P^\mu{}_\nu = \operatorname{diag}(1, -1, -1, -1)$, $\tilde x = (t, -\m
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2, K9.
-> - Steps 1–5 under Theorem [[§C15.1 Discrete Lorentz Transformations#^thm-c15-1-1|§C15.1.1]] Identities of the Parity Matrix.
+> - Steps 1–5 under Theorem [[§C17.1 Discrete Lorentz Transformations#^thm-c17-1-1|§C17.1.1]] Identities of the Parity Matrix.
 
 ### [B] Parity on the Hilbert space of the Dirac field
 
-$U(\mathcal P)\hat a^s_{\mathbf p}U(\mathcal P)^{-1} = \eta_a\hat a^s_{-\mathbf p}$, $U(\mathcal P)\hat b^s_{\mathbf p}U(\mathcal P)^{-1} = \eta_b\hat b^s_{-\mathbf p}$, $U(\mathcal P)|0\rangle = |0\rangle$, unitary, phases of modulus 1, spin label untouched, see Definition [[§C15.3 Parity on States, Spinors and the Dirac Field#^def-c15-3-1|§C15.3.1]] Parity on the Hilbert Space of the Dirac Field. *Source: Lecture 11 (Oct 7), slides 10–11 · PS §3.6, eq. (3.123)*
+$U(\mathcal P)\hat a^s_{\mathbf p}U(\mathcal P)^{-1} = \eta_a\hat a^s_{-\mathbf p}$, $U(\mathcal P)\hat b^s_{\mathbf p}U(\mathcal P)^{-1} = \eta_b\hat b^s_{-\mathbf p}$, $U(\mathcal P)|0\rangle = |0\rangle$, unitary, phases of modulus 1, spin label untouched, see Definition [[§C17.3 Parity on States, Spinors and the Dirac Field#^def-c17-3-1|§C17.3.1]] Parity on the Hilbert Space of the Dirac Field. *Source: Lecture 11 (Oct 7), slides 10–11 · PS §3.6, eq. (3.123)*
 
-^nd-def-c15-3-1
+^nd-def-c17-3-1
 
 - [ ] Q1 **[def]** State the definition: action on both annihilators and on the vacuum.
 - [ ] Q2 **[why]** Why do momentum flip and spin stay ($\mathbf s \sim \mathbf x \times \mathbf p$)?
@@ -7417,13 +7417,13 @@ $U(\mathcal P)\hat a^s_{\mathbf p}U(\mathcal P)^{-1} = \eta_a\hat a^s_{-\mathbf 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15 (act on modes).
-> - [[§C15.3 Parity on States, Spinors and the Dirac Field#^rem-c15-3-2|§C15.3, Remark: Reading the definition]] (reading the definition); [[§C15.3 Parity on States, Spinors and the Dirac Field#^cau-c15-3-2|§C15.3, Caution: η means three things]].
+> - [[§C17.3 Parity on States, Spinors and the Dirac Field#^rem-c17-3-2|§C17.3, Remark: Reading the definition]] (reading the definition); [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-2|§C17.3, Caution: η means three things]].
 
 ### [B] U(𝒫)…U(𝒫)⁻¹ versus P…P and P⁻¹…P
 
-The course conjugates as $U(\mathcal P)\,\mathcal O\,U(\mathcal P)^{-1}$ (Problem Set 6: $\mathcal P\psi\mathcal P^\dagger$); PS write $P\mathcal OP$; Yu writes $P^{-1}\mathcal OP$; the two orders differ by conjugating the phases, see [[§C15.3 Parity on States, Spinors and the Dirac Field#^cau-c15-3-1|§C15.3, Caution: Which side the inverse is on, and the names of the phases]]. *Source: Lecture 11 (Oct 7), slide 11 ("PS writes POP which has different phases") · Problem Set 6, conventions before Problem 1 · PS eq. (3.123) · Yu (9.2)–(9.6)*
+The course conjugates as $U(\mathcal P)\,\mathcal O\,U(\mathcal P)^{-1}$ (Problem Set 6: $\mathcal P\psi\mathcal P^\dagger$); PS write $P\mathcal OP$; Yu writes $P^{-1}\mathcal OP$; the two orders differ by conjugating the phases, see [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-1|§C17.3, Caution: Which side the inverse is on, and the names of the phases]]. *Source: Lecture 11 (Oct 7), slide 11 ("PS writes POP which has different phases") · Problem Set 6, conventions before Problem 1 · PS eq. (3.123) · Yu (9.2)–(9.6)*
 
-^nd-cau-c15-3-1
+^nd-cau-c17-3-1
 
 - [ ] Q1 **[state]** Write the parity law on $\hat a^s_{\mathbf p}$ in the course's form, in PS's form and in Yu's form.
 - [ ] Q2 **[conv]** Replacing $U$ by $U^{-1}$: what happens to each phase?
@@ -7437,22 +7437,22 @@ The course conjugates as $U(\mathcal P)\,\mathcal O\,U(\mathcal P)^{-1}$ (Proble
 
 ### [B] Intrinsic parity
 
-The intrinsic parity of a species is the phase its one-particle state acquires under parity apart from the momentum flip: $\eta_a^{\ast}$ for the fermion, $\eta_b^{\ast}$ for the antifermion; at rest it is an eigenvalue of $U(\mathcal P)$, see Definition [[§C15.3 Parity on States, Spinors and the Dirac Field#^def-c15-3-3|§C15.3.3]] Intrinsic Parity. *Source: Lecture 11 (Oct 7), slide 16*
+The intrinsic parity of a species is the phase its one-particle state acquires under parity apart from the momentum flip: $\eta_a^{\ast}$ for the fermion, $\eta_b^{\ast}$ for the antifermion; at rest it is an eigenvalue of $U(\mathcal P)$, see Definition [[§C17.3 Parity on States, Spinors and the Dirac Field#^def-c17-3-3|§C17.3.3]] Intrinsic Parity. *Source: Lecture 11 (Oct 7), slide 16*
 
-^nd-def-c15-3-3
+^nd-def-c17-3-3
 
 - [ ] Q1 **[def]** Define intrinsic parity.
 - [ ] Q2 **[conv]** Slide 16 writes "$U(\mathcal P)|\mathbf p, s\rangle = \eta_a|\mathbf p, s\rangle$". What is wrong with it, and when is it an eigenvalue equation?
 - [ ] Q3 **[why]** Why is it $\eta_a^{\ast}$ and not $\eta_a$ on the state?
 
 > [!tip]- Hints: route in the notes
-> - Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-1|§C15.3.1]] Parity on Creation Operators and One-Particle States; [[§C15.3 Parity on States, Spinors and the Dirac Field#^cau-c15-3-4|§C15.3, Caution: Slide 16's eigenvalue equation]].
+> - Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-1|§C17.3.1]] Parity on Creation Operators and One-Particle States; [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-4|§C17.3, Caution: Slide 16's eigenvalue equation]].
 
 ### [B] Names and signs of the fermion bilinears
 
-$\mathsf S = \bar\psi\psi$, $\mathsf P = \bar\psi\,i\gamma^5\psi$, $\mathsf V^\mu = \bar\psi\gamma^\mu\psi$, $\mathsf A^\mu = \bar\psi\gamma^\mu\gamma^5\psi$, $\mathsf T^{\mu\nu} = \bar\psi\sigma^{\mu\nu}\psi$; the lecture writes the pseudoscalar without the $i$; slide 19's $\gamma^5$ has a typo; the vector rule is written $(-)^\mu$ or with a lowered index, see [[§C15.4 Fermion Bilinears under Parity#^cau-c15-4-1|§C15.4, Caution: The i in the pseudoscalar]]. *Source: Lecture 11 (Oct 7), slides 19, 22–23 · PS eq. (3.127) · register row "Fermion bilinears"*
+$\mathsf S = \bar\psi\psi$, $\mathsf P = \bar\psi\,i\gamma^5\psi$, $\mathsf V^\mu = \bar\psi\gamma^\mu\psi$, $\mathsf A^\mu = \bar\psi\gamma^\mu\gamma^5\psi$, $\mathsf T^{\mu\nu} = \bar\psi\sigma^{\mu\nu}\psi$; the lecture writes the pseudoscalar without the $i$; slide 19's $\gamma^5$ has a typo; the vector rule is written $(-)^\mu$ or with a lowered index, see [[§C17.4 Fermion Bilinears under Parity#^cau-c17-4-1|§C17.4, Caution: The i in the pseudoscalar]]. *Source: Lecture 11 (Oct 7), slides 19, 22–23 · PS eq. (3.127) · register row "Fermion bilinears"*
 
-^nd-cau-c15-4-1
+^nd-cau-c17-4-1
 
 - [ ] Q1 **[def]** List the five bilinears with their matrices and count their components to 16.
 - [ ] Q2 **[conv]** Why does the notes' pseudoscalar carry an $i$? What is $(\bar\psi\gamma^5\psi)^\dagger$?
@@ -7460,13 +7460,13 @@ $\mathsf S = \bar\psi\psi$, $\mathsf P = \bar\psi\,i\gamma^5\psi$, $\mathsf V^\m
 - [ ] Q4 **[conv]** What is "$(-)^\mu$", why is it not a tensor, and why did Larsen call "$\mathsf V^\mu \to \mathsf V_\mu$" abusive notation? How do the notes write the rule instead?
 
 > [!tip]- Hints: route in the notes
-> - [[§C15.4 Fermion Bilinears under Parity#^cau-c15-4-1|§C15.4, Caution: The i in the pseudoscalar]], [[§C15.4 Fermion Bilinears under Parity#^cau-c15-4-2|§C15.4, Caution: Slide 19's γ⁵]], [[§C15.4 Fermion Bilinears under Parity#^cau-c15-4-3|§C15.4, Caution: The (−1)^μ notation and the lowered index of slide 23]]; definitions Definition [[§C7.6 The Dirac Conjugate and the Bilinears#^def-c7-6-3|§C7.6.3]] The Sixteen Bilinears.
+> - [[§C17.4 Fermion Bilinears under Parity#^cau-c17-4-1|§C17.4, Caution: The i in the pseudoscalar]], [[§C17.4 Fermion Bilinears under Parity#^cau-c17-4-2|§C17.4, Caution: Slide 19's γ⁵]], [[§C17.4 Fermion Bilinears under Parity#^cau-c17-4-3|§C17.4, Caution: The (−1)^μ notation and the lowered index of slide 23]]; definitions Definition [[§C7.6 The Dirac Conjugate and the Bilinears#^def-c7-6-3|§C7.6.3]] The Sixteen Bilinears.
 
 ### [B] Discrete symmetries: optional, mandatory, and in nature
 
-Continuous Lorentz transformations must be symmetries; $C$, $P$, $T$ need not be; $CPT$ is a symmetry of every local Lorentz-invariant QFT. QED and QCD respect $C$, $P$, $T$; the weak interaction violates $P$ and $C$ maximally; $CP$ and $T$ are violated slightly, see [[§C15.4 Fermion Bilinears under Parity#^rem-c15-4-3|§C15.4, Remark: Mandatory and optional symmetries]] and [[§C15.4 Fermion Bilinears under Parity#^rem-c15-4-4|§C15.4, Remark: Discrete symmetries in nature]]. *Source: Lecture 11 (Oct 7), slides 24–26 · Lecture 12 (Oct 12), slide 24*
+Continuous Lorentz transformations must be symmetries; $C$, $P$, $T$ need not be; $CPT$ is a symmetry of every local Lorentz-invariant QFT. QED and QCD respect $C$, $P$, $T$; the weak interaction violates $P$ and $C$ maximally; $CP$ and $T$ are violated slightly, see [[§C17.4 Fermion Bilinears under Parity#^rem-c17-4-3|§C17.4, Remark: Mandatory and optional symmetries]] and [[§C17.4 Fermion Bilinears under Parity#^rem-c17-4-4|§C17.4, Remark: Discrete symmetries in nature]]. *Source: Lecture 11 (Oct 7), slides 24–26 · Lecture 12 (Oct 12), slide 24*
 
-^nd-rem-c15-4-4
+^nd-rem-c17-4-4
 
 - [ ] Q1 **[state]** Which transformations must a relativistic QFT respect, which may it violate, and which can it not violate?
 - [ ] Q2 **[state]** Which of $C$, $P$, $T$, $CP$, $CPT$ do QED, QCD and the weak interaction respect?
@@ -7476,13 +7476,13 @@ Continuous Lorentz transformations must be symmetries; $C$, $P$, $T$ need not be
 
 > [!tip]- Hints: route in the notes
 > - Technique: none (short response).
-> - Axial coupling: Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|§C15.4.4]] The Sixteen Bilinears under Parity, rows 3–4; consequences: [[§C15.11 CPT and the CPT Theorem#^rem-c15-11-2|§C15.11, Remark: Consequences of the CPT theorem, and the status of the discrete symmetries]].
+> - Axial coupling: Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-4|§C17.4.4]] The Sixteen Bilinears under Parity, rows 3–4; consequences: [[§C17.11 CPT and the CPT Theorem#^rem-c17-11-2|§C17.11, Remark: Consequences of the CPT theorem, and the status of the discrete symmetries]].
 
 ### [B] Charge conjugation on the Hilbert space
 
-$U(\mathcal C)\hat a^s_{\mathbf p}U(\mathcal C)^{-1} = \hat b^s_{\mathbf p}$, $U(\mathcal C)\hat b^s_{\mathbf p}U(\mathcal C)^{-1} = \hat a^s_{\mathbf p}$, $U(\mathcal C)|0\rangle = |0\rangle$, unitary, momentum and spin label kept, phases set to 1, see Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-1|§C15.6.1]] Charge Conjugation on the Hilbert Space. *Source: Lecture 12 (Oct 12), slide 5 · PS eq. (3.143)*
+$U(\mathcal C)\hat a^s_{\mathbf p}U(\mathcal C)^{-1} = \hat b^s_{\mathbf p}$, $U(\mathcal C)\hat b^s_{\mathbf p}U(\mathcal C)^{-1} = \hat a^s_{\mathbf p}$, $U(\mathcal C)|0\rangle = |0\rangle$, unitary, momentum and spin label kept, phases set to 1, see Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-1|§C17.6.1]] Charge Conjugation on the Hilbert Space. *Source: Lecture 12 (Oct 12), slide 5 · PS eq. (3.143)*
 
-^nd-def-c15-6-1
+^nd-def-c17-6-1
 
 - [ ] Q1 **[def]** State the definition.
 - [ ] Q2 **[why]** Why may both phases be set to 1 here, when for parity they could not both be 1?
@@ -7491,13 +7491,13 @@ $U(\mathcal C)\hat a^s_{\mathbf p}U(\mathcal C)^{-1} = \hat b^s_{\mathbf p}$, $U
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - [[§C15.6 Charge Conjugation on Oscillators and Spinors#^rem-c15-6-1|§C15.6, Remark: Reading the definition]]; Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-1|§C15.6.1]] Charge Conjugation on Creation Operators and One-Particle States; the spin question is [[§C15.8 Physical Spin versus Wave-Function Spin|§C15.8]] Physical Spin versus Wave-Function Spin.
+> - [[§C17.6 Charge Conjugation on Oscillators and Spinors#^rem-c17-6-1|§C17.6, Remark: Reading the definition]]; Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-1|§C17.6.1]] Charge Conjugation on Creation Operators and One-Particle States; the spin question is [[§C17.8 Physical Spin versus Wave-Function Spin|§C17.8]] Physical Spin versus Wave-Function Spin.
 
 ### [B] The transposed adjoint of the field operator
 
-$\hat\psi^{\dagger\mathsf T} \equiv (\hat\psi^\dagger)^{\mathsf T}$, $(\hat\psi^{\dagger\mathsf T})_a = (\hat\psi_a)^\dagger$: dagger on operators, complex conjugation on numbers, still a column; the lecture's "star" $\hat\psi^{\ast}$, PS's $\psi^{\ast}$ (3.145), see Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-2|§C15.6.2]] The Transposed Adjoint of a Field Operator and Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-2|§C15.6.2]] Mode Expansion of the Transposed Adjoint. *Source: Lecture 12 (Oct 12), slides 6, 9, 26 · PS eq. (3.145) · register row "Transposed adjoint"*
+$\hat\psi^{\dagger\mathsf T} \equiv (\hat\psi^\dagger)^{\mathsf T}$, $(\hat\psi^{\dagger\mathsf T})_a = (\hat\psi_a)^\dagger$: dagger on operators, complex conjugation on numbers, still a column; the lecture's "star" $\hat\psi^{\ast}$, PS's $\psi^{\ast}$ (3.145), see Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-2|§C17.6.2]] The Transposed Adjoint of a Field Operator and Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-2|§C17.6.2]] Mode Expansion of the Transposed Adjoint. *Source: Lecture 12 (Oct 12), slides 6, 9, 26 · PS eq. (3.145) · register row "Transposed adjoint"*
 
-^nd-def-c15-6-2
+^nd-def-c17-6-2
 
 - [ ] Q1 **[def]** Define $\hat\psi^{\dagger\mathsf T}$ component by component.
 - [ ] Q2 Write its mode expansion: which operators multiply $u^s(p)^{\ast}$ and $v^s(p)^{\ast}$, and with which exponentials?
@@ -7506,13 +7506,13 @@ $\hat\psi^{\dagger\mathsf T} \equiv (\hat\psi^\dagger)^{\mathsf T}$, $(\hat\psi^
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9.
-> - Steps 1–2 under Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-2|§C15.6.2]] Mode Expansion of the Transposed Adjoint; names [[§C15.6 Charge Conjugation on Oscillators and Spinors#^cau-c15-6-1|§C15.6, Caution: Names for the transposed adjoint]]; scalar [[§C15.12 C, T and CPT for the Complex Scalar Field#^cau-c15-12-1|§C15.12, Caution: The star of a scalar field operator is the adjoint]].
+> - Steps 1–2 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-2|§C17.6.2]] Mode Expansion of the Transposed Adjoint; names [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-1|§C17.6, Caution: Names for the transposed adjoint]]; scalar [[§C17.12 C, T and CPT for the Complex Scalar Field#^cau-c17-12-1|§C17.12, Caution: The star of a scalar field operator is the adjoint]].
 
 ### [B] Flipped two-spinors and the label −s
 
-$\xi^{-s} \equiv -i\sigma^2(\xi^s)^{\ast}$; for any family $X^s$, $X^{-1} \equiv X^2$, $X^{-2} \equiv -X^1$, so $X^{-(-s)} = -X^s$, see Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-3|§C15.6.3]] The Flipped Two-Spinor and Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-4|§C15.6.4]] The Label −s. *Source: Lecture 12 (Oct 12), slide 7 · PS eqs. (3.134)–(3.135), (3.137)*
+$\xi^{-s} \equiv -i\sigma^2(\xi^s)^{\ast}$; for any family $X^s$, $X^{-1} \equiv X^2$, $X^{-2} \equiv -X^1$, so $X^{-(-s)} = -X^s$, see Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-3|§C17.6.3]] The Flipped Two-Spinor and Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-4|§C17.6.4]] The Label −s. *Source: Lecture 12 (Oct 12), slide 7 · PS eqs. (3.134)–(3.135), (3.137)*
 
-^nd-def-c15-6-3
+^nd-def-c17-6-3
 
 - [ ] Q1 **[def]** Define $\xi^{-s}$ and the label rule $X^{-s}$.
 - [ ] Q2 Compute $-i\sigma^2(\xi^1)^{\ast}$ and $-i\sigma^2(\xi^2)^{\ast}$ for the standard basis.
@@ -7521,13 +7521,13 @@ $\xi^{-s} \equiv -i\sigma^2(\xi^s)^{\ast}$; for any family $X^s$, $X^{-1} \equiv
 - [ ] Q5 **[why]** Why does flipping twice give $-X^s$?
 
 > [!tip]- Hints: route in the notes
-> - Example [[§C15.6 Charge Conjugation on Oscillators and Spinors#^ex-c15-6-1|§C15.6.1]] Conjugating the Helicity and the Standard Two-Spinors; [[§C15.6 Charge Conjugation on Oscillators and Spinors#^cau-c15-6-2|§C15.6, Caution: The sign in ξ^{−s}]].
+> - Example [[§C17.6 Charge Conjugation on Oscillators and Spinors#^ex-c17-6-1|§C17.6.1]] Conjugating the Helicity and the Standard Two-Spinors; [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-2|§C17.6, Caution: The sign in ξ^{−s}]].
 
 ### [B] The antiparticle two-spinors η^s = ξ^{−s}
 
-From Lecture 12 on, $\eta^s = \xi^{-s} = -i\sigma^2(\xi^s)^{\ast}$, so $\eta^1 = (0, 1)^{\mathsf T}$, $\eta^2 = (-1, 0)^{\mathsf T}$ for the standard $\xi^s$, see Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-5|§C15.6.5]] The Antiparticle Two-Spinors η^s = ξ^{−s}. *Source: Lecture 12 (Oct 12), slides 8, 14–15 · PS eq. (3.136) · Yu (5.196) · register row "Flipped labels"*
+From Lecture 12 on, $\eta^s = \xi^{-s} = -i\sigma^2(\xi^s)^{\ast}$, so $\eta^1 = (0, 1)^{\mathsf T}$, $\eta^2 = (-1, 0)^{\mathsf T}$ for the standard $\xi^s$, see Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-5|§C17.6.5]] The Antiparticle Two-Spinors η^s = ξ^{−s}. *Source: Lecture 12 (Oct 12), slides 8, 14–15 · PS eq. (3.136) · Yu (5.196) · register row "Flipped labels"*
 
-^nd-def-c15-6-5
+^nd-def-c17-6-5
 
 - [ ] Q1 **[def]** State the choice and write $\eta^1$, $\eta^2$.
 - [ ] Q2 **[why]** Why do the $\eta^s$ still form a spin basis, so that the normalizations, orthogonality and spin sums of C7 hold unchanged?
@@ -7536,8 +7536,8 @@ From Lecture 12 on, $\eta^s = \xi^{-s} = -i\sigma^2(\xi^s)^{\ast}$, so $\eta^1 =
 - [ ] Q5 **[why]** Which two results of Lecture 12 need exactly this choice (one for $C$, one for spin)?
 
 > [!tip]- Hints: route in the notes
-> - [[§C15.8 Physical Spin versus Wave-Function Spin#^rem-c15-8-6|§C15.8, Remark: The choice η^s = ξ^{−s} in these notes, Peskin–Schroeder and Yu]] (the choice in the notes, PS and Yu).
-> - $C$: Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-2|§C15.7.2]] Charge Conjugation on the Dirac Field holds if and only if $\eta^s = \xi^{-s}$; spin: Theorem [[§C15.8 Physical Spin versus Wave-Function Spin#^thm-c15-8-3|§C15.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin.
+> - [[§C17.8 Physical Spin versus Wave-Function Spin#^rem-c17-8-6|§C17.8, Remark: The choice η^s = ξ^{−s} in these notes, Peskin–Schroeder and Yu]] (the choice in the notes, PS and Yu).
+> - $C$: Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-2|§C17.7.2]] Charge Conjugation on the Dirac Field holds if and only if $\eta^s = \xi^{-s}$; spin: Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-3|§C17.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin.
 
 ### [B] The charge-conjugation matrix B and the map c
 
@@ -7553,13 +7553,13 @@ A charge-conjugation matrix is an invertible $B$ with $B(\gamma^\mu)^{\ast}B^{-1
 
 > [!tip]- Hints: route in the notes
 > - Technique: K16 (intertwiner), K5.
-> - Theorem [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-2|§CB.20.2]] Existence and Uniqueness of the Charge-Conjugation Matrix, and Its Square under Conjugation (Pauli's theorem; sign of $BB^{\ast}$), Theorem [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-4|§CB.20.4]] The Charge-Conjugation Map Is a Real Structure Commuting with the Spinor Lorentz Matrices, Example [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^ex-cb-20-5|§CB.20.5]] The Charge-Conjugation Matrix in Three Bases, and the Transpose Form; basis remark [[§C15.6 Charge Conjugation on Oscillators and Spinors#^cau-c15-6-4|§C15.6, Caution: −iγ² is a statement about the chiral basis]].
+> - Theorem [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-2|§CB.20.2]] Existence and Uniqueness of the Charge-Conjugation Matrix, and Its Square under Conjugation (Pauli's theorem; sign of $BB^{\ast}$), Theorem [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-4|§CB.20.4]] The Charge-Conjugation Map Is a Real Structure Commuting with the Spinor Lorentz Matrices, Example [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^ex-cb-20-5|§CB.20.5]] The Charge-Conjugation Matrix in Three Bases, and the Transpose Form; basis remark [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-4|§C17.6, Caution: −iγ² is a statement about the chiral basis]].
 
 ### [B] Wave-function spin, the spin operator and physical spin
 
-Wave-function spin is the $\frac12\sigma^3$ eigenvalue of the two-spinor in $u$ or $v$; the spin operator is $\hat{\mathbf S} = \int d^3x\,\hat\psi^\dagger\frac12\boldsymbol\Sigma\hat\psi$ with $\frac12\Sigma^3 = S^{12}$; physical spin is the eigenvalue of $\hat S^3$ on the state, see Definition [[§C15.8 Physical Spin versus Wave-Function Spin#^def-c15-8-1|§C15.8.1]] Wave-Function Spin, Definition [[§C15.8 Physical Spin versus Wave-Function Spin#^def-c15-8-2|§C15.8.2]] The Spin Operator of the Dirac Field, Definition [[§C15.8 Physical Spin versus Wave-Function Spin#^def-c15-8-3|§C15.8.3]] Physical Spin. *Source: Lecture 12 (Oct 12), slides 14–16 · PS eq. (3.111)*
+Wave-function spin is the $\frac12\sigma^3$ eigenvalue of the two-spinor in $u$ or $v$; the spin operator is $\hat{\mathbf S} = \int d^3x\,\hat\psi^\dagger\frac12\boldsymbol\Sigma\hat\psi$ with $\frac12\Sigma^3 = S^{12}$; physical spin is the eigenvalue of $\hat S^3$ on the state, see Definition [[§C17.8 Physical Spin versus Wave-Function Spin#^def-c17-8-1|§C17.8.1]] Wave-Function Spin, Definition [[§C17.8 Physical Spin versus Wave-Function Spin#^def-c17-8-2|§C17.8.2]] The Spin Operator of the Dirac Field, Definition [[§C17.8 Physical Spin versus Wave-Function Spin#^def-c17-8-3|§C17.8.3]] Physical Spin. *Source: Lecture 12 (Oct 12), slides 14–16 · PS eq. (3.111)*
 
-^nd-def-c15-8-3
+^nd-def-c17-8-3
 
 - [ ] Q1 **[def]** Define the three notions.
 - [ ] Q2 **[def]** Write $\Sigma^3$ as a $4\times4$ matrix and relate it to $S^{12}$.
@@ -7567,13 +7567,13 @@ Wave-function spin is the $\frac12\sigma^3$ eigenvalue of the two-spinor in $u$ 
 - [ ] Q4 **[why]** "Don't trust the wave functions": state the principle the lecture drew from this.
 
 > [!tip]- Hints: route in the notes
-> - [[§C15.8 Physical Spin versus Wave-Function Spin#^rem-c15-8-1|§C15.8, Remark: The puzzle]] (the puzzle); Principle [[§C15.8 Physical Spin versus Wave-Function Spin#^pr-c15-8-4|§C15.8.4]] Physical Spin Is the Eigenvalue of an Operator.
+> - [[§C17.8 Physical Spin versus Wave-Function Spin#^rem-c17-8-1|§C17.8, Remark: The puzzle]] (the puzzle); Principle [[§C17.8 Physical Spin versus Wave-Function Spin#^pr-c17-8-4|§C17.8.4]] Physical Spin Is the Eigenvalue of an Operator.
 
 ### [B] Time reversal on the oscillators; the time-reversed point
 
-$x_T = (-t, \mathbf x) = -\tilde x$; $U(\mathcal T)\hat a^s_{\mathbf p}U(\mathcal T)^{-1} = \hat a^{-s}_{-\mathbf p}$, $U(\mathcal T)\hat b^s_{\mathbf p}U(\mathcal T)^{-1} = \hat b^{-s}_{-\mathbf p}$, $U(\mathcal T)|0\rangle = |0\rangle$, with $\hat a^{-1} = \hat a^2$, $\hat a^{-2} = -\hat a^1$, see Definition [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^def-c15-9-1|§C15.9.1]] The Time-Reversed Point and Definition [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^def-c15-9-2|§C15.9.2]] Time Reversal on the Oscillators. *Source: Lecture 12 (Oct 12), slide 19 · PS eqs. (3.137)–(3.138)*
+$x_T = (-t, \mathbf x) = -\tilde x$; $U(\mathcal T)\hat a^s_{\mathbf p}U(\mathcal T)^{-1} = \hat a^{-s}_{-\mathbf p}$, $U(\mathcal T)\hat b^s_{\mathbf p}U(\mathcal T)^{-1} = \hat b^{-s}_{-\mathbf p}$, $U(\mathcal T)|0\rangle = |0\rangle$, with $\hat a^{-1} = \hat a^2$, $\hat a^{-2} = -\hat a^1$, see Definition [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^def-c17-9-1|§C17.9.1]] The Time-Reversed Point and Definition [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^def-c17-9-2|§C17.9.2]] Time Reversal on the Oscillators. *Source: Lecture 12 (Oct 12), slide 19 · PS eqs. (3.137)–(3.138)*
 
-^nd-def-c15-9-2
+^nd-def-c17-9-2
 
 - [ ] Q1 **[def]** Define $x_T$ and the action of $U(\mathcal T)$ on the oscillators.
 - [ ] Q2 **[why]** Why do both momentum and spin flip ("a movie run backwards"), and why is the particle not turned into an antiparticle?
@@ -7581,13 +7581,13 @@ $x_T = (-t, \mathbf x) = -\tilde x$; $U(\mathcal T)\hat a^s_{\mathbf p}U(\mathca
 - [ ] Q4 **[state]** What form of law on the field is the goal (slide 19)?
 
 > [!tip]- Hints: route in the notes
-> - [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^rem-c15-9-1|§C15.9, Remark: A movie run backwards]]; label rule Definition [[§C15.6 Charge Conjugation on Oscillators and Spinors#^def-c15-6-4|§C15.6.4]] The Label −s.
+> - [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^rem-c17-9-1|§C17.9, Remark: A movie run backwards]]; label rule Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-4|§C17.6.4]] The Label −s.
 
 ### [B] Signs and names for time reversal in PS, Yu and Problem Set 6
 
-The course: $U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = \gamma^1\gamma^3\hat\psi(-t, \mathbf x)$; PS (3.139): $T\psi T = (-\gamma^1\gamma^3)\psi(-t, \mathbf x)$, an overall sign, a phase of $U(\mathcal T)$; Yu: $D(\mathcal T) = \mathcal C\gamma^5 = \gamma^1\gamma^3$, see [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^cau-c15-9-3|§C15.9, Caution: Signs and names in Peskin–Schroeder and Yu]]. *Source: Lecture 12 (Oct 12), slides 22, 26 · Problem Set 6, conventions · PS eqs. (3.138)–(3.140) · Yu (9.202), (9.209)*
+The course: $U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = \gamma^1\gamma^3\hat\psi(-t, \mathbf x)$; PS (3.139): $T\psi T = (-\gamma^1\gamma^3)\psi(-t, \mathbf x)$, an overall sign, a phase of $U(\mathcal T)$; Yu: $D(\mathcal T) = \mathcal C\gamma^5 = \gamma^1\gamma^3$, see [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^cau-c17-9-3|§C17.9, Caution: Signs and names in Peskin–Schroeder and Yu]]. *Source: Lecture 12 (Oct 12), slides 22, 26 · Problem Set 6, conventions · PS eqs. (3.138)–(3.140) · Yu (9.202), (9.209)*
 
-^nd-cau-c15-9-3
+^nd-cau-c17-9-3
 
 - [ ] Q1 **[state]** Write the course's law and PS's law for $T$ on $\psi$ and on $\bar\psi$.
 - [ ] Q2 **[conv]** Why is the sign difference harmless? What would you have to change in $U(\mathcal T)$ to switch?
@@ -7595,13 +7595,13 @@ The course: $U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = \gamma^1\ga
 - [ ] Q4 **[conv]** What is PS's spinor relation on p. 68, and how does it compare with the course's $u^s(p)^{\ast} = \gamma^1\gamma^3u^{-s}(\tilde p)$?
 
 > [!tip]- Hints: route in the notes
-> - The caution's bullets; Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-5|§C15.9.5]] Time Reversal on the Positive-Frequency Spinors, Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-7|§C15.9.7]] Time Reversal on the Dirac Field; register row "Time reversal on the Hilbert space".
+> - The caution's bullets; Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-5|§C17.9.5]] Time Reversal on the Positive-Frequency Spinors, Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-7|§C17.9.7]] Time Reversal on the Dirac Field; register row "Time reversal on the Hilbert space".
 
 ### [B] The CPT operator Θ
 
-$\Theta \equiv U(\mathcal C)U(\mathcal P)U(\mathcal T)$, acting as $\Theta\hat{\mathcal O}\Theta^{-1}$: first $\mathcal T$, then $\mathcal P$, then $\mathcal C$; "any order will do" up to signs and phases, see Definition [[§C15.11 CPT and the CPT Theorem#^def-c15-11-1|§C15.11.1]] The CPT Operator Θ. *Source: Lecture 12 (Oct 12), slide 24 · Problem Set 7, Problem 3 ($\Theta \equiv CPT$) · Yu (9.320)*
+$\Theta \equiv U(\mathcal C)U(\mathcal P)U(\mathcal T)$, acting as $\Theta\hat{\mathcal O}\Theta^{-1}$: first $\mathcal T$, then $\mathcal P$, then $\mathcal C$; "any order will do" up to signs and phases, see Definition [[§C17.11 CPT and the CPT Theorem#^def-c17-11-1|§C17.11.1]] The CPT Operator Θ. *Source: Lecture 12 (Oct 12), slide 24 · Problem Set 7, Problem 3 ($\Theta \equiv CPT$) · Yu (9.320)*
 
-^nd-def-c15-11-1
+^nd-def-c17-11-1
 
 - [ ] Q1 **[def]** Define $\Theta$ and say which transformation acts first on an operator.
 - [ ] Q2 **[why]** Why does the innermost conjugation act first?
@@ -7609,13 +7609,13 @@ $\Theta \equiv U(\mathcal C)U(\mathcal P)U(\mathcal T)$, acting as $\Theta\hat{\
 - [ ] Q4 **[why]** Which of the three factors is antilinear, and what does that make $\Theta$?
 
 > [!tip]- Hints: route in the notes
-> - Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-2|§C15.11.2]] Θ Is Antiunitary.
+> - Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-2|§C17.11.2]] Θ Is Antiunitary.
 
 ### [B] The discrete transformations of the Dirac field in one statement
 
-$U(\mathcal P)\hat\psi(t, \mathbf x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(t, -\mathbf x)$, $U(\mathcal C)\hat\psi(x)U(\mathcal C)^{-1} = -i\gamma^2\hat\psi^{\dagger\mathsf T}(x)$, $U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = \gamma^1\gamma^3\hat\psi(-t, \mathbf x)$, $\Theta\hat\psi(x)\Theta^{-1} = \eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$, see [[§C15.11 CPT and the CPT Theorem#^rem-c15-11-3|§C15.11, Remark: The discrete transformations of the Dirac field in one statement]]. *Source: Lecture 12 (Oct 12), slide 26 · Problem Set 6 and 7 conventions*
+$U(\mathcal P)\hat\psi(t, \mathbf x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(t, -\mathbf x)$, $U(\mathcal C)\hat\psi(x)U(\mathcal C)^{-1} = -i\gamma^2\hat\psi^{\dagger\mathsf T}(x)$, $U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = \gamma^1\gamma^3\hat\psi(-t, \mathbf x)$, $\Theta\hat\psi(x)\Theta^{-1} = \eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$, see [[§C17.11 CPT and the CPT Theorem#^rem-c17-11-3|§C17.11, Remark: The discrete transformations of the Dirac field in one statement]]. *Source: Lecture 12 (Oct 12), slide 26 · Problem Set 6 and 7 conventions*
 
-^nd-rem-c15-11-3
+^nd-rem-c17-11-3
 
 - [ ] Q1 **[state]** Write the four laws from memory, with their points and which operators are unitary or antiunitary.
 - [ ] Q2 **[conv]** Slide 26 writes the parity law with $(t, \mathbf x)$ on both sides. Correct it.
@@ -7623,28 +7623,28 @@ $U(\mathcal P)\hat\psi(t, \mathbf x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(
 - [ ] Q4 **[why]** Which $\gamma$'s appear in $P$, $C$, $T$, and what is their product?
 
 > [!tip]- Hints: route in the notes
-> - [[§C15.11 CPT and the CPT Theorem#^cau-c15-11-3|§C15.11, Caution: Slide 26's parity rule]]; Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-3|§C15.7.3]] Charge Conjugation through the Dirac Conjugate; [[§C15.11 CPT and the CPT Theorem#^rem-c15-11-1|§C15.11, Remark: Each γ once]] and Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-1|§C15.11.1]] The Three Matrices Multiply to γ⁵.
+> - [[§C17.11 CPT and the CPT Theorem#^cau-c17-11-3|§C17.11, Caution: Slide 26's parity rule]]; Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-3|§C17.7.3]] Charge Conjugation through the Dirac Conjugate; [[§C17.11 CPT and the CPT Theorem#^rem-c17-11-1|§C17.11, Remark: Each γ once]] and Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-1|§C17.11.1]] The Three Matrices Multiply to γ⁵.
 
 ### [B] The star of a scalar field operator
 
-Problem Set 7's $\phi^{\ast}$ for the operator is $\hat\phi^\dagger$; for the Dirac field the operator star is $\hat\psi^{\dagger\mathsf T}$, which for a single component is the adjoint, see [[§C15.12 C, T and CPT for the Complex Scalar Field#^cau-c15-12-1|§C15.12, Caution: The star of a scalar field operator is the adjoint]]. *Source: Problem Set 7, Problem 4 (the user's solution) · PS Problem 3.7*
+Problem Set 7's $\phi^{\ast}$ for the operator is $\hat\phi^\dagger$; for the Dirac field the operator star is $\hat\psi^{\dagger\mathsf T}$, which for a single component is the adjoint, see [[§C17.12 C, T and CPT for the Complex Scalar Field#^cau-c17-12-1|§C17.12, Caution: The star of a scalar field operator is the adjoint]]. *Source: Problem Set 7, Problem 4 (the user's solution) · PS Problem 3.7*
 
-^nd-cau-c15-12-1
+^nd-cau-c17-12-1
 
 - [ ] Q1 **[def]** What does $\phi^{\ast}$ mean in Problem Set 7 for the quantum field?
 - [ ] Q2 **[conv]** How is Problem Set 7's current $J^\mu$ related to the notes' $\hat j^\mu$?
 - [ ] Q3 **[why]** Why is $\hat\phi^{\dagger\mathsf T} = \hat\phi^\dagger$?
 
 > [!tip]- Hints: route in the notes
-> - [[§C15.12 C, T and CPT for the Complex Scalar Field#^cau-c15-12-1|§C15.12, Caution: The star of a scalar field operator is the adjoint]]; Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-4|§C15.12.4]] The U(1) Current under P, C and T.
+> - [[§C17.12 C, T and CPT for the Complex Scalar Field#^cau-c17-12-1|§C17.12, Caution: The star of a scalar field operator is the adjoint]]; Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] The U(1) Current under P, C and T.
 
 ## Derivations T10
 
 ### [A] Parity on creators and one-particle states ★★
 
-$U(\mathcal P)\hat a^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_a^{\ast}\hat a^{s\dagger}_{-\mathbf p}$, $U(\mathcal P)\hat b^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_b^{\ast}\hat b^{s\dagger}_{-\mathbf p}$, so $U(\mathcal P)|\mathbf p, s\rangle = \eta_a^{\ast}|-\mathbf p, s\rangle$, see Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-1|§C15.3.1]] Parity on Creation Operators and One-Particle States. *Source: Lecture 11 (Oct 7), slides 10–11*
+$U(\mathcal P)\hat a^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_a^{\ast}\hat a^{s\dagger}_{-\mathbf p}$, $U(\mathcal P)\hat b^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_b^{\ast}\hat b^{s\dagger}_{-\mathbf p}$, so $U(\mathcal P)|\mathbf p, s\rangle = \eta_a^{\ast}|-\mathbf p, s\rangle$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-1|§C17.3.1]] Parity on Creation Operators and One-Particle States. *Source: Lecture 11 (Oct 7), slides 10–11*
 
-^nd-thm-c15-3-1
+^nd-thm-c17-3-1
 
 - [ ] Q1 **[state]** State the action on both creators and both one-particle states.
 - [ ] Q2 Take the adjoint of $U\hat a^s_{\mathbf p}U^{-1} = \eta_a\hat a^s_{-\mathbf p}$: why does the phase get conjugated, and why is $(U^{-1})^\dagger = U$?
@@ -7653,13 +7653,13 @@ $U(\mathcal P)\hat a^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_a^{\ast}\ha
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–2 under Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-1|§C15.3.1]] Parity on Creation Operators and One-Particle States.
+> - Steps 1–2 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-1|§C17.3.1]] Parity on Creation Operators and One-Particle States.
 
 ### [A] Parity on the spinors u and v ★★
 
-$p\cdot\sigma = \tilde p\cdot\bar\sigma$ and $p\cdot\bar\sigma = \tilde p\cdot\sigma$, hence $u^s(p) = \gamma^0u^s(\tilde p)$ and $v^s(p) = -\gamma^0v^s(\tilde p)$; $\Lambda_{1/2}(\mathcal P) = \gamma^0$, see Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-2|§C15.3.2]] Parity Exchanges p·σ and p·σ̄, Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-3|§C15.3.3]] Parity on the Positive-Frequency Spinors, Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-4|§C15.3.4]] Parity on the Negative-Frequency Spinors, Definition [[§C15.3 Parity on States, Spinors and the Dirac Field#^def-c15-3-2|§C15.3.2]] The Spinor Matrix of Parity. *Source: Lecture 11 (Oct 7), slides 12–13 ("The overall '−' is important") · PS §3.6, p. 65*
+$p\cdot\sigma = \tilde p\cdot\bar\sigma$ and $p\cdot\bar\sigma = \tilde p\cdot\sigma$, hence $u^s(p) = \gamma^0u^s(\tilde p)$ and $v^s(p) = -\gamma^0v^s(\tilde p)$; $\Lambda_{1/2}(\mathcal P) = \gamma^0$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity Exchanges p·σ and p·σ̄, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-3|§C17.3.3]] Parity on the Positive-Frequency Spinors, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Negative-Frequency Spinors, Definition [[§C17.3 Parity on States, Spinors and the Dirac Field#^def-c17-3-2|§C17.3.2]] The Spinor Matrix of Parity. *Source: Lecture 11 (Oct 7), slides 12–13 ("The overall '−' is important") · PS §3.6, p. 65*
 
-^nd-thm-c15-3-3
+^nd-thm-c17-3-3
 
 - [ ] Q1 **[state]** State the two spinor identities and the spinor matrix of parity.
 - [ ] Q2 Prove $p\cdot\sigma = \tilde p\cdot\bar\sigma$ in components. Why does the same hold for the square roots on shell?
@@ -7670,13 +7670,13 @@ $p\cdot\sigma = \tilde p\cdot\bar\sigma$ and $p\cdot\bar\sigma = \tilde p\cdot\s
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15 (rewrite spinors, read off the matrix), K5.
-> - Steps 1–3 under Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-2|§C15.3.2]] Parity Exchanges p·σ and p·σ̄, 1–4 under Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-3|§C15.3.3]] Parity on the Positive-Frequency Spinors, 1–4 under Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-4|§C15.3.4]] Parity on the Negative-Frequency Spinors; plane waves [[§C15.3 Parity on States, Spinors and the Dirac Field#^rem-c15-3-3|§C15.3, Remark: What the identities say about the plane waves]].
+> - Steps 1–3 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity Exchanges p·σ and p·σ̄, 1–4 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-3|§C17.3.3]] Parity on the Positive-Frequency Spinors, 1–4 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Negative-Frequency Spinors; plane waves [[§C17.3 Parity on States, Spinors and the Dirac Field#^rem-c17-3-3|§C17.3, Remark: What the identities say about the plane waves]].
 
 ### [A] Parity on the Dirac field ★★
 
-$U(\mathcal P)\hat\psi(x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(\tilde x)$ if and only if $\eta_b^{\ast} = -\eta_a$, see Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-5|§C15.3.5]] Parity on the Dirac Field. *Source: Lecture 11 (Oct 7), slides 14–15 · PS eqs. (3.124)–(3.126)*
+$U(\mathcal P)\hat\psi(x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(\tilde x)$ if and only if $\eta_b^{\ast} = -\eta_a$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Dirac Field. *Source: Lecture 11 (Oct 7), slides 14–15 · PS eqs. (3.124)–(3.126)*
 
-^nd-thm-c15-3-5
+^nd-thm-c17-3-5
 
 - [ ] Q1 **[state]** State the law and the condition on the phases.
 - [ ] Q2 Act on the operators only: what does $U(\mathcal P)$ do to $\hat a^s_{\mathbf p}$ and to $\hat b^{s\dagger}_{\mathbf p}$ inside the expansion, and why do $u$, $v$ and the exponentials ride along?
@@ -7687,13 +7687,13 @@ $U(\mathcal P)\hat\psi(x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(\tilde x)$ 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K9.
-> - Steps 1–7 under Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-5|§C15.3.5]] Parity on the Dirac Field; [[§C15.3 Parity on States, Spinors and the Dirac Field#^rem-c15-3-5|§C15.3, Remark: The field, the particles and the waves]]; $U(\mathcal P)$ vs $\gamma^0$: [[§C15.3 Parity on States, Spinors and the Dirac Field#^cau-c15-3-3|§C15.3, Caution: U(𝒫) and γ⁰ are different objects]].
+> - Steps 1–7 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Dirac Field; [[§C17.3 Parity on States, Spinors and the Dirac Field#^rem-c17-3-5|§C17.3, Remark: The field, the particles and the waves]]; $U(\mathcal P)$ vs $\gamma^0$: [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-3|§C17.3, Caution: U(𝒫) and γ⁰ are different objects]].
 
 ### [A] Fermion and antifermion have opposite intrinsic parity ★★
 
-$\eta_b^{\ast} = -\eta_a \Leftrightarrow \eta_a\eta_b = -1$, so $\eta_a^{\ast}\eta_b^{\ast} = -1$; with real phases $\eta_a = \pm1$, $\eta_b = \mp1$; a fermion–antifermion pair with orbital $L$ has parity $(-1)^{L+1}$, see Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-6|§C15.3.6]] The Parity Phases Multiply to −1, Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-7|§C15.3.7]] Particles and Antiparticles Have Opposite Intrinsic Parity, Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-8|§C15.3.8]] The Parity of a Fermion–Antifermion Pair. *Source: Lecture 11 (Oct 7), slides 15–16 ("Essential for particle/anti-particle bound states") · PS §3.6, pp. 66–67*
+$\eta_b^{\ast} = -\eta_a \Leftrightarrow \eta_a\eta_b = -1$, so $\eta_a^{\ast}\eta_b^{\ast} = -1$; with real phases $\eta_a = \pm1$, $\eta_b = \mp1$; a fermion–antifermion pair with orbital $L$ has parity $(-1)^{L+1}$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-6|§C17.3.6]] The Parity Phases Multiply to −1, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-7|§C17.3.7]] Particles and Antiparticles Have Opposite Intrinsic Parity, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity of a Fermion–Antifermion Pair. *Source: Lecture 11 (Oct 7), slides 15–16 ("Essential for particle/anti-particle bound states") · PS §3.6, pp. 66–67*
 
-^nd-thm-c15-3-7
+^nd-thm-c17-3-7
 
 - [ ] Q1 **[state]** State the phase relation, the intrinsic parities and the pair parity.
 - [ ] Q2 Prove $\eta_b^{\ast} = -\eta_a \Leftrightarrow \eta_a\eta_b = -1$ using $|\eta| = 1$.
@@ -7703,13 +7703,13 @@ $\eta_b^{\ast} = -\eta_a \Leftrightarrow \eta_a\eta_b = -1$, so $\eta_a^{\ast}\e
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–3 under Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-6|§C15.3.6]] The Parity Phases Multiply to −1, Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-7|§C15.3.7]] Particles and Antiparticles Have Opposite Intrinsic Parity, Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-8|§C15.3.8]] The Parity of a Fermion–Antifermion Pair; [[§C15.3 Parity on States, Spinors and the Dirac Field#^rem-c15-3-4|§C15.3, Remark: Positronium and the pions]]; scalar Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-2|§C15.5.2]] The Parity of a Scalar Particle–Antiparticle Pair.
+> - Steps 1–3 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-6|§C17.3.6]] The Parity Phases Multiply to −1, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-7|§C17.3.7]] Particles and Antiparticles Have Opposite Intrinsic Parity, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity of a Fermion–Antifermion Pair; [[§C17.3 Parity on States, Spinors and the Dirac Field#^rem-c17-3-4|§C17.3, Remark: Positronium and the pions]]; scalar Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-2|§C17.5.2]] The Parity of a Scalar Particle–Antiparticle Pair.
 
 ### [A] Parity on ψ̄ and on a general bilinear ★★
 
-$U(\mathcal P)\hat{\bar\psi}(x)U(\mathcal P)^{-1} = \eta_a^{\ast}\hat{\bar\psi}(\tilde x)\gamma^0$ and $U(\mathcal P)\hat{\bar\psi}\Gamma\hat\psi(x)U(\mathcal P)^{-1} = \hat{\bar\psi}(\tilde x)(\gamma^0\Gamma\gamma^0)\hat\psi(\tilde x)$, see Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-1|§C15.4.1]] Parity on the Dirac Conjugate Field and Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-2|§C15.4.2]] Parity on a Bilinear. *Source: Lecture 11 (Oct 7), slide 21 ("Take adjoint and right-multiply by $\gamma^0$") · PS eqs. (3.128)–(3.132)*
+$U(\mathcal P)\hat{\bar\psi}(x)U(\mathcal P)^{-1} = \eta_a^{\ast}\hat{\bar\psi}(\tilde x)\gamma^0$ and $U(\mathcal P)\hat{\bar\psi}\Gamma\hat\psi(x)U(\mathcal P)^{-1} = \hat{\bar\psi}(\tilde x)(\gamma^0\Gamma\gamma^0)\hat\psi(\tilde x)$, see Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-1|§C17.4.1]] Parity on the Dirac Conjugate Field and Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-2|§C17.4.2]] Parity on a Bilinear. *Source: Lecture 11 (Oct 7), slide 21 ("Take adjoint and right-multiply by $\gamma^0$") · PS eqs. (3.128)–(3.132)*
 
-^nd-thm-c15-4-2
+^nd-thm-c17-4-2
 
 - [ ] Q1 **[state]** State both laws.
 - [ ] Q2 Why does conjugation by a unitary commute with taking the adjoint?
@@ -7719,13 +7719,13 @@ $U(\mathcal P)\hat{\bar\psi}(x)U(\mathcal P)^{-1} = \eta_a^{\ast}\hat{\bar\psi}(
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7 (conjugating bilinears), K15.
-> - Steps 1–3 under Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-1|§C15.4.1]] Parity on the Dirac Conjugate Field, 1–4 under Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-2|§C15.4.2]] Parity on a Bilinear; contrast [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^cau-c15-9-1|§C15.9, Caution: This goes against everything said so far]].
+> - Steps 1–3 under Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-1|§C17.4.1]] Parity on the Dirac Conjugate Field, 1–4 under Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-2|§C17.4.2]] Parity on a Bilinear; contrast [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^cau-c17-9-1|§C17.9, Caution: This goes against everything said so far]].
 
 ### [A] The bilinears under parity: scalar, pseudoscalar, vector ★★
 
-$\gamma^0\mathbb 1\gamma^0 = \mathbb 1$, $\gamma^0(i\gamma^5)\gamma^0 = -i\gamma^5$, $\gamma^0\gamma^\mu\gamma^0 = \mathcal P^\mu{}_\nu\gamma^\nu$; hence $\mathsf S \to +\mathsf S(\tilde x)$, $\mathsf P \to -\mathsf P(\tilde x)$, $\mathsf V^\mu \to \mathcal P^\mu{}_\nu\mathsf V^\nu(\tilde x)$, see Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-3|§C15.4.3]] Conjugating the Sixteen Matrices by γ⁰ and Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|§C15.4.4]] The Sixteen Bilinears under Parity. *Source: Lecture 11 (Oct 7), slides 21–23*
+$\gamma^0\mathbb 1\gamma^0 = \mathbb 1$, $\gamma^0(i\gamma^5)\gamma^0 = -i\gamma^5$, $\gamma^0\gamma^\mu\gamma^0 = \mathcal P^\mu{}_\nu\gamma^\nu$; hence $\mathsf S \to +\mathsf S(\tilde x)$, $\mathsf P \to -\mathsf P(\tilde x)$, $\mathsf V^\mu \to \mathcal P^\mu{}_\nu\mathsf V^\nu(\tilde x)$, see Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-3|§C17.4.3]] Conjugating the Sixteen Matrices by γ⁰ and Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-4|§C17.4.4]] The Sixteen Bilinears under Parity. *Source: Lecture 11 (Oct 7), slides 21–23*
 
-^nd-thm-c15-4-4
+^nd-thm-c17-4-4
 
 - [ ] Q1 **[state]** State the parity column of the table for $\mathsf S$, $\mathsf P$, $\mathsf V^\mu$, with the points.
 - [ ] Q2 Compute $\gamma^0\gamma^5\gamma^0$: which property of $\gamma^5$ is used?
@@ -7735,21 +7735,21 @@ $\gamma^0\mathbb 1\gamma^0 = \mathbb 1$, $\gamma^0(i\gamma^5)\gamma^0 = -i\gamma
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5, K7.
-> - Steps 1–3 under Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-3|§C15.4.3]] Conjugating the Sixteen Matrices by γ⁰ and Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|§C15.4.4]] The Sixteen Bilinears under Parity; [[§C15.4 Fermion Bilinears under Parity#^rem-c15-4-2|§C15.4, Remark: Pseudo is to bilinears what axial is to J]].
+> - Steps 1–3 under Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-3|§C17.4.3]] Conjugating the Sixteen Matrices by γ⁰ and Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-4|§C17.4.4]] The Sixteen Bilinears under Parity; [[§C17.4 Fermion Bilinears under Parity#^rem-c17-4-2|§C17.4, Remark: Pseudo is to bilinears what axial is to J]].
 
 ### [PS] Axial vector and tensor under parity ★ [class exercise, Lecture 11]
 
-$\mathsf A^\mu \to -\mathcal P^\mu{}_\nu\mathsf A^\nu(\tilde x)$ and $\mathsf T^{\mu\nu} \to \mathcal P^\mu{}_\rho\mathcal P^\nu{}_\sigma\mathsf T^{\rho\sigma}(\tilde x)$, see Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|§C15.4.4]] The Sixteen Bilinears under Parity, rows 4–5. *Source: Lecture 11 (Oct 7), transcript ("this one forms the opposite way. That's an exercise") · Problem Set 7, Problem 2(a)*
+$\mathsf A^\mu \to -\mathcal P^\mu{}_\nu\mathsf A^\nu(\tilde x)$ and $\mathsf T^{\mu\nu} \to \mathcal P^\mu{}_\rho\mathcal P^\nu{}_\sigma\mathsf T^{\rho\sigma}(\tilde x)$, see Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-4|§C17.4.4]] The Sixteen Bilinears under Parity, rows 4–5. *Source: Lecture 11 (Oct 7), transcript ("this one forms the opposite way. That's an exercise") · Problem Set 7, Problem 2(a)*
 
-^nd-der-c15-4-4b
+^nd-der-c17-4-4b
 
 → drilled as [[PHY 513 PS Drill#^ps7-2-a|PS7.2(a)]]
 
 ### [A] The free Dirac Lagrangian is parity invariant ★★
 
-$U(\mathcal P)\hat{\mathcal L}(x)U(\mathcal P)^{-1} = \hat{\mathcal L}(\tilde x)$ and the action is invariant, see Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-5|§C15.4.5]] The Free Dirac Lagrangian Is Parity Invariant. *Source: Lecture 11 (Oct 7), slide 23*
+$U(\mathcal P)\hat{\mathcal L}(x)U(\mathcal P)^{-1} = \hat{\mathcal L}(\tilde x)$ and the action is invariant, see Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-5|§C17.4.5]] The Free Dirac Lagrangian Is Parity Invariant. *Source: Lecture 11 (Oct 7), slide 23*
 
-^nd-thm-c15-4-5
+^nd-thm-c17-4-5
 
 - [ ] Q1 **[state]** State the result for $\hat{\mathcal L}$ and for $\hat S$.
 - [ ] Q2 The mass term: which row of the table?
@@ -7759,21 +7759,21 @@ $U(\mathcal P)\hat{\mathcal L}(x)U(\mathcal P)^{-1} = \hat{\mathcal L}(\tilde x)
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2, K7.
-> - Steps 1–6 under Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-5|§C15.4.5]] The Free Dirac Lagrangian Is Parity Invariant; $\mathcal P^\mu{}_\rho\mathcal P^\nu{}_\mu = \delta^\nu{}_\rho$, Theorem [[§C15.1 Discrete Lorentz Transformations#^thm-c15-1-1|§C15.1.1]] Identities of the Parity Matrix, 4.
+> - Steps 1–6 under Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-5|§C17.4.5]] The Free Dirac Lagrangian Is Parity Invariant; $\mathcal P^\mu{}_\rho\mathcal P^\nu{}_\mu = \delta^\nu{}_\rho$, Theorem [[§C17.1 Discrete Lorentz Transformations#^thm-c17-1-1|§C17.1.1]] Identities of the Parity Matrix, 4.
 
 ### [PS] Parity on the complex scalar field ★
 
-$U(\mathcal P)\hat a_{\mathbf p}U(\mathcal P)^{-1} = \eta_a\hat a_{-\mathbf p}$, $U(\mathcal P)\hat b_{\mathbf p}U(\mathcal P)^{-1} = \eta_b\hat b_{-\mathbf p}$ give $U(\mathcal P)\hat\phi(x)U(\mathcal P)^{-1} = \eta_a\hat\phi(\tilde x)$ if and only if $\eta_b = \eta_a^{\ast}$, see Definition [[§C15.2 Parity of the Scalar Field#^def-c15-2-1|§C15.2.1]] Parity on the Hilbert Space of the Complex Scalar Field and Theorem [[§C15.2 Parity of the Scalar Field#^thm-c15-2-2|§C15.2.2]] Parity on the Complex Scalar Field. *Source: Problem Set 7, Problem 4(a)*
+$U(\mathcal P)\hat a_{\mathbf p}U(\mathcal P)^{-1} = \eta_a\hat a_{-\mathbf p}$, $U(\mathcal P)\hat b_{\mathbf p}U(\mathcal P)^{-1} = \eta_b\hat b_{-\mathbf p}$ give $U(\mathcal P)\hat\phi(x)U(\mathcal P)^{-1} = \eta_a\hat\phi(\tilde x)$ if and only if $\eta_b = \eta_a^{\ast}$, see Definition [[§C17.2 Parity of the Scalar Field#^def-c17-2-1|§C17.2.1]] Parity on the Hilbert Space of the Complex Scalar Field and Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-2|§C17.2.2]] Parity on the Complex Scalar Field. *Source: Problem Set 7, Problem 4(a)*
 
-^nd-thm-c15-2-2
+^nd-thm-c17-2-2
 
 → drilled as [[PHY 513 PS Drill#^ps7-4-a|PS7.4(a)]]
 
 ### [B] Scalar parity phases, intrinsic parity and the real field ★
 
-For the complex scalar $\eta_a\eta_b = +1$: particle and antiparticle have the same intrinsic parity, a pair has $(-1)^L$; a real field needs $\eta = \pm1$ (scalar or pseudoscalar), both leaving the free Lagrangian invariant; for a complex field $\eta_a$ alone is a convention, see Theorem [[§C15.2 Parity of the Scalar Field#^thm-c15-2-3|§C15.2.3]] The Scalar Parity Phases Multiply to +1, Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-1|§C15.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity, Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-3|§C15.5.3]] Parity on the Real Scalar Field, Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-8|§C15.5.8]] The Parity Phase of a Complex Field Is a Convention. *Source: the user's notes Ch. 11; Yu §9.1.1 (written in the notes with Problem Set 7)*
+For the complex scalar $\eta_a\eta_b = +1$: particle and antiparticle have the same intrinsic parity, a pair has $(-1)^L$; a real field needs $\eta = \pm1$ (scalar or pseudoscalar), both leaving the free Lagrangian invariant; for a complex field $\eta_a$ alone is a convention, see Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-3|§C17.2.3]] The Scalar Parity Phases Multiply to +1, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-3|§C17.5.3]] Parity on the Real Scalar Field, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-8|§C17.5.8]] The Parity Phase of a Complex Field Is a Convention. *Source: the user's notes Ch. 11; Yu §9.1.1 (written in the notes with Problem Set 7)*
 
-^nd-thm-c15-5-1
+^nd-thm-c17-5-1
 
 - [ ] Q1 **[state]** State the phase condition and the intrinsic-parity statement for the complex scalar, and contrast with the Dirac field.
 - [ ] Q2 Real field: why must $\eta$ be real for $\hat\phi \to \eta\hat\phi(\tilde x)$? Define scalar and pseudoscalar fields.
@@ -7783,13 +7783,13 @@ For the complex scalar $\eta_a\eta_b = +1$: particle and antiparticle have the s
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Theorem [[§C15.2 Parity of the Scalar Field#^thm-c15-2-3|§C15.2.3]] The Scalar Parity Phases Multiply to +1, Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-1|§C15.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity, Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-3|§C15.5.3]] Parity on the Real Scalar Field, Definition [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^def-c15-5-2|§C15.5.2]] Scalar and Pseudoscalar Fields, Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-4|§C15.5.4]] The Free Real Lagrangian Is Invariant for Either Parity, Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-8|§C15.5.8]] The Parity Phase of a Complex Field Is a Convention; side by side [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c15-5-5|§C15.5, Remark: Scalar and spinor parity side by side]]; Dirac freedom [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c15-5-4|§C15.5, Remark: The same freedom for the Dirac field]].
+> - Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-3|§C17.2.3]] The Scalar Parity Phases Multiply to +1, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-3|§C17.5.3]] Parity on the Real Scalar Field, Definition [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^def-c17-5-2|§C17.5.2]] Scalar and Pseudoscalar Fields, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-4|§C17.5.4]] The Free Real Lagrangian Is Invariant for Either Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-8|§C17.5.8]] The Parity Phase of a Complex Field Is a Convention; side by side [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-5|§C17.5, Remark: Scalar and spinor parity side by side]]; Dirac freedom [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-4|§C17.5, Remark: The same freedom for the Dirac field]].
 
 ### [B] The parity of a scalar particle–antiparticle pair ★
 
-For $|\phi\bar\phi\rangle_{LM} = \int d^3p\,\Phi_{LM}(\mathbf p)\,\hat a^\dagger_{\mathbf p}\hat b^\dagger_{-\mathbf p}|0\rangle$ with orbital parity $(-1)^L$, $U(\mathcal P)|\phi\bar\phi\rangle_{LM} = (-1)^L|\phi\bar\phi\rangle_{LM}$: orbital parity times the intrinsic parity $+1$ of the pair, independent of the phase convention, see Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-2|§C15.5.2]] The Parity of a Scalar Particle–Antiparticle Pair and Definition [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^def-c15-5-1|§C15.5.1]] Orbital Parity. *Source: the user's notes Ch. 11; Yu §9.1.1, eq. (9.35) (written in the notes with Problem Set 7)*
+For $|\phi\bar\phi\rangle_{LM} = \int d^3p\,\Phi_{LM}(\mathbf p)\,\hat a^\dagger_{\mathbf p}\hat b^\dagger_{-\mathbf p}|0\rangle$ with orbital parity $(-1)^L$, $U(\mathcal P)|\phi\bar\phi\rangle_{LM} = (-1)^L|\phi\bar\phi\rangle_{LM}$: orbital parity times the intrinsic parity $+1$ of the pair, independent of the phase convention, see Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-2|§C17.5.2]] The Parity of a Scalar Particle–Antiparticle Pair and Definition [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^def-c17-5-1|§C17.5.1]] Orbital Parity. *Source: the user's notes Ch. 11; Yu §9.1.1, eq. (9.35) (written in the notes with Problem Set 7)*
 
-^nd-thm-c15-5-2
+^nd-thm-c17-5-2
 
 - [ ] Q1 **[state]** State the pair state and its parity eigenvalue.
 - [ ] Q2 **[def]** Define orbital parity: what is $Y^M_L(-\hat{\mathbf p})$ in terms of $Y^M_L(\hat{\mathbf p})$?
@@ -7800,13 +7800,13 @@ For $|\phi\bar\phi\rangle_{LM} = \int d^3p\,\Phi_{LM}(\mathbf p)\,\hat a^\dagger
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K9.
-> - Steps 1–6 under Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-2|§C15.5.2]] The Parity of a Scalar Particle–Antiparticle Pair; phases Theorem [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c15-5-1|§C15.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity; fermion pair Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-8|§C15.3.8]] The Parity of a Fermion–Antifermion Pair; [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c15-5-1|§C15.5, Remark: Parity is a multiplicative quantum number]].
+> - Steps 1–6 under Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-2|§C17.5.2]] The Parity of a Scalar Particle–Antiparticle Pair; phases Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity; fermion pair Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity of a Fermion–Antifermion Pair; [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-1|§C17.5, Remark: Parity is a multiplicative quantum number]].
 
 ### [A] Conjugation reverses the spin of a two-spinor ★★ [class exercise, Lecture 12]
 
-$J\xi = -i\sigma^2\xi^{\ast}$ is antilinear, preserves inner products up to conjugation, commutes with $SU(2)$, and $(-i\sigma^2)(\frac12\sigma^i)^{\ast}(-i\sigma^2)^{-1} = -\frac12\sigma^i$, so it reverses the spin along every axis; $J^2 = -\mathbb 1$, see Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-3|§C15.6.3]] Conjugation Reverses the Spin of a Two-Spinor. *Source: Lecture 12 (Oct 12), slide 7 ("$-i\sigma_2(\xi^s)^{\ast} = \xi^{-s}$ is general result"; "Proof (optional): rotation generators of two sides agree") · PS §3.6, p. 68*
+$J\xi = -i\sigma^2\xi^{\ast}$ is antilinear, preserves inner products up to conjugation, commutes with $SU(2)$, and $(-i\sigma^2)(\frac12\sigma^i)^{\ast}(-i\sigma^2)^{-1} = -\frac12\sigma^i$, so it reverses the spin along every axis; $J^2 = -\mathbb 1$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-3|§C17.6.3]] Conjugation Reverses the Spin of a Two-Spinor. *Source: Lecture 12 (Oct 12), slide 7 ("$-i\sigma_2(\xi^s)^{\ast} = \xi^{-s}$ is general result"; "Proof (optional): rotation generators of two sides agree") · PS §3.6, p. 68*
 
-^nd-thm-c15-6-3
+^nd-thm-c17-6-3
 
 - [ ] Q1 **[state]** State the four parts.
 - [ ] Q2 Show $J$ is antilinear and compute $(J\xi)^\dagger(J\chi)$.
@@ -7817,13 +7817,13 @@ $J\xi = -i\sigma^2\xi^{\ast}$ is antilinear, preserves inner products up to conj
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5 (Pauli algebra), K11.
-> - Steps 1–4 under Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-3|§C15.6.3]] Conjugation Reverses the Spin of a Two-Spinor; examples Example [[§C15.6 Charge Conjugation on Oscillators and Spinors#^ex-c15-6-1|§C15.6.1]] Conjugating the Helicity and the Standard Two-Spinors.
+> - Steps 1–4 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-3|§C17.6.3]] Conjugation Reverses the Spin of a Two-Spinor; examples Example [[§C17.6 Charge Conjugation on Oscillators and Spinors#^ex-c17-6-1|§C17.6.1]] Conjugating the Helicity and the Standard Two-Spinors.
 
 ### [A] Transposes and conjugates of the chiral γ's ★★
 
-In the chiral basis $\gamma^0$, $\gamma^2$ are symmetric and $\gamma^1$, $\gamma^3$ antisymmetric; $\gamma^2$ is the only imaginary one, so $i\gamma^2$ is real and $(-i\gamma^2)^2 = \mathbb 1$; $(\gamma^\mu)^{\mathsf T}\gamma^0\gamma^2 = -\gamma^0\gamma^2\gamma^\mu$ and $\gamma^0\gamma^2\gamma^0\gamma^2 = \mathbb 1$, see Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-4|§C15.6.4]] Transposes and Conjugates of the Chiral Dirac Matrices. *Source: Lecture 12 (Oct 12), slides 8, 10–11 · PS §3.6, p. 70*
+In the chiral basis $\gamma^0$, $\gamma^2$ are symmetric and $\gamma^1$, $\gamma^3$ antisymmetric; $\gamma^2$ is the only imaginary one, so $i\gamma^2$ is real and $(-i\gamma^2)^2 = \mathbb 1$; $(\gamma^\mu)^{\mathsf T}\gamma^0\gamma^2 = -\gamma^0\gamma^2\gamma^\mu$ and $\gamma^0\gamma^2\gamma^0\gamma^2 = \mathbb 1$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-4|§C17.6.4]] Transposes and Conjugates of the Chiral Dirac Matrices. *Source: Lecture 12 (Oct 12), slides 8, 10–11 · PS §3.6, p. 70*
 
-^nd-thm-c15-6-4
+^nd-thm-c17-6-4
 
 - [ ] Q1 **[state]** State the five parts.
 - [ ] Q2 How does transposing a block off-diagonal matrix act on its blocks? Apply to each $\gamma^\mu$.
@@ -7833,13 +7833,13 @@ In the chiral basis $\gamma^0$, $\gamma^2$ are symmetric and $\gamma^1$, $\gamma
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5.
-> - Steps 1–5 under Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-4|§C15.6.4]] Transposes and Conjugates of the Chiral Dirac Matrices; [[§C15.7 Charge Conjugation on the Field and Bilinears#^cau-c15-7-1|§C15.7, Caution: Is γ² antisymmetric?]].
+> - Steps 1–5 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-4|§C17.6.4]] Transposes and Conjugates of the Chiral Dirac Matrices; [[§C17.7 Charge Conjugation on the Field and Bilinears#^cau-c17-7-1|§C17.7, Caution: Is γ² antisymmetric?]].
 
 ### [A] The conjugate of u is a v, and of v a u ★★
 
-With $\eta^s = \xi^{-s}$: $u^s(p)^{\ast} = -i\gamma^2v^s(p)$, $v^s(p)^{\ast} = -i\gamma^2u^s(p)$, equivalently $v^s(p) = -i\gamma^2u^s(p)^{\ast}$, see Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-5|§C15.6.5]] The Conjugate of u Is a v and Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-6|§C15.6.6]] The Conjugate of v Is a u. *Source: Lecture 12 (Oct 12), slide 8 ("$u^s(p)^{\ast} = -i\gamma^2v^{-s}(p)$") · PS eq. (3.144)*
+With $\eta^s = \xi^{-s}$: $u^s(p)^{\ast} = -i\gamma^2v^s(p)$, $v^s(p)^{\ast} = -i\gamma^2u^s(p)$, equivalently $v^s(p) = -i\gamma^2u^s(p)^{\ast}$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-5|§C17.6.5]] The Conjugate of u Is a v and Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] The Conjugate of v Is a u. *Source: Lecture 12 (Oct 12), slide 8 ("$u^s(p)^{\ast} = -i\gamma^2v^{-s}(p)$") · PS eq. (3.144)*
 
-^nd-thm-c15-6-5
+^nd-thm-c17-6-5
 
 - [ ] Q1 **[state]** State both relations and the condition on $\eta^s$.
 - [ ] Q2 Conjugate the column $u^s(p)$: why is the conjugate of $\sqrt{p\cdot\sigma}$ the square root of $p\cdot\sigma^{\ast}$?
@@ -7851,13 +7851,13 @@ With $\eta^s = \xi^{-s}$: $u^s(p)^{\ast} = -i\gamma^2v^s(p)$, $v^s(p)^{\ast} = -
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K5.
-> - Steps 1–5 under Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-5|§C15.6.5]] The Conjugate of u Is a v, 1–3 under Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-6|§C15.6.6]] The Conjugate of v Is a u; [[§C15.6 Charge Conjugation on Oscillators and Spinors#^cau-c15-6-3|§C15.6, Caution: Which v Is the Conjugate of u?]].
+> - Steps 1–5 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-5|§C17.6.5]] The Conjugate of u Is a v, 1–3 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] The Conjugate of v Is a u; [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-3|§C17.6, Caution: Which v Is the Conjugate of u?]].
 
 ### [A] Charge conjugation on the Dirac field ★★
 
-$U(\mathcal C)\hat\psi(x)U(\mathcal C)^{-1} = -i\gamma^2\hat\psi^{\dagger\mathsf T}(x)$, component $-i\sum_b(\gamma^2)_{ab}(\hat\psi_b(x))^\dagger$, at the same point, if and only if $\eta^s = \xi^{-s}$, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-2|§C15.7.2]] Charge Conjugation on the Dirac Field. *Source: Lecture 12 (Oct 12), slide 9 · PS eq. (3.145)*
+$U(\mathcal C)\hat\psi(x)U(\mathcal C)^{-1} = -i\gamma^2\hat\psi^{\dagger\mathsf T}(x)$, component $-i\sum_b(\gamma^2)_{ab}(\hat\psi_b(x))^\dagger$, at the same point, if and only if $\eta^s = \xi^{-s}$, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-2|§C17.7.2]] Charge Conjugation on the Dirac Field. *Source: Lecture 12 (Oct 12), slide 9 · PS eq. (3.145)*
 
-^nd-thm-c15-7-2
+^nd-thm-c17-7-2
 
 - [ ] Q1 **[state]** State the law, componentwise, and its condition.
 - [ ] Q2 Act on the operators only: what replaces $\hat a^s_{\mathbf p}$ and $\hat b^{s\dagger}_{\mathbf p}$? Why does the result have $\hat b$ next to $e^{-ip\cdot x}$?
@@ -7868,13 +7868,13 @@ $U(\mathcal C)\hat\psi(x)U(\mathcal C)^{-1} = -i\gamma^2\hat\psi^{\dagger\mathsf
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15 (act on modes, rewrite spinors, read off the matrix).
-> - Steps 1–6 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-2|§C15.7.2]] Charge Conjugation on the Dirac Field; [[§C15.7 Charge Conjugation on the Field and Bilinears#^rem-c15-7-1|§C15.7, Remark: Where the plane waves went]], [[§C15.7 Charge Conjugation on the Field and Bilinears#^rem-c15-7-2|§C15.7, Remark: Charge conjugation is roughly complex conjugation]].
+> - Steps 1–6 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-2|§C17.7.2]] Charge Conjugation on the Dirac Field; [[§C17.7 Charge Conjugation on the Field and Bilinears#^rem-c17-7-1|§C17.7, Remark: Where the plane waves went]], [[§C17.7 Charge Conjugation on the Field and Bilinears#^rem-c17-7-2|§C17.7, Remark: Charge conjugation is roughly complex conjugation]].
 
 ### [B] Charge conjugation in any basis: the matrix B ★
 
-If $v^s(p) = B\,u^s(p)^{\ast}$ for a unitary charge-conjugation matrix $B$, then $U(\mathcal C)\hat\psi(x)U(\mathcal C)^{-1} = B\,\hat\psi^{\dagger\mathsf T}(x)$, and conversely; $B\hat\psi^{\dagger\mathsf T}$ obeys the Dirac equation; in the chiral basis $B = -i\gamma^2$ and the condition is $\eta^s = \xi^{-s}$, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-1|§C15.7.1]] Charge Conjugation on the Dirac Field in Any Basis. *Source: Lecture 12 (Oct 12), slide 9; written beyond the lecture at the user's question · the user's notes Ch. 12 §12.3*
+If $v^s(p) = B\,u^s(p)^{\ast}$ for a unitary charge-conjugation matrix $B$, then $U(\mathcal C)\hat\psi(x)U(\mathcal C)^{-1} = B\,\hat\psi^{\dagger\mathsf T}(x)$, and conversely; $B\hat\psi^{\dagger\mathsf T}$ obeys the Dirac equation; in the chiral basis $B = -i\gamma^2$ and the condition is $\eta^s = \xi^{-s}$, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-1|§C17.7.1]] Charge Conjugation on the Dirac Field in Any Basis. *Source: Lecture 12 (Oct 12), slide 9; written beyond the lecture at the user's question · the user's notes Ch. 12 §12.3*
 
-^nd-thm-c15-7-1
+^nd-thm-c17-7-1
 
 - [ ] Q1 **[state]** State the condition, the law and the Dirac-equation statement.
 - [ ] Q2 **[why]** Why is $v = Bu^{\ast}$ an admissible negative-frequency spinor (does it solve $(\slashed p + m)v = 0$)?
@@ -7885,13 +7885,13 @@ If $v^s(p) = B\,u^s(p)^{\ast}$ for a unitary charge-conjugation matrix $B$, then
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K16.
-> - Steps 1–10 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-1|§C15.7.1]] Charge Conjugation on the Dirac Field in Any Basis; Definition [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^def-cb-20-1|§CB.20.1]] The Charge-Conjugation Matrix, Theorem [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-2|§CB.20.2]] Existence and Uniqueness of the Charge-Conjugation Matrix, and Its Square under Conjugation, Example [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^ex-cb-20-5|§CB.20.5]] The Charge-Conjugation Matrix in Three Bases, and the Transpose Form; [[§C15.6 Charge Conjugation on Oscillators and Spinors#^cau-c15-6-4|§C15.6, Caution: −iγ² is a statement about the chiral basis]].
+> - Steps 1–10 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-1|§C17.7.1]] Charge Conjugation on the Dirac Field in Any Basis; Definition [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^def-cb-20-1|§CB.20.1]] The Charge-Conjugation Matrix, Theorem [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-2|§CB.20.2]] Existence and Uniqueness of the Charge-Conjugation Matrix, and Its Square under Conjugation, Example [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^ex-cb-20-5|§CB.20.5]] The Charge-Conjugation Matrix in Three Bases, and the Transpose Form; [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-4|§C17.6, Caution: −iγ² is a statement about the chiral basis]].
 
 ### [A] The scalar bilinear under charge conjugation ★★
 
-$U(\mathcal C)\hat{\bar\psi}\hat\psi(x)U(\mathcal C)^{-1} = +\hat{\bar\psi}\hat\psi(x)$: the "row" and "column" forms, a fermion exchange, and $\gamma^0\gamma^2\gamma^0\gamma^2 = \mathbb 1$, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-5|§C15.7.5]] The Scalar Bilinear Is Charge-Conjugation Invariant. *Source: Lecture 12 (Oct 12), slide 11 ("'−' from anticommutation of the fields") · PS eq. (3.147)*
+$U(\mathcal C)\hat{\bar\psi}\hat\psi(x)U(\mathcal C)^{-1} = +\hat{\bar\psi}\hat\psi(x)$: the "row" and "column" forms, a fermion exchange, and $\gamma^0\gamma^2\gamma^0\gamma^2 = \mathbb 1$, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-5|§C17.7.5]] The Scalar Bilinear Is Charge-Conjugation Invariant. *Source: Lecture 12 (Oct 12), slide 11 ("'−' from anticommutation of the fields") · PS eq. (3.147)*
 
-^nd-thm-c15-7-5
+^nd-thm-c17-7-5
 
 - [ ] Q1 **[state]** State the result.
 - [ ] Q2 Insert both laws in components: which "row" and which "column" appear?
@@ -7901,29 +7901,29 @@ $U(\mathcal C)\hat{\bar\psi}\hat\psi(x)U(\mathcal C)^{-1} = +\hat{\bar\psi}\hat\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7, K11.
-> - Steps 1–4 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-5|§C15.7.5]] The Scalar Bilinear Is Charge-Conjugation Invariant; laws Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-4|§C15.7.4]] Charge Conjugation on ψ† and ψ̄.
+> - Steps 1–4 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-5|§C17.7.5]] The Scalar Bilinear Is Charge-Conjugation Invariant; laws Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-4|§C17.7.4]] Charge Conjugation on ψ† and ψ̄.
 
 ### [PS] The vector current under charge conjugation ★★
 
-$U(\mathcal C)\mathsf V^\mu(x)U(\mathcal C)^{-1} = -\mathsf V^\mu(x)$ for all $\mu$: the number current flips, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-6|§C15.7.6]] The Vector Current Changes Sign under Charge Conjugation. *Source: Lecture 12 (Oct 12), slide 11 · Problem Set 7, Problem 2(b) · PS eq. (3.149)*
+$U(\mathcal C)\mathsf V^\mu(x)U(\mathcal C)^{-1} = -\mathsf V^\mu(x)$ for all $\mu$: the number current flips, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-6|§C17.7.6]] The Vector Current Changes Sign under Charge Conjugation. *Source: Lecture 12 (Oct 12), slide 11 · Problem Set 7, Problem 2(b) · PS eq. (3.149)*
 
-^nd-thm-c15-7-6
+^nd-thm-c17-7-6
 
 → drilled as [[PHY 513 PS Drill#^ps7-2-b|PS7.2(b)]]
 
 ### [PS] The axial vector under charge conjugation ★
 
-$U(\mathcal C)\mathsf A^\mu(x)U(\mathcal C)^{-1} = +\mathsf A^\mu(x)$, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-9|§C15.7.9]] The Axial Vector Is Charge-Conjugation Invariant. *Source: Problem Set 7, Problem 2(b) · PS eq. (3.150)*
+$U(\mathcal C)\mathsf A^\mu(x)U(\mathcal C)^{-1} = +\mathsf A^\mu(x)$, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-9|§C17.7.9]] The Axial Vector Is Charge-Conjugation Invariant. *Source: Problem Set 7, Problem 2(b) · PS eq. (3.150)*
 
-^nd-thm-c15-7-9
+^nd-thm-c17-7-9
 
 → drilled as [[PHY 513 PS Drill#^ps7-2-b|PS7.2(b)]]
 
 ### [B] Charge conjugation on a general bilinear ★
 
-In the chiral basis $\hat{\bar\psi}\Gamma\hat\psi \to \hat{\bar\psi}\gamma^0\gamma^2\Gamma^{\mathsf T}\gamma^0\gamma^2\hat\psi$ at the same point; in any Hermitian basis $\hat{\bar\psi}\tilde B\Gamma^{\mathsf T}\tilde B^{-1}\hat\psi$ with $\tilde B = B(\gamma^0)^{\mathsf T}$ antisymmetric, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-7|§C15.7.7]] Charge Conjugation on a General Bilinear. *Source: Lecture 12 (Oct 12), slide 11 (the computation for $\gamma^\mu$) · PS §3.6, pp. 70–71 · Yu (9.121)*
+In the chiral basis $\hat{\bar\psi}\Gamma\hat\psi \to \hat{\bar\psi}\gamma^0\gamma^2\Gamma^{\mathsf T}\gamma^0\gamma^2\hat\psi$ at the same point; in any Hermitian basis $\hat{\bar\psi}\tilde B\Gamma^{\mathsf T}\tilde B^{-1}\hat\psi$ with $\tilde B = B(\gamma^0)^{\mathsf T}$ antisymmetric, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-7|§C17.7.7]] Charge Conjugation on a General Bilinear. *Source: Lecture 12 (Oct 12), slide 11 (the computation for $\gamma^\mu$) · PS §3.6, pp. 70–71 · Yu (9.121)*
 
-^nd-thm-c15-7-7
+^nd-thm-c17-7-7
 
 - [ ] Q1 **[state]** State the chiral rule and the basis-free rule.
 - [ ] Q2 Insert the laws of $\hat\psi$ and $\hat{\bar\psi}$; exchange the fields; transpose the c-number matrix product. Where does each sign go?
@@ -7932,13 +7932,13 @@ In the chiral basis $\hat{\bar\psi}\Gamma\hat\psi \to \hat{\bar\psi}\gamma^0\gam
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7.
-> - Steps 1–7 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-7|§C15.7.7]] Charge Conjugation on a General Bilinear; $T$ analogue Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-2|§C15.10.2]] Time Reversal on a General Bilinear.
+> - Steps 1–7 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-7|§C17.7.7]] Charge Conjugation on a General Bilinear; $T$ analogue Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-2|§C17.10.2]] Time Reversal on a General Bilinear.
 
 ### [B] Pseudoscalar and tensor under charge conjugation ★
 
-$\mathsf P \to +\mathsf P(x)$ and $\mathsf T^{\mu\nu} \to -\mathsf T^{\mu\nu}(x)$ under $U(\mathcal C)$, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-8|§C15.7.8]] The Pseudoscalar Bilinear Is Charge-Conjugation Invariant and Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-10|§C15.7.10]] The Tensor Bilinear Changes Sign under Charge Conjugation. *Source: the user's notes Ch. 12 ("the rest", filled in) · PS table p. 71 · Yu (9.122)–(9.129)*
+$\mathsf P \to +\mathsf P(x)$ and $\mathsf T^{\mu\nu} \to -\mathsf T^{\mu\nu}(x)$ under $U(\mathcal C)$, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-8|§C17.7.8]] The Pseudoscalar Bilinear Is Charge-Conjugation Invariant and Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-10|§C17.7.10]] The Tensor Bilinear Changes Sign under Charge Conjugation. *Source: the user's notes Ch. 12 ("the rest", filled in) · PS table p. 71 · Yu (9.122)–(9.129)*
 
-^nd-thm-c15-7-10
+^nd-thm-c17-7-10
 
 - [ ] Q1 **[state]** State both results.
 - [ ] Q2 Pseudoscalar: is $\gamma^5$ symmetric in the chiral basis? Does it commute with $\gamma^0\gamma^2$?
@@ -7947,13 +7947,13 @@ $\mathsf P \to +\mathsf P(x)$ and $\mathsf T^{\mu\nu} \to -\mathsf T^{\mu\nu}(x)
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7, K5.
-> - Steps 1–4 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-8|§C15.7.8]] The Pseudoscalar Bilinear Is Charge-Conjugation Invariant, 1–3 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-10|§C15.7.10]] The Tensor Bilinear Changes Sign under Charge Conjugation; table Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|§C15.11.5]] The Bilinears under C, P, T and CPT.
+> - Steps 1–4 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-8|§C17.7.8]] The Pseudoscalar Bilinear Is Charge-Conjugation Invariant, 1–3 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-10|§C17.7.10]] The Tensor Bilinear Changes Sign under Charge Conjugation; table Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-5|§C17.11.5]] The Bilinears under C, P, T and CPT.
 
 ### [B] The free Dirac Lagrangian is C invariant ★
 
-$U(\mathcal C)\hat{\mathcal L}(x)U(\mathcal C)^{-1} = \hat{\mathcal L}(x) - i\partial_\mu\mathsf V^\mu(x)$, so the action is invariant, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-11|§C15.7.11]] The Free Dirac Lagrangian Is Charge-Conjugation Invariant. *Source: PS §3.6, p. 71*
+$U(\mathcal C)\hat{\mathcal L}(x)U(\mathcal C)^{-1} = \hat{\mathcal L}(x) - i\partial_\mu\mathsf V^\mu(x)$, so the action is invariant, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-11|§C17.7.11]] The Free Dirac Lagrangian Is Charge-Conjugation Invariant. *Source: PS §3.6, p. 71*
 
-^nd-thm-c15-7-11
+^nd-thm-c17-7-11
 
 - [ ] Q1 **[state]** State the result and why only the action is invariant.
 - [ ] Q2 The mass term: which theorem?
@@ -7962,13 +7962,13 @@ $U(\mathcal C)\hat{\mathcal L}(x)U(\mathcal C)^{-1} = \hat{\mathcal L}(x) - i\pa
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7, K2.
-> - Steps 1–5 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-11|§C15.7.11]] The Free Dirac Lagrangian Is Charge-Conjugation Invariant.
+> - Steps 1–5 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-11|§C17.7.11]] The Free Dirac Lagrangian Is Charge-Conjugation Invariant.
 
 ### [A] The spin operator in oscillator form ★★
 
-$\hat S^3 = \int\frac{d^3p}{(2\pi)^3}\frac{1}{2E_{\mathbf p}}\sum_{r,s}(\hat a^{r\dagger}\hat a^s\,u^{r\dagger}\frac12\Sigma^3u^s + \hat b^r\hat b^{s\dagger}\,v^{r\dagger}\frac12\Sigma^3v^s) + \hat S^3_{\rm pair}$; for momenta along $z$ the pair terms vanish and the coefficients reduce to $\xi^{r\dagger}\frac{\sigma^3}2\xi^s$, $\eta^{r\dagger}\frac{\sigma^3}2\eta^s$, see Theorem [[§C15.8 Physical Spin versus Wave-Function Spin#^thm-c15-8-1|§C15.8.1]] The Spin Operator in Oscillator Form. *Source: Lecture 12 (Oct 12), slide 16 ("Use orthogonality (not quite 'standard' due to insertion of $\Sigma$)"); transcript ("we check that") · PS §3.5, p. 61*
+$\hat S^3 = \int\frac{d^3p}{(2\pi)^3}\frac{1}{2E_{\mathbf p}}\sum_{r,s}(\hat a^{r\dagger}\hat a^s\,u^{r\dagger}\frac12\Sigma^3u^s + \hat b^r\hat b^{s\dagger}\,v^{r\dagger}\frac12\Sigma^3v^s) + \hat S^3_{\rm pair}$; for momenta along $z$ the pair terms vanish and the coefficients reduce to $\xi^{r\dagger}\frac{\sigma^3}2\xi^s$, $\eta^{r\dagger}\frac{\sigma^3}2\eta^s$, see Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-1|§C17.8.1]] The Spin Operator in Oscillator Form. *Source: Lecture 12 (Oct 12), slide 16 ("Use orthogonality (not quite 'standard' due to insertion of $\Sigma$)"); transcript ("we check that") · PS §3.5, p. 61*
 
-^nd-thm-c15-8-1
+^nd-thm-c17-8-1
 
 - [ ] Q1 **[state]** State the oscillator form for momenta along $z$.
 - [ ] Q2 Insert both expansions: which $x$-integrals identify $\mathbf q = \mathbf p$ and which $\mathbf q = -\mathbf p$?
@@ -7978,13 +7978,13 @@ $\hat S^3 = \int\frac{d^3p}{(2\pi)^3}\frac{1}{2E_{\mathbf p}}\sum_{r,s}(\hat a^{
 
 > [!tip]- Hints: route in the notes
 > - Technique: K10, K9.
-> - Steps 1–5 under Theorem [[§C15.8 Physical Spin versus Wave-Function Spin#^thm-c15-8-1|§C15.8.1]] The Spin Operator in Oscillator Form; other momenta [[§C15.8 Physical Spin versus Wave-Function Spin#^rem-c15-8-5|§C15.8, Remark: Other momenta, and why Ŝ alone is not enough]].
+> - Steps 1–5 under Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-1|§C17.8.1]] The Spin Operator in Oscillator Form; other momenta [[§C17.8 Physical Spin versus Wave-Function Spin#^rem-c17-8-5|§C17.8, Remark: Other momenta, and why Ŝ alone is not enough]].
 
 ### [A] The reordering sign in the spin operator ★★
 
-$\sum_{r,s}\hat b^r\hat b^{s\dagger}\eta^{r\dagger}\frac{\sigma^3}2\eta^s = -\sum_{r,s}\hat b^{s\dagger}\hat b^r\eta^{r\dagger}\frac{\sigma^3}2\eta^s$ with no constant ($\operatorname{tr}\sigma^3 = 0$); with $\eta^s = \xi^{-s}$, $s = 1$ contributes $+\frac12$ and $s = 2$ contributes $-\frac12$ for both species, see Theorem [[§C15.8 Physical Spin versus Wave-Function Spin#^thm-c15-8-2|§C15.8.2]] The Reordering Sign in the Spin Operator. *Source: Lecture 12 (Oct 12), slide 16 ("Operator order in the second term ⇒ interchange gives '−'") · PS §3.5, p. 61*
+$\sum_{r,s}\hat b^r\hat b^{s\dagger}\eta^{r\dagger}\frac{\sigma^3}2\eta^s = -\sum_{r,s}\hat b^{s\dagger}\hat b^r\eta^{r\dagger}\frac{\sigma^3}2\eta^s$ with no constant ($\operatorname{tr}\sigma^3 = 0$); with $\eta^s = \xi^{-s}$, $s = 1$ contributes $+\frac12$ and $s = 2$ contributes $-\frac12$ for both species, see Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-2|§C17.8.2]] The Reordering Sign in the Spin Operator. *Source: Lecture 12 (Oct 12), slide 16 ("Operator order in the second term ⇒ interchange gives '−'") · PS §3.5, p. 61*
 
-^nd-thm-c15-8-2
+^nd-thm-c17-8-2
 
 - [ ] Q1 **[state]** State the reordered antiparticle term and the final integrand of $\hat S^3$.
 - [ ] Q2 Reorder with the anticommutator: what is the constant, and why does it vanish?
@@ -7995,13 +7995,13 @@ $\sum_{r,s}\hat b^r\hat b^{s\dagger}\eta^{r\dagger}\frac{\sigma^3}2\eta^s = -\su
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–4 under Theorem [[§C15.8 Physical Spin versus Wave-Function Spin#^thm-c15-8-2|§C15.8.2]] The Reordering Sign in the Spin Operator; [[§C15.8 Physical Spin versus Wave-Function Spin#^rem-c15-8-4|§C15.8, Remark: Two minus signs, again]]; [[§C15.8 Physical Spin versus Wave-Function Spin#^cau-c15-8-1|§C15.8, Caution: A slip in the handwritten notes]].
+> - Steps 1–4 under Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-2|§C17.8.2]] The Reordering Sign in the Spin Operator; [[§C17.8 Physical Spin versus Wave-Function Spin#^rem-c17-8-4|§C17.8, Remark: Two minus signs, again]]; [[§C17.8 Physical Spin versus Wave-Function Spin#^cau-c17-8-1|§C17.8, Caution: A slip in the handwritten notes]].
 
 ### [A] Particle and antiparticle with label s have the same physical spin ★★
 
-With $\eta^s = \xi^{-s}$, $\hat J_z\hat a^{s\dagger}_{\mathbf 0}|0\rangle = \pm\frac12\hat a^{s\dagger}_{\mathbf 0}|0\rangle$ and $\hat J_z\hat b^{s\dagger}_{\mathbf 0}|0\rangle = \pm\frac12\hat b^{s\dagger}_{\mathbf 0}|0\rangle$ ($+$ for $s = 1$), although the antiparticle's wave-function spin is opposite, see Theorem [[§C15.8 Physical Spin versus Wave-Function Spin#^thm-c15-8-3|§C15.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin and Principle [[§C15.8 Physical Spin versus Wave-Function Spin#^pr-c15-8-4|§C15.8.4]] Physical Spin Is the Eigenvalue of an Operator. *Source: Lecture 12 (Oct 12), slides 14–16 · PS eq. (3.112) with (3.136)*
+With $\eta^s = \xi^{-s}$, $\hat J_z\hat a^{s\dagger}_{\mathbf 0}|0\rangle = \pm\frac12\hat a^{s\dagger}_{\mathbf 0}|0\rangle$ and $\hat J_z\hat b^{s\dagger}_{\mathbf 0}|0\rangle = \pm\frac12\hat b^{s\dagger}_{\mathbf 0}|0\rangle$ ($+$ for $s = 1$), although the antiparticle's wave-function spin is opposite, see Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-3|§C17.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin and Principle [[§C17.8 Physical Spin versus Wave-Function Spin#^pr-c17-8-4|§C17.8.4]] Physical Spin Is the Eigenvalue of an Operator. *Source: Lecture 12 (Oct 12), slides 14–16 · PS eq. (3.112) with (3.136)*
 
-^nd-thm-c15-8-3
+^nd-thm-c17-8-3
 
 - [ ] Q1 **[state]** State the result and the principle behind it.
 - [ ] Q2 Use the rest-frame formulas of the earlier $J_z$ computation: which matrix elements of $\frac{\sigma^3}2$ enter for particles and for antiparticles?
@@ -8011,13 +8011,13 @@ With $\eta^s = \xi^{-s}$, $\hat J_z\hat a^{s\dagger}_{\mathbf 0}|0\rangle = \pm\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–3 under Theorem [[§C15.8 Physical Spin versus Wave-Function Spin#^thm-c15-8-3|§C15.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin; Theorem [[§C8.4 Fermions, Fock Space and the Pauli Principle#^thm-c8-4-3|§C8.4.3]] Dirac Quanta Have Spin One-Half; [[§C15.8 Physical Spin versus Wave-Function Spin#^rem-c15-8-2|§C15.8, Remark: Why charge conjugation is consistent]], [[§C15.8 Physical Spin versus Wave-Function Spin#^rem-c15-8-3|§C15.8, Remark: No holes]].
+> - Steps 1–3 under Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-3|§C17.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin; Theorem [[§C8.4 Fermions, Fock Space and the Pauli Principle#^thm-c8-4-3|§C8.4.3]] Dirac Quanta Have Spin One-Half; [[§C17.8 Physical Spin versus Wave-Function Spin#^rem-c17-8-2|§C17.8, Remark: Why charge conjugation is consistent]], [[§C17.8 Physical Spin versus Wave-Function Spin#^rem-c17-8-3|§C17.8, Remark: No holes]].
 
 ### [A] Time reversal must be antilinear ★★
 
-If $U(\mathcal T)$ commutes with $\hat H$ and $U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = M\hat\psi(-t, \mathbf x)$, then $U(\mathcal T)$ is not linear; it conjugates numbers, $U(\mathcal T)cU(\mathcal T)^{-1} = c^{\ast}$, so $U(\mathcal T)e^{-i\hat Ht}U(\mathcal T)^{-1} = e^{i\hat Ht}$, see Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-1|§C15.9.1]] Time Reversal Must Be Antilinear. *Source: Lecture 12 (Oct 12), slide 21 · PS §3.6, p. 67, eq. (3.133)*
+If $U(\mathcal T)$ commutes with $\hat H$ and $U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = M\hat\psi(-t, \mathbf x)$, then $U(\mathcal T)$ is not linear; it conjugates numbers, $U(\mathcal T)cU(\mathcal T)^{-1} = c^{\ast}$, so $U(\mathcal T)e^{-i\hat Ht}U(\mathcal T)^{-1} = e^{i\hat Ht}$, see Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-1|§C17.9.1]] Time Reversal Must Be Antilinear. *Source: Lecture 12 (Oct 12), slide 21 · PS §3.6, p. 67, eq. (3.133)*
 
-^nd-thm-c15-9-1
+^nd-thm-c17-9-1
 
 - [ ] Q1 **[state]** State the result and the definition of an antilinear operator.
 - [ ] Q2 Write $\hat\psi(t, \mathbf x) = e^{i\hat Ht}\hat\psi(0, \mathbf x)e^{-i\hat Ht}$ and conjugate with a linear $U$ commuting with $\hat H$: which time do you get?
@@ -8027,13 +8027,13 @@ If $U(\mathcal T)$ commutes with $\hat H$ and $U(\mathcal T)\hat\psi(t, \mathbf 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
-> - Steps 1–4 under Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-1|§C15.9.1]] Time Reversal Must Be Antilinear; Definition [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^def-cb-21-3|§CB.21.3]] Antilinear Operator; [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^cau-c15-9-1|§C15.9, Caution: This goes against everything said so far]].
+> - Steps 1–4 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-1|§C17.9.1]] Time Reversal Must Be Antilinear; Definition [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^def-cb-21-3|§CB.21.3]] Antilinear Operator; [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^cau-c17-9-1|§C17.9, Caution: This goes against everything said so far]].
 
 ### [B] Time reversal is antiunitary; it conjugates every number ★
 
-If time reversal is a symmetry, $U(\mathcal T)$ is antiunitary, $\langle U\Psi_1, U\Psi_2\rangle = \langle\Psi_1, \Psi_2\rangle^{\ast}$; on operator expressions it conjugates every c-number coefficient, keeps operator order and preserves adjoints, see Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-2|§C15.9.2]] Time Reversal Is Antiunitary and Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-3|§C15.9.3]] Time Reversal Conjugates Every Number in the Field. *Source: PS §3.6, p. 67 · Lecture 12 (Oct 12), slide 21 ("Examples")*
+If time reversal is a symmetry, $U(\mathcal T)$ is antiunitary, $\langle U\Psi_1, U\Psi_2\rangle = \langle\Psi_1, \Psi_2\rangle^{\ast}$; on operator expressions it conjugates every c-number coefficient, keeps operator order and preserves adjoints, see Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-2|§C17.9.2]] Time Reversal Is Antiunitary and Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-3|§C17.9.3]] Time Reversal Conjugates Every Number in the Field. *Source: PS §3.6, p. 67 · Lecture 12 (Oct 12), slide 21 ("Examples")*
 
-^nd-thm-c15-9-3
+^nd-thm-c17-9-3
 
 - [ ] Q1 **[state]** Define antiunitary and state the three rules for conjugating expressions.
 - [ ] Q2 **[why]** Why does Wigner's theorem leave only "unitary or antiunitary", and why is unitary excluded?
@@ -8042,13 +8042,13 @@ If time reversal is a symmetry, $U(\mathcal T)$ is antiunitary, $\langle U\Psi_1
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–3 under Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-2|§C15.9.2]] Time Reversal Is Antiunitary; Theorem [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-16|§CB.21.16]] Conjugation by an Antiunitary Operator; Definition [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^def-cb-21-4|§CB.21.4]] Antiunitary Operator.
+> - Steps 1–3 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-2|§C17.9.2]] Time Reversal Is Antiunitary; Theorem [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-16|§CB.21.16]] Conjugation by an Antiunitary Operator; Definition [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^def-cb-21-4|§CB.21.4]] Antiunitary Operator.
 
 ### [A] The matrix γ¹γ³ ★★ [class exercise, Lecture 12]
 
-In the chiral basis $\gamma^1\gamma^3 = \operatorname{diag}(i\sigma^2, i\sigma^2)$, real; $(\gamma^1\gamma^3)^2 = -\mathbb 1$, $(\gamma^1\gamma^3)^\dagger = \gamma^3\gamma^1 = (\gamma^1\gamma^3)^{-1}$; it commutes with $\gamma^0$, $\gamma^2$ and anticommutes with $\gamma^1$, $\gamma^3$; $(\gamma^\mu)^{\ast}\gamma^1\gamma^3 = \gamma^1\gamma^3\gamma_\mu$, see Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-4|§C15.9.4]] The Matrix γ¹γ³. *Source: Lecture 12 (Oct 12), slides 20, 23; transcript ("We have to go and check. What about i's and all that? Yup, it turns out that just works")*
+In the chiral basis $\gamma^1\gamma^3 = \operatorname{diag}(i\sigma^2, i\sigma^2)$, real; $(\gamma^1\gamma^3)^2 = -\mathbb 1$, $(\gamma^1\gamma^3)^\dagger = \gamma^3\gamma^1 = (\gamma^1\gamma^3)^{-1}$; it commutes with $\gamma^0$, $\gamma^2$ and anticommutes with $\gamma^1$, $\gamma^3$; $(\gamma^\mu)^{\ast}\gamma^1\gamma^3 = \gamma^1\gamma^3\gamma_\mu$, see Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-4|§C17.9.4]] The Matrix γ¹γ³. *Source: Lecture 12 (Oct 12), slides 20, 23; transcript ("We have to go and check. What about i's and all that? Yup, it turns out that just works")*
 
-^nd-thm-c15-9-4
+^nd-thm-c17-9-4
 
 - [ ] Q1 **[state]** State the four parts.
 - [ ] Q2 **[class exercise]** Multiply the off-diagonal blocks of $\gamma^1$ and $\gamma^3$ and check the $i$'s: which block-diagonal matrix results, and is it real?
@@ -8058,13 +8058,13 @@ In the chiral basis $\gamma^1\gamma^3 = \operatorname{diag}(i\sigma^2, i\sigma^2
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5.
-> - Steps 1–4 under Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-4|§C15.9.4]] The Matrix γ¹γ³.
+> - Steps 1–4 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-4|§C17.9.4]] The Matrix γ¹γ³.
 
 ### [A] Time reversal on the spinors u and v ★★ [class exercise, Lecture 12]
 
-$u^s(p)^{\ast} = \gamma^1\gamma^3u^{-s}(\tilde p)$ and $v^s(p)^{\ast} = \gamma^1\gamma^3v^{-s}(\tilde p)$ (with $\eta^s = \xi^{-s}$): flipped momentum and flipped spin, see Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-5|§C15.9.5]] Time Reversal on the Positive-Frequency Spinors and Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-6|§C15.9.6]] Time Reversal on the Negative-Frequency Spinors. *Source: Lecture 12 (Oct 12), slide 20 ("The first step copied from analysis of charge conjugation"; "Similarly $v^s(p)^{\ast} = \gamma^1\gamma^3v^{-s}(\tilde p)$") · PS §3.6, p. 68*
+$u^s(p)^{\ast} = \gamma^1\gamma^3u^{-s}(\tilde p)$ and $v^s(p)^{\ast} = \gamma^1\gamma^3v^{-s}(\tilde p)$ (with $\eta^s = \xi^{-s}$): flipped momentum and flipped spin, see Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-5|§C17.9.5]] Time Reversal on the Positive-Frequency Spinors and Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-6|§C17.9.6]] Time Reversal on the Negative-Frequency Spinors. *Source: Lecture 12 (Oct 12), slide 20 ("The first step copied from analysis of charge conjugation"; "Similarly $v^s(p)^{\ast} = \gamma^1\gamma^3v^{-s}(\tilde p)$") · PS §3.6, p. 68*
 
-^nd-thm-c15-9-5
+^nd-thm-c17-9-5
 
 - [ ] Q1 **[state]** State both relations.
 - [ ] Q2 Copy the first steps of the charge-conjugation computation for $u^s(p)^{\ast}$: what column do you reach?
@@ -8074,13 +8074,13 @@ $u^s(p)^{\ast} = \gamma^1\gamma^3u^{-s}(\tilde p)$ and $v^s(p)^{\ast} = \gamma^1
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K5.
-> - Steps 1–3 under Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-5|§C15.9.5]] Time Reversal on the Positive-Frequency Spinors, 1–4 under Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-6|§C15.9.6]] Time Reversal on the Negative-Frequency Spinors; $J$ of Theorem [[§C15.6 Charge Conjugation on Oscillators and Spinors#^thm-c15-6-3|§C15.6.3]] Conjugation Reverses the Spin of a Two-Spinor.
+> - Steps 1–3 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-5|§C17.9.5]] Time Reversal on the Positive-Frequency Spinors, 1–4 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-6|§C17.9.6]] Time Reversal on the Negative-Frequency Spinors; $J$ of Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-3|§C17.6.3]] Conjugation Reverses the Spin of a Two-Spinor.
 
 ### [A] Time reversal on the Dirac field ★★
 
-$U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = \gamma^1\gamma^3\hat\psi(-t, \mathbf x)$, i.e. $\gamma^1\gamma^3\hat\psi(x_T)$, see Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-7|§C15.9.7]] Time Reversal on the Dirac Field. *Source: Lecture 12 (Oct 12), slide 22 · PS eq. (3.139) (with $-\gamma^1\gamma^3$)*
+$U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = \gamma^1\gamma^3\hat\psi(-t, \mathbf x)$, i.e. $\gamma^1\gamma^3\hat\psi(x_T)$, see Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-7|§C17.9.7]] Time Reversal on the Dirac Field. *Source: Lecture 12 (Oct 12), slide 22 · PS eq. (3.139) (with $-\gamma^1\gamma^3$)*
 
-^nd-thm-c15-9-7
+^nd-thm-c17-9-7
 
 - [ ] Q1 **[state]** State the law.
 - [ ] Q2 Act antilinearly on the expansion: what happens to the operators, the spinors and the exponentials?
@@ -8092,13 +8092,13 @@ $U(\mathcal T)\hat\psi(t, \mathbf x)U(\mathcal T)^{-1} = \gamma^1\gamma^3\hat\ps
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K9.
-> - Steps 1–6 under Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-7|§C15.9.7]] Time Reversal on the Dirac Field; [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^cau-c15-9-2|§C15.9, Caution: Slide 22's antiparticle term]].
+> - Steps 1–6 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-7|§C17.9.7]] Time Reversal on the Dirac Field; [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^cau-c17-9-2|§C17.9, Caution: Slide 22's antiparticle term]].
 
 ### [B] Time reversal on ψ̄ and on a general bilinear ★
 
-$U(\mathcal T)\hat{\bar\psi}(t, \mathbf x)U(\mathcal T)^{-1} = \hat{\bar\psi}(-t, \mathbf x)\gamma^3\gamma^1$ and $U(\mathcal T)\hat{\bar\psi}\Gamma\hat\psi(x)U(\mathcal T)^{-1} = \hat{\bar\psi}(x_T)\gamma^3\gamma^1\Gamma^{\ast}\gamma^1\gamma^3\hat\psi(x_T)$, see Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-8|§C15.9.8]] Time Reversal on the Dirac Conjugate Field and Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-2|§C15.10.2]] Time Reversal on a General Bilinear. *Source: Lecture 12 (Oct 12), slide 22 ("adjoint and then right multiplication by $\gamma^0$") · PS eq. (3.140), p. 69*
+$U(\mathcal T)\hat{\bar\psi}(t, \mathbf x)U(\mathcal T)^{-1} = \hat{\bar\psi}(-t, \mathbf x)\gamma^3\gamma^1$ and $U(\mathcal T)\hat{\bar\psi}\Gamma\hat\psi(x)U(\mathcal T)^{-1} = \hat{\bar\psi}(x_T)\gamma^3\gamma^1\Gamma^{\ast}\gamma^1\gamma^3\hat\psi(x_T)$, see Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-8|§C17.9.8]] Time Reversal on the Dirac Conjugate Field and Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-2|§C17.10.2]] Time Reversal on a General Bilinear. *Source: Lecture 12 (Oct 12), slide 22 ("adjoint and then right multiplication by $\gamma^0$") · PS eq. (3.140), p. 69*
 
-^nd-thm-c15-10-2
+^nd-thm-c17-10-2
 
 - [ ] Q1 **[state]** State both laws.
 - [ ] Q2 Take the adjoint of the field law: why is $(\gamma^1\gamma^3)^\dagger = \gamma^3\gamma^1$, and why does it pass $\gamma^0$?
@@ -8107,21 +8107,21 @@ $U(\mathcal T)\hat{\bar\psi}(t, \mathbf x)U(\mathcal T)^{-1} = \hat{\bar\psi}(-t
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7, K15.
-> - Steps 1–2 under Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-8|§C15.9.8]] Time Reversal on the Dirac Conjugate Field, 1–3 under Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-2|§C15.10.2]] Time Reversal on a General Bilinear.
+> - Steps 1–2 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-8|§C17.9.8]] Time Reversal on the Dirac Conjugate Field, 1–3 under Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-2|§C17.10.2]] Time Reversal on a General Bilinear.
 
 ### [PS] Pseudoscalar and vector under time reversal ★★
 
-$\mathsf P \to -\mathsf P(x_T)$ and $\mathsf V^\mu \to \mathcal P^\mu{}_\nu\mathsf V^\nu(x_T)$ under $U(\mathcal T)$, see Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-4|§C15.10.4]] The Pseudoscalar Bilinear Changes Sign under Time Reversal and Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-1|§C15.10.1]] The Vector Current under Time Reversal. *Source: Lecture 12 (Oct 12), slide 23 ($\mathsf V^\mu$) · Problem Set 7, Problem 2(c) · PS eq. (3.142)*
+$\mathsf P \to -\mathsf P(x_T)$ and $\mathsf V^\mu \to \mathcal P^\mu{}_\nu\mathsf V^\nu(x_T)$ under $U(\mathcal T)$, see Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-4|§C17.10.4]] The Pseudoscalar Bilinear Changes Sign under Time Reversal and Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-1|§C17.10.1]] The Vector Current under Time Reversal. *Source: Lecture 12 (Oct 12), slide 23 ($\mathsf V^\mu$) · Problem Set 7, Problem 2(c) · PS eq. (3.142)*
 
-^nd-thm-c15-10-1
+^nd-thm-c17-10-1
 
 → drilled as [[PHY 513 PS Drill#^ps7-2-c|PS7.2(c)]]
 
 ### [B] Scalar, axial vector and tensor under time reversal ★
 
-$\mathsf S \to +\mathsf S(x_T)$, $\mathsf A^\mu \to +\mathcal P^\mu{}_\nu\mathsf A^\nu(x_T)$, $\mathsf T^{\mu\nu} \to -\mathcal P^\mu{}_\rho\mathcal P^\nu{}_\sigma\mathsf T^{\rho\sigma}(x_T)$, see Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-3|§C15.10.3]] The Scalar Bilinear Is Time-Reversal Invariant, Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-5|§C15.10.5]] The Axial Vector under Time Reversal, Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-6|§C15.10.6]] The Tensor Bilinear under Time Reversal. *Source: the user's notes Ch. 12 ("the rest", filled in) · PS table p. 71 · Yu (9.221)–(9.225)*
+$\mathsf S \to +\mathsf S(x_T)$, $\mathsf A^\mu \to +\mathcal P^\mu{}_\nu\mathsf A^\nu(x_T)$, $\mathsf T^{\mu\nu} \to -\mathcal P^\mu{}_\rho\mathcal P^\nu{}_\sigma\mathsf T^{\rho\sigma}(x_T)$, see Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-3|§C17.10.3]] The Scalar Bilinear Is Time-Reversal Invariant, Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-5|§C17.10.5]] The Axial Vector under Time Reversal, Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-6|§C17.10.6]] The Tensor Bilinear under Time Reversal. *Source: the user's notes Ch. 12 ("the rest", filled in) · PS table p. 71 · Yu (9.221)–(9.225)*
 
-^nd-thm-c15-10-5
+^nd-thm-c17-10-5
 
 - [ ] Q1 **[state]** State the three results with their points.
 - [ ] Q2 Axial vector: insert $\gamma^1\gamma^3\gamma^3\gamma^1 = \mathbb 1$ between $(\gamma^\mu)^{\ast}$ and $\gamma^5$; what does $\gamma^5$ do with $\gamma^1\gamma^3$, and is $\gamma^5$ real?
@@ -8130,13 +8130,13 @@ $\mathsf S \to +\mathsf S(x_T)$, $\mathsf A^\mu \to +\mathcal P^\mu{}_\nu\mathsf
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7, K5.
-> - Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-3|§C15.10.3]] The Scalar Bilinear Is Time-Reversal Invariant; steps 1–3 under Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-5|§C15.10.5]] The Axial Vector under Time Reversal and Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-6|§C15.10.6]] The Tensor Bilinear under Time Reversal.
+> - Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-3|§C17.10.3]] The Scalar Bilinear Is Time-Reversal Invariant; steps 1–3 under Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-5|§C17.10.5]] The Axial Vector under Time Reversal and Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-6|§C17.10.6]] The Tensor Bilinear under Time Reversal.
 
 ### [B] The free Dirac Lagrangian is T invariant ★
 
-$U(\mathcal T)\hat{\mathcal L}(t, \mathbf x)U(\mathcal T)^{-1} = \hat{\mathcal L}(-t, \mathbf x)$ and the action is invariant, see Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-7|§C15.10.7]] The Free Dirac Lagrangian Is Time-Reversal Invariant. *Source: PS §3.6, p. 71*
+$U(\mathcal T)\hat{\mathcal L}(t, \mathbf x)U(\mathcal T)^{-1} = \hat{\mathcal L}(-t, \mathbf x)$ and the action is invariant, see Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-7|§C17.10.7]] The Free Dirac Lagrangian Is Time-Reversal Invariant. *Source: PS §3.6, p. 71*
 
-^nd-thm-c15-10-7
+^nd-thm-c17-10-7
 
 - [ ] Q1 **[state]** State the result.
 - [ ] Q2 The derivative of the transformed field: which components of $\partial_\mu$ change sign under $t \to -t$?
@@ -8145,13 +8145,13 @@ $U(\mathcal T)\hat{\mathcal L}(t, \mathbf x)U(\mathcal T)^{-1} = \hat{\mathcal L
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7, K2.
-> - Steps 1–4 under Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-7|§C15.10.7]] The Free Dirac Lagrangian Is Time-Reversal Invariant.
+> - Steps 1–4 under Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-7|§C17.10.7]] The Free Dirac Lagrangian Is Time-Reversal Invariant.
 
 ### [B] Time reversal twice is −1 on fermions ★
 
-$U(\mathcal T)^2\hat a^s_{\mathbf p}U(\mathcal T)^{-2} = -\hat a^s_{\mathbf p}$ (likewise $\hat b$), so $U(\mathcal T)^2 = (-1)^{\hat N_a + \hat N_b}$; on the complex scalar $U(\mathcal T)^2 = \mathbb 1$, see ★ Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-10|§C15.9.10]] Time Reversal Twice Is −1 on Fermions and [[§C15.12 C, T and CPT for the Complex Scalar Field#^rem-c15-12-1|§C15.12, Remark: Time reversal twice is +1 on the scalar field]]. *Source: PS §3.6, p. 68 ("two successive spin flips return a spin to $(-1)$ times the original state")*
+$U(\mathcal T)^2\hat a^s_{\mathbf p}U(\mathcal T)^{-2} = -\hat a^s_{\mathbf p}$ (likewise $\hat b$), so $U(\mathcal T)^2 = (-1)^{\hat N_a + \hat N_b}$; on the complex scalar $U(\mathcal T)^2 = \mathbb 1$, see ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions and [[§C17.12 C, T and CPT for the Complex Scalar Field#^rem-c17-12-1|§C17.12, Remark: Time reversal twice is +1 on the scalar field]]. *Source: PS §3.6, p. 68 ("two successive spin flips return a spin to $(-1)$ times the original state")*
 
-^nd-thm-c15-9-10
+^nd-thm-c17-9-10
 
 - [ ] Q1 **[state]** State the result.
 - [ ] Q2 Apply the definition twice for $s = 1$ and for $s = 2$ using the label rule.
@@ -8161,13 +8161,13 @@ $U(\mathcal T)^2\hat a^s_{\mathbf p}U(\mathcal T)^{-2} = -\hat a^s_{\mathbf p}$ 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–3 under ★ Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-10|§C15.9.10]] Time Reversal Twice Is −1 on Fermions; Kramers degeneracy (★, beyond the course): [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^rem-c15-9-3|§C15.9, ★ Remark: Kramers degeneracy]].
+> - Steps 1–3 under ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions; Kramers degeneracy (★, beyond the course): [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^rem-c17-9-3|§C17.9, ★ Remark: Kramers degeneracy]].
 
 ### [B] The three matrices multiply to γ⁵ ★
 
-$\gamma^0(-i\gamma^2)(\gamma^1\gamma^3) = \gamma^5$ and $\gamma^1\gamma^3\gamma^0(-i\gamma^2) = \gamma^5$; in any order the product is $\pm\gamma^5$, see Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-1|§C15.11.1]] The Three Matrices Multiply to γ⁵. *Source: Lecture 12 (Oct 12), transcript ("if you multiply them together, you get gamma five")*
+$\gamma^0(-i\gamma^2)(\gamma^1\gamma^3) = \gamma^5$ and $\gamma^1\gamma^3\gamma^0(-i\gamma^2) = \gamma^5$; in any order the product is $\pm\gamma^5$, see Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-1|§C17.11.1]] The Three Matrices Multiply to γ⁵. *Source: Lecture 12 (Oct 12), transcript ("if you multiply them together, you get gamma five")*
 
-^nd-thm-c15-11-1
+^nd-thm-c17-11-1
 
 - [ ] Q1 **[state]** State the two products.
 - [ ] Q2 Reorder $\gamma^0\gamma^2\gamma^1\gamma^3$ to $\gamma^0\gamma^1\gamma^2\gamma^3$: how many exchanges, which sign?
@@ -8176,13 +8176,13 @@ $\gamma^0(-i\gamma^2)(\gamma^1\gamma^3) = \gamma^5$ and $\gamma^1\gamma^3\gamma^
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5.
-> - Steps 1–3 under Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-1|§C15.11.1]] The Three Matrices Multiply to γ⁵; [[§C15.11 CPT and the CPT Theorem#^rem-c15-11-1|§C15.11, Remark: Each γ once]].
+> - Steps 1–3 under Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-1|§C17.11.1]] The Three Matrices Multiply to γ⁵; [[§C17.11 CPT and the CPT Theorem#^rem-c17-11-1|§C17.11, Remark: Each γ once]].
 
 ### [B] Θ is antiunitary ★
 
-$\Theta$ is antiunitary with $\Theta^{-1} = U(\mathcal T)^{-1}U(\mathcal P)^{-1}U(\mathcal C)^{-1}$ and $\Theta c\Theta^{-1} = c^{\ast}$, see Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-2|§C15.11.2]] Θ Is Antiunitary. *Source: the user's notes Ch. 12 · Yu (9.320)–(9.322)*
+$\Theta$ is antiunitary with $\Theta^{-1} = U(\mathcal T)^{-1}U(\mathcal P)^{-1}U(\mathcal C)^{-1}$ and $\Theta c\Theta^{-1} = c^{\ast}$, see Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-2|§C17.11.2]] Θ Is Antiunitary. *Source: the user's notes Ch. 12 · Yu (9.320)–(9.322)*
 
-^nd-thm-c15-11-2
+^nd-thm-c17-11-2
 
 - [ ] Q1 **[state]** State the result.
 - [ ] Q2 **[why]** Why is a product of one antiunitary and two unitary operators antiunitary?
@@ -8190,21 +8190,21 @@ $\Theta$ is antiunitary with $\Theta^{-1} = U(\mathcal T)^{-1}U(\mathcal P)^{-1}
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–3 under Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-2|§C15.11.2]] Θ Is Antiunitary.
+> - Steps 1–3 under Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-2|§C17.11.2]] Θ Is Antiunitary.
 
 ### [PS] CPT on the Dirac field ★★
 
-$\Theta\hat\psi(x)\Theta^{-1} = \eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$: multiplication by $\gamma^5$, a star and $x \to -x$, see Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-3|§C15.11.3]] CPT on the Dirac Field. *Source: Lecture 12 (Oct 12), transcript · Problem Set 7, Problem 3*
+$\Theta\hat\psi(x)\Theta^{-1} = \eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$: multiplication by $\gamma^5$, a star and $x \to -x$, see Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-3|§C17.11.3]] CPT on the Dirac Field. *Source: Lecture 12 (Oct 12), transcript · Problem Set 7, Problem 3*
 
-^nd-thm-c15-11-3
+^nd-thm-c17-11-3
 
 → drilled as [[PHY 513 PS Drill#^ps7-3|PS7.3]]
 
 ### [A] CPT in another order ★ [class exercise, Lecture 12]
 
-$\Theta' \equiv U(\mathcal T)U(\mathcal P)U(\mathcal C)$ (first $\mathcal C$) gives $\Theta'\hat\psi(x)\Theta'^{-1} = -\eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$, the same up to a sign, see Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-4|§C15.11.4]] CPT in Another Order. *Source: Lecture 12 (Oct 12), slide 24 ("first T, then P, then C — although in fact any order will do"; stated, not shown) · the user's notes Ch. 12*
+$\Theta' \equiv U(\mathcal T)U(\mathcal P)U(\mathcal C)$ (first $\mathcal C$) gives $\Theta'\hat\psi(x)\Theta'^{-1} = -\eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$, the same up to a sign, see Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-4|§C17.11.4]] CPT in Another Order. *Source: Lecture 12 (Oct 12), slide 24 ("first T, then P, then C — although in fact any order will do"; stated, not shown) · the user's notes Ch. 12*
 
-^nd-thm-c15-11-4
+^nd-thm-c17-11-4
 
 - [ ] Q1 **[state]** State the result and what "any order will do" means.
 - [ ] Q2 $C$ first: write the result componentwise as adjoints of $\hat\psi_b$.
@@ -8214,13 +8214,13 @@ $\Theta' \equiv U(\mathcal T)U(\mathcal P)U(\mathcal C)$ (first $\mathcal C$) gi
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K5.
-> - Steps 1–5 under Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-4|§C15.11.4]] CPT in Another Order; [[§C15.11 CPT and the CPT Theorem#^cau-c15-11-1|§C15.11, Caution: The transposed adjoint in CPT]].
+> - Steps 1–5 under Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-4|§C17.11.4]] CPT in Another Order; [[§C17.11 CPT and the CPT Theorem#^cau-c17-11-1|§C17.11, Caution: The transposed adjoint in CPT]].
 
 ### [B] The bilinears under C, P, T and CPT ★
 
-One table: $C$ at $x$, $P$ at $\tilde x$, $T$ at $x_T$, $CPT$ at $-x$; under $\Theta$ a bilinear with $n$ Lorentz indices is multiplied by $(-1)^n$, a derivative counting as an index, see Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|§C15.11.5]] The Bilinears under C, P, T and CPT. *Source: PS §3.6, table on p. 71 · Problem Set 7, Problem 2 (parts) · the user's notes Ch. 12*
+One table: $C$ at $x$, $P$ at $\tilde x$, $T$ at $x_T$, $CPT$ at $-x$; under $\Theta$ a bilinear with $n$ Lorentz indices is multiplied by $(-1)^n$, a derivative counting as an index, see Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-5|§C17.11.5]] The Bilinears under C, P, T and CPT. *Source: PS §3.6, table on p. 71 · Problem Set 7, Problem 2 (parts) · the user's notes Ch. 12*
 
-^nd-thm-c15-11-5
+^nd-thm-c17-11-5
 
 - [ ] Q1 **[state]** Reproduce the table for $\mathsf S$, $\mathsf P$, $\mathsf V^\mu$, $\mathsf A^\mu$, $\mathsf T^{\mu\nu}$ and $\partial_\mu$, with the points.
 - [ ] Q2 Compose the columns in the order first $T$, then $P$, then $C$: why do the factors $\mathcal P^\mu{}_\nu$ cancel in pairs?
@@ -8230,13 +8230,13 @@ One table: $C$ at $x$, $P$ at $\tilde x$, $T$ at $x_T$, $CPT$ at $-x$; under $\T
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7, K15.
-> - Steps 1–5 under Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|§C15.11.5]] The Bilinears under C, P, T and CPT; register row "Bilinears under C, P, T, CPT".
+> - Steps 1–5 under Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-5|§C17.11.5]] The Bilinears under C, P, T and CPT; register row "Bilinears under C, P, T, CPT".
 
 ### [A] The axial vector under CPT ★★
 
-$\mathsf A^\mu(t, \mathbf x) \to \mathsf A_\mu(-t, \mathbf x) \to -\mathsf A^\mu(-t, -\mathbf x) \to -\mathsf A^\mu(-t, -\mathbf x)$, so $\Theta\mathsf A^\mu(x)\Theta^{-1} = -\mathsf A^\mu(-x)$; vector indices always give a sign, see Example [[§C15.11 CPT and the CPT Theorem#^ex-c15-11-1|§C15.11.1]] The Axial Vector under CPT. *Source: Lecture 12 (Oct 12), slide 25*
+$\mathsf A^\mu(t, \mathbf x) \to \mathsf A_\mu(-t, \mathbf x) \to -\mathsf A^\mu(-t, -\mathbf x) \to -\mathsf A^\mu(-t, -\mathbf x)$, so $\Theta\mathsf A^\mu(x)\Theta^{-1} = -\mathsf A^\mu(-x)$; vector indices always give a sign, see Example [[§C17.11 CPT and the CPT Theorem#^ex-c17-11-1|§C17.11.1]] The Axial Vector under CPT. *Source: Lecture 12 (Oct 12), slide 25*
 
-^nd-ex-c15-11-1
+^nd-ex-c17-11-1
 
 - [ ] Q1 **[state]** State the three steps and the result.
 - [ ] Q2 The $T$ step: which theorem, and why do its components match slide 25's $\mathsf A_\mu(-t, \mathbf x)$?
@@ -8246,13 +8246,13 @@ $\mathsf A^\mu(t, \mathbf x) \to \mathsf A_\mu(-t, \mathbf x) \to -\mathsf A^\mu
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K2.
-> - The example's computation; Theorem [[§C15.10 Fermion Bilinears under Time Reversal#^thm-c15-10-5|§C15.10.5]] The Axial Vector under Time Reversal, Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-4|§C15.4.4]] The Sixteen Bilinears under Parity, Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-9|§C15.7.9]] The Axial Vector Is Charge-Conjugation Invariant.
+> - The example's computation; Theorem [[§C17.10 Fermion Bilinears under Time Reversal#^thm-c17-10-5|§C17.10.5]] The Axial Vector under Time Reversal, Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-4|§C17.4.4]] The Sixteen Bilinears under Parity, Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-9|§C17.7.9]] The Axial Vector Is Charge-Conjugation Invariant.
 
 ### [A] The CPT theorem and the idea of proof ★★
 
-Every local, Lorentz-invariant QFT (finitely many fields and derivatives) with a Hermitian Lagrangian has $\Theta\hat{\mathcal L}(x)\Theta^{-1} = \hat{\mathcal L}(-x)$ and an invariant action; idea: $\Theta$ reverses the whole four-vector and gives $(-1)^n$ per bilinear with $n$ indices, so contracted terms are invariant, see Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-6|§C15.11.6]] The CPT Theorem. *Source: Lecture 12 (Oct 12), slides 24–25 ("Idea of proof: invariance under 4-vector inversion $x \to -x$"; "Full proof of CPT theorem: consider all possible terms") · PS §3.6, p. 71*
+Every local, Lorentz-invariant QFT (finitely many fields and derivatives) with a Hermitian Lagrangian has $\Theta\hat{\mathcal L}(x)\Theta^{-1} = \hat{\mathcal L}(-x)$ and an invariant action; idea: $\Theta$ reverses the whole four-vector and gives $(-1)^n$ per bilinear with $n$ indices, so contracted terms are invariant, see Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-6|§C17.11.6]] The CPT Theorem. *Source: Lecture 12 (Oct 12), slides 24–25 ("Idea of proof: invariance under 4-vector inversion $x \to -x$"; "Full proof of CPT theorem: consider all possible terms") · PS §3.6, p. 71*
 
-^nd-thm-c15-11-6
+^nd-thm-c17-11-6
 
 - [ ] Q1 **[state]** State the theorem with its hypotheses, and what "local" means on slide 24.
 - [ ] Q2 What does $\Theta$ do to the Dirac field and to its argument?
@@ -8263,37 +8263,37 @@ Every local, Lorentz-invariant QFT (finitely many fields and derivatives) with a
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14 (Lorentz-invariance argument).
-> - Idea-of-proof steps 1–5 under Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-6|§C15.11.6]] The CPT Theorem; [[§C15.11 CPT and the CPT Theorem#^cau-c15-11-2|§C15.11, Caution: "Tensor = gravity is not"]]; [[§C15.11 CPT and the CPT Theorem#^rem-c15-11-2|§C15.11, Remark: Consequences of the CPT theorem, and the status of the discrete symmetries]]. The ★ derivation ($x \to -x$ as a complex Lorentz transformation) is beyond the lecture.
+> - Idea-of-proof steps 1–5 under Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-6|§C17.11.6]] The CPT Theorem; [[§C17.11 CPT and the CPT Theorem#^cau-c17-11-2|§C17.11, Caution: "Tensor = gravity is not"]]; [[§C17.11 CPT and the CPT Theorem#^rem-c17-11-2|§C17.11, Remark: Consequences of the CPT theorem, and the status of the discrete symmetries]]. The ★ derivation ($x \to -x$ as a complex Lorentz transformation) is beyond the lecture.
 
 ### [PS] CPT invariance of a Hermitian local Lorentz scalar (qualitative) ★
 
-Any Hermitian, local, Lorentz-scalar operator built from a Dirac field, a complex scalar and their conjugates satisfies $\Theta\hat O(x)\Theta^{-1} = \hat O(-x)$, see Example [[§C15.11 CPT and the CPT Theorem#^ex-c15-11-2|§C15.11.2]] Why a Hermitian, Local Lorentz Scalar Is CPT Invariant (a Qualitative Argument). *Source: Problem Set 7, Problem 4(c)*
+Any Hermitian, local, Lorentz-scalar operator built from a Dirac field, a complex scalar and their conjugates satisfies $\Theta\hat O(x)\Theta^{-1} = \hat O(-x)$, see Example [[§C17.11 CPT and the CPT Theorem#^ex-c17-11-2|§C17.11.2]] Why a Hermitian, Local Lorentz Scalar Is CPT Invariant (a Qualitative Argument). *Source: Problem Set 7, Problem 4(c)*
 
-^nd-ex-c15-11-2
+^nd-ex-c17-11-2
 
 → drilled as [[PHY 513 PS Drill#^ps7-4-c|PS7.4(c)]]
 
 ### [PS] C and T on the complex scalar field ★
 
-$U(\mathcal C)\hat\phi(x)U(\mathcal C)^{-1} = \hat\phi^\dagger(x)$ from $\hat a \leftrightarrow \hat b$; $U(\mathcal T)\hat\phi(t, \mathbf x)U(\mathcal T)^{-1} = \hat\phi(-t, \mathbf x)$ from $\hat a_{\mathbf p} \to \hat a_{-\mathbf p}$ with $U(\mathcal T)$ antiunitary, see Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-1|§C15.12.1]] Charge Conjugation on the Complex Scalar Field and Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-2|§C15.12.2]] Time Reversal on the Complex Scalar Field. *Source: Problem Set 7, Problem 4(a) (PS Problem 3.7)*
+$U(\mathcal C)\hat\phi(x)U(\mathcal C)^{-1} = \hat\phi^\dagger(x)$ from $\hat a \leftrightarrow \hat b$; $U(\mathcal T)\hat\phi(t, \mathbf x)U(\mathcal T)^{-1} = \hat\phi(-t, \mathbf x)$ from $\hat a_{\mathbf p} \to \hat a_{-\mathbf p}$ with $U(\mathcal T)$ antiunitary, see Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-1|§C17.12.1]] Charge Conjugation on the Complex Scalar Field and Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-2|§C17.12.2]] Time Reversal on the Complex Scalar Field. *Source: Problem Set 7, Problem 4(a) (PS Problem 3.7)*
 
-^nd-thm-c15-12-1
+^nd-thm-c17-12-1
 
 → drilled as [[PHY 513 PS Drill#^ps7-4-a|PS7.4(a)]]
 
 ### [PS] The U(1) current of the complex scalar under P, C and T ★
 
-$\hat j^\mu \to +\mathcal P^\mu{}_\nu\hat j^\nu(\tilde x)$ under $P$, $-\hat j^\mu(x)$ under $C$, $+\mathcal P^\mu{}_\nu\hat j^\nu(x_T)$ under $T$, see Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-4|§C15.12.4]] The U(1) Current under P, C and T. *Source: Problem Set 7, Problem 4(b)*
+$\hat j^\mu \to +\mathcal P^\mu{}_\nu\hat j^\nu(\tilde x)$ under $P$, $-\hat j^\mu(x)$ under $C$, $+\mathcal P^\mu{}_\nu\hat j^\nu(x_T)$ under $T$, see Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] The U(1) Current under P, C and T. *Source: Problem Set 7, Problem 4(b)*
 
-^nd-thm-c15-12-4
+^nd-thm-c17-12-4
 
 → drilled as [[PHY 513 PS Drill#^ps7-4-b|PS7.4(b)]]
 
 ### [B] C and T on the scalar's derivatives and Lagrangian; CPT on the scalar ★
 
-$U(\mathcal C)\partial^\mu\hat\phi U(\mathcal C)^{-1} = \partial^\mu\hat\phi^\dagger$, $U(\mathcal T)\partial^\mu\hat\phi(x)U(\mathcal T)^{-1} = -\mathcal P^\mu{}_\nu(\partial^\nu\hat\phi)(x_T)$; the free complex Lagrangian is $C$ and $T$ invariant; $\Theta\hat\phi(x)\Theta^{-1} = \hat\phi^\dagger(-x)$ and each derivative index gives $-1$, see Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-3|§C15.12.3]] Charge Conjugation and Time Reversal on the Derivatives, Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-5|§C15.12.5]] The Free Complex Scalar Lagrangian Is C and T Invariant, Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-6|§C15.12.6]] CPT on the Complex Scalar Field. *Source: the user's notes (with Problem Set 7, Problem 4) · Yu §9.1*
+$U(\mathcal C)\partial^\mu\hat\phi U(\mathcal C)^{-1} = \partial^\mu\hat\phi^\dagger$, $U(\mathcal T)\partial^\mu\hat\phi(x)U(\mathcal T)^{-1} = -\mathcal P^\mu{}_\nu(\partial^\nu\hat\phi)(x_T)$; the free complex Lagrangian is $C$ and $T$ invariant; $\Theta\hat\phi(x)\Theta^{-1} = \hat\phi^\dagger(-x)$ and each derivative index gives $-1$, see Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-3|§C17.12.3]] Charge Conjugation and Time Reversal on the Derivatives, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The Free Complex Scalar Lagrangian Is C and T Invariant, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-6|§C17.12.6]] CPT on the Complex Scalar Field. *Source: the user's notes (with Problem Set 7, Problem 4) · Yu §9.1*
 
-^nd-thm-c15-12-6
+^nd-thm-c17-12-6
 
 - [ ] Q1 **[state]** State the derivative rules under $C$ and $T$ and the $CPT$ law of the scalar field.
 - [ ] Q2 Why does the time derivative change sign under $T$ while the space derivatives do not?
@@ -8303,7 +8303,7 @@ $U(\mathcal C)\partial^\mu\hat\phi U(\mathcal C)^{-1} = \partial^\mu\hat\phi^\da
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K2.
-> - Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-3|§C15.12.3]] Charge Conjugation and Time Reversal on the Derivatives, Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-5|§C15.12.5]] The Free Complex Scalar Lagrangian Is C and T Invariant, Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-6|§C15.12.6]] CPT on the Complex Scalar Field; side by side [[§C15.12 C, T and CPT for the Complex Scalar Field#^rem-c15-12-2|§C15.12, Remark: The complex scalar and the Dirac field side by side]].
+> - Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-3|§C17.12.3]] Charge Conjugation and Time Reversal on the Derivatives, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The Free Complex Scalar Lagrangian Is C and T Invariant, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-6|§C17.12.6]] CPT on the Complex Scalar Field; side by side [[§C17.12 C, T and CPT for the Complex Scalar Field#^rem-c17-12-2|§C17.12, Remark: The complex scalar and the Dirac field side by side]].
 
 # Equivalences
 
@@ -8364,7 +8364,7 @@ $\frac{1}{2\pi^2r}\int_0^\infty dp\,p\sin(pr)e^{-iE_pz} = \frac{1}{4\pi^2ir}\int
 > - Derivation of Theorem [[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-6|§C1.3.6]] The Relativistic Amplitude as a Radial Integral, step 3.
 
 ### [B] The single-particle amplitude and the Wightman function
-$U(t, \mathbf x) = 2i\partial_tD_W(t, \mathbf x)$: the leak of the single particle is the Wightman function's, which field theory keeps as a correlation while the commutator vanishes, see Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-1|§C4.4.1]] The Single-Particle Amplitude Is a Time Derivative of the Wightman Function and Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Forward and Backward Amplitudes. *Source: the user's notes Ch. 2 §2.2, Ch. 5*
+$U(t, \mathbf x) = 2i\partial_tD_W(t, \mathbf x)$: the leak of the single particle is the Wightman function's, which field theory keeps as a correlation while the commutator vanishes, see Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-1|§C4.4.1]] The Single-Particle Amplitude Is a Time Derivative of the Wightman Function and Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Forward and Backward Amplitudes. *Source: the user's notes Ch. 2 §2.2, Ch. 5*
 
 ^nd-eq-t2-2
 
@@ -8375,10 +8375,10 @@ $U(t, \mathbf x) = 2i\partial_tD_W(t, \mathbf x)$: the leak of the single partic
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9 (mode substitution)
-> - Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-1|§C4.4.1]] The Single-Particle Amplitude Is a Time Derivative of the Wightman Function; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Forward and Backward Amplitudes; [[§C1.3 Causal Structure and the Causality of a Single Particle#^rem-c1-3-3|§C1.3, Remark: How field theory repairs causality]].
+> - Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-1|§C4.4.1]] The Single-Particle Amplitude Is a Time Derivative of the Wightman Function; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Forward and Backward Amplitudes; [[§C1.3 Causal Structure and the Causality of a Single Particle#^rem-c1-3-3|§C1.3, Remark: How field theory repairs causality]].
 
 ### [C] Hamilton's equations and the Euler–Lagrange equation
-For the free real field, $\dot\phi = \pi$ and $\dot\pi = \nabla^2\phi - m^2\phi$ combine into $(\partial_t^2 - \nabla^2 + m^2)\phi = 0$; in general the $2n$ first-order equations are equivalent to the $n$ Euler–Lagrange equations, see Example [[§C2.4 Hamiltonian Field Theory#^ex-c2-4-1|§C2.4.1]] Hamilton's Equations of the Free Real Field and Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-4|§C2.4.4]] Hamilton's Equations for Fields. *Source: the user's notes Ch. 3 §3.4*
+For the free real field, $\dot\phi = \pi$ and $\dot\pi = \nabla^2\phi - m^2\phi$ combine into $(\partial_t^2 - \nabla^2 + m^2)\phi = 0$; in general the $2n$ first-order equations are equivalent to the $n$ Euler–Lagrange equations, see Example [[§C2.4 Hamiltonian Field Theory#^ex-c2-4-2|§C2.4.2]] Hamilton's Equations of the Free Real Field and Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-4|§C2.4.4]] Hamilton's Equations for Fields. *Source: the user's notes Ch. 3 §3.4*
 
 ^nd-eq-t3-1
 
@@ -8388,10 +8388,10 @@ For the free real field, $\dot\phi = \pi$ and $\dot\pi = \nabla^2\phi - m^2\phi$
 - [ ] Q4 **[why]** Why is the first-order form "the form quantum mechanics wants"?
 
 > [!tip]- Hints: route in the notes
-> - Example [[§C2.4 Hamiltonian Field Theory#^ex-c2-4-1|§C2.4.1]] Hamilton's Equations of the Free Real Field; derivation of Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-4|§C2.4.4]] Hamilton's Equations for Fields, steps 7–8.
+> - Example [[§C2.4 Hamiltonian Field Theory#^ex-c2-4-2|§C2.4.2]] Hamilton's Equations of the Free Real Field; derivation of Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-4|§C2.4.4]] Hamilton's Equations for Fields, steps 7–8.
 
 ### [C] Complex field: complex and real Euler–Lagrange equations
-The equations $\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi^\ast)} = \frac{\partial\mathcal L}{\partial\phi^\ast}$ (and conjugate) are equivalent to the two real equations of $\phi_1$, $\phi_2$; the complex Lagrangian is two real ones of equal mass, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-8|§C2.2.8]] The Complex Field Is Two Real Fields of Equal Mass and Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] Field and Conjugate as Independent Variables. *Source: the user's notes Ch. 2 §2.3, Ch. 3 §3.3*
+The equations $\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi^\ast)} = \frac{\partial\mathcal L}{\partial\phi^\ast}$ (and conjugate) are equivalent to the two real equations of $\phi_1$, $\phi_2$; the complex Lagrangian is two real ones of equal mass, see Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] The Complex Field Is Two Real Fields of Equal Mass and Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-10|§C2.2.10]] Field and Conjugate as Independent Variables. *Source: the user's notes Ch. 2 §2.3, Ch. 3 §3.3*
 
 ^nd-eq-t3-2
 
@@ -8400,7 +8400,7 @@ The equations $\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi^\
 - [ ] Q3 **[why]** Why does the complex Hamiltonian density equal the sum of the two real ones, with $\pi = (\pi_1 - i\pi_2)/\sqrt2$?
 
 > [!tip]- Hints: route in the notes
-> - Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] Field and Conjugate as Independent Variables, step 4; Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-3|§C2.4.3]] Hamiltonian Density of the Free Complex Field, step 5 of its derivation.
+> - Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-10|§C2.2.10]] Field and Conjugate as Independent Variables, step 4; Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-3|§C2.4.3]] Hamiltonian Density of the Free Complex Field, step 5 of its derivation.
 
 ### [C] Three readings of the conjugate momentum
 $\pi = \partial\mathcal L/\partial\dot\phi$ (density), $\pi = \delta L/\delta\dot\phi(\mathbf x)$ (functional derivative), $p_j = \pi(\mathbf x_j)\Delta V$ (cells), see Definition [[§C2.4 Hamiltonian Field Theory#^def-c2-4-1|§C2.4.1]] Canonical Momentum Density and Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-1|§C2.4.1]] The Momentum Density Is a Functional Derivative. *Source: Lecture 3 (Sep 9), slides "Hamiltonian in Mechanics", "Hamiltonian in Field Theory" · PS §2.2 p. 16*
@@ -8415,7 +8415,7 @@ $\pi = \partial\mathcal L/\partial\dot\phi$ (density), $\pi = \delta L/\delta\do
 > - Derivation of Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-1|§C2.4.1]] The Momentum Density Is a Functional Derivative, steps 3–4; Theorem [[§C2.4 Hamiltonian Field Theory#^thm-c2-4-5|§C2.4.5]] Fundamental Brackets of Fields.
 
 ### [B] The lecture's Noether theorem and the general form
-A point-moving symmetry is a symmetry of the action with $\alpha\Delta\phi = \bar\delta\phi$ and $\alpha\mathcal J^\mu = -\mathcal L\,\delta x^\mu$, and the two currents coincide term by term, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-4|§C2.7.4]] The Two Forms of Noether's Theorem Agree. *Source: the user's notes Ch. 3 §3.5 ("The dictionary to the lecture's Δφ and 𝒥")*
+A point-moving symmetry is a symmetry of the action with $\alpha\Delta\phi = \bar\delta\phi$ and $\alpha\mathcal J^\mu = -\mathcal L\,\delta x^\mu$, and the two currents coincide term by term, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-4|§C2.8.4]] The Two Forms of Noether's Theorem Agree. *Source: the user's notes Ch. 3 §3.5 ("The dictionary to the lecture's Δφ and 𝒥")*
 
 ^nd-eq-t4-1
 
@@ -8426,10 +8426,10 @@ A point-moving symmetry is a symmetry of the action with $\alpha\Delta\phi = \ba
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Derivation of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-4|§C2.7.4]] The Two Forms of Noether's Theorem Agree, steps 1–4; [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^cau-c2-7-1|§C2.7, Caution: One picture at a time; the sign of the displacement]].
+> - Derivation of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-4|§C2.8.4]] The Two Forms of Noether's Theorem Agree, steps 1–4; [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^cau-c2-8-1|§C2.8, Caution: One picture at a time; the sign of the displacement]].
 
 ### [C] T⁰⁰ from Noether and the Legendre transform
-The charge density of time translations, $T^{00} = \sum\pi_a\dot\phi_a - \mathcal L$, is the Hamiltonian density of the Legendre transform, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-6|§C2.7.6]] Energy and Momentum of a Field and [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-7-1|§C2.7, Remark: Why the 00 component is the Hamiltonian density]]. *Source: Lecture 3 (Sep 9), slide "Energy Density"*
+The charge density of time translations, $T^{00} = \sum\pi_a\dot\phi_a - \mathcal L$, is the Hamiltonian density of the Legendre transform, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-6|§C2.8.6]] Energy and Momentum of a Field and [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-8-1|§C2.8, Remark: Why the 00 component is the Hamiltonian density]]. *Source: Lecture 3 (Sep 9), slide "Energy Density"*
 
 ^nd-eq-t4-2
 
@@ -8439,10 +8439,10 @@ The charge density of time translations, $T^{00} = \sum\pi_a\dot\phi_a - \mathca
 - [ ] Q4 **[why]** Why is $H$ the time component of a four-vector rather than a scalar?
 
 > [!tip]- Hints: route in the notes
-> - Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-6|§C2.7.6]] Energy and Momentum of a Field, step 2 of its derivation; [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-7-1|§C2.7, Remark: Why the 00 component is the Hamiltonian density]].
+> - Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-6|§C2.8.6]] Energy and Momentum of a Field, step 2 of its derivation; [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^rem-c2-8-1|§C2.8, Remark: Why the 00 component is the Hamiltonian density]].
 
 ### [B] Two routes to the translation current
-The lecture's route ($\Delta_\nu\phi = \partial_\nu\phi$, $\mathcal J^\mu{}_\nu = \delta^\mu{}_\nu\mathcal L$) and the general form ($\bar\delta\phi = -\varepsilon^\rho\partial_\rho\phi$, $j^\mu = -\varepsilon^\rho T^\mu{}_\rho$) give the same tensor with opposite parameter conventions, see Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-5|§C2.7.5]] Translation Invariance Conserves the Energy–Momentum Tensor. *Source: Lecture 3 (Sep 9), slide "Example 3: Spacetime Translation" · Yu (1.209)*
+The lecture's route ($\Delta_\nu\phi = \partial_\nu\phi$, $\mathcal J^\mu{}_\nu = \delta^\mu{}_\nu\mathcal L$) and the general form ($\bar\delta\phi = -\varepsilon^\rho\partial_\rho\phi$, $j^\mu = -\varepsilon^\rho T^\mu{}_\rho$) give the same tensor with opposite parameter conventions, see Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-5|§C2.8.5]] Translation Invariance Conserves the Energy–Momentum Tensor. *Source: Lecture 3 (Sep 9), slide "Example 3: Spacetime Translation" · Yu (1.209)*
 
 ^nd-eq-t4-3
 
@@ -8452,10 +8452,10 @@ The lecture's route ($\Delta_\nu\phi = \partial_\nu\phi$, $\mathcal J^\mu{}_\nu 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - The two derivations of Theorem [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-7-5|§C2.7.5]] Translation Invariance Conserves the Energy–Momentum Tensor; [[§C2.7 Spacetime Symmetries꞉ Energy and Momentum#^cau-c2-7-1|§C2.7, Caution: One picture at a time; the sign of the displacement]].
+> - The two derivations of Theorem [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^thm-c2-8-5|§C2.8.5]] Translation Invariance Conserves the Energy–Momentum Tensor; [[§C2.8 Spacetime Symmetries꞉ Energy and Momentum#^cau-c2-8-1|§C2.8, Caution: One picture at a time; the sign of the displacement]].
 
 ### [B] Two routes to the Lorentz current of a scalar
-The general form ($\bar\delta\phi$, $\mathcal L\delta x$) and the lecture's form ($\Delta^{\nu\rho}\phi = x^\nu\partial^\rho\phi - x^\rho\partial^\nu\phi$ with $\mathcal J$ from the test) both give $\mathcal M^{\mu\nu\rho} = x^\nu T^{\mu\rho} - x^\rho T^{\mu\nu}$, see Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-1|§C2.8.1]] The Lorentz Current. *Source: the user's notes Ch. 3 §3.5 (Example 4)*
+The general form ($\bar\delta\phi$, $\mathcal L\delta x$) and the lecture's form ($\Delta^{\nu\rho}\phi = x^\nu\partial^\rho\phi - x^\rho\partial^\nu\phi$ with $\mathcal J$ from the test) both give $\mathcal M^{\mu\nu\rho} = x^\nu T^{\mu\rho} - x^\rho T^{\mu\nu}$, see Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-1|§C2.9.1]] The Lorentz Current. *Source: the user's notes Ch. 3 §3.5 (Example 4)*
 
 ^nd-eq-t4-4
 
@@ -8466,10 +8466,10 @@ The general form ($\bar\delta\phi$, $\mathcal L\delta x$) and the lecture's form
 
 > [!tip]- Hints: route in the notes
 > - Technique: K12
-> - Second-route derivation of Theorem [[§C2.8 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-8-1|§C2.8.1]] The Lorentz Current, steps 1–4.
+> - Second-route derivation of Theorem [[§C2.9 Lorentz Symmetry꞉ Angular Momentum and the Symmetric Tensor#^thm-c2-9-1|§C2.9.1]] The Lorentz Current, steps 1–4.
 
 ### [C] The U(1) current and the SO(2) rotation current
-$i(\phi\partial^\mu\phi^\ast - \phi^\ast\partial^\mu\phi) = \phi_1\partial^\mu\phi_2 - \phi_2\partial^\mu\phi_1$ for $\phi = (\phi_1 + i\phi_2)/\sqrt2$, see Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-2|§C2.6.2]] Two Real Fields: One Rotation or Two Shifts and Theorem [[§C2.6 Conserved Charges and Internal Symmetries#^thm-c2-6-3|§C2.6.3]] The U(1) Current of the Complex Scalar Field. *Source: the user's notes Ch. 3 §3.5*
+$i(\phi\partial^\mu\phi^\ast - \phi^\ast\partial^\mu\phi) = \phi_1\partial^\mu\phi_2 - \phi_2\partial^\mu\phi_1$ for $\phi = (\phi_1 + i\phi_2)/\sqrt2$, see Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-2|§C2.7.2]] Two Real Fields: One Rotation or Two Shifts and Theorem [[§C2.7 Conserved Charges and Internal Symmetries#^thm-c2-7-4|§C2.7.4]] The U(1) Current of the Complex Scalar Field. *Source: the user's notes Ch. 3 §3.5*
 
 ^nd-eq-t4-5
 
@@ -8478,7 +8478,7 @@ $i(\phi\partial^\mu\phi^\ast - \phi^\ast\partial^\mu\phi) = \phi_1\partial^\mu\p
 - [ ] Q3 **[why]** Why must the phase current equal a rotation current, given the phase is a rotation of $(\phi_1, \phi_2)$?
 
 > [!tip]- Hints: route in the notes
-> - Example [[§C2.6 Conserved Charges and Internal Symmetries#^ex-c2-6-2|§C2.6.2]] Two Real Fields: One Rotation or Two Shifts (a); Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-8|§C2.2.8]] The Complex Field Is Two Real Fields of Equal Mass, part on the phase.
+> - Example [[§C2.7 Conserved Charges and Internal Symmetries#^ex-c2-7-2|§C2.7.2]] Two Real Fields: One Rotation or Two Shifts (a); Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] The Complex Field Is Two Real Fields of Equal Mass, part on the phase.
 
 ### [B] Field commutators ⇔ oscillator algebra: the two directions
 
@@ -8500,7 +8500,7 @@ The equal-time relations of $\hat\phi$, $\hat\pi$ and the algebra $[\hat a_{\mat
 
 ### [B] Field form ⇔ mode form of H, P and Q: three ways the number-changing terms die
 
-The field forms $\hat H = \int d^3x\,\mathcal H$, $\hat{\mathbf P} = -\int d^3x\,\hat\pi\nabla\hat\phi$, $\hat Q = \frac i2\int d^3x\,(\hat\phi^\dagger\hat\pi^\dagger - \hat\pi\hat\phi)$ become sums of number operators; the $\hat a\hat a$ and $\hat a^\dagger\hat a^\dagger$ terms vanish by different mechanisms, and the ordering constants differ, see Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-1|§C3.3.1]] Hamiltonian in Mode Form, Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-5|§C3.3.5]] Momentum in Mode Form, Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-4|§C3.5.4]] Hamiltonian of the Complex Field, Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-5|§C3.5.5]] Momentum of the Complex Field, Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|§C3.5.6]] The Charge Counts Particles Minus Antiparticles. *Source: Lecture 4 (Sep 14) · Problem Set 3, Problem 2 · Problem Set 6, Problem 1 · the user's notes Ch. 4 §§4.6–4.7*
+The field forms $\hat H = \int d^3x\,\mathcal H$, $\hat{\mathbf P} = -\int d^3x\,\hat\pi\nabla\hat\phi$, $\hat Q = \frac i2\int d^3x\,(\hat\phi^\dagger\hat\pi^\dagger - \hat\pi\hat\phi)$ become sums of number operators; the $\hat a\hat a$ and $\hat a^\dagger\hat a^\dagger$ terms vanish by different mechanisms, and the ordering constants differ, see Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-1|§C3.3.1]] Hamiltonian in Mode Form, Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-5|§C3.3.5]] Momentum in Mode Form, Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-5|§C3.5.5]] Hamiltonian of the Complex Field, Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|§C3.5.6]] Momentum of the Complex Field, Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-7|§C3.5.7]] The Charge Counts Particles Minus Antiparticles. *Source: Lecture 4 (Sep 14) · Problem Set 3, Problem 2 · Problem Set 6, Problem 1 · the user's notes Ch. 4 §§4.6–4.7*
 
 ^nd-eq-t5-2
 
@@ -8513,7 +8513,7 @@ The field forms $\hat H = \int d^3x\,\mathcal H$, $\hat{\mathbf P} = -\int d^3x\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9 (mode substitution).
-> - Step 1: "What the derivation shows" in Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-1|§C3.3.1]] Hamiltonian in Mode Form (mass shell), Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-5|§C3.3.5]] Momentum in Mode Form (oddness), Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-4|§C3.5.4]] Hamiltonian of the Complex Field and Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-5|§C3.5.5]] Momentum of the Complex Field (species commute), Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|§C3.5.6]] The Charge Counts Particles Minus Antiparticles (identical cancellation).
+> - Step 1: "What the derivation shows" in Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-1|§C3.3.1]] Hamiltonian in Mode Form (mass shell), Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-5|§C3.3.5]] Momentum in Mode Form (oddness), Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-5|§C3.5.5]] Hamiltonian of the Complex Field and Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|§C3.5.6]] Momentum of the Complex Field (species commute), Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-7|§C3.5.7]] The Charge Counts Particles Minus Antiparticles (identical cancellation).
 > - Step 2: constants: Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-4|§C3.3.4]] The Zero-Point Energy; [[§C3.5 The Complex Scalar Field and Its Charge#^rem-c3-5-2|§C3.5, Remark: Why the vacuum must be neutral]].
 
 ### [B] Normal ordering from the outset ⇔ reorder, then drop the constant
@@ -8531,11 +8531,11 @@ Problem Sets 3 and 6 instruct that $\hat a_{\mathbf p}$ be placed to the right o
 > [!tip]- Hints: route in the notes
 > - Technique: K11.
 > - Step 1: step 8 of the derivation in Example [[§C3.3 Energy, Momentum and the Zero-Point Energy#^ex-c3-3-1|§C3.3.1]] The Momentum, Normal-Ordered from the Outset (the omitted constant); step 7 of Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-5|§C3.3.5]] Momentum in Mode Form.
-> - Step 2: Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-4|§C3.3.4]] The Zero-Point Energy; step 6 of Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-6|§C3.5.6]] The Charge Counts Particles Minus Antiparticles; [[§C3.5 The Complex Scalar Field and Its Charge#^rem-c3-5-2|§C3.5, Remark: Why the vacuum must be neutral]].
+> - Step 2: Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-4|§C3.3.4]] The Zero-Point Energy; step 6 of Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-7|§C3.5.7]] The Charge Counts Particles Minus Antiparticles; [[§C3.5 The Complex Scalar Field and Its Charge#^rem-c3-5-2|§C3.5, Remark: Why the vacuum must be neutral]].
 
 ### [C] The real field as a constrained complex field, with one trap
 
-Imposing $\hat\phi^\dagger = \hat\phi$ on the complex field's expansion and algebra gives $\hat b = \hat a$ and the real field; but setting $\hat b = \hat a$ in the complex Hamiltonian overcounts by a factor 2, see [[§C3.5 The Complex Scalar Field and Its Charge#^rem-c3-5-1|§C3.5, Remark: The real field is a constrained complex field, with one trap]]. *Source: the user's notes Ch. 4 §§4.4–4.6*
+Imposing $\hat\phi^\dagger = \hat\phi$ on the complex field's expansion and algebra gives $\hat b = \hat a$ and the real field; but setting $\hat b = \hat a$ in the complex Hamiltonian overcounts by a factor 2, see [[§C3.5 The Complex Scalar Field and Its Charge#^cau-c3-5-2|§C3.5, Caution: Setting b = a in the complex field's Hamiltonian overcounts by 2]]. *Source: the user's notes Ch. 4 §§4.4–4.6*
 
 ^nd-eq-t5-4
 
@@ -8546,7 +8546,7 @@ Imposing $\hat\phi^\dagger = \hat\phi$ on the complex field's expansion and alge
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: the remark box; Model [[§C3.5 The Complex Scalar Field and Its Charge#^mod-c3-5-1|§C3.5.1]] The Free Complex Scalar Quantum Field; Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-4|§C3.5.4]] Hamiltonian of the Complex Field; P1, "Pitfalls" (real from complex).
+> - Step 1: the remark box; Model [[§C3.5 The Complex Scalar Field and Its Charge#^mod-c3-5-1|§C3.5.1]] The Free Complex Scalar Quantum Field; Theorem [[§C3.5 The Complex Scalar Field and Its Charge#^thm-c3-5-5|§C3.5.5]] Hamiltonian of the Complex Field; P1, "Pitfalls" (real from complex).
 
 ### [B] Oscillators first ⇔ field first: two routes to the same quantum field
 
@@ -8565,7 +8565,7 @@ Lecture 4 quantized on one time slice and posited the mode expansion; the "field
 
 ### [A] The Feynman propagator three ways: time-ordered product, contour, iε integral [class exercise, Lecture 6]
 
-$D_F(x - y) = \langle0|T\{\hat\phi(x)\hat\phi(y)\}|0\rangle = \theta(\xi^0)D_W(\xi) + \theta(-\xi^0)D_W(-\xi)$ equals the Green's function of the Feynman contour and the limit $\varepsilon \to 0^+$ of $\int\frac{d^4p}{(2\pi)^4}\frac{ie^{-ip\cdot\xi}}{p^2 - m^2 + i\varepsilon}$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-2|§C4.7.2]] The Feynman Propagator, Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-10|§C4.7.10]] The $i\varepsilon$ Prescriptions, Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-9|§C4.7.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′, Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-4|§C4.7.4]] The Feynman Propagator as a Distribution: the Products θ·D_W. Larsen: "you want to practice a bit back and forth … three perspectives … how do you go back and forth from them?". *Source: Lecture 6 (Sep 21), slides "Evaluation of the Feynman Propagator" to "Relativistic Form of Feynman Propagator"; transcript · PS §2.4, eqs. (2.59)–(2.60) · the user's notes Ch. 6 §6.7, §6.9*
+$D_F(x - y) = \langle0|T\{\hat\phi(x)\hat\phi(y)\}|0\rangle = \theta(\xi^0)D_W(\xi) + \theta(-\xi^0)D_W(-\xi)$ equals the Green's function of the Feynman contour and the limit $\varepsilon \to 0^+$ of $\int\frac{d^4p}{(2\pi)^4}\frac{ie^{-ip\cdot\xi}}{p^2 - m^2 + i\varepsilon}$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-2|§C4.8.2]] The Feynman Propagator, Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-10|§C4.8.10]] The $i\varepsilon$ Prescriptions, Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-9|§C4.8.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′, Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-4|§C4.8.4]] The Feynman Propagator as a Distribution: the Products θ·D_W. Larsen: "you want to practice a bit back and forth … three perspectives … how do you go back and forth from them?". *Source: Lecture 6 (Sep 21), slides "Evaluation of the Feynman Propagator" to "Relativistic Form of Feynman Propagator"; transcript · PS §2.4, eqs. (2.59)–(2.60) · the user's notes Ch. 6 §6.7, §6.9*
 
 ^nd-eq-t6-1
 
@@ -8578,12 +8578,12 @@ $D_F(x - y) = \langle0|T\{\hat\phi(x)\hat\phi(y)\}|0\rangle = \theta(\xi^0)D_W(\
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13, K14.
-> - Step 1: Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-2|§C4.7.2]] The Feynman Propagator, both derivations (contour; second route from the time-ordered product, Yu (6.198)–(6.211)).
-> - Step 2: Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-10|§C4.7.10]] The $i\varepsilon$ Prescriptions step 2; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-9|§C4.7.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-4|§C4.7.4]] The Feynman Propagator as a Distribution: the Products θ·D_W; Green's-function property Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-5|§C4.7.5]] The Free Schwinger–Dyson Equation.
+> - Step 1: Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-2|§C4.8.2]] The Feynman Propagator, both derivations (contour; second route from the time-ordered product, Yu (6.198)–(6.211)).
+> - Step 2: Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-10|§C4.8.10]] The $i\varepsilon$ Prescriptions step 2; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-9|§C4.8.9]] The $i\varepsilon$ Prescription Is a Limit in 𝒮′; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-4|§C4.8.4]] The Feynman Propagator as a Distribution: the Products θ·D_W; Green's-function property Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-5|§C4.8.5]] The Free Schwinger–Dyson Equation.
 
 ### [B] The commutator and Hadamard functions are the parts of the Wightman function
 
-With $\xi = x - y$: $D = 2\operatorname{Im}D_W$, $D_1 = 2\operatorname{Re}D_W$, $D_W(\pm\xi) = \frac12(D_1(\xi) \pm iD(\xi))$; $D$ real and odd, $D_1$ real and even, both homogeneous solutions, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-3|§C4.5.3]] The Commutator and Hadamard Functions Are the Parts of the Wightman Function. *Source: Problem Set 4, Problem 2 · the user's notes Ch. 5 §5.5*
+With $\xi = x - y$: $D = 2\operatorname{Im}D_W$, $D_1 = 2\operatorname{Re}D_W$, $D_W(\pm\xi) = \frac12(D_1(\xi) \pm iD(\xi))$; $D$ real and odd, $D_1$ real and even, both homogeneous solutions, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-4|§C4.5.4]] The Commutator and Hadamard Functions Are the Parts of the Wightman Function. *Source: Problem Set 4, Problem 2 · the user's notes Ch. 5 §5.5*
 
 ^nd-eq-t6-2
 
@@ -8599,7 +8599,7 @@ With $\xi = x - y$: $D = 2\operatorname{Im}D_W$, $D_1 = 2\operatorname{Re}D_W$, 
 
 ### [B] The Green's functions in terms of the Wightman function
 
-$D_R = \theta(\xi^0)iD$, $D_A = -\theta(-\xi^0)iD$, $D_R - D_A = iD$, $\bar D = \frac12\operatorname{sgn}(\xi^0)iD$; $D_F = \frac12D_1 + \bar D = D_R + D_W(-\xi) = D_A + D_W(\xi)$; $D_{\bar F} = -\overline{D_F}$, $D_F - D_{\bar F} = D_1$; at spacelike separation $D_F = D_W = \frac12D_1$ and the others vanish, see Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-5|§C4.8.5]] Relations in the Two-Point Family. *Source: the user's notes Ch. 6 §6.8, §6.11 · Lecture 6 (Sep 21), slide "Green's Functions and Boundary Conditions"*
+$D_R = \theta(\xi^0)iD$, $D_A = -\theta(-\xi^0)iD$, $D_R - D_A = iD$, $\bar D = \frac12\operatorname{sgn}(\xi^0)iD$; $D_F = \frac12D_1 + \bar D = D_R + D_W(-\xi) = D_A + D_W(\xi)$; $D_{\bar F} = -\overline{D_F}$, $D_F - D_{\bar F} = D_1$; at spacelike separation $D_F = D_W = \frac12D_1$ and the others vanish, see Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-6|§C4.9.6]] Relations in the Two-Point Family. *Source: the user's notes Ch. 6 §6.8, §6.11 · Lecture 6 (Sep 21), slide "Green's Functions and Boundary Conditions"*
 
 ^nd-eq-t6-3
 
@@ -8613,11 +8613,11 @@ $D_R = \theta(\xi^0)iD$, $D_A = -\theta(-\xi^0)iD$, $D_R - D_A = iD$, $\bar D = 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
 > - Step 1: derivation steps 0–6 (position space); second derivation steps 1–3 (momentum space).
-> - Step 2: the table [[§C4.8 Wick Rotation and the Two-Point Family#^rem-c4-8-2|§C4.8, Remark: The two-point functions at a glance]]; Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-3|§C4.6.3]] Contours Are Boundary Conditions.
+> - Step 2: the table [[§C4.9 Wick Rotation and the Two-Point Family#^rem-c4-9-2|§C4.9, Remark: The two-point functions at a glance]]; Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-4|§C4.7.4]] Contours Are Boundary Conditions.
 
 ### [B] Contour ⇔ iε ⇔ boundary condition ⇔ support: the retarded case
 
-The retarded function is at once the contour above both poles, the prescription $(p^0 + i\varepsilon)^2 - E_{\mathbf p}^2$, the boundary condition "nothing before the source", and the unique tempered fundamental solution supported in $\xi^0 \ge 0$, see Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|§C4.6.5]] The Retarded Green's Function, Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-10|§C4.7.10]] The $i\varepsilon$ Prescriptions, Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-6|§C4.6.6]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future. *Source: Lecture 6 (Sep 21), slides "Retarded Contour: Qualitative Behavior", "Green's Functions and Boundary Conditions" · the user's notes Ch. 6 §6.6, §6.8*
+The retarded function is at once the contour above both poles, the prescription $(p^0 + i\varepsilon)^2 - E_{\mathbf p}^2$, the boundary condition "nothing before the source", and the unique tempered fundamental solution supported in $\xi^0 \ge 0$, see Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-6|§C4.7.6]] The Retarded Green's Function, Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-10|§C4.8.10]] The $i\varepsilon$ Prescriptions, Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-7|§C4.7.7]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future. *Source: Lecture 6 (Sep 21), slides "Retarded Contour: Qualitative Behavior", "Green's Functions and Boundary Conditions" · the user's notes Ch. 6 §6.6, §6.8*
 
 ^nd-eq-t6-4
 
@@ -8629,8 +8629,8 @@ The retarded function is at once the contour above both poles, the prescription 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|§C4.6.5]] The Retarded Green's Function steps 2–3; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-10|§C4.7.10]] The $i\varepsilon$ Prescriptions step 4; Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-6|§C4.6.6]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future part 3.
-> - Step 2: [[§C4.8 Wick Rotation and the Two-Point Family#^rem-c4-8-3|§C4.8, Remark: Which Green's function when]] (which Green's function when); [[§C4.9 Particle Production by a Classical Source#^rem-c4-9-2|§C4.9, Remark: The boundary condition was physics]].
+> - Step 1: Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-6|§C4.7.6]] The Retarded Green's Function steps 2–3; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-10|§C4.8.10]] The $i\varepsilon$ Prescriptions step 4; Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-7|§C4.7.7]] The Product θ(ξ⁰)D Is Defined; Retarded Means Supported in the Future part 3.
+> - Step 2: [[§C4.9 Wick Rotation and the Two-Point Family#^rem-c4-9-3|§C4.9, Remark: Which Green's function when]] (which Green's function when); [[§C4.10 Particle Production by a Classical Source#^rem-c4-10-2|§C4.10, Remark: The boundary condition was physics]].
 
 ### [B] The Wightman function four ways
 
@@ -8667,7 +8667,7 @@ $D_W = \frac{m}{4\pi^2r}K_1(mr)$ at spacelike separation follows by analytic con
 
 ### [B] Microcausality in three forms
 
-At spacelike separation $[\hat\phi(x), \hat\phi(y)] = 0$ ⇔ $D_W(\xi)$ is real (equal to $D_W(-\xi)$) ⇔ $\operatorname{supp}D$ lies in the closed light cone ⇔ $\hat\phi(x)$ is determined by the data in its backward cone, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|§C4.5.5]] The Free Field Is Microcausal, Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] Microcausality as a Support Statement, Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-14|§C4.5.14]] The Commutator Function Propagates the Field. *Source: Lecture 5 (Sep 16), transcript · the user's notes Ch. 5 §5.5, §5.7*
+At spacelike separation $[\hat\phi(x), \hat\phi(y)] = 0$ ⇔ $D_W(\xi)$ is real (equal to $D_W(-\xi)$) ⇔ $\operatorname{supp}D$ lies in the closed light cone ⇔ $\hat\phi(x)$ is determined by the data in its backward cone, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] The Free Field Is Microcausal, Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Microcausality as a Support Statement, Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-4|§C4.6.4]] The Commutator Function Propagates the Field. *Source: Lecture 5 (Sep 16), transcript · the user's notes Ch. 5 §5.5, §5.7*
 
 ^nd-eq-t6-7
 
@@ -8679,11 +8679,11 @@ At spacelike separation $[\hat\phi(x), \hat\phi(y)] = 0$ ⇔ $D_W(\xi)$ is real 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14.
-> - Step 1: both derivations of Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|§C4.5.5]] The Free Field Is Microcausal; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] Microcausality as a Support Statement; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-14|§C4.5.14]] The Commutator Function Propagates the Field; [[§C4.5 Microcausality and the Commutator Function#^rem-c4-5-5|§C4.5, Remark: Microcausality and the domain of dependence are one statement]].
+> - Step 1: both derivations of Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-6|§C4.5.6]] The Free Field Is Microcausal; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-7|§C4.5.7]] Microcausality as a Support Statement; Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-4|§C4.6.4]] The Commutator Function Propagates the Field; [[§C4.6 Commutators at Unequal Times#^rem-c4-6-1|§C4.6, Remark: Microcausality and the domain of dependence are one statement]].
 
 ### [B] Cauchy data: canonical relations ⇔ commutator function ⇔ retarded jump
 
-The equal-time relations are the Cauchy data $D(0, \boldsymbol\xi) = 0$, $\partial_0D(0, \boldsymbol\xi) = -\delta^3$ of the commutator function, and $i$ times them are the data $D_R = 0$, $\partial_0D_R = -i\delta^3$ at $t = 0^+$ that make $D_R$ a Green's function, see Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-13|§C4.5.13]] Cauchy Data of the Commutator Function, Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|§C4.5.11]] Commutators at Unequal Times, Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|§C4.6.5]] The Retarded Green's Function. *Source: the user's notes Ch. 5 §5.7, Ch. 6 §6.6*
+The equal-time relations are the Cauchy data $D(0, \boldsymbol\xi) = 0$, $\partial_0D(0, \boldsymbol\xi) = -\delta^3$ of the commutator function, and $i$ times them are the data $D_R = 0$, $\partial_0D_R = -i\delta^3$ at $t = 0^+$ that make $D_R$ a Green's function, see Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-3|§C4.6.3]] Cauchy Data of the Commutator Function, Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-1|§C4.6.1]] Commutators at Unequal Times, Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-6|§C4.7.6]] The Retarded Green's Function. *Source: the user's notes Ch. 5 §5.7, Ch. 6 §6.6*
 
 ^nd-eq-t6-8
 
@@ -8694,11 +8694,11 @@ The equal-time relations are the Cauchy data $D(0, \boldsymbol\xi) = 0$, $\parti
 
 > [!tip]- Hints: route in the notes
 > - Technique: K11, K13.
-> - Step 1: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-13|§C4.5.13]] Cauchy Data of the Commutator Function steps 1–3; Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-5|§C4.6.5]] The Retarded Green's Function step 6; P2, step 7.
+> - Step 1: Theorem [[§C4.6 Commutators at Unequal Times#^thm-c4-6-3|§C4.6.3]] Cauchy Data of the Commutator Function steps 1–3; Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-6|§C4.7.6]] The Retarded Green's Function step 6; P2, step 7.
 
 ### [B] Normal ordering and the zero-point energy: modes ⇔ coincident points
 
-The zero-point constant $V\int\frac{d^3p}{(2\pi)^3}\frac{E_{\mathbf p}}{2}$ from reordering modes equals $\frac12\int d^3x\lim_{y\to x}(\partial_{x^0}\partial_{y^0} + \nabla_x\cdot\nabla_y + m^2)D_W(x - y)$; normal ordering subtracts exactly the contraction, $\hat\phi\hat\phi = :\!\hat\phi\hat\phi\!: + D_W$, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-8|§C4.7.8]] The Zero-Point Energy Is the Wightman Function at Coincident Points, Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-6|§C4.7.6]] Contractions: Normal Ordering against Time Ordering, Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-4|§C3.3.4]] The Zero-Point Energy. *Source: the user's notes Ch. 4 §4.6, Ch. 6 §6.7*
+The zero-point constant $V\int\frac{d^3p}{(2\pi)^3}\frac{E_{\mathbf p}}{2}$ from reordering modes equals $\frac12\int d^3x\lim_{y\to x}(\partial_{x^0}\partial_{y^0} + \nabla_x\cdot\nabla_y + m^2)D_W(x - y)$; normal ordering subtracts exactly the contraction, $\hat\phi\hat\phi = :\!\hat\phi\hat\phi\!: + D_W$, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-8|§C4.8.8]] The Zero-Point Energy Is the Wightman Function at Coincident Points, Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-6|§C4.8.6]] Contractions: Normal Ordering against Time Ordering, Theorem [[§C3.3 Energy, Momentum and the Zero-Point Energy#^thm-c3-3-4|§C3.3.4]] The Zero-Point Energy. *Source: the user's notes Ch. 4 §4.6, Ch. 6 §6.7*
 
 ^nd-eq-t6-9
 
@@ -8710,11 +8710,11 @@ The zero-point constant $V\int\frac{d^3p}{(2\pi)^3}\frac{E_{\mathbf p}}{2}$ from
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9.
-> - Step 1: Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-8|§C4.7.8]] The Zero-Point Energy Is the Wightman Function at Coincident Points steps 1–6; [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^rem-c4-7-3|§C4.7, Remark: One mechanism, two products]]; [[§CA.3 Products of Distributions and Operator-Valued Distributions#^rem-ca-3-1|§CA.3, Remark: Point splitting: how a product at one point is regularized]] (point splitting).
+> - Step 1: Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-8|§C4.8.8]] The Zero-Point Energy Is the Wightman Function at Coincident Points steps 1–6; [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^rem-c4-8-3|§C4.8, Remark: One mechanism, two products]]; [[§CA.3 Products of Distributions and Operator-Valued Distributions#^rem-ca-3-1|§CA.3, Remark: Point splitting: how a product at one point is regularized]] (point splitting).
 
 ### [B] Euclidean, Feynman and Wightman functions are one analytic function
 
-$\mathcal W(s^2) = \frac{mK_1(ms)}{4\pi^2s}$ gives $D_E$ at Euclidean points, $D_F = \mathcal W(-\xi^2 + i0)$ and $D_W = \mathcal W(-\xi^2 + i0\xi^0)$ off the cone; in momentum space $\tilde D_F$ is the boundary value of $i/(w^2 - E_{\mathbf p}^2)$ from the first and third quadrants and becomes the Euclidean integrand on the imaginary axis, see Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-4|§C4.8.4]] Wick Rotation Continues One Distribution, Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-2|§C4.8.2]] The Feynman Function at Imaginary Time, Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-3|§C4.8.3]] The Feynman Function in Position Space. *Source: Lecture 6 (Sep 21), slide "Another perspective: the Euclidean Green's Function" ("Feynman prescription = Euclidean prescription, analytically continued") · the user's notes Ch. 6 §6.10*
+$\mathcal W(s^2) = \frac{mK_1(ms)}{4\pi^2s}$ gives $D_E$ at Euclidean points, $D_F = \mathcal W(-\xi^2 + i0)$ and $D_W = \mathcal W(-\xi^2 + i0\xi^0)$ off the cone; in momentum space $\tilde D_F$ is the boundary value of $i/(w^2 - E_{\mathbf p}^2)$ from the first and third quadrants and becomes the Euclidean integrand on the imaginary axis, see Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-5|§C4.9.5]] Wick Rotation Continues One Distribution, Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-2|§C4.9.2]] The Feynman Function at Imaginary Time, Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-3|§C4.9.3]] The Feynman Function in Position Space. *Source: Lecture 6 (Sep 21), slide "Another perspective: the Euclidean Green's Function" ("Feynman prescription = Euclidean prescription, analytically continued") · the user's notes Ch. 6 §6.10*
 
 ^nd-eq-t6-10
 
@@ -8726,11 +8726,11 @@ $\mathcal W(s^2) = \frac{mK_1(ms)}{4\pi^2s}$ gives $D_E$ at Euclidean points, $D
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-4|§C4.8.4]] Wick Rotation Continues One Distribution steps 1–5; Theorem [[§C4.8 Wick Rotation and the Two-Point Family#^thm-c4-8-1|§C4.8.1]] Wick Rotation of a Momentum Integral; [[§C4.8 Wick Rotation and the Two-Point Family#^rem-c4-8-1|§C4.8, Remark: Why the Feynman contour is singled out]].
+> - Step 1: Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-5|§C4.9.5]] Wick Rotation Continues One Distribution steps 1–5; Theorem [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-1|§C4.9.1]] Wick Rotation of a Momentum Integral; [[§C4.9 Wick Rotation and the Two-Point Family#^rem-c4-9-1|§C4.9, Remark: Why the Feynman contour is singled out]].
 
 ### [B] Differences of Green's functions: on the shell ⇔ homogeneous solutions
 
-In momentum space $\tilde D_F - \tilde D_{\bar F} = 2\pi\delta(p^2 - m^2)$ and $\tilde D_R - \tilde D_A = 2\pi\operatorname{sgn}(p^0)\delta(p^2 - m^2)$; in position space these are $D_1$ and $iD$, homogeneous solutions, see Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-11|§C4.7.11]] Differences on the Mass Shell, Theorem [[§C4.6 Green's Functions and Contours#^thm-c4-6-3|§C4.6.3]] Contours Are Boundary Conditions, Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|§CA.7.7]] Fundamental Solutions Differ by Homogeneous Solutions. *Source: the user's notes Ch. 6 §6.8–6.9*
+In momentum space $\tilde D_F - \tilde D_{\bar F} = 2\pi\delta(p^2 - m^2)$ and $\tilde D_R - \tilde D_A = 2\pi\operatorname{sgn}(p^0)\delta(p^2 - m^2)$; in position space these are $D_1$ and $iD$, homogeneous solutions, see Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-11|§C4.8.11]] Differences on the Mass Shell, Theorem [[§C4.7 Green's Functions and Contours#^thm-c4-7-4|§C4.7.4]] Contours Are Boundary Conditions, Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|§CA.7.7]] Fundamental Solutions Differ by Homogeneous Solutions. *Source: the user's notes Ch. 6 §6.8–6.9*
 
 ^nd-eq-t6-11
 
@@ -8741,7 +8741,7 @@ In momentum space $\tilde D_F - \tilde D_{\bar F} = 2\pi\delta(p^2 - m^2)$ and $
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-11|§C4.7.11]] Differences on the Mass Shell; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-4|§C4.5.4]] The Commutator and Hadamard Functions as Distributions part 1; Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|§CA.7.7]] Fundamental Solutions Differ by Homogeneous Solutions part 2.
+> - Step 1: Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-11|§C4.8.11]] Differences on the Mass Shell; Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-5|§C4.5.5]] The Commutator and Hadamard Functions as Distributions part 1; Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-7|§CA.7.7]] Fundamental Solutions Differ by Homogeneous Solutions part 2.
 
 ### [B] iε from damping: a pole off the axis ⇔ a step function
 
@@ -8756,7 +8756,7 @@ A damping $e^{-\varepsilon t}$ on $t > 0$ makes $\tilde\theta(\omega) = \frac{i}
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-5|§CA.7.5]] Damping Factors: the Transform of the Step Function; Example [[§CA.5 Contour Integration#^ex-ca-5-2|§CA.5.2]] A Step Function from a Pole; Theorem [[§C4.7 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-7-10|§C4.7.10]] The $i\varepsilon$ Prescriptions.
+> - Step 1: Theorem [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-5|§CA.7.5]] Damping Factors: the Transform of the Step Function; Example [[§CA.5 Contour Integration#^ex-ca-5-2|§CA.5.2]] A Step Function from a Pole; Theorem [[§C4.8 Time Ordering, the Feynman Propagator and the iε Prescription#^thm-c4-8-10|§C4.8.10]] The $i\varepsilon$ Prescriptions.
 
 ### [C] Three forms of the Lorentz algebra
 
@@ -8775,7 +8775,7 @@ The covariant relation, the $\mathbf J$, $\mathbf K$ relations and two commuting
 
 ### [B] Real and Hermitian conventions for generators
 
-$\Lambda = e^{\frac12\omega_{\alpha\beta}M^{\alpha\beta}} = e^{-\frac i2\omega_{\alpha\beta}\mathcal J^{\alpha\beta}} = e^\omega$ with $\mathcal J = iM$; for fields, the real-convention spin generators of §C2.1 are $S^{\mu\nu} = -iD(\mathcal J^{\mu\nu})$, so the lecture's Dirac $S^{\mu\nu} = \frac i4[\gamma^\mu, \gamma^\nu]$ is $D(\mathcal J^{\mu\nu})$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-2|§C1.7.2]] The Generators Reproduce ω and [[§C5.3 How Fields Transform under the Lorentz Group#^cau-c5-3-2|§C5.3, Caution: Two meanings of S^μν]].
+$\Lambda = e^{\frac12\omega_{\alpha\beta}M^{\alpha\beta}} = e^{-\frac i2\omega_{\alpha\beta}\mathcal J^{\alpha\beta}} = e^\omega$ with $\mathcal J = iM$; for fields, the real-convention spin generators of §C2.1 are $S^{\mu\nu} = -iD(\mathcal J^{\mu\nu})$, so the lecture's Dirac $S^{\mu\nu} = \frac i4[\gamma^\mu, \gamma^\nu]$ is $D(\mathcal J^{\mu\nu})$, see Theorem [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^thm-c1-7-3|§C1.7.3]] The Generators Reproduce ω and [[§C5.3 How Fields Transform under the Lorentz Group#^cau-c5-3-2|§C5.3, Caution: Two meanings of S^μν]].
 
 ^nd-eq-t7-2
 
@@ -8786,7 +8786,7 @@ $\Lambda = e^{\frac12\omega_{\alpha\beta}M^{\alpha\beta}} = e^{-\frac i2\omega_{
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - Step 4 of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-2|Derivation §C1.7.2]]; [[§C5.3 How Fields Transform under the Lorentz Group#^cau-c5-3-2|§C5.3, Caution: Two meanings of S^μν]]; the sign in the exponent across sources: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^cau-c5-1-3|§C5.1, Caution: The sign in the exponent across sources]].
+> - Step 4 of [[§C1.7 Infinitesimal Lorentz Transformations and Generators#^der-c1-7-3|Derivation §C1.7.3]]; [[§C5.3 How Fields Transform under the Lorentz Group#^cau-c5-3-2|§C5.3, Caution: Two meanings of S^μν]]; the sign in the exponent across sources: [[§C5.1 Index Slots, Rotations and Spin in Field Theory#^cau-c5-1-3|§C5.1, Caution: The sign in the exponent across sources]].
 
 ### [C] The four-vector as (½, ½), as a bispinor and as (½, 0) ⊗ (0, ½)
 
@@ -8805,7 +8805,7 @@ The vector representation is equivalent to $(\frac12, \frac12)$ by the Casimirs 
 
 ### [B] The field law classically and as an operator commutator
 
-Classically $\phi'_a(x) = \phi_a(x) - \frac i2\omega_{\mu\nu}(\mathbb J^{\mu\nu}\phi)_a$; for a quantum field $[\hat\Phi_a(x), \hat J^{\mu\nu}] = (\mathbb J^{\mu\nu}\hat\Phi)_a(x)$ with the same $\mathbb J = L + D(\mathcal J)$, see Theorem [[§C5.3 How Fields Transform under the Lorentz Group#^thm-c5-3-3|§C5.3.3]] Orbital Plus Spin and Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-3|§C5.5.3]] Lorentz Transformations of a Field: Orbital plus Spin.
+Classically $\phi'_a(x) = \phi_a(x) - \frac i2\omega_{\mu\nu}(\mathbb J^{\mu\nu}\phi)_a$; for a quantum field $[\hat\Phi_a(x), \hat J^{\mu\nu}] = (\mathbb J^{\mu\nu}\hat\Phi)_a(x)$ with the same $\mathbb J = L + D(\mathcal J)$, see Theorem [[§C5.3 How Fields Transform under the Lorentz Group#^thm-c5-3-3|§C5.3.3]] Orbital Plus Spin and Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-4|§C5.5.4]] Lorentz Transformations of a Field: Orbital plus Spin.
 
 ^nd-eq-t7-4
 
@@ -8815,11 +8815,11 @@ Classically $\phi'_a(x) = \phi_a(x) - \frac i2\omega_{\mu\nu}(\mathbb J^{\mu\nu}
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14
-> - [[§C5.3 How Fields Transform under the Lorentz Group#^der-c5-3-3|Derivation §C5.3.3]] and Steps 2–5 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-3|Derivation §C5.5.3]]; Noether charges as generators for the scalar: Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-6|§C5.5.6]] The Noether Charges Are the Generators.
+> - [[§C5.3 How Fields Transform under the Lorentz Group#^der-c5-3-3|Derivation §C5.3.3]] and Steps 2–5 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-4|Derivation §C5.5.4]]; Noether charges as generators for the scalar: Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-7|§C5.5.7]] The Noether Charges Are the Generators.
 
 ### [B] Two forms of the scalar field's transformation
 
-$U(\Lambda, a)\hat\phi(x)U(\Lambda, a)^{-1} = \hat\phi(\Lambda x + a)$ is equivalent to $U^{-1}(\Lambda, a)\hat\phi(x)U(\Lambda, a) = \hat\phi(\Lambda^{-1}(x - a))$, see Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-5|§C5.5.5]] The Free Scalar Field Transforms as a Scalar.
+$U(\Lambda, a)\hat\phi(x)U(\Lambda, a)^{-1} = \hat\phi(\Lambda x + a)$ is equivalent to $U^{-1}(\Lambda, a)\hat\phi(x)U(\Lambda, a) = \hat\phi(\Lambda^{-1}(x - a))$, see Theorem [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^thm-c5-5-6|§C5.5.6]] The Free Scalar Field Transforms as a Scalar.
 
 ^nd-eq-t7-5
 
@@ -8829,11 +8829,11 @@ $U(\Lambda, a)\hat\phi(x)U(\Lambda, a)^{-1} = \hat\phi(\Lambda x + a)$ is equiva
 
 > [!tip]- Hints: route in the notes
 > - Technique: K14
-> - Steps 3–4 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-5|Derivation §C5.5.5]]; the inverse in the group: step 1 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-6|Derivation §C5.4.6]]; the side of the inverse for discrete symmetries: [[§C15.3 Parity on States, Spinors and the Dirac Field#^cau-c15-3-1|§C15.3, Caution: Which side the inverse is on, and the names of the phases]].
+> - Steps 3–4 of [[§C5.5 Covariant Quantum Fields and the Free Scalar's Representation#^der-c5-5-6|Derivation §C5.5.6]]; the inverse in the group: step 1 of [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^der-c5-4-6|Derivation §C5.4.6]]; the side of the inverse for discrete symmetries: [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-1|§C17.3, Caution: Which side the inverse is on, and the names of the phases]].
 
 ### [B] Three forms of the covariance of γ
 
-$\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ (vault), $\Lambda_{1/2}\gamma^\mu\Lambda_{1/2}^{-1} = (\Lambda^{-1})^\mu{}_\nu\gamma^\nu$ (Lecture 8), and $\gamma^\nu = \Lambda^\nu{}_\mu\Lambda_{1/2}\gamma^\mu\Lambda_{1/2}^{-1}$ ("$\gamma$ does not transform") are one statement, see Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-7|§CB.19.7]] The Dirac Matrices Are an Invariant Vector of Matrices and [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^rem-c7-4-2|§C7.4, Remark: The lecture's form of the covariance]].
+$\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ (vault), $\Lambda_{1/2}\gamma^\mu\Lambda_{1/2}^{-1} = (\Lambda^{-1})^\mu{}_\nu\gamma^\nu$ (Lecture 8), and $\gamma^\nu = \Lambda^\nu{}_\mu\Lambda_{1/2}\gamma^\mu\Lambda_{1/2}^{-1}$ ("$\gamma$ does not transform") are one statement, see Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-7|§CB.19.7]] The Dirac Matrices Are an Invariant Vector of Matrices and [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^cau-c7-4-2|§C7.4, Caution: The lecture's forms of the covariance of γ^μ have the opposite sign of ω]].
 
 ^nd-eq-t8-1
 
@@ -8844,7 +8844,7 @@ $\Lambda_{1/2}^{-1}\gamma^\mu\Lambda_{1/2} = \Lambda^\mu{}_\nu\gamma^\nu$ (vault
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2
-> - [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^rem-c7-4-2|§C7.4, Remark: The lecture's form of the covariance]]; Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-7|§CB.19.7]] The Dirac Matrices Are an Invariant Vector of Matrices.
+> - [[§C7.4 SL(2,C) and the Group Action on Spinor Space#^cau-c7-4-2|§C7.4, Caution: The lecture's forms of the covariance of γ^μ have the opposite sign of ω]]; Theorem [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-7|§CB.19.7]] The Dirac Matrices Are an Invariant Vector of Matrices.
 
 ### [B] The Dirac equation in three forms
 
@@ -8923,7 +8923,7 @@ $e^{-i\eta S^{03}}$; $\operatorname{diag}(\cosh\frac\eta2 - \sinh\frac\eta2\sigm
 
 ### [B] Four forms of γ⁵
 
-$\gamma^5 = i\gamma^0\gamma^1\gamma^2\gamma^3$; in the chiral basis $\operatorname{diag}(-\mathbb 1, \mathbb 1)$; $-\frac i{24}\varepsilon_{\kappa\lambda\mu\nu}\gamma^\kappa\gamma^\lambda\gamma^\mu\gamma^\nu$; on the Dirac representation $\frac43(\mathbf J_-^2 - \mathbf J_+^2)$, see Definition [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^def-cb-13-14|§CB.13.14]] The Matrix γ⁵, Theorem [[§C7.5 Chirality and Weyl Spinors#^thm-c7-5-2|§C7.5.2]] γ⁵ Is Lorentz Invariant and Separates the Weyl Halves and Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-5|§C7.13.5]] γ⁵ as a Totally Antisymmetric Product.
+$\gamma^5 = i\gamma^0\gamma^1\gamma^2\gamma^3$; in the chiral basis $\operatorname{diag}(-\mathbb 1, \mathbb 1)$; $-\frac i{24}\varepsilon_{\kappa\lambda\mu\nu}\gamma^\kappa\gamma^\lambda\gamma^\mu\gamma^\nu$; on the Dirac representation $\frac43(\mathbf J_-^2 - \mathbf J_+^2)$, see Definition [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^def-cb-13-14|§CB.13.14]] The Matrix γ⁵, Theorem [[§C7.5 Chirality and Weyl Spinors#^thm-c7-5-2|§C7.5.2]] γ⁵ Is Lorentz Invariant and Separates the Weyl Halves and Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-7|§C7.13.7]] γ⁵ as a Totally Antisymmetric Product.
 
 ^nd-eq-t8-7
 
@@ -8934,7 +8934,7 @@ $\gamma^5 = i\gamma^0\gamma^1\gamma^2\gamma^3$; in the chiral basis $\operatorna
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5, K16
-> - Steps 1–2 of [[§C7.5 Chirality and Weyl Spinors#^der-c7-5-2|Derivation §C7.5.2]]; Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-5|§C7.13.5]] γ⁵ as a Totally Antisymmetric Product; ε convention: [[§C7.13 Gamma-Matrix Technology#^cau-c7-13-1|§C7.13, Caution: The sign of the ε trace across sources]].
+> - Steps 1–2 of [[§C7.5 Chirality and Weyl Spinors#^der-c7-5-2|Derivation §C7.5.2]]; Theorem [[§C7.13 Gamma-Matrix Technology#^thm-c7-13-7|§C7.13.7]] γ⁵ as a Totally Antisymmetric Product; ε convention: [[§C7.13 Gamma-Matrix Technology#^cau-c7-13-1|§C7.13, Caution: The sign of the ε trace across sources]].
 
 ### [B] Spin sums blockwise and by covariance
 
@@ -8996,7 +8996,7 @@ $\{\hat\psi_a, \hat\pi_b\} = i\delta_{ab}\delta^3$ with $\{\hat\pi, \hat\pi\} = 
 
 ### [B] ψ† or ψ̄ as the partner field: one canonical structure
 
-Varying $\psi$ and $\psi^\dagger$ (slide 5) or $\psi$ and $\bar\psi$ gives the same momentum of $\psi$, related partner momenta and the same bracket, see [[§C8.1 Canonical Quantization of the Dirac Field#^rem-c8-1-2|§C8.1, Remark: ψ† or ψ̄ as the partner field, one canonical structure]]. *Source: Lecture 10 (Oct 5), slide 5 · the user's notes Ch. 10 §10.1*
+Varying $\psi$ and $\psi^\dagger$ (slide 5) or $\psi$ and $\bar\psi$ gives the same momentum of $\psi$, related partner momenta and the same bracket, see [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-2|Corollary §C8.1.2]]. *Source: Lecture 10 (Oct 5), slide 5 · the user's notes Ch. 10 §10.1*
 
 ^nd-eq-9-2
 
@@ -9007,7 +9007,7 @@ Varying $\psi$ and $\psi^\dagger$ (slide 5) or $\psi$ and $\bar\psi$ gives the s
 
 > [!tip]- Hints: route in the notes
 > - Technique: K2.
-> - The remark's three bullets; Euler–Lagrange for complex fields Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-9|§C2.2.9]] Field and Conjugate as Independent Variables.
+> - The remark's three bullets; Euler–Lagrange for complex fields Theorem [[§C2.2 The Action Principle and the Euler–Lagrange Equations#^thm-c2-2-10|§C2.2.10]] Field and Conjugate as Independent Variables.
 
 ### [B] Field form of Ĥ equals its mode form, by two routes
 
@@ -9037,7 +9037,7 @@ $S_F = \langle0|T\{\hat\psi\hat{\bar\psi}\}|0\rangle = \theta S^+_W - \theta S^-
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Second route steps 1–4 under Theorem [[§C8.8 Green's Functions and the Dirac Feynman Propagator#^thm-c8-8-3|§C8.8.3]] The Dirac Feynman Propagator; $D_W(\xi) - D_W(-\xi) = iD(\xi)$, Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-2|§C4.5.2]] The Field Commutator Is a c-Number.
+> - Second route steps 1–4 under Theorem [[§C8.8 Green's Functions and the Dirac Feynman Propagator#^thm-c8-8-3|§C8.8.3]] The Dirac Feynman Propagator; $D_W(\xi) - D_W(-\xi) = iD(\xi)$, Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-3|§C4.5.3]] The Field Commutator Is a c-Number.
 
 ### [C] Spin–statistics: two arguments, one answer
 
@@ -9054,7 +9054,7 @@ PS reach anticommutators from causality (the two orderings must cancel outside t
 
 ### [B] Charge conjugation through the transposed adjoint and through the transposed ψ̄
 
-$-i\gamma^2\hat\psi^{\dagger\mathsf T} = (-i\hat{\bar\psi}\gamma^0\gamma^2)^{\mathsf T}$: the course's law and the form of Problem Set 6 and PS (3.145) are the same, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-3|§C15.7.3]] Charge Conjugation through the Dirac Conjugate. *Source: Lecture 12 (Oct 12), slide 10 · Problem Set 6, conventions · PS eq. (3.145)*
+$-i\gamma^2\hat\psi^{\dagger\mathsf T} = (-i\hat{\bar\psi}\gamma^0\gamma^2)^{\mathsf T}$: the course's law and the form of Problem Set 6 and PS (3.145) are the same, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-3|§C17.7.3]] Charge Conjugation through the Dirac Conjugate. *Source: Lecture 12 (Oct 12), slide 10 · Problem Set 6, conventions · PS eq. (3.145)*
 
 ^nd-eq-10-1
 
@@ -9066,11 +9066,11 @@ $-i\gamma^2\hat\psi^{\dagger\mathsf T} = (-i\hat{\bar\psi}\gamma^0\gamma^2)^{\ma
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7.
-> - Steps 1–3 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-3|§C15.7.3]] Charge Conjugation through the Dirac Conjugate, 1–3 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-4|§C15.7.4]] Charge Conjugation on ψ† and ψ̄; [[§C15.7 Charge Conjugation on the Field and Bilinears#^rem-c15-7-3|§C15.7, Remark: The missing γ⁰]].
+> - Steps 1–3 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-3|§C17.7.3]] Charge Conjugation through the Dirac Conjugate, 1–3 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-4|§C17.7.4]] Charge Conjugation on ψ† and ψ̄; [[§C17.7 Charge Conjugation on the Field and Bilinears#^rem-c17-7-3|§C17.7, Remark: The missing γ⁰]].
 
 ### [C] The basis-free B form and the chiral −iγ² form of C
 
-$U(\mathcal C)\hat\psi U(\mathcal C)^{-1} = B\hat\psi^{\dagger\mathsf T}$ (any Hermitian basis, condition $v = Bu^{\ast}$) reduces to $-i\gamma^2\hat\psi^{\dagger\mathsf T}$ (condition $\eta^s = \xi^{-s}$) in the chiral basis, see Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-1|§C15.7.1]] Charge Conjugation on the Dirac Field in Any Basis and Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-2|§C15.7.2]] Charge Conjugation on the Dirac Field. *Source: Lecture 12 (Oct 12), slide 9; the basis-free form written at the user's question*
+$U(\mathcal C)\hat\psi U(\mathcal C)^{-1} = B\hat\psi^{\dagger\mathsf T}$ (any Hermitian basis, condition $v = Bu^{\ast}$) reduces to $-i\gamma^2\hat\psi^{\dagger\mathsf T}$ (condition $\eta^s = \xi^{-s}$) in the chiral basis, see Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-1|§C17.7.1]] Charge Conjugation on the Dirac Field in Any Basis and Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-2|§C17.7.2]] Charge Conjugation on the Dirac Field. *Source: Lecture 12 (Oct 12), slide 9; the basis-free form written at the user's question*
 
 ^nd-eq-10-2
 
@@ -9081,11 +9081,11 @@ $U(\mathcal C)\hat\psi U(\mathcal C)^{-1} = B\hat\psi^{\dagger\mathsf T}$ (any H
 
 > [!tip]- Hints: route in the notes
 > - Technique: K16.
-> - Steps 2–3 under Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-1|§C15.7.1]] Charge Conjugation on the Dirac Field in Any Basis; Theorem [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-2|§CB.20.2]] Existence and Uniqueness of the Charge-Conjugation Matrix, and Its Square under Conjugation, part 4; Example [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^ex-cb-20-5|§CB.20.5]] The Charge-Conjugation Matrix in Three Bases, and the Transpose Form; [[§C15.6 Charge Conjugation on Oscillators and Spinors#^cau-c15-6-4|§C15.6, Caution: −iγ² is a statement about the chiral basis]].
+> - Steps 2–3 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-1|§C17.7.1]] Charge Conjugation on the Dirac Field in Any Basis; Theorem [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-2|§CB.20.2]] Existence and Uniqueness of the Charge-Conjugation Matrix, and Its Square under Conjugation, part 4; Example [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^ex-cb-20-5|§CB.20.5]] The Charge-Conjugation Matrix in Three Bases, and the Transpose Form; [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-4|§C17.6, Caution: −iγ² is a statement about the chiral basis]].
 
 ### [B] Θ in two orders
 
-$U(\mathcal C)U(\mathcal P)U(\mathcal T)$ gives $\eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$ and $U(\mathcal T)U(\mathcal P)U(\mathcal C)$ gives $-\eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$: the same up to a phase, see Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-3|§C15.11.3]] CPT on the Dirac Field and Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-4|§C15.11.4]] CPT in Another Order. *Source: Lecture 12 (Oct 12), slide 24 ("any order will do") · Problem Set 7, Problem 3*
+$U(\mathcal C)U(\mathcal P)U(\mathcal T)$ gives $\eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$ and $U(\mathcal T)U(\mathcal P)U(\mathcal C)$ gives $-\eta_a\gamma^5\hat\psi^{\dagger\mathsf T}(-x)$: the same up to a phase, see Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-3|§C17.11.3]] CPT on the Dirac Field and Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-4|§C17.11.4]] CPT in Another Order. *Source: Lecture 12 (Oct 12), slide 24 ("any order will do") · Problem Set 7, Problem 3*
 
 ^nd-eq-10-3
 
@@ -9096,11 +9096,11 @@ $U(\mathcal C)U(\mathcal P)U(\mathcal T)$ gives $\eta_a\gamma^5\hat\psi^{\dagger
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5, K15.
-> - Steps 1–4 under Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-3|§C15.11.3]] CPT on the Dirac Field; steps 1–4 under Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-4|§C15.11.4]] CPT in Another Order; Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-1|§C15.11.1]] The Three Matrices Multiply to γ⁵.
+> - Steps 1–4 under Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-3|§C17.11.3]] CPT on the Dirac Field; steps 1–4 under Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-4|§C17.11.4]] CPT in Another Order; Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-1|§C17.11.1]] The Three Matrices Multiply to γ⁵.
 
 ### [B] The laws on ψ̄ from the laws on ψ, for P, C and T
 
-$U(\mathcal P)\hat{\bar\psi}U(\mathcal P)^{-1} = \eta_a^{\ast}\hat{\bar\psi}(\tilde x)\gamma^0$, $U(\mathcal C)\hat{\bar\psi}U(\mathcal C)^{-1} = (-i\gamma^0\gamma^2\hat\psi)^{\mathsf T}$, $U(\mathcal T)\hat{\bar\psi}U(\mathcal T)^{-1} = \hat{\bar\psi}(x_T)\gamma^3\gamma^1$: each by "take the adjoint, right-multiply by $\gamma^0$", see Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-1|§C15.4.1]] Parity on the Dirac Conjugate Field, Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-4|§C15.7.4]] Charge Conjugation on ψ† and ψ̄, Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-8|§C15.9.8]] Time Reversal on the Dirac Conjugate Field. *Source: Lecture 11 (Oct 7), slide 21 · Lecture 12 (Oct 12), slides 10, 22*
+$U(\mathcal P)\hat{\bar\psi}U(\mathcal P)^{-1} = \eta_a^{\ast}\hat{\bar\psi}(\tilde x)\gamma^0$, $U(\mathcal C)\hat{\bar\psi}U(\mathcal C)^{-1} = (-i\gamma^0\gamma^2\hat\psi)^{\mathsf T}$, $U(\mathcal T)\hat{\bar\psi}U(\mathcal T)^{-1} = \hat{\bar\psi}(x_T)\gamma^3\gamma^1$: each by "take the adjoint, right-multiply by $\gamma^0$", see Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-1|§C17.4.1]] Parity on the Dirac Conjugate Field, Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-4|§C17.7.4]] Charge Conjugation on ψ† and ψ̄, Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-8|§C17.9.8]] Time Reversal on the Dirac Conjugate Field. *Source: Lecture 11 (Oct 7), slide 21 · Lecture 12 (Oct 12), slides 10, 22*
 
 ^nd-eq-10-4
 
@@ -9111,11 +9111,11 @@ $U(\mathcal P)\hat{\bar\psi}U(\mathcal P)^{-1} = \eta_a^{\ast}\hat{\bar\psi}(\ti
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7.
-> - Derivations under Theorem [[§C15.4 Fermion Bilinears under Parity#^thm-c15-4-1|§C15.4.1]] Parity on the Dirac Conjugate Field, Theorem [[§C15.7 Charge Conjugation on the Field and Bilinears#^thm-c15-7-4|§C15.7.4]] Charge Conjugation on ψ† and ψ̄, Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-8|§C15.9.8]] Time Reversal on the Dirac Conjugate Field.
+> - Derivations under Theorem [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-1|§C17.4.1]] Parity on the Dirac Conjugate Field, Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-4|§C17.7.4]] Charge Conjugation on ψ† and ψ̄, Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-8|§C17.9.8]] Time Reversal on the Dirac Conjugate Field.
 
 ### [B] The axial vector under CPT: step by step and from the table
 
-Slide 25's three steps and the product of the $C$, $P$, $T$ columns of the table both give $\Theta\mathsf A^\mu(x)\Theta^{-1} = -\mathsf A^\mu(-x)$, see Example [[§C15.11 CPT and the CPT Theorem#^ex-c15-11-1|§C15.11.1]] The Axial Vector under CPT and Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|§C15.11.5]] The Bilinears under C, P, T and CPT. *Source: Lecture 12 (Oct 12), slide 25*
+Slide 25's three steps and the product of the $C$, $P$, $T$ columns of the table both give $\Theta\mathsf A^\mu(x)\Theta^{-1} = -\mathsf A^\mu(-x)$, see Example [[§C17.11 CPT and the CPT Theorem#^ex-c17-11-1|§C17.11.1]] The Axial Vector under CPT and Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-5|§C17.11.5]] The Bilinears under C, P, T and CPT. *Source: Lecture 12 (Oct 12), slide 25*
 
 ^nd-eq-10-5
 
@@ -9126,11 +9126,11 @@ Slide 25's three steps and the product of the $C$, $P$, $T$ columns of the table
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Example [[§C15.11 CPT and the CPT Theorem#^ex-c15-11-1|§C15.11.1]] The Axial Vector under CPT; steps 4–5 under Theorem [[§C15.11 CPT and the CPT Theorem#^thm-c15-11-5|§C15.11.5]] The Bilinears under C, P, T and CPT.
+> - Example [[§C17.11 CPT and the CPT Theorem#^ex-c17-11-1|§C17.11.1]] The Axial Vector under CPT; steps 4–5 under Theorem [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-5|§C17.11.5]] The Bilinears under C, P, T and CPT.
 
 ### [B] The complex scalar and the Dirac field side by side
 
-The discrete laws of the two fields match line by line: the same operations on modes, and the Dirac matrices $\gamma^0$, $-i\gamma^2$, $\gamma^1\gamma^3$, $\gamma^5$ come only from rewriting spinors; the phase conditions differ in sign ($\eta_a\eta_b = +1$ vs $-1$) and $U(\mathcal T)^2$ is $+1$ vs $(-1)^{\hat N_a + \hat N_b}$, see [[§C15.12 C, T and CPT for the Complex Scalar Field#^rem-c15-12-2|§C15.12, Remark: The complex scalar and the Dirac field side by side]] and [[§C15.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c15-5-5|§C15.5, Remark: Scalar and spinor parity side by side]]. *Source: the user's notes Ch. 11–12 · Problem Set 7, Problem 4*
+The discrete laws of the two fields match line by line: the same operations on modes, and the Dirac matrices $\gamma^0$, $-i\gamma^2$, $\gamma^1\gamma^3$, $\gamma^5$ come only from rewriting spinors; the phase conditions differ in sign ($\eta_a\eta_b = +1$ vs $-1$) and $U(\mathcal T)^2$ is $+1$ vs $(-1)^{\hat N_a + \hat N_b}$, see [[§C17.12 C, T and CPT for the Complex Scalar Field#^rem-c17-12-2|§C17.12, Remark: The complex scalar and the Dirac field side by side]] and [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-5|§C17.5, Remark: Scalar and spinor parity side by side]]. *Source: the user's notes Ch. 11–12 · Problem Set 7, Problem 4*
 
 ^nd-eq-10-6
 
@@ -9140,4 +9140,4 @@ The discrete laws of the two fields match line by line: the same operations on m
 - [ ] Q4 **[why]** Why do the currents $\hat j^\mu$ and $\mathsf V^\mu$ have the same signs under all four?
 
 > [!tip]- Hints: route in the notes
-> - The two tables; Theorem [[§C15.3 Parity on States, Spinors and the Dirac Field#^thm-c15-3-4|§C15.3.4]] Parity on the Negative-Frequency Spinors; ★ Theorem [[§C15.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c15-9-10|§C15.9.10]] Time Reversal Twice Is −1 on Fermions; Theorem [[§C15.12 C, T and CPT for the Complex Scalar Field#^thm-c15-12-4|§C15.12.4]] The U(1) Current under P, C and T.
+> - The two tables; Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Negative-Frequency Spinors; ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions; Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] The U(1) Current under P, C and T.

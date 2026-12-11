@@ -147,9 +147,11 @@ For a region of the $(x^1, x^2)$-plane oriented by $\mathbf{n} = e_3$, the lemma
 > - The general theorem in MATH 452 (forms on $\mathbb{R}^n$): [[§40 The Generalized Stokes' Theorem#^thm-40-1|452 Thm. §40.1]].
 
 > [!proof]+ Proof (not given in this course)
-> The theorem is proved in MATH 452 (Theorem 34.1: first for graphs, then for parametrized surfaces, by pulling both sides back to the parameter domain and applying Green's theorem there); Stewart (Section 16.8) proves the case of a graph. In this course it will be a special case of the general Stokes theorem, which is how Lee deduces it (Theorem 16.34).
+> The theorem is proved in MATH 452 (Theorem 34.1: first for graphs, then for parametrized surfaces, by pulling both sides back to the parameter domain and applying Green's theorem there); Stewart (Section 16.8) proves the case of a graph. It is a special case of the general Stokes theorem (Theorem [[§102 Stokes' Theorem#^thm-102-1|§102.1]]), which is how Lee deduces it (Theorem 16.34); these notes do not carry out the deduction.
 
 ^pf-73-2
+
+*Uses:* [[§102 Stokes' Theorem#^thm-102-1|§102.1]]
 
 The ingredients, all to be generalized:
 - a *surface with boundary*: manifolds with boundary will be needed ([[§99 Manifolds with Boundary|§99]]);

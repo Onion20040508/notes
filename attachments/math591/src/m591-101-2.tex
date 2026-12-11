@@ -1,0 +1,10 @@
+% Figure from MATH 591 notes §101 (Lecture 40; after the board): the outward direction of the half-space
+\begin{tikzpicture}[>=Stealth]
+\fill[gray!12] (-2.2,0) rectangle (2.6,1.8);
+\foreach \x in {-2.0,-1.5,...,2.0} \draw[gray!45] (\x,0.1) -- (\x+0.45,1.6);
+\draw[->, gray!70] (-2.4,0) -- (2.9,0) node[right, font=\scriptsize] {$\mathbb{R}^{m-1} = \partial\mathbb{H}^m$};
+\draw[->, gray!70] (-1.4,-0.2) -- (-1.4,2.0) node[above, font=\scriptsize] {$\mathbb{R}$};
+\node[font=\scriptsize] at (1.7,1.25) {$\mathbb{H}^m$};
+\fill (0.6,0) circle (1.4pt);
+\draw[->, thick, red!70!black] (0.6,0) -- (0.6,-0.8) node[right, font=\scriptsize] {$-\partial/\partial x^m$};
+\end{tikzpicture}

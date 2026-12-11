@@ -102,13 +102,13 @@ $$
 
 So the thing integrated in a surface integral is a two-form: at every point, evaluate the coefficients $g^i$ to get scalars and combine the three basic forms; then feed it the two tangent vectors $\vec r_s, \vec r_t$, and integrate the result over $D$. In Calculus III one does exactly this in Stokes' theorem without saying so. By Lemma [[§74 The Integrand Is a Two-Form#^lem-74-1|§74.1]](4), $\omega_{\vec G}(\vec r_s, \vec r_t)\, ds\, dt$ weighs the shadows of the small parallelogram on the three coordinate planes by the components of $\vec G$.
 
-*Where this is going: the general Stokes theorem.* *(In the lecture this came right after Stokes' theorem in $\mathbb{R}^3$.)* The theorem these three chapters lead to will read
+*Where this is going: the general Stokes theorem.* *(In the lecture this came right after Stokes' theorem in $\mathbb{R}^3$.)* The theorem these three chapters lead to, Theorem [[§102 Stokes' Theorem#^thm-102-1|§102.1]] (Lecture 40), reads
 
 $$
 \int_{\partial S} \alpha = \int_S d\alpha .
 $$
 
-Here $S$ is an oriented manifold with boundary of dimension $m$, its boundary $\partial S$ has dimension $m - 1$, $\alpha$ is a *differential form* of degree $m - 1$, and $d\alpha$, the *exterior derivative* of $\alpha$, has degree $m$: to integrate a form over a manifold, the degree of the form has to match the dimension of the manifold. Matching the ingredients with Theorem [[§73 Stokes' Theorem in Calculus III#^thm-73-2|§73.2]] ($m = 2$):
+Here $S$ is an oriented manifold with boundary of dimension $m$, its boundary $\partial S$ has dimension $m - 1$ and carries the boundary orientation (Proposition [[§101 Orientation of Manifolds with Boundary#^prop-101-1|§101.1]]), $\alpha$ is a *differential form* of degree $m - 1$, and $d\alpha$, the *exterior derivative* of $\alpha$, has degree $m$: to integrate a form over a manifold, the degree of the form has to match the dimension of the manifold. Matching the ingredients with Theorem [[§73 Stokes' Theorem in Calculus III#^thm-73-2|§73.2]] ($m = 2$):
 - the field $\mathbf{X}$ on the left becomes a one-form, a section of the cotangent bundle (Definition [[§53 One-Forms#^def-53-1|§53.1]]), the kind of form already known;
 - the integrand on the right becomes a two-form, as in Proposition [[§74 The Integrand Is a Two-Form#^prop-74-2|§74.2]];
 - $\mathbf{X} \mapsto \nabla \times \mathbf{X}$ is an instance of $d$.

@@ -18,7 +18,7 @@ Which structure does $\bar\psi = \psi^\dagger\gamma^0$ add to spinor space, and 
 A Hermitian form, its matrix, its change of basis and its signature, as the course defines them for spinor space ([[§C7.2 The Dirac Form|§C7.2]]); they hold verbatim for any finite-dimensional complex vector space $V$:
 
 > [!definition] Definition §CB.9.1: Hermitian Form and Its Matrix
-> A **Hermitian form** on $V$ is a map $h : V\times V \to \mathbb C$ that is linear in the second argument, conjugate-linear in the first, and satisfies $h(\chi, \psi) = h(\psi, \chi)^{\ast}$. It is **nondegenerate** if $h(\chi, \psi) = 0$ for all $\chi$ implies $\psi = 0$. Its **matrix** in a basis $e$ is $H_{ab} = h(e_a, e_b)$. An inner product is a positive-definite Hermitian form ([[§20 Inner Products and Norms#^ladr-6-2|LADR Def. 6.2]], which puts the linear slot first; the physics order is used here).
+> A **Hermitian form** on $V$ is a map $h : V\times V \to \mathbb C$ that is linear in the second argument, conjugate-linear in the first, and satisfies $h(\chi, \psi) = h(\psi, \chi)^{\ast}$. It is **nondegenerate** if $h(\chi, \psi) = 0$ for all $\chi$ implies $\psi = 0$. Its **matrix** in a basis $e$ is $H_{ab} = h(e_a, e_b)$. An inner product is a positive-definite Hermitian form ([[§20 Inner Products and Norms#^ladr-6-2|LADR Def. 6.2]], which puts the linear slot first; the physics order is used here; MATH 556 also puts it first, [[§22 Definition and Examples#^def-22-1|556 Def. §22.1]], translated in [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^cau-cb-21-1|§CB.21, Caution: Which slot of the inner product is linear]]).
 >
 > *Source: LADR Def. 6.2 and its Remark "Convention warning (physics)" · LADR Def. 9.4 (the matrix of a bilinear form, the real analogue) · written here for the indefinite case*
 
@@ -56,7 +56,7 @@ A Hermitian form, its matrix, its change of basis and its signature, as the cour
 >
 > **What the derivation shows**
 > - A $4\times4$ array can be the matrix of an operator (slots $V\otimes V'$) or of a form (two conjugate-and-dual slots); the two transform differently, and only unitary changes of basis hide the difference — the Hermitian counterpart of "operators are $(1,1)$-tensors, bilinear forms $(0,2)$-tensors" in LADR's remark to Thm. 9.7.
-> - Used in physics: $\gamma^0$ appears in both roles ([[§C7.2 The Dirac Form#^rem-c7-2-1|§C7.2, Remark: γ⁰ in two roles]]).
+> - Used in physics: $\gamma^0$ appears in both roles ([[§C7.2 The Dirac Form#^cau-c7-2-1|§C7.2, Caution: γ⁰ in two roles: operator and matrix of the Dirac form]]).
 
 ^der-cb-9-2
 
@@ -168,6 +168,8 @@ A Hermitian form, its matrix, its change of basis and its signature, as the cour
 > $$
 >
 > In the physicists' form $X = -iT$: a one-parameter subgroup $e^{-isT}$ lies in $U(p, q)$ iff $T$ is $h$-self-adjoint.
+>
+> *Second route (MATH 591):* for $q = 0$, $U(n, 0) = U(n)$ is a regular level set of $g \mapsto gg^{\ast}$, hence a smooth manifold with tangent space $\mathfrak u(n)$ at $\mathbb 1$ ([[§23 The Orthogonal and Unitary Groups as Smooth Manifolds#^lem-23-4|591 Lemma §23.4]], [[§23 The Orthogonal and Unitary Groups as Smooth Manifolds#^prop-23-5|591 Prop. §23.5]]): the regular value route, against the closed-subgroup route used here.
 >
 > *Source: B. C. Hall, Quantum Theory for Mathematicians, Def. 16.1 (closed subgroups) and Example 16.22 with its proof (the Lie algebra of $U(n)$: $e^{tX}$ unitary for all $t$ iff $X^{\ast} = -X$, by $(e^{tX})^{\ast} = e^{tX^{\ast}}$ and differentiation at $t = 0$), run with $\eta$ inserted · the case $U(n)$ in the Math vault: [[§23 The Orthogonal and Unitary Groups as Smooth Manifolds#^ex-23-3|591 Ex. §23.3]] · I. I. Cotăescu, Elements of Linear Algebra (arXiv:1602.03006), §4.2.2, Thm. 21 (the pseudo-unitary group as the group with $f^{-1} = \bar f$)*
 

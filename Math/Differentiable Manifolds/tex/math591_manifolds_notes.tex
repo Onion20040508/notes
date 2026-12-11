@@ -214,7 +214,7 @@
 \textbf{Office hours:} Thu 1:00--3:00 PM, 4062 East Hall; Fri 12:00--1:00 PM, hybrid (permanently, from Lecture~19; previously 1:00--2:00 on Zoom --- if that time does not work, let Uribe know); Uribe is not available during fall break, and a meeting on the Wednesday of the exam can be arranged by email; also $\sim$20 min after each class. \\
 \textbf{Midterm:} Wednesday, October 21, 6:00--8:00 PM; 100 minutes (review session, Oct 16); bring only writing instruments; room TBA, details by email. Covers everything through commutators of vector fields (Uribe's email of Oct 14): vector fields as sections of $TM$ and as operators on functions, the commutator of two vector fields (``make sure you know how to compute it''), and the notion and properties of $F$-related fields --- finished in Lecture~17 (Fri Oct 9). ``Nothing about Lie groups is included.'' Format: definitions, true/false, short proofs (identical or close to homework). Exam booklets provided. \\
 \textbf{Review session:} Friday, October 16: previous exams (sent by email) and your questions; topics or old exam questions can be emailed to Uribe in advance. Held as questions from the class: the standard atlases of $TM$ and $T^*M$ (\ref{sub:ctb-lecture15}), transversality of submanifolds (\ref{sub:transverse-submanifolds}), open relations and orbit relations (\ref{sec:open-quotients}), the two definitions of the tangent space, and the Hessian (\ref{sub:hessian-critical}). ``Everything that is contained in the assignments is fair game.'' \\
-\textbf{Final:} Thursday, December 17, 10:30 AM--12:30 PM; conducted the same way as the midterm (Lecture~21). Some proofs will be skipped in lecture and assigned as reading in Lee, to reach degree theory. \\
+\textbf{Final:} Thursday, December 17, 10:30 AM--12:30 PM; conducted the same way as the midterm (Lecture~21). Some proofs will be skipped in lecture and assigned as reading in Lee, to reach degree theory. The exam is cumulative, in the format of the midterm, on the topics of the homework; Stokes' theorem was not in the homework and is not on the exam, while degree theory is (Lecture~40). \\
 \textbf{Homework:} due Sunday midnight, uploaded to Canvas as a legible PDF (typed or handwritten). \\
 % Week of Sep 7 only: in-person OH moved to Wednesday (ending 4 PM); Friday OH on Zoom.
 \textbf{Prerequisites (for real):} multivariable calculus, point-set topology, linear algebra on abstract vector spaces.
@@ -291,7 +291,7 @@ The labels on the arrows are the bridges. The regular value theorem (\ref{sec:rv
 
 \emph{Parts III and IV.} The second map continues from the bundles. A section of $T^*M$ is a one-form, and a section of $TM$ is a vector field (\ref{sec:d-operator}, \ref{sec:vf-operators}); vector fields act on functions as derivations and have a bracket, and on a Lie group the left-invariant ones form its Lie algebra (\ref{sub:lie-bracket}, \ref{sec:lie-groups}). Sard's theorem (\ref{sec:sard}) says that almost every value of a smooth map is regular; with partitions of unity (\ref{sec:partitions-of-unity}) it gives the Whitney embedding theorem (\ref{sec:whitney}), and both tools return in Part~IV. A vector field is also the velocity field of a flow (\ref{sec:flows}), and differentiating along the flow is the Lie derivative (\ref{sec:lie-derivative}).
 
-Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows that the natural integrands are alternating multilinear forms (\ref{sec:stokes-calc3}--\ref{sec:multilinear}), whose product is the wedge product (\ref{sec:wedge-product}). Placed on the tangent spaces of a manifold, they are the differential forms, with the exterior derivative $d$ and the de Rham cohomology it defines (\ref{sec:forms-manifolds}--\ref{sec:de-rham}). Forms and vector fields meet in the contraction, the Lie derivative of forms and Cartan's formula (\ref{sec:contraction}--\ref{sec:cartan}), with symplectic geometry as a first application (\ref{sec:symplectic-fields}), and these give the homotopy invariance of cohomology (\ref{sec:homotopy-invariance}). Finally, top-degree forms are integrated over oriented manifolds (\ref{sec:orientability}--\ref{sec:orientation-forms}); integration identifies the top cohomology of a compact, connected, oriented manifold with $\mathbb{R}$ (\ref{sec:integration-cohomology}, \ref{sec:top-cohomology-injective}), and this defines the degree of a map, with its applications (\ref{sec:degree}, \ref{sec:degree-applications}). Stokes' theorem needs manifolds with boundary, modelled on the half-space; at a boundary point the tangent space keeps its dimension and splits into vectors tangent to the boundary, inward and outward (\ref{sec:manifolds-boundary}, \ref{sec:tangent-boundary}).
+Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows that the natural integrands are alternating multilinear forms (\ref{sec:stokes-calc3}--\ref{sec:multilinear}), whose product is the wedge product (\ref{sec:wedge-product}). Placed on the tangent spaces of a manifold, they are the differential forms, with the exterior derivative $d$ and the de Rham cohomology it defines (\ref{sec:forms-manifolds}--\ref{sec:de-rham}). Forms and vector fields meet in the contraction, the Lie derivative of forms and Cartan's formula (\ref{sec:contraction}--\ref{sec:cartan}), with symplectic geometry as a first application (\ref{sec:symplectic-fields}), and these give the homotopy invariance of cohomology (\ref{sec:homotopy-invariance}). Finally, top-degree forms are integrated over oriented manifolds (\ref{sec:orientability}--\ref{sec:orientation-forms}); integration identifies the top cohomology of a compact, connected, oriented manifold with $\mathbb{R}$ (\ref{sec:integration-cohomology}, \ref{sec:top-cohomology-injective}), and this defines the degree of a map, with its applications (\ref{sec:degree}, \ref{sec:degree-applications}). Stokes' theorem needs manifolds with boundary, modelled on the half-space; at a boundary point the tangent space keeps its dimension and splits into vectors tangent to the boundary, inward and outward (\ref{sec:manifolds-boundary}, \ref{sec:tangent-boundary}). An orientation of $M$ orients $\partial M$, outward vector first (\ref{sec:boundary-orientation}); with this orientation Stokes' theorem $\int_M d\omega = \int_{\partial M} \omega$ holds, and applied to degree theory it gives Brouwer's fixed point theorem (\ref{sec:stokes}, \ref{sec:stokes-applications}).
 
 \begin{center}
 \begin{tikzpicture}[scale=0.9, transform shape]
@@ -314,7 +314,9 @@ Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows 
 \node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=5.0cm, align=center, font=\footnotesize, inner sep=4pt] (OI) at (1.0,-16.1) {\textbf{Orientation and integration}\\ \ref*{sec:orientability}--\ref*{sec:integration-cohomology}: $\int_M \omega$ on oriented manifolds;\\ $\int_M d\eta{=}0$};
 \node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=5.0cm, align=center, font=\footnotesize, inner sep=4pt] (DG) at (8.1,-16.1) {\textbf{Degree} \ref*{sec:top-cohomology-injective}--\ref*{sec:degree-applications}\\ $H^m(M) \cong \mathbb{R}$; the degree of a map;\\ Gauss--Bonnet; roots of polynomials};
 \draw[gray!35, dashed] (-2.5,-17.45) -- (11.4,-17.45);
-\node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=6.2cm, align=center, font=\footnotesize, inner sep=4pt] (MB) at (4.6,-18.55) {\textbf{Manifolds with boundary} \ref*{sec:manifolds-boundary}--\ref*{sec:tangent-boundary}\\ the half-space $\mathbb{H}^m$; $\partial M$ and $\operatorname{Int}(M)$;\\ $T_pM$ at boundary points; inward vectors};
+\node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=6.2cm, align=center, font=\footnotesize, inner sep=4pt] (MB) at (4.6,-18.55) {\textbf{Manifolds with boundary} \ref*{sec:manifolds-boundary}--\ref*{sec:boundary-orientation}\\ the half-space $\mathbb{H}^m$; $\partial M$ and $\operatorname{Int}(M)$;\\ $T_pM$ at boundary points; boundary orientation};
+\draw[gray!35, dashed] (-2.5,-19.65) -- (11.4,-19.65);
+\node[draw=blue!60!black, fill=blue!5, rounded corners=3pt, text width=6.2cm, align=center, font=\footnotesize, inner sep=4pt] (ST) at (4.6,-20.75) {\textbf{Stokes' theorem} \ref*{sec:stokes}--\ref*{sec:what-we-did-not-do}\\ $\int_M d\omega = \int_{\partial M} \omega$;\\ degree zero on boundaries; Brouwer};
 \draw[->, thick, gray!70] (BTg) -- node[pos=0.45, font=\scriptsize, fill=white, inner sep=1.5pt] {sections of $T^*M$} (BF);
 \draw[->, thick, gray!70] (BTg.south) -- node[pos=0.6, font=\scriptsize, fill=white, inner sep=1.5pt] {sections of $TM$} (BTg.south |- LG.north);
 \draw[->, thick, gray!70] (SMg.west) -- ++(-0.35,0) |- node[pos=0.75, font=\scriptsize, fill=white, inner sep=1.5pt] {regular values} (SA.west);
@@ -333,15 +335,18 @@ Part~IV starts again from linear algebra. Stokes' theorem of Calculus~III shows 
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-13.4) {Ch.~12};
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-16.1) {Ch.~13};
 \node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-18.55) {Ch.~14};
+\node[font=\footnotesize\bfseries, gray!70!black, rotate=90] at (-2.75,-20.75) {Ch.~15};
+\draw[->, thick, gray!70] (MB) -- node[font=\scriptsize, fill=white, inner sep=1.5pt] {outward vector first} (ST);
+\draw[->, thick, gray!70] (DG.east) -- ++(0.45,0) |- node[pos=0.25, font=\scriptsize, fill=white, inner sep=1.5pt, rotate=90] {degree} (ST.east);
 \draw[->, thick, gray!70] (OI.south) -- node[font=\scriptsize, fill=white, inner sep=1.5pt] {toward Stokes} (OI.south |- MB.north);
 \node[font=\scriptsize, gray!60!black, anchor=south east] at (11.4,-9.65) {Part III};
 \node[font=\scriptsize, gray!60!black, anchor=north east] at (11.4,-9.65) {Part IV};
 \end{tikzpicture}
 
-\textit{The second map: Parts~III and~IV, Chapters~7--14. Dashed boxes are entry points from the first map.}
+\textit{The second map: Parts~III and~IV, Chapters~7--15. Dashed boxes are entry points from the first map.}
 \end{center}
 
-The bridges of the second map. One-forms and vector fields are sections of the bundles of Chapter~6. The Lie derivative of a vector field is the bracket (Theorem~\ref{thm:lie-derivative-bracket}), which ties the dynamics of Chapter~10 to the algebra of Chapter~8. Cartan's formula $\mathcal{L}_\mathbf{X} = d\,\iota_\mathbf{X} + \iota_\mathbf{X}\, d$ (Theorem~\ref{thm:cartan}) ties the flows to the forms, and it is the reason why homotopic maps induce the same map on cohomology (Theorem~\ref{thm:homotopy-cohomology}). A special case of Stokes' theorem, $\int_M d\eta = 0$ (Proposition~\ref{prop:integral-exact-zero}), makes the integral a function on cohomology, an isomorphism in top degree (Theorem~\ref{thm:top-cohomology}). The degree, defined by integrals, is computed by counting the preimages of a regular value (Theorem~\ref{thm:degree-regular-value}), and regular values exist by Sard's theorem (Theorem~\ref{thm:sard}). Each section opens with a line placing it on these maps.
+The bridges of the second map. One-forms and vector fields are sections of the bundles of Chapter~6. The Lie derivative of a vector field is the bracket (Theorem~\ref{thm:lie-derivative-bracket}), which ties the dynamics of Chapter~10 to the algebra of Chapter~8. Cartan's formula $\mathcal{L}_\mathbf{X} = d\,\iota_\mathbf{X} + \iota_\mathbf{X}\, d$ (Theorem~\ref{thm:cartan}) ties the flows to the forms, and it is the reason why homotopic maps induce the same map on cohomology (Theorem~\ref{thm:homotopy-cohomology}). A special case of Stokes' theorem, $\int_M d\eta = 0$ (Proposition~\ref{prop:integral-exact-zero}), makes the integral a function on cohomology, an isomorphism in top degree (Theorem~\ref{thm:top-cohomology}). The degree, defined by integrals, is computed by counting the preimages of a regular value (Theorem~\ref{thm:degree-regular-value}), and regular values exist by Sard's theorem (Theorem~\ref{thm:sard}). Stokes' theorem in full (Theorem~\ref{thm:stokes}) needs the boundary orientation of Chapter~14, and it returns to the degree: a map that extends over $M$ has degree zero on $\partial M$ (Theorem~\ref{thm:degree-extends-zero}). Each section opens with a line placing it on these maps.
 
 
 \part{Topological and Smooth Manifolds}
@@ -34974,7 +34979,7 @@ For a linear group, $[A, B] = AB - BA$ (Theorem~\ref{thm:linear-group-bracket}),
 
 \chapter{Multilinear Algebra and the Wedge Product}
 
-\textit{Lecture 28. This chapter and the two that follow are differential forms and their integration; Lecture~28 planned them, with Stokes' theorem, to run until Thanksgiving. They need orientations and integrals of forms (\ref{sec:orientability}, \ref{sec:integration-forms}) and, for the general Stokes theorem, manifolds with boundary. This chapter opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}. The rest of the chapter is the algebra of forms on one vector space: shuffles (\ref{sec:shuffles}), the wedge product and its properties (\ref{sec:wedge-product}, \ref{sec:wedge-properties}), and pullbacks by linear maps (\ref{sec:linear-pullback}).}
+\textit{Lecture 28. This chapter and the two that follow are differential forms and their integration; Lecture~28 planned them, with Stokes' theorem, to run until Thanksgiving. They need orientations and integrals of forms (\ref{sec:orientability}, \ref{sec:integration-forms}) and, for the general Stokes theorem, manifolds with boundary (Chapter~14); the theorem itself is Chapter~15 (\ref{sec:stokes}). This chapter opens with the theorem to be generalized, recalled from Calculus~III (\ref{sec:stokes-calc3}); the next section reads its integrand as a two-form (\ref{sec:two-form-integrand}), and the multilinear algebra behind that reading starts in \ref{sec:multilinear}. The rest of the chapter is the algebra of forms on one vector space: shuffles (\ref{sec:shuffles}), the wedge product and its properties (\ref{sec:wedge-product}, \ref{sec:wedge-properties}), and pullbacks by linear maps (\ref{sec:linear-pullback}).}
 
 % ============================================================================
 % SECTION: STOKES' THEOREM IN CALCULUS III
@@ -35130,7 +35135,7 @@ where the right-hand side is the surface integral of Definition~\ref{def:flux-in
 \end{thmbox}
 
 \begin{proof}[Proof (not given in this course)]
-The theorem is proved in MATH 452 (Theorem~34.1: first for graphs, then for parametrized surfaces, by pulling both sides back to the parameter domain and applying Green's theorem there); Stewart (Section~16.8) proves the case of a graph. In this course it will be a special case of the general Stokes theorem, which is how Lee deduces it (Theorem~16.34).
+The theorem is proved in MATH 452 (Theorem~34.1: first for graphs, then for parametrized surfaces, by pulling both sides back to the parameter domain and applying Green's theorem there); Stewart (Section~16.8) proves the case of a graph. It is a special case of the general Stokes theorem (Theorem~\ref{thm:stokes}), which is how Lee deduces it (Theorem~16.34); these notes do not carry out the deduction.
 \end{proof}
 
 The ingredients, all to be generalized:
@@ -35361,11 +35366,11 @@ By Lemma~\ref{lem:flux-determinant}, $\iint_S \vec G \cdot d\vec S$ is the integ
 
 So the thing integrated in a surface integral is a two-form: at every point, evaluate the coefficients $g^i$ to get scalars and combine the three basic forms; then feed it the two tangent vectors $\vec r_s, \vec r_t$, and integrate the result over $D$. In Calculus~III one does exactly this in Stokes' theorem without saying so. By Lemma~\ref{lem:dx-wedge-properties}(4), $\omega_{\vec G}(\vec r_s, \vec r_t)\, ds\, dt$ weighs the shadows of the small parallelogram on the three coordinate planes by the components of $\vec G$.
 
-\emph{Where this is going: the general Stokes theorem.} \textit{(In the lecture this came right after Stokes' theorem in $\mathbb{R}^3$.)} The theorem these three chapters lead to will read
+\emph{Where this is going: the general Stokes theorem.} \textit{(In the lecture this came right after Stokes' theorem in $\mathbb{R}^3$.)} The theorem these three chapters lead to, Theorem~\ref{thm:stokes} (Lecture~40), reads
 \[
 \int_{\partial S} \alpha = \int_S d\alpha .
 \]
-Here $S$ is an oriented manifold with boundary of dimension $m$, its boundary $\partial S$ has dimension $m - 1$, $\alpha$ is a \emph{differential form} of degree $m - 1$, and $d\alpha$, the \emph{exterior derivative} of $\alpha$, has degree $m$: to integrate a form over a manifold, the degree of the form has to match the dimension of the manifold. Matching the ingredients with Theorem~\ref{thm:stokes-calc3} ($m = 2$):
+Here $S$ is an oriented manifold with boundary of dimension $m$, its boundary $\partial S$ has dimension $m - 1$ and carries the boundary orientation (Proposition~\ref{prop:boundary-orientation}), $\alpha$ is a \emph{differential form} of degree $m - 1$, and $d\alpha$, the \emph{exterior derivative} of $\alpha$, has degree $m$: to integrate a form over a manifold, the degree of the form has to match the dimension of the manifold. Matching the ingredients with Theorem~\ref{thm:stokes-calc3} ($m = 2$):
 \begin{itemize}[nosep]
 \item the field $\mathbf{X}$ on the left becomes a one-form, a section of the cotangent bundle (Definition~\ref{def:one-form}), the kind of form already known;
 \item the integrand on the right becomes a two-form, as in Proposition~\ref{prop:flux-two-form};
@@ -40422,7 +40427,7 @@ The kernel $\mathcal{K} \subseteq TM$ is a subbundle, and the integrability cond
 
 \chapter{Orientation and Integration}
 
-\textit{Lectures 35--36 and after. Integrating a top-degree form needs a consistent choice of sign, an orientation (\ref{sec:orientability}). On an oriented manifold the integral is defined with positive charts and a partition of unity (\ref{sec:integration-forms}), and orientations are the same thing as nowhere-vanishing top-degree forms, up to positive factors (\ref{sec:orientation-forms}). The general Stokes theorem announced in \ref{sec:stokes-calc3} belongs to this chapter.}
+\textit{Lectures 35--36 and after. Integrating a top-degree form needs a consistent choice of sign, an orientation (\ref{sec:orientability}). On an oriented manifold the integral is defined with positive charts and a partition of unity (\ref{sec:integration-forms}), and orientations are the same thing as nowhere-vanishing top-degree forms, up to positive factors (\ref{sec:orientation-forms}). The general Stokes theorem announced in \ref{sec:stokes-calc3} needs manifolds with boundary (Chapter~14); it is Chapter~15 (\ref{sec:stokes}).}
 
 \section{Orientability}\label{sec:orientability}
 
@@ -41323,7 +41328,7 @@ So $dA_p$ maps positive bases to positive bases if $n$ is odd and to negative ba
 \textit{(Not from the assignment; figure added.)} Example~\ref{ex:antipodal-map}. Gray: the outward normal, which is the first column of the determinant. Left, $n = 1$: at $-p$ the image $-v$ again turns counterclockwise, so a positive basis goes to a positive one and $A$ preserves orientation. Right, $n = 2$, in perspective, with $v^1$ pointing away from the viewer and $-v^1$ toward the viewer: the normal and both tangent vectors change sign, an odd number of columns, so a positive basis (blue) goes to a negative one (red).
 %% <<< END ADDED
 
-The assignment orients $S^n$ as the boundary of the unit ball. Orientations of boundaries come with Stokes' theorem; that one puts the outward normal first, and the outward normal at $p$ is $p$ itself, so it is the orientation used here. For a map of $S^n$ to itself, preserving or reversing orientation does not depend on which of the two orientations is used, as long as source and target get the same one: reversing both changes the sign of positivity twice.
+The assignment orients $S^n$ as the boundary of the unit ball. Orientations of boundaries come with Stokes' theorem: the boundary orientation puts an outward vector first (Proposition~\ref{prop:boundary-orientation}), and the outward normal at $p$ is $p$ itself, so it is the orientation used here. For a map of $S^n$ to itself, preserving or reversing orientation does not depend on which of the two orientations is used, as long as source and target get the same one: reversing both changes the sign of positivity twice.
 
 \begin{exbox}[Even-Dimensional Real Projective Spaces Are Not Orientable]\exlabel{ex:rpn-even-nonorientable}
 Let $n \ge 2$ be even. Then $\mathbb{RP}^n$ is not orientable.
@@ -41364,7 +41369,7 @@ For odd $n$ the same computation gives $A^*\nu = \nu$ and no contradiction; $\ma
 
 \roadmark{Stage: forms}{A special case of Stokes' theorem, $\int_M d\eta = 0$ for compactly supported $\eta$, reduces to the fundamental theorem of calculus; so integration is a well-defined linear map on $H^m$ of a compact oriented manifold, and it is onto.}
 
-\textit{(Lecture 37.)} Degree theory begins with a special case of Stokes' theorem. The full theorem, which Lecture~37 announced for a later lecture, is for manifolds with boundary, and has a boundary term on the right-hand side; here there is no boundary, and the right-hand side is zero. The proof reduces to one variable:
+\textit{(Lecture 37.)} Degree theory begins with a special case of Stokes' theorem. The full theorem, which Lecture~37 announced for a later lecture (it is Theorem~\ref{thm:stokes}, Lecture~40), is for manifolds with boundary, and has a boundary term on the right-hand side; here there is no boundary, and the right-hand side is zero. The proof reduces to one variable:
 
 \begin{lembox}[A Compactly Supported Derivative Integrates to Zero]\thmlabel{lem:integral-derivative-zero}
 If $f \in C^\infty_0(\mathbb{R})$, then $\displaystyle\int_\mathbb{R} f'(x)\, dx = 0$.
@@ -42904,7 +42909,7 @@ On the equator $|z| = 1$, the maps $z \mapsto z^k$ and $z \mapsto \bar z^{\,k}$ 
 
 \textbf{Transcription notes (Lecture 38, degree).} (1) The handwritten review writes $H^1(N) \xrightarrow{F^*} H^1(M)$; for maps of $m$-manifolds it is $H^m(N) \to H^m(M)$, as in Definition~\ref{def:degree}. (2) The handwritten proof of Gauss--Bonnet writes $\deg G \cdot \int_S dA_{S^2}$; the area form of the sphere is integrated over the sphere, $\int_{S^2} dA_{S^2} = 4\pi$. (3) It continues ``pick a reg value of $G$, $p \in S^2$, $G^{-1}(g) = \{p_1, \ldots, p_k\}$''. The regular value is $q \in S^2$ and the preimage is $G^{-1}(q)$, as corrected in the lecture after a question; $g$ is the genus, a number, and $p_j$ are the preimage points. (4) The lecture once said that the degree of the Gauss map should be $1$; that is the peanut, and the general statement is $\deg G = 1 - g$, as written on the board. (5) The board first wrote $\mathbb{CP}^2$ and was corrected to $\mathbb{CP}^1$. (6) The first homotopy given for the fundamental theorem of algebra had $\Phi_0 = F_k$; it was corrected aloud to $\Phi_t = (1 - t)\big(z^k + \sum_{j=0}^{k-1} a_j z^j\big) + t\,z^k$, so that $\Phi_0 = F$ and $\Phi_1 = F_k$. The handwritten line $\Phi_t = (1 - t)\big(z^k + t\sum a_j z^j\big) + t\,z^k$ has an extra factor $t$, which would give $\Phi_0 = z^k = F_k$.
 
-Lecture~39 begins the preparation for Stokes' theorem: manifolds with boundary, Chapter~14 (\ref{sec:manifolds-boundary} and \ref{sec:tangent-boundary}).
+Lecture~39 begins the preparation for Stokes' theorem: manifolds with boundary, Chapter~14 (\ref{sec:manifolds-boundary}, \ref{sec:tangent-boundary}, and \ref{sec:boundary-orientation} from Lecture~40). The theorem is Chapter~15 (\ref{sec:stokes}).
 
 % ============================================================================
 % Lecture 39 (Wed Dec 9, 2026): manifolds with boundary
@@ -42912,7 +42917,7 @@ Lecture~39 begins the preparation for Stokes' theorem: manifolds with boundary, 
 
 \chapter{Manifolds with Boundary}
 
-\textit{Lecture 39 and after. Stokes' theorem needs manifolds with boundary. The model space becomes the closed half-space $\mathbb{H}^m$; diffeomorphisms of its open subsets carry boundary points to boundary points, so the boundary $\partial M$ of a manifold with boundary is well defined and is a manifold of one dimension less (\ref{sec:manifolds-boundary}). At a boundary point the tangent space still has dimension $m$; it contains $T_p(\partial M)$ as a hyperplane, which separates the inward-pointing from the outward-pointing vectors, and vector fields need to be tangent to the boundary to have flows (\ref{sec:tangent-boundary}).}
+\textit{Lecture 39 and after. Stokes' theorem needs manifolds with boundary. The model space becomes the closed half-space $\mathbb{H}^m$; diffeomorphisms of its open subsets carry boundary points to boundary points, so the boundary $\partial M$ of a manifold with boundary is well defined and is a manifold of one dimension less (\ref{sec:manifolds-boundary}). At a boundary point the tangent space still has dimension $m$; it contains $T_p(\partial M)$ as a hyperplane, which separates the inward-pointing from the outward-pointing vectors, and vector fields need to be tangent to the boundary to have flows (\ref{sec:tangent-boundary}). An orientation of $M$ induces the boundary orientation of $\partial M$, outward-pointing vector first (\ref{sec:boundary-orientation}, Lecture~40).}
 
 \section{Manifolds with Boundary}\label{sec:manifolds-boundary}
 
@@ -43377,9 +43382,448 @@ On $\mathbb{H}^m$ the field $\partial/\partial x^1$ is tangent to the boundary, 
 \textit{(Not from lecture; figure added.)} Left: a field pointing out of $M$ along the boundary; its integral curves through boundary points leave $M$ at once (Example~\ref{ex:no-flow-box-boundary}). Right: a field tangent to the boundary; its trajectories through boundary points run along $\partial M$.
 %% <<< END ADDED
 
-The last topic of the course, Stokes' theorem and its applications, uses this setting.
+The last topic of the course, Stokes' theorem and its applications, uses this setting (\ref{sec:boundary-orientation}--\ref{sec:stokes-applications}).
 
 \textbf{Transcription notes (Lecture 39, tangent spaces).} (1) The handwritten cotangent space reads $T_p^*M = I_p^2/I_p$; it is the quotient $I_p/I_p^2$ (Definition~\ref{def:Ip-quotient}), with $I_p = \{[f] \mid f(p) = 0\}$. (2) The handwritten notes write the velocity of a two-sided curve as $\dot\gamma(0) \in T_p\mathbb{R}^{m-1}$: tangent to $\partial\mathbb{H}^m = \mathbb{R}^{m-1}$, i.e.\ with last component $0$. (3) ``Inward pointing vectors in $T_pM$: velocities of such $\gamma : [0, \varepsilon) \to M$'': the velocities of such curves are the inward-pointing vectors together with the vectors tangent to $\partial M$ (curves along the boundary); the inward-pointing vectors are those velocities that are not tangent to $\partial M$, which is how Lee defines them (Proposition~\ref{prop:inward-velocities}).
+
+
+% ============================================================================
+% Lecture 40 (Fri Dec 11, 2026), last lecture: orientation of manifolds with boundary
+% ============================================================================
+
+\section{Orientation of Manifolds with Boundary}\label{sec:boundary-orientation}
+
+\roadmark{Stage: boundary}{Orientations of manifolds with boundary are defined exactly as before. An orientation of $M$ induces one on $\partial M$ by the rule ``outward-pointing vector first''. On the half-space this rule orients $\partial\mathbb{H}^m = \mathbb{R}^{m-1}$ by $(-1)^m dx^1 \wedge \cdots \wedge dx^{m-1}$, the sign that makes Stokes' theorem come out right.}
+
+\textit{(Lecture 40, the last lecture of the course.)} The definition of an orientation does not change for manifolds with boundary. At every point, boundary points included, the tangent space is $m$-dimensional, with the frame $\partial/\partial x^1|_p, \ldots, \partial/\partial x^m|_p$ of a chart (Proposition~\ref{prop:boundary-bases}), and the transition functions have $m \times m$ Jacobians. So oriented atlases, orientations and positive bases are defined as in Definitions~\ref{def:oriented-atlas}, \ref{def:orientation} and~\ref{def:orientation-vector-space}, with charts into $\mathbb{H}^m$ and Jacobians at boundary points taken as in Lemma~\ref{lem:half-space-taylor}. What is new is an orientation of the boundary.
+
+\begin{rembox}[Notation of Lecture 40]\label{rem:notation-lecture-40}
+\begin{itemize}[nosep]
+\item \emph{Bases.} $(v_1, \ldots, v_{m-1})$ is an ordered basis of $T_p(\partial M)$ and $w \in T_pM$ an outward-pointing vector (Definition~\ref{def:inward-outward}); $(w, v_1, \ldots, v_{m-1})$ is the basis of $T_pM$ with $w$ put first.
+\item \emph{Inclusion.} $\iota : \partial M \hookrightarrow M$ is the inclusion. The board writes $\int_{\partial M} \omega$ for $\int_{\partial M} \iota^*\omega$.
+\item \emph{Components of an $(m-1)$-form.} In the half-space, $\omega = \sum_j (-1)^{j+1} f_j\, dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$, as in Lemma~\ref{lem:d-codim-one}; the board writes $f^j$ with an upper index. $x' = (x^1, \ldots, x^{m-1})$.
+\item \emph{Maps.} $\tilde F : M \to N$ is a map on a manifold with boundary and $F = \tilde F|_{\partial M}$ its restriction; the tilde marks the extension, as in Lecture~39. $\eta$ is a top-degree form on $N$, of degree $m - 1$.
+\item \emph{Brouwer.} In Brouwer's theorem the dimension is $n$ and $\bar B^n \subseteq \mathbb{R}^n$ is the closed unit ball; $n$ there is unrelated to the manifold $N$. $G$ there is a map to the sphere, neither the Gauss map nor a second map of a composite; $\Phi$ is a homotopy.
+\item \emph{Boundary components.} $B_1$, $B_2$ are components of $\partial M$ in the paragraph on disconnected boundaries in \ref{sec:stokes-applications}; they are not balls.
+\end{itemize}
+\end{rembox}
+
+\begin{propbox}[The Boundary Orientation]\thmlabel{prop:boundary-orientation}
+Let $M$ be an oriented manifold with boundary of dimension $m \ge 2$. Then $\partial M$ is orientable, and it has the following orientation, the \emph{boundary orientation} (or induced orientation): for $p \in \partial M$, an ordered basis $(v_1, \ldots, v_{m-1})$ of $T_p(\partial M)$ is positive if and only if, for every outward-pointing $w \in T_pM$,
+\[
+(w, v_1, \ldots, v_{m-1}) \ \text{ is a positive basis of } T_pM .
+\]
+The condition does not depend on the outward vector $w$: it holds for every $w$ if it holds for one. The rule to remember: ``outward-pointing vector first''.
+\srcline{Lecture 40 · filled in}
+\leeref{Proposition 15.24}
+\end{propbox}
+
+The lecture stated two facts and accepted them without proof: the condition does not depend on $w$, and the rule is an orientation of $\partial M$. The independence is checked right below; that the rule is an orientation is Corollary~\ref{cor:boundary-orientation-atlas}, after the computation on the half-space. The rule generalizes the orientation of $S^n$ as the boundary of the ball (\ref{sec:op-maps}, the remark after Example~\ref{ex:antipodal-map}).
+
+\begin{proof}[Proof of the independence of $w$]
+Let $w$, $w'$ be outward pointing. In a chart, their last components $a^m$, $a'^m$ are negative, so $c = a'^m / a^m > 0$ and $u = w' - c\,w$ has last component $0$: $u \in T_p(\partial M)$ (Proposition~\ref{prop:tangent-boundary-hyperplane}), say $u = \sum_i u^i v_i$. The matrix expressing $(w', v_1, \ldots, v_{m-1})$ in the basis $(w, v_1, \ldots, v_{m-1})$ is
+\[
+\begin{pmatrix} c & 0 \\ u & I_{m-1} \end{pmatrix} , \qquad \det = c > 0 ,
+\]
+so the two bases are consistently oriented (Definition~\ref{def:consistently-oriented}), and one is positive exactly when the other is. For a given $w$, exactly one of the two orientation classes of bases of $T_p(\partial M)$ satisfies the condition, since changing the class of $(v_1, \ldots, v_{m-1})$ changes the class of $(w, v_1, \ldots, v_{m-1})$. So the rule chooses an orientation of each tangent space $T_p(\partial M)$.
+\end{proof}
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\fill[gray!12] (-2.4,0) .. controls (-1.6,1.9) and (1.6,1.9) .. (2.4,0) -- cycle;
+\draw[thick] (-2.4,0) .. controls (-1.6,1.9) and (1.6,1.9) .. (2.4,0);
+\draw[very thick, blue!70!black] (-2.4,0) -- (2.4,0);
+\foreach \x in {-1.8,-1.3,...,1.7} \draw[gray!45] (\x,0.1) -- (\x+0.35,0.75);
+\node[font=\scriptsize] at (-0.9,1.1) {$M$};
+\node[font=\scriptsize, blue!70!black, anchor=west] at (2.45,0) {$\partial M$};
+\fill (0.2,0) circle (1.4pt) node[above left, font=\scriptsize] {$p$};
+\draw[->, thick, blue!70!black] (0.2,0) -- (1.1,0) node[above, font=\scriptsize] {$v_1$};
+\draw[->, thick, red!70!black] (0.2,0) -- (0.65,-0.7) node[right, font=\scriptsize] {$w$ (outward)};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} Proposition~\ref{prop:boundary-orientation} for $m = 2$: $v_1$ spans $T_p(\partial M)$ and $w$ points out of $M$. The basis $(v_1)$ of $T_p(\partial M)$ is positive when $(w, v_1)$ is positive in $T_pM$; for the standard orientation of the plane, the boundary orientation of a region runs counterclockwise around it, keeping the region on the left.
+%% <<< END ADDED
+
+\begin{lembox}[The Boundary Orientation of the Half-Space]\thmlabel{lem:half-space-boundary-orientation}
+Orient $\mathbb{H}^m$ ($m \ge 2$) as usual, with orientation form $dx^1 \wedge \cdots \wedge dx^m$, and identify $\mathbb{R}^{m-1}$ with $\partial\mathbb{H}^m$ by $x' \mapsto (x', 0)$. Then
+\[
+(-1)^m\, dx^1 \wedge \cdots \wedge dx^{m-1}
+\]
+is an orientation form for the boundary orientation of $\partial\mathbb{H}^m$. So the boundary orientation of $\mathbb{R}^{m-1}$ is the standard one if $m$ is even and the opposite one if $m$ is odd.
+\srcline{Lecture 40}
+\leeref{Example 15.26}
+\end{lembox}
+
+\begin{proof}
+The vector $-\partial/\partial x^m$ is outward pointing. By definition, $\partial/\partial x^1, \ldots, \partial/\partial x^{m-1}$ is positive for the boundary orientation if and only if
+\[
+-\frac{\partial}{\partial x^m}, \ \frac{\partial}{\partial x^1}, \ \ldots, \ \frac{\partial}{\partial x^{m-1}}
+\]
+is positive in $\mathbb{H}^m$ for its standard orientation. Moving $\partial/\partial x^m$ past the other $m - 1$ vectors takes $m - 1$ transpositions, and there is one more sign from the minus: the basis is $(-1)^m$ times positive. So $\partial/\partial x^1, \ldots, \partial/\partial x^{m-1}$ is positive exactly when $(-1)^m = 1$. The form $(-1)^m dx^1 \wedge \cdots \wedge dx^{m-1}$ takes the value $(-1)^m$ on this basis, so it is positive exactly on the positive bases of the boundary orientation, and it vanishes nowhere: it is an orientation form for it (Definition~\ref{def:orientation-form}). The sign has two sources: the minus sign of the outward vector, and the $m - 1$ positions that $\partial/\partial x^m$ moves past.
+\end{proof}
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\fill[gray!12] (-2.2,0) rectangle (2.6,1.8);
+\foreach \x in {-2.0,-1.5,...,2.0} \draw[gray!45] (\x,0.1) -- (\x+0.45,1.6);
+\draw[->, gray!70] (-2.4,0) -- (2.9,0) node[right, font=\scriptsize] {$\mathbb{R}^{m-1} = \partial\mathbb{H}^m$};
+\draw[->, gray!70] (-1.4,-0.2) -- (-1.4,2.0) node[above, font=\scriptsize] {$\mathbb{R}$};
+\node[font=\scriptsize] at (1.7,1.25) {$\mathbb{H}^m$};
+\fill (0.6,0) circle (1.4pt);
+\draw[->, thick, red!70!black] (0.6,0) -- (0.6,-0.8) node[right, font=\scriptsize] {$-\partial/\partial x^m$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} Lemma~\ref{lem:half-space-boundary-orientation}: along $\partial\mathbb{H}^m$ the outward direction is $-\partial/\partial x^m$, and it is put first.
+%% <<< END ADDED
+
+\begin{corbox}[The Boundary Orientation Is an Orientation]\thmlabel{cor:boundary-orientation-atlas}
+Let $M$ be an oriented manifold with boundary, $m \ge 2$.
+\begin{enumerate}[nosep]
+\item If $(U, \varphi)$ is a positive chart of $M$ that meets $\partial M$, then the restriction $\varphi|_{U \cap \partial M} : U \cap \partial M \to \varphi(U) \cap \partial\mathbb{H}^m$ is orientation preserving, for the boundary orientations of $\partial M$ and of $\partial\mathbb{H}^m$.
+\item The pointwise rule of Proposition~\ref{prop:boundary-orientation} is an orientation of $\partial M$: the charts $R \circ \varphi|_{U \cap \partial M}$, with $(U, \varphi)$ positive and $R$ the identity if $m$ is even and $R(x^1, x^2, \ldots, x^{m-1}) = (-x^1, x^2, \ldots, x^{m-1})$ if $m$ is odd, form an oriented atlas of $\partial M$ whose positive bases are those of the rule.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\leeref{Proposition 15.24}
+\end{corbox}
+
+\begin{proof}
+Positive charts cover $M$: near any point a chart can be made positive on a connected neighbourhood by composing with $(x^1, \ldots, x^m) \mapsto (-x^1, x^2, \ldots, x^m)$, which preserves $\mathbb{H}^m$ since $m \ge 2$.
+
+(1) Let $p \in U \cap \partial M$ and $L = d\varphi_p$. It maps positive bases of $T_pM$ to positive bases of $\mathbb{R}^m$ (the chart is positive), maps $T_p(\partial M)$ onto $T_{\varphi(p)}(\partial\mathbb{H}^m)$ (it is the differential of the restriction there), and maps an outward vector $w$ to an outward vector, since in the chart $\varphi$ the components of $w$ and of $Lw$ are the same numbers. So for a basis $(v_i)$ of $T_p(\partial M)$:
+\[
+\begin{aligned}
+(v_i) \text{ positive} &\iff (w, v_1, \ldots, v_{m-1}) \text{ positive} \\
+&\iff (Lw, Lv_1, \ldots, Lv_{m-1}) \text{ positive} \iff (Lv_i) \text{ positive},
+\end{aligned}
+\]
+the last step by the definition of the boundary orientation of $\partial\mathbb{H}^m$.
+
+(2) By (1) and Lemma~\ref{lem:half-space-boundary-orientation}, the chart $R \circ \varphi|_{U \cap \partial M}$ maps positive bases of the boundary orientation to bases on which $dx^1 \wedge \cdots \wedge dx^{m-1}$ is positive: $R$ changes the sign of this form exactly when $(-1)^m = -1$. So all these charts are positive for the pointwise rule, and the transition map between two of them maps standard-positive bases to standard-positive bases: its Jacobian determinant is positive. They cover $\partial M$, so they form an oriented atlas, which determines an orientation (Lemma~\ref{lem:oriented-atlas-extends}); its positive bases are those of the rule.
+\end{proof}
+
+\textit{(Not from lecture.)} \emph{Dimension $1$.} For $m = 1$ the boundary is a $0$-manifold, a discrete set of points, and an orientation of it is a choice of sign $\pm 1$ at each point; the rule says that $p \in \partial M$ is positive when an outward vector at $p$ is a positive basis of $T_pM$. For $M = [a, b]$ with the standard orientation, $b$ is positive and $a$ is negative. (In dimension $1$ the charts into $\mathbb{H}^1 = [0, \infty)$ cannot always be chosen positive, as at the right end of $[a, b]$, which is why Lee states orientations pointwise.)
+
+\emph{The link with Calculus~III.} \textit{(Not from lecture.)} For a surface $S \subseteq \mathbb{R}^3$ oriented by a unit normal $\mathbf{n}$, a basis $(a, b)$ of $T_qS$ is positive when $\det(a, b, \mathbf{n}) > 0$ (\ref{sub:gauss-bonnet}). For the orthonormal vectors $\nu$ (outward, tangent to $S$) and $T$ (tangent to $\partial S$), $(\nu, T)$ is positive exactly when $\nu \times T = \mathbf{n}$. By Lemma~\ref{lem:outward-first}, that is the condition for $T$ to be the direction of the induced orientation of Lecture~28. So the walker's rule of Calculus~III is the rule ``outward-pointing vector first''.
+
+\textbf{Transcription note (Lecture 40, orientation).} In Lemma~\ref{lem:half-space-boundary-orientation}, the handwritten check ends ``$(-1)^m \frac{\partial}{\partial x^1}, \ldots, \frac{\partial}{\partial x^m}$ is positive'': the meaning is that the basis $(-\partial/\partial x^m, \partial/\partial x^1, \ldots, \partial/\partial x^{m-1})$ has the orientation of $(-1)^m$ times the standard basis $(\partial/\partial x^1, \ldots, \partial/\partial x^m)$.
+
+
+% ============================================================================
+% Lecture 40 (Fri Dec 11, 2026), continued: Stokes' theorem and applications
+% ============================================================================
+
+\chapter{Stokes' Theorem}
+
+\textit{Lecture 40, the last lecture. With the boundary orientation of \ref{sec:boundary-orientation}, Stokes' theorem $\int_M d\omega = \int_{\partial M} \omega$ is proved by reduction to the half-space (\ref{sec:stokes}); applied to degree theory, it shows that a map which extends over $M$ has degree zero on $\partial M$, and gives Brouwer's fixed point theorem (\ref{sec:stokes-applications}). The chapter ends with directions the course did not take (\ref{sec:what-we-did-not-do}).}
+
+\section{Stokes' Theorem}\label{sec:stokes}
+
+\roadmark{Stage: Stokes}{For a compactly supported $(m-1)$-form on an oriented manifold with boundary, $\int_M d\omega = \int_{\partial M} \omega$, the boundary carrying its boundary orientation. Partitions of unity reduce the theorem to the half-space, where Fubini and the fundamental theorem of calculus leave exactly one boundary term, and the sign $(-1)^m$ of the boundary orientation makes the two sides agree.}
+
+\textit{(Lecture 40, continued.)} The rule ``outward-pointing vector first'' for the boundary orientation is chosen so that the theorem below holds with no extra sign.
+
+\emph{Integration on manifolds with boundary} is defined just as before (Definition~\ref{def:integral-manifold}), with positive charts into $\mathbb{H}^m$ and partitions of unity. \textit{(Filled in.)} For $V \subseteq \mathbb{H}^m$ open and $f$ smooth with compact support in $V$, $\int_V f\, dx^1 \wedge \cdots \wedge dx^m = \int_V f\, dx^1 \cdots dx^m$ is the ordinary integral over the subset $V$ of $\mathbb{R}^m$; the boundary $\partial\mathbb{H}^m$ has measure zero. The proof that the integral does not depend on the choices (Proposition~\ref{prop:integral-well-defined}) goes through, the change of variables formula being applied to the transition maps on $V \cap \operatorname{Int}\mathbb{H}^m$.
+
+\begin{thmbox}[Stokes' Theorem]\thmlabel{thm:stokes}
+Let $M$ be an oriented manifold with boundary of dimension $m \ge 2$, and give $\partial M$ the boundary orientation (Proposition~\ref{prop:boundary-orientation}). Then for every $\omega \in \Omega^{m-1}_0(M)$,
+\[
+\boxed{\ \int_M d\omega = \int_{\partial M} \iota^*\omega\ }
+\]
+where $\iota : \partial M \hookrightarrow M$ is the inclusion. If $\partial M = \varnothing$, the right-hand side is $0$.
+\srcline{Lecture 40}
+\leeref{Theorem 16.11}
+\end{thmbox}
+
+The pullback $\iota^*$ on the right-hand side is usually not written: $\int_{\partial M} \omega$ means $\int_{\partial M} \iota^*\omega$. It has content: on the boundary, $\omega$ is evaluated only on vectors tangent to the boundary. The formula moves $d$ on one side to $\partial$ on the other, a duality between $d$ and $\partial$ (compare the remark after Proposition~\ref{prop:boundary-manifold}). All the classical theorems of vector calculus, the divergence theorem, Stokes' theorem of Calculus~III (Theorem~\ref{thm:stokes-calc3}) and Green's theorem, are special cases.
+
+\begin{proof}
+\textit{(The reduction to the half-space, which the lecture only recalled, is filled in.)}
+
+\emph{No boundary.} If $\partial M = \varnothing$, this is Proposition~\ref{prop:integral-exact-zero}, proved in Lecture~37.
+
+\emph{Reduction to the half-space.} As in that proof, partitions of unity reduce the theorem to the case $M = \mathbb{H}^m$. Cover the compact set $\operatorname{supp}\omega$ by finitely many positive charts $(U_\alpha, \varphi_\alpha)$ (they exist, Corollary~\ref{cor:boundary-orientation-atlas}), and let $(\chi_\alpha)$ be a subordinate partition of unity of their union. Then $\omega = \sum_\alpha \chi_\alpha\omega$, each $\chi_\alpha\omega$ is compactly supported in $U_\alpha$ (extended by zero, Lemma~\ref{lem:extension-by-zero}), and $d\omega = \sum_\alpha d(\chi_\alpha\omega)$. Both sides of the theorem are linear in $\omega$, so it suffices to prove it for $\omega$ with compact support in the domain of one positive chart $(U, \varphi)$. Let $\theta = (\varphi^{-1})^*\omega$, extended by zero to a compactly supported form on $\mathbb{H}^m$. Since $d$ commutes with pullbacks (Theorem~\ref{thm:exterior-derivative}) and $\varphi$ is orientation preserving,
+\[
+\int_M d\omega = \int_U d\omega = \int_{\mathbb{H}^m} d\theta ,
+\]
+and since $\varphi|_{U \cap \partial M}$ is orientation preserving for the boundary orientations (Corollary~\ref{cor:boundary-orientation-atlas}(1)) and $\iota^*$ commutes with the pullback by $\varphi$,
+\[
+\int_{\partial M} \iota^*\omega = \int_{\partial\mathbb{H}^m} \iota^*\theta
+\]
+(Theorem~\ref{thm:op-invariance}, Lemma~\ref{lem:integral-open-subset}). If $U$ does not meet $\partial M$, then $\theta$ has compact support in $\operatorname{Int}\mathbb{H}^m$, the right-hand side is $0$, and so is the left-hand side, by the case without boundary. So it remains to prove the theorem for $M = \mathbb{H}^m$.
+
+\emph{The half-space.} The computation of Lemma~\ref{lem:d-codim-one} is revisited. Write
+\[
+\omega = \sum_{j=1}^m (-1)^{j+1} f_j\; dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m , \qquad\text{so}\qquad d\omega = \Big( \sum_{j=1}^m \frac{\partial f_j}{\partial x^j} \Big) dx^1 \wedge \cdots \wedge dx^m ,
+\]
+with the $f_j$ smooth and compactly supported in $\mathbb{H}^m$; the signs were chosen so that $d\omega$ is a divergence times the volume form. The orientation is the standard one, so the integral of $g\, dx^1 \wedge \cdots \wedge dx^m$ is the ordinary integral of $g$ (Definition~\ref{def:integral-open}):
+\[
+\int_{\mathbb{H}^m} d\omega = \sum_{j=1}^m \int_{\mathbb{H}^m} \frac{\partial f_j}{\partial x^j}\, dx^1 \cdots dx^m ,
+\]
+ordinary integrals. As in the proof of Proposition~\ref{prop:integral-exact-zero}, by Fubini's theorem the integral in the variable $x^j$ can be done first. Its bounds depend on $j$:
+\begin{itemize}[nosep]
+\item If $j < m$, the variable $x^j$ runs over all of $\mathbb{R}$, and $\displaystyle\int_{-\infty}^{\infty} \frac{\partial f_j}{\partial x^j}\, dx^j = 0$ by the fundamental theorem of calculus, $f_j$ being compactly supported (Lemma~\ref{lem:integral-derivative-zero}).
+\item If $j = m$, the variable $x^m$ runs over $[0, \infty)$. This is where the boundary enters, and it is the key point of the proof. By the fundamental theorem of calculus, since $f_m(x', x^m) = 0$ for large $x^m$,
+\[
+\int_0^{\infty} \frac{\partial f_m}{\partial x^m}\, dx^m = -f_m(x^1, \ldots, x^{m-1}, 0) .
+\]
+\end{itemize}
+So only the term $j = m$ survives, and
+\[
+\int_{\mathbb{H}^m} d\omega = -\int_{\mathbb{R}^{m-1}} f_m(x^1, \ldots, x^{m-1}, 0)\, dx^1 \cdots dx^{m-1} .
+\]
+\emph{The other side.} Let $\iota : \mathbb{R}^{m-1} \hookrightarrow \mathbb{H}^m$, $x' \mapsto (x', 0)$. Pulling back means pushing forward the vectors $\partial/\partial x^j$ with $1 \le j \le m - 1$, and $\iota^* dx^m = 0$ because $x^m$ is constant ($= 0$) on the boundary. So every term containing $dx^m$ pulls back to $0$, and only the term $j = m$ survives:
+\[
+\iota^*\big( dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m \big) = \delta^j_m\, dx^1 \wedge \cdots \wedge dx^{m-1} , \qquad
+\iota^*\omega = (-1)^{m+1} f_m(x', 0)\, dx^1 \wedge \cdots \wedge dx^{m-1} .
+\]
+Split off one minus sign: $\iota^*\omega = -f_m(x', 0) \cdot (-1)^m dx^1 \wedge \cdots \wedge dx^{m-1}$, and $(-1)^m dx^1 \wedge \cdots \wedge dx^{m-1}$ is an orientation form for the boundary orientation (Lemma~\ref{lem:half-space-boundary-orientation}). So
+\[
+\int_{\partial\mathbb{H}^m} \iota^*\omega = -\int_{\mathbb{R}^{m-1}} f_m(x', 0)\, dx^1 \cdots dx^{m-1} = \int_{\mathbb{H}^m} d\omega .
+\]
+\end{proof}
+
+The boundary orientation is made to fit this computation: the sign $(-1)^m$ of Lemma~\ref{lem:half-space-boundary-orientation} turns the sign $(-1)^{m+1}$ of the term $j = m$ into the minus sign left by the fundamental theorem of calculus.
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+\fill[gray!10] (-3.2,0) rectangle (5.4,2.6);
+\draw[->, gray!70] (-3.4,0) -- (5.7,0) node[right, font=\scriptsize] {$x^1$};
+\draw[->, gray!70] (-3.0,-0.3) -- (-3.0,2.9) node[above, font=\scriptsize] {$x^2$};
+\node[font=\scriptsize] at (4.9,2.3) {$\mathbb{H}^2$};
+\fill[orange!25] (-1.6,0) .. controls (-1.6,1.3) and (-0.6,1.9) .. (0.4,1.8) .. controls (1.5,1.7) and (2.0,0.9) .. (1.7,0) -- cycle;
+\draw[orange!80!black, thick] (-1.6,0) .. controls (-1.6,1.3) and (-0.6,1.9) .. (0.4,1.8) .. controls (1.5,1.7) and (2.0,0.9) .. (1.7,0);
+\draw[very thick, red!70!black] (-1.6,0) -- (1.7,0);
+\node[font=\scriptsize, orange!70!black] at (-0.2,1.35) {$\operatorname{supp}\omega$};
+\draw[->, thick, blue!70!black] (0.6,0.05) -- (0.6,1.75);
+\fill[blue!70!black] (0.6,0) circle (1.3pt);
+\node[font=\scriptsize, blue!70!black, anchor=west] at (2.0,0.85) {$\int_0^\infty \frac{\partial f_2}{\partial x^2}\, dx^2 = -f_2(x^1, 0)$};
+\draw[blue!70!black, thin] (0.65,0.85) -- (2.0,0.85);
+\draw[->, thick, green!45!black] (-2.9,2.15) -- (4.2,2.15);
+\node[font=\scriptsize, green!40!black, anchor=south west] at (-2.9,2.17) {$\int_{-\infty}^{\infty} \frac{\partial f_1}{\partial x^1}\, dx^1 = 0$};
+\node[font=\scriptsize, red!70!black, anchor=north] at (0.05,-0.08) {$\partial\mathbb{H}^2$: only here does a term survive};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from lecture; figure added.)} The half-space step of the proof of Theorem~\ref{thm:stokes} for $m = 2$. Along a horizontal line (green) the $x^1$-integral of $\partial f_1/\partial x^1$ runs over all of $\mathbb{R}$, and $f_1$ vanishes at both ends. Along a vertical line (blue) the $x^2$-integral starts on the boundary, where $f_2$ need not vanish, and leaves $-f_2(x^1, 0)$. Integrating that over $x^1$ is the integral over $\partial\mathbb{H}^2$, with the sign absorbed by the boundary orientation.
+%% <<< END ADDED
+
+
+\begin{exbox}[Dimension One: The Fundamental Theorem of Calculus]\exlabel{ex:stokes-dimension-one}
+Theorem~\ref{thm:stokes} is stated for $m \ge 2$. For $m = 1$, $M = [a, b]$ with the standard orientation and $f \in C^\infty([a, b])$, the boundary is $\{a, b\}$ with $b$ positive and $a$ negative (the paragraph on dimension~$1$ in \ref{sec:boundary-orientation}), and with the integral over an oriented $0$-manifold defined as the signed sum of values, the same formula reads
+\[
+\int_{[a, b]} df = \int_a^b f'(x)\, dx = f(b) - f(a) .
+\]
+\srcline{not from lecture}
+\leeref{Example 16.12}
+\end{exbox}
+
+\textbf{Transcription notes (Lecture 40, Stokes).} (1) Uribe first stated the theorem with $\omega$ of top degree and corrected himself: ``$\omega$ should be a form of degree $m - 1$''. (2) The handwritten reduction reads ``$d\omega = [\sum \chi_\alpha] d\omega$''; the partition of unity is applied to $\omega$ before differentiating, $\omega = \sum_\alpha \chi_\alpha\omega$ and $d\omega = \sum_\alpha d(\chi_\alpha\omega)$, so that each piece is supported in one chart. (3) The handwritten form reads $\omega = \sum_j (-1)^{j+1} dx^1 \wedge \cdots \wedge \widehat{dx^j} \wedge \cdots \wedge dx^m$, without its coefficients $f_j$. (4) At $j = m$ the board first kept the derivative after integrating, $-\partial f^m/\partial x^m(x', 0)$; corrected in class after a student's question, it is $-f_m(x', 0)$.
+
+
+% ============================================================================
+% CHANGED: §103 Applications of Stokes' Theorem   [new unit]
+% Vault note (new): Math/Differentiable Manifolds/15 Stokes' Theorem/§103 Applications of Stokes' Theorem.md
+% ============================================================================
+\section{Applications of Stokes' Theorem}\label{sec:stokes-applications}
+
+\roadmark{Stage: Stokes}{A map to an $(m-1)$-manifold that extends over $M$ has degree zero on a connected boundary $\partial M$; with several boundary components, the degrees add up to zero, the contour deformation of calculus. Consequences: $z \mapsto z^n$ does not extend from the sphere to the ball, and Brouwer's fixed point theorem.}
+
+\textit{(Lecture 40, continued.)} Of the many applications of Stokes' theorem, the lecture gave one to degree theory, which closes the circle of Chapter~13.
+
+\begin{thmbox}[Maps That Extend over $M$ Have Degree Zero on $\partial M$]\thmlabel{thm:degree-extends-zero}
+Let $M$ be a compact, connected, oriented manifold with boundary of dimension $m \ge 2$, whose boundary $\partial M$ is nonempty and connected, with the boundary orientation. Let $N$ be a compact, connected, oriented manifold of dimension $m - 1$, and $\tilde F : M \to N$ a smooth map. Then $F = \tilde F|_{\partial M} : \partial M \to N$ has
+\[
+\deg F = 0 .
+\]
+\srcline{Lecture 40}
+\leeref{Theorem 17.38}
+\end{thmbox}
+
+$\partial M$ is compact, being closed in the compact $M$ (its complement $\operatorname{Int}(M)$ is open), and it is an oriented manifold of dimension $m - 1$, so $F$ is a map between compact, connected, oriented manifolds of the same dimension and has a degree (Definition~\ref{def:degree}). The theorem is used backwards: given a map $F$ from a manifold to $N$ of the same dimension, if that manifold happens to be the boundary of some other manifold $M$, and $F$ extends to $M$, then the degree of $F$ is zero. The hypothesis that $\partial M$ is connected was added in the lecture after a student's question; without it, see Corollary~\ref{cor:degree-boundary-components}.
+
+\begin{proof}
+\[
+\begin{tikzcd}[column sep=large, row sep=large]
+M \arrow[r, "\tilde F"] & N \\
+\partial M \arrow[u, hook, "\iota"] \arrow[ur, "F"'] &
+\end{tikzcd}
+\qquad F = \tilde F \circ \iota .
+\]
+Let $\eta \in \Omega^{m-1}(N)$ be a top-degree form on $N$. By the characteristic property of the degree (Definition~\ref{def:degree}), $\int_{\partial M} F^*\eta = \deg F \int_N \eta$. On the other hand, $F^*\eta = \iota^*\tilde F^*\eta$ (Lemma~\ref{lem:pullback-forms-functorial}), and by Stokes' theorem (Theorem~\ref{thm:stokes}) and since $d$ commutes with pullbacks,
+\[
+\int_{\partial M} F^*\eta = \int_{\partial M} \iota^*\big(\tilde F^*\eta\big) = \int_M d\big(\tilde F^*\eta\big) = \int_M \tilde F^*(d\eta) = 0 ,
+\]
+because $d\eta = 0$: it is an $m$-form on the $(m-1)$-manifold $N$. Choosing $\eta$ with $\int_N \eta = 1$ (Proposition~\ref{prop:top-integral-onto}) gives $\deg F = 0$.
+\end{proof}
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}
+\draw[thick] (-1.3,0) .. controls (-1.5,0.9) and (-0.6,1.5) .. (0.1,1.1) .. controls (0.6,1.5) and (1.4,1.1) .. (1.3,0);
+\draw[thick, blue!70!black] (0,0) ellipse (1.3 and 0.38);
+\draw (-0.35,0.75) to[bend right=40] (0.15,0.75); \draw (-0.27,0.71) to[bend left=35] (0.07,0.71);
+\node[font=\scriptsize] at (-1.25,1.2) {$M$};
+\node[font=\scriptsize, blue!70!black] at (-0.2,-0.6) {$\partial M$};
+\node[font=\scriptsize] (N) at (3.6,0.2) {$N$};
+\draw[->, thick] (1.0,1.2) to[bend left=10] node[above, font=\scriptsize] {$\tilde F$} (3.4,0.45);
+\draw[->, thick, blue!70!black] (1.3,-0.1) to[bend right=8] node[below, font=\scriptsize] {$F$} (3.4,0.1);
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} Theorem~\ref{thm:degree-extends-zero}: a map $F$ on the boundary of $M$ that extends to a map $\tilde F$ on all of $M$ has degree zero.
+%% <<< END ADDED
+
+\begin{exbox}[{The Maps $z \mapsto z^n$ Do Not Extend to the Ball}]\exlabel{ex:zn-no-extension}
+For $n \ge 1$, the map $F_n : \mathbb{CP}^1 \to \mathbb{CP}^1$, $z \mapsto z^n$ (Example~\ref{ex:degree-zk}), regarded as a map $S^2 \to \mathbb{CP}^1$ by $\mathbb{CP}^1 \cong S^2$ (Proposition~\ref{prop:cp1-sphere}), does not extend to a smooth map from the closed ball $\bar B^3$ to $\mathbb{CP}^1$.
+\srcline{Lecture 40}
+\end{exbox}
+
+\begin{proof}
+\textit{(The orientation check is filled in.)} $\bar B^3$ is a compact, connected, oriented $3$-manifold with boundary $S^2$, which is connected (Example~\ref{ex:closed-interval}), and $\mathbb{CP}^1$ is a compact, connected, oriented $2$-manifold. Whatever orientation $S^2$ receives from the diffeomorphism with $\mathbb{CP}^1$ compared with the boundary orientation, the degree of $F_n$ is $\pm n \neq 0$: reversing the orientation of the domain changes the sign of every term in Theorem~\ref{thm:degree-regular-value}. By Theorem~\ref{thm:degree-extends-zero}, an extension would force degree $0$.
+\end{proof}
+
+\emph{Disconnected boundaries.} A student asked whether the boundary has to be connected, for instance for a cylinder. For the theorem as stated it does; without it, Stokes' theorem gives the contour-deformation arguments of calculus. Let $M$ be a cylinder, possibly with topology inside it, with $\partial M = B_1 \sqcup B_2$. Integration over the disconnected boundary is the sum of the integrals over its components. If $\eta$ is a closed $(m-1)$-form on $M$, Stokes' theorem gives
+\[
+\int_{B_1} \iota^*\eta + \int_{B_2} \iota^*\eta = \int_M d\eta = 0 ,
+\]
+and the boundary orientations of $B_1$ and $B_2$, compared by sliding one end along the cylinder to the other, are opposite: the outward directions at the two ends point in opposite senses along the cylinder. Reversing the orientation of $B_1$, the two integrals are \emph{equal}: the flux of a closed form across $B_1$ is the flux across $B_2$. This is Gauss's law, and the contour deformation of complex analysis and calculus.
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[thick] (-2.5,0.8) -- (2.5,0.8); \draw[thick] (-2.5,-0.8) -- (2.5,-0.8);
+\draw[thick, blue!70!black] (-2.5,0) ellipse (0.28 and 0.8);
+\draw[thick, blue!70!black] (2.5,-0.8) arc[start angle=-90, end angle=90, x radius=0.28, y radius=0.8];
+\draw[thick, blue!70!black, dashed] (2.5,0.8) arc[start angle=90, end angle=270, x radius=0.28, y radius=0.8];
+\draw[->, thick, blue!70!black] (-2.78,0.15) -- (-2.78,-0.25);
+\draw[->, thick, blue!70!black] (2.78,-0.25) -- (2.78,0.15);
+\draw (-1.0,0.15) to[bend right=40] (-0.5,0.15); \draw (-0.92,0.11) to[bend left=35] (-0.58,0.11);
+\node[font=\scriptsize, blue!70!black] at (-2.5,-1.15) {$B_1$};
+\node[font=\scriptsize, blue!70!black] at (2.5,-1.15) {$B_2$};
+\node[font=\scriptsize] at (0.6,0.2) {$M$};
+\node[font=\scriptsize] at (0,-1.15) {$\partial M = B_1 \sqcup B_2$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} A cylinder $M$ with topology inside; its boundary has two components, whose boundary orientations (arrows) are opposite when the two ends are compared along the cylinder. For a closed form the integrals over $B_1$ and $B_2$ cancel.
+%% <<< END ADDED
+
+\begin{corbox}[Several Boundary Components]\thmlabel{cor:degree-boundary-components}
+In Theorem~\ref{thm:degree-extends-zero}, drop the assumption that $\partial M$ is connected, and let $B_1, \ldots, B_k$ be its components, each with the boundary orientation. Then
+\[
+\sum_{i=1}^k \deg\big( \tilde F|_{B_i} \big) = 0 .
+\]
+\srcline{not from lecture · filled in}
+\end{corbox}
+
+\begin{proof}
+The components of the compact manifold $\partial M$ are open and closed in it, hence compact and finite in number, and each is a compact, connected, oriented $(m-1)$-manifold, so the degrees are defined. With $\int_N \eta = 1$, the computation in the proof of Theorem~\ref{thm:degree-extends-zero} gives $0 = \int_{\partial M} F^*\eta = \sum_i \int_{B_i} (\tilde F|_{B_i})^*\eta = \sum_i \deg(\tilde F|_{B_i})$.
+\end{proof}
+
+\begin{thmbox}[Brouwer Fixed Point Theorem]\thmlabel{thm:brouwer}
+Let $\bar B^n \subseteq \mathbb{R}^n$ be the closed unit ball, $n \ge 1$. Every smooth map $F : \bar B^n \to \bar B^n$ has a fixed point: there is $p \in \bar B^n$ with $F(p) = p$.
+\srcline{Lecture 40 · filled in}
+\leeref{Theorem 17.39}
+\end{thmbox}
+
+The theorem holds for every continuous map from the ball to itself (Lee, Theorem~17.39); the proof here, as in the lecture, is for smooth maps. \textit{(Not from lecture: the continuous case follows, as in Lee, from the continuous version of Theorem~\ref{thm:degree-extends-zero}, Lee's Theorem~17.38, which approximates continuous maps by smooth ones.)} An illustration in dimension $2$: a map of Michigan lying somewhere in Michigan has a point lying exactly on top of the place that it represents.
+
+\begin{proof}
+\textit{(The case $n = 1$, the smoothness of the homotopy and the nonvanishing of its denominator are filled in.)} For $n = 1$, $x \mapsto F(x) - x$ is $\ge 0$ at $-1$ and $\le 0$ at $1$, so it vanishes somewhere by the intermediate value theorem. Let $n \ge 2$ and suppose, for a contradiction, that $F(p) \neq p$ for all $p$. Define
+\[
+G : \bar B^n \to S^{n-1} , \qquad G(p) = \frac{p - F(p)}{\| p - F(p) \|} .
+\]
+$G$ is smooth, because $p - F(p)$ never vanishes. By Theorem~\ref{thm:degree-extends-zero}, applied to $M = \bar B^n$, whose boundary $S^{n-1}$ is connected for $n \ge 2$, and $N = S^{n-1}$, the restriction $G|_{S^{n-1}} : S^{n-1} \to S^{n-1}$ has degree $0$. But it is homotopic to the identity, by putting a $t$ in front of $F$:
+\[
+\Phi(t, p) = \frac{p - tF(p)}{\| p - tF(p) \|} , \qquad \Phi(1, p) = G|_{S^{n-1}}(p) , \qquad \Phi(0, p) = p .
+\]
+The denominator does not vanish on $[0, 1] \times S^{n-1}$: for $t < 1$, $\|tF(p)\| \le t < 1 = \|p\|$; for $t = 1$, $F(p) \neq p$. By compactness, $\|p - tF(p)\|$ stays positive for $t$ in an open interval containing $[0, 1]$, so $\Phi$ is smooth there, as Definition~\ref{def:homotopy} requires (Definition~\ref{def:smooth-on-closed-interval}). With the same orientation on source and target, the identity has degree $1$, and the degree is a homotopy invariant (Proposition~\ref{prop:degree-homotopy}), so $0 = 1$, a contradiction.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.15]
+\fill[gray!10] (0,0) circle (1.4);
+\draw[thick] (0,0) circle (1.4);
+\fill (0,0) circle (1.0pt) node[below, font=\scriptsize] {$0$};
+\fill (-0.9,0.2) circle (1.3pt) node[below, font=\scriptsize] {$F(p)$};
+\fill (-0.2,0.9) circle (1.3pt) node[below right, font=\scriptsize] {$p$};
+\draw[dashed, gray!60!black] (-0.9,0.2) -- (-0.2,0.9);
+\draw[dotted, thick, gray!60!black] (-0.2,0.9) -- (0.273,1.373);
+\fill[gray!60!black] (0.273,1.373) circle (1.1pt) node[above, font=\scriptsize] {$r(p)$};
+\draw[->, thick, blue!70!black] (0,0) -- (0.99,0.99);
+\fill[blue!70!black] (0.99,0.99) circle (1.3pt) node[right, font=\scriptsize] {$G(p)$};
+\node[font=\scriptsize] at (-0.45,-0.75) {$\bar B^n$};
+\end{tikzpicture}
+\end{center}
+\textit{(Not from lecture; figure added.)} The map $G$ in the proof of Theorem~\ref{thm:brouwer}. If $F$ had no fixed point, $p - F(p)$ (dashed, from $F(p)$ to $p$) would never vanish, and its direction, the unit vector $G(p)$ drawn from the centre (blue), would be a smooth map from the ball to the sphere. Following the ray from $F(p)$ through $p$ to the sphere (dotted) gives instead a point $r(p)$ of the sphere, a retraction of the ball onto it; Lee's proof and the lecture use the unit vector $G(p)$, which needs no intersection with the sphere.
+%% <<< END ADDED
+
+\textbf{Transcription notes (Lecture 40, applications).} (1) The handwritten theorem assumes $N$ connected and oriented; for the degree to be defined $N$ must also be compact, as in Definition~\ref{def:degree}, and $\partial M$ must be connected (and nonempty), as Uribe added after the student's question. (2) The cylinder's boundary is written ``$\partial M = B_1 \cap B_2$''; it is the disjoint union $B_1 \sqcup B_2$. (3) In the proof of Brouwer's theorem, the sign of the homotopy was first put in the wrong place and corrected in class; with $\Phi(t, p) = (p - tF(p))/\|p - tF(p)\|$, as written here and in the handwritten notes, $t = 0$ gives the identity and $t = 1$ gives $G|_{S^{n-1}}$. (4) ``$F_n$ does not extend to the ball if $n \neq 0$'': here $n \ge 1$ as in Example~\ref{ex:degree-zk}.
+
+
+% ============================================================================
+% CHANGED: §104 What We Did Not Do   [new unit]
+% Vault note (new): Math/Differentiable Manifolds/15 Stokes' Theorem/§104 What We Did Not Do.md
+% ============================================================================
+\section{What We Did Not Do}\label{sec:what-we-did-not-do}
+
+\roadmark{Stage: epilogue}{Three directions that start where the course stops: computing de Rham cohomology by the Mayer--Vietoris sequence, Morse theory, and manifolds with more structure, such as complex manifolds, defined by restricting the transition functions.}
+
+\textit{(Lecture 40, the last minutes.)} The course is an introduction to several large subjects. Here are three directions it did not take, of interest for anyone considering MATH 592.
+
+\emph{Methods for computing de Rham cohomology.} The course did not develop methods for computing the spaces $H^k(M)$. The main tool is the \emph{Mayer--Vietoris sequence} (covered in other versions of the course). The idea: write $M = A \cup B$ with $A$, $B$ open and overlapping, as at the start of Lecture~39 (Lemma~\ref{lem:good-union}), and compare forms on $M$, on the pieces, and on the overlap:
+\[
+0 \longrightarrow \Omega^k(M) \longrightarrow \Omega^k(A) \oplus \Omega^k(B) \longrightarrow \Omega^k(A \cap B) \longrightarrow 0 ,
+\]
+where the first map restricts a form to the two pieces and the second takes the difference of the restrictions to the overlap; the sequence is short exact. \textit{(Not from lecture: the maps are $\omega \mapsto (\omega|_A, \omega|_B)$ and $(\alpha, \beta) \mapsto \beta|_{A \cap B} - \alpha|_{A \cap B}$; the sequence is exact, the last map being onto by a partition of unity, and it induces a long exact sequence of cohomology spaces, Lee's Theorem~17.20.)} For example, for a sphere take $A = S^n$ minus the south pole and $B = S^n$ minus the north pole; $A$ and $B$ are contractible, $A \cap B$ is homotopy equivalent to a lower-dimensional sphere, and induction on $n$ gives the cohomology of all spheres (Lee's Theorem~17.21).
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[thick, blue!70!black] (0,0) circle (0.8); \draw[thick, violet!80!black] (1.0,0) circle (0.8);
+\node[font=\scriptsize, blue!70!black] at (-0.4,-1.0) {$A$}; \node[font=\scriptsize, violet!80!black] at (1.4,-1.0) {$B$};
+\node[font=\scriptsize, anchor=west] at (2.1,0) {$\Omega^k(M) \to \Omega^k(A) \oplus \Omega^k(B) \to \Omega^k(A \cap B)$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} The Mayer--Vietoris idea: $M = A \cup B$ with $A$, $B$ open.
+%% <<< END ADDED
+
+\emph{Morse theory.} The course came close to it with Morse functions (Definition~\ref{def:morse-function}). Given a Morse function $f : M \to \mathbb{R}$, perturbed so that its critical points have different values (it continues to be Morse), one reconstructs much of the topology of $M$ by analyzing what happens at the critical points. A typical example is the torus. Near the unique minimum, the sublevel set looks like a little disk; it does not change topologically until the next critical level, and when that level is crossed a certain type of handle is attached, its type given by the index of the critical point (Definition~\ref{def:morse-index}).
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[thick] (0,0) ellipse (0.95 and 1.45);
+\draw (0.05,-0.45) to[bend right=35] (0.05,0.45); \draw (0.0,-0.35) to[bend left=30] (0.0,0.35);
+\fill (0,-1.45) circle (1.3pt); \fill (0,1.45) circle (1.3pt); \fill (0.05,-0.45) circle (1.3pt); \fill (0.05,0.45) circle (1.3pt);
+\fill[gray!25] (-0.62,-1.1) .. controls (-0.3,-1.2) and (0.3,-1.2) .. (0.62,-1.1) .. controls (0.4,-1.38) and (-0.4,-1.38) .. (-0.62,-1.1);
+\draw[->, thick] (1.3,0) -- (2.6,0) node[midway, above, font=\scriptsize] {$f$} node[midway, below, font=\scriptsize] {Morse};
+\node[font=\scriptsize] at (2.85,0) {$\mathbb{R}$};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} The height function on an upright torus is a Morse function with four critical points (dots): a minimum, two saddles and a maximum. Near the minimum the sublevel set is a disk (shaded).
+%% <<< END ADDED
+
+\emph{More structure from the transition functions.} Recall the diagram of the transition functions (Definition~\ref{def:compatible}). The whole course was on manifolds whose transition functions are smooth. The last part of the course, orientation, was about the smaller class whose transition functions have positive Jacobian. Restricting the allowed transition functions further gives more structure. In particular, when the charts take values in $\mathbb{R}^{2m}$, identified with $\mathbb{C}^m$, and the transition functions are required to be complex analytic, the result is a \emph{complex manifold}, such as the complex projective spaces (\ref{sec:ex-cpn}; for $\mathbb{CP}^1$, Lemma~\ref{lem:holomorphic-op}).
+
+%% >>> ADDED: figure (after the board)
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[thick] (0,0) ellipse (0.95 and 0.42); \draw[thick] (1.1,0) ellipse (0.95 and 0.42);
+\draw[thick] (-0.6,-2.0) ellipse (0.55 and 0.4); \draw[thick] (2.0,-2.0) ellipse (0.55 and 0.4);
+\draw[->, thick] (-0.3,-0.4) -- (-0.6,-1.55) node[midway, left, font=\scriptsize] {$\varphi_\beta$};
+\draw[->, thick] (1.4,-0.4) -- (2.0,-1.55) node[midway, right, font=\scriptsize] {$\varphi_\alpha$};
+\draw[->, thick] (0.0,-2.0) -- (1.4,-2.0) node[midway, above, font=\scriptsize] {$\varphi_\alpha \circ \varphi_\beta^{-1}$};
+\node[font=\scriptsize] at (0.7,-2.75) {in $\mathbb{R}^{2m} \cong \mathbb{C}^m$: holomorphic};
+\end{tikzpicture}
+\end{center}
+\textit{(Figure after the board.)} The transition diagram of September. Requiring the transition functions to be smooth gives manifolds, with positive Jacobian oriented manifolds, and holomorphic, in $\mathbb{R}^{2m} \cong \mathbb{C}^m$, complex manifolds.
+%% <<< END ADDED
+
+There are many more directions beyond the course.
 
 
 \appendix
@@ -43511,6 +43955,10 @@ Linear algebra & The toolkit of \ref{sec:vector-spaces}, including the pairing t
 \ref{sec:degree-uses}\ Applications of the degree & Chapter 16, Example 16.9 (the area of the sphere); the Gauss--Bonnet theorem and the fundamental theorem of algebra are not in Lee's text \\
 \ref{sec:manifolds-boundary}\ Manifolds with boundary & Chapter 1, \emph{Manifolds with Boundary} and \emph{Smooth Structures on Manifolds with Boundary} (Theorem 1.46, proved differently; Theorem 1.37, not proved; Exercise 1.44); Chapter 2, Theorem 2.18; Chapter 5, Theorem 5.11 \\
 \ref{sec:tangent-boundary}\ Tangent spaces at boundary points & Chapter 3, Lemma 3.11 and Proposition 3.12, \emph{Velocity Vectors of Curves}; Chapter 5, Proposition 5.41; Chapter 9, \emph{Flows and Flowouts on Manifolds with Boundary} (Theorem 9.34, stated, not proved) \\
+\ref{sec:boundary-orientation}\ Orientation of manifolds with boundary & Chapter 15, \emph{Boundary Orientations} (Proposition 15.24, Example 15.26) \\
+\ref{sec:stokes}\ Stokes' theorem & Chapter 16, \emph{Stokes's Theorem} (Theorem 16.11, Example 16.12, Corollary 16.13) \\
+\ref{sec:stokes-applications}\ Applications of Stokes' theorem & Chapter 17, \emph{Degree Theory} (Theorems 17.38 and 17.39) \\
+\ref{sec:what-we-did-not-do}\ What we did not do & Chapter 17, \emph{The Mayer--Vietoris Theorem} (Theorems 17.20 and 17.21) \\
 \bottomrule
 \end{longtable}
 
@@ -43730,13 +44178,16 @@ Proposition 15.21 & Ex.~\ref{ex:level-set-orientable} \\
 Proposition 15.23 & Ex.~\ref{ex:level-set-orientable} \\
 Problem 15-2 & Prop.~\ref{prop:local-diffeo-op} \\
 Problem 15-3 & Ex.~\ref{ex:antipodal-map} \\
+Proposition 15.24 & Prop.~\ref{prop:boundary-orientation}, Cor.~\ref{cor:boundary-orientation-atlas} \\
+Example 15.26 & Lem.~\ref{lem:half-space-boundary-orientation} \\
 Proposition 16.1 & Prop.~\ref{prop:integral-invariance} \\
 Proposition 16.3 & Thm.~\ref{thm:op-invariance} \\
 Proposition 16.5 & Prop.~\ref{prop:integral-well-defined} \\
 Proposition 16.6 & Prop.~\ref{prop:top-integral-onto}, Cor.~\ref{cor:integral-diffeo-sign}, Lem.~\ref{lem:orientation-form-positive} \\
 Proposition 16.8 & Lem.~\ref{lem:sphere-area} \\
 Example 16.9 & Lem.~\ref{lem:sphere-area} \\
-Theorem 16.11 & Lem.~\ref{lem:d-codim-one}, Prop.~\ref{prop:integral-exact-zero} \\
+Theorem 16.11 & Lem.~\ref{lem:d-codim-one}, Prop.~\ref{prop:integral-exact-zero}, Thm.~\ref{thm:stokes} \\
+Example 16.12 & Ex.~\ref{ex:stokes-dimension-one} \\
 Corollary 16.13 & Prop.~\ref{prop:integral-exact-zero}, Cor.~\ref{cor:integral-on-cohomology} \\
 Theorem 16.34 & Thm.~\ref{thm:stokes-calc3} \\
 Problem 16-5 & Prop.~\ref{prop:homotopic-local-diffeos} \\
@@ -43760,6 +44211,8 @@ Theorem 17.31 & Thm.~\ref{thm:top-cohomology}, Prop.~\ref{prop:top-integral-onto
 Theorem 17.35 & Def.~\ref{def:degree}, Lem.~\ref{lem:regular-value-finite}, Thm.~\ref{thm:degree-regular-value}, Lem.~\ref{lem:pancakes} \\
 Proposition 17.36 & Prop.~\ref{prop:degree-composite}, Prop.~\ref{prop:degree-homotopy}, Lem.~\ref{lem:homotopic-same-integral} \\
 Problem 17-12 & Prop.~\ref{prop:nonzero-degree-onto}, Ex.~\ref{ex:onto-degree-zero} \\
+Theorem 17.38 & Thm.~\ref{thm:degree-extends-zero} \\
+Theorem 17.39 & Thm.~\ref{thm:brouwer} \\
 Example 19.1 & Ex.~\ref{ex:no-integral-surface} \\
 Proposition 19.3 & Cor.~\ref{cor:integral-submanifold-necessary} \\
 Proposition 19.8 & Prop.~\ref{prop:kernel-integrable-d} \\

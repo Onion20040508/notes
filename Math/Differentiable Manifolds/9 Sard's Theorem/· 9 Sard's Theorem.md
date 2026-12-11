@@ -28,7 +28,7 @@ tags: [chapter, differentiable-manifolds]
 
 ## Load-bearing results
 Ranked by how many later results depend on them (through the proofs' citations).
-- [[§65 Partitions of Unity#^lem-65-4|Lemma §65.4: Exhaustion by Compact Sets]]: 77 later results
-- [[Manifolds Are Paracompact|Theorem §65.5: Manifolds Are Paracompact]]: 76 later results
-- [[§65 Partitions of Unity#^lem-65-1|Lemma §65.1: Closures and Unions in a Locally Finite Family]]: 75 later results
-- [[§65 Partitions of Unity#^lem-65-2|Lemma §65.2: Locally Finite Sums of Smooth Functions Are Smooth]]: 75 later results
+- [[§65 Partitions of Unity#^lem-65-4|Lemma §65.4: Exhaustion by Compact Sets]]: 84 later results
+- [[Manifolds Are Paracompact|Theorem §65.5: Manifolds Are Paracompact]]: 83 later results
+- [[§65 Partitions of Unity#^lem-65-1|Lemma §65.1: Closures and Unions in a Locally Finite Family]]: 82 later results
+- [[§65 Partitions of Unity#^lem-65-2|Lemma §65.2: Locally Finite Sums of Smooth Functions Are Smooth]]: 82 later results

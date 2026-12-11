@@ -8,8 +8,8 @@ tags: [chapter, quantum-field-theory]
 # C10 The S-Matrix and Observables
 ← [[· C9 Interactions and Correlation Functions]] · ↑ [[Quantum Field Theory]] · [[· C11 Feynman Rules for Amplitudes]] →
 
-**Builds on:** [[· C1 Preliminaries|C1 Preliminaries]] (23), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (3), [[· C3 The Quantum Scalar Field|C3 The Quantum Scalar Field]] (56), [[· C4 Two-Point Functions, Causality and Propagators|C4 Two-Point Functions, Causality and Propagators]] (4), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (6), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (41), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (22), [[· C13 Quantum Electrodynamics|C13 Quantum Electrodynamics]] (5), [[· C15 Discrete Symmetries and Majorana Fields|C15 Discrete Symmetries and Majorana Fields]] (2), [[· CA Mathematical Methods|CA Mathematical Methods]] (67)
-**Used by:** [[· C3 The Quantum Scalar Field|C3 The Quantum Scalar Field]] (1), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (7), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (70), [[· C12 Feynman Rules for Fermions|C12 Feynman Rules for Fermions]] (18), [[· C13 Quantum Electrodynamics|C13 Quantum Electrodynamics]] (123), [[· C14 Spin, Helicity and Chirality|C14 Spin, Helicity and Chirality]] (8), [[· C15 Discrete Symmetries and Majorana Fields|C15 Discrete Symmetries and Majorana Fields]] (19), [[· C17 Radiative Corrections, Renormalization and Effective Field Theory|C17 Radiative Corrections, Renormalization and Effective Field Theory]] (2)
+**Builds on:** [[· C1 Preliminaries|C1 Preliminaries]] (23), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (3), [[· C3 The Quantum Scalar Field|C3 The Quantum Scalar Field]] (56), [[· C4 Two-Point Functions, Causality and Propagators|C4 Two-Point Functions, Causality and Propagators]] (4), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (6), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (41), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (22), [[· C14 QED Processes with Fermion Lines|C14 QED Processes with Fermion Lines]] (5), [[· C17 Discrete Symmetries and Majorana Fields|C17 Discrete Symmetries and Majorana Fields]] (2), [[· CA Mathematical Methods|CA Mathematical Methods]] (67)
+**Used by:** [[· C3 The Quantum Scalar Field|C3 The Quantum Scalar Field]] (1), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (7), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (70), [[· C12 Feynman Rules for Fermions|C12 Feynman Rules for Fermions]] (18), [[· C13 Quantum Electrodynamics꞉ the Lagrangian, Feynman Rules and the Photon Propagator|C13 Quantum Electrodynamics: the Lagrangian, Feynman Rules and the Photon Propagator]] (6), [[· C14 QED Processes with Fermion Lines|C14 QED Processes with Fermion Lines]] (94), [[· C15 QED Processes with External Photons|C15 QED Processes with External Photons]] (23), [[· C16 Helicity Amplitudes and Polarized Scattering|C16 Helicity Amplitudes and Polarized Scattering]] (8), [[· C17 Discrete Symmetries and Majorana Fields|C17 Discrete Symmetries and Majorana Fields]] (19), [[· C19 Radiative Corrections, Renormalization and Effective Field Theory|C19 Radiative Corrections, Renormalization and Effective Field Theory]] (2)
 
 C10 computes **the $S$-matrix and the observables made from it** (Lecture 15; the user's notes, Ch. 15; §C10.10 from Problem Set 10), in the order of Yu §6.5 (user decision 2026-11-05): the $S$-matrix, the interacting in and out states and the invariant amplitude $\mathcal M$ (§C10.1); transition probabilities in a box (§C10.2) and the cross section (§C10.3), with the flux factor in invariant form, the phase space, the centre-of-mass frame and the threshold of a process; two-body scattering kinematics with the Källén function, opened by $d\sigma$ written once with every factor labelled by its origin (§C10.4); decay widths (§C10.5) and decay kinematics, two-body and ★ three-body with the Dalitz region (§C10.6); the width in the propagator and the Breit–Wigner shape (§C10.7); and the course's careful version of the cross section, with wave packets, ending with the transformation of $\sigma$ as an area (§C10.8–§C10.9); and the same wave-packet derivation for one particle on a fixed classical target, a time-independent external potential: the amplitude defined with $2\pi\delta(E_f - E_i)$, $d\sigma = \frac{1}{v_i}\frac{1}{2E_i}\frac{d^3p_f}{(2\pi)^32E_f}|\mathcal M|^2\,2\pi\delta(E_f - E_i)$ and $d\sigma/d\Omega = |\mathcal M|^2/16\pi^2$ (§C10.10; Problem Set 10, Problem 2(b), PS Problem 4.4(b)). The amplitudes themselves — contractions with external particles, Wick's theorem between particle states, first and second order, the Feynman rules for $i\mathcal M$, amplitudes as amputated correlation functions, the classical source and the worked translations — are in [[· C11 Feynman Rules for Amplitudes]]. The correlation functions, Wick's theorem and the Feynman rules it starts from are in [[· C9 Interactions and Correlation Functions]]. In Yu's book the material of C10 is in §6.2, §6.5 and §10.6.
 
@@ -28,6 +28,15 @@ C10 follows Yu §6.5 subsection by subsection (§C10.2–§C10.6; the width in t
 | §C10.8 | §6.5.1, (6.276); §6.5.2, (6.308), (6.313), (6.321) | (careful version) cross section as an event rate per flux; no wave packets in Yu | §4.5, (4.59)–(4.61), (4.65)–(4.75) |
 | §C10.9 | §6.5.1–§6.5.2, (6.276)–(6.331) | (careful version) box route instead of the packet integrals; Møller velocity instead of the area law | §4.5, (4.76)–(4.80) |
 | §C10.10 | — (Yu has no fixed external potential in §6.5; his Coulomb scattering is between two particles) | one packet on a fixed centre; one energy delta function, one velocity | Problem 4.4(b), pp. 129–130; §4.5, (4.65)–(4.79) |
+
+## Processes in C10
+The processes of this chapter are worked examples of the tools; the table says where each stage stands.
+
+| Process | Diagrams and amplitude | Squared amplitude | Cross section and limits | Other versions |
+|---|---|---|---|---|
+| Φ → φφ (decay, Φφ² theory) | [[§C11.4 First Order꞉ Enumerate, then Filter#^ex-c11-4-4\|Example §C11.4.4]] (first order); [[§C10.6 Decay Kinematics#^ex-c10-6-1\|Example §C10.6.1]], step 1 | [[§C10.6 Decay Kinematics#^ex-c10-6-1\|Example §C10.6.1]] | [[§C10.6 Decay Kinematics#^ex-c10-6-1\|Example §C10.6.1]] (width, lifetime, threshold) | question to formula: [[§C11.13 From the Question to the Formula#^ex-c11-13-2\|Example §C11.13.2]] |
+
+The fixed-target formula of [[§C10.10 Scattering off a Fixed Target꞉ the Cross Section in an External Potential|§C10.10]] is used by the electron in a Coulomb field, [[§C14.6 Scattering off a Coulomb Field꞉ Diagrams and Amplitude|§C14.6]]–[[§C14.8 Scattering off a Coulomb Field꞉ Cross Section and Limits|§C14.8]].
 
 ## Sections
 - [[§C10.1 The S-Matrix and the Invariant Amplitude]] — 513 notes Ch. 15 §15.1; PS §4.5, pp. 102–104
@@ -54,13 +63,13 @@ C10 follows Yu §6.5 subsection by subsection (§C10.2–§C10.6; the width in t
 - [[§C10.1 The S-Matrix and the Invariant Amplitude#^thm-c10-1-5|§C10.1.5]] The Mass Dimension of the Amplitude
 - [[§C10.1 The S-Matrix and the Invariant Amplitude#^thm-c10-1-6|§C10.1.6]] The Amplitude of Spinless Particles Is Lorentz Invariant
 - [[§C10.1 The S-Matrix and the Invariant Amplitude#^thm-c10-1-7|§C10.1.7]] Spinless 2 → 2 Kinematics in Terms of s and t
-- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-2|§C10.2.2]] The Box Dictionary
-- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-3|§C10.2.3]] The Squared Amplitude in a Box
-- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-4|§C10.2.4]] Norms of the Box States
-- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-5|§C10.2.5]] The Transition Probability Grows Linearly in Time; the Rate
-- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-6|§C10.2.6]] Final States in a Periodic Box
-- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-7|§C10.2.7]] The Rate into a Range of Final Momenta
-- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-8|§C10.2.8]] Identical Final Particles: Counting Ordered Tuples in the Box
+- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-3|§C10.2.3]] The Box Dictionary
+- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-4|§C10.2.4]] The Squared Amplitude in a Box
+- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-5|§C10.2.5]] Norms of the Box States
+- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-6|§C10.2.6]] The Transition Probability Grows Linearly in Time; the Rate
+- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-7|§C10.2.7]] Final States in a Periodic Box
+- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-8|§C10.2.8]] The Rate into a Range of Final Momenta
+- [[§C10.2 Transition Probabilities in a Box#^thm-c10-2-9|§C10.2.9]] Identical Final Particles: Counting Ordered Tuples in the Box
 - [[§C10.3 The Cross Section#^thm-c10-3-2|§C10.3.2]] Events per Unit Volume and Time
 - [[§C10.3 The Cross Section#^thm-c10-3-3|§C10.3.3]] One Particle of Each Kind in the Box
 - [[§C10.3 The Cross Section#^thm-c10-3-4|§C10.3.4]] The Cross Section in the Rest Frame of A
