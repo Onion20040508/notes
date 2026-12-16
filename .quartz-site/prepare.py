@@ -44,16 +44,53 @@ def is_private(src, f):
         return bool(PUBLISH_FALSE.match(fh.read(4000)))
 
 
-shutil.rmtree(content, ignore_errors=True)
+# Only publish main-repository inputs, even when run against a live vault.
+import subprocess
+import unicodedata
+from pathlib import Path
+
+def canonical(s):
+    return unicodedata.normalize('NFC', s.replace(os.sep, '/'))
+
+def allowed_files():
+    cwd = Path(vault).resolve()
+    dest = Path(content).resolve()
+    if cwd == dest or cwd in dest.parents or dest in cwd.parents or Path(content).is_symlink():
+        raise SystemExit('Use a separate site output directory')
+    git = ['git', '--no-optional-locks', '-C', vault]
+    if Path(subprocess.check_output(git + ['rev-parse', '--show-toplevel']).decode().strip()).resolve() != cwd:
+        raise SystemExit('Expected the vault repository root')
+    def listing(*args):
+        data = subprocess.check_output(git + ['ls-files', '-z', *args])
+        return {canonical(f.decode()) for f in data.split(b'\0') if f}
+    # Also block ignored paths that were accidentally force-added.
+    tracked = listing() - listing('--cached', '--ignored', '--exclude-standard')
+    if 'Home.md' not in tracked:
+        raise SystemExit('Vault allowlist unavailable')
+    return tracked
+
+allowed = allowed_files()
+def blocked(path):
+    return os.path.islink(path) or getattr(os.lstat(path), 'st_file_attributes', 0) & 1024
+
+if os.path.lexists(content):
+    if blocked(content):
+        raise SystemExit('Unsafe output path')
+    shutil.rmtree(content)
+
 by_name = {}
 folder_notes = {}  # lower-case note name -> folder path, for notes named like their folder
 hidden = set()     # lower-case names of the notes left out of the site
 for root, dirs, files in os.walk(vault):
-    dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+    dirs[:] = [d for d in dirs if d not in SKIP_DIRS
+               and d.casefold() not in {'gened', '★ bh decoherence', '★ honors thesis', 'honors thesis'}
+               and not blocked(os.path.join(root, d))]
     in_private_dir = bool(PRIVATE_DIRS & set(os.path.relpath(root, vault).split(os.sep)))
     for f in files:
         src = os.path.join(root, f)
         rel = os.path.relpath(src, vault)
+        if f in (".gitignore", ".gitattributes", ".gitmodules", ".git") or canonical(rel) not in allowed or blocked(src) or not os.path.isfile(src):
+            continue
         if f.endswith('.md') and (in_private_dir or is_private(src, f)):
             hidden.add(f[:-3].lower())
             continue
