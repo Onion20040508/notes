@@ -1,0 +1,28 @@
+% figure (2026-12-11, walkthrough): the one surviving full contraction of e+ e- -> mu+ mu- (fermion pairs above, photon pair dashed below; the muon package written first, as in Derivation C14.1.2, step 8); source qft-C/tools/walkthrough/G2figs/make_figs.py
+\begin{tikzpicture}[font=\small]
+  \tikzset{arc/.style={line width=0.8pt, figB}, parc/.style={line width=0.8pt, figR, dash pattern=on 3pt off 2pt}}
+  % row a
+  \node[anchor=base] at (0.30,0.00) {$\langle0|$};
+  \node[anchor=base] (oba) at (1.05,0.00) {$\hat b_{\mu\mathbf k'}$};
+  \node[anchor=base] (oaa) at (1.95,0.00) {$\hat a_{\mu\mathbf k}$};
+  \node[anchor=base] at (2.55,0.00) {$\bigl($};
+  \node[anchor=base] (bya) at (3.05,0.00) {$\hat{\bar\psi}_\mu$};
+  \node[anchor=base] (fya) at (3.75,0.00) {$\hat\psi_\mu$};
+  \node[anchor=base] (sya) at (4.41,0.00) {$\hat A$};
+  \node[anchor=base] at (5.09,0.00) {$\bigr)(y)$};
+  \node[anchor=base] at (5.62,0.00) {$\bigl($};
+  \node[anchor=base] (bxa) at (6.12,0.00) {$\hat{\bar\psi}_e$};
+  \node[anchor=base] (fxa) at (6.82,0.00) {$\hat\psi_e$};
+  \node[anchor=base] (sxa) at (7.48,0.00) {$\hat A$};
+  \node[anchor=base] at (8.16,0.00) {$\bigr)(x)$};
+  \node[anchor=base] (iaa) at (8.99,0.00) {$\hat a^\dagger_{e\mathbf p}$};
+  \node[anchor=base] (iba) at (9.89,0.00) {$\hat b^\dagger_{e\mathbf p'}$};
+  \node[anchor=base] at (10.64,0.00) {$|0\rangle$};
+  \draw[arc] ([yshift=1pt]oaa.north) -- ++(0,0.30) -| ([yshift=1pt]bya.north);
+  \draw[arc] ([yshift=1pt]fxa.north) -- ++(0,0.52) -| ([yshift=1pt]iaa.north);
+  \draw[arc] ([yshift=1pt]oba.north) -- ++(0,0.74) -| ([yshift=1pt]fya.north);
+  \draw[arc] ([yshift=1pt]bxa.north) -- ++(0,0.96) -| ([yshift=1pt]iba.north);
+  \draw[parc] ([yshift=-1pt]sya.south) -- ++(0,-0.30) -| ([yshift=-1pt]sxa.south);
+  \node[anchor=east] at (-0.25,0.08) {(a) $s$-channel:};
+  \node[anchor=west,align=left] at (11.29,0.08) {0 crossings: sign $+$};
+\end{tikzpicture}

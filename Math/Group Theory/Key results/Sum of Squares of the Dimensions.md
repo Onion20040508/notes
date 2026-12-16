@@ -19,6 +19,7 @@ tags: [group-theory, hub]
 
 ## Used in (Group Theory)
 - [[§76 The Peter–Weyl Theorem#^thm-76-8|Theorem §76.8: The Peter–Weyl Theorem for Finite Groups]]
+- [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-9|Proposition §79.9: Matrix Entries Form a Basis of Functions on G]]
 
 ## Connections
 - TODO

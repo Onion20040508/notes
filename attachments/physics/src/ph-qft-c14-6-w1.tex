@@ -1,0 +1,18 @@
+% figure (2026-12-11, walkthrough): the one surviving full contraction of the electron in an external field at first order (fermion pairs above; the classical potential is not contracted); source qft-C/tools/walkthrough/G2figs/make_figs.py
+\begin{tikzpicture}[font=\small]
+  \tikzset{arc/.style={line width=0.8pt, figB}, parc/.style={line width=0.8pt, figR, dash pattern=on 3pt off 2pt}}
+  % row a
+  \node[anchor=base] at (0.30,0.00) {$\langle0|$};
+  \node[anchor=base] (opa) at (1.00,0.00) {$\hat a_{\mathbf p'}$};
+  \node[anchor=base] at (1.55,0.00) {$\bigl($};
+  \node[anchor=base] (bxa) at (2.01,0.00) {$\hat{\bar\psi}$};
+  \node[anchor=base] (fxa) at (2.63,0.00) {$\hat\psi$};
+  \node[anchor=base] at (3.31,0.00) {$\bigr)(x)$};
+  \node[anchor=base] (ipa) at (4.09,0.00) {$\hat a^\dagger_{\mathbf p}$};
+  \node[anchor=base] at (4.79,0.00) {$|0\rangle$};
+  \node[anchor=base] at (5.74,0.00) {$\cdot\,A_\mu(x)$};
+  \draw[arc] ([yshift=1pt]opa.north) -- ++(0,0.30) -| ([yshift=1pt]bxa.north);
+  \draw[arc] ([yshift=1pt]fxa.north) -- ++(0,0.52) -| ([yshift=1pt]ipa.north);
+  \node[anchor=east] at (-0.25,0.08) {scattering term:};
+  \node[anchor=west,align=left] at (6.74,0.08) {0 crossings: sign $+$; $A_\mu$ a $c$-number, not contracted};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+% Figure from MATH 493 notes, section 79. Compile with the notes preamble.
+\begin{tikzpicture}[font=\scriptsize, >=Stealth]
+\draw[blue!70!black, thick] (0,0) circle (1.1);
+\node[blue!70!black] at (0,1.45) {rotations $r(\theta)$};
+\draw[black!45, dashed] (-1.25,0) -- (1.25,0);
+\foreach \a in {35,80,130} {
+  \fill[orange!85!black] (\a:1.1) circle (1.8pt); \fill[orange!85!black] (-\a:1.1) circle (1.8pt);
+  \draw[orange!85!black, densely dotted] (\a:1.1) -- (-\a:1.1);
+}
+\node[anchor=west, orange!85!black] at (35:1.15) {$r(\theta)$};
+\node[anchor=west, orange!85!black] at (-35:1.15) {$r(-\theta)$};
+\fill (0:1.1) circle (1.6pt); \node[anchor=west] at (0:1.15) {$r(0)$};
+\fill (180:1.1) circle (1.6pt); \node[anchor=east] at (180:1.15) {$r(\pi)$};
+\draw[->, thick, black!60] (2.1,0.2) -- node[above, align=center] {conjugate by\\a reflection} (3.5,0.2);
+\draw[blue!70!black, very thick] (4.0,0.2) -- (6.6,0.2);
+\fill (4.0,0.2) circle (1.6pt); \fill (6.6,0.2) circle (1.6pt);
+\node[below] at (4.0,0.15) {$0$}; \node[below] at (6.6,0.15) {$\pi$};
+\node[blue!70!black, above] at (5.3,0.25) {$\theta \in [0, \pi]$};
+\fill[orange!85!black] (5.3,-0.75) circle (2.2pt);
+\node[orange!85!black, anchor=west] at (5.45,-0.75) {all reflections $s(\varphi)$: one class};
+\end{tikzpicture}

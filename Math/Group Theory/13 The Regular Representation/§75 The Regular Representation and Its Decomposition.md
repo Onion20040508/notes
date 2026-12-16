@@ -45,7 +45,7 @@ The lecture opened with a summary of what is known about representations of a fi
 > 1. the number of simple representations, up to isomorphism, *equals* the number of conjugacy classes; this was seen for $\mathbb{Z}/N\mathbb{Z}$, $S_3$ and $S_4$ (Theorem [[§72 Representations of Cyclic Groups#^thm-72-5|§72.5]], Example [[§71 The Character Table#^ex-71-1|§71.1]], Theorem [[§73 The Character Table of S₄#^thm-73-9|§73.9]]);
 > 2. the columns of the character table are orthogonal.
 >
-> This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]): the first was proved in this way in Lecture 39 (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)), and the second is the subject of WS 20.2–20.3 (Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|§79.7]], which also has a proof independent of Worksheet 20). The main tool is the regular representation.
+> This week's homework (Problem Set 11) gives a direct proof that two elements that are not conjugate are separated by the character of some representation (Problem 11.3, Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]]), which the lecture described as essentially the first fact; the first fact is deduced from it in Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]]. According to the lecture, both facts also follow from a more general statement, the Peter–Weyl theorem ([[§76 The Peter–Weyl Theorem|§76]]): the first was proved in this way in Lecture 39 (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]](4)), and the second, WS 20.2–20.3, in the last lecture, Lecture 41 (Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-8|§79.8]], which also has a proof independent of Worksheet 20). The main tool is the regular representation.
 >
 > *Source: Lecture 36*
 
@@ -150,6 +150,8 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 >
 > $$
 > \mathbb{C}G \cong \bigoplus_{i=1}^r S_i^{\oplus a_i} \qquad \text{for integers } a_i \geq 0.
+>
+> Explicitly, write the original summands as $T_1,\ldots,T_n$. For each $j$ put $I_j=\{t:T_t\cong S_j\}$ and $a_j=|I_j|$. The sets $I_j$ partition $\{1,\ldots,n\}$, and an empty $I_j$ contributes the zero summand. At this point we still have to prove that every $S_j$ occurs.
 > $$
 >
 > *The multiplicities.* Isomorphic representations have the same character (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]), and the dimension of $\operatorname{Hom}_G$ depends only on the characters (Theorem [[§68 Homomorphisms Between Representations#^thm-68-6|§68.6]]). So
@@ -158,7 +160,13 @@ Throughout the rest of this section the field is $\mathbb{C}$, and $S_1, \ldots,
 > \dim\operatorname{Hom}_G(S_i, \mathbb{C}G) = \dim\operatorname{Hom}_G\Big(S_i, \bigoplus_{j=1}^r S_j^{\oplus a_j}\Big) = a_i,
 > $$
 >
-> where the second equality is Multiplicities over $\mathbb{C}$ (WS 17.5, Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]]), applied with one copy of $S_i$ in the first argument. By WS 19.2 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]) the left side is $\dim S_i$. Hence $a_i = \dim S_i$, and $a_i \geq 1$ because a simple representation is not $\{0\}$.
+> where the second equality is Multiplicities over $\mathbb{C}$ (WS 17.5, Corollary [[§70 Schur's Lemma and Multiplicities#^cor-70-10|§70.10]]), applied with one copy of $S_i$ in the first argument. Indeed, for fixed $i$ the first argument has multiplicity $b_j=\delta_{ij}$ at $S_j$, whereas the second has multiplicity $a_j$. Thus WS 17.5 gives
+>
+> $$
+> \sum_{j=1}^r b_j a_j = \sum_{j=1}^r \delta_{ij}a_j = a_i.
+> $$
+>
+> For instance, if $r=3$ and $i=2$, the multiplicity vectors are $(0,1,0)$ and $(a_1,a_2,a_3)$, whose dot product is $a_2$. By WS 19.2 (Proposition [[§75 The Regular Representation and Its Decomposition#^prop-75-2|§75.2]]) the left side is $\dim S_i$. Hence $a_i = \dim S_i$, and $a_i \geq 1$ because a simple representation is not $\{0\}$.
 
 ^pf-75-4
 

@@ -388,7 +388,7 @@ So over $\mathbb{C}$ the inequality of Corollary [[§71 The Character Table#^cor
 
 > [!example] Example §78.2: Over $\mathbb{R}$ the Character Table Need Not Be Square
 > $\mathbb{Z}/4\mathbb{Z}$ has four conjugacy classes, but up to isomorphism only three simple real representations: the trivial one, the sign-like one $j \mapsto (-1)^j$, and the rotation representation on $\mathbb{R}^2$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-10|§72.10]]). So Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]] fails over $\mathbb{R}$. Its proof uses $\mathbb{C}$ through Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-6|§78.6]], where the $m$-th roots of unity are needed.
-> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]].
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§76 The Peter–Weyl Theorem#^ex-76-2|§76.2]]; next Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-3|§79.3]].
 >
 > *Source: not from lecture*
 

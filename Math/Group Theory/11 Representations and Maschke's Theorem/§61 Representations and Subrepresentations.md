@@ -134,6 +134,14 @@ A subrepresentation is itself a representation of $G$, by restricting the action
 > | det | $1$ | $-1$ | $-1$ | $-1$ | $1$ | $1$ |
 >
 > (The table, apart from $(1\,2)$, is not from class; checked by computer.) Other boards used other bases, such as $(1,-1,0), (0,1,-1)$, and got different matrices.
+>
+> For comparison, use the basis $v_1=e_1-e_3=f_2$, $v_2=e_2-e_3=f_2-f_1$. The transposition $(1\,2)$ interchanges $v_1,v_2$, while $(1\,2\,3)$ sends them to $v_2-v_1,-v_1$, respectively. Reading off the columns gives
+>
+> $$
+> [\rho_{U_2}((1\,2))]_v=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad [\rho_{U_2}((1\,2\,3))]_v=\begin{pmatrix}-1&-1\\1&0\end{pmatrix}.
+> $$
+>
+> For either element, if $A_f$ and $A_v$ denote the matrices in the two bases, then $A_v=P^{-1}A_fP$ with $P=\left(\begin{smallmatrix}0&-1\\1&1\end{smallmatrix}\right)$. Thus both bases give the same character values $2,0,-1$ on $e,(1\,2),(1\,2\,3)$.
 > *$S_3$ thread:* next Example [[§62 Direct Sums and Maschke's Theorem#^ex-62-1|§62.1]].
 >
 > *Source: WS 13.4 · Lecture 26, board*

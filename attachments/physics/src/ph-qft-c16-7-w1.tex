@@ -1,0 +1,33 @@
+% figure (2026-12-11, walkthrough): the two surviving full contractions of e- e- -> e- e- in QED with the bra <0| a_p' a_k' of Problem Set 11 (fermion pairs solid blue, photon pair dashed red; exchange count = sign); source qft-C/tools/walkthrough/G5figs/make_figs.py
+\begin{tikzpicture}[font=\small]
+  \tikzset{arc/.style={line width=0.8pt, figB}, parc/.style={line width=0.8pt, figR, dash pattern=on 3pt off 2pt}}
+  \newcommand{\cstring}[1]{%
+    \node[anchor=base] (L#1) at (0,0) {$\langle0|$};
+    \node[anchor=base] (op#1) at (0.9,0) {$\hat a_{\mathbf p'}$}; \node[anchor=base] (ok#1) at (1.75,0) {$\hat a_{\mathbf k'}$};
+    \node[anchor=base] at (2.35,0) {$\bigl($};
+    \node[anchor=base] (b1#1) at (2.7,0) {$\hat{\bar\psi}$}; \node[anchor=base] (f1#1) at (3.3,0) {$\hat\psi$}; \node[anchor=base] (s1#1) at (3.9,0) {$\hat A$};
+    \node[anchor=base] at (4.6,0) {$\bigr)(z_1)$};
+    \node[anchor=base] at (5.35,0) {$\bigl($};
+    \node[anchor=base] (b2#1) at (5.7,0) {$\hat{\bar\psi}$}; \node[anchor=base] (f2#1) at (6.3,0) {$\hat\psi$}; \node[anchor=base] (s2#1) at (6.9,0) {$\hat A$};
+    \node[anchor=base] at (7.6,0) {$\bigr)(z_2)$};
+    \node[anchor=base] (ip#1) at (8.5,0) {$\hat a^\dagger_{\mathbf p}$}; \node[anchor=base] (ik#1) at (9.35,0) {$\hat a^\dagger_{\mathbf k}$};
+    \node[anchor=base] at (10.1,0) {$|0\rangle$};}
+  \newcommand{\carc}[4]{\draw[#4] ([yshift=1pt]#1.north) -- ++(0,#3) -| ([yshift=1pt]#2.north);}
+  \newcommand{\carcb}[4]{\draw[#4] ([yshift=-1pt]#1.south) -- ++(0,-#3) -| ([yshift=-1pt]#2.south);}
+  % (a) t-channel: (a_p', psibar1) (psi1, a+_p) (a_k', psibar2) (psi2, a+_k)
+  \begin{scope}
+    \cstring{t}
+    \carc{opt}{b1t}{0.62}{arc} \carc{f1t}{ipt}{0.62}{arc} \carc{s1t}{s2t}{0.3}{parc}
+    \carcb{okt}{b2t}{0.55}{arc} \carcb{f2t}{ikt}{0.3}{arc}
+    \node[anchor=east] at (-0.4,0.08) {(a) $t$-channel:};
+    \node[font=\small,anchor=west,align=left] at (10.8,0.08) {7 exchanges: sign $-$};
+  \end{scope}
+  % (b) u-channel: (a_k', psibar1) (psi1, a+_p) (a_p', psibar2) (psi2, a+_k)
+  \begin{scope}[yshift=-2.6cm]
+    \cstring{u}
+    \carc{oku}{b1u}{0.3}{arc} \carc{f1u}{ipu}{0.62}{arc} \carc{s1u}{s2u}{0.3}{parc}
+    \carcb{opu}{b2u}{0.55}{arc} \carcb{f2u}{iku}{0.3}{arc}
+    \node[anchor=east] at (-0.4,0.08) {(b) $u$-channel:};
+    \node[font=\small,anchor=west,align=left] at (10.8,0.08) {6 exchanges: sign $+$};
+  \end{scope}
+\end{tikzpicture}

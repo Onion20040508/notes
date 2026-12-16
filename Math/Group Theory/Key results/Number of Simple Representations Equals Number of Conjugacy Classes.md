@@ -19,7 +19,7 @@ tags: [group-theory, hub]
 - [[§78 Characters Separate Conjugacy Classes#^thm-78-6|Theorem §78.6: Characters Separate Conjugacy Classes]]
 
 ## Used in (Group Theory)
-- [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|Theorem §79.7: Column Orthogonality]]
+- [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-8|Theorem §79.8: Column Orthogonality]]
 
 ## Connections
 - TODO

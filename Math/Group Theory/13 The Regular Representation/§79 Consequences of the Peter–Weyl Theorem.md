@@ -7,9 +7,9 @@ tags: [group-theory, math493]
 ---
 ← [[§78 Characters Separate Conjugacy Classes]] · ↑ [[· 13 The Regular Representation]]
 
-*Stage: characters — Comparing invariants of the diagonal subgroup on both sides of Peter–Weyl shows again that the number of simple representations equals the number of conjugacy classes. It also gives column orthogonality: $\sum_i \chi_{S_i}(h_1)\overline{\chi_{S_i}(h_2)}$ is $|C_G(h_1)|$ or $0$.*
+*Stage: characters — Comparing invariants of the diagonal subgroup on both sides of Peter–Weyl shows again that the number of simple representations equals the number of conjugacy classes. It also gives column orthogonality: $\sum_i \chi_{S_i}(h_1)\overline{\chi_{S_i}(h_2)}$ is $|C_G(h_1)|$ or $0$. The section ends with the matrix entries of the simple representations as a basis of functions on $G$, and with Fourier series as the character theory of the circle.*
 
-*Source: Worksheet 20, the last worksheet (printed sheet). Problem 20.1 was done in class in Lecture 39, in the worksheet session and then on the board (board page and transcript). Problems 20.2–20.3 were not done in class (the last two classes were review); their proofs are written out here, not from class.*
+*Source: Worksheet 20, the last worksheet (printed sheet). Problem 20.1 was done in class in Lecture 39, in the worksheet session and then on the board (board page and transcript). Problems 20.2–20.3 were done in the last lecture, Lecture 41, together with the examples of $S_3$ and $\mathbb{Z}/4\mathbb{Z}$; that lecture ended with matrix entries as a basis of functions on $G$, the circle and the orthogonal group $O(2)$ (the last subsection).*
 
 Throughout this section the field is $\mathbb{C}$, $G$ is a finite group, and $S_1, \ldots, S_r$ are its simple representations, each isomorphism class listed once; $\sum_S$ denotes the sum over $S = S_1, \ldots, S_r$. The Peter–Weyl theorem (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]]) is an isomorphism
 
@@ -238,6 +238,17 @@ Part (4) is the proof given in class that the character table is square. [[§78 
 
 ## Column Orthogonality
 
+> [!remark] Remark: Computing Both Sides of Peter–Weyl
+> The Peter–Weyl isomorphism $\mathbb{C}G \cong \bigoplus_i \operatorname{Hom}(S_i, S_i)$ of representations of $G \times G$ (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]]) lets anything computed from a representation be computed on both sides and compared:
+>
+> 1. *dimensions*: $|G| = \sum_i (\dim S_i)^2$ (WS 19.4, Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]]);
+> 2. *invariants of the diagonal subgroup $\Delta$*: the number of conjugacy classes equals the number of simple representations (WS 20.1, Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|§79.3]]);
+> 3. *characters*: column orthogonality (WS 20.2–20.3, this subsection).
+>
+> *Source: Lecture 41*
+
+^rem-79-2
+
 > [!theorem] Proposition §79.5: Column Orthogonality for Non-Conjugate Elements
 > Let $G$ be a finite group and $h_1, h_2 \in G$ elements which are *not* conjugate.
 >
@@ -246,14 +257,14 @@ Part (4) is the proof given in class that the character table is square. [[§78 
 > 3. $\displaystyle\sum_S \chi_S(h_1)\,\chi_S(h_2^{-1}) = 0$.
 > 4. Equivalently, $\sum_S \chi_S(h_1)\,\overline{\chi_S(h_2)} = 0$: in the character table, the columns of $h_1$ and of $h_2$ are orthogonal vectors of $\mathbb{C}^r$ for the standard Hermitian product. This is why (3) is called column orthogonality.
 >
-> *Source: WS 20.2 · proofs not from lecture*
+> *Source: WS 20.2 · Lecture 41, board*
 
 ^prop-79-5
 
 > [!proof]+ Proof
 > *Idea:* take characters of both sides of the Peter–Weyl isomorphism at $(h_1, h_2)$; on the left, count the fixed points of the two-sided action.
 >
-> *(Worksheet 20.2 was not done in class; the proof is written out here.)* **(1)** $\mathbb{C}G$ is the permutation representation of $G \times G$ acting on the set $G$ by $(h_1, h_2) \star g = h_1gh_2^{-1}$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-1|§76.1]]), so $\chi_{\mathbb{C}G}(h_1, h_2)$ is the number of $g \in G$ fixed by $(h_1, h_2)$ (Lemma [[§66 Invariant Vectors#^lem-66-14|§66.14]]). Now
+> *(Lecture 41, board.)* **(1)** $\mathbb{C}G$ is the permutation representation of $G \times G$ acting on the set $G$ by $(h_1, h_2) \star g = h_1gh_2^{-1}$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-1|§76.1]]), so $\chi_{\mathbb{C}G}(h_1, h_2)$ is the number of $g \in G$ fixed by $(h_1, h_2)$ (Lemma [[§66 Invariant Vectors#^lem-66-14|§66.14]]). Now
 >
 > $$
 > h_1gh_2^{-1} = g \iff h_1g = gh_2 \iff h_1 = gh_2g^{-1},
@@ -279,21 +290,64 @@ Part (4) is the proof given in class that the character table is square. [[§78 
 
 The worksheet's hint for (1) is to compute the character of a permutation representation by counting fixed points (Lemma [[§66 Invariant Vectors#^lem-66-14|§66.14]]). Part (2) does not use that $h_1$ and $h_2$ are not conjugate.
 
-> [!theorem] Proposition §79.6: Column Orthogonality for Conjugate Elements
+> [!theorem] Lemma §79.6: Elements Carrying One Point to Another
+> Let a group $G$ act on a set $X$ (Definition [[§25 Actions#^def-25-1|§25.1]]), and let $x, y \in X$.
+>
+> 1. If $y$ is not in the orbit of $x$, no $h \in G$ satisfies $h \star x = y$.
+> 2. If $h_0 \star x = y$, then
+>
+> $$
+> \{h \in G : h \star x = y\} = h_0\operatorname{Stab}(x) = \operatorname{Stab}(y)\,h_0,
+> $$
+>
+> so, for finite $G$, the number of such $h$ is $|\operatorname{Stab}(x)| = |\operatorname{Stab}(y)|$.
+>
+> *Source: Lecture 41, board*
+
+^lem-79-6
+
+> [!proof]+ Proof
+> *Idea:* to carry $x$ to $y$, first fix $x$ and then move it with $h_0$, or first move it with $h_0$ and then fix $y$.
+>
+> *(Lecture 41, board.)* **(1)** If $h \star x = y$, then $y$ lies in the orbit $Gx$ (Definition [[§27 Orbits#^def-27-1|§27.1]]).
+>
+> **(2)** For $h \in G$, using the action axioms,
+>
+> $$
+> h \star x = y = h_0 \star x \iff (h_0^{-1}h) \star x = x \iff h_0^{-1}h \in \operatorname{Stab}(x) \iff h \in h_0\operatorname{Stab}(x),
+> $$
+>
+> and
+>
+> $$
+> h \star x = y \iff (hh_0^{-1}) \star y = h \star (h_0^{-1} \star y) = h \star x = y \iff hh_0^{-1} \in \operatorname{Stab}(y) \iff h \in \operatorname{Stab}(y)\,h_0,
+> $$
+>
+> where $h_0^{-1} \star y = x$ because $h_0 \star x = y$. Left multiplication by $h_0$ is a bijection $\operatorname{Stab}(x) \to h_0\operatorname{Stab}(x)$, and right multiplication by $h_0$ a bijection $\operatorname{Stab}(y) \to \operatorname{Stab}(y)\,h_0$; so all three sets have $|\operatorname{Stab}(x)| = |\operatorname{Stab}(y)|$ elements.
+
+^pf-79-6
+
+*Uses:* [[§27 Orbits#^def-27-1|Def. §27.1]]
+
+![[m493-79-4.svg]]
+
+*(Not from lecture; figure added.)* The map $h \mapsto h \star x$ from $G$ onto the orbit of $x$. Its fibres are the left cosets of $\operatorname{Stab}(x)$, one over each point of the orbit; the fibre over $y = h_0 \star x$ is $h_0\operatorname{Stab}(x)$, so every point of the orbit is reached by exactly $|\operatorname{Stab}(x)|$ elements. This is orbit–stabilizer (Theorem [[§30 Orbit–Stabilizer#^thm-30-3|§30.3]]) read one fibre at a time.
+
+> [!theorem] Proposition §79.7: Column Orthogonality for Conjugate Elements
 > Let $G$ be a finite group, $h_1, h_2 \in G$ conjugate elements, $C$ the conjugacy class of $h_1$ (and so of $h_2$), and $C_G(h_1)$ the centralizer of $h_1$ (Definition [[§34 Conjugation as an Action and the Class Equation#^def-34-1|§34.1]]).
 >
 > 1. $|C| = |G|/|C_G(h_1)|$.
 > 2. $\chi_{\mathbb{C}G}(h_1, h_2) = |C_G(h_1)|$.
 > 3. $\displaystyle\sum_S \chi_S(h_1)\,\chi_S(h_2^{-1}) = \frac{|G|}{|C|}$.
 >
-> *Source: WS 20.3 · proofs not from lecture*
+> *Source: WS 20.3 · Lecture 41, board*
 
-^prop-79-6
+^prop-79-7
 
 > [!proof]+ Proof
 > *Idea:* the fixed points of $(h_1, h_2)$ on $G$ are the $g$ with $gh_2g^{-1} = h_1$, a coset of the centralizer of $h_2$.
 >
-> *(Worksheet 20.3 was not done in class; the proof is written out here.)* **(1)** This is Corollary [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]]: $|\operatorname{Conj}(h_1)| \cdot |C_G(h_1)| = |G|$, and $\operatorname{Conj}(h_1) = C$.
+> *(Lecture 41, board.)* **(1)** This is Corollary [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]]: $|\operatorname{Conj}(h_1)| \cdot |C_G(h_1)| = |G|$, and $\operatorname{Conj}(h_1) = C$.
 >
 > **(2)** As in the proof of Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]](1), $\chi_{\mathbb{C}G}(h_1, h_2)$ is the number of $g \in G$ with $gh_2g^{-1} = h_1$. Since $h_1$ and $h_2$ are conjugate, there is a $g_0$ with $g_0h_2g_0^{-1} = h_1$. For $g \in G$,
 >
@@ -301,35 +355,43 @@ The worksheet's hint for (1) is to compute the character of a permutation repres
 > gh_2g^{-1} = h_1 = g_0h_2g_0^{-1} \iff (g_0^{-1}g)\,h_2\,(g_0^{-1}g)^{-1} = h_2 \iff g_0^{-1}g \in C_G(h_2) \iff g \in g_0\,C_G(h_2).
 > $$
 >
-> So the fixed points form the coset $g_0C_G(h_2)$, which has $|C_G(h_2)|$ elements. By (1) for $h_2$, which also has the conjugacy class $C$, $|C_G(h_2)| = |G|/|C| = |C_G(h_1)|$.
+> So the fixed points form the coset $g_0C_G(h_2)$, which has $|C_G(h_2)|$ elements. This is Lemma [[§79 Consequences of the Peter–Weyl Theorem#^lem-79-6|§79.6]] for the conjugation action $g \star x = gxg^{-1}$ of $G$ on itself, with $x = h_2$, $y = h_1$ and $\operatorname{Stab}(h_2) = C_G(h_2)$. By (1) for $h_2$, which also has the conjugacy class $C$, $|C_G(h_2)| = |G|/|C| = |C_G(h_1)|$.
+>
+> Equivalently, substitute $h_2=g_0^{-1}h_1g_0$ to count with the centralizer of $h_1$ directly. Then
+>
+> $$
+> gh_2g^{-1}=h_1 \iff (gg_0^{-1})h_1(gg_0^{-1})^{-1}=h_1 \iff gg_0^{-1}\in C_G(h_1).
+> $$
+>
+> Thus the same set is the right coset $C_G(h_1)g_0$. Choosing $g_0$ singles out one conjugating element, and left multiplication by elements of $C_G(h_1)$ produces all of them exactly once.
 >
 > **(3)** As in the proof of Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]](3), $\sum_S \chi_S(h_1)\,\chi_S(h_2^{-1}) = \chi_{\mathbb{C}G}(h_1, h_2)$, which is $|C_G(h_1)| = |G|/|C|$ by (2) and (1).
 
-^pf-79-6
+^pf-79-7
 
-*Uses:* [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]]
+*Uses:* [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]], [[§79 Consequences of the Peter–Weyl Theorem#^lem-79-6|§79.6]]
 
 The worksheet's hint for (1), “think back to early in the course”, points to orbit–stabilizer for the conjugation action (Problem Set 3).
 
 **Transcription note.** Worksheet 20 writes $N(h_1) = \{g \in h_1 : gh_1g^{-1} = h_1\}$; read $g \in G$. This is the centralizer, written $C_G(h_1)$ in these notes; the letter $N$ is not the normalizer here.
 
-> [!theorem] Theorem §79.7: Column Orthogonality
+> [!theorem] Theorem §79.8: Column Orthogonality
 > Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once, and let $h_1, h_2 \in G$. Then
 >
 > $$
 > \sum_{i=1}^r \chi_{S_i}(h_1)\,\overline{\chi_{S_i}(h_2)} = \begin{cases} |C_G(h_1)| & \text{if } h_1 \text{ and } h_2 \text{ are conjugate,} \\ 0 & \text{otherwise.} \end{cases}
 > $$
 >
-> *Source: WS 20.2–20.3 · combined form not from lecture*
+> *Source: WS 20.2–20.3 · Lecture 41*
 
-^thm-79-7
+^thm-79-8
 
 > [!proof]+ Proof
-> *(Assembles WS 20.2–20.3, Propositions [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]] and [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-6|§79.6]].)* By Complex Characters under Inversion (WS 16.5, Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]), $\chi_{S_i}(h_2^{-1}) = \overline{\chi_{S_i}(h_2)}$, so the left side is $\sum_S \chi_S(h_1)\chi_S(h_2^{-1})$. If $h_1$ and $h_2$ are not conjugate, this is $0$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]](3). If they are conjugate, it is $|G|/|C|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-6|§79.6]](3), and $|G|/|C| = |C_G(h_1)|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-6|§79.6]](1).
+> *(Assembles WS 20.2–20.3, Propositions [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]] and [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-7|§79.7]].)* By Complex Characters under Inversion (WS 16.5, Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]), $\chi_{S_i}(h_2^{-1}) = \overline{\chi_{S_i}(h_2)}$, so the left side is $\sum_S \chi_S(h_1)\chi_S(h_2^{-1})$. If $h_1$ and $h_2$ are not conjugate, this is $0$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]](3). If they are conjugate, it is $|G|/|C|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-7|§79.7]](3), and $|G|/|C| = |C_G(h_1)|$ by Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-7|§79.7]](1).
 
-^pf-79-7
+^pf-79-8
 
-*Uses:* [[§67 Characters of Representations#^cor-67-7|§67.7]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-6|§79.6]]
+*Uses:* [[§67 Characters of Representations#^cor-67-7|§67.7]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|§79.5]], [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-7|§79.7]]
 
 > [!proof]+ Second proof (independent of Worksheet 20)
 > *(Not from class.)* Let $g_1, \ldots, g_c$ represent the conjugacy classes $C_1, \ldots, C_c$. By Theorem [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]], $r = c$, so $X = \big(\chi_{S_i}(g_j)\big)_{i, j}$ is a square $c \times c$ matrix. Let $D$ be the diagonal matrix with entries $D_{jj} = |C_j|/|G|$. By the orthogonality of the rows over $\mathbb{C}$ (Proposition [[§71 The Character Table#^prop-71-7|§71.7]](2)) and $\chi(g^{-1}) = \overline{\chi(g)}$ (Corollary [[§67 Characters of Representations#^cor-67-7|§67.7]]),
@@ -346,7 +408,7 @@ The worksheet's hint for (1), “think back to early in the course”, points to
 >
 > Characters are class functions, so for $h_1 \in C_j$ and $h_2 \in C_l$ the left side is the sum in the theorem. Finally $|G|/|C_j| = |C_G(h_1)|$ (Corollary [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]]).
 
-^pf-79-7-2
+^pf-79-8-2
 
 *Uses:* [[§78 Characters Separate Conjugacy Classes#^thm-78-8|§78.8]], [[§71 The Character Table#^prop-71-7|§71.7]], [[§67 Characters of Representations#^cor-67-7|§67.7]], [[§34 Conjugation as an Action and the Class Equation#^cor-34-2|§34.2]]
 
@@ -357,18 +419,168 @@ The worksheet's hint for (1), “think back to early in the course”, points to
 > c_e = (1, 1, 2), \qquad c_{(1\,2)} = (1, -1, 0), \qquad c_{(1\,2\,3)} = (1, 1, -1).
 > $$
 >
-> All values are real, so the complex conjugate in Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|§79.7]] has no effect.
+> All values are real, so the complex conjugate in Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-8|§79.8]] has no effect.
 >
 > 1. *Different columns.* $c_e \cdot c_{(1\,2)} = 1 - 1 + 0 = 0$, $c_e \cdot c_{(1\,2\,3)} = 1 + 1 - 2 = 0$, $c_{(1\,2)} \cdot c_{(1\,2\,3)} = 1 - 1 + 0 = 0$.
 > 2. *A column with itself.* $c_e \cdot c_e = 1 + 1 + 4 = 6 = |C_{S_3}(e)|$; $c_{(1\,2)} \cdot c_{(1\,2)} = 1 + 1 + 0 = 2 = |C_{S_3}((1\,2))|$, the centralizer being $\{e, (1\,2)\}$; $c_{(1\,2\,3)} \cdot c_{(1\,2\,3)} = 1 + 1 + 1 = 3 = |C_{S_3}((1\,2\,3))|$, the centralizer being $\{e, (1\,2\,3), (1\,3\,2)\}$.
 >
-> The class sizes $1$, $3$, $2$ are $6/6$, $6/2$, $6/3$, as Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-6|§79.6]](1) says. The plain dot product of columns works here; for the rows, the orthogonality relation (Proposition [[§71 The Character Table#^prop-71-7|§71.7]]) needs the class sizes as weights.
+> The class sizes $1$, $3$, $2$ are $6/6$, $6/2$, $6/3$, as Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-7|§79.7]](1) says. The plain dot product of columns works here; for the rows, the orthogonality relation (Proposition [[§71 The Character Table#^prop-71-7|§71.7]]) needs the class sizes as weights.
+>
+> For example, the trivial and sign rows have ordinary dot product $1-1+1=1$. Summing over all six group elements instead counts each transposition and each three-cycle separately, giving $(1-3+2)/6=0$ after normalization. For the character table $X$ in the column order $e,(1\,2),(1\,2\,3)$, the two computations read
+>
+> $$
+> X\operatorname{diag}(1,3,2)X^*=6I_3,\qquad X^*X=\operatorname{diag}(6,2,3).
+> $$
+>
 > *$S_3$ thread:* previous Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-1|§79.1]].
 >
-> *Source: not from lecture*
+> *Source: Lecture 41, board*
 
 ^ex-79-2
 
 ![[m493-79-1.svg]]
 
 *(Not from lecture; figure added.)* Rows and columns of the character table of $S_3$. Row orthogonality sums over the group, so each column is weighted by its class size; column orthogonality sums over the simple representations, with no weights, and a column paired with itself gives the order of the centralizer, $|G|/|C|$.
+
+> [!example] Example §79.3: Column Orthogonality for $\mathbb{Z}/4\mathbb{Z}$
+> The character table of $\mathbb{Z}/4\mathbb{Z}$ over $\mathbb{C}$ (Example [[§72 Representations of Cyclic Groups#^ex-72-1|§72.1]]) has the rows $\chi_k(j) = i^{jk}$, $k = 0, 1, 2, 3$. The group is abelian, so every conjugacy class is a single element and $C_G(j) = G$ has $4$ elements for every $j$.
+>
+> 1. *A column with itself.* The column of $1$ is $(\chi_0(1), \chi_1(1), \chi_2(1), \chi_3(1)) = (1, i, -1, -i)$, and
+>
+> $$
+> \sum_{k=0}^{3} \chi_k(1)\,\overline{\chi_k(1)} = 1 + i \cdot (-i) + (-1)(-1) + (-i) \cdot i = 4 = |C_G(1)|.
+> $$
+>
+> Without the complex conjugate the sum would be $1 + i^2 + 1 + (-i)^2 = 1 - 1 + 1 - 1 = 0$.
+> 2. *Different columns.* The column of $0$ is $(1, 1, 1, 1)$, and $\sum_k \chi_k(1)\,\overline{\chi_k(0)} = 1 + i - 1 - i = 0$.
+>
+> So for complex characters the conjugate in Theorem [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-8|§79.8]] matters; in $S_3$ (Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-2|§79.2]]) every value is real and it has no effect.
+> *$\mathbb{Z}/4\mathbb{Z}$ thread:* previous Example [[§78 Characters Separate Conjugacy Classes#^ex-78-2|§78.2]].
+>
+> *Source: Lecture 41, board*
+
+^ex-79-3
+
+## Matrix Entries and Fourier Analysis
+
+> [!theorem] Proposition §79.9: Matrix Entries Form a Basis of Functions on $G$
+> Let $G$ be a finite group with simple complex representations $S_1, \ldots, S_r$, each isomorphism class listed once. Choose a basis of each $S_i$, and write $\rho_i(g)_{ab}$ for the $(a, b)$ entry of the matrix of $\rho_{S_i}(g)$ in it. Then the **matrix entries**
+>
+> $$
+> m^i_{ab}: G \to \mathbb{C}, \qquad m^i_{ab}(g) = \rho_i(g)_{ab} \qquad (1 \leq i \leq r,\ 1 \leq a, b \leq \dim S_i),
+> $$
+>
+> form a basis of the space $\mathbb{C}^G$ of functions $G \to \mathbb{C}$ (Definition [[§78 Characters Separate Conjugacy Classes#^def-78-1|§78.1]]). There are $\sum_i (\dim S_i)^2 = |G|$ of them.
+>
+> *Source: Lecture 41 (stated) · proof not from lecture*
+
+^prop-79-9
+
+> [!proof]+ Proof
+> *Idea:* a function on $G$ is a linear functional on $\mathbb{C}G$; the Peter–Weyl isomorphism carries the coordinate functionals of $\bigoplus_i \operatorname{Hom}(S_i, S_i)$, the matrix entries, to a basis of these functionals.
+>
+> *(Not from lecture.)* *Functions as functionals.* For $f \in \mathbb{C}^G$ let $\Phi(f): \mathbb{C}G \to \mathbb{C}$ be the linear map with $\Phi(f)\big(\sum_g a_ge_g\big) = \sum_g a_gf(g)$. A linear functional on $\mathbb{C}G$ is determined by its values on the basis $(e_g)_{g \in G}$, and $\Phi(f)(e_g) = f(g)$; so $\Phi: \mathbb{C}^G \to (\mathbb{C}G)^\vee$ is a linear bijection, with inverse $\lambda \mapsto (g \mapsto \lambda(e_g))$.
+>
+> *Coordinates on the other side.* Let $E = \bigoplus_i \operatorname{Hom}(S_i, S_i)$. In the chosen bases, an element $(\alpha_1, \ldots, \alpha_r)$ of $E$ is a list of square matrices, and the functionals $\varepsilon^i_{ab}(\alpha_1, \ldots, \alpha_r) = (a, b)$ entry of the matrix of $\alpha_i$ are the dual basis of $E^\vee$ (Definition [[§69 Dual Representations#^def-69-2|§69.2]]) to the basis of $E$ made of matrix units.
+>
+> *Pulling back.* The Peter–Weyl map $\mathrm{PW}: \mathbb{C}G \to E$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-4|§76.4]]) is a linear isomorphism (Theorem [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]]). So $\lambda \mapsto \lambda \circ \mathrm{PW}$ is a linear isomorphism $E^\vee \to (\mathbb{C}G)^\vee$, its inverse being $\mu \mapsto \mu \circ \mathrm{PW}^{-1}$, and it carries the basis $(\varepsilon^i_{ab})$ to a basis $(\varepsilon^i_{ab} \circ \mathrm{PW})$ of $(\mathbb{C}G)^\vee$. Since $\mathrm{PW}(e_g) = \big(\phi_{S_1}(e_g), \ldots, \phi_{S_r}(e_g)\big) = \big(\rho_{S_1}(g), \ldots, \rho_{S_r}(g)\big)$ (Definition [[§76 The Peter–Weyl Theorem#^def-76-2|§76.2]]),
+>
+> $$
+> (\varepsilon^i_{ab} \circ \mathrm{PW})(e_g) = \rho_i(g)_{ab} = m^i_{ab}(g) = \Phi(m^i_{ab})(e_g) \qquad (g \in G),
+> $$
+>
+> so $\varepsilon^i_{ab} \circ \mathrm{PW} = \Phi(m^i_{ab})$. Applying the isomorphism $\Phi^{-1}$, the functions $m^i_{ab}$ form a basis of $\mathbb{C}^G$. Their number is $\sum_i (\dim S_i)^2 = |G|$ (Corollary [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]]).
+
+^pf-79-9
+
+*Uses:* [[§69 Dual Representations#^def-69-2|Def. §69.2]], [[§76 The Peter–Weyl Theorem#^def-76-4|Def. §76.4]], [[§76 The Peter–Weyl Theorem#^thm-76-8|§76.8]], [[§76 The Peter–Weyl Theorem#^def-76-2|Def. §76.2]], [[§75 The Regular Representation and Its Decomposition#^cor-75-5|§75.5]]
+
+> [!remark] Remark: Two Bases for Functions on $G$
+> The lecture presented the Peter–Weyl theorem as a relation between two bases of $\mathbb{C}^G$: the indicator functions $\delta_g$ of the elements of $G$ ($|G|$ of them), and the matrix entries $m^i_{ab}$ of Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-9|§79.9]] ($\sum_i (\dim S_i)^2 = |G|$ of them). Characters are the most important combinations of matrix entries, $\chi_{S_i} = \sum_a m^i_{aa}$, the sums of the diagonal ones. Both bases are especially convenient when every $\rho_{S_i}$ is given by unitary matrices, which a suitable basis always achieves (Proposition [[§64 Sesquilinear and Hermitian Forms#^prop-64-5|§64.5]]): then both are orthogonal bases for $\langle f_1, f_2 \rangle = \sum_g \overline{f_1(g)}\,f_2(g)$. This was stated in the lecture without proof, and the course did not work out the norms of the individual matrix entries.
+>
+> *Source: Lecture 41*
+
+^rem-79-3
+
+> [!remark] Remark: Outlook: Fourier Series as Character Theory of the Circle
+> The same picture holds for some infinite groups. The circle $\mathbb{R}/\mathbb{Z}$, the interval $[0, 1]$ with its ends glued together, is a group isomorphic to $SO(2)$, the rotations of the plane. Its continuous simple complex representations are one-dimensional,
+>
+> $$
+> \theta \mapsto \big[e^{2\pi ik\theta}\big], \qquad k \in \mathbb{Z},
+> $$
+>
+> one for each integer; this was stated in the lecture, and its proof needs analysis beyond the course. Their characters are the functions $e^{2\pi ik\theta}$, and Fourier analysis is the change of basis between describing a function $f$ by its values $f(\theta)$ and by its coefficients in these characters. The orthogonality $\int_0^1 e^{2\pi ik\theta}\,\overline{e^{2\pi il\theta}}\,d\theta = 0$ for $k \neq l$ is row orthogonality (Proposition [[§71 The Character Table#^prop-71-7|§71.7]]) with the average over the group replaced by an integral. The one-dimensional representations $j \mapsto e^{2\pi ikj/n}$ of $\mathbb{Z}/n\mathbb{Z}$ (Proposition [[§72 Representations of Cyclic Groups#^prop-72-4|§72.4]]) are the finite analogue. For a non-abelian group the matrix entries of the simple representations play the role of the exponentials (Proposition [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-9|§79.9]]), and the change of basis is a non-abelian Fourier transform; for rotation groups such as $SO(3)$ this is one reason representation theory is used throughout physics.
+>
+> *Source: Lecture 41 · stated, not proved*
+
+^rem-79-4
+
+> [!example] Example §79.4: The Orthogonal Group $O(2)$
+> $O(2)$ consists of the rotations and the reflections of the plane,
+>
+> $$
+> r(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}, \qquad s(\varphi) = \begin{pmatrix} \cos\varphi & \sin\varphi \\ \sin\varphi & -\cos\varphi \end{pmatrix} \qquad (\theta, \varphi \in \mathbb{R}/2\pi\mathbb{Z}).
+> $$
+>
+> 1. *Products.* $r(\theta)r(\theta') = r(\theta + \theta')$, $r(\theta)s(\varphi) = s(\varphi + \theta)$, $s(\varphi)r(\theta) = s(\varphi - \theta)$ and $s(\varphi)s(\psi) = r(\varphi - \psi)$.
+> 2. *Structure.* $SO(2) = \{r(\theta)\}$ is a normal subgroup, $\{\mathrm{Id}, s(0)\}$ is a complement, and $O(2)$ is their internal semidirect product (Definition [[§58 Semidirect Products#^def-58-1|§58.1]]).
+> 3. *Simple representations.* The trivial representation; $\det$, sending rotations to $1$ and reflections to $-1$; and, for each integer $k \geq 1$, the two-dimensional representation $\rho_k$ with
+>
+> $$
+> \rho_k(r(\theta)) = \begin{pmatrix} e^{ik\theta} & 0 \\ 0 & e^{-ik\theta} \end{pmatrix}, \qquad \rho_k(s(\varphi)) = \begin{pmatrix} 0 & e^{ik\varphi} \\ e^{-ik\varphi} & 0 \end{pmatrix}.
+> $$
+>
+> The angles are in radians, so no $2\pi$ appears in the exponents. That these are all the continuous simple complex representations was stated in the lecture without proof. The $\rho_k$ are the representations *induced* from the representation $e^{ik\theta}$ of $SO(2)$, a construction not covered in the course.
+> 4. *Conjugacy classes.* The rotation classes are the pairs $\{r(\theta), r(-\theta)\}$, parametrized by $\theta \in [0, \pi]$: a rotation seen in a mirror turns the other way. All reflections form one class.
+> 5. *Characters.* $1$; $\det$; and $\chi_{\rho_k}(r(\theta)) = e^{ik\theta} + e^{-ik\theta} = 2\cos k\theta$, $\chi_{\rho_k}(s(\varphi)) = 0$.
+>
+> *Source: Lecture 41 · the verifications not from lecture*
+
+^ex-79-4
+
+> [!proof]+ Proof
+> *(Not from lecture: the lecture stated (1)–(5).)* **(1)** By the addition formulas for $\cos$ and $\sin$,
+>
+> $$
+> \begin{aligned}r(\theta)s(\varphi) &= \begin{pmatrix} \cos\theta\cos\varphi - \sin\theta\sin\varphi & \cos\theta\sin\varphi + \sin\theta\cos\varphi \\ \sin\theta\cos\varphi + \cos\theta\sin\varphi & \sin\theta\sin\varphi - \cos\theta\cos\varphi \end{pmatrix} = s(\varphi + \theta), \\
+> s(\varphi)r(\theta) &= \begin{pmatrix} \cos\varphi\cos\theta + \sin\varphi\sin\theta & -\cos\varphi\sin\theta + \sin\varphi\cos\theta \\ \sin\varphi\cos\theta - \cos\varphi\sin\theta & -\sin\varphi\sin\theta - \cos\varphi\cos\theta \end{pmatrix} = s(\varphi - \theta), \\
+> s(\varphi)s(\psi) &= \begin{pmatrix} \cos\varphi\cos\psi + \sin\varphi\sin\psi & \cos\varphi\sin\psi - \sin\varphi\cos\psi \\ \sin\varphi\cos\psi - \cos\varphi\sin\psi & \sin\varphi\sin\psi + \cos\varphi\cos\psi \end{pmatrix} = r(\varphi - \psi),\end{aligned}
+> $$
+>
+> and $r(\theta)r(\theta') = r(\theta + \theta')$ in the same way.
+>
+> **(2)** $\det r(\theta) = 1$ and $\det s(\varphi) = -1$, so $SO(2)$ is the kernel of $\det: O(2) \to \{\pm 1\}$, hence normal (Proposition [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]]). By (1), $s(0)s(0) = r(0) = \mathrm{Id}$, so $S = \{\mathrm{Id}, s(0)\}$ is a subgroup; $SO(2) \cap S = \{\mathrm{Id}\}$; and $s(\varphi) = r(\varphi)s(0)$ by (1), so every element is a rotation times an element of $S$.
+>
+> **(3)** $\rho_k$ is well defined because $k$ is an integer, so $e^{ik(\theta + 2\pi)} = e^{ik\theta}$. Write $R(\theta)$ and $S(\varphi)$ for the two matrices. Then
+>
+> $$
+> R(\theta)R(\theta') = R(\theta + \theta'), \quad R(\theta)S(\varphi) = S(\varphi + \theta), \quad S(\varphi)R(\theta) = S(\varphi - \theta), \quad S(\varphi)S(\psi) = R(\varphi - \psi),
+> $$
+>
+> for instance $S(\varphi)S(\psi) = \mathrm{diag}(e^{ik\varphi}e^{-ik\psi}, e^{-ik\varphi}e^{ik\psi}) = R(\varphi - \psi)$. These are the rules of (1), and every element of $O(2)$ is exactly one $r(\theta)$ or $s(\varphi)$, so $\rho_k(xy) = \rho_k(x)\rho_k(y)$ for all $x, y$: $\rho_k$ is a representation. It is simple: a one-dimensional subrepresentation would be a line fixed by every $\rho_k(x)$. For $\theta = \pi/(2k)$, $R(\theta) = \mathrm{diag}(i, -i)$ has two different eigenvalues, so the only lines it fixes are $\mathbb{C}e_1$ and $\mathbb{C}e_2$, and $S(0)$ exchanges these two. $\det$ is a homomorphism, so it is a one-dimensional representation. For $k \neq l$ the characters $2\cos k\theta$ and $2\cos l\theta$ differ, so the $\rho_k$ are pairwise non-isomorphic (Lemma [[§67 Characters of Representations#^lem-67-5|§67.5]]).
+>
+> **(4)** Rotations commute with each other. For a reflection, $s(\varphi)^{-1} = s(\varphi)$ by (1), and
+> $$
+> s(\varphi)\,r(\theta)\,s(\varphi)^{-1} = s(\varphi - \theta)\,s(\varphi) = r(-\theta).
+> $$
+> So the class of $r(\theta)$ is $\{r(\theta), r(-\theta)\}$, and $\theta$ can be taken in $[0, \pi]$. For reflections,
+> $$
+> r(\theta)\,s(\varphi)\,r(\theta)^{-1} = s(\varphi + \theta)\,r(-\theta) = s(\varphi + 2\theta),
+> $$
+> and $\theta = (\psi - \varphi)/2$ carries $s(\varphi)$ to $s(\psi)$.
+>
+> **(5)** The traces of $R(\theta)$ and $S(\varphi)$.
+
+^pf-ex-79-4
+
+*Uses:* [[§39 Sources of Normal Subgroups#^prop-39-2|§39.2]], [[§67 Characters of Representations#^lem-67-5|§67.5]]
+
+![[m493-79-5.svg]]
+
+*(Not from lecture; figure added.)* The conjugacy classes of $O(2)$, part (4) of Example [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-4|§79.4]]. Conjugating by a reflection sends $r(\theta)$ to $r(-\theta)$, so the circle of rotations folds onto the interval $[0, \pi]$; all reflections form one more class. The space of classes is an interval plus a point.
+
+![[m493-79-6.svg]]
+
+*(Not from lecture; figure added.)* The characters of $O(2)$ on the rotation classes $\theta \in [0, \pi]$. Apart from the constant $1$, they are $2\cos k\theta$: the cosine basis of functions on a half interval, so expanding a class function of $O(2)$ in characters is a Fourier cosine series.
+
+\appendix

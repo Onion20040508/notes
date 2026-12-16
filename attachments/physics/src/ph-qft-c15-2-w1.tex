@@ -1,0 +1,33 @@
+% figure (2026-12-11, walkthrough): the two surviving full contractions of the Compton operator string <0| c_{k'} a_{p'} (psibar psi A)(x) (psibar psi A)(y) a^dag_p c^dag_k |0>, fermion contractions above (blue), photon contractions below (red, dashed); Example §C15.2.1; source qft-C/tools/walkthrough/G4figs/
+\begin{tikzpicture}[font=\small]
+  \tikzset{arc/.style={line width=0.8pt, figB}, parc/.style={line width=0.8pt, figR, dash pattern=on 3pt off 2pt}, fdS/.style={font=\small}}
+  \newcommand{\cstring}[1]{%
+    \node[anchor=base] (L#1) at (0,0) {$\langle0|$};
+    \node[anchor=base] (ok#1) at (0.9,0) {$\hat c_{k'}$}; \node[anchor=base] (op#1) at (1.75,0) {$\hat a_{p'}$};
+    \node[anchor=base] at (2.35,0) {$\bigl($};
+    \node[anchor=base] (b1#1) at (2.7,0) {$\hat{\bar\psi}$}; \node[anchor=base] (f1#1) at (3.3,0) {$\hat\psi$}; \node[anchor=base] (s1#1) at (3.9,0) {$\hat A_\mu$};
+    \node[anchor=base] at (4.6,0) {$\bigr)(x)$};
+    \node[anchor=base] at (5.35,0) {$\bigl($};
+    \node[anchor=base] (b2#1) at (5.7,0) {$\hat{\bar\psi}$}; \node[anchor=base] (f2#1) at (6.3,0) {$\hat\psi$}; \node[anchor=base] (s2#1) at (6.9,0) {$\hat A_\nu$};
+    \node[anchor=base] at (7.6,0) {$\bigr)(y)$};
+    \node[anchor=base] (ip#1) at (8.5,0) {$\hat a^\dagger_p$}; \node[anchor=base] (ik#1) at (9.35,0) {$\hat c^\dagger_k$};
+    \node[anchor=base] at (10.1,0) {$|0\rangle$};}
+  \newcommand{\carc}[4]{\draw[#4] ([yshift=1pt]#1.north) -- ++(0,#3) -| ([yshift=1pt]#2.north);}
+  \newcommand{\carcb}[4]{\draw[#4] ([yshift=-1pt]#1.south) -- ++(0,-#3) -| ([yshift=-1pt]#2.south);}
+  % (a) s-channel: A(y) absorbs gamma(k), A(x) emits gamma(k')
+  \begin{scope}
+    \cstring{a}
+    \carc{opa}{b1a}{0.35}{arc} \carc{f1a}{b2a}{0.35}{arc} \carc{f2a}{ipa}{0.35}{arc}
+    \carcb{oka}{s1a}{0.4}{parc} \carcb{s2a}{ika}{0.4}{parc}
+    \node[anchor=east] at (-0.5,0.08) {(a) $s$-channel:};
+    \node[fdS,anchor=west,align=left] at (10.8,0.08) {0 crossings: sign $+$};
+  \end{scope}
+  % (b) u-channel: A(x) absorbs gamma(k), A(y) emits gamma(k')
+  \begin{scope}[yshift=-2.5cm]
+    \cstring{b}
+    \carc{opb}{b1b}{0.35}{arc} \carc{f1b}{b2b}{0.35}{arc} \carc{f2b}{ipb}{0.35}{arc}
+    \carcb{okb}{s2b}{0.7}{parc} \carcb{s1b}{ikb}{0.4}{parc}
+    \node[anchor=east] at (-0.5,0.08) {(b) $u$-channel:};
+    \node[fdS,anchor=west,align=left] at (10.8,0.08) {0 crossings: sign $+$};
+  \end{scope}
+\end{tikzpicture}

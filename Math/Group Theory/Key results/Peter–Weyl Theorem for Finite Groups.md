@@ -25,6 +25,7 @@ tags: [group-theory, hub]
 - [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-3|Proposition §79.3: Invariants of the Diagonal Subgroup]]
 - [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-4|Proposition §79.4: The Peter–Weyl Map on Class Sums]]
 - [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|Proposition §79.5: Column Orthogonality for Non-Conjugate Elements]]
+- [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-9|Proposition §79.9: Matrix Entries Form a Basis of Functions on G]]
 
 ## Connections
 - TODO

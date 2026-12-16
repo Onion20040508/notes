@@ -1,0 +1,19 @@
+% Figure from MATH 493 notes, section 79. Compile with the notes preamble.
+\begin{tikzpicture}[font=\scriptsize, >=Stealth, x=0.55cm, y=0.55cm]
+\foreach \k/\c/\f in {0/black!35/black!5, 1/orange!85!black/orange!12, 2/black!35/black!5} {
+  \draw[\c, thick, rounded corners=2pt, fill=\f] (3*\k,0) rectangle (3*\k+2.6,1);
+  \foreach \j in {0,1} \fill[\c] (3*\k+0.75+1.1*\j,0.5) circle (2.2pt);
+}
+\node[anchor=east] at (-0.2,0.5) {$G$};
+\node[anchor=north, black!60] at (1.3,-0.05) {$\operatorname{Stab}(x)$};
+\node[anchor=north, orange!85!black] at (4.3,-0.05) {$h_0\operatorname{Stab}(x)$};
+\node[anchor=north, black!60] at (7.3,-0.05) {$h_1\operatorname{Stab}(x)$};
+\foreach \k/\l/\c in {0/x/black!60, 1/y/orange!85!black, 2/z/black!60} {
+  \fill[\c] (3*\k+1.3,3.4) circle (2.4pt); \node[anchor=south, \c] at (3*\k+1.3,3.5) {$\l$};
+  \draw[->, \c, thick] (3*\k+1.3,1.15) -- (3*\k+1.3,3.2);
+}
+\node[anchor=west] at (8.9,3.45) {orbit $Gx$};
+\node[anchor=west, align=left] at (8.9,2.2) {$h \mapsto h \star x$};
+\draw[orange!85!black] (3,-0.75) -- (3,-0.9) -- (5.6,-0.9) -- (5.6,-0.75);
+\node[anchor=north, orange!85!black, align=center] at (4.3,-0.95) {$\{h : h \star x = y\}$};
+\end{tikzpicture}

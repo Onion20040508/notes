@@ -1,0 +1,21 @@
+% walkthrough figure (2026-12-11): the one full contraction of e- mu- -> e- mu- at order e^2 (electron vertex at z1, muon vertex at z2), operator-string bracket picture in the style of ph-qft-c8a-18-2; walkthrough
+\tikzset{fdS/.style={font=\small}}
+\begin{tikzpicture}[font=\small]
+  \tikzset{arc/.style={line width=0.8pt, figB}, parc/.style={line width=0.8pt, figR, dash pattern=on 3pt off 2pt}}
+  \node[anchor=base] (L) at (0,0) {$\langle0|$};
+  \node[anchor=base] (om) at (1.0,0) {$\hat a_{\mu\mathbf p_2'}$}; \node[anchor=base] (oe) at (2.15,0) {$\hat a_{e\mathbf p_1'}$};
+  \node[anchor=base] at (2.95,0) {$\bigl($};
+  \node[anchor=base] (b1) at (3.3,0) {$\hat{\bar\psi}_e$}; \node[anchor=base] (f1) at (4.0,0) {$\hat\psi_e$}; \node[anchor=base] (s1) at (4.65,0) {$\hat A$};
+  \node[anchor=base] at (5.35,0) {$\bigr)(z_1)$};
+  \node[anchor=base] at (6.15,0) {$\bigl($};
+  \node[anchor=base] (b2) at (6.5,0) {$\hat{\bar\psi}_\mu$}; \node[anchor=base] (f2) at (7.2,0) {$\hat\psi_\mu$}; \node[anchor=base] (s2) at (7.85,0) {$\hat A$};
+  \node[anchor=base] at (8.55,0) {$\bigr)(z_2)$};
+  \node[anchor=base] (ie) at (9.5,0) {$\hat a^\dagger_{e\mathbf p_1}$}; \node[anchor=base] (im) at (10.65,0) {$\hat a^\dagger_{\mu\mathbf p_2}$};
+  \node[anchor=base] at (11.55,0) {$|0\rangle$};
+  \newcommand{\carc}[4]{\draw[#4] ([yshift=1pt]#1.north) -- ++(0,#3) -| ([yshift=1pt]#2.north);}
+  \newcommand{\carcb}[4]{\draw[#4] ([yshift=-1pt]#1.south) -- ++(0,-#3) -| ([yshift=-1pt]#2.south);}
+  \carc{oe}{b1}{0.3}{arc} \carc{f1}{ie}{0.72}{arc} \carc{s1}{s2}{0.4}{parc}
+  \carcb{om}{b2}{0.55}{arc} \carcb{f2}{im}{0.4}{arc}
+  \node[anchor=east] at (-0.5,0.08) {(a) $t$-channel:};
+  \node[fdS,anchor=west,align=left] at (12.2,0.08) {6 exchanges\\(2 crossings): sign $+$};
+\end{tikzpicture}

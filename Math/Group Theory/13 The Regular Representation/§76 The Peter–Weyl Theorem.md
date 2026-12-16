@@ -63,6 +63,14 @@ The elements $(h, e)$ act by $e_g \mapsto e_{hg}$, so on $G \times \{e\}$ this i
 
 ^def-76-2
 
+The group homomorphism $\rho_V$ sends each $g\in G$ to an invertible operator. Setting $\phi_V(e_g)=\rho_V(g)$ on the basis of $\mathbb{C}G$ determines a unique linear extension. Its values can be singular. For instance, take $G=\{e,a\}$ of order two and $\rho_V(a)=\operatorname{diag}(1,-1)$ on $\mathbb{C}^2$. Then
+
+$$
+\phi_V(3e_e+2e_a)=\operatorname{diag}(5,1),\qquad \phi_V(e_e+e_a)=\operatorname{diag}(2,0).
+$$
+
+To show that this linear map is a map of $G\times G$-representations, one must also check that it intertwines the two actions. On a basis vector this amounts to factoring $\rho_V(h_1gh_2^{-1})$ into three operators.
+
 > [!definition] Definition §76.3: $\operatorname{Hom}(V, V)$ as a Representation of $G \times G$
 > Let $V$ be a representation of a group $G$. Worksheet 19 lets $G \times G$ act on $\operatorname{Hom}(V, V)$ by
 >

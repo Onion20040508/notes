@@ -55,6 +55,7 @@ graph TD
   C8 --> C9
   C9 --> C10
   C9 --> C11
+  C10 --> C13
   C11 --> C12
   C12 --> C13
   C2 -.->|on credit| C1
@@ -165,7 +166,7 @@ First half (before fall break): groups and group actions ✓; the orbit–stabil
 - [[Frobenius's Factorization of the Group Determinant]] (§77.2)
 - [[Characters Separate Conjugacy Classes]] (§78.6)
 - [[Number of Simple Representations Equals Number of Conjugacy Classes]] (§78.8)
-- [[Column Orthogonality of the Character Table]] (§79.7)
+- [[Column Orthogonality of the Character Table]] (§79.8)
 
 ## Summaries
 - [[Group Theory Conventions and Notation]]: symbols and the course's conventions (right-to-left composition, $e$ for the identity, …), each linked to where it is defined.

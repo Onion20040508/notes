@@ -29,6 +29,7 @@ tags: [group-theory, hub]
 - [[§56 Simple Groups of Small Order#^prop-56-4|Proposition §56.4: The Conjugation Homomorphism G → S_n_p]]
 - [[§56 Simple Groups of Small Order#^lem-56-5|Lemma §56.5: Homomorphisms That Leave A_N]]
 - [[§58 Semidirect Products#^thm-58-6|Theorem §58.6: Internal and External Semidirect Products Agree]]
+- [[§79 Consequences of the Peter–Weyl Theorem#^ex-79-4|Example §79.4: The Orthogonal Group O(2)]]
 
 ## Connections
 - **Converse.** Every normal subgroup is the kernel of G → G/N ([[§40 Quotient Groups#^prop-40-2|§40.2]]), so normal subgroups and kernels are the same thing (Corollary [[§40 Quotient Groups#^cor-40-3|§40.3]]). Images need not be normal ([[§39 Sources of Normal Subgroups#^prop-39-3|§39.3]]).

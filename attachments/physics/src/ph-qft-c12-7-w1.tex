@@ -1,0 +1,52 @@
+% figure (2026-12-11, walkthrough): the two surviving full contractions of f fbar -> f fbar in Yukawa theory (fermion pairs above, crossing count = sign; scalar pair dashed below); source qft-C/tools/walkthrough/G2figs/make_figs.py
+\begin{tikzpicture}[font=\small]
+  \tikzset{arc/.style={line width=0.8pt, figB}, parc/.style={line width=0.8pt, figR, dash pattern=on 3pt off 2pt}}
+  % row a
+  \node[anchor=base] at (0.30,0.00) {$\langle0|$};
+  \node[anchor=base] (oba) at (1.00,0.00) {$\hat b_{\mathbf q_2}$};
+  \node[anchor=base] (oaa) at (1.80,0.00) {$\hat a_{\mathbf q_1}$};
+  \node[anchor=base] at (2.35,0.00) {$\bigl($};
+  \node[anchor=base] (bxa) at (2.81,0.00) {$\hat{\bar\psi}$};
+  \node[anchor=base] (fxa) at (3.43,0.00) {$\hat\psi$};
+  \node[anchor=base] (sxa) at (4.05,0.00) {$\hat\phi$};
+  \node[anchor=base] at (4.73,0.00) {$\bigr)(x)$};
+  \node[anchor=base] at (5.26,0.00) {$\bigl($};
+  \node[anchor=base] (bya) at (5.72,0.00) {$\hat{\bar\psi}$};
+  \node[anchor=base] (fya) at (6.34,0.00) {$\hat\psi$};
+  \node[anchor=base] (sya) at (6.96,0.00) {$\hat\phi$};
+  \node[anchor=base] at (7.64,0.00) {$\bigr)(y)$};
+  \node[anchor=base] (iaa) at (8.44,0.00) {$\hat a^\dagger_{\mathbf p_1}$};
+  \node[anchor=base] (iba) at (9.29,0.00) {$\hat b^\dagger_{\mathbf p_2}$};
+  \node[anchor=base] at (10.02,0.00) {$|0\rangle$};
+  \draw[arc] ([yshift=1pt]oaa.north) -- ++(0,0.30) -| ([yshift=1pt]bxa.north);
+  \draw[arc] ([yshift=1pt]fya.north) -- ++(0,0.52) -| ([yshift=1pt]iaa.north);
+  \draw[arc] ([yshift=1pt]oba.north) -- ++(0,0.74) -| ([yshift=1pt]fxa.north);
+  \draw[arc] ([yshift=1pt]bya.north) -- ++(0,0.96) -| ([yshift=1pt]iba.north);
+  \draw[parc] ([yshift=-1pt]sxa.south) -- ++(0,-0.30) -| ([yshift=-1pt]sya.south);
+  \node[anchor=east] at (-0.25,0.08) {(a) $s$-channel:};
+  \node[anchor=west,align=left] at (10.67,0.08) {0 crossings: sign $+$};
+  % row b
+  \node[anchor=base] at (0.30,-2.30) {$\langle0|$};
+  \node[anchor=base] (obb) at (1.00,-2.30) {$\hat b_{\mathbf q_2}$};
+  \node[anchor=base] (oab) at (1.80,-2.30) {$\hat a_{\mathbf q_1}$};
+  \node[anchor=base] at (2.35,-2.30) {$\bigl($};
+  \node[anchor=base] (bxb) at (2.81,-2.30) {$\hat{\bar\psi}$};
+  \node[anchor=base] (fxb) at (3.43,-2.30) {$\hat\psi$};
+  \node[anchor=base] (sxb) at (4.05,-2.30) {$\hat\phi$};
+  \node[anchor=base] at (4.73,-2.30) {$\bigr)(x)$};
+  \node[anchor=base] at (5.26,-2.30) {$\bigl($};
+  \node[anchor=base] (byb) at (5.72,-2.30) {$\hat{\bar\psi}$};
+  \node[anchor=base] (fyb) at (6.34,-2.30) {$\hat\psi$};
+  \node[anchor=base] (syb) at (6.96,-2.30) {$\hat\phi$};
+  \node[anchor=base] at (7.64,-2.30) {$\bigr)(y)$};
+  \node[anchor=base] (iab) at (8.44,-2.30) {$\hat a^\dagger_{\mathbf p_1}$};
+  \node[anchor=base] (ibb) at (9.29,-2.30) {$\hat b^\dagger_{\mathbf p_2}$};
+  \node[anchor=base] at (10.02,-2.30) {$|0\rangle$};
+  \draw[arc] ([yshift=1pt]oab.north) -- ++(0,0.30) -| ([yshift=1pt]bxb.north);
+  \draw[arc] ([yshift=1pt]byb.north) -- ++(0,0.52) -| ([yshift=1pt]ibb.north);
+  \draw[arc] ([yshift=1pt]fxb.north) -- ++(0,0.74) -| ([yshift=1pt]iab.north);
+  \draw[arc] ([yshift=1pt]obb.north) -- ++(0,0.96) -| ([yshift=1pt]fyb.north);
+  \draw[parc] ([yshift=-1pt]sxb.south) -- ++(0,-0.30) -| ([yshift=-1pt]syb.south);
+  \node[anchor=east] at (-0.25,-2.22) {(b) $t$-channel:};
+  \node[anchor=west,align=left] at (10.67,-2.22) {3 crossings: sign $-$};
+\end{tikzpicture}

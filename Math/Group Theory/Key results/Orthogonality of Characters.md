@@ -22,7 +22,7 @@ tags: [group-theory, hub]
 - [[§72 Representations of Cyclic Groups#^prop-72-7|Proposition §72.7: The Multiplicities a_k from the Character]]
 - [[§73 The Character Table of S₄#^prop-73-8|Proposition §73.8: Decomposing Hom(V_2, V_2): the Representation V_4]]
 - [[§79 Consequences of the Peter–Weyl Theorem#^prop-79-5|Proposition §79.5: Column Orthogonality for Non-Conjugate Elements]]
-- [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-7|Theorem §79.7: Column Orthogonality]]
+- [[§79 Consequences of the Peter–Weyl Theorem#^thm-79-8|Theorem §79.8: Column Orthogonality]]
 
 ## Connections
 - TODO
