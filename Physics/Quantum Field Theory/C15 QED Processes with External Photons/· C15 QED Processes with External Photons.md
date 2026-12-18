@@ -56,7 +56,7 @@ General tool: the Ward identity and the polarization sum, [[§C15.1 The Ward Ide
 - [[§C15.1 The Ward Identity and the Sum over Photon Polarizations#^thm-c15-1-1|§C15.1.1]] The Physical Sum and the Invariant Sum
 - [[§C15.1 The Ward Identity and the Sum over Photon Polarizations#^thm-c15-1-2|§C15.1.2]] The Ward Identity
 - [[§C15.1 The Ward Identity and the Sum over Photon Polarizations#^thm-c15-1-3|§C15.1.3]] The Polarization Sum for External Photons
-- [[§C15.1 The Ward Identity and the Sum over Photon Polarizations#^thm-c15-1-4|§C15.1.4]] The Ward Identity on an Internal Photon Line
+- [[§C15.1 The Ward Identity and the Sum over Photon Polarizations#^thm-c15-1-5|§C15.1.5]] The Ward Identity on an Internal Photon Line
 - [[§C15.2 Compton Scattering꞉ Diagrams and Amplitude#^thm-c15-2-1|§C15.2.1]] The Amplitude for Compton Scattering
 - [[§C15.2 Compton Scattering꞉ Diagrams and Amplitude#^thm-c15-2-2|§C15.2.2]] The Two Compton Diagrams Have the Same Sign
 - [[§C15.2 Compton Scattering꞉ Diagrams and Amplitude#^thm-c15-2-3|§C15.2.3]] The Denominators of the Two Propagators
