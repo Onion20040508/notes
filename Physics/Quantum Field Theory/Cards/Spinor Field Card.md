@@ -224,7 +224,7 @@ Microcausality:
 | --- | --- | --- |
 | selection rule, $m = 0$ | the QED vertex joins two lines of the same projection; $e^-e^+$ annihilate only as $e^-_Re^+_L$ ($J_z = +1$ along the beam) or $e^-_Le^+_R$ ($J_z = -1$); the pairs with $J_z = 0$ do not couple | [[§C16.2 Helicity Conservation at the QED Vertex#^thm-c16-2-4\|Theorem §C16.2.4]], [[§C16.2 Helicity Conservation at the QED Vertex#^thm-c16-2-5\|Theorem §C16.2.5]] |
 | polarized $e^+e^- \to \mu^+\mu^-$, $m = 0$ | $\frac{d\sigma}{d\Omega}(e^-_Re^+_L \to \mu^-_R\mu^+_L) = \frac{\alpha^2}{4E_{\rm cm}^2}(1 + \cos\theta)^2$, $\frac{d\sigma}{d\Omega}(e^-_Re^+_L \to \mu^-_L\mu^+_R) = \frac{\alpha^2}{4E_{\rm cm}^2}(1 - \cos\theta)^2$; for $e^-_Le^+_R$ the same with all helicities reversed; the other twelve configurations vanish | [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-6\|Theorem §C16.3.6]] |
-| zeros from $J_z$ | spin flip along the beam is forbidden: $(1 - \cos\theta)^2$ vanishes at $\theta = 0$, $(1 + \cos\theta)^2$ at $\theta = \pi$ | [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-8\|Theorem §C16.3.8]] |
+| zeros from $J_z$ | spin flip along the beam is forbidden: $(1 - \cos\theta)^2$ vanishes at $\theta = 0$, $(1 + \cos\theta)^2$ at $\theta = \pi$ | [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-9\|Theorem §C16.3.9]] |
 
 ## 9g. Crossing and electron–muon scattering (Lecture 21)
 
@@ -311,7 +311,7 @@ Microcausality:
 
 **[[P8 Unpolarized Cross Section from Diagrams]]**: diagrams → $i\mathcal M$ → square, spin average and traces → frame → cross section; first instance $e^+e^- \to \mu^+\mu^-$ — [[§C14.1 Muon Pair Production꞉ Diagrams and Amplitude#^thm-c14-1-2|Theorem §C14.1.2]], [[§C14.2 Muon Pair Production꞉ the Squared Amplitude#^thm-c14-2-6|Theorem §C14.2.6]], [[§C14.3 Muon Pair Production꞉ Cross Section and Limits#^thm-c14-3-4|Theorem §C14.3.4]]
 
-**[[P9 Helicity Amplitudes]]**: project each spinor ($P_R$, $P_L$) or insert explicit helicity spinors → square with traces containing $\gamma^5$ → frame → polarized cross sections → check against the unpolarized average; first instance $e^+e^- \to \mu^+\mu^-$ — [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-6|Theorem §C16.3.6]], [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-7|Theorem §C16.3.7]]
+**[[P9 Helicity Amplitudes]]**: project each spinor ($P_R$, $P_L$) or insert explicit helicity spinors → square with traces containing $\gamma^5$ → frame → polarized cross sections → check against the unpolarized average; first instance $e^+e^- \to \mu^+\mu^-$ — [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-6|Theorem §C16.3.6]], [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-8|Theorem §C16.3.8]]
 
 **[[P10 Lorentz Content of a Field or a Product]]**: $\bar\psi\otimes\psi = 2(0, 0)\oplus2(\frac12, \frac12)\oplus(1, 0)\oplus(0, 1)$, the sixteen bilinears S, P, V, A, T — [[§C7.6 The Dirac Conjugate and the Bilinears#^thm-c7-6-5|Theorem §C7.6.5]]; two invariant mass terms $\bar\psi\psi$ (scalar) and $\bar\psi\,i\gamma^5\psi$ (pseudoscalar), told apart by parity — [[§C7.6 The Dirac Conjugate and the Bilinears#^ex-c7-6-1|Example §C7.6.1]]
 

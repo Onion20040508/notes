@@ -3038,7 +3038,7 @@ publish: false
 > - **Helicity amplitude 的 labels.** $\mathcal M_{\lambda'\mu';\lambda\mu}$：outgoing helicities 在 semicolon 前，incoming 在后；$2^4=16$ 个。[[§C16.6 Helicity Amplitudes in Yukawa Theory#^def-c16-6-1|Def. §C16.6.1]]
 > - **两种算法（P9）.** (i) 每个 spinor 乘 projector，照常 square、求 spin sum：每条 line 一个带 $\frac12(1\pm\gamma^5)$ 的 trace，**不乘 $\frac14$**（projector 选定一个 configuration）；
 >   - (ii) 插入显式 helicity spinors 直接算 amplitude。
->   - 两者都可以与 D4 的 unpolarized 结果对照（average initial、求和 final）。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-3|Theorem §C16.3.3]], [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-7|Theorem §C16.3.7]]
+>   - 两者都可以与 D4 的 unpolarized 结果对照（average initial、求和 final）。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-3|Theorem §C16.3.3]], [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-8|Theorem §C16.3.8]]
 > - **什么是 convention-free.** 单个 helicity amplitude 的 sign/phase 依赖 bra 的次序（D2）和 two-spinors 的 phase（尤其 $-\hat{\mathbf z}$ direction 的 azimuth）；moduli、同一 amplitude 内的 relative sign、spin averages 与它们无关。[[§C16.6 Helicity Amplitudes in Yukawa Theory#^cau-c16-6-1|§C16.6, Caution: The order of the bra in Problem Set 11]], [[§C16.7 Helicity Amplitudes for Electron–Electron Scattering#^cau-c16-7-2|§C16.7, Caution: The phases of the helicity two-spinors near the forward direction]]
 
 > [!theorem] 公式
@@ -3056,12 +3056,12 @@ publish: false
 > - Møller near $\theta\to0$：$|\mathcal M|\approx\frac{4e^2(p\cdot k)}{|(p-p')^2|}\delta_{\lambda\lambda'}\delta_{\mu\mu'}$，最大的是 $\mathcal M_{RR;RR},\mathcal M_{LL;LL},\mathcal M_{RL;RL},\mathcal M_{LR;LR}$；near $\theta\to\pi$：$\delta_{\lambda\mu'}\delta_{\mu\lambda'}$，最大的是 $\mathcal M_{RR;RR},\mathcal M_{LL;LL},\mathcal M_{LR;RL},\mathcal M_{RL;LR}$。[[§C16.7 Helicity Amplitudes for Electron–Electron Scattering#^thm-c16-7-3|Theorem §C16.7.3]], [[§C16.7 Helicity Amplitudes for Electron–Electron Scattering#^thm-c16-7-4|Theorem §C16.7.4]]
 > - Polarized $e^-(p)e^+(p')\to\mu^-(k)\mu^+(k')$，$m_e=m_\mu=0$，$q=p+p'$，$\theta$ = $\mu^-$ 与 $e^-$ 的夹角（CM）：projected amplitude $i\mathcal M_{RR}=\frac{ie^2}{q^2}(\bar v(p')\gamma^\mu P_Ru(p))(\bar u(k)\gamma_\mu P_Rv(k'))$ = $e^-_Re^+_L\to\mu^-_R\mu^+_L$。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-1|Theorem §C16.3.1]]
 > - Projected trace（$\epsilon^{0123}=+1$）：$$\mathrm{tr}\bigl[\slashed p'\gamma^\mu\slashed p\gamma^\nu\frac{1\pm\gamma^5}2\bigr]=2(p'^\mu p^\nu+p'^\nu p^\mu-g^{\mu\nu}p\cdot p')\mp2i\epsilon^{\mu\rho\nu\sigma}p'_\rho p_\sigma$$[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-4|Theorem §C16.3.4]]
-> - $|\mathcal M(e^-_Re^+_L\to\mu^-_R\mu^+_L)|^2=\frac{16e^4}{q^4}(p\cdot k')(p'\cdot k)$，$|\mathcal M(e^-_Re^+_L\to\mu^-_L\mu^+_R)|^2=\frac{16e^4}{q^4}(p\cdot k)(p'\cdot k')$；CM：$e^4(1+\cos\theta)^2$、$e^4(1-\cos\theta)^2$，$\frac{d\sigma}{d\Omega}=\frac{\alpha^2}{4E_{\rm cm}^2}(1\pm\cos\theta)^2$；其余 12 个 configurations 为零；$\frac14\sum_{\rm hel}|\mathcal M|^2=e^4(1+\cos^2\theta)$。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-5|Theorem §C16.3.5]], [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-6|Theorem §C16.3.6]], [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-7|Theorem §C16.3.7]]
+> - $|\mathcal M(e^-_Re^+_L\to\mu^-_R\mu^+_L)|^2=\frac{16e^4}{q^4}(p\cdot k')(p'\cdot k)$，$|\mathcal M(e^-_Re^+_L\to\mu^-_L\mu^+_R)|^2=\frac{16e^4}{q^4}(p\cdot k)(p'\cdot k')$；CM：$e^4(1+\cos\theta)^2$、$e^4(1-\cos\theta)^2$，$\frac{d\sigma}{d\Omega}=\frac{\alpha^2}{4E_{\rm cm}^2}(1\pm\cos\theta)^2$；其余 12 个 configurations 为零；$\frac14\sum_{\rm hel}|\mathcal M|^2=e^4(1+\cos^2\theta)$。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-5|Theorem §C16.3.5]], [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-6|Theorem §C16.3.6]], [[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-8|Theorem §C16.3.8]]
 >
 > ![[ph-qft-c8-13-1.svg|360]]
 > *$|\mathcal M|^2/e^4$ 对 $\theta$：$e^-_Re^+_L\to\mu^-_R\mu^+_L$（blue，$(1+\cos\theta)^2$）与 $\to\mu^-_L\mu^+_R$（orange，$(1-\cos\theta)^2$）；对 initial average、对 final 求和得 dashed $1+\cos^2\theta$，即 D4 的 unpolarized 结果。*
 >
-> - Explicit currents：$e^-_R$ 沿 $+\hat z$、$e^+_L$ 沿 $-\hat z$：$\bar v(p')\gamma^\mu u(p)=-2E(0,1,i,0)$（$J_z=+1$ 的 circular polarization vector）；$\mathcal M(e^-_Re^+_L\to\mu^-_R\mu^+_L)=-e^2(1+\cos\theta)$，$\to\mu^-_L\mu^+_R$：$e^2(1-\cos\theta)$（sign 是 phase convention，$|\mathcal M|=e^2(1\pm\cos\theta)$ 才是 convention-free）。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-10|Theorem §C16.3.10]]
+> - Explicit currents：$e^-_R$ 沿 $+\hat z$、$e^+_L$ 沿 $-\hat z$：$\bar v(p')\gamma^\mu u(p)=-2E(0,1,i,0)$（$J_z=+1$ 的 circular polarization vector）；$\mathcal M(e^-_Re^+_L\to\mu^-_R\mu^+_L)=-e^2(1+\cos\theta)$，$\to\mu^-_L\mu^+_R$：$e^2(1-\cos\theta)$（sign 是 phase convention，$|\mathcal M|=e^2(1\pm\cos\theta)$ 才是 convention-free）。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-11|Theorem §C16.3.11]]
 
 > [!model] 步骤
 > **方法 (ii)：explicit helicity spinors（HW11 的路线）**
@@ -3141,8 +3141,8 @@ publish: false
 
 > [!remark] 自检
 > - $|\bar u_R(p')u_L(p)|^2=2p\cdot p'=-t$（massless）；$|\bar u_R(p')u_L(p)|=2E|\sin\frac\theta2|=\sqrt{-t}$。
-> - 对 helicities average/求和必须回到 D4 的 unpolarized 结果：$\frac14[2e^4(1+\cos\theta)^2+2e^4(1-\cos\theta)^2]=e^4(1+\cos^2\theta)$。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-7|Theorem §C16.3.7]]
-> - $J_z$ conservation 给出 zeros：$e^-_Re^+_L$（$J_z=+1$）在 $\theta=0$ 不能产生 $\mu^-_L\mu^+_R$（$J_z=-1$）⇒ $(1-\cos\theta)^2$ 在 $\theta=0$ 为零。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-8|Theorem §C16.3.8]]
+> - 对 helicities average/求和必须回到 D4 的 unpolarized 结果：$\frac14[2e^4(1+\cos\theta)^2+2e^4(1-\cos\theta)^2]=e^4(1+\cos^2\theta)$。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-8|Theorem §C16.3.8]]
+> - $J_z$ conservation 给出 zeros：$e^-_Re^+_L$（$J_z=+1$）在 $\theta=0$ 不能产生 $\mu^-_L\mu^+_R$（$J_z=-1$）⇒ $(1-\cos\theta)^2$ 在 $\theta=0$ 为零。[[§C16.3 Polarized Cross Sections for Muon Pair Production#^thm-c16-3-9|Theorem §C16.3.9]]
 >
 > ![[ph-qft-c8-13-2.svg|460]]
 > *$\theta=0$ 时沿 beam axis 的 spins（thick）与 momenta（thin）：initial $e^-_Re^+_L$ 有 $J_z=+1$；正前方只能产生 $\mu^-_R\mu^+_L$（$J_z=+1$），$\mu^-_L\mu^+_R$（$J_z=-1$）被禁止 ⇒ $(1-\cos\theta)^2$ 在 $\theta=0$ 为零。*
