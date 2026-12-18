@@ -265,6 +265,40 @@ Every propagator, every loop integral and the Wightman function of [[§C4.3 Expl
 
 *Uses:* [[§CA.5 Contour Integration#^thm-ca-5-1|Theorem §CA.5.1]]
 
+> [!derivation]- Derivation (second route: move the contour up to infinity)
+> This route proves the closing statement after item 2 for $e^{-ip^0t}$, the case met in the Green's functions, without a semicircle. Hypotheses: $g$ is analytic on $\operatorname{Im}z \ge 0$ except for finitely many poles $z_k$ with $\operatorname{Im}z_k > 0$, and there are $C$, $R_0$ with $|g(z)| \le C/(1 + (\operatorname{Re}z)^2)$ for $\operatorname{Im}z \ge 0$, $|z| \ge R_0$. Let $t < 0$ and $F(z) = g(z)\,e^{-izt}$.
+>
+> **Step 1** (a rectangle). For $X, L > R_0$ with $L \ne \operatorname{Im}z_k$, let $Q$ be the rectangle with corners $-X$, $X$, $X + iL$, $-X + iL$, run counterclockwise. By the residue theorem ([[§CA.5 Contour Integration#^thm-ca-5-5|Theorem §CA.5.5]]),
+>
+> $$
+> \int_{-X}^{X}F(x)\,dx + \int_0^L F(X + iy)\,i\,dy - \int_{-X}^{X}F(x + iL)\,dx - \int_0^L F(-X + iy)\,i\,dy = 2\pi i\sum_{z_k \in Q}\operatorname{Res}_{z_k}F .
+> $$
+>
+> **Step 2** (the vertical segments vanish as $X \to \infty$). On $z = \pm X + iy$, $0 \le y \le L$: $|e^{-izt}| = e^{\operatorname{Re}(-izt)} = e^{yt} \le 1$ because $t < 0$ and $y \ge 0$, and $|g| \le C/(1 + X^2)$. By ML ([[§CA.5 Contour Integration#^thm-ca-5-1|Theorem §CA.5.1]]) each vertical integral is at most $L\,C/(1 + X^2) \to 0$ at fixed $L$.
+>
+> **Step 3** (the shifted line). On $z = x + iL$: $|e^{-izt}| = e^{Lt} = e^{-L|t|}$, and $|g(x + iL)| \le C/(1 + x^2)$ for $L \ge R_0$. Letting $X \to \infty$ in Step 1 (all integrals converge absolutely),
+>
+> $$
+> \int_{-\infty}^{\infty}F(x)\,dx = 2\pi i\sum_{0 < \operatorname{Im}z_k < L}\operatorname{Res}_{z_k}F + \int_{-\infty}^{\infty}F(x + iL)\,dx, \qquad \Bigl|\int_{-\infty}^{\infty}F(x + iL)\,dx\Bigr| \le e^{-L|t|}\int_{-\infty}^{\infty}\frac{C\,dx}{1 + x^2} = \pi C\,e^{-L|t|} .
+> $$
+>
+> **Step 4** (move the line up to infinity). For $L > \max_k\operatorname{Im}z_k$ every pole is enclosed, so the sum no longer depends on $L$, and the last term tends to $0$ as $L \to \infty$ because $t < 0$:
+>
+> $$
+> \int_{-\infty}^{\infty}g(x)\,e^{-ixt}\,dx = 2\pi i\sum_k\operatorname{Res}_{z_k}\bigl[g(z)\,e^{-izt}\bigr] \qquad (t < 0),
+> $$
+>
+> the result of closing upward with the semicircle (item 2 and [[§CA.5 Contour Integration#^thm-ca-5-5|Theorem §CA.5.5]]). For $t > 0$ the same steps with the line $\operatorname{Im}z = -L$ and the clockwise rectangle give $-2\pi i$ times the sum over the poles in the lower half-plane.
+>
+> **What the derivation shows.**
+> - The lecture's "move the contour up to infinity" and the semicircle are the same argument: the poles crossed by the moving line are exactly the poles enclosed by the semicircle, and the factor $e^{-L|t|}$ on the shifted line plays the role of $e^{-\lambda R\sin\theta}$ on the arc.
+> - The price of this route is a stronger hypothesis: $g$ must be integrable along every horizontal line with one bound, where Jordan only needs $g \to 0$.
+> - The sign of $t$ decides the direction of the move, as in Step 4 of the first derivation.
+
+^der-ca-5-6b
+
+*Uses:* [[§CA.5 Contour Integration#^thm-ca-5-1|Theorem §CA.5.1]], [[§CA.5 Contour Integration#^thm-ca-5-5|Theorem §CA.5.5]]
+
 > [!caution] Caution: Jordan's lemma needs $g \to 0$
 > No rate of decay is required, but $g$ must tend to zero. For the equal-time Wightman integrand $p\,e^{ipr}/\sqrt{p^2 + m^2}$ the kernel tends to $1$ and the lemma fails; the cure there is to write $p\,e^{ipr} = -i\partial_re^{ipr}$ first ([[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], second route). Nor may a regulator such as $e^{-\varepsilon p}$ be kept on the arc: near $\arg p = \pi$ it grows like $e^{\varepsilon R}$.
 >
@@ -391,7 +425,7 @@ Every propagator, every loop integral and the Wightman function of [[§C4.3 Expl
 *Uses:* [[§CA.5 Contour Integration#^thm-ca-5-2|Theorem §CA.5.2]], [[§CA.5 Contour Integration#^thm-ca-5-4|Theorem §CA.5.4]], [[§CA.5 Contour Integration#^thm-ca-5-5|Theorem §CA.5.5]], [[§CA.5 Contour Integration#^thm-ca-5-6|Theorem §CA.5.6]], [[§CA.5 Contour Integration#^thm-ca-5-7|Theorem §CA.5.7]], [[§CA.5 Contour Integration#^thm-ca-5-8|Theorem §CA.5.8]]
 
 > [!remark] Remark: "Move the contour up to infinity"
-> The lecture's phrasing for closing a contour is the same argument as the semicircle: the real-axis integral equals the integral along the line $\operatorname{Im}p^0 = L$ plus two vertical segments at $\operatorname{Re}p^0 = \pm X$; the segments vanish as $X \to \infty$, and on the shifted line the integrand carries $e^{-L|t|}$, which kills it as $L \to \infty$. Both descriptions are correct; the closed contour is the one that generalizes, and the procedure built on it is [[P2 Green's Functions by Contour Integration|P2]].
+> The lecture's phrasing for closing a contour is the same argument as the semicircle: the real-axis integral equals the integral along the line $\operatorname{Im}p^0 = L$ plus two vertical segments at $\operatorname{Re}p^0 = \pm X$; the segments vanish as $X \to \infty$, and on the shifted line the integrand carries $e^{-L|t|}$, which kills it as $L \to \infty$. Written out, with its hypotheses, this is the second derivation of [[§CA.5 Contour Integration#^thm-ca-5-6|Theorem §CA.5.6]] ([[§CA.5 Contour Integration#^der-ca-5-6b|Derivation §CA.5.6, second route]]). Both descriptions are correct; the closed contour is the one that generalizes, and the procedure built on it is [[P2 Green's Functions by Contour Integration|P2]].
 >
 > *Source: the user's PHY 513 notes, Ch. 6 §6.5 (Derivation "Closing the contour for the Green's function", "The lecture's version")*
 

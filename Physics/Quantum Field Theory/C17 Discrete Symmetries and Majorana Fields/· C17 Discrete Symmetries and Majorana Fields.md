@@ -31,25 +31,25 @@ tags: [chapter, quantum-field-theory]
 
 ## Laws
 - [[§C17.4 Fermion Bilinears under Parity#^law-c17-4-8|§C17.4.8]] The Discrete Symmetries in Nature
-- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^law-c17-5-5|§C17.5.5]] The Pions Are Pseudoscalars
+- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^law-c17-5-7|§C17.5.7]] The Pions Are Pseudoscalars
 
 ## Theorems
 - [[§C17.1 Discrete Lorentz Transformations#^thm-c17-1-1|§C17.1.1]] Identities of the Parity Matrix
-- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-1|§C17.2.1]] Parity on Creation Operators and One-Particle States
-- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-2|§C17.2.2]] Parity on the Complex Scalar Field
-- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-3|§C17.2.3]] The Scalar Parity Phases Multiply to +1
-- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-4|§C17.2.4]] Parity on the Adjoint Field
-- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-5|§C17.2.5]] Parity on the Derivatives of the Field
-- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-6|§C17.2.6]] The Scalar Bilinears under Parity
-- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-7|§C17.2.7]] The Free Complex Scalar Lagrangian Is Parity Invariant
-- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-1|§C17.3.1]] Parity on Creation Operators and One-Particle States
-- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity Exchanges p·σ and p·σ̄
-- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-3|§C17.3.3]] Parity on the Positive-Frequency Spinors
-- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Negative-Frequency Spinors
-- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Dirac Field
-- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-6|§C17.3.6]] The Parity Phases Multiply to −1
-- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-7|§C17.3.7]] Particles and Antiparticles Have Opposite Intrinsic Parity
-- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity of a Fermion–Antifermion Pair
+- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-2|§C17.2.2]] Parity on Creation Operators and One-Particle States
+- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-3|§C17.2.3]] Parity on the Complex Scalar Field
+- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-4|§C17.2.4]] The Scalar Parity Phases Multiply to +1
+- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-5|§C17.2.5]] Parity on the Adjoint Field
+- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-6|§C17.2.6]] Parity on the Derivatives of the Field
+- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-7|§C17.2.7]] The Scalar Bilinears under Parity
+- [[§C17.2 Parity of the Scalar Field#^thm-c17-2-8|§C17.2.8]] The Free Complex Scalar Lagrangian Is Parity Invariant
+- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity on Creation Operators and One-Particle States
+- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-3|§C17.3.3]] Parity Exchanges p·σ and p·σ̄
+- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Positive-Frequency Spinors
+- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Negative-Frequency Spinors
+- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-7|§C17.3.7]] Parity on the Dirac Field
+- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity Phases Multiply to −1
+- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-9|§C17.3.9]] Particles and Antiparticles Have Opposite Intrinsic Parity
+- [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-10|§C17.3.10]] The Parity of a Fermion–Antifermion Pair
 - [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-1|§C17.4.1]] Parity on the Dirac Conjugate Field
 - [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-2|§C17.4.2]] Parity on a Bilinear
 - [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-3|§C17.4.3]] Conjugating the Sixteen Matrices by γ⁰
@@ -59,18 +59,18 @@ tags: [chapter, quantum-field-theory]
 - [[§C17.4 Fermion Bilinears under Parity#^thm-c17-4-7|§C17.4.7]] ★ Parity Exchanges Left- and Right-Handed Fields and Currents
 - [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity
 - [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-2|§C17.5.2]] The Parity of a Scalar Particle–Antiparticle Pair
-- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-3|§C17.5.3]] Parity on the Real Scalar Field
-- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-4|§C17.5.4]] The Free Real Lagrangian Is Invariant for Either Parity
-- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-6|§C17.5.6]] Parity Commutes with the Charge
-- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-7|§C17.5.7]] A Charge Rotation Multiplies the Field by a Phase
-- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-8|§C17.5.8]] The Parity Phase of a Complex Field Is a Convention
-- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-1|§C17.6.1]] Charge Conjugation on Creation Operators and One-Particle States
-- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-2|§C17.6.2]] Mode Expansion of the Transposed Adjoint
-- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-3|§C17.6.3]] Conjugation Reverses the Spin of a Two-Spinor
-- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-4|§C17.6.4]] Transposes and Conjugates of the Chiral Dirac Matrices
-- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-5|§C17.6.5]] The Conjugate of u Is a v
-- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] The Conjugate of v Is a u
-- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-7|§C17.6.7]] The Charge-Conjugation Matrix
+- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-4|§C17.5.4]] Parity on the Real Scalar Field
+- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-5|§C17.5.5]] The Free Real Lagrangian Is Invariant for Either Parity
+- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-8|§C17.5.8]] Parity Commutes with the Charge
+- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-9|§C17.5.9]] A Charge Rotation Multiplies the Field by a Phase
+- [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-10|§C17.5.10]] The Parity Phase of a Complex Field Is a Convention
+- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-2|§C17.6.2]] Charge Conjugation on Creation Operators and One-Particle States
+- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-5|§C17.6.5]] Mode Expansion of the Transposed Adjoint
+- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] Conjugation Reverses the Spin of a Two-Spinor
+- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-7|§C17.6.7]] Transposes and Conjugates of the Chiral Dirac Matrices
+- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-8|§C17.6.8]] The Conjugate of u Is a v
+- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-9|§C17.6.9]] The Conjugate of v Is a u
+- [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-10|§C17.6.10]] The Charge-Conjugation Matrix
 - [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-1|§C17.7.1]] Charge Conjugation on the Dirac Field in Any Basis
 - [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-2|§C17.7.2]] Charge Conjugation on the Dirac Field
 - [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-3|§C17.7.3]] Charge Conjugation through the Dirac Conjugate
@@ -111,10 +111,10 @@ tags: [chapter, quantum-field-theory]
 - [[§C17.11 CPT and the CPT Theorem#^thm-c17-11-6|§C17.11.6]] The CPT Theorem
 - [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-1|§C17.12.1]] Charge Conjugation on the Complex Scalar Field
 - [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-2|§C17.12.2]] Time Reversal on the Complex Scalar Field
-- [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-3|§C17.12.3]] Charge Conjugation and Time Reversal on the Derivatives
-- [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] The U(1) Current under P, C and T
-- [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The Free Complex Scalar Lagrangian Is C and T Invariant
-- [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-6|§C17.12.6]] CPT on the Complex Scalar Field
+- [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] Charge Conjugation and Time Reversal on the Derivatives
+- [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The U(1) Current under P, C and T
+- [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-6|§C17.12.6]] The Free Complex Scalar Lagrangian Is C and T Invariant
+- [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-7|§C17.12.7]] CPT on the Complex Scalar Field
 - [[§C17.13 Time Reversal of the S-Matrix and Detailed Balance#^lem-c17-13-1|§C17.13.1]] The Adjoint of a Time-Ordered Product of Hermitian Operators Is Anti-Time-Ordered
 - [[§C17.13 Time Reversal of the S-Matrix and Detailed Balance#^thm-c17-13-2|§C17.13.2]] Time Reversal Takes the S-Matrix to Its Adjoint
 - [[§C17.13 Time Reversal of the S-Matrix and Detailed Balance#^thm-c17-13-3|§C17.13.3]] Reciprocity

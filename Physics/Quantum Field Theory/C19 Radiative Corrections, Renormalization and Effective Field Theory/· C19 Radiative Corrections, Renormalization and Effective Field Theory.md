@@ -48,5 +48,5 @@ Correspondence with the textbooks: Yu §6.1 (the mass dimensions of fields and o
 - [[§C19.3 Power Counting꞉ the Superficial Degree of Divergence#^thm-c19-3-3|§C19.3.3]] D Depends Only on the Vertices and the External Lines
 - [[§C19.3 Power Counting꞉ the Superficial Degree of Divergence#^thm-c19-3-4|§C19.3.4]] The Coupling of λφⁿ Has Dimension 4 − n
 - [[§C19.3 Power Counting꞉ the Superficial Degree of Divergence#^thm-c19-3-5|§C19.3.5]] The Mass Dimension of the Coupling Decides How D Grows with the Order
-- [[§C19.3 Power Counting꞉ the Superficial Degree of Divergence#^thm-c19-3-6|§C19.3.6]] A Marginal Coupling Gives the Same Logarithmic Divergences at Every Order
+- [[§C19.3 Power Counting꞉ the Superficial Degree of Divergence#^thm-c19-3-7|§C19.3.7]] A Marginal Coupling Gives the Same Logarithmic Divergences at Every Order
 - [[§C19.4 The Wilsonian View and Effective Field Theory#^thm-c19-4-2|§C19.4.2]] Irrelevant Terms Are Suppressed, and at Fixed Order Only Finitely Many Couplings Enter

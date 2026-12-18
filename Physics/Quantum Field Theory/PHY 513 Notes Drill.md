@@ -7446,7 +7446,7 @@ The intrinsic parity of a species is the phase its one-particle state acquires u
 - [ ] Q3 **[why]** Why is it $\eta_a^{\ast}$ and not $\eta_a$ on the state?
 
 > [!tip]- Hints: route in the notes
-> - Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-1|§C17.3.1]] Parity on Creation Operators and One-Particle States; [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-4|§C17.3, Caution: Slide 16's eigenvalue equation]].
+> - Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity on Creation Operators and One-Particle States; [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-4|§C17.3, Caution: Slide 16's eigenvalue equation]].
 
 ### [B] Names and signs of the fermion bilinears
 
@@ -7491,11 +7491,11 @@ $U(\mathcal C)\hat a^s_{\mathbf p}U(\mathcal C)^{-1} = \hat b^s_{\mathbf p}$, $U
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - [[§C17.6 Charge Conjugation on Oscillators and Spinors#^rem-c17-6-1|§C17.6, Remark: Reading the definition]]; Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-1|§C17.6.1]] Charge Conjugation on Creation Operators and One-Particle States; the spin question is [[§C17.8 Physical Spin versus Wave-Function Spin|§C17.8]] Physical Spin versus Wave-Function Spin.
+> - [[§C17.6 Charge Conjugation on Oscillators and Spinors#^rem-c17-6-1|§C17.6, Remark: Reading the definition]]; Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-2|§C17.6.2]] Charge Conjugation on Creation Operators and One-Particle States; the spin question is [[§C17.8 Physical Spin versus Wave-Function Spin|§C17.8]] Physical Spin versus Wave-Function Spin.
 
 ### [B] The transposed adjoint of the field operator
 
-$\hat\psi^{\dagger\mathsf T} \equiv (\hat\psi^\dagger)^{\mathsf T}$, $(\hat\psi^{\dagger\mathsf T})_a = (\hat\psi_a)^\dagger$: dagger on operators, complex conjugation on numbers, still a column; the lecture's "star" $\hat\psi^{\ast}$, PS's $\psi^{\ast}$ (3.145), see Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-2|§C17.6.2]] The Transposed Adjoint of a Field Operator and Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-2|§C17.6.2]] Mode Expansion of the Transposed Adjoint. *Source: Lecture 12 (Oct 12), slides 6, 9, 26 · PS eq. (3.145) · register row "Transposed adjoint"*
+$\hat\psi^{\dagger\mathsf T} \equiv (\hat\psi^\dagger)^{\mathsf T}$, $(\hat\psi^{\dagger\mathsf T})_a = (\hat\psi_a)^\dagger$: dagger on operators, complex conjugation on numbers, still a column; the lecture's "star" $\hat\psi^{\ast}$, PS's $\psi^{\ast}$ (3.145), see Definition [[§C17.6 Charge Conjugation on Oscillators and Spinors#^def-c17-6-2|§C17.6.2]] The Transposed Adjoint of a Field Operator and Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-5|§C17.6.5]] Mode Expansion of the Transposed Adjoint. *Source: Lecture 12 (Oct 12), slides 6, 9, 26 · PS eq. (3.145) · register row "Transposed adjoint"*
 
 ^nd-def-c17-6-2
 
@@ -7506,7 +7506,7 @@ $\hat\psi^{\dagger\mathsf T} \equiv (\hat\psi^\dagger)^{\mathsf T}$, $(\hat\psi^
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9.
-> - Steps 1–2 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-2|§C17.6.2]] Mode Expansion of the Transposed Adjoint; names [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-1|§C17.6, Caution: Names for the transposed adjoint]]; scalar [[§C17.12 C, T and CPT for the Complex Scalar Field#^cau-c17-12-1|§C17.12, Caution: The star of a scalar field operator is the adjoint]].
+> - Steps 1–2 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-5|§C17.6.5]] Mode Expansion of the Transposed Adjoint; names [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-1|§C17.6, Caution: Names for the transposed adjoint]]; scalar [[§C17.12 C, T and CPT for the Complex Scalar Field#^cau-c17-12-1|§C17.12, Caution: The star of a scalar field operator is the adjoint]].
 
 ### [B] Flipped two-spinors and the label −s
 
@@ -7536,7 +7536,7 @@ From Lecture 12 on, $\eta^s = \xi^{-s} = -i\sigma^2(\xi^s)^{\ast}$, so $\eta^1 =
 - [ ] Q5 **[why]** Which two results of Lecture 12 need exactly this choice (one for $C$, one for spin)?
 
 > [!tip]- Hints: route in the notes
-> - [[§C17.8 Physical Spin versus Wave-Function Spin#^rem-c17-8-6|§C17.8, Remark: The choice η^s = ξ^{−s} in these notes, Peskin–Schroeder and Yu]] (the choice in the notes, PS and Yu).
+> - [[§C17.8 Physical Spin versus Wave-Function Spin#^cau-c17-8-2|§C17.8, Caution: The choice η^s = ξ^{−s} in these notes, Peskin–Schroeder and Yu]] (the choice in the notes, PS and Yu).
 > - $C$: Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-2|§C17.7.2]] Charge Conjugation on the Dirac Field holds if and only if $\eta^s = \xi^{-s}$; spin: Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-3|§C17.8.3]] Particle and Antiparticle Created with Label s Have the Same Physical Spin.
 
 ### [B] The charge-conjugation matrix B and the map c
@@ -7636,13 +7636,13 @@ Problem Set 7's $\phi^{\ast}$ for the operator is $\hat\phi^\dagger$; for the Di
 - [ ] Q3 **[why]** Why is $\hat\phi^{\dagger\mathsf T} = \hat\phi^\dagger$?
 
 > [!tip]- Hints: route in the notes
-> - [[§C17.12 C, T and CPT for the Complex Scalar Field#^cau-c17-12-1|§C17.12, Caution: The star of a scalar field operator is the adjoint]]; Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] The U(1) Current under P, C and T.
+> - [[§C17.12 C, T and CPT for the Complex Scalar Field#^cau-c17-12-1|§C17.12, Caution: The star of a scalar field operator is the adjoint]]; Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The U(1) Current under P, C and T.
 
 ## Derivations T10
 
 ### [A] Parity on creators and one-particle states ★★
 
-$U(\mathcal P)\hat a^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_a^{\ast}\hat a^{s\dagger}_{-\mathbf p}$, $U(\mathcal P)\hat b^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_b^{\ast}\hat b^{s\dagger}_{-\mathbf p}$, so $U(\mathcal P)|\mathbf p, s\rangle = \eta_a^{\ast}|-\mathbf p, s\rangle$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-1|§C17.3.1]] Parity on Creation Operators and One-Particle States. *Source: Lecture 11 (Oct 7), slides 10–11*
+$U(\mathcal P)\hat a^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_a^{\ast}\hat a^{s\dagger}_{-\mathbf p}$, $U(\mathcal P)\hat b^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_b^{\ast}\hat b^{s\dagger}_{-\mathbf p}$, so $U(\mathcal P)|\mathbf p, s\rangle = \eta_a^{\ast}|-\mathbf p, s\rangle$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity on Creation Operators and One-Particle States. *Source: Lecture 11 (Oct 7), slides 10–11*
 
 ^nd-thm-c17-3-1
 
@@ -7653,11 +7653,11 @@ $U(\mathcal P)\hat a^{s\dagger}_{\mathbf p}U(\mathcal P)^{-1} = \eta_a^{\ast}\ha
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–2 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-1|§C17.3.1]] Parity on Creation Operators and One-Particle States.
+> - Steps 1–2 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity on Creation Operators and One-Particle States.
 
 ### [A] Parity on the spinors u and v ★★
 
-$p\cdot\sigma = \tilde p\cdot\bar\sigma$ and $p\cdot\bar\sigma = \tilde p\cdot\sigma$, hence $u^s(p) = \gamma^0u^s(\tilde p)$ and $v^s(p) = -\gamma^0v^s(\tilde p)$; $\Lambda_{1/2}(\mathcal P) = \gamma^0$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity Exchanges p·σ and p·σ̄, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-3|§C17.3.3]] Parity on the Positive-Frequency Spinors, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Negative-Frequency Spinors, Definition [[§C17.3 Parity on States, Spinors and the Dirac Field#^def-c17-3-2|§C17.3.2]] The Spinor Matrix of Parity. *Source: Lecture 11 (Oct 7), slides 12–13 ("The overall '−' is important") · PS §3.6, p. 65*
+$p\cdot\sigma = \tilde p\cdot\bar\sigma$ and $p\cdot\bar\sigma = \tilde p\cdot\sigma$, hence $u^s(p) = \gamma^0u^s(\tilde p)$ and $v^s(p) = -\gamma^0v^s(\tilde p)$; $\Lambda_{1/2}(\mathcal P) = \gamma^0$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-3|§C17.3.3]] Parity Exchanges p·σ and p·σ̄, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Positive-Frequency Spinors, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Negative-Frequency Spinors, Definition [[§C17.3 Parity on States, Spinors and the Dirac Field#^def-c17-3-2|§C17.3.2]] The Spinor Matrix of Parity. *Source: Lecture 11 (Oct 7), slides 12–13 ("The overall '−' is important") · PS §3.6, p. 65*
 
 ^nd-thm-c17-3-3
 
@@ -7670,11 +7670,11 @@ $p\cdot\sigma = \tilde p\cdot\bar\sigma$ and $p\cdot\bar\sigma = \tilde p\cdot\s
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15 (rewrite spinors, read off the matrix), K5.
-> - Steps 1–3 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-2|§C17.3.2]] Parity Exchanges p·σ and p·σ̄, 1–4 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-3|§C17.3.3]] Parity on the Positive-Frequency Spinors, 1–4 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Negative-Frequency Spinors; plane waves [[§C17.3 Parity on States, Spinors and the Dirac Field#^rem-c17-3-3|§C17.3, Remark: What the identities say about the plane waves]].
+> - Steps 1–3 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-3|§C17.3.3]] Parity Exchanges p·σ and p·σ̄, 1–4 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Positive-Frequency Spinors, 1–4 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Negative-Frequency Spinors; plane waves [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-6|Corollary §C17.3.6]].
 
 ### [A] Parity on the Dirac field ★★
 
-$U(\mathcal P)\hat\psi(x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(\tilde x)$ if and only if $\eta_b^{\ast} = -\eta_a$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Dirac Field. *Source: Lecture 11 (Oct 7), slides 14–15 · PS eqs. (3.124)–(3.126)*
+$U(\mathcal P)\hat\psi(x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(\tilde x)$ if and only if $\eta_b^{\ast} = -\eta_a$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-7|§C17.3.7]] Parity on the Dirac Field. *Source: Lecture 11 (Oct 7), slides 14–15 · PS eqs. (3.124)–(3.126)*
 
 ^nd-thm-c17-3-5
 
@@ -7687,11 +7687,11 @@ $U(\mathcal P)\hat\psi(x)U(\mathcal P)^{-1} = \eta_a\gamma^0\hat\psi(\tilde x)$ 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K9.
-> - Steps 1–7 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Dirac Field; [[§C17.3 Parity on States, Spinors and the Dirac Field#^rem-c17-3-5|§C17.3, Remark: The field, the particles and the waves]]; $U(\mathcal P)$ vs $\gamma^0$: [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-3|§C17.3, Caution: U(𝒫) and γ⁰ are different objects]].
+> - Steps 1–7 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-7|§C17.3.7]] Parity on the Dirac Field; [[§C17.3 Parity on States, Spinors and the Dirac Field#^rem-c17-3-5|§C17.3, Remark: The field, the particles and the waves]]; $U(\mathcal P)$ vs $\gamma^0$: [[§C17.3 Parity on States, Spinors and the Dirac Field#^cau-c17-3-3|§C17.3, Caution: U(𝒫) and γ⁰ are different objects]].
 
 ### [A] Fermion and antifermion have opposite intrinsic parity ★★
 
-$\eta_b^{\ast} = -\eta_a \Leftrightarrow \eta_a\eta_b = -1$, so $\eta_a^{\ast}\eta_b^{\ast} = -1$; with real phases $\eta_a = \pm1$, $\eta_b = \mp1$; a fermion–antifermion pair with orbital $L$ has parity $(-1)^{L+1}$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-6|§C17.3.6]] The Parity Phases Multiply to −1, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-7|§C17.3.7]] Particles and Antiparticles Have Opposite Intrinsic Parity, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity of a Fermion–Antifermion Pair. *Source: Lecture 11 (Oct 7), slides 15–16 ("Essential for particle/anti-particle bound states") · PS §3.6, pp. 66–67*
+$\eta_b^{\ast} = -\eta_a \Leftrightarrow \eta_a\eta_b = -1$, so $\eta_a^{\ast}\eta_b^{\ast} = -1$; with real phases $\eta_a = \pm1$, $\eta_b = \mp1$; a fermion–antifermion pair with orbital $L$ has parity $(-1)^{L+1}$, see Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity Phases Multiply to −1, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-9|§C17.3.9]] Particles and Antiparticles Have Opposite Intrinsic Parity, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-10|§C17.3.10]] The Parity of a Fermion–Antifermion Pair. *Source: Lecture 11 (Oct 7), slides 15–16 ("Essential for particle/anti-particle bound states") · PS §3.6, pp. 66–67*
 
 ^nd-thm-c17-3-7
 
@@ -7703,7 +7703,7 @@ $\eta_b^{\ast} = -\eta_a \Leftrightarrow \eta_a\eta_b = -1$, so $\eta_a^{\ast}\e
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–3 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-6|§C17.3.6]] The Parity Phases Multiply to −1, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-7|§C17.3.7]] Particles and Antiparticles Have Opposite Intrinsic Parity, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity of a Fermion–Antifermion Pair; [[§C17.3 Parity on States, Spinors and the Dirac Field#^rem-c17-3-4|§C17.3, Remark: Positronium and the pions]]; scalar Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-2|§C17.5.2]] The Parity of a Scalar Particle–Antiparticle Pair.
+> - Steps 1–3 under Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity Phases Multiply to −1, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-9|§C17.3.9]] Particles and Antiparticles Have Opposite Intrinsic Parity, Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-10|§C17.3.10]] The Parity of a Fermion–Antifermion Pair; [[§C17.3 Parity on States, Spinors and the Dirac Field#^ex-c17-3-1|Example §C17.3.1]]; scalar Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-2|§C17.5.2]] The Parity of a Scalar Particle–Antiparticle Pair.
 
 ### [A] Parity on ψ̄ and on a general bilinear ★★
 
@@ -7763,7 +7763,7 @@ $U(\mathcal P)\hat{\mathcal L}(x)U(\mathcal P)^{-1} = \hat{\mathcal L}(\tilde x)
 
 ### [PS] Parity on the complex scalar field ★
 
-$U(\mathcal P)\hat a_{\mathbf p}U(\mathcal P)^{-1} = \eta_a\hat a_{-\mathbf p}$, $U(\mathcal P)\hat b_{\mathbf p}U(\mathcal P)^{-1} = \eta_b\hat b_{-\mathbf p}$ give $U(\mathcal P)\hat\phi(x)U(\mathcal P)^{-1} = \eta_a\hat\phi(\tilde x)$ if and only if $\eta_b = \eta_a^{\ast}$, see Definition [[§C17.2 Parity of the Scalar Field#^def-c17-2-1|§C17.2.1]] Parity on the Hilbert Space of the Complex Scalar Field and Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-2|§C17.2.2]] Parity on the Complex Scalar Field. *Source: Problem Set 7, Problem 4(a)*
+$U(\mathcal P)\hat a_{\mathbf p}U(\mathcal P)^{-1} = \eta_a\hat a_{-\mathbf p}$, $U(\mathcal P)\hat b_{\mathbf p}U(\mathcal P)^{-1} = \eta_b\hat b_{-\mathbf p}$ give $U(\mathcal P)\hat\phi(x)U(\mathcal P)^{-1} = \eta_a\hat\phi(\tilde x)$ if and only if $\eta_b = \eta_a^{\ast}$, see Definition [[§C17.2 Parity of the Scalar Field#^def-c17-2-1|§C17.2.1]] Parity on the Hilbert Space of the Complex Scalar Field and Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-3|§C17.2.3]] Parity on the Complex Scalar Field. *Source: Problem Set 7, Problem 4(a)*
 
 ^nd-thm-c17-2-2
 
@@ -7771,7 +7771,7 @@ $U(\mathcal P)\hat a_{\mathbf p}U(\mathcal P)^{-1} = \eta_a\hat a_{-\mathbf p}$,
 
 ### [B] Scalar parity phases, intrinsic parity and the real field ★
 
-For the complex scalar $\eta_a\eta_b = +1$: particle and antiparticle have the same intrinsic parity, a pair has $(-1)^L$; a real field needs $\eta = \pm1$ (scalar or pseudoscalar), both leaving the free Lagrangian invariant; for a complex field $\eta_a$ alone is a convention, see Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-3|§C17.2.3]] The Scalar Parity Phases Multiply to +1, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-3|§C17.5.3]] Parity on the Real Scalar Field, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-8|§C17.5.8]] The Parity Phase of a Complex Field Is a Convention. *Source: the user's notes Ch. 11; Yu §9.1.1 (written in the notes with Problem Set 7)*
+For the complex scalar $\eta_a\eta_b = +1$: particle and antiparticle have the same intrinsic parity, a pair has $(-1)^L$; a real field needs $\eta = \pm1$ (scalar or pseudoscalar), both leaving the free Lagrangian invariant; for a complex field $\eta_a$ alone is a convention, see Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-4|§C17.2.4]] The Scalar Parity Phases Multiply to +1, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-4|§C17.5.4]] Parity on the Real Scalar Field, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-10|§C17.5.10]] The Parity Phase of a Complex Field Is a Convention. *Source: the user's notes Ch. 11; Yu §9.1.1 (written in the notes with Problem Set 7)*
 
 ^nd-thm-c17-5-1
 
@@ -7783,7 +7783,7 @@ For the complex scalar $\eta_a\eta_b = +1$: particle and antiparticle have the s
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-3|§C17.2.3]] The Scalar Parity Phases Multiply to +1, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-3|§C17.5.3]] Parity on the Real Scalar Field, Definition [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^def-c17-5-2|§C17.5.2]] Scalar and Pseudoscalar Fields, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-4|§C17.5.4]] The Free Real Lagrangian Is Invariant for Either Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-8|§C17.5.8]] The Parity Phase of a Complex Field Is a Convention; side by side [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-5|§C17.5, Remark: Scalar and spinor parity side by side]]; Dirac freedom [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-4|§C17.5, Remark: The same freedom for the Dirac field]].
+> - Theorem [[§C17.2 Parity of the Scalar Field#^thm-c17-2-4|§C17.2.4]] The Scalar Parity Phases Multiply to +1, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-4|§C17.5.4]] Parity on the Real Scalar Field, Definition [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^def-c17-5-2|§C17.5.2]] Scalar and Pseudoscalar Fields, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-5|§C17.5.5]] The Free Real Lagrangian Is Invariant for Either Parity, Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-10|§C17.5.10]] The Parity Phase of a Complex Field Is a Convention; side by side [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-5|§C17.5, Remark: Scalar and spinor parity side by side]]; Dirac freedom [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-12|Corollary §C17.5.12]].
 
 ### [B] The parity of a scalar particle–antiparticle pair ★
 
@@ -7800,11 +7800,11 @@ For $|\phi\bar\phi\rangle_{LM} = \int d^3p\,\Phi_{LM}(\mathbf p)\,\hat a^\dagger
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K9.
-> - Steps 1–6 under Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-2|§C17.5.2]] The Parity of a Scalar Particle–Antiparticle Pair; phases Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity; fermion pair Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-8|§C17.3.8]] The Parity of a Fermion–Antifermion Pair; [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-1|§C17.5, Remark: Parity is a multiplicative quantum number]].
+> - Steps 1–6 under Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-2|§C17.5.2]] The Parity of a Scalar Particle–Antiparticle Pair; phases Theorem [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^thm-c17-5-1|§C17.5.1]] Scalar Particles and Antiparticles Have the Same Intrinsic Parity; fermion pair Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-10|§C17.3.10]] The Parity of a Fermion–Antifermion Pair; [[§C17.5 Intrinsic Parity, Pseudoscalars and the Parity Phase#^rem-c17-5-1|§C17.5, Remark: Parity is a multiplicative quantum number]].
 
 ### [A] Conjugation reverses the spin of a two-spinor ★★ [class exercise, Lecture 12]
 
-$J\xi = -i\sigma^2\xi^{\ast}$ is antilinear, preserves inner products up to conjugation, commutes with $SU(2)$, and $(-i\sigma^2)(\frac12\sigma^i)^{\ast}(-i\sigma^2)^{-1} = -\frac12\sigma^i$, so it reverses the spin along every axis; $J^2 = -\mathbb 1$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-3|§C17.6.3]] Conjugation Reverses the Spin of a Two-Spinor. *Source: Lecture 12 (Oct 12), slide 7 ("$-i\sigma_2(\xi^s)^{\ast} = \xi^{-s}$ is general result"; "Proof (optional): rotation generators of two sides agree") · PS §3.6, p. 68*
+$J\xi = -i\sigma^2\xi^{\ast}$ is antilinear, preserves inner products up to conjugation, commutes with $SU(2)$, and $(-i\sigma^2)(\frac12\sigma^i)^{\ast}(-i\sigma^2)^{-1} = -\frac12\sigma^i$, so it reverses the spin along every axis; $J^2 = -\mathbb 1$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] Conjugation Reverses the Spin of a Two-Spinor. *Source: Lecture 12 (Oct 12), slide 7 ("$-i\sigma_2(\xi^s)^{\ast} = \xi^{-s}$ is general result"; "Proof (optional): rotation generators of two sides agree") · PS §3.6, p. 68*
 
 ^nd-thm-c17-6-3
 
@@ -7817,11 +7817,11 @@ $J\xi = -i\sigma^2\xi^{\ast}$ is antilinear, preserves inner products up to conj
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5 (Pauli algebra), K11.
-> - Steps 1–4 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-3|§C17.6.3]] Conjugation Reverses the Spin of a Two-Spinor; examples Example [[§C17.6 Charge Conjugation on Oscillators and Spinors#^ex-c17-6-1|§C17.6.1]] Conjugating the Helicity and the Standard Two-Spinors.
+> - Steps 1–4 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] Conjugation Reverses the Spin of a Two-Spinor; examples Example [[§C17.6 Charge Conjugation on Oscillators and Spinors#^ex-c17-6-1|§C17.6.1]] Conjugating the Helicity and the Standard Two-Spinors.
 
 ### [A] Transposes and conjugates of the chiral γ's ★★
 
-In the chiral basis $\gamma^0$, $\gamma^2$ are symmetric and $\gamma^1$, $\gamma^3$ antisymmetric; $\gamma^2$ is the only imaginary one, so $i\gamma^2$ is real and $(-i\gamma^2)^2 = \mathbb 1$; $(\gamma^\mu)^{\mathsf T}\gamma^0\gamma^2 = -\gamma^0\gamma^2\gamma^\mu$ and $\gamma^0\gamma^2\gamma^0\gamma^2 = \mathbb 1$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-4|§C17.6.4]] Transposes and Conjugates of the Chiral Dirac Matrices. *Source: Lecture 12 (Oct 12), slides 8, 10–11 · PS §3.6, p. 70*
+In the chiral basis $\gamma^0$, $\gamma^2$ are symmetric and $\gamma^1$, $\gamma^3$ antisymmetric; $\gamma^2$ is the only imaginary one, so $i\gamma^2$ is real and $(-i\gamma^2)^2 = \mathbb 1$; $(\gamma^\mu)^{\mathsf T}\gamma^0\gamma^2 = -\gamma^0\gamma^2\gamma^\mu$ and $\gamma^0\gamma^2\gamma^0\gamma^2 = \mathbb 1$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-7|§C17.6.7]] Transposes and Conjugates of the Chiral Dirac Matrices. *Source: Lecture 12 (Oct 12), slides 8, 10–11 · PS §3.6, p. 70*
 
 ^nd-thm-c17-6-4
 
@@ -7833,11 +7833,11 @@ In the chiral basis $\gamma^0$, $\gamma^2$ are symmetric and $\gamma^1$, $\gamma
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5.
-> - Steps 1–5 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-4|§C17.6.4]] Transposes and Conjugates of the Chiral Dirac Matrices; [[§C17.7 Charge Conjugation on the Field and Bilinears#^cau-c17-7-1|§C17.7, Caution: Is γ² antisymmetric?]].
+> - Steps 1–5 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-7|§C17.6.7]] Transposes and Conjugates of the Chiral Dirac Matrices; [[§C17.7 Charge Conjugation on the Field and Bilinears#^cau-c17-7-1|§C17.7, Caution: Is γ² antisymmetric?]].
 
 ### [A] The conjugate of u is a v, and of v a u ★★
 
-With $\eta^s = \xi^{-s}$: $u^s(p)^{\ast} = -i\gamma^2v^s(p)$, $v^s(p)^{\ast} = -i\gamma^2u^s(p)$, equivalently $v^s(p) = -i\gamma^2u^s(p)^{\ast}$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-5|§C17.6.5]] The Conjugate of u Is a v and Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] The Conjugate of v Is a u. *Source: Lecture 12 (Oct 12), slide 8 ("$u^s(p)^{\ast} = -i\gamma^2v^{-s}(p)$") · PS eq. (3.144)*
+With $\eta^s = \xi^{-s}$: $u^s(p)^{\ast} = -i\gamma^2v^s(p)$, $v^s(p)^{\ast} = -i\gamma^2u^s(p)$, equivalently $v^s(p) = -i\gamma^2u^s(p)^{\ast}$, see Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-8|§C17.6.8]] The Conjugate of u Is a v and Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-9|§C17.6.9]] The Conjugate of v Is a u. *Source: Lecture 12 (Oct 12), slide 8 ("$u^s(p)^{\ast} = -i\gamma^2v^{-s}(p)$") · PS eq. (3.144)*
 
 ^nd-thm-c17-6-5
 
@@ -7851,7 +7851,7 @@ With $\eta^s = \xi^{-s}$: $u^s(p)^{\ast} = -i\gamma^2v^s(p)$, $v^s(p)^{\ast} = -
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K5.
-> - Steps 1–5 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-5|§C17.6.5]] The Conjugate of u Is a v, 1–3 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] The Conjugate of v Is a u; [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-3|§C17.6, Caution: Which v Is the Conjugate of u?]].
+> - Steps 1–5 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-8|§C17.6.8]] The Conjugate of u Is a v, 1–3 under Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-9|§C17.6.9]] The Conjugate of v Is a u; [[§C17.6 Charge Conjugation on Oscillators and Spinors#^cau-c17-6-3|§C17.6, Caution: Which v Is the Conjugate of u?]].
 
 ### [A] Charge conjugation on the Dirac field ★★
 
@@ -7978,7 +7978,7 @@ $\hat S^3 = \int\frac{d^3p}{(2\pi)^3}\frac{1}{2E_{\mathbf p}}\sum_{r,s}(\hat a^{
 
 > [!tip]- Hints: route in the notes
 > - Technique: K10, K9.
-> - Steps 1–5 under Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-1|§C17.8.1]] The Spin Operator in Oscillator Form; other momenta [[§C17.8 Physical Spin versus Wave-Function Spin#^rem-c17-8-5|§C17.8, Remark: Other momenta, and why Ŝ alone is not enough]].
+> - Steps 1–5 under Theorem [[§C17.8 Physical Spin versus Wave-Function Spin#^thm-c17-8-1|§C17.8.1]] The Spin Operator in Oscillator Form; other momenta [[§C17.8 Physical Spin versus Wave-Function Spin#^lem-c17-8-5|Lemma §C17.8.5]].
 
 ### [A] The reordering sign in the spin operator ★★
 
@@ -8074,7 +8074,7 @@ $u^s(p)^{\ast} = \gamma^1\gamma^3u^{-s}(\tilde p)$ and $v^s(p)^{\ast} = \gamma^1
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K5.
-> - Steps 1–3 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-5|§C17.9.5]] Time Reversal on the Positive-Frequency Spinors, 1–4 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-6|§C17.9.6]] Time Reversal on the Negative-Frequency Spinors; $J$ of Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-3|§C17.6.3]] Conjugation Reverses the Spin of a Two-Spinor.
+> - Steps 1–3 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-5|§C17.9.5]] Time Reversal on the Positive-Frequency Spinors, 1–4 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-6|§C17.9.6]] Time Reversal on the Negative-Frequency Spinors; $J$ of Theorem [[§C17.6 Charge Conjugation on Oscillators and Spinors#^thm-c17-6-6|§C17.6.6]] Conjugation Reverses the Spin of a Two-Spinor.
 
 ### [A] Time reversal on the Dirac field ★★
 
@@ -8149,7 +8149,7 @@ $U(\mathcal T)\hat{\mathcal L}(t, \mathbf x)U(\mathcal T)^{-1} = \hat{\mathcal L
 
 ### [B] Time reversal twice is −1 on fermions ★
 
-$U(\mathcal T)^2\hat a^s_{\mathbf p}U(\mathcal T)^{-2} = -\hat a^s_{\mathbf p}$ (likewise $\hat b$), so $U(\mathcal T)^2 = (-1)^{\hat N_a + \hat N_b}$; on the complex scalar $U(\mathcal T)^2 = \mathbb 1$, see ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions and [[§C17.12 C, T and CPT for the Complex Scalar Field#^rem-c17-12-1|§C17.12, Remark: Time reversal twice is +1 on the scalar field]]. *Source: PS §3.6, p. 68 ("two successive spin flips return a spin to $(-1)$ times the original state")*
+$U(\mathcal T)^2\hat a^s_{\mathbf p}U(\mathcal T)^{-2} = -\hat a^s_{\mathbf p}$ (likewise $\hat b$), so $U(\mathcal T)^2 = (-1)^{\hat N_a + \hat N_b}$; on the complex scalar $U(\mathcal T)^2 = \mathbb 1$, see ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions and [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-3|Corollary §C17.12.3]]. *Source: PS §3.6, p. 68 ("two successive spin flips return a spin to $(-1)$ times the original state")*
 
 ^nd-thm-c17-9-10
 
@@ -8161,7 +8161,7 @@ $U(\mathcal T)^2\hat a^s_{\mathbf p}U(\mathcal T)^{-2} = -\hat a^s_{\mathbf p}$ 
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–3 under ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions; Kramers degeneracy (★, beyond the course): [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^rem-c17-9-3|§C17.9, ★ Remark: Kramers degeneracy]].
+> - Steps 1–3 under ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions; Kramers degeneracy (★, beyond the course): [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-11|★ Corollary §C17.9.11]].
 
 ### [B] The three matrices multiply to γ⁵ ★
 
@@ -8283,7 +8283,7 @@ $U(\mathcal C)\hat\phi(x)U(\mathcal C)^{-1} = \hat\phi^\dagger(x)$ from $\hat a 
 
 ### [PS] The U(1) current of the complex scalar under P, C and T ★
 
-$\hat j^\mu \to +\mathcal P^\mu{}_\nu\hat j^\nu(\tilde x)$ under $P$, $-\hat j^\mu(x)$ under $C$, $+\mathcal P^\mu{}_\nu\hat j^\nu(x_T)$ under $T$, see Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] The U(1) Current under P, C and T. *Source: Problem Set 7, Problem 4(b)*
+$\hat j^\mu \to +\mathcal P^\mu{}_\nu\hat j^\nu(\tilde x)$ under $P$, $-\hat j^\mu(x)$ under $C$, $+\mathcal P^\mu{}_\nu\hat j^\nu(x_T)$ under $T$, see Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The U(1) Current under P, C and T. *Source: Problem Set 7, Problem 4(b)*
 
 ^nd-thm-c17-12-4
 
@@ -8291,7 +8291,7 @@ $\hat j^\mu \to +\mathcal P^\mu{}_\nu\hat j^\nu(\tilde x)$ under $P$, $-\hat j^\
 
 ### [B] C and T on the scalar's derivatives and Lagrangian; CPT on the scalar ★
 
-$U(\mathcal C)\partial^\mu\hat\phi U(\mathcal C)^{-1} = \partial^\mu\hat\phi^\dagger$, $U(\mathcal T)\partial^\mu\hat\phi(x)U(\mathcal T)^{-1} = -\mathcal P^\mu{}_\nu(\partial^\nu\hat\phi)(x_T)$; the free complex Lagrangian is $C$ and $T$ invariant; $\Theta\hat\phi(x)\Theta^{-1} = \hat\phi^\dagger(-x)$ and each derivative index gives $-1$, see Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-3|§C17.12.3]] Charge Conjugation and Time Reversal on the Derivatives, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The Free Complex Scalar Lagrangian Is C and T Invariant, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-6|§C17.12.6]] CPT on the Complex Scalar Field. *Source: the user's notes (with Problem Set 7, Problem 4) · Yu §9.1*
+$U(\mathcal C)\partial^\mu\hat\phi U(\mathcal C)^{-1} = \partial^\mu\hat\phi^\dagger$, $U(\mathcal T)\partial^\mu\hat\phi(x)U(\mathcal T)^{-1} = -\mathcal P^\mu{}_\nu(\partial^\nu\hat\phi)(x_T)$; the free complex Lagrangian is $C$ and $T$ invariant; $\Theta\hat\phi(x)\Theta^{-1} = \hat\phi^\dagger(-x)$ and each derivative index gives $-1$, see Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] Charge Conjugation and Time Reversal on the Derivatives, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-6|§C17.12.6]] The Free Complex Scalar Lagrangian Is C and T Invariant, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-7|§C17.12.7]] CPT on the Complex Scalar Field. *Source: the user's notes (with Problem Set 7, Problem 4) · Yu §9.1*
 
 ^nd-thm-c17-12-6
 
@@ -8303,7 +8303,7 @@ $U(\mathcal C)\partial^\mu\hat\phi U(\mathcal C)^{-1} = \partial^\mu\hat\phi^\da
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15, K2.
-> - Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-3|§C17.12.3]] Charge Conjugation and Time Reversal on the Derivatives, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The Free Complex Scalar Lagrangian Is C and T Invariant, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-6|§C17.12.6]] CPT on the Complex Scalar Field; side by side [[§C17.12 C, T and CPT for the Complex Scalar Field#^rem-c17-12-2|§C17.12, Remark: The complex scalar and the Dirac field side by side]].
+> - Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] Charge Conjugation and Time Reversal on the Derivatives, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-6|§C17.12.6]] The Free Complex Scalar Lagrangian Is C and T Invariant, Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-7|§C17.12.7]] CPT on the Complex Scalar Field; side by side [[§C17.12 C, T and CPT for the Complex Scalar Field#^rem-c17-12-2|§C17.12, Remark: The complex scalar and the Dirac field side by side]].
 
 # Equivalences
 
@@ -9066,7 +9066,7 @@ $-i\gamma^2\hat\psi^{\dagger\mathsf T} = (-i\hat{\bar\psi}\gamma^0\gamma^2)^{\ma
 
 > [!tip]- Hints: route in the notes
 > - Technique: K7.
-> - Steps 1–3 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-3|§C17.7.3]] Charge Conjugation through the Dirac Conjugate, 1–3 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-4|§C17.7.4]] Charge Conjugation on ψ† and ψ̄; [[§C17.7 Charge Conjugation on the Field and Bilinears#^rem-c17-7-3|§C17.7, Remark: The missing γ⁰]].
+> - Steps 1–3 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-3|§C17.7.3]] Charge Conjugation through the Dirac Conjugate, 1–3 under Theorem [[§C17.7 Charge Conjugation on the Field and Bilinears#^thm-c17-7-4|§C17.7.4]] Charge Conjugation on ψ† and ψ̄; [[§C17.7 Charge Conjugation on the Field and Bilinears#^cau-c17-7-2|§C17.7, Caution: One γ⁰ and one γ², not two γ²'s]].
 
 ### [C] The basis-free B form and the chiral −iγ² form of C
 
@@ -9140,4 +9140,4 @@ The discrete laws of the two fields match line by line: the same operations on m
 - [ ] Q4 **[why]** Why do the currents $\hat j^\mu$ and $\mathsf V^\mu$ have the same signs under all four?
 
 > [!tip]- Hints: route in the notes
-> - The two tables; Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-4|§C17.3.4]] Parity on the Negative-Frequency Spinors; ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions; Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-4|§C17.12.4]] The U(1) Current under P, C and T.
+> - The two tables; Theorem [[§C17.3 Parity on States, Spinors and the Dirac Field#^thm-c17-3-5|§C17.3.5]] Parity on the Negative-Frequency Spinors; ★ Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-10|§C17.9.10]] Time Reversal Twice Is −1 on Fermions; Theorem [[§C17.12 C, T and CPT for the Complex Scalar Field#^thm-c17-12-5|§C17.12.5]] The U(1) Current under P, C and T.
