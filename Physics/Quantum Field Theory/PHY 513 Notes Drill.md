@@ -2820,7 +2820,7 @@ $K_\nu(z) = \int_0^\infty du\,e^{-z\cosh u}\cosh(\nu u)$ for $\operatorname{Re}z
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|§CA.6.4]] Properties of $K_\nu$ parts 2–3; Theorem [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|§C4.3.3]] The Wightman Function at Spacelike Separation.
+> - Step 1: Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Properties of $K_\nu$ parts 2–3; Theorem [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|§C4.3.3]] The Wightman Function at Spacelike Separation.
 
 ### [B] Fundamental solution
 
@@ -3084,7 +3084,7 @@ For $\xi^2 = \tau^2 > 0$, $D_W = \frac{m}{8\pi\tau}[Y_1(m\tau) + i\operatorname{
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation steps 1–5; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Further Representations; Imaginary Argument parts 3–4; Theorem [[§C4.2 The Wightman Function#^thm-c4-2-4|§C4.2.4]] The Wightman Function Is a Homogeneous Solution; Reversal Is Conjugation part 2.
+> - Step 1: derivation steps 1–5; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-6|§CA.6.6]] Further Representations; Imaginary Argument parts 3–4; Theorem [[§C4.2 The Wightman Function#^thm-c4-2-4|§C4.2.4]] The Wightman Function Is a Homogeneous Solution; Reversal Is Conjugation part 2.
 
 ### [PS] The Wightman function near the light cone
 
@@ -3135,7 +3135,7 @@ For $r > |t|$, $U = \frac{im^2t}{2\pi^2\rho^2}K_2(m\rho)$ with $\rho = \sqrt{r^2
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation steps 1–3 of Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-2|§C4.4.2]] The Relativistic Amplitude in the Lower Half-Plane ($U$ in the lower half-plane), then steps 1–4 of Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-3|§C4.4.3]] The Relativistic Amplitude at Spacelike Separation; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|§CA.6.4]] Properties of $K_\nu$ part 1.
+> - Step 1: derivation steps 1–3 of Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-2|§C4.4.2]] The Relativistic Amplitude in the Lower Half-Plane ($U$ in the lower half-plane), then steps 1–4 of Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-3|§C4.4.3]] The Relativistic Amplitude at Spacelike Separation; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Properties of $K_\nu$ part 1.
 > - Step 2: resolution: Theorem [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-8|§C4.5.8]] Forward and Backward Amplitudes; Theorem [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-4|§C4.4.4]] The Spacelike Amplitude at Large Distance for the asymptotics.
 
 ### [B] The spacelike amplitude at large distance ★
@@ -3151,7 +3151,7 @@ For $r > |t|$ and $m\rho \gg 1$, $U = \frac{im^{3/2}t}{(2\pi\rho)^{3/2}\rho}e^{-
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation steps 1–3; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|§CA.6.4]] Properties of $K_\nu$ part 2; Theorem [[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-7|§C1.3.7]] The Leak Is Exponentially Small but Not Zero.
+> - Step 1: derivation steps 1–3; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Properties of $K_\nu$ part 2; Theorem [[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-7|§C1.3.7]] The Leak Is Exponentially Small but Not Zero.
 
 ### [B] The single-particle amplitude inside the light cone ★
 
@@ -3165,7 +3165,7 @@ For $|t| > r$, $U(t, \mathbf x) = \frac{m^2t}{4\pi\tau^2}H^{(2)}_2(m\tau)$ for $
 
 > [!tip]- Hints: route in the notes
 > - Technique: K13.
-> - Step 1: derivation steps 1–5; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Further Representations; Imaginary Argument part 3.
+> - Step 1: derivation steps 1–5; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-6|§CA.6.6]] Further Representations; Imaginary Argument part 3.
 
 ### [B] Units restored in the single-particle amplitude ★
 
@@ -3714,7 +3714,7 @@ For $j = g\delta^3(\mathbf x)e^{-t^2/2T^2}/\sqrt{2\pi}T$, $\bar N = \frac{g^2m^2
 
 > [!tip]- Hints: route in the notes
 > - Technique: K9, K8.
-> - Step 1: steps 1–5 of the example; Definition [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^def-ca-6-2|§CA.6.2]] Modified Bessel Function of the Second Kind; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|§CA.6.4]] Properties of $K_\nu$ parts 2–3.
+> - Step 1: steps 1–5 of the example; Definition [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^def-ca-6-2|§CA.6.2]] Modified Bessel Function of the Second Kind; Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Properties of $K_\nu$ parts 2–3.
 
 ### [C] Dominated convergence and differentiation under the integral ★
 
@@ -4194,7 +4194,7 @@ For $I(\lambda) = \int fe^{\lambda\Phi}$, $\lambda \gg 1$: Laplace at a real max
 
 > [!tip]- Hints: route in the notes
 > - Technique: none.
-> - Step 1: derivation; [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^rem-ca-6-2|§CA.6, Remark: When the saddle sits on a branch cut]].
+> - Step 1: derivation; [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Corollary §CA.6.4]].
 
 ### [B] The exponent of the Wightman function outside the light cone ★
 
@@ -4213,7 +4213,7 @@ For $0 < t < r$, the saddle of $S(p) = pr - t\sqrt{p^2 + m^2}$ is at $p_0 = imr/
 
 ### [C] Properties of K_ν ★
 
-Recursion $K_{\nu+1} - K_{\nu-1} = \frac{2\nu}{z}K_\nu$, $\frac{d}{dz}[z^{-\nu}K_\nu] = -z^{-\nu}K_{\nu+1}$; large argument $\sqrt{\pi/2z}e^{-z}[1 + \frac{4\nu^2 - 1}{8z}]$; small argument $K_1 \simeq 1/z$, $K_0 \simeq -\ln\frac z2 - \gamma_E$, see Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|§CA.6.4]] Properties of $K_\nu$.
+Recursion $K_{\nu+1} - K_{\nu-1} = \frac{2\nu}{z}K_\nu$, $\frac{d}{dz}[z^{-\nu}K_\nu] = -z^{-\nu}K_{\nu+1}$; large argument $\sqrt{\pi/2z}e^{-z}[1 + \frac{4\nu^2 - 1}{8z}]$; small argument $K_1 \simeq 1/z$, $K_0 \simeq -\ln\frac z2 - \gamma_E$, see Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Properties of $K_\nu$.
 
 ^nd-thm-ca-6-4
 
@@ -4227,7 +4227,7 @@ Recursion $K_{\nu+1} - K_{\nu-1} = \frac{2\nu}{z}K_\nu$, $\frac{d}{dz}[z^{-\nu}K
 
 ### [C] Further representations of K_ν; imaginary argument ★
 
-$\int_m^\infty\frac{\rho e^{-\rho r}d\rho}{\sqrt{\rho^2 - m^2}} = mK_1(mr)$; $K_0(x) = \int_0^\infty\frac{\cos xt}{\sqrt{t^2 + 1}}dt$; $K_1(ix) = -\frac\pi2[J_1(x) - iY_1(x)]$, see Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Further Representations; Imaginary Argument.
+$\int_m^\infty\frac{\rho e^{-\rho r}d\rho}{\sqrt{\rho^2 - m^2}} = mK_1(mr)$; $K_0(x) = \int_0^\infty\frac{\cos xt}{\sqrt{t^2 + 1}}dt$; $K_1(ix) = -\frac\pi2[J_1(x) - iY_1(x)]$, see Theorem [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-6|§CA.6.6]] Further Representations; Imaginary Argument.
 
 ^nd-thm-ca-6-5
 
@@ -4492,7 +4492,7 @@ The complexification $\mathfrak g_{\mathbb C}$ of a real Lie algebra is the spac
 > [!tip]- Hints: route in the notes
 > - Technique: K16
 > - Definition [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^def-cb-4-3|§CB.4.3]] Complexification; where $J_i$, $K_i$ live: Step 1 of [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^pf-cb-6-1|proof of Theorem §CB.6.1]]; no nonzero element of a copy in the real algebra: Step 8 there.
-> - The complex-linear extension: Theorem [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^thm-cb-4-10|§CB.4.10]] Complex Representations of 𝔤 Are Complex-Linear Representations of Its Complexification; the slide's word "reducible": [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-1|§C5.2, Caution: The algebra decomposes; it is not "reducible"]]; the objects called J: [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^rem-cb-18-1|§CB.18, Remark: The objects called J, and what the labels refer to]].
+> - The complex-linear extension: Theorem [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^thm-cb-4-10|§CB.4.10]] Complex Representations of 𝔤 Are Complex-Linear Representations of Its Complexification; the slide's word "reducible": [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-1|§C5.2, Caution: The algebra decomposes; it is not "reducible"]]; the objects called J: [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^cau-cb-18-2|§CB.18, Caution: The objects called J, and what the labels refer to]].
 
 ### [B] Intertwiner and equivalence
 
@@ -4555,7 +4555,7 @@ A subspace invariant under the $+$ copy is one on which "the $+$ copy acts as sp
 
 > [!tip]- Hints: route in the notes
 > - Technique: K16
-> - Definition [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^def-cb-18-1|§CB.18.1]] Acting as Spin j; the gap closed by the classification and dimensions: step 7 of [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^pf-cb-18-7|proof of Theorem §CB.18.7]]; the extension $D_{\mathbb C}$: Theorem [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^thm-cb-4-10|§CB.4.10]] Complex Representations of 𝔤 Are Complex-Linear Representations of Its Complexification, [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^rem-cb-18-1|§CB.18, Remark: The objects called J, and what the labels refer to]] (item 3).
+> - Definition [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^def-cb-18-1|§CB.18.1]] Acting as Spin j; the gap closed by the classification and dimensions: step 7 of [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^pf-cb-18-7|proof of Theorem §CB.18.7]]; the extension $D_{\mathbb C}$: Theorem [[§CB.4 Real Lie Algebras, the Physicists' i and Complexification#^thm-cb-4-10|§CB.4.10]] Complex Representations of 𝔤 Are Complex-Linear Representations of Its Complexification, [[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^cau-cb-18-2|§CB.18, Caution: The objects called J, and what the labels refer to]] (item 3).
 
 ### [B] Components, not states: D(Λ) versus U(Λ)
 
@@ -4904,7 +4904,7 @@ In $\mathfrak{so}(1,3)_{\mathbb C}$, $J_{\pm i} = \frac12(J_i \pm iK_i)$ give $\
 > [!tip]- Hints: route in the notes
 > - Technique: K3, K16
 > - Step 1 of [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^pf-cb-6-1|proof of Theorem §CB.6.1]] (where $J$, $K$ live), Steps 3–4 (commuting copies, angular momenta), Steps 6–8 (conjugation and the real algebra).
-> - What the split does not mean: [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^rem-cb-6-1|§CB.6, Remark: What the split does and does not mean]], [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-1|§C5.2, Caution: The algebra decomposes; it is not "reducible"]].
+> - What the split does not mean: [[§CB.6 The Lorentz Algebra꞉ the Split J±, Real Forms and 𝔰𝔩(2,ℂ) as a Real Lie Algebra#^cau-cb-6-1|§CB.6, Caution: The split J± is not a split of the Lorentz group into two rotation groups]], [[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-1|§C5.2, Caution: The algebra decomposes; it is not "reducible"]].
 
 ### [B] A representation is a pair of commuting angular momenta ★
 
@@ -5295,7 +5295,7 @@ Spinor space is a four-dimensional complex vector space $V$; a Dirac spinor at o
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5
-> - Definition [[§C7.1 Spinor Space and the Clifford Action#^def-c7-1-1|§C7.1.1]] Spinor Space, [[§C7.1 Spinor Space and the Clifford Action#^rem-c7-1-1|§C7.1, Remark: What this layer contains, and what it does not]]; the layers: [[§C7.0 Why Spinors꞉ the Square Root of the Klein–Gordon Equation#^rem-c7-0-5|§C7.0, Remark: The structure of spinor space, layer by layer]]; uniqueness: Theorem [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-14|§CB.14.14]] Spinor Space Is Unique up to Isomorphism.
+> - Definition [[§C7.1 Spinor Space and the Clifford Action#^def-c7-1-1|§C7.1.1]] Spinor Space, [[§C7.1 Spinor Space and the Clifford Action#^rem-c7-1-1|§C7.1, Remark: What this layer contains, and what it does not]]; the layers: [[§C7.0 Why Spinors꞉ the Square Root of the Klein–Gordon Equation#^rem-c7-0-5|§C7.0, Remark: The structure of spinor space, layer by layer]]; uniqueness: Theorem [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-15|§CB.14.15]] Spinor Space Is Unique up to Isomorphism.
 
 ### [B] The spinor generators
 
@@ -5671,7 +5671,7 @@ Complex $n\times n$ Dirac matrices have $n$ even and $n \ge 4$, and $n = 4$ occu
 
 > [!tip]- Hints: route in the notes
 > - Technique: K5
-> - Step 1 of [[§C7.0 Why Spinors꞉ the Square Root of the Klein–Gordon Equation#^der-c7-0-3|Derivation §C7.0.3]]; parts 1–2 of Theorem [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-9|§CB.14.9]] Dirac Matrices Have Even Size, at Least Four.
+> - Step 1 of [[§C7.0 Why Spinors꞉ the Square Root of the Klein–Gordon Equation#^der-c7-0-3|Derivation §C7.0.3]]; parts 1–2 of Theorem [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-10|§CB.14.10]] Dirac Matrices Have Even Size, at Least Four.
 
 ### [B] Two components suffice only without mass ★
 
@@ -5705,7 +5705,7 @@ $\{\gamma^\mu, \gamma^\nu\} = 2g^{\mu\nu}\mathbb 1_4$ for the chiral matrices, w
 > [!tip]- Hints: route in the notes
 > - Technique: K5
 > - Step 1 of [[§C7.1 Spinor Space and the Clifford Action#^der-c7-1-7|Derivation §C7.1.7]] (block product), step 2 (anticommutator via Theorem [[§C7.1 Spinor Space and the Clifford Action#^thm-c7-1-6|§C7.1.6]] Identities of σ^μ and σ̄^μ, part 2), step 3 (the lecture's explicit check).
-> - Uniqueness up to basis: Theorem [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-12|§CB.14.12]] Pauli's Fundamental Theorem.
+> - Uniqueness up to basis: Theorem [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-13|§CB.14.13]] Pauli's Fundamental Theorem.
 
 ### [B] Identities of σ^μ and σ̄^μ ★
 
@@ -5981,7 +5981,7 @@ $P_{L,R}$ are complementary projectors; $P_L\gamma^\mu = \gamma^\mu P_R$; they c
 
 ### [PS] Pauli's theorem; the Dirac basis
 
-Any two sets of $4\times4$ Dirac matrices are related by $\gamma' = U\gamma U^{-1}$ (Theorem [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-12|§CB.14.12]] Pauli's Fundamental Theorem) → drilled as [[PHY 513 PS Drill#^ps6-3-a|PS6.3(a)]]; the Dirac basis from the chiral one by $U_D$ (Example [[§C7.5 Chirality and Weyl Spinors#^ex-c7-5-1|§C7.5.1]] The Dirac Basis Is Equivalent to the Chiral Basis) → drilled as [[PHY 513 PS Drill#^ps6-3-b|PS6.3(b)]].
+Any two sets of $4\times4$ Dirac matrices are related by $\gamma' = U\gamma U^{-1}$ (Theorem [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-13|§CB.14.13]] Pauli's Fundamental Theorem) → drilled as [[PHY 513 PS Drill#^ps6-3-a|PS6.3(a)]]; the Dirac basis from the chiral one by $U_D$ (Example [[§C7.5 Chirality and Weyl Spinors#^ex-c7-5-1|§C7.5.1]] The Dirac Basis Is Equivalent to the Chiral Basis) → drilled as [[PHY 513 PS Drill#^ps6-3-b|PS6.3(b)]].
 
 ^nd-thm-cb-14-12
 
@@ -8042,7 +8042,7 @@ If time reversal is a symmetry, $U(\mathcal T)$ is antiunitary, $\langle U\Psi_1
 
 > [!tip]- Hints: route in the notes
 > - Technique: K15.
-> - Steps 1–3 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-2|§C17.9.2]] Time Reversal Is Antiunitary; Theorem [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-16|§CB.21.16]] Conjugation by an Antiunitary Operator; Definition [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^def-cb-21-4|§CB.21.4]] Antiunitary Operator.
+> - Steps 1–3 under Theorem [[§C17.9 Time Reversal on States, Spinors and the Dirac Field#^thm-c17-9-2|§C17.9.2]] Time Reversal Is Antiunitary; Theorem [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-17|§CB.21.17]] Conjugation by an Antiunitary Operator; Definition [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^def-cb-21-4|§CB.21.4]] Antiunitary Operator.
 
 ### [A] The matrix γ¹γ³ ★★ [class exercise, Lecture 12]
 

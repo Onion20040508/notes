@@ -36,7 +36,7 @@ Turns a field, or a product of fields and derivatives at one point, into its Lor
 
 ## Pitfalls
 
-- **Sums are not products.** $(\frac12, 0)\oplus(0, \frac12)$ and $(\frac12, \frac12)$ are both four-dimensional; the dimension of $(j_+, j_-)$ is $(2j_+ + 1)(2j_- + 1)$, of a sum the sum ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^rem-cb-18-2|§CB.18, Remark: Sums versus products]]).
+- **Sums are not products.** $(\frac12, 0)\oplus(0, \frac12)$ and $(\frac12, \frac12)$ are both four-dimensional; the dimension of $(j_+, j_-)$ is $(2j_+ + 1)(2j_- + 1)$, of a sum the sum ([[§CB.18 The Lorentz Case II꞉ the Representations (j₊, j₋)#^cau-cb-18-3|§CB.18, Caution: A sum is not a product: (½, 0) ⊕ (0, ½) and (½, ½) are both four-dimensional]]).
 - **Neither label is the spin**; the spins are $|j_+ - j_-|, \dots, j_+ + j_-$ ([[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-4|§C5.2, Caution: Neither label is the spin]]).
 - **Which copy is $(\frac12, 0)$ depends on the sign of $\mathbf K$** ([[§C5.2 The Lorentz Algebra and the Representations (j₊, j₋) of Fields#^cau-c5-2-2|§C5.2, Caution: Which one is (½, 0) depends on the sign of K]]), and which half of $F$ is $(1, 0)$ also on the sign convention of $\mathbf B$ ([[§C5.3 How Fields Transform under the Lorentz Group#^cau-c5-3-1|§C5.3, Caution: Which half of F is called (1, 0)]]); counts and parities do not depend on it.
 - **$\psi^\dagger$ is not $\bar\psi$**: $\psi^\dagger\psi$ is not invariant, because the representation is not unitary ([[§C7.3 The Lorentz Action on Spinor Space#^thm-c7-3-6|Corollary §C7.3.6]]).

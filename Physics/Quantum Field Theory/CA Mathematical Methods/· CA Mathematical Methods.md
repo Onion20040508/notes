@@ -67,8 +67,8 @@ tags: [chapter, quantum-field-theory]
 - [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-1|§CA.6.1]] The Gaussian Integral with Complex a and b
 - [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-2|§CA.6.2]] Gaussian Integrals in n Dimensions; Schwinger Parametrization
 - [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|§CA.6.3]] Steepest Descent and Laplace's Method
-- [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|§CA.6.4]] Properties of $K_\nu$
-- [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Further Representations; Imaginary Argument
+- [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|§CA.6.5]] Properties of $K_\nu$
+- [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-6|§CA.6.6]] Further Representations; Imaginary Argument
 - [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-1|§CA.7.1]] Boundary Values of Analytic Functions Are Distributions
 - [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-2|§CA.7.2]] Sokhotski–Plemelj Formula
 - [[§CA.7 Boundary Values, iε Limits and Fundamental Solutions#^thm-ca-7-3|§CA.7.3]] Logarithm and Powers at the Real Axis

@@ -900,7 +900,7 @@ publish: false
 > - Closed forms：$m=0$：$D_W=-\frac1{4\pi^2}\frac1{(t-i\epsilon)^2-r^2}$，$D=-\frac1{2\pi}\mathrm{sgn}(t)\delta(x^2)=-\frac1{4\pi r}[\delta(t-r)-\delta(t+r)]$，$D_1=-\frac1{2\pi^2}\mathcal P\frac1{x^2}$
 >   - $m>0$ spacelike（$r=\sqrt{-x^2}$）：$D_W=\frac{m}{4\pi^2r}K_1(mr)$，$D=0$，$D_1=2D_W\simeq\sqrt{\frac{m}{8\pi^3r^3}}e^{-mr}$
 >   - short distance $D_W\to\frac1{4\pi^2r^2}$
->   - $K_\nu(z)\simeq\sqrt{\frac\pi{2z}}e^{-z}(1+\frac{4\nu^2-1}{8z})$。 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-2|Theorem §C4.3.2]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|Theorem §C4.5.11]], [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-12|Theorem §C4.5.12]], [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Theorem §CA.6.4]]
+>   - $K_\nu(z)\simeq\sqrt{\frac\pi{2z}}e^{-z}(1+\frac{4\nu^2-1}{8z})$。 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-2|Theorem §C4.3.2]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-11|Theorem §C4.5.11]], [[§C4.5 Microcausality and the Commutator Function#^thm-c4-5-12|Theorem §C4.5.12]], [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|Theorem §CA.6.5]]
 
 > [!model] 步骤
 > **(a) "Which equation does it satisfy?"——从 definition 推（scalar）**

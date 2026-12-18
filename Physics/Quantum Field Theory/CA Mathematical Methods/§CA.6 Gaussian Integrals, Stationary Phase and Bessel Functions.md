@@ -145,19 +145,66 @@ The one-dimensional Gaussian integral with complex $a$ and $b$ comes first: ever
 >
 > **What the derivation shows.**
 > - The factor $e^{\lambda\Phi(p_0)}$ depends on $p_0$ alone; the Gaussian width, the next Taylor terms and the variation of $f$ change only the prefactor.
-> - If the saddle sits on a branch cut, Step 3 fails → [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^rem-ca-6-2|Remark: When the saddle sits on a branch cut]].
-> - Used in: the large-argument form of $K_\nu$ ([[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^ex-ca-6-1|Example §CA.6.1]], Theorem §CA.6.4) and the exponent of the Wightman function outside the light cone ([[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]]); the leak of the single-particle amplitude ([[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-7|Theorem §C1.3.7]], second route).
+> - If the saddle sits on a branch cut, Step 3 fails → [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Corollary §CA.6.4]].
+> - Used in: the large-argument form of $K_\nu$ ([[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^ex-ca-6-1|Example §CA.6.1]], Theorem §CA.6.5) and the exponent of the Wightman function outside the light cone ([[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]]); the leak of the single-particle amplitude ([[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-7|Theorem §C1.3.7]], second route).
 
 ^der-ca-6-3
 
 *Uses:* [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-1|Theorem §CA.6.1]], [[§CA.5 Contour Integration#^thm-ca-5-2|Theorem §CA.5.2]]
 
-> [!remark] Remark: When the saddle sits on a branch cut
-> Then $\Phi$ is not analytic at $p_0$, and part 2 does not apply as stated. Wrap the contour around the cut instead ([[§CA.5 Contour Integration#^thm-ca-5-8|Theorem §CA.5.8]]): the discontinuity is an integral along the cut with a *real* exponent, to which Laplace's method (part 1) applies directly. The maximum of that real exponent is the same point, and the two answers agree. This is the situation of the two-point functions outside the light cone ([[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]] and the figure of [[§CA.5 Contour Integration|§CA.5]]).
+> [!theorem] Corollary §CA.6.4: Steepest Descent When the Saddle Sits on a Branch Cut
+> Let $I(\lambda) = \int_Cf(p)\,e^{\lambda\Phi(p)}\,dp$, $\lambda \gg 1$, where $f$ and $\Phi$ are analytic except on a cut along the ray $\gamma(\rho) = a + e^{i\alpha}\rho$, $\rho \ge 0$, from a branch point $a$ ([[§CA.5 Contour Integration#^thm-ca-5-8|Theorem §CA.5.8]]), with boundary values $f_\pm$, $\Phi_\pm$ on its two sides, each of which extends analytically across the cut near every $\gamma(\rho)$, $\rho > 0$. Suppose that
+> - $C$ can be deformed ([[§CA.5 Contour Integration#^thm-ca-5-2|Theorem §CA.5.2]]) onto the two sides of the cut without crossing another singularity, with negligible ends and an integrable branch point;
+> - on the cut the exponents are real, $\varphi_\pm(\rho) = \Phi_\pm(\gamma(\rho)) \in \mathbb R$; $\varphi_+$ has a single nondegenerate interior maximum at $\rho_0 > 0$, and $\sup\varphi_- < \varphi_+(\rho_0)$.
 >
-> *Source: the user's PHY 513 notes, App. A §A.7 ("When the saddle sits on a branch cut"), Ch. 2 §2.2*
+> Let $p_0 = \gamma(\rho_0)$, and $\sigma = +1$ or $-1$ according as the side "$+$" is traversed towards increasing or decreasing $\rho$. Then:
+> 1. $I \simeq \sigma e^{i\alpha}f_+(p_0)\,e^{\lambda\varphi_+(\rho_0)}\sqrt{2\pi/\lambda|\varphi_+''(\rho_0)|}$: Laplace's method ([[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|Theorem §CA.6.3]], 1) on the dominant side;
+> 2. this is the formula of [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|Theorem §CA.6.3]], 2 at $p_0$ for the branch $\Phi_+$ continued across the cut: $\Phi_+'(p_0) = 0$, $|\Phi_+''(p_0)| = |\varphi_+''(\rho_0)|$, and the direction $\theta$ with $\Phi_+''(p_0)e^{2i\theta} < 0$ is that of the cut, $e^{i\theta} = \sigma e^{i\alpha}$.
+>
+> So part 2 of [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|Theorem §CA.6.3]] does not apply as stated, because $\Phi$ is not analytic at $p_0$, but its formula, evaluated on the side of the cut that dominates, gives the same leading term as Laplace's method on the cut.
+>
+> *Source: the user's PHY 513 notes, App. A §A.7 ("When the saddle sits on a branch cut"), Ch. 2 §2.2 · the proof is written here*
 
-^rem-ca-6-2
+^thm-ca-6-4
+
+> [!derivation]- Derivation
+> **Step 1** (wrap the contour around the cut). By [[§CA.5 Contour Integration#^thm-ca-5-2|Theorem §CA.5.2]] deform $C$ onto the two sides of the cut ([[§CA.5 Contour Integration#^thm-ca-5-8|Theorem §CA.5.8]]); the small circle around the integrable branch point contributes nothing as its radius tends to $0$. On the cut $p = \gamma(\rho)$, $dp = e^{i\alpha}d\rho$, and the two sides are run in opposite directions, so
+>
+> $$
+> I = \sigma e^{i\alpha}\int_0^\infty d\rho\,\Bigl[f_+(\gamma(\rho))\,e^{\lambda\varphi_+(\rho)} - f_-(\gamma(\rho))\,e^{\lambda\varphi_-(\rho)}\Bigr] .
+> $$
+>
+> This is the discontinuity across the cut, integrated along it, and its exponents $\lambda\varphi_\pm$ are real.
+>
+> **Step 2** (the other side is exponentially smaller). Let $\Delta = \varphi_+(\rho_0) - \sup\varphi_- > 0$, and let the integral of $|f_-\circ\gamma|\,e^{\lambda_1\varphi_-}$ converge for some $\lambda_1$ (negligible ends). For $\lambda \ge \lambda_1$, $e^{\lambda\varphi_-} = e^{\lambda_1\varphi_-}e^{(\lambda - \lambda_1)\varphi_-} \le e^{\lambda_1\varphi_-}e^{(\lambda - \lambda_1)\sup\varphi_-}$, so the second term is at most $e^{\lambda\varphi_+(\rho_0)}\,e^{-\lambda\Delta}$ times a constant independent of $\lambda$: relative to the first term, which is of order $e^{\lambda\varphi_+(\rho_0)}\lambda^{-1/2}$ (Step 3), it is exponentially small.
+>
+> **Step 3** (Laplace on the dominant side). $\varphi_+$ is real with a single nondegenerate interior maximum at $\rho_0$, so [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|Theorem §CA.6.3]], 1, with the function $f_+\circ\gamma$ in place of $f$, gives
+>
+> $$
+> \int_0^\infty d\rho\,f_+(\gamma(\rho))\,e^{\lambda\varphi_+(\rho)} \simeq f_+(p_0)\,e^{\lambda\varphi_+(\rho_0)}\sqrt{\frac{2\pi}{\lambda|\varphi_+''(\rho_0)|}} .
+> $$
+>
+> With Steps 1–2 this is item 1.
+>
+> **Step 4** (the maximum is a saddle of the continued branch). $\Phi_+$ is analytic near $p_0$ (hypothesis), and $\varphi_+(\rho) = \Phi_+(a + e^{i\alpha}\rho)$, so by the chain rule $\varphi_+'(\rho) = e^{i\alpha}\Phi_+'(\gamma(\rho))$ and $\varphi_+''(\rho) = e^{2i\alpha}\Phi_+''(\gamma(\rho))$. At $\rho_0$: $\varphi_+'(\rho_0) = 0$ gives $\Phi_+'(p_0) = 0$, and $\Phi_+''(p_0) = e^{-2i\alpha}\varphi_+''(\rho_0)$, so $|\Phi_+''(p_0)| = |\varphi_+''(\rho_0)|$ and $\Phi_+(p_0) = \varphi_+(\rho_0)$.
+>
+> **Step 5** (the direction). $\Phi_+''(p_0)e^{2i\theta} = \varphi_+''(\rho_0)\,e^{2i(\theta - \alpha)}$ with $\varphi_+''(\rho_0) < 0$, so it is negative exactly when $e^{2i(\theta - \alpha)} = 1$, i.e. $\theta = \alpha$ or $\alpha + \pi$: the steepest-descent line through $p_0$ is the cut itself. Taken in the direction in which the side "$+$" is run, $e^{i\theta} = \sigma e^{i\alpha}$. Inserting Step 4 and this $\theta$ into the formula of [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|Theorem §CA.6.3]], 2,
+>
+> $$
+> f_+(p_0)\,e^{\lambda\Phi_+(p_0)}\,e^{i\theta}\sqrt{\frac{2\pi}{\lambda|\Phi_+''(p_0)|}} = \sigma e^{i\alpha}f_+(p_0)\,e^{\lambda\varphi_+(\rho_0)}\sqrt{\frac{2\pi}{\lambda|\varphi_+''(\rho_0)|}} ,
+> $$
+>
+> which is item 1: item 2.
+>
+> **What the derivation shows.**
+> - Step 3 of Derivation §CA.6.3 fails here: the real line cannot be moved through $p_0$ without crossing the cut. Wrapping the contour round the cut replaces it, and because the exponent on the cut is real, Laplace's method applies directly.
+> - The maximum of that real exponent is the same point as the formal saddle and gives the same exponent and prefactor: the two answers agree, provided the saddle-point formula is read on the dominant side of the cut.
+> - The error terms are those of [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|Theorem §CA.6.3]] (stated there, not estimated), plus the exponentially small contribution $e^{-\lambda\Delta}$ of the other side.
+> - Instance: the two-point functions outside the light cone ([[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]] and the figure of [[§CA.5 Contour Integration|§CA.5]]), where $\Phi = i(pr - t\sqrt{p^2 + m^2})$, the cut runs from $im$ up the imaginary axis, $\alpha = \pi/2$, $\sigma = +1$, and the maximum of $\varphi_+$ at $p_0 = i\varrho_0$, $\varrho_0 = mr/\sqrt{r^2 - t^2}$, gives the exponent $-m\sqrt{r^2 - t^2}$.
+
+^der-ca-6-4
+
+*Uses:* [[§CA.5 Contour Integration#^thm-ca-5-2|Theorem §CA.5.2]], [[§CA.5 Contour Integration#^thm-ca-5-8|Theorem §CA.5.8]], [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|Theorem §CA.6.3]]
 
 > [!example] Example §CA.6.1: Laplace's Method for an Integral with a Double-Exponential Weight
 > For $z > 0$ and real $\nu$, find the leading behaviour and the first correction, as $z \to \infty$, of
@@ -197,20 +244,20 @@ The one-dimensional Gaussian integral with complex $a$ and $b$ comes first: ever
 > K_\nu(z) = \int_0^\infty du\;e^{-z\cosh u}\cosh(\nu u), \qquad\text{so that}\qquad \int_{-\infty}^{\infty}du\,\cosh u\;e^{-z\cosh u} = 2K_1(z) .
 > $$
 >
-> $K_\nu = K_{-\nu}$ is analytic in $z$ and continues analytically to $\mathbb C \setminus (-\infty, 0]$. The ordinary Bessel functions $J_\nu$, $Y_\nu$ and the Hankel function $H^{(2)}_\nu = J_\nu - iY_\nu$ are the oscillating solutions of Bessel's equation, to which $K_\nu$ turns at imaginary argument (Theorem §CA.6.5).
+> $K_\nu = K_{-\nu}$ is analytic in $z$ and continues analytically to $\mathbb C \setminus (-\infty, 0]$. The ordinary Bessel functions $J_\nu$, $Y_\nu$ and the Hankel function $H^{(2)}_\nu = J_\nu - iY_\nu$ are the oscillating solutions of Bessel's equation, to which $K_\nu$ turns at imaginary argument (Theorem §CA.6.6).
 >
 > *Source: the user's PHY 513 notes, App. A §A.8 (eq. (Kintegral)), Ch. 2 §2.2 (Principle "Recall: modified Bessel functions") · DLMF §10.25, §10.32.9*
 
 ^def-ca-6-2
 
-> [!theorem] Theorem §CA.6.4: Properties of $K_\nu$
+> [!theorem] Theorem §CA.6.5: Properties of $K_\nu$
 > 1. *Recursion and derivatives:* $K_{\nu+1} - K_{\nu-1} = \frac{2\nu}{z}K_\nu$, $K_\nu' = -\frac12(K_{\nu+1} + K_{\nu-1})$; in particular $K_0' = -K_1$ and $\frac{d}{dz}\bigl[z^{-\nu}K_\nu(z)\bigr] = -z^{-\nu}K_{\nu+1}(z)$.
 > 2. *Large argument:* $K_\nu(z) \simeq \sqrt{\dfrac{\pi}{2z}}\,e^{-z}\Bigl[1 + \dfrac{4\nu^2 - 1}{8z} + \cdots\Bigr]$.
 > 3. *Small argument:* $K_\nu(z) \simeq \frac12\Gamma(\nu)(2/z)^\nu$ for $\nu > 0$ ($\Gamma$: [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^def-ca-6-1|Def. §CA.6.1]]); more precisely $K_1(z) = \frac1z + \frac z2\ln\frac z2 + O(z)$ and $K_0(z) = -\ln\frac z2 - \gamma_E + O(z^2\ln z)$.
 >
 > *Source: the user's PHY 513 notes, App. A §A.8 (Definition and Derivation "Everything about $K_\nu$ from the integral representation"), Ch. 5 §5.7 (the $K_1$ series) · DLMF §10.29, §10.31, §10.40*
 
-^thm-ca-6-4
+^thm-ca-6-5
 
 > [!derivation]- Derivation
 > **Step 1** (derivative). Differentiate under the integral ([[§CA.1 Exchanging Limits, Derivatives and Integrals#^thm-ca-1-1|Theorem §CA.1.1]]; dominated by $\cosh u\cosh\nu u\,e^{-z_0\cosh u}$ for $\operatorname{Re}z \ge z_0 > 0$): $K_\nu' = -\int_0^\infty\cosh u\cosh\nu u\,e^{-z\cosh u}du$. With $\cosh u\cosh\nu u = \frac12[\cosh(\nu + 1)u + \cosh(\nu - 1)u]$, $K_\nu' = -\frac12(K_{\nu+1} + K_{\nu-1})$.
@@ -238,11 +285,11 @@ The one-dimensional Gaussian integral with complex $a$ and $b$ comes first: ever
 > - Everything used in the course follows from the single integral representation.
 > - The two ends of $K_1$ are the physics of the two-point function: $1/z$ is the massless light-cone singularity ([[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-5|Theorem §C4.3.5]]), $e^{-z}$ the Compton-length decay ([[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]]).
 
-^der-ca-6-4
+^der-ca-6-5
 
 *Uses:* [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^def-ca-6-2|Def. §CA.6.2]], [[§CA.1 Exchanging Limits, Derivatives and Integrals#^thm-ca-1-1|Theorem §CA.1.1]], [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-3|Theorem §CA.6.3]], [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^ex-ca-6-1|Example §CA.6.1]], [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^def-ca-6-1|Def. §CA.6.1]]
 
-> [!theorem] Theorem §CA.6.5: Further Representations; Imaginary Argument
+> [!theorem] Theorem §CA.6.6: Further Representations; Imaginary Argument
 > 1. For $m, r > 0$: $\displaystyle\int_m^\infty\frac{e^{-\rho r}\,d\rho}{\sqrt{\rho^2 - m^2}} = K_0(mr)$ and $\displaystyle\int_m^\infty\frac{\rho\,e^{-\rho r}\,d\rho}{\sqrt{\rho^2 - m^2}} = mK_1(mr)$.
 > 2. For $x > 0$: $K_0(x) = \displaystyle\int_0^\infty\cos(x\sinh v)\,dv = \int_0^\infty\frac{\cos xt}{\sqrt{t^2 + 1}}\,dt$ (conditionally convergent).
 > 3. For $x > 0$: $K_\nu(ix) = \frac\pi2(-i)^{\nu+1}H^{(2)}_\nu(x)$; in particular $K_1(ix) = -\frac\pi2\bigl[J_1(x) - iY_1(x)\bigr]$.
@@ -250,7 +297,7 @@ The one-dimensional Gaussian integral with complex $a$ and $b$ comes first: ever
 >
 > *Source: the user's PHY 513 notes, Ch. 5 §5.4 and §5.7 · Abramowitz & Stegun 9.6.21, 9.6.4 · DLMF §10.27, §10.32, §10.17*
 
-^thm-ca-6-5
+^thm-ca-6-6
 
 > [!derivation]- Derivation
 > **Step 1** (part 1). Substitute $\rho = m\cosh u$, $u: 0 \to \infty$: $d\rho = m\sinh u\,du$ and $\sqrt{\rho^2 - m^2} = m\sinh u$, so $\frac{d\rho}{\sqrt{\rho^2 - m^2}} = du$ and $\frac{\rho\,d\rho}{\sqrt{\rho^2 - m^2}} = m\cosh u\,du$; $e^{-\rho r} = e^{-mr\cosh u}$. [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^def-ca-6-2|Def. §CA.6.2]] with $\nu = 0$ and $\nu = 1$.
@@ -262,33 +309,33 @@ The one-dimensional Gaussian integral with complex $a$ and $b$ comes first: ever
 > **Step 4** (parts 3–4). The connection formula (DLMF 10.27.8) and the Hankel asymptotics (DLMF 10.17.3) are quoted; the user's notes checked 3 numerically.
 > <!-- S6 (2026-11-12): searched ~/Notes/Math and ~/Notes/Applied Math for "Hankel function", "modified Bessel", "connection formula", "Y_1": no statement or proof in the vault (342 §66 has $J_n$ as Laurent coefficients only). Parts 3–4 and the table value of Step 3 stay quoted (DLMF, Abramowitz & Stegun). -->
 >
-> **Step 5** (consistency check of 3 with 4). From 4, $J_1 - iY_1 \simeq \sqrt{2/\pi x}\,e^{-i(x - 3\pi/4)}$; then 3 gives $K_1(ix) \simeq -\sqrt{\pi/2x}\,e^{3\pi i/4}e^{-ix} = \sqrt{\pi/2x}\,e^{-i\pi/4}e^{-ix}$, which is the large-argument form of [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Theorem §CA.6.4]], 2 at $z = ix$, since $\sqrt{1/i} = e^{-i\pi/4}$.
+> **Step 5** (consistency check of 3 with 4). From 4, $J_1 - iY_1 \simeq \sqrt{2/\pi x}\,e^{-i(x - 3\pi/4)}$; then 3 gives $K_1(ix) \simeq -\sqrt{\pi/2x}\,e^{3\pi i/4}e^{-ix} = \sqrt{\pi/2x}\,e^{-i\pi/4}e^{-ix}$, which is the large-argument form of [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|Theorem §CA.6.5]], 2 at $z = ix$, since $\sqrt{1/i} = e^{-i\pi/4}$.
 >
 > **What the derivation shows.**
 > - Part 1 is the cut integral of the equal-time Wightman function and, before differentiation, PS eq. (2.52).
 > - Part 3 is how $K_1$'s decay outside the light cone becomes the oscillation of $J_1$, $Y_1$ inside ([[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-4|Theorem §C4.3.4]]).
 
-^der-ca-6-5
+^der-ca-6-6
 
-*Uses:* [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^def-ca-6-2|Def. §CA.6.2]], [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-4|Theorem §CA.6.4]], [[§CA.1 Exchanging Limits, Derivatives and Integrals#^thm-ca-1-2|Theorem §CA.1.2]]
+*Uses:* [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^def-ca-6-2|Def. §CA.6.2]], [[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^thm-ca-6-5|Theorem §CA.6.5]], [[§CA.1 Exchanging Limits, Derivatives and Integrals#^thm-ca-1-2|Theorem §CA.1.2]]
 
 > [!remark] Remark: One Gaussian in three costumes
-> The large-$z$ form of $K_\nu$ is Laplace's method at $u = 0$ ([[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^ex-ca-6-1|Example §CA.6.1]]); the exponent $e^{-m\rho}$ of [[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]] is steepest descent through a complex saddle; and the $K_1$ of the Euclidean propagator came from Schwinger's Gaussian. They are the same Gaussian integral in different clothing, and they agree: the saddle-point prefactor of Example §C4.3.1 is exactly the leading term of Theorem §CA.6.4, 2.
+> The large-$z$ form of $K_\nu$ is Laplace's method at $u = 0$ ([[§CA.6 Gaussian Integrals, Stationary Phase and Bessel Functions#^ex-ca-6-1|Example §CA.6.1]]); the exponent $e^{-m\rho}$ of [[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]] is steepest descent through a complex saddle; and the $K_1$ of the Euclidean propagator came from Schwinger's Gaussian. They are the same Gaussian integral in different clothing, and they agree: the saddle-point prefactor of Example §C4.3.1 is exactly the leading term of Theorem §CA.6.5, 2.
 >
 > *Source: the user's PHY 513 notes, App. A §A.8 ("Large z: Laplace's method"), Ch. 2 §2.2*
 
 ^rem-ca-6-3
 
 > [!remark]- Connections
-> - The integral $\int_m^\infty e^{-\rho r}d\rho/\sqrt{\rho^2 - m^2} = K_0(mr)$ of Theorem §CA.6.5 is the same integral as the eikonal phase of a Yukawa potential, $\int_b^\infty e^{-\mu r}dr/\sqrt{r^2 - b^2} = K_0(\mu b)$ ([[§C10.2 The Eikonal Approximation and the Optical Theorem#^rem-c10-2-5|QM Remark: Yukawa and Coulomb eikonal phases]]), and its logarithm at small argument is the Coulomb phase there; QM §C10.2 pointed to Mathematical Methods for $K_0$, which is this note.
+> - The integral $\int_m^\infty e^{-\rho r}d\rho/\sqrt{\rho^2 - m^2} = K_0(mr)$ of Theorem §CA.6.6 is the same integral as the eikonal phase of a Yukawa potential, $\int_b^\infty e^{-\mu r}dr/\sqrt{r^2 - b^2} = K_0(\mu b)$ ([[§C10.2 The Eikonal Approximation and the Optical Theorem#^rem-c10-2-5|QM Remark: Yukawa and Coulomb eikonal phases]]), and its logarithm at small argument is the Coulomb phase there; QM §C10.2 pointed to Mathematical Methods for $K_0$, which is this note.
 > - Laplace's method is how Stirling's formula is proved ([[§B4.1 Probability Distributions and the Gaussian#^thm-b4-1-5|TH Theorem §B4.1.5]]) and why the canonical ensemble is sharply peaked ([[§B7.2 Free Energy from the Partition Function|TH §B7.2]]); the Gamma function in the small-$z$ form of $K_\nu$ is [[§B4.1 Probability Distributions and the Gaussian#^def-b4-1-5|TH Def. §B4.1.5]].
 > - Stationary phase is the classical limit of the path integral ([[§C4.2 The Feynman Path Integral#^thm-c4-2-5|QM Theorem §C4.2.5]]), the Fresnel-zone construction of optics ([[§B11.3 Fresnel Diffraction and Zone Plates#^thm-b11-3-2|WO Theorem §B11.3.2]]) and the eikonal approximation ([[§C10.2 The Eikonal Approximation and the Optical Theorem|QM §C10.2]]); the complex saddle of Example §C4.3.1 is the field-theory analogue of tunnelling under a barrier, where WKB's exponent $e^{-\int|p|\,dx}$ is likewise a saddle value ([[§B9.4 Tunnelling and the Connection Formulas|QM §B9.4]]).
 > - The $n$-dimensional Gaussian with $s = it/2m$ is the free nonrelativistic propagator ([[§C4.1 Propagators#^thm-c4-1-4|QM Theorem §C4.1.4]]); with $s$ real it is the heat kernel of diffusion ([[§B4.2 Random Walks, the Central Limit Theorem and Diffusion#^thm-b4-2-7|TH Theorem §B4.2.7]]). [[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-4|Theorem §C1.3.4]] uses it for the single-particle amplitude, and C18 for Gaussian path integrals ([[§C18.2 The Lagrangian Path Integral and Its Measure|§C18.2]], [[§C18.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants|§C18.5]]; in many variables: [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives|§CA.11]]).
 > - The same $K_\nu$ counts the particles produced by a source switched on over a time $T$ ([[§C4.10 Particle Production by a Classical Source#^ex-c4-10-1|Example §C4.10.1]]): both integrate over the mass shell in hyperbolic variables.
 > - Laplace's method (Theorem §CA.6.3) at the large parameter $N^2$ solves the eigenvalue gas of a random matrix: it gives the semicircle as the saddle point ([[§R3.4 The Semicircle Law II꞉ Stieltjes Transform and Coulomb Gas#^thm-r3-4-5|Thesis Thm. §R3.4.5]]) and the free energy of the gas pushed against a wall, which sets the probability that a random mass matrix has no tachyon ([[§R3.5 Edges and Extremes꞉ The Smallest Eigenvalue#^thm-r3-5-2c|Thesis Thm. §R3.5.2c]], [[§R3.5 Edges and Extremes꞉ The Smallest Eigenvalue#^thm-r3-5-3|Thesis Thm. §R3.5.3]]).
-> - **Used in** (C1–C2 places): Theorem §CA.6.2 — the nonrelativistic amplitude ([[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-4|Theorem §C1.3.4]]); Def. §CA.6.2 and Theorem §CA.6.4 — the relativistic amplitude at spacelike separation and its leak ([[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-3|Theorem §C4.4.3]]); Theorem §CA.6.3, Remark: When the saddle sits on a branch cut, and Example §C4.3.1 — the saddle-point route to the leak ([[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-7|Theorem §C1.3.7]]); Theorem §CA.6.5 — the timelike amplitude ([[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-5|Theorem §C4.4.5]]).
-> - **Used in** (Electromagnetism C places): Def. §CA.6.2 and Theorems §CA.6.4–§CA.6.5 — modified Bessel functions in cylindrical boundary-value problems: the four kinds of Bessel function, the separated solutions, and what boundary-value problems need of them ([[§C6.3 Separation in Cylindrical and Polar Coordinates#^def-c6-3-1|EM Def. §C6.3.1]], [[§C6.3 Separation in Cylindrical and Polar Coordinates#^thm-c6-3-1|EM Theorem §C6.3.1]], [[§C6.3 Separation in Cylindrical and Polar Coordinates#^thm-c6-3-2|EM Theorem §C6.3.2]]).
-> - **Used in** (C4 places): Def. §CA.6.2 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-1|Theorem §C4.3.1]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-2|Theorem §C4.3.2]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-4|Theorem §C4.3.4]], [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-5|Theorem §C4.4.5]], [[§C4.10 Particle Production by a Classical Source#^ex-c4-10-1|Example §C4.10.1]], [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-2|Theorem §C4.4.2]]; Theorem §CA.6.2 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-1|Theorem §C4.3.1]]; Theorem §CA.6.4 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-1|Theorem §C4.3.1]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-5|Theorem §C4.3.5]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-6|Theorem §C4.3.6]], [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-4|Theorem §C4.4.4]], [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-5|Theorem §C4.9.5]], [[§C4.10 Particle Production by a Classical Source#^ex-c4-10-1|Example §C4.10.1]], [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-2|Theorem §C4.4.2]]; Theorem §CA.6.5 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-4|Theorem §C4.3.4]]; Theorem §CA.6.1 — [[§C4.10 Particle Production by a Classical Source#^ex-c4-10-1|Example §C4.10.1]]; Theorem §CA.6.3 — [[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]]; Remark: When the saddle sits on a branch cut — [[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]].
+> - **Used in** (C1–C2 places): Theorem §CA.6.2 — the nonrelativistic amplitude ([[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-4|Theorem §C1.3.4]]); Def. §CA.6.2 and Theorem §CA.6.5 — the relativistic amplitude at spacelike separation and its leak ([[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-3|Theorem §C4.4.3]]); Theorem §CA.6.3, Corollary §CA.6.4 (the saddle on a branch cut) and Example §C4.3.1 — the saddle-point route to the leak ([[§C1.3 Causal Structure and the Causality of a Single Particle#^thm-c1-3-7|Theorem §C1.3.7]]); Theorem §CA.6.6 — the timelike amplitude ([[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-5|Theorem §C4.4.5]]).
+> - **Used in** (Electromagnetism C places): Def. §CA.6.2 and Theorems §CA.6.5–§CA.6.6 — modified Bessel functions in cylindrical boundary-value problems: the four kinds of Bessel function, the separated solutions, and what boundary-value problems need of them ([[§C6.3 Separation in Cylindrical and Polar Coordinates#^def-c6-3-1|EM Def. §C6.3.1]], [[§C6.3 Separation in Cylindrical and Polar Coordinates#^thm-c6-3-1|EM Theorem §C6.3.1]], [[§C6.3 Separation in Cylindrical and Polar Coordinates#^thm-c6-3-2|EM Theorem §C6.3.2]]).
+> - **Used in** (C4 places): Def. §CA.6.2 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-1|Theorem §C4.3.1]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-2|Theorem §C4.3.2]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-4|Theorem §C4.3.4]], [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-5|Theorem §C4.4.5]], [[§C4.10 Particle Production by a Classical Source#^ex-c4-10-1|Example §C4.10.1]], [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-2|Theorem §C4.4.2]]; Theorem §CA.6.2 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-1|Theorem §C4.3.1]]; Theorem §CA.6.5 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-1|Theorem §C4.3.1]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-5|Theorem §C4.3.5]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-6|Theorem §C4.3.6]], [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-4|Theorem §C4.4.4]], [[§C4.9 Wick Rotation and the Two-Point Family#^thm-c4-9-5|Theorem §C4.9.5]], [[§C4.10 Particle Production by a Classical Source#^ex-c4-10-1|Example §C4.10.1]], [[§C4.4 The Single-Particle Amplitude in Closed Form#^thm-c4-4-2|Theorem §C4.4.2]]; Theorem §CA.6.6 — [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-3|Theorem §C4.3.3]], [[§C4.3 Explicit Forms of the Wightman Function#^thm-c4-3-4|Theorem §C4.3.4]]; Theorem §CA.6.1 — [[§C4.10 Particle Production by a Classical Source#^ex-c4-10-1|Example §C4.10.1]]; Theorem §CA.6.3 — [[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]]; Corollary §CA.6.4 (the saddle on a branch cut) — [[§C4.3 Explicit Forms of the Wightman Function#^ex-c4-3-1|Example §C4.3.1]].
 > - Wick's vacuum values have the form of the moment formula of a Gaussian (Isserlis), the sum over pairings of products of covariances — [[§CA.8 Pairings, Diagrams and Symmetry Factors#^rem-ca-8-1|§CA.8, Remark: The same sum is the moment formula of a Gaussian]].
 > - **Used in** (C18 places, Lecture 23): Theorem §CA.6.1 — the Gaussian integral over each momentum of the time-sliced path integral, with the damping $\epsilon \to \epsilon(1 - i\delta)$ ([[§C18.2 The Lagrangian Path Integral and Its Measure#^thm-c18-2-1|Theorem §C18.2.1]]; through it [[§C18.2 The Lagrangian Path Integral and Its Measure#^thm-c18-2-2|Theorem §C18.2.2]] and [[§C18.3 The Path Integral for a Scalar Field#^thm-c18-3-5|Theorem §C18.3.5]]).
-> - **Used in** (Lecture 24 places): Theorem §CA.6.1 — each mode of the free path integral, with $b_n = i(m^2 - k_n^2 - i\epsilon)/V$ ([[§C18.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants#^thm-c18-5-5|Theorem §C18.5.5]]), and the one-dimensional integrals to which the Gaussians in many variables are reduced ([[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-1|Theorem §CA.11.1]], [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-3|Theorem §CA.11.3]], [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-4|Theorem §CA.11.4]]); Def. §CA.6.2 and Theorem §CA.6.4 — the Euclidean correlation function and its two limits ([[§C18.8 The Path Integral and Statistical Mechanics꞉ the Wick Rotation#^thm-c18-8-4|Theorem §C18.8.4]]).
+> - **Used in** (Lecture 24 places): Theorem §CA.6.1 — each mode of the free path integral, with $b_n = i(m^2 - k_n^2 - i\epsilon)/V$ ([[§C18.5 The Free Path Integral꞉ Fourier Modes, the iε and Functional Determinants#^thm-c18-5-5|Theorem §C18.5.5]]), and the one-dimensional integrals to which the Gaussians in many variables are reduced ([[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-1|Theorem §CA.11.1]], [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-3|Theorem §CA.11.3]], [[§CA.11 Gaussian Integrals in Many Variables and Functional Derivatives#^thm-ca-11-4|Theorem §CA.11.4]]); Def. §CA.6.2 and Theorem §CA.6.5 — the Euclidean correlation function and its two limits ([[§C18.8 The Path Integral and Statistical Mechanics꞉ the Wick Rotation#^thm-c18-8-4|Theorem §C18.8.4]]).

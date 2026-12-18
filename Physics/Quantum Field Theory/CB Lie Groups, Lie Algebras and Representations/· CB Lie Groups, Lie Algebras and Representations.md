@@ -126,15 +126,15 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.9 Hermitian Forms, Signature and Pseudo-Unitary Groups#^thm-cb-9-8|§CB.9.8]] U(p, q) Is a Matrix Lie Group
 - [[§CB.9 Hermitian Forms, Signature and Pseudo-Unitary Groups#^thm-cb-9-10|§CB.9.10]] Forms with the Same Adjoint on an Irreducible Set Are Proportional
 - [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-3|§CB.10.3]] The Irreducible Representations of the Rotation Algebra (Highest Weight)
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-4|§CB.10.4]] Spin j Is Self-Conjugate
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-5|§CB.10.5]] The 𝔰𝔲(2) Casimir on Spin j
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-6|§CB.10.6]] Finite-Dimensional Representations of 𝔰𝔩(2,ℂ)
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|§CB.10.7]] Weight Multiplicities Determine a Representation
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-11|§CB.10.11]] SU(2) Is Simply Connected, SO(3) Is Doubly Connected
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-12|§CB.10.12]] SL(2, C) Is Connected and Simply Connected
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|§CB.10.13]] Integer and Half-Integer Spin: Integration to SU(2) and SO(3)
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^lem-cb-10-14|§CB.10.14]] Polynomials in Two Variables Carry a Representation of GL(2, ℂ)
-- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-15|§CB.10.15]] Spin j Is the Symmetric Power Sym²ʲℂ²
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-5|§CB.10.5]] Spin j Is Self-Conjugate
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-6|§CB.10.6]] The 𝔰𝔲(2) Casimir on Spin j
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-7|§CB.10.7]] Finite-Dimensional Representations of 𝔰𝔩(2,ℂ)
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-8|§CB.10.8]] Weight Multiplicities Determine a Representation
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-12|§CB.10.12]] SU(2) Is Simply Connected, SO(3) Is Doubly Connected
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-13|§CB.10.13]] SL(2, C) Is Connected and Simply Connected
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-14|§CB.10.14]] Integer and Half-Integer Spin: Integration to SU(2) and SO(3)
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^lem-cb-10-15|§CB.10.15]] Polynomials in Two Variables Carry a Representation of GL(2, ℂ)
+- [[§CB.10 SU(2) and SO(3)꞉ Spin j, Topology and Symmetric Powers#^thm-cb-10-16|§CB.10.16]] Spin j Is the Symmetric Power Sym²ʲℂ²
 - [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-2|§CB.11.2]] Properties of Characters
 - [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-3|§CB.11.3]] Invariant Vectors: the Trivial Summands and the Average of the Character
 - [[§CB.11 Characters, Clebsch–Gordan, Descent and Integer Spin#^thm-cb-11-4|§CB.11.4]] The Character of Spin j
@@ -168,17 +168,17 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-3|§CB.14.3]] Every Real Clifford Algebra Complexifies to Clₙ(ℂ)
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-5|§CB.14.5]] The Complex Clifford Algebras Are Matrix Algebras
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-6|§CB.14.6]] Modules of a Full Matrix Algebra
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-8|§CB.14.8]] Irreducible Clifford Modules
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-9|§CB.14.9]] Dirac Matrices Have Even Size, at Least Four
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-10|§CB.14.10]] Pauli's Theorem, General Form
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-12|§CB.14.12]] Pauli's Fundamental Theorem
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-13|§CB.14.13]] Changes of Basis Are the Invertible Intertwiners
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-14|§CB.14.14]] Spinor Space Is Unique up to Isomorphism
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-16|§CB.14.16]] The Dirac Maps Are Self-Adjoint for the Dirac Form, and Fix It up to a Real Factor
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-17|§CB.14.17]] The Dirac Form Has Signature (2, 2)
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-18|§CB.14.18]] Which Changes of Basis Preserve the Dirac Form
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-19|§CB.14.19]] The Complexified Even Subalgebra
-- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-20|§CB.14.20]] An Irreducible Clifford Module under the Even Subalgebra
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-9|§CB.14.9]] Irreducible Clifford Modules
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-10|§CB.14.10]] Dirac Matrices Have Even Size, at Least Four
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-11|§CB.14.11]] Pauli's Theorem, General Form
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-13|§CB.14.13]] Pauli's Fundamental Theorem
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-14|§CB.14.14]] Changes of Basis Are the Invertible Intertwiners
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-15|§CB.14.15]] Spinor Space Is Unique up to Isomorphism
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-17|§CB.14.17]] The Dirac Maps Are Self-Adjoint for the Dirac Form, and Fix It up to a Real Factor
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-18|§CB.14.18]] The Dirac Form Has Signature (2, 2)
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-19|§CB.14.19]] Which Changes of Basis Preserve the Dirac Form
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-20|§CB.14.20]] The Complexified Even Subalgebra
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-21|§CB.14.21]] An Irreducible Clifford Module under the Even Subalgebra
 - [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^thm-cb-15-2|§CB.15.2]] Non-Null Vectors Are Invertible
 - [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^thm-cb-15-4|§CB.15.4]] A Vector Acts as the Reflection in Its Orthogonal Hyperplane
 - [[§CB.15 The Spin Group and the Double Cover Spin(V) → SO(V)#^thm-cb-15-5|§CB.15.5]] Cartan–Dieudonné
@@ -253,9 +253,9 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-10|§CB.21.10]] Finite-Dimensional Projective Representations Lift to the Universal Cover
 - [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-11|§CB.21.11]] Projective Representations of SO(3) Are Representations of SU(2)
 - [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-12|§CB.21.12]] Bargmann's Theorem
-- [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-14|§CB.21.14]] The Square of an Antiunitary Involution Is ±1
-- [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-15|§CB.21.15]] An Antiunitary Operator Reversing Spin Squares to (−1)²ʲ
-- [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-16|§CB.21.16]] Conjugation by an Antiunitary Operator
+- [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-15|§CB.21.15]] The Square of an Antiunitary Involution Is ±1
+- [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-16|§CB.21.16]] An Antiunitary Operator Reversing Spin Squares to (−1)²ʲ
+- [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-17|§CB.21.17]] Conjugation by an Antiunitary Operator
 - [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-2|§CB.22.2]] The Semidirect Product Is a Group with N Normal
 - [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-5|§CB.22.5]] The Poincaré Group as a Matrix Lie Group, and Its Lie Algebra
 - [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-7|§CB.22.7]] Every Continuous Character of ℝ⁴ Is χ_p
