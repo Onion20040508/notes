@@ -1,0 +1,28 @@
+% ADDED figure (2026-12-18): the four-point function of the complex scalar field: the two oriented pairings, and the pairing that is absent (PHY 513, Problem Set 14, Problem 1(c); Theorem C18.12.8); qft-C/held/release/A/figs
+\tikzset{
+  fdl/.style={line width=0.9pt, black},
+  arr/.style={decoration={markings, mark=at position 0.3 with {\arrow{Stealth[length=5pt]}}}, postaction={decorate}},
+  pd/.style={circle, fill=figR, draw=figR, inner sep=0pt, minimum size=4pt},
+  pf/.style={circle, fill=figB, draw=figB, inner sep=0pt, minimum size=4pt},
+}
+\begin{tikzpicture}[font=\small, >=Stealth, x=1cm, y=1cm]
+  \foreach \xs in {0,4.0,9.2} {
+    \begin{scope}[xshift=\xs cm]
+      \node[pd] (a1) at (0,1.5) {}; \node[pd] (a2) at (0,0) {}; \node[pf] (a3) at (1.9,1.5) {}; \node[pf] (a4) at (1.9,0) {};
+      \node[left, font=\scriptsize] at (a1) {$\hat\phi^\dagger(x_1)$}; \node[left, font=\scriptsize] at (a2) {$\hat\phi^\dagger(x_2)$};
+      \node[right, font=\scriptsize] at (a3) {$\hat\phi(x_3)$}; \node[right, font=\scriptsize] at (a4) {$\hat\phi(x_4)$};
+    \end{scope}
+  }
+  \begin{scope}[xshift=0cm] \draw[fdl, arr] (0,1.5)--(1.9,1.5); \draw[fdl, arr] (0,0)--(1.9,0); \node at (0.95,-0.8) {$D_{13}\,D_{24}$}; \end{scope}
+  \begin{scope}[xshift=4.0cm] \draw[fdl, arr] (0,1.5)--(1.9,0); \draw[fdl, arr] (0,0)--(1.9,1.5); \node at (0.95,-0.8) {$D_{14}\,D_{23}$}; \end{scope}
+  \begin{scope}[xshift=9.2cm]
+    \draw[fdl, gray, dashed] (0,1.5) to[bend left=35] (0,0); \draw[fdl, gray, dashed] (1.9,1.5) to[bend right=35] (1.9,0);
+    \node[gray] at (0.95,-0.8) {$D_{12}\,D_{34}$};
+    \draw[figR, line width=1.1pt] (0.55,0.35)--(1.35,1.15); \draw[figR, line width=1.1pt] (0.55,1.15)--(1.35,0.35);
+  \end{scope}
+  \node at (3.0,0.75) {$+$};
+  \draw[gray!60, line width=0.5pt] (7.15,-1.1)--(7.15,2.2);
+  \node[font=\scriptsize, align=center] at (2.95,2.25) {complex field: $2! = 2$ terms};
+  \node[font=\scriptsize, align=center] at (10.15,2.25) {absent: joins two $\hat\phi^\dagger$'s and two $\hat\phi$'s};
+  \node[font=\scriptsize, align=center] at (5.6,-1.55) {each line runs from a $\hat\phi^\dagger$ point to a $\hat\phi$ point; a real field would have all three pairings};
+\end{tikzpicture}

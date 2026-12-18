@@ -1,0 +1,32 @@
+\begin{tikzpicture}[>=stealth, font=\small]
+% left panel: m > 0
+\begin{scope}
+  \draw[->, thin] (-1.9,0) -- (2.0,0) node[below] {$F^1$};
+  \draw[->, thin] (0,-1.9) -- (0,2.0) node[left] {$F^2$};
+  \draw[figB, line width=0.9pt] (0,0) circle (1.3);
+  \draw[figB, ->, line width=0.9pt] (0,0) -- (30:1.3);
+  \draw[figB, ->, line width=0.9pt] (50:1.3) arc (50:95:1.3);
+  \draw[figB, ->, line width=0.9pt] (230:1.3) arc (230:275:1.3);
+  \draw[thin] (0.45,0) arc (0:30:0.45);
+  \node[font=\scriptsize] at (14:0.82) {$|m|t$};
+  \node[figB, font=\scriptsize, anchor=west] at (32:1.38) {$(F^1,F^2)$};
+  \node at (0,-2.35) {(a) $m>0$: $\;(\cos|m|t,\ \sin|m|t)$};
+\end{scope}
+% mirror line
+\draw[dashed, gray] (3.0,-2.0) -- (3.0,2.1);
+\node[gray, font=\scriptsize, align=center] at (3.0,2.45) {reflection $x^1\to-x^1$};
+\draw[gray, <->, thin] (2.55,1.6) -- (3.45,1.6);
+% right panel: m < 0
+\begin{scope}[xshift=6cm]
+  \draw[->, thin] (-1.9,0) -- (2.0,0) node[below] {$F^1$};
+  \draw[->, thin] (0,-1.9) -- (0,2.0) node[left] {$F^2$};
+  \draw[figR, line width=0.9pt] (0,0) circle (1.3);
+  \draw[figR, ->, line width=0.9pt] (0,0) -- (-30:1.3);
+  \draw[figR, ->, line width=0.9pt] (95:1.3) arc (95:50:1.3);
+  \draw[figR, ->, line width=0.9pt] (275:1.3) arc (275:230:1.3);
+  \draw[thin] (0.45,0) arc (0:-30:0.45);
+  \node[font=\scriptsize] at (-14:0.82) {$|m|t$};
+  \node[figR, font=\scriptsize, anchor=west] at (-32:1.38) {$(F^1,F^2)$};
+  \node at (0,-2.35) {(b) $m<0$: $\;(\cos|m|t,\ -\sin|m|t)$};
+\end{scope}
+\end{tikzpicture}

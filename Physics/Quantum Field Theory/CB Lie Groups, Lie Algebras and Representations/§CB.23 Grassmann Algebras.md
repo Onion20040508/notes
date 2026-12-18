@@ -11,9 +11,9 @@ tags: [quantum-field-theory, level-c]
 
 *Sources (planned for the proofs; each to be checked against the text when the proof is written): P. Woit, Quantum Theory, Groups and Representations, Ch. 30 (§30.1 "The Grassmann algebra of polynomials on anticommuting generators") (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · the user's PHY 513 notes, Ch. 3 §3.3 (derivatives from one side) · Henneaux & Teitelboim, Quantization of Gauge Systems (as cited in [[§C8.1 Canonical Quantization of the Dirac Field|§C8.1]]) · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44 (left and right derivatives, Berezin integration, linear change of variables, Gaussian integrals; checked for Theorem §CB.23.9) · Linear Algebra (LADR) §36–§37 · the rest written here.*
 
-*Status (2026-12-09): Theorems §CB.23.2, §CB.23.4, §CB.23.7 and §CB.23.9 are proved (the first three from the exterior algebra of §CB.8, the Clifford algebras of §CB.12–§CB.13 and MATH 591's contraction, Lemma §87.1); the fermionic Gaussian integral, Theorem §CB.23.10, is deferred to the fermionic path integral, not yet written in QFT C18.*
+*Status (2026-12-09): Theorems §CB.23.2, §CB.23.4, §CB.23.7 and §CB.23.9 are proved (the first three from the exterior algebra of §CB.8, the Clifford algebras of §CB.12–§CB.13 and MATH 591's contraction, Lemma §87.1); the fermionic Gaussian integral, Theorem §CB.23.10, is proved since 2026-12-18 (by expanding the exponential; it is used for the fermionic oscillator of [[§C18.14 Partition Functions as Euclidean Path Integrals꞉ the Fermionic Oscillator|§C18.14]]).*
 
-What are anticommuting "numbers", how does one differentiate and integrate with respect to them, and why does a fermionic Gaussian integral give a determinant? A Grassmann algebra is the exterior algebra ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-14|Def. §CB.8.14]]) of a space of generators — equivalently, the Clifford algebra of the zero quadratic form ([[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-6|Def. §CB.12.6]]). The classical Dirac field with Grassmann-odd components and its graded bracket ([[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]]) already use it; fermionic path integrals will use Berezin integration.
+What are anticommuting "numbers", how does one differentiate and integrate with respect to them, and why does a fermionic Gaussian integral give a determinant? A Grassmann algebra is the exterior algebra ([[§CB.8 New Representations from Old꞉ Tensor Products, Duals, Conjugates and Invariant Tensors#^def-cb-8-14|Def. §CB.8.14]]) of a space of generators — equivalently, the Clifford algebra of the zero quadratic form ([[§CB.12 Clifford Algebras꞉ Definition, Universal Property and Clifford Modules#^def-cb-12-6|Def. §CB.12.6]]). The classical Dirac field with Grassmann-odd components and its graded bracket ([[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]]) already use it; fermionic path integrals use Berezin integration (the fermionic oscillator: [[§C18.14 Partition Functions as Euclidean Path Integrals꞉ the Fermionic Oscillator|§C18.14]]).
 
 ## The algebra
 
@@ -214,7 +214,7 @@ The course's graded bracket and the side of the derivative, in [[§C8.1 Canonica
 > [!definition] Definition §CB.23.8: Berezin Integral
 > The **Berezin integral** over $\theta_i$ is the left derivative: $\int d\theta_i\,f = \partial^L_if$ ([[§CB.23 Grassmann Algebras#^def-cb-23-5|Def. §CB.23.5]]); so $\int d\theta\,1 = 0$, $\int d\theta\,\theta = 1$. Multiple integrals are iterated, the rightmost $d\theta$ acting first: $\int d^n\theta\,f = \int d\theta_n\cdots\int d\theta_1\,f$, normalized by $\int d^n\theta\,\theta_1\theta_2\cdots\theta_n = 1$.
 >
-> *Source: P. Woit, Quantum Theory, Groups and Representations, §30.1 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf): $\int F\,d\xi_1\cdots d\xi_n = \frac{\partial}{\partial\xi_n}\cdots\frac{\partial}{\partial\xi_1}F$, the coefficient of $\xi_1\cdots\xi_n$ · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eq. (44.13) and below: $d^n\psi = d\psi_n\cdots d\psi_1$, $\int d\psi_i\,\psi_j = \delta_{ij}$ — the same orientation and normalization · to be matched to the course's conventions when C18 is written*
+> *Source: P. Woit, Quantum Theory, Groups and Representations, §30.1 (https://www.math.columbia.edu/~woit/QM/qmbook.pdf): $\int F\,d\xi_1\cdots d\xi_n = \frac{\partial}{\partial\xi_n}\cdots\frac{\partial}{\partial\xi_1}F$, the coefficient of $\xi_1\cdots\xi_n$ · M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eq. (44.13) and below: $d^n\psi = d\psi_n\cdots d\psi_1$, $\int d\psi_i\,\psi_j = \delta_{ij}$ — the same orientation and normalization · the same convention as Peskin & Schroeder §9.5, eq. (9.64) ("$\int d\theta\int d\eta\;\eta\theta = +1$, performing the innermost integral first") and Yu §11.3.1, eq. (11.294) (page images checked)*
 
 ^def-cb-23-8
 
@@ -261,7 +261,7 @@ The course's graded bracket and the side of the derivative, in [[§C8.1 Canonica
 > **What the proof shows.**
 > - Only the top-degree component of $f$ matters; a linear substitution preserves degrees and multiplies the top monomial by $\det A$.
 > - Invertibility of $A$ was not used in the computation; it is needed only for the $\theta'$ to be generators again (so that $d^n\theta'$ is a Berezin integral of the same kind).
-> - Used next: the Gaussian integral (Theorem §CB.23.10) and, later, the fermionic path integral (QFT C18, Lecture 26; not yet written).
+> - Used next: the Gaussian integral (Theorem §CB.23.10).
 
 ^pf-cb-23-9
 
@@ -274,17 +274,64 @@ The course's graded bracket and the side of the derivative, in [[§C8.1 Canonica
 > \int\prod_{i=1}^n d\bar\theta_i\,d\theta_i\;\exp\Bigl(-\sum_{i,j}\bar\theta_iM_{ij}\theta_j\Bigr) = \det M .
 > $$
 >
-> *Source (planned): Woit, Ch. 30 (to be checked) · Peskin & Schroeder, §9.5 (to be checked when C18 is written) · written here*
+> *Source: Peskin & Schroeder, An Introduction to Quantum Field Theory, §9.5, eqs. (9.66), (9.69) ($\int d\theta^\ast d\theta\,e^{-\theta^\ast b\theta} = b$; $\bigl(\prod_i\int d\theta_i^\ast d\theta_i\bigr)e^{-\theta_i^\ast B_{ij}\theta_j} = \det B$ for a Hermitian $B$; page images checked) · Yu Zhao-Huan, 量子场论讲义, §11.3.1, eqs. (11.294)–(11.296) · M. Srednicki, Quantum Field Theory, §44, eqs. (44.28)–(44.37) (as recorded here on 2026-12-09; not reopened) · the statement for an arbitrary complex matrix and the proof written here; checked with an explicit Grassmann algebra for $n \le 4$ and random complex $M$ (`qft-C/tools/release1415/verify_A.py`, A6.4–A6.9)*
 
 ^thm-cb-23-10
 
-> [!proof]- Proof (to be filled)
-> *To be filled with C18 (deferred). For $n = 1$: $e^{-m\bar\theta\theta} = 1 - m\bar\theta\theta$ and $\int d\bar\theta\,d\theta\,\bar\theta\theta = \partial^L_{\bar\theta}\partial^L_\theta(-\theta\bar\theta) = \partial^L_{\bar\theta}(-\bar\theta) = -1$, so the integral is $m$. Sourced proof for general $n$: M. Srednicki, Quantum Field Theory (Cambridge, 2007), §44, eqs. (44.28)–(44.37), by the singular value decomposition of $M$ and the change of variables of [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]] applied to $\theta$ and $\bar\theta$ separately; Srednicki's form is $\int d^n\chi\,d^n\bar\chi\,e^{\chi^\dagger M\chi} = \det M$ with $d^n\chi\,d^n\bar\chi = d\chi_nd\bar\chi_n\cdots d\chi_1d\bar\chi_1$ (there $\int d\chi\,d\bar\chi\,\bar\chi\chi = +1$, here $\int d\bar\theta\,d\theta\,\bar\theta\theta = -1$; the opposite signs of the exponents compensate). Alternative route: expand the exponential; only $\frac{(-1)^n}{n!}(\bar\theta M\theta)^n = (-1)^n\det M\prod_i\bar\theta_i\theta_i$ reaches the top degree.*
-> <!-- searched: Srednicki §44 (proof, convention differs; not short); Woit qmbook Ch. 30 (no Gaussian integral); PS §9.5 (scanned PDF, not checked) -->
-> <!-- 2026-12-09: 591/556 checked, no home (survey MATH-SURVEY-591-556.md (ii) 8; LADR §37, the permutation formula for det, is the only input) -->
+> [!proof]- Proof
+> Write $S = \sum_{i,j}\bar\theta_iM_{ij}\theta_j$ and $D = \prod_i d\bar\theta_i\,d\theta_i$.
+>
+> **1. One variable.** For $n = 1$: $\bar\theta\theta\,\bar\theta\theta = 0$ ([[§CB.23 Grassmann Algebras#^thm-cb-23-2|Theorem §CB.23.2]], 1), so the exponential series stops, $e^{-m\bar\theta\theta} = 1 - m\,\bar\theta\theta = 1 + m\,\theta\bar\theta$. By [[§CB.23 Grassmann Algebras#^def-cb-23-8|Def. §CB.23.8]], with $d\theta$ acting first, $\int d\bar\theta\,d\theta\;\theta\bar\theta = \partial^L_{\bar\theta}\partial^L_\theta(\theta\bar\theta) = \partial^L_{\bar\theta}\bar\theta = 1$ and $\int d\bar\theta\,d\theta\,1 = 0$. So $\int d\bar\theta\,d\theta\,e^{-m\bar\theta\theta} = m$, and $\int d\bar\theta\,d\theta\;\bar\theta\theta = -1$.
+>
+> **2. Only one term of the exponential reaches the top degree.** Each product $\bar\theta_i\theta_j$ has degree 2, so $S^p$ is homogeneous of degree $2p$. The integral over all $2n$ generators picks the coefficient of the monomial of degree $2n$ (Step 1 of the proof of [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]], applied to the $2n$ generators): only $p = n$ contributes,
+>
+> $$
+> \int D\;e^{-S} = \frac{(-1)^n}{n!}\int D\;S^n .
+> $$
+>
+> **3. Expand $S^n$.** The elements $\bar\theta_i\theta_j$ are even and commute with everything ([[§CB.23 Grassmann Algebras#^thm-cb-23-4|Theorem §CB.23.4]]). With all sums written out,
+>
+> $$
+> S^n = \sum_{i_1, \dots, i_n}\;\sum_{j_1, \dots, j_n}M_{i_1j_1}\cdots M_{i_nj_n}\;\bar\theta_{i_1}\theta_{j_1}\,\bar\theta_{i_2}\theta_{j_2}\cdots\bar\theta_{i_n}\theta_{j_n} .
+> $$
+>
+> A term in which two of the $i$'s coincide contains some $\bar\theta_i$ twice and vanishes; likewise for the $j$'s. The surviving terms have $(i_1, \dots, i_n)$ and $(j_1, \dots, j_n)$ both permutations of $(1, \dots, n)$.
+>
+> **4. Order the pairs.** In a surviving term the $n$ even factors $\bar\theta_{i_k}\theta_{j_k}$ may be reordered freely, without signs; put them in the order $i_k = 1, 2, \dots, n$. The term then reads $M_{1\sigma(1)}\cdots M_{n\sigma(n)}\,\bar\theta_1\theta_{\sigma(1)}\cdots\bar\theta_n\theta_{\sigma(n)}$ with $\sigma$ a permutation of $\{1, \dots, n\}$. Each $\sigma$ arises from $n!$ terms of Step 3, one for each order $(i_1, \dots, i_n)$:
+>
+> $$
+> S^n = n!\sum_{\sigma}M_{1\sigma(1)}\cdots M_{n\sigma(n)}\;\bar\theta_1\theta_{\sigma(1)}\,\bar\theta_2\theta_{\sigma(2)}\cdots\bar\theta_n\theta_{\sigma(n)} .
+> $$
+>
+> **5. The sign of a permutation.** Move all $\bar\theta$'s to the left, keeping their order: $\bar\theta_1\theta_{\sigma(1)}\cdots\bar\theta_n\theta_{\sigma(n)} = c_n\,\bar\theta_1\cdots\bar\theta_n\;\theta_{\sigma(1)}\cdots\theta_{\sigma(n)}$, with a sign $c_n = \pm1$ that counts the exchanges of a $\bar\theta$ with a $\theta$ and does not depend on $\sigma$. Sorting the $\theta$'s as in Step 5 of the proof of [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]], $\theta_{\sigma(1)}\cdots\theta_{\sigma(n)} = \operatorname{sign}(\sigma)\,\theta_1\cdots\theta_n$. Moving the $\bar\theta$'s back costs the same sign $c_n$, and $c_n^2 = 1$:
+>
+> $$
+> \bar\theta_1\theta_{\sigma(1)}\cdots\bar\theta_n\theta_{\sigma(n)} = \operatorname{sign}(\sigma)\;\bar\theta_1\theta_1\,\bar\theta_2\theta_2\cdots\bar\theta_n\theta_n .
+> $$
+>
+> **6. The determinant.** By Steps 4–5 and the permutation formula for the determinant ([[§37 Determinants#^ladr-9-46|LADR Thm. 9.46]]),
+>
+> $$
+> S^n = n!\,\Bigl(\sum_\sigma\operatorname{sign}(\sigma)\,M_{1\sigma(1)}\cdots M_{n\sigma(n)}\Bigr)\prod_{k=1}^n\bar\theta_k\theta_k = n!\,\det M\,\prod_{k=1}^n\bar\theta_k\theta_k .
+> $$
+>
+> **7. Integrate.** The pairs $d\bar\theta_k\,d\theta_k$ and $\bar\theta_k\theta_k$ are even, so the integral of the product is the product of the integrals of Step 1: $\int D\prod_k\bar\theta_k\theta_k = (-1)^n$. With Step 2,
+>
+> $$
+> \int D\;e^{-S} = \frac{(-1)^n}{n!}\cdot n!\,\det M\cdot(-1)^n = \det M .
+> $$
+>
+> ⚑ By-product: for a diagonal $M = \operatorname{diag}(m_1, \dots, m_n)$ the integral is the product $\prod_km_k$ of the one-variable integrals of Step 1.
+>
+> **What the proof shows.**
+> - The steps are those of the moment formula for commuting complex variables ([[§CA.13 Gaussian Integrals in Complex Variables and Oriented Pairings#^thm-ca-13-5|Theorem §CA.13.5]]): one term of the exponential survives, and the $n!$ orders of the pairs cancel the $\frac{1}{n!}$. What is new is the sign of the permutation in Step 5, which turns the sum over bijections into a determinant, and that the result is the integral itself, with the determinant in the numerator, where commuting variables give $\pi^n/\det M$ ([[§CA.13 Gaussian Integrals in Complex Variables and Oriented Pairings#^thm-ca-13-1|Theorem §CA.13.1]]).
+> - No property of $M$ is used: it may be any complex matrix, invertible or not, and no convergence question arises.
+> - Other routes: Peskin & Schroeder §9.5, eqs. (9.68)–(9.69), diagonalize a Hermitian $M$ by a unitary change of variables, under which the measure is invariant; Srednicki §44, eqs. (44.28)–(44.37) (as recorded in this note on 2026-12-09; not reopened for this proof), uses the singular value decomposition of $M$ and [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]] for $\theta$ and $\bar\theta$ separately. Srednicki's form is $\int d^n\chi\,d^n\bar\chi\,e^{\chi^\dagger M\chi} = \det M$ with $\int d\chi\,d\bar\chi\,\bar\chi\chi = +1$; here $\int d\bar\theta\,d\theta\,\bar\theta\theta = -1$, and the opposite signs of the exponents compensate.
 
 ^pf-cb-23-10
 
+*Uses:* [[§CB.23 Grassmann Algebras#^thm-cb-23-2|Theorem §CB.23.2]], [[§CB.23 Grassmann Algebras#^thm-cb-23-4|Theorem §CB.23.4]], [[§CB.23 Grassmann Algebras#^def-cb-23-8|Def. §CB.23.8]], [[§CB.23 Grassmann Algebras#^thm-cb-23-9|Theorem §CB.23.9]], [[§37 Determinants#^ladr-9-46|LADR Thm. 9.46]]
+
 > [!remark]- Connections
 > - Theorem §CB.23.2, 2 places Grassmann algebras at the degenerate end of the Clifford family: Clifford algebras quantize anticommuting variables ($\{\psi, \psi^\dagger\} = 1$, the canonical anticommutation relations, are a Clifford relation, Woit Ch. 28), Grassmann algebras are their classical limit.
-> - **Used in**: Definition §CB.23.5, Definition §CB.23.6 — the left and right derivatives that read a fermion vertex off the Lagrangian: [[§C11.11 Feynman Rules from the Lagrangian|§C11.11]] (cited in [[§C11.11 Feynman Rules from the Lagrangian#^der-c11-11-3|Derivation §C11.11.3]]; Mathematical background). The ★ boxes of §C8.1 embedded above use this vocabulary without citing it, so Definitions §CB.23.1–§CB.23.6 and Theorem §CB.23.7 are their mathematical home: [[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]], [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-3|§C8.1, ★ Caution: Which side a Grassmann derivative acts from]], [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-5|★ Theorem §C8.1.5]]. Definition §CB.23.8–Theorem §CB.23.10 are for fermionic path integrals, QFT C18 (planned).
+> - **Used in**: Definition §CB.23.5, Definition §CB.23.6 — the left and right derivatives that read a fermion vertex off the Lagrangian: [[§C11.11 Feynman Rules from the Lagrangian|§C11.11]] (cited in [[§C11.11 Feynman Rules from the Lagrangian#^der-c11-11-3|Derivation §C11.11.3]]; Mathematical background). The ★ boxes of §C8.1 embedded above use this vocabulary without citing it, so Definitions §CB.23.1–§CB.23.6 and Theorem §CB.23.7 are their mathematical home: [[§C8.1 Canonical Quantization of the Dirac Field#^def-c8-1-4|★ Def. §C8.1.4]], [[§C8.1 Canonical Quantization of the Dirac Field#^cau-c8-1-3|§C8.1, ★ Caution: Which side a Grassmann derivative acts from]], [[§C8.1 Canonical Quantization of the Dirac Field#^thm-c8-1-5|★ Theorem §C8.1.5]]. Definition §CB.23.8, Theorem §CB.23.9, Theorem §CB.23.10 — the Grassmann integral over the antiperiodic modes of the fermionic oscillator, its time-sliced form, and the trace in fermionic coherent states: [[§C18.14 Partition Functions as Euclidean Path Integrals꞉ the Fermionic Oscillator#^thm-c18-14-4|Theorem §C18.14.4]], [[§C18.14 Partition Functions as Euclidean Path Integrals꞉ the Fermionic Oscillator#^thm-c18-14-7|★ Theorem §C18.14.7]], [[§C18.14 Partition Functions as Euclidean Path Integrals꞉ the Fermionic Oscillator#^thm-c18-14-8|★ Theorem §C18.14.8]] (Problem Set 14). The path integral of the Dirac field (PS §9.5) is not written in these notes.

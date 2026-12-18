@@ -9,7 +9,7 @@ tags: [chapter, quantum-field-theory]
 ← [[· CA Mathematical Methods]] · ↑ [[Quantum Field Theory]]
 
 **Builds on:** [[· C1 Preliminaries|C1 Preliminaries]] (23), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (1), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (49), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (55), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (1), [[· C17 Discrete Symmetries and Majorana Fields|C17 Discrete Symmetries and Majorana Fields]] (4), [[· CA Mathematical Methods|CA Mathematical Methods]] (2)
-**Used by:** [[· C1 Preliminaries|C1 Preliminaries]] (23), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (8), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (107), [[· C6 The Quantum Vector Field|C6 The Quantum Vector Field]] (2), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (81), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (1), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (10), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (5), [[· C17 Discrete Symmetries and Majorana Fields|C17 Discrete Symmetries and Majorana Fields]] (38)
+**Used by:** [[· C1 Preliminaries|C1 Preliminaries]] (23), [[· C2 Classical Field Theory|C2 Classical Field Theory]] (8), [[· C5 Poincaré Symmetry and Covariant Fields|C5 Poincaré Symmetry and Covariant Fields]] (107), [[· C6 The Quantum Vector Field|C6 The Quantum Vector Field]] (2), [[· C7 Spinors and the Dirac Equation|C7 Spinors and the Dirac Equation]] (81), [[· C8 The Quantum Spinor Field|C8 The Quantum Spinor Field]] (1), [[· C9 Interactions and Correlation Functions|C9 Interactions and Correlation Functions]] (10), [[· C11 Feynman Rules for Amplitudes|C11 Feynman Rules for Amplitudes]] (5), [[· C17 Discrete Symmetries and Majorana Fields|C17 Discrete Symmetries and Majorana Fields]] (38), [[· C18 Path-Integral Quantization|C18 Path-Integral Quantization]] (10)
 
 ## Sections
 - [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors]] — statements from §C7.1 (B2) and §C1.5 (B3), restatements of REL §B1.2, §B2.2 and QM §B6.1 (CB ordering pass); 513 notes Ch. 1 §1.5, Ch. 8 §8.1; LADR
@@ -35,7 +35,7 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure]] — Yu §9.2.1; PS §3.6; Lecture 12; Schwartz §10.3
 - [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries]] — QM §C8.1★, §C8.3★; Yu §3.3.1
 - [[§CB.22★ The Poincaré Group and Induced Representations]] — Woit Ch. 18, 20, 42; 513 notes Ch. 7 §7.7
-- [[§CB.23 Grassmann Algebras]] — Woit Ch. 30 (deferred to C18)
+- [[§CB.23 Grassmann Algebras]] — Woit Ch. 30; Srednicki §44; PS §9.5, (9.62)–(9.69) (Theorem §CB.23.10 proved 2026-12-18, used in §C18.14)
 
 ## Theorems
 - [[§CB.0 Linear Algebra in Components꞉ Bases, Changes of Basis, Duals and Tensors#^thm-cb-0-3|§CB.0.3]] Linear Maps Act by Matrix Multiplication

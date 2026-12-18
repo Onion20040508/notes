@@ -1,0 +1,18 @@
+% ADDED figure (2026-12-18): a closed path in Euclidean time and its first Fourier modes (PHY 513, Problem Set 14, Problem 2(a); Def. C18.13.1); qft-C/held/release/A/figs
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \begin{axis}[nfig, width=7.6cm, height=4.6cm, xmin=0, xmax=1.05, ymin=-1.35, ymax=1.75, xtick={0,1}, xticklabels={$0$,$\beta$}, ytick=\empty,
+      xlabel={$\tau$}, ylabel={$x(\tau)$}, clip=false, at={(0,0)}, anchor=south west, title={\scriptsize a periodic path: $x(\beta) = x(0)$}, title style={yshift=-4pt}]
+    \addplot[black, domain=0:1, samples=160, line width=1pt] {0.35 + 0.75*cos(360*x - 40) + 0.38*sin(720*x + 25) + 0.12*cos(1080*x)};
+    \addplot[only marks, mark=*, mark size=1.6pt, figR] coordinates {(0,1.19) (1,1.19)};
+    \draw[figR, dashed, line width=0.5pt] (axis cs:0,1.19) -- (axis cs:1,1.19);
+    \node[figR, font=\scriptsize] at (axis cs:0.5,1.42) {same value: the trace};
+  \end{axis}
+  \begin{axis}[nfig, width=7.6cm, height=4.6cm, xmin=0, xmax=1.05, ymin=-1.35, ymax=1.75, xtick={0,1}, xticklabels={$0$,$\beta$}, ytick=\empty,
+      xlabel={$\tau$}, clip=false, at={(8.0cm,0)}, anchor=south west, title={\scriptsize its Fourier modes, $\omega_n = 2\pi n/\beta$}, title style={yshift=-4pt},
+      legend style={font=\scriptsize, draw=none, fill=none, at={(1.02,0.98)}, anchor=north west}, legend cell align=left]
+    \addplot[figG, domain=0:1, samples=2, line width=1pt] {0.35}; \addlegendentry{{$n = 0$ (zero mode)}}
+    \addplot[figB, domain=0:1, samples=120, line width=0.9pt] {0.75*cos(360*x - 40)}; \addlegendentry{{$n = \pm1$}}
+    \addplot[figO, domain=0:1, samples=160, line width=0.9pt] {0.38*sin(720*x + 25)}; \addlegendentry{{$n = \pm2$}}
+    \addplot[gray, domain=0:1, samples=200, line width=0.7pt] {0.12*cos(1080*x)}; \addlegendentry{{$n = \pm3$}}
+  \end{axis}
+\end{tikzpicture}

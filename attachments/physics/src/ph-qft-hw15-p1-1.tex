@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+\begin{axis}[nfig, name=left, width=0.50\textwidth, height=0.36\textwidth,
+  xmin=-3.2, xmax=3.2, ymin=0, ymax=2.35, xlabel={$x$}, xtick={-2,-1,0,1,2}, ytick={0,1,2},
+  title={\small (a) $\phi_\lambda(x)=\lambda^{w}\phi(\lambda x)$, $\lambda=2$, $w=1$}, title style={yshift=-2pt}, clip=false]
+  \addplot[figB, domain=-3.2:3.2, samples=161] {exp(-x*x/2)};
+  \addplot[figR, domain=-3.2:3.2, samples=201] {2*exp(-2*x*x)};
+  \node[figB, font=\scriptsize, anchor=west] at (axis cs:1.25,0.62) {$\phi(x)$};
+  \node[figR, font=\scriptsize, anchor=west] at (axis cs:0.42,1.75) {$\phi_\lambda(x)$};
+  \draw[figB, <->, thin] (axis cs:-1.177,0.5) -- (axis cs:1.177,0.5);
+  \draw[figR, <->, thin] (axis cs:-0.589,1.0) -- (axis cs:0.589,1.0);
+  \node[font=\scriptsize, anchor=north west, align=left] at (axis cs:-3.15,2.3) {width $\times\,1/\lambda$\\ height $\times\,\lambda^{w}$};
+\end{axis}
+\begin{axis}[nfig, at={(left.east)}, anchor=west, xshift=1.5cm, width=0.50\textwidth, height=0.36\textwidth,
+  xmin=1.6, xmax=7.2, ymin=-2.6, ymax=2.6, xlabel={$D$}, ylabel={$[g_p]$}, xtick={2,3,4,5,6,7}, ytick={-2,-1,0,1,2},
+  title={\small (b) $[g_p]=D-p\,\frac{D-2}{2}$}, title style={yshift=-2pt}, clip=false]
+  \draw[thin, gray] (axis cs:1.6,0) -- (axis cs:7.2,0);
+  \addplot[figG, domain=2:7.2, samples=2] {x-3*(x-2)/2};
+  \addplot[figB, domain=2:7.2, samples=2] {x-4*(x-2)/2};
+  \addplot[figR, domain=2:4.3, samples=2] {x-6*(x-2)/2};
+  \addplot[only marks, mark=*, mark size=1.6pt, figG] coordinates {(6,0)};
+  \addplot[only marks, mark=*, mark size=1.6pt, figB] coordinates {(4,0)};
+  \addplot[only marks, mark=*, mark size=1.6pt, figR] coordinates {(3,0)};
+  \addplot[only marks, mark=o, mark size=1.6pt, black] coordinates {(2,2)};
+  \node[figG, font=\scriptsize, anchor=north east] at (axis cs:6.0,-0.02) {$\phi^3$};
+  \node[figB, font=\scriptsize, anchor=north east] at (axis cs:4.0,-0.02) {$\phi^4$};
+  \node[figR, font=\scriptsize, anchor=north east] at (axis cs:3.0,-0.02) {$\phi^6$};
+  \node[font=\scriptsize, anchor=west] at (axis cs:2.1,2.25) {$[g_p]=2$ at $D=2$};
+  \node[font=\scriptsize, anchor=west] at (axis cs:5.0,1.9) {relevant};
+  \node[font=\scriptsize, anchor=west] at (axis cs:5.0,-2.1) {irrelevant};
+\end{axis}
+\end{tikzpicture}

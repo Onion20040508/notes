@@ -202,6 +202,15 @@ Free fields $\hat\phi_i = \hat\phi_I(x_i)$; Lectures 13–16.
 | free generating functional | $Z(J) = Z(0)\,e^{-\frac12\int d^4x\,d^4y\,J(x)D_F(x - y)J(y)}$; kernel $M = i(\partial^2 + m^2 - i\epsilon)$, $M^{-1} = D_F$ | [[§C18.6 The Generating Functional and Wick's Theorem#^thm-c18-6-5\|Theorem §C18.6.5]], [[§C18.6 The Generating Functional and Wick's Theorem#^thm-c18-6-4\|Theorem §C18.6.4]] |
 | Wick from the Gaussian | $\langle0\vert T\{\hat\phi_1\cdots\hat\phi_n\}\vert0\rangle = \bigl(-i\frac{\delta}{\delta J_1}\bigr)\cdots\bigl(-i\frac{\delta}{\delta J_n}\bigr)\,e^{-\frac12\int\!\!\int JD_FJ}\big\vert_{J=0} = \sum_{\text{pairings}}\prod D_F(x_i - x_j)$, the vacuum value of Wick's theorem | [[§C18.6 The Generating Functional and Wick's Theorem#^thm-c18-6-8\|Theorem §C18.6.8]] |
 
+### The path integral, complex field and Euclidean time (Problem Set 14)
+
+| | Formula | Home |
+| --- | --- | --- |
+| free generating functional, two sources | $Z_0[J^\ast, J] = \exp\bigl[-\int d^4x\,d^4x'\,J^\ast(x)D_F(x - x')J(x')\bigr]$; $\hat\phi \leftrightarrow -i\,\delta/\delta J^\ast$, $\hat\phi^\dagger \leftrightarrow -i\,\delta/\delta J$ | [[§C18.12 The Complex Scalar Field꞉ Two Sources and Oriented Pairings#^thm-c18-12-4\|Theorem §C18.12.4]], [[§C18.12 The Complex Scalar Field꞉ Two Sources and Oriented Pairings#^thm-c18-12-2\|Theorem §C18.12.2]] |
+| two- and four-point functions | $\langle0\vert T\{\hat\phi\hat\phi\}\vert0\rangle = 0 = \langle0\vert T\{\hat\phi^\dagger\hat\phi^\dagger\}\vert0\rangle$, $\langle0\vert T\{\hat\phi^\dagger_1\hat\phi_2\}\vert0\rangle = D_{12}$; $\langle0\vert T\{\hat\phi^\dagger_1\hat\phi^\dagger_2\hat\phi_3\hat\phi_4\}\vert0\rangle = D_{13}D_{24} + D_{14}D_{23}$ | [[§C18.12 The Complex Scalar Field꞉ Two Sources and Oriented Pairings#^thm-c18-12-6\|Theorem §C18.12.6]], [[§C18.12 The Complex Scalar Field꞉ Two Sources and Oriented Pairings#^thm-c18-12-8\|Theorem §C18.12.8]] |
+| number of terms | $n!$ for $n$ fields and $n$ conjugates (6, 24 for six, eight points); real field: $(2n - 1)!!$ (15, 105) | [[§C18.12 The Complex Scalar Field꞉ Two Sources and Oriented Pairings#^thm-c18-12-10\|Theorem §C18.12.10]] |
+| partition function as a path integral | $\operatorname{tr}e^{-\beta\hat H} = \int_{x(\beta) = x(0)}\mathcal Dx\,e^{-S_E}$, $S_E = \int_0^\beta d\tau\,(\frac12\dot x^2 + V)$; oscillator: $S_E = \frac12\sum_n(\omega_n^2 + \omega^2)\vert x_n\vert^2$, $\omega_n = 2\pi n/\beta$, $Z \propto \bigl[\omega\prod_{n\ge1}(\omega_n^2 + \omega^2)\bigr]^{-1} \propto 1/\bigl(2\sinh\frac{\beta\omega}{2}\bigr)$ | [[§C18.13 Partition Functions as Euclidean Path Integrals꞉ the Bosonic Oscillator#^thm-c18-13-1\|Theorem §C18.13.1]], [[§C18.13 Partition Functions as Euclidean Path Integrals꞉ the Bosonic Oscillator#^thm-c18-13-4\|Theorem §C18.13.4]], [[§C18.13 Partition Functions as Euclidean Path Integrals꞉ the Bosonic Oscillator#^thm-c18-13-6\|Theorem §C18.13.6]] |
+
 ## 10. Procedures
 
 **[[P1 Canonical Quantization]]**
