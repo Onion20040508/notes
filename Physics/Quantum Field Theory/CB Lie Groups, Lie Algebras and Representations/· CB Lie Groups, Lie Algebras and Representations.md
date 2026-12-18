@@ -165,9 +165,12 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-17|§CB.13.17]] γ⁰ and γ⁵ Cannot Be Diagonal in the Same Basis
 - [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-18|§CB.13.18]] The Even Subalgebra Is a Clifford Algebra of One Dimension Less
 - [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-19|§CB.13.19]] Clifford Algebras in Low Dimensions
+- [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-21|§CB.13.21]] ★ Classification of the Real Clifford Algebras (not used in the course)
+- [[§CB.13 Clifford Algebras꞉ Grading, Basis and the Volume Element#^thm-cb-13-22|§CB.13.22]] ★ Cl(3,1) ≅ M₄(ℝ) and Cl(1,3) ≅ M₂(ℍ): Imaginary Dirac Matrices Exist, Real Ones Do Not
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-3|§CB.14.3]] Every Real Clifford Algebra Complexifies to Clₙ(ℂ)
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-5|§CB.14.5]] The Complex Clifford Algebras Are Matrix Algebras
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-6|§CB.14.6]] Modules of a Full Matrix Algebra
+- [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-7|§CB.14.7]] ★ The Complexified Clifford Algebra of Minkowski Space Is M₄(ℂ), and Every Representation Has Dimension 4k
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-9|§CB.14.9]] Irreducible Clifford Modules
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-10|§CB.14.10]] Dirac Matrices Have Even Size, at Least Four
 - [[§CB.14 Complex Clifford Algebras and Clifford Modules#^thm-cb-14-11|§CB.14.11]] Pauli's Theorem, General Form
@@ -247,6 +250,7 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.19 The Lorentz Case III꞉ the Dirac Module, Half-Spin Representations and γ⁵#^thm-cb-19-17|§CB.19.17]] The TA's Theorem — Clifford Modules Restricted to Spin Are Exactly the Spinor Representations, and Every Spinorial Representation Lies in Spinor ⊗ Tensor
 - [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-2|§CB.20.2]] Existence and Uniqueness of the Charge-Conjugation Matrix, and Its Square under Conjugation
 - [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-4|§CB.20.4]] The Charge-Conjugation Map Is a Real Structure Commuting with the Spinor Lorentz Matrices
+- [[§CB.20 The Lorentz Case IV꞉ Charge Conjugation and the Real Structure#^thm-cb-20-7|§CB.20.7]] ★ The Majorana Spinors Are a Real Form of the Dirac Module for Spin(1,3)₀
 - [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-6|§CB.21.6]] Structure of Antiunitary Operators
 - [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-7|§CB.21.7]] Wigner's Theorem
 - [[§CB.21 Projective Representations, Wigner's Theorem and Antiunitary Symmetries#^thm-cb-21-8|§CB.21.8]] Connected Groups of Symmetries Act by Unitaries
@@ -262,8 +266,9 @@ tags: [chapter, quantum-field-theory]
 - [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-10|§CB.22.10]] The Little Groups in SL(2,ℂ)
 - [[§CB.22★ The Poincaré Group and Induced Representations#^lem-cb-22-12|§CB.22.12]] Continuous Functions of Compact Support Are Dense in L²(𝒪, μ; 𝒦)
 - [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-13|§CB.22.13]] The Induced Representation Is Unitary
-- [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-14|§CB.22.14]] Irreducibility (Mackey)
-- [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-15|§CB.22.15]] Every Irreducible Unitary Representation Is Induced (Wigner–Mackey)
+- [[§CB.22★ The Poincaré Group and Induced Representations#^lem-cb-22-14|§CB.22.14]] ★ The Induced Representation Labelled by the Momentum before the Transformation
+- [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-15|§CB.22.15]] Irreducibility (Mackey)
+- [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-16|§CB.22.16]] Every Irreducible Unitary Representation Is Induced (Wigner–Mackey)
 - [[§CB.23 Grassmann Algebras#^thm-cb-23-2|§CB.23.2]] Basis, Dimension, and the Clifford Algebra of the Zero Form
 - [[§CB.23 Grassmann Algebras#^thm-cb-23-4|§CB.23.4]] Supercommutativity
 - [[§CB.23 Grassmann Algebras#^thm-cb-23-7|§CB.23.7]] Graded Leibniz Rule and Left versus Right

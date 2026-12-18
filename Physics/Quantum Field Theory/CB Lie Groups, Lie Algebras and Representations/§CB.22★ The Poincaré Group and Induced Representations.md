@@ -399,11 +399,48 @@ The one fact of measure theory that the continuity part of the next theorem uses
 > - Unitarity uses exactly three things: $|e^{ip\cdot a}| = 1$, unitarity of $\sigma$, and invariance of $\mu$ (otherwise a factor $\sqrt{d\mu(h^{-1}p)/d\mu(p)}$ is needed, Borasi eq. (17)); the group law uses only the cocycle identity.
 > - The choices ($L$, $k$) change the representation only by a pointwise unitary relabelling of $\mathcal K$ at each momentum, the statement of [[§C5.6 Particle States and the Little Group#^lem-c5-6-7|Lemma §C5.6.7]].
 > - Assumptions used for continuity: $\mathcal O$ locally closed, $\mu$ finite on compact sets, $\sigma$ strongly continuous, $L$ continuous off a closed null set; true for the standard boosts of the massive orbit and for the massless choice of Def. §C5.7.1.
-> - Used next: irreducibility (Theorem §CB.22.14) and the classification (Theorem §CB.22.15).
+> - Used next: irreducibility (Theorem §CB.22.15) and the classification (Theorem §CB.22.16).
 
 ^pf-cb-22-13
 
 *Uses:* [[§CB.22★ The Poincaré Group and Induced Representations#^def-cb-22-1|Def. §CB.22.1]], [[§CB.22★ The Poincaré Group and Induced Representations#^def-cb-22-6|Def. §CB.22.6]], [[§CB.22★ The Poincaré Group and Induced Representations#^def-cb-22-8|Def. §CB.22.8]], [[§CB.22★ The Poincaré Group and Induced Representations#^def-cb-22-11|Def. §CB.22.11]], [[§CB.22★ The Poincaré Group and Induced Representations#^lem-cb-22-12|Lemma §CB.22.12]]
+
+> [!theorem]- ★ Lemma §CB.22.14: The Induced Representation Labelled by the Momentum before the Transformation
+> In the setting of [[§CB.22★ The Poincaré Group and Induced Representations#^def-cb-22-11|Def. §CB.22.11]] put, for $h \in H$ and $p \in \mathcal O$,
+>
+> $$
+> W'(h, p) \equiv L(hp)^{-1}\,h\,L(p) .
+> $$
+>
+> Then:
+> 1. $W'(h, p) = W(h, hp) \in H_k$, and conversely $W(h, q) = W'(h, h^{-1}q)$;
+> 2. $\bigl(U(a, h)\psi\bigr)(hp) = e^{i(hp)\cdot a}\,\sigma\bigl(W'(h, p)\bigr)\,\psi(p)$ for every $p \in \mathcal O$;
+> 3. $\langle\phi, U(a, h)\psi\rangle = \displaystyle\int_{\mathcal O}d\mu(p)\;e^{i(hp)\cdot a}\,\bigl\langle\phi(hp),\ \sigma\bigl(W'(h, p)\bigr)\psi(p)\bigr\rangle_{\mathcal K}$ for $\phi, \psi \in L^2(\mathcal O, \mu; \mathcal K)$;
+> 4. $W'(hh', p) = W'(h, h'p)\,W'(h', p)$.
+>
+> $W(h, q)$ is labelled by the momentum $q$ *after* the transformation (the argument of the function $U(a, h)\psi$), $W'(h, p)$ by the momentum $p = h^{-1}q$ *before* it (the argument of $\psi$).
+>
+> *Source: written here (the by-product of the comparison in the ★ remark below) · the element $L(hp)^{-1}hL(p)$ is the Wigner element in the form of the user's PHY 513 notes, Ch. 7 §7.7, and Yu §3.3, eqs. (3.98)–(3.101)*
+
+^lem-cb-22-14
+
+> [!proof]- Proof
+> **1. The two elements.** By Def. §CB.22.11, $W(h, hp) = L(hp)^{-1}\,h\,L(h^{-1}hp) = L(hp)^{-1}\,h\,L(p) = W'(h, p)$; with $p = h^{-1}q$ this reads $W(h, q) = W'(h, h^{-1}q)$. It fixes $k$: $W'(h, p)k = L(hp)^{-1}hL(p)k = L(hp)^{-1}hp = k$, because $L(p)k = p$ and $L(hp)k = hp$ (also [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-13|Theorem §CB.22.13]]).
+>
+> **2. Part 2.** Evaluate Def. §CB.22.11 at the point $hp$: $\bigl(U(a, h)\psi\bigr)(hp) = e^{i(hp)\cdot a}\,\sigma\bigl(W(h, hp)\bigr)\,\psi(h^{-1}hp) = e^{i(hp)\cdot a}\,\sigma\bigl(W'(h, p)\bigr)\,\psi(p)$.
+>
+> **3. Part 3.** $\langle\phi, U(a, h)\psi\rangle = \int_{\mathcal O}d\mu(q)\,\langle\phi(q), (U(a, h)\psi)(q)\rangle_{\mathcal K}$. The measure is $H$-invariant, $\int_{\mathcal O}f(q)\,d\mu(q) = \int_{\mathcal O}f(hp)\,d\mu(p)$ (step 0 of the [[§CB.22★ The Poincaré Group and Induced Representations#^pf-cb-22-13|proof of Theorem §CB.22.13]], applied to the four nonnegative parts of the integrable $f$); substitute $q = hp$ and use part 2.
+>
+> **4. Part 4.** $W'(h, h'p)\,W'(h', p) = L(hh'p)^{-1}\,h\,L(h'p)\cdot L(h'p)^{-1}\,h'\,L(p) = L(hh'p)^{-1}\,hh'\,L(p) = W'(hh', p)$. By part 1 this is the relation $W(hh', q) = W(h, q)\,W(h', h^{-1}q)$ of Theorem §CB.22.13 at $q = hh'p$.
+>
+> **What the proof shows**
+> - ⚑ The two Wigner elements differ only in their second argument. A formula that transforms basis vectors labelled by $p$ carries $W'(h, p)$; a formula for the transformed function at $q$ carries $W(h, q)$; they are the same statement (parts 2 and 3).
+> - Only $L(p)k = p$ and the invariance of $\mu$ are used; $\sigma$ may be any unitary representation of $H_k$.
+> - Used in the comparison with the course's law (the ★ remark below), whose Wigner element is $W'$ with $L = V$.
+
+^pf-cb-22-14
+
+*Uses:* [[§CB.22★ The Poincaré Group and Induced Representations#^def-cb-22-11|Def. §CB.22.11]], [[§CB.22★ The Poincaré Group and Induced Representations#^thm-cb-22-13|Theorem §CB.22.13]]
 
 > [!remark]- ★ Remark: The course's law as an induced representation
 > *A comparison with physics; not used in the proof of Theorem §CB.22.13.* For $\mathbb R^{1,3}\rtimes SO^+(1,3)$ (or $SL(2, \mathbb C)$), $L = V$ and $\sigma = D$, the induced representation $U$ of Theorem §CB.22.13 is the law of [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]] written for the coefficients of wave packets.
@@ -414,7 +451,7 @@ The one fact of measure theory that the continuity part of the next theorem uses
 > U(\Lambda, a)|\psi\rangle = \int d\mu(p)\sum_{\sigma, \sigma'}\psi_\sigma(p)\,e^{i(\Lambda p)\cdot a}\,D_{\sigma'\sigma}\bigl(W_{\rm C5}(\Lambda, p)\bigr)\,|\Lambda p, \sigma'\rangle ,
 > $$
 >
-> with $W_{\rm C5}(\Lambda, p) = V(\Lambda p)^{-1}\Lambda V(p)$ ([[§C5.6 Particle States and the Little Group#^def-c5-6-2|Def. §C5.6.2]]). Substitute $q = \Lambda p$, $d\mu(p) = d\mu(q)$ (Theorem §C3.4.4): the coefficient of $|q, \sigma'\rangle$ is
+> with $W_{\rm C5}(\Lambda, p) = V(\Lambda p)^{-1}\Lambda V(p)$ ([[§C5.6 Particle States and the Little Group#^def-c5-6-2|Def. §C5.6.2]]), the element $W'(\Lambda, p)$ of [[§CB.22★ The Poincaré Group and Induced Representations#^lem-cb-22-14|★ Lemma §CB.22.14]] with $L = V$: the coefficient of $|\Lambda p, \sigma'\rangle$ is part 2 of that lemma. Substitute $q = \Lambda p$, $d\mu(p) = d\mu(q)$ (Theorem §C3.4.4): the coefficient of $|q, \sigma'\rangle$ is
 >
 > $$
 > e^{iq\cdot a}\sum_\sigma D_{\sigma'\sigma}\bigl(W_{\rm C5}(\Lambda, \Lambda^{-1}q)\bigr)\,\psi_\sigma(\Lambda^{-1}q), \qquad W_{\rm C5}(\Lambda, \Lambda^{-1}q) = V(q)^{-1}\Lambda V(\Lambda^{-1}q) = W(\Lambda, q) ,
@@ -422,41 +459,41 @@ The one fact of measure theory that the continuity part of the next theorem uses
 >
 > which is Def. §CB.22.11 with $(a, h) = (a, \Lambda)$: both mean $x \mapsto \Lambda x + a$ (Def. §CB.22.3, [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^pr-c5-4-1|Principle §C5.4.1]]), and the phase $e^{+iq\cdot a}$ is the course's sign.
 >
-> ⚑ By-product: the two Wigner elements differ in their second argument, $W_{\rm C5}(\Lambda, p) = W(\Lambda, \Lambda p)$: the course labels it by the momentum *before* the transformation (acting on states), this section by the momentum *after* (acting on functions).
+> ⚑ By-product, stated as ★ Lemma §CB.22.14, 1: the two Wigner elements differ in their second argument, $W_{\rm C5}(\Lambda, p) = W(\Lambda, \Lambda p)$: the course labels it by the momentum *before* the transformation (acting on states), this section by the momentum *after* (acting on functions).
 
 ^rem-cb-22-1
 
-> [!theorem] Theorem §CB.22.14: Irreducibility (Mackey)
+> [!theorem] Theorem §CB.22.15: Irreducibility (Mackey)
 > The induced representation of [[§CB.22★ The Poincaré Group and Induced Representations#^def-cb-22-11|Def. §CB.22.11]] is irreducible if and only if $\sigma$ is irreducible; induced representations from different orbits, or from inequivalent $\sigma$, are inequivalent.
 >
 > *Source: Mackey's theorem for regular semidirect products with abelian normal subgroup, stated in L. M. Borasi, Review and concrete description of the irreducible unitary representations of the universal cover of the complexified Poincaré group, arXiv:2108.10726, Theorem 3.5 (https://arxiv.org/abs/2108.10726), which cites E. Kaniuth and K. F. Taylor, Induced Representations of Locally Compact Groups (Cambridge, 2013), Theorem 4.28, p. 168, for the proof · P. Woit, Quantum Theory, Groups and Representations, §20.4 (stated: "We did not show this, but this construction gives an irreducible representation …") (https://www.math.columbia.edu/~woit/QM/qmbook.pdf)*
 
-^thm-cb-22-14
+^thm-cb-22-15
 
 > [!proof]- Proof (to be filled)
 > *To be filled. The half "$\sigma$ reducible ⇒ $U$ reducible" is the argument of Step 6 of [[§C5.6 Particle States and the Little Group#^der-c5-6-5|Derivation §C5.6.5]]: a closed $\sigma(H_k)$-invariant subspace $\mathcal K_0 \subset \mathcal K$ gives the closed $U$-invariant subspace $L^2(\mathcal O, \mu; \mathcal K_0)$, since $\sigma(W(h, p))$ maps $\mathcal K_0$ to itself. The converse and the inequivalence need the commutant of the multiplication operators $e^{ip\cdot a}$ (decomposable operators) and an ergodicity argument on $\mathcal O$, or Mackey's imprimitivity theorem; proof in E. Kaniuth and K. F. Taylor, Induced Representations of Locally Compact Groups (Cambridge, 2013), Theorem 4.28.*
 > <!-- searched: Woit qmbook §20.4, Ch. 42 (stated, not proved); Bekaert–Boulanger hep-th/0611263 §3.1 (Weinberg-style, no proof of irreducibility); Borasi arXiv:2108.10726 §3 (statement, cites Kaniuth–Taylor Thm 4.28); Rosenberg, C*-algebras and Mackey's theory of group representations (survey, no proof); Osborn DAMTP Group Theory notes §4.5 (construction only); the user's PHY 513 notes Ch. 7 §7.7 and Yu §3.3 (converse stated, not proved) — no freely available text with a complete proof found -->
 > <!-- 2026-12-09: 591/556 checked, no home (survey MATH-SURVEY-591-556.md (ii) 3): needs projection-valued measures and the commutant of an induced representation; 556 has no spectral theorem and no PVMs, its one PVM example being the spectral projections of position, 556 Prop. §59.5. -->
 
-^pf-cb-22-14
+^pf-cb-22-15
 
-> [!theorem] Theorem §CB.22.15: Every Irreducible Unitary Representation Is Induced (Wigner–Mackey)
+> [!theorem] Theorem §CB.22.16: Every Irreducible Unitary Representation Is Induced (Wigner–Mackey)
 > If the $H$-orbits on momenta are locally closed (true for the Lorentz group acting on $\mathbb R^{1,3}$), every irreducible unitary representation of $\mathbb R^n\rtimes H$ is equivalent to an induced representation (Def. §CB.22.11) from exactly one orbit $\mathcal O$ and one irreducible $\sigma$, up to equivalence. For $\mathbb R^{1,3}\rtimes SL(2, \mathbb C)$ this is Wigner's classification of particles by mass and spin or helicity.
 >
 > *Source: L. M. Borasi, Review and concrete description of the irreducible unitary representations of the universal cover of the complexified Poincaré group, arXiv:2108.10726, Theorem 3.5 with Definitions 3.2, 3.4 and Proposition 3.3 (a sufficient condition for "Mackey compatibility": the orbit space almost Hausdorff, $G/N$ σ-compact) (https://arxiv.org/abs/2108.10726), citing E. Kaniuth and K. F. Taylor, Induced Representations of Locally Compact Groups (Cambridge, 2013), Theorem 4.28, p. 168, Proposition 4.6, p. 155, Remark 4.26, p. 159 · P. Woit, Quantum Theory, Groups and Representations, §20.4, §42.2–§42.3 (the classification by orbits and little groups, stated) (https://www.math.columbia.edu/~woit/QM/qmbook.pdf) · the course: [[§C5.6 Particle States and the Little Group#^pr-c5-6-1|Principle §C5.6.1]], [[§C5.6 Particle States and the Little Group#^thm-c5-6-3|Theorem §C5.6.3]]*
 
-^thm-cb-22-15
+^thm-cb-22-16
 
 > [!proof]- Proof (to be filled)
 > *Stated only (beyond the course). The first step is [[§C5.6 Particle States and the Little Group#^thm-c5-6-3|Theorem §C5.6.3]]: the joint spectral measure of the translations of an irreducible representation is carried by the orbits of one invariant set. The remaining steps — that measure is quasi-invariant and ergodic, hence concentrated on one orbit when the orbit space is regular, and the representation is induced from the stabilizer by Mackey's imprimitivity theorem — are proved in E. Kaniuth and K. F. Taylor, Induced Representations of Locally Compact Groups (Cambridge, 2013), Theorem 4.28 (with Proposition 4.6 for the orbit condition), as cited in Borasi, Theorem 3.5.*
 > <!-- searched: Woit qmbook §20.4, Ch. 42 (stated); Bekaert–Boulanger hep-th/0611263 (Weinberg's argument, no completeness proof); Borasi arXiv:2108.10726 (statement with precise reference); Rosenberg, C*-algebras and Mackey's theory (survey); Osborn DAMTP notes §4.5; the user's PHY 513 notes Ch. 7 §7.7, Yu §3.3 — no freely available text with a complete proof found -->
 > <!-- 2026-12-09: 591/556 checked, no home (survey MATH-SURVEY-591-556.md (ii) 4): needs the SNAG theorem (spectral theorem for the translations) and the imprimitivity theorem; neither is in 556. -->
 
-^pf-cb-22-15
+^pf-cb-22-16
 
 The course's induced representation on one-particle states and its massless little group are physics: [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]], [[§C5.7 Massless Particles and Helicity#^thm-c5-7-1|Theorem §C5.7.1]].
 
 > [!remark]- Connections
-> - The semidirect structure is why momentum labels states first and spin second: translations form an abelian normal subgroup, so they can be diagonalized first (the infinite-dimensional counterpart of [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-6|Theorem §CB.7.6]], which is proved in CB for finite dimension only: the joint spectral decomposition of the commuting translations, the first step of the placeholder Theorem §CB.22.15, not proved in CB), and the Lorentz group only permutes their eigenvalues.
+> - The semidirect structure is why momentum labels states first and spin second: translations form an abelian normal subgroup, so they can be diagonalized first (the infinite-dimensional counterpart of [[§CB.7 Representations꞉ Intertwiners, Schur's Lemma, Complete Reducibility and Casimirs#^thm-cb-7-6|Theorem §CB.7.6]], which is proved in CB for finite dimension only: the joint spectral decomposition of the commuting translations, the first step of the placeholder Theorem §CB.22.16, not proved in CB), and the Lorentz group only permutes their eigenvalues.
 > - The double cover of $ISO(2)$ in Theorem §CB.22.10 is why helicities of massless particles may be half-integers ([[§C5.7 Massless Particles and Helicity#^thm-c5-7-8|Theorem §C5.7.8]]).
-> - **Used in**: Definition §CB.22.3 — [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra|§C5.4]] (Mathematical background); Definition §CB.22.4 — [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra|§C5.4]] (Mathematical background); Theorem §CB.22.5 — [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra|§C5.4]] (cited in [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-9|Theorem §C5.4.9]]; Mathematical background); Definition §CB.22.6 — [[§C5.6 Particle States and the Little Group|§C5.6]] (Mathematical background); Definition §CB.22.8 — [[§C5.6 Particle States and the Little Group|§C5.6]] (Mathematical background); Definition §CB.22.9 — [[§C5.7 Massless Particles and Helicity|§C5.7]] (cited in [[§C5.7 Massless Particles and Helicity#^thm-c5-7-1|Theorem §C5.7.1]]; Mathematical background); Theorem §CB.22.10 — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-8|Theorem §C5.6.8]]; Mathematical background), [[§C5.7 Massless Particles and Helicity|§C5.7]] (cited in [[§C5.7 Massless Particles and Helicity#^thm-c5-7-1|Theorem §C5.7.1]]; Mathematical background); Definition §CB.22.11 — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background); Theorem §CB.22.13 — [[§C16.1 Why Spin Must Now Be Tracked|§C16.1]] (Mathematical background), [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background); §CB.22, ★ Remark: The course's law as an induced representation — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background); Theorem §CB.22.14 — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background); Theorem §CB.22.15 — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background).
+> - **Used in**: Definition §CB.22.3 — [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra|§C5.4]] (Mathematical background); Definition §CB.22.4 — [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra|§C5.4]] (Mathematical background); Theorem §CB.22.5 — [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra|§C5.4]] (cited in [[§C5.4 Quantum Poincaré Transformations and the Poincaré Algebra#^thm-c5-4-9|Theorem §C5.4.9]]; Mathematical background); Definition §CB.22.6 — [[§C5.6 Particle States and the Little Group|§C5.6]] (Mathematical background); Definition §CB.22.8 — [[§C5.6 Particle States and the Little Group|§C5.6]] (Mathematical background); Definition §CB.22.9 — [[§C5.7 Massless Particles and Helicity|§C5.7]] (cited in [[§C5.7 Massless Particles and Helicity#^thm-c5-7-1|Theorem §C5.7.1]]; Mathematical background); Theorem §CB.22.10 — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-8|Theorem §C5.6.8]]; Mathematical background), [[§C5.7 Massless Particles and Helicity|§C5.7]] (cited in [[§C5.7 Massless Particles and Helicity#^thm-c5-7-1|Theorem §C5.7.1]]; Mathematical background); Definition §CB.22.11 — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background); Theorem §CB.22.13 — [[§C16.1 Why Spin Must Now Be Tracked|§C16.1]] (Mathematical background), [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background); §CB.22, ★ Remark: The course's law as an induced representation — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background); Theorem §CB.22.15 — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background); Theorem §CB.22.16 — [[§C5.6 Particle States and the Little Group|§C5.6]] (cited in [[§C5.6 Particle States and the Little Group#^thm-c5-6-5|Theorem §C5.6.5]]; Mathematical background).

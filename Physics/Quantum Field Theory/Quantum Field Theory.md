@@ -4,7 +4,7 @@ discipline: physics
 courses: ["PHY 513 (UMich, F. Larsen, Fall 2026)"]
 textbooks: ["Peskin & Schroeder, An Introduction to Quantum Field Theory", "Yu Zhao-Huan (余钊焕), Lecture Notes on Quantum Field Theory (量子场论讲义)", "Schwartz, Quantum Field Theory and the Standard Model (further reading)"]
 conventions: "[[Larsen PHY 513]]"
-status: "level C — C1, C2, C3, C4, C5, C6, C7, C8 (§C8.1–§C8.9 taught: Lectures 10 and 17, Problem Sets 6 and 9; ★ items of §C8.5 beyond the lectures), C9 (§C9.1–§C9.5, Lecture 13: φ⁴ theory, interaction picture, Dyson series, interacting vacuum, master formula; §C9.6–§C9.12, Lecture 14; §C9.13, the vacuum bubbles exponentiate (PS p. 98, Problem Set 8); §C9.14, rules for polynomial interactions), C10 (§C10.1–§C10.9, Lecture 15, after Yu §6.5: S-matrix, box route, cross section, two-body kinematics, decay widths and kinematics with ★ three-body decays, the width in the propagator, wave packets; §C10.10, the cross section off a fixed target, Problem Set 10, Problem 2(b)), C11 (§C11.1–§C11.7 and §C11.13, Lecture 16 and Problem Set 8, Feynman rules for amplitudes after Yu ch. 7; §C11.8–§C11.10, the linear sigma model of Problem Set 10, Problem 1; §C11.11, Feynman rules read off the Lagrangian, Appendix B of the user's notes, reference material; §C11.12, an effective field theory for scalars, a heavy scalar as a contact interaction, Problem Set 12, Problem 3), C12 (§C12.1–§C12.6, Lecture 17 rebuilt after Yu §7.1–§7.2: Yukawa theory, contractions with external fermions, Wick and the contraction rule, first and second order, the rules for fermions; §C12.7 Yukawa potential and the Born comparison, Lecture 18), C13 (§C13.1–§C13.5, Lecture 18, quantum electrodynamics, the Lagrangian and the covariant derivative, gauge invariance, photon lines, Feynman rules, the Coulomb potential and attraction against repulsion; §C13.6–§C13.7, Problem Set 13, Problem 1, the photon Green's function, its null vector, gauge fixing and the propagator for any gauge parameter), C14 (QED processes with fermion lines: §C14.1–§C14.4, Lecture 19, electron–positron annihilation into muons, the amplitude and the virtual photon, the spin-averaged square by traces, the unpolarized cross section, quark pairs and the ratio R; §C14.5–§C14.6, Problem Set 10, Problems 2–3, an electron in a classical external Coulomb field, the Rutherford formula and Mott's formula; §C14.7–§C14.9, Lecture 21, electron–muon scattering by the crossing substitution, its cross section, crossing symmetry and Mandelstam variables; §C14.10, Problem Set 11, Problem 3, scalar products in $s$, $t$, $u$ and more than four particles; §C14.11, Problem Set 13, Problem 2, electron–muon scattering with both masses and Mott's formula as the heavy-muon limit; §C14.12–§C14.14, Problem Set 12, Problem 2, Bhabha scattering with its two diagrams and their relative sign, the spin average with the interference trace, and the cross section), C15 (QED processes with external photons: §C15.1–§C15.3, Lecture 22, Compton scattering with its amplitude and square, the Ward identity and the photon polarization sum, with the identity verified on the Compton amplitude (Problem Set 12, Problem 1), the Compton formula, Klein–Nishina and the high-energy behaviour; §C15.4–§C15.5, Problem Set 13, Problem 3, pair annihilation into two photons by crossing from Compton scattering; ★ §C15.6, derivative couplings and scalar QED, Appendix B of the user's notes), C16 (helicity amplitudes and polarized scattering, formed 2026-11-18, renamed 2026-12-10 when its general sections moved to §C5.6–§C5.8 and the field-specific ones to §C6.12 and §C7.14: §C16.1 why spin must now be tracked; §C16.2–§C16.3, Lecture 20, helicity conservation at the QED vertex, polarized cross sections; ★ §C16.4, polarized amplitudes with masses, Yu §8.2.4; §C16.5, Lecture 22, helicity suppression in backward Compton scattering; §C16.6–§C16.7, Problem Set 11, helicity amplitudes of fermion–fermion scattering by scalar and by photon exchange), C17 (§C17.1–§C17.5 parity incl. the scalar field, §C17.6–§C17.11 charge conjugation, physical spin, time reversal and CPT, taught; §C17.12 C, T, CPT of the complex scalar field, Problem Set 7; §C17.13 time reversal of the S-matrix and detailed balance, Problem Set 9), C18 (§C18.1–§C18.4, Lecture 23: the path integral in quantum mechanics, its phase-space and Lagrangian forms and measure, Weyl ordering, the path integral for a scalar field, correlation functions as ratios of path integrals; §C18.5–§C18.8, Lecture 24, the free path integral in Fourier modes, the iε from convergence, functional determinants, the generating functional, Wick's theorem by differentiating a Gaussian, the Feynman rules of φ⁴ theory from the generating functional, the Wick rotation and statistical mechanics; §C18.9–§C18.11, Lecture 25, the photon path integral: the Maxwell kernel and its zero mode, gauge fixing, the Faddeev–Popov procedure, covariant gauges, the photon propagator and the Ward identity; the fermionic path integral not lectured), C19 (§C19.1–§C19.4, Lecture 26, effective quantum field theory, from the slides, the transcript and the user's notes update: mass dimensions and the low-energy suppression of nonrenormalizable couplings, integrating out heavy fields, loop diagrams and their divergences, the anomalous magnetic moment and the Pauli term, power counting and the superficial degree of divergence, the running coupling, the Wilsonian view), CA written (§CA.10 Weyl ordering, Lecture 23; §CA.11 Gaussian integrals in many variables and functional derivatives, Lecture 24; §CA.12 delta functions of maps, null directions and complementary projectors, Lecture 25), CB written (proofs complete except the placeholders listed under Planned)"
+status: "level C — C1, C2, C3, C4, C5, C6, C7, C8 (§C8.1–§C8.9 taught: Lectures 10 and 17, Problem Sets 6 and 9; ★ items of §C8.5 beyond the lectures), C9 (§C9.1–§C9.5, Lecture 13: φ⁴ theory, interaction picture, Dyson series, interacting vacuum, master formula; §C9.6–§C9.12, Lecture 14; §C9.13, the vacuum bubbles exponentiate (PS p. 98, Problem Set 8); §C9.14, rules for polynomial interactions), C10 (§C10.1–§C10.9, Lecture 15, after Yu §6.5: S-matrix, box route, cross section, two-body kinematics, decay widths and kinematics with ★ three-body decays, the width in the propagator, wave packets; §C10.10, the cross section off a fixed target, Problem Set 10, Problem 2(b)), C11 (§C11.1–§C11.7 and §C11.13, Lecture 16 and Problem Set 8, Feynman rules for amplitudes after Yu ch. 7; §C11.8–§C11.10, the linear sigma model of Problem Set 10, Problem 1; §C11.11, Feynman rules read off the Lagrangian, Appendix B of the user's notes, reference material; §C11.12, an effective field theory for scalars, a heavy scalar as a contact interaction, Problem Set 12, Problem 3), C12 (§C12.1–§C12.6, Lecture 17 rebuilt after Yu §7.1–§7.2: Yukawa theory, contractions with external fermions, Wick and the contraction rule, first and second order, the rules for fermions; §C12.7 Yukawa potential and the Born comparison, Lecture 18), C13 (§C13.1–§C13.5, Lecture 18, quantum electrodynamics, the Lagrangian and the covariant derivative, gauge invariance, photon lines, Feynman rules, the Coulomb potential and attraction against repulsion; §C13.6–§C13.7, Problem Set 13, Problem 1, the photon Green's function, its null vector, gauge fixing and the propagator for any gauge parameter), C14 (QED processes with fermion lines: §C14.1–§C14.4, Lecture 19, electron–positron annihilation into muons, the amplitude and the virtual photon, the spin-averaged square by traces, the unpolarized cross section, quark pairs and the ratio R; §C14.5–§C14.6, Problem Set 10, Problems 2–3, an electron in a classical external Coulomb field, the Rutherford formula and Mott's formula; §C14.7–§C14.9, Lecture 21, electron–muon scattering by the crossing substitution, its cross section, crossing symmetry and Mandelstam variables; §C14.10, Problem Set 11, Problem 3, scalar products in $s$, $t$, $u$ and more than four particles; §C14.11, Problem Set 13, Problem 2, electron–muon scattering with both masses and Mott's formula as the heavy-muon limit; §C14.12–§C14.14, Problem Set 12, Problem 2, Bhabha scattering with its two diagrams and their relative sign, the spin average with the interference trace, and the cross section), C15 (QED processes with external photons: §C15.1–§C15.3, Lecture 22, Compton scattering with its amplitude and square, the Ward identity and the photon polarization sum, with the identity verified on the Compton amplitude (Problem Set 12, Problem 1), the Compton formula, Klein–Nishina and the high-energy behaviour; §C15.4–§C15.5, Problem Set 13, Problem 3, pair annihilation into two photons by crossing from Compton scattering; ★ §C15.6, derivative couplings and scalar QED, Appendix B of the user's notes), C16 (helicity amplitudes and polarized scattering, formed 2026-11-18, renamed 2026-12-10 when its general sections moved to §C5.6–§C5.8 and the field-specific ones to §C6.12 and §C7.14: §C16.1 why spin must now be tracked; §C16.2–§C16.3, Lecture 20, helicity conservation at the QED vertex, polarized cross sections; ★ §C16.4, polarized amplitudes with masses, Yu §8.2.4; §C16.5, Lecture 22, helicity suppression in backward Compton scattering; §C16.6–§C16.7, Problem Set 11, helicity amplitudes of fermion–fermion scattering by scalar and by photon exchange), C17 (§C17.1–§C17.5 parity incl. the scalar field, §C17.6–§C17.11 charge conjugation, physical spin, time reversal and CPT, taught; §C17.12 C, T, CPT of the complex scalar field, Problem Set 7; §C17.13 time reversal of the S-matrix and detailed balance, Problem Set 9; ★ §C17.14 Majorana fields, beyond the course), C18 (§C18.1–§C18.4, Lecture 23: the path integral in quantum mechanics, its phase-space and Lagrangian forms and measure, Weyl ordering, the path integral for a scalar field, correlation functions as ratios of path integrals; §C18.5–§C18.8, Lecture 24, the free path integral in Fourier modes, the iε from convergence, functional determinants, the generating functional, Wick's theorem by differentiating a Gaussian, the Feynman rules of φ⁴ theory from the generating functional, the Wick rotation and statistical mechanics; §C18.9–§C18.11, Lecture 25, the photon path integral: the Maxwell kernel and its zero mode, gauge fixing, the Faddeev–Popov procedure, covariant gauges, the photon propagator and the Ward identity; the fermionic path integral not lectured), C19 (§C19.1–§C19.4, Lecture 26, effective quantum field theory, from the slides, the transcript and the user's notes update: mass dimensions and the low-energy suppression of nonrenormalizable couplings, integrating out heavy fields, loop diagrams and their divergences, the anomalous magnetic moment and the Pauli term, power counting and the superficial degree of divergence, the running coupling, the Wilsonian view), CA written (§CA.10 Weyl ordering, Lecture 23; §CA.11 Gaussian integrals in many variables and functional derivatives, Lecture 24; §CA.12 delta functions of maps, null directions and complementary projectors, Lecture 25), CB written (proofs complete except the placeholders listed under Planned)"
 tags: [subject, quantum-field-theory]
 ---
 # Quantum Field Theory
@@ -40,7 +40,7 @@ In Part V the same objects are derived again. The master formula ([[§C9.5 The I
 - [[· C14 QED Processes with Fermion Lines]]
 - [[· C15 QED Processes with External Photons]] (★ §C15.7)
 - [[· C16 Helicity Amplitudes and Polarized Scattering]] (★ §C16.4)
-- [[· C17 Discrete Symmetries and Majorana Fields]]
+- [[· C17 Discrete Symmetries and Majorana Fields]] (★ §C17.14)
 - [[· C18 Path-Integral Quantization]]
 - [[· C19 Radiative Corrections, Renormalization and Effective Field Theory]]
 - [[· CA Mathematical Methods]]
@@ -134,23 +134,24 @@ graph TD
   C1 -->|2| C16
   C10 -->|8| C16
   C12 -->|23| C16
-  C13 -->|15| C16
-  C14 -->|59| C16
+  C13 -->|16| C16
+  C14 -->|61| C16
   C15 -->|21| C16
   C5 -->|4| C16
   C6 -->|3| C16
-  C7 -->|136| C16
+  C7 -->|141| C16
   C8 -->|5| C16
   C1 -->|12| C17
-  C10 -->|19| C17
+  C10 -->|30| C17
+  C12 -->|2| C17
   C14 -->|1| C17
-  C2 -->|9| C17
-  C3 -->|74| C17
+  C2 -->|10| C17
+  C3 -->|98| C17
   C4 -->|9| C17
   C5 -->|8| C17
-  C7 -->|156| C17
-  C8 -->|122| C17
-  C9 -->|9| C17
+  C7 -->|167| C17
+  C8 -->|177| C17
+  C9 -->|22| C17
   C1 -->|1| C18
   C11 -->|8| C18
   C13 -->|20| C18
@@ -160,17 +161,17 @@ graph TD
   C4 -->|28| C18
   C6 -->|16| C18
   C9 -->|43| C18
-  C1 -->|2| C19
-  C10 -->|2| C19
+  C1 -->|4| C19
+  C10 -->|4| C19
   C11 -->|11| C19
   C12 -->|4| C19
-  C13 -->|8| C19
+  C13 -->|11| C19
   C15 -->|2| C19
   C18 -->|5| C19
   C2 -->|11| C19
   C4 -->|8| C19
   C7 -->|2| C19
-  C9 -->|28| C19
+  C9 -->|31| C19
   C1 -->|38| C2
   C1 -->|3| C3
   C2 -->|13| C3
@@ -207,7 +208,7 @@ graph TD
   C18 -->|2| CA
   C2 -->|3| CA
   C3 -->|6| CA
-  C4 -->|44| CA
+  C4 -->|45| CA
   C9 -->|12| CA
   C1 -->|23| CB
   C17 -->|4| CB
@@ -256,7 +257,7 @@ graph TD
   C18 -.->|3| C15
   CA -.->|6| C15
   C17 -.->|13| C16
-  CA -.->|42| C17
+  CA -.->|48| C17
   CB -.->|38| C17
   CA -.->|102| C18
   CA -.->|7| C19
