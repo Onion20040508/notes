@@ -26,6 +26,7 @@ tags: [functional-analysis, hub]
 - [[§19 The Function Spaces Lᵖ(Ω)#^prop-19-8|Proposition §19.8: Lᵖ[a,b] as a Completion]]
 - [[§20 Compactness and the Unit Ball#^prop-20-4|Proposition §20.4: The Constant theta = 1 Cannot Be Attained]]
 - [[§30 Boundedness and Continuity#^prop-30-4|Proposition §30.4: C^m(overlineOmega) is a Banach Space]]
+- [[§30 Boundedness and Continuity#^thm-30-8|Theorem §30.8: ℒ(X, Y) is a Normed Linear Space]]
 - [[§41 The Open Mapping Theorem and Its Consequences#^ex-41-2|Example §41.2: C[0,1] is Not Complete in the L¹ Norm]]
 - [[§53 Integral Operators, Weak Convergence and Compact Embeddings#^ex-53-2|Example §53.2: An Integral Operator with Continuous Kernel is Compact]]
 

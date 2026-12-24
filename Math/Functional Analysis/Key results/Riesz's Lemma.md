@@ -14,10 +14,13 @@ tags: [functional-analysis, hub]
 - [[§1 Linear Spaces#^def-1-2|Definition §1.2: Linear Subspace]]
 - [[§11 Normed Linear Spaces#^def-11-1|Definition §11.1: Norm; Normed Linear Space]]
 - [[§11 Normed Linear Spaces#^def-11-6|Definition §11.6: Closed Subset]]
+- [[§20 Compactness and the Unit Ball#^cor-20-3|Corollary §20.3: Riesz's Lemma with Any Constant Below One]]
 
 ## Used in (Functional Analysis)
 - [[§20 Compactness and the Unit Ball#^cor-20-3|Corollary §20.3: Riesz's Lemma with Any Constant Below One]]
 - [[§20 Compactness and the Unit Ball#^thm-20-5|Theorem §20.5: The Unit Ball of an Infinite-Dimensional Space is Not Compact]]
+- [[§57 The Fredholm Alternative#^lem-57-6|Lemma §57.6: If I − K is One-to-One, it is Onto]]
+- [[§58 The Spectrum of a Compact Operator#^thm-58-2|Theorem §58.2: The Riesz–Schauder Theorem]]
 
 ## Connections
 - **How.** Pick x₀ ∉ Y. Then d = dist(x₀, Y) > 0 because Y is closed. Since the infimum may not be attained, take y₀ ∈ Y with ‖x₀ − y₀‖ = a < 2d and normalize z = (x₀ − y₀)/a. Since y₀ + ay ∈ Y, ‖z − y‖ ≥ d/a > ½ for every y ∈ Y. Any constant θ < 1 works in place of ½ ([[§20 Compactness and the Unit Ball#^cor-20-3|§20.3]]).

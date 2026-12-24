@@ -17,8 +17,8 @@ tags: [functional-analysis, hub]
 
 ## Used in (Functional Analysis)
 - [[§50 Elementary Spectral Theory#^lem-50-4|Lemma §50.4: Perturbation of an Invertible Operator]]
-- [[§50 Elementary Spectral Theory#^prop-50-6|Proposition §50.6: The Resolvent Set is Open and Contains ∣lambda∣ > ∣M∣]]
-- [[§51 The Spectral Radius#^lem-51-1|Lemma §51.1: The Series of the Resolvent for ∣lambda∣ > ∣M∣]]
+- [[§50 Elementary Spectral Theory#^prop-50-6|Proposition §50.6: The Resolvent Set is Open and Contains ∣λ∣ > ∣M∣]]
+- [[§51 The Spectral Radius#^lem-51-1|Lemma §51.1: The Series of the Resolvent for ∣λ∣ > ∣M∣]]
 - [[§51 The Spectral Radius#^cor-51-6|Corollary §51.6: Where the Series of the Resolvent Converges]]
 - [[§56 The Spectrum of the Transpose#^ex-56-2|Example §56.2: The Spectrum of the Bilateral Shift]]
 

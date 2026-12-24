@@ -5,11 +5,11 @@ chapter: 10
 section: 56
 tags: [functional-analysis, math556]
 ---
-← [[§55 Approximation by Operators of Finite Rank]] · ↑ [[· 10 Compact Operators]] · [[§57 Bras, Kets, and the Riesz Map]] →
+← [[§55 Approximation by Operators of Finite Rank]] · ↑ [[· 10 Compact Operators]] · [[§57 The Fredholm Alternative]] →
 
 *Stage: maps — Thread: invertibility $\times$ functionals. $M$ is invertible if and only if $M'$ is, so $\sigma(M) = \sigma(M')$. The way back from $M'$ to $M$ goes through $M''$ (injective, closed range) and Hahn–Banach (onto). The parts of the spectrum need not agree: for the shifts, eigenvalues of one are residual spectrum of the other.*
 
-*Lecture 25 (Thu Dec 3), third part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax §20.1 and §20.2. The spectral theory of compact operators (Lax §21.2, Thm 8; not yet in these notes) compares a compact operator with its transpose, and this section supplies the comparison of the spectra.*
+*Lecture 25 (Thu Dec 3), third part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax §20.1 and §20.2. The spectral theory of compact operators ([[§57 The Fredholm Alternative|§57]] and [[§58 The Spectrum of a Compact Operator|§58]]) compares a compact operator with its transpose as well.*
 
 ## Invertibility Passes Between $M$ and $M'$
 

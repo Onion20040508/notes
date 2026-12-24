@@ -18,6 +18,7 @@ tags: [functional-analysis, hub]
 - [[§11 Normed Linear Spaces#^def-11-5|Definition §11.5: Cauchy Sequence]]
 - [[§11 Normed Linear Spaces#^prop-11-6|Proposition §11.6: Limits are Unique; Convergent Sequences are Cauchy]]
 - [[§12 Completeness#^def-12-1|Definition §12.1: Complete Metric Space]]
+- [[§12 Completeness#^thm-12-1|Theorem §12.1: C[a,b] with the Supremum Norm is a Banach Space]]
 - [[§12 Completeness#^def-12-2|Definition §12.2: Banach Space]]
 - [[§30 Boundedness and Continuity#^def-30-1|Definition §30.1: Continuous Linear Map]]
 - [[§30 Boundedness and Continuity#^prop-30-1|Proposition §30.1: The Operator Norm]]
@@ -27,7 +28,7 @@ tags: [functional-analysis, hub]
 
 ## Used in (Functional Analysis)
 - [[§31 Dual Spaces#^cor-31-1|Corollary §31.1: The Dual is Always a Banach Space]]
-- [[§49 The Resolvent and the Spectrum#^prop-49-2|Proposition §49.2: The Inverse of lambda I − M is Bounded]]
+- [[§49 The Resolvent and the Spectrum#^prop-49-2|Proposition §49.2: The Inverse of λ I − M is Bounded]]
 - [[§50 Elementary Spectral Theory#^lem-50-3|Lemma §50.3: The Neumann Series]]
 - [[§50 Elementary Spectral Theory#^prop-50-8|Proposition §50.8: The Resolvent is Analytic]]
 

@@ -12,6 +12,7 @@ tags: [functional-analysis, hub]
 
 ## Its proof uses
 - [[§14 New Normed Spaces from Old#^cor-14-6|Corollary §14.6: Finite-Dimensional Subspaces are Closed]]
+- [[§25 Projection and Orthogonal Decomposition#^def-25-4|Definition §25.4: Orthogonal Projection]]
 - [[§25 Projection and Orthogonal Decomposition#^thm-25-4|Theorem §25.4: Orthogonal Decomposition]]
 - [[§52 Compact Operators#^prop-52-1|Proposition §52.1: Criteria for Precompactness]]
 - [[§52 Compact Operators#^prop-52-4|Proposition §52.4: Compactness through the Image of the Unit Ball]]

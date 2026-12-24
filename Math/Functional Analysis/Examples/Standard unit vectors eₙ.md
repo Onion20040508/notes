@@ -19,7 +19,7 @@ The sequences $e_j = (0, \ldots, 0, 1, 0, \ldots)$, with the $1$ in the $j$-th p
 - The standard basis of $\ell^2$ is an orthonormal basis ([[§27 Orthonormal Sets and Bases#^ex-27-1|§27]])
 - $e_1$ is not in the range of the shift $S(a_1, a_2, \ldots) = (0, a_1, a_2, \ldots)$ on $\ell^2$ ([[§28 Existence of Orthonormal Bases and Separability#^ex-28-1|§28]])
 - $e_n \rightharpoonup 0$ in $\ell^2$ although $\|e_n\| = 1$: weak but not strong convergence ([[§43 Weak Convergence#^ex-43-1|§43]])
-- In $\ell^1 = (c_0)'$ the $e_n$ converge weak-$\ast$ but not weakly ([[§44 Weak-Star Convergence#^ex-44-1|§43]])
+- In $\ell^1 = (c_0)'$ the $e_n$ converge weak-$\ast$ but not weakly ([[§44 Weak-Star Convergence#^ex-44-1|§44]])
 - A compact operator maps $e_n \rightharpoonup 0$ to a strongly convergent sequence; the identity and the shifts do not ([[§53 Integral Operators, Weak Convergence and Compact Embeddings#^ex-53-4|§53]])
 
 ## In $\ell^2$, $(z, e_i) = z_i$, so the finitely supported sequences have orthogonal complement $\{0\}$

@@ -15,6 +15,9 @@ tags: [functional-analysis, hub]
 
 ## Used in (Functional Analysis)
 - [[§47 The Transpose#^cor-47-10|Corollary §47.10: The Closure of the Range]]
+- [[§57 The Fredholm Alternative#^prop-57-1|Proposition §57.1: Solvability for a Square Matrix]]
+- [[§57 The Fredholm Alternative#^lem-57-10|Lemma §57.10: The Codimension of the Range is the Dimension of N(T')]]
+- [[§57 The Fredholm Alternative#^thm-57-13|Theorem §57.13: The Fredholm Alternative]]
 
 ## Connections
 - **What it says.** $N(M') = R(M)^\perp$: a functional is killed by $M'$ exactly when it vanishes on the range of $M$. And $N(M) = {}^\perp R(M')$: a vector is killed by $M$ exactly when every functional $M'\ell$ vanishes on it.

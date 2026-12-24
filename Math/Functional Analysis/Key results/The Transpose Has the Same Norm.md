@@ -18,7 +18,8 @@ tags: [functional-analysis, hub]
 ## Used in (Functional Analysis)
 - [[§54 Schauder's Theorem#^thm-54-4|Theorem §54.4: Schauder's Theorem]]
 - [[§56 The Spectrum of the Transpose#^lem-56-1|Lemma §56.1: If M Has a Bounded Inverse, so Has M']]
-- [[§56 The Spectrum of the Transpose#^lem-56-3|Lemma §56.3: The Transpose of lambda I − M]]
+- [[§56 The Spectrum of the Transpose#^lem-56-3|Lemma §56.3: The Transpose of λ I − M]]
+- [[§58 The Spectrum of a Compact Operator#^cor-58-3|Corollary §58.3: Solvability of λ x − Kx = y for λ ≠ 0]]
 
 ## Connections
 - **How.** $\|M'\| \le \|M\|$ is one line: $|(M'\ell)(x)| = |\ell(Mx)| \le \|\ell\|\,\|M\|\,\|x\|$. The reverse writes $\|Mx\|$ as a maximum over functionals of norm $1$ ([[The Norm as a Maximum over the Dual]], a consequence of Hahn–Banach) and exchanges the two suprema. Technique: [[Functional Analysis Problem-Solving Techniques#^rem-t33|T33]].

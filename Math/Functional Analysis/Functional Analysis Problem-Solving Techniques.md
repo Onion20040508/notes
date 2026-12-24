@@ -600,9 +600,10 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 
 ^rem-t41
 
-> [!example] Example T41: Applications (Lecture 25)
+> [!example] Example T41: Applications (Lectures 25 and 27)
 > - $A'$ compact $\Rightarrow$ $A$ compact (Theorem [[§54 Schauder's Theorem#^thm-54-4|§54.4]], Step 2).
 > - $M'$ invertible $\Rightarrow$ $M$ invertible (Proposition [[§56 The Spectrum of the Transpose#^prop-56-2|§56.2]]): one-to-one and closed range from $M''$, onto by Hahn–Banach; hence $\sigma(M) = \sigma(M')$ (Theorem [[§56 The Spectrum of the Transpose#^thm-56-4|§56.4]]).
+> - $\dim N(T) \le \dim N(T')$ for $T = I - K$, $K$ compact (Lemma [[§57 The Fredholm Alternative#^lem-57-12|§57.12]]): apply the opposite inequality to $T'$, and embed $N(T)$ in $N(T'')$ by $i$.
 
 ^ex-t41
 
@@ -617,3 +618,29 @@ The pattern of the [[§5 Statement and Motivation#^thm-5-3|Hahn–Banach]] proof
 > - Compact operators into a Hilbert space are limits of operators of finite rank (Theorem [[§55 Approximation by Operators of Finite Rank#^thm-55-2|§55.2]]).
 
 ^ex-t42
+
+## Technique 43: Riesz's Lemma Along a Strict Chain of Closed Subspaces
+
+> [!remark] Remark: Strategy
+> To contradict compactness, produce a strictly monotone chain of closed subspaces, $Z_1 \subsetneq Z_2 \subsetneq \cdots$ or $Z_1 \supsetneq Z_2 \supsetneq \cdots$, that an operator respects. Riesz's lemma gives unit vectors $y_n \in Z_n$ at distance at least $\frac12$ from the neighbouring smaller subspace. Write the difference of two images as $y_n$ minus a vector of that smaller subspace; then the images stay at mutual distance at least $\frac12$, and no subsequence converges. What has to be checked each time: the chain is strict, its members are closed, and the operator moves $y_n$ only by a vector of the smaller subspace.
+
+^rem-t43
+
+> [!example] Example T43: Applications (Lectures 26 and 27)
+> - The unit ball of an infinite-dimensional space is not compact (Theorem [[§20 Compactness and the Unit Ball#^thm-20-5|§20.5]]): spans of $1, 2, 3, \ldots$ vectors, with the identity as the operator.
+> - $I - K$ one-to-one implies onto (Lemma [[§57 The Fredholm Alternative#^lem-57-6|§57.6]]): the ranges $R(T^n)$, a decreasing chain.
+> - A compact operator has only finitely many eigenvalues with $|\lambda| \ge a$ (Theorem [[§58 The Spectrum of a Compact Operator#^thm-58-2|§58.2]](3)): spans of eigenvectors, an increasing chain; the vectors $y_n / \lambda_n$ are bounded because $|\lambda_n| \ge a$.
+
+^ex-t43
+
+## Technique 44: Correct an Operator by One of Finite Rank
+
+> [!remark] Remark: Strategy
+> A theorem is known for operators that are one-to-one, and $T$ has a finite-dimensional null space. Split off the null space by a closed complement, $X = N(T) \oplus X_1$, with bounded coordinate functionals $\ell_i$, and add an operator of finite rank $Vx = \sum_i \ell_i(x)\, x_i$ that carries $N(T)$ one-to-one into a complement of $R(T)$. $T + V$ is one-to-one, and it stays in the class the theorem is about, because operators of finite rank are compact.
+
+^rem-t44
+
+> [!example] Example T44: Applications (Lecture 27)
+> - $\operatorname{codim} R(I - K) \le \dim N(I - K)$ for $K$ compact (Lemma [[§57 The Fredholm Alternative#^lem-57-11|§57.11]]).
+
+^ex-t44

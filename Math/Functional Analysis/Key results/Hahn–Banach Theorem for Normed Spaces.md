@@ -23,6 +23,7 @@ tags: [functional-analysis, hub]
 - [[§37 Separable Duals and Reflexive Spaces#^cor-37-13|Corollary §37.13: The Dual of a Subspace: Y' ≅ X'/Y^perp]]
 - [[§54 Schauder's Theorem#^prop-54-5|Proposition §54.5: The Transpose of an Operator of Finite Rank Has the Same Rank]]
 - [[§56 The Spectrum of the Transpose#^prop-56-2|Proposition §56.2: M is Invertible if and only if M' is]]
+- [[§57 The Fredholm Alternative#^lem-57-7|Lemma §57.7: A Finite-Dimensional Subspace Has a Closed Complement]]
 
 ## Connections
 - **How.** Apply the [[Hahn–Banach Theorem]] with $p(x) = \|\ell\|_Y \|x\|$, which is positive homogeneous and subadditive ([[Norms Are Gauges]]) and dominates $\ell$ on $Y$. The extension satisfies $L \le p$, and applying this to $-x$ gives $|L(x)| \le \|\ell\|_Y\|x\|$. Over $\mathbb{C}$ use the [[Complex Hahn–Banach Theorem]], whose hypothesis $p(ax) = |a|p(x)$ a norm satisfies.

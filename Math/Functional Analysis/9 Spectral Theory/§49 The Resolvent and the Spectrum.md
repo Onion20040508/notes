@@ -410,7 +410,7 @@ Why the range is not dense in $C[0,1]$: every $g$ in the range vanishes at $\lam
 
 > [!remark]- Connections
 > - Method: [[Functional Analysis Problem-Solving Techniques#^rem-t34|Technique 34]] (cut off near the singularity).
-> - The same operator on $L^2(\mathbb{R})$ has no eigenvectors: [[§59 Position Eigenstates and Continuous Resolutions#^prop-59-3|Prop. §59.3]].
+> - The same operator on $L^2(\mathbb{R})$ has no eigenvectors: [[§61 Position Eigenstates and Continuous Resolutions#^prop-61-3|Prop. §61.3]].
 
 ![[m556-48-5.svg]]
 
@@ -451,11 +451,11 @@ The spectrum of multiplication by $t$ is the interval $[0,1]$ of the values of $
 ^rem-49-4
 
 > [!remark] Remark: The Position Operator
-> In quantum mechanics multiplication by the coordinate on $L^2$ is the position operator ([[§59 Position Eigenstates and Continuous Resolutions|§59]], there on $L^2(\mathbb{R})$). Proposition [[§59 Position Eigenstates and Continuous Resolutions#^prop-59-3|§59.3]] of that section is the statement $\sigma_p(M) = \varnothing$. Example [[§49 The Resolvent and the Spectrum#^ex-49-4|§49.4]] says where the “position eigenvalues” of physics are: every $\lambda_0$ in the interval belongs to the spectrum, as a point of the continuous spectrum and not as an eigenvalue. The “eigenfunction” $\delta(t - \lambda_0)$ of the physics texts is not an element of $L^2$; what exists in $L^2$ are the approximate eigenvectors $\varphi_\varepsilon$ of Proposition [[§49 The Resolvent and the Spectrum#^prop-49-5|§49.5]], wave packets concentrated within $\varepsilon$ of $\lambda_0$.
+> In quantum mechanics multiplication by the coordinate on $L^2$ is the position operator ([[§61 Position Eigenstates and Continuous Resolutions|§61]], there on $L^2(\mathbb{R})$). Proposition [[§61 Position Eigenstates and Continuous Resolutions#^prop-61-3|§61.3]] of that section is the statement $\sigma_p(M) = \varnothing$. Example [[§49 The Resolvent and the Spectrum#^ex-49-4|§49.4]] says where the “position eigenvalues” of physics are: every $\lambda_0$ in the interval belongs to the spectrum, as a point of the continuous spectrum and not as an eigenvalue. The “eigenfunction” $\delta(t - \lambda_0)$ of the physics texts is not an element of $L^2$; what exists in $L^2$ are the approximate eigenvectors $\varphi_\varepsilon$ of Proposition [[§49 The Resolvent and the Spectrum#^prop-49-5|§49.5]], wave packets concentrated within $\varepsilon$ of $\lambda_0$.
 
 ^rem-49-5
 
 > [!remark]- Connections
-> - Companion chapter: [[§59 Position Eigenstates and Continuous Resolutions|§59]] (position has no eigenvectors; the spectral projections of position).
+> - Companion chapter: [[§61 Position Eigenstates and Continuous Resolutions|§61]] (position has no eigenvectors; the spectral projections of position).
 > - Physics: position eigenkets and continuous spectra, [[§C2.1 Continuous Spectra and Position Eigenkets]].
 

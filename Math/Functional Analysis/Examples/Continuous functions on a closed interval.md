@@ -34,6 +34,8 @@ The space $C[a,b]$ of continuous functions $f : [a,b] \to \mathbb{F}$, the first
 - A closed convex set in $C[0,1]$ with no point closest to $0$ ([[§45 Weak Sequential Compactness#^ex-45-4|§45]])
 - Multiplication by $t$ on $C[0,1]$: the spectrum is $[0,1]$, all of it residual ([[§49 The Resolvent and the Spectrum#^ex-49-3|§49]])
 - An integral operator with continuous kernel is compact on $C(\Omega)$ ([[§53 Integral Operators, Weak Convergence and Compact Embeddings#^ex-53-2|§53]])
+- An integral equation of the second kind on $C[0,1]$, by the Fredholm alternative ([[§57 The Fredholm Alternative#^ex-57-2|§57]])
+- The Volterra operator on $C[0,1]$: compact, spectrum $\{0\}$, no eigenvalues ([[§58 The Spectrum of a Compact Operator#^ex-58-2|§58]])
 
 ## $C[a,b]$ with the supremum norm is a Banach space
 ![[§12 Completeness#^thm-12-1]]
@@ -112,3 +114,9 @@ The space $C[a,b]$ of continuous functions $f : [a,b] \to \mathbb{F}$, the first
 
 ## An integral operator with continuous kernel is compact on $C(\Omega)$
 ![[§53 Integral Operators, Weak Convergence and Compact Embeddings#^ex-53-2]]
+
+## An integral equation of the second kind on $C[0,1]$, by the Fredholm alternative
+![[§57 The Fredholm Alternative#^ex-57-2]]
+
+## The Volterra operator on $C[0,1]$: compact, spectrum $\{0\}$, no eigenvalues
+![[§58 The Spectrum of a Compact Operator#^ex-58-2]]

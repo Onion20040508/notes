@@ -90,7 +90,7 @@ tags: [linear-algebra]
 *Uses:* [[§22 Orthogonal Complements and Minimization Problems#^ladr-6-52|6.52]], [[§23 Self-Adjoint and Normal Operators#^ladr-7-5|7.5]]
 
 > [!remark] Remark: Linear equations
-> (d) says $Tx=b$ is solvable iff $b\perp\nullsp T^*$: the 'Fredholm alternative' in finite dimensions.
+> (d) says $Tx=b$ is solvable iff $b\perp\nullsp T^*$: the 'Fredholm alternative' in finite dimensions; for $I-K$ with $K$ compact on a Banach space: [[The Fredholm Alternative]].
 
 > [!remark]- Connections
 > - Annihilator versions: [[§12 Duality#^ladr-3-128|3.128]], [[§12 Duality#^ladr-3-130|3.130]]. Dimension consequence: column rank = row rank again, via [[§27 Singular Value Decomposition#^ladr-7-64|7.64]](d).

@@ -263,7 +263,7 @@ in (7), (10) and (12). Powers states that all three are $0$ if any one of them i
 *Uses:* [[§18 Solutions of Linear Homogeneous Equations; the Wronskian#^thm-18-1|331 Thm. §18.1]], [[§7★ Green's Functions#^lem-7-2|§7.2]], [[§7★ Green's Functions#^thm-7-1|§7.1]], [[§3★ Nonhomogeneous Linear Equations#^thm-3-3|§3.3]]
 
 > [!remark]- Connections
-> - This is the infinite-dimensional analogue of a fact about square matrices and operators on a finite-dimensional space: $T$ is surjective (every $f$ has a solution) if and only if it is injective (the null space is $\{0\}$), [[§10 Invertibility and Isomorphisms#^ladr-3-65|LADR 3.65]] with [[§8 Null Spaces and Ranges#^ladr-3-15|LADR 3.15]]. For the boundary value problem, $T$ is $u \mapsto u'' + ku' + pu$ on functions satisfying (i), (ii), and $f \mapsto \int G(\cdot, z)f(z)\,dz$ is its inverse. The general statement for such operators is the Fredholm alternative.
+> - This is the infinite-dimensional analogue of a fact about square matrices and operators on a finite-dimensional space: $T$ is surjective (every $f$ has a solution) if and only if it is injective (the null space is $\{0\}$), [[§10 Invertibility and Isomorphisms#^ladr-3-65|LADR 3.65]] with [[§8 Null Spaces and Ranges#^ladr-3-15|LADR 3.15]]. For the boundary value problem, $T$ is $u \mapsto u'' + ku' + pu$ on functions satisfying (i), (ii), and $f \mapsto \int G(\cdot, z)f(z)\,dz$ is its inverse. The general statement for such operators is [[The Fredholm Alternative]].
 
 > [!example] Example §7.2: No Solution, or Infinitely Many
 > **(a)** The boundary value problem

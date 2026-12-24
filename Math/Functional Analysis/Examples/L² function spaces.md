@@ -19,13 +19,13 @@ The spaces $L^2(\Omega)$ with $(f, g) = \int_\Omega f\,\overline{g}\,dx$, the di
 - Fourier series converge in $L^2$, with Parseval's equality ([[§27 Orthonormal Sets and Bases#^cor-27-12|Cor. §27.12]])
 - $L^p(E)$, in particular $L^2(E)$, is [[§28 Existence of Orthonormal Bases and Separability#^def-28-1|separable]] ([[§29 Sequence and Function Spaces#^prop-29-5|§29]])
 - $(L^2)' = L^2$ by the Riesz representation theorem ([[§31 Dual Spaces#^ex-31-1|§31]])
-- Parity on $L^2[-1,1]$: the simplest resolution of the identity ([[§58 The Completeness Relation#^ex-58-1|§58.1]])
-- A particle on a ring: the Fourier basis as momentum eigenstates ([[§58 The Completeness Relation#^ex-58-2|§58.2]])
-- $L^2(\mathbb{R}^n)$ is separable, and every orthonormal basis of it is countably infinite ([[§59 Position Eigenstates and Continuous Resolutions#^thm-59-2|§59.2]])
-- Position has no eigenvectors in $L^2(\mathbb{R})$ ([[§59 Position Eigenstates and Continuous Resolutions#^prop-59-3|§59.3]])
-- Point evaluation is not bounded in the $L^2$ norm ([[§59 Position Eigenstates and Continuous Resolutions#^prop-59-4|§59.4]])
-- The spectral projections of position on $L^2(\mathbb{R}^n)$ ([[§59 Position Eigenstates and Continuous Resolutions#^prop-59-5|§59.5]])
-- The bound states of hydrogen are not complete in $L^2(\mathbb{R}^3)$ ([[§60 Bound States Need Not Be Complete꞉ Hydrogen#^cor-60-2|§60.2]])
+- Parity on $L^2[-1,1]$: the simplest resolution of the identity ([[§60 The Completeness Relation#^ex-60-1|§60.1]])
+- A particle on a ring: the Fourier basis as momentum eigenstates ([[§60 The Completeness Relation#^ex-60-2|§60.2]])
+- $L^2(\mathbb{R}^n)$ is separable, and every orthonormal basis of it is countably infinite ([[§61 Position Eigenstates and Continuous Resolutions#^thm-61-2|§61.2]])
+- Position has no eigenvectors in $L^2(\mathbb{R})$ ([[§61 Position Eigenstates and Continuous Resolutions#^prop-61-3|§61.3]])
+- Point evaluation is not bounded in the $L^2$ norm ([[§61 Position Eigenstates and Continuous Resolutions#^prop-61-4|§61.4]])
+- The spectral projections of position on $L^2(\mathbb{R}^n)$ ([[§61 Position Eigenstates and Continuous Resolutions#^prop-61-5|§61.5]])
+- The bound states of hydrogen are not complete in $L^2(\mathbb{R}^3)$ ([[§62 Bound States Need Not Be Complete꞉ Hydrogen#^cor-62-2|§62.2]])
 - The Radon–Nikodym theorem, from the Riesz representation theorem in $L^2(\mu + \nu)$ ([[§35 Measures and the Radon–Nikodym Theorem#^thm-35-1|§35]])
 - $\sin(mx) \rightharpoonup 0$ in $L^2[0, 2\pi]$ ([[§43 Weak Convergence#^ex-43-2|§43]])
 - Multiplication by $t$ on $L^2[0,1]$: the spectrum is $[0,1]$, all of it continuous ([[§49 The Resolvent and the Spectrum#^ex-49-4|§49]])
@@ -65,25 +65,25 @@ The spaces $L^2(\Omega)$ with $(f, g) = \int_\Omega f\,\overline{g}\,dx$, the di
 ![[§31 Dual Spaces#^ex-31-1]]
 
 ## Parity on $L^2[-1,1]$: the simplest resolution of the identity
-![[§58 The Completeness Relation#^ex-58-1]]
+![[§60 The Completeness Relation#^ex-60-1]]
 
 ## A particle on a ring: the Fourier basis as momentum eigenstates
-![[§58 The Completeness Relation#^ex-58-2]]
+![[§60 The Completeness Relation#^ex-60-2]]
 
 ## $L^2(\mathbb{R}^n)$ is separable, and every orthonormal basis of it is countably infinite
-![[§59 Position Eigenstates and Continuous Resolutions#^thm-59-2]]
+![[§61 Position Eigenstates and Continuous Resolutions#^thm-61-2]]
 
 ## Position has no eigenvectors in $L^2(\mathbb{R})$
-![[§59 Position Eigenstates and Continuous Resolutions#^prop-59-3]]
+![[§61 Position Eigenstates and Continuous Resolutions#^prop-61-3]]
 
 ## Point evaluation is not bounded in the $L^2$ norm
-![[§59 Position Eigenstates and Continuous Resolutions#^prop-59-4]]
+![[§61 Position Eigenstates and Continuous Resolutions#^prop-61-4]]
 
 ## The spectral projections of position on $L^2(\mathbb{R}^n)$
-![[§59 Position Eigenstates and Continuous Resolutions#^prop-59-5]]
+![[§61 Position Eigenstates and Continuous Resolutions#^prop-61-5]]
 
 ## The bound states of hydrogen are not complete in $L^2(\mathbb{R}^3)$
-![[§60 Bound States Need Not Be Complete꞉ Hydrogen#^cor-60-2]]
+![[§62 Bound States Need Not Be Complete꞉ Hydrogen#^cor-62-2]]
 
 ## The Radon–Nikodym theorem, from the Riesz representation theorem in $L^2(\mu + \nu)$
 ![[§35 Measures and the Radon–Nikodym Theorem#^thm-35-1]]

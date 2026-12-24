@@ -191,7 +191,7 @@ tags: [linear-algebra]
 
 > [!remark]- Connections
 > - This proof uses only $V=U\oplus U^\perp$ for $U=\nullsp\varphi$, which is why it generalizes to Hilbert spaces (closed subspaces).
-> - Hilbert-space version: [[§57 Bras, Kets, and the Riesz Map#^thm-57-1|556 Thm. §57.1]], where the Riesz map is a conjugate-linear isometric bijection onto the dual.
+> - Hilbert-space version: [[§59 Bras, Kets, and the Riesz Map#^thm-59-1|556 Thm. §59.1]], where the Riesz map is a conjugate-linear isometric bijection onto the dual.
 
 > [!theorem] Theorem 6.61: Minimizing distance to a subspace
 > Let $U$ be a finite-dimensional subspace of $V$, $v\in V$, $u\in U$. Then

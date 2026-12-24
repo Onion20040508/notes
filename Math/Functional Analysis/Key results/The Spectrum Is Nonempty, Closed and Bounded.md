@@ -15,7 +15,7 @@ tags: [functional-analysis, hub]
 - [[§36 Duality in Normed Spaces#^cor-36-3|Corollary §36.3: Bounded Functionals Separate Points]]
 - [[§48 Weak and Strong Analyticity#^prop-48-1|Proposition §48.1: Strongly Analytic Functions are Weakly Analytic]]
 - [[§50 Elementary Spectral Theory#^lem-50-2|Lemma §50.2: Inverses, Products and Commuting Factors]]
-- [[§50 Elementary Spectral Theory#^prop-50-6|Proposition §50.6: The Resolvent Set is Open and Contains ∣lambda∣ > ∣M∣]]
+- [[§50 Elementary Spectral Theory#^prop-50-6|Proposition §50.6: The Resolvent Set is Open and Contains ∣λ∣ > ∣M∣]]
 - [[§50 Elementary Spectral Theory#^lem-50-7|Lemma §50.7: The First Resolvent Identity]]
 - [[§50 Elementary Spectral Theory#^prop-50-8|Proposition §50.8: The Resolvent is Analytic]]
 

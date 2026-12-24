@@ -1,0 +1,7 @@
+%% Figure from MATH 556 notes, section 57. board sketch (Lectures 26-27).
+\begin{tikzpicture}[>=stealth]
+    \node (a) at (0,0) {$X \ \cong$}; \node[red!70!black] (n) at (1.5,0) {$N(T)$}; \node at (2.6,0) {$\oplus$}; \node[blue!60!black] (q) at (3.9,0) {$X/N(T)$};
+    \node (b) at (0,-1.7) {$X \ \cong$}; \node[red!70!black] (c) at (1.5,-1.7) {$X/R(T)$}; \node at (2.6,-1.7) {$\oplus$}; \node[blue!60!black] (r) at (3.9,-1.7) {$R(T)$};
+    \draw[->, thick, red!70!black] (n) -- node[left, font=\scriptsize] {$V$} (c);
+    \draw[->, thick, blue!60!black] (q) -- node[right, font=\scriptsize] {$T$} (r);
+\end{tikzpicture}

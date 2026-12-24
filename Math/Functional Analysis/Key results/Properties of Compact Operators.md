@@ -22,6 +22,9 @@ tags: [functional-analysis, hub]
 - [[§52 Compact Operators#^cor-52-8|Corollary §52.8: A Compact Operator on an Infinite-Dimensional Space Has No Bounded Inverse]]
 - [[§53 Integral Operators, Weak Convergence and Compact Embeddings#^prop-53-3|Proposition §53.3: Compact Operators Turn Weak Convergence into Strong Convergence]]
 - [[§53 Integral Operators, Weak Convergence and Compact Embeddings#^prop-53-6|Proposition §53.6: An Interpolation Inequality for a Compact Embedding]]
+- [[§57 The Fredholm Alternative#^lem-57-6|Lemma §57.6: If I − K is One-to-One, it is Onto]]
+- [[§57 The Fredholm Alternative#^lem-57-11|Lemma §57.11: The Codimension of the Range is at Most the Dimension of the Null Space]]
+- [[§58 The Spectrum of a Compact Operator#^thm-58-2|Theorem §58.2: The Riesz–Schauder Theorem]]
 
 ## Connections
 - **What it says.** A compact operator ([[§52 Compact Operators#^def-52-2|Def. §52.2]]) is bounded; compact operators form a linear subspace of $\mathcal{L}(X, Y)$ that is closed in the operator norm; a product of a compact operator with a bounded one, on either side, is compact.

@@ -15,7 +15,7 @@ tags: [functional-analysis, hub]
 - [[§49 The Resolvent and the Spectrum#^def-49-1|Definition §49.1: Resolvent Set]]
 - [[§49 The Resolvent and the Spectrum#^def-49-3|Definition §49.3: Spectrum]]
 - [[§56 The Spectrum of the Transpose#^prop-56-2|Proposition §56.2: M is Invertible if and only if M' is]]
-- [[§56 The Spectrum of the Transpose#^lem-56-3|Lemma §56.3: The Transpose of lambda I − M]]
+- [[§56 The Spectrum of the Transpose#^lem-56-3|Lemma §56.3: The Transpose of λ I − M]]
 
 ## Used in (Functional Analysis)
 - [[§56 The Spectrum of the Transpose#^ex-56-1|Example §56.1: The Spectrum of the Right Shift on ell²]]

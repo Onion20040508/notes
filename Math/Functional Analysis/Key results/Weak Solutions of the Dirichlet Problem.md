@@ -12,6 +12,7 @@ tags: [functional-analysis, hub]
 
 ## Its proof uses
 - [[§16 Means and Young's Inequality#^prop-16-1|Proposition §16.1: Cauchy–Schwarz in ℝⁿ]]
+- [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Definition §23.1: Hilbert Space]]
 - [[§23 Cauchy–Schwarz and the Induced Norm#^thm-23-1|Theorem §23.1: Cauchy–Schwarz]]
 - [[§26 Bounded Linear Functionals and the Riesz Representation Theorem#^def-26-1|Definition §26.1: Bounded Linear Functional]]
 - [[§31 Dual Spaces#^def-31-1|Definition §31.1: Dual Space]]

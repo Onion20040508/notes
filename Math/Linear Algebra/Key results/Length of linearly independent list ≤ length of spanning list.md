@@ -21,7 +21,7 @@ tags: [linear-algebra, hub]
 - [[§36 Alternating Multilinear Forms#^ladr-9-29|9.29 No nonzero alternating m-linear forms for m > dim V]]
 
 ## Used in (Functional Analysis)
-- [[§59 Position Eigenstates and Continuous Resolutions#^thm-59-2|Theorem §59.2: L²(ℝⁿ) is Separable]]
+- [[§61 Position Eigenstates and Continuous Resolutions#^thm-61-2|Theorem §61.2: L²(ℝⁿ) is Separable]]
 
 ## Used in (Group Theory)
 - [[§71 The Character Table#^cor-71-9|Corollary §71.9: At Most as Many Simple Representations as Conjugacy Classes]]

@@ -25,6 +25,7 @@ tags: [functional-analysis, hub]
 ## Used in (Functional Analysis)
 - [[§2 Quotient Spaces and Complements#^cor-2-8|Corollary §2.8: A Complement is a Model of the Quotient]]
 - [[§2 Quotient Spaces and Complements#^cor-2-9|Corollary §2.9: Orthogonal Complement (inner products; later)]]
+- [[§57 The Fredholm Alternative#^prop-57-1|Proposition §57.1: Solvability for a Square Matrix]]
 
 ## Connections
 - **How.** Fix a complement W ([[Every Subspace Has a Complement]]). Decompose x = w + y uniquely ([[§2 Quotient Spaces and Complements#^lem-2-6|§2.6]], [[Functional Analysis Problem-Solving Techniques#^rem-t2|Technique 2]]) and send x ↦ ([w], y). Linearity follows from uniqueness of the decomposition ([[Functional Analysis Problem-Solving Techniques#^rem-t4|Technique 4]]). Surjectivity replaces a representative by its W-component ([[Functional Analysis Problem-Solving Techniques#^rem-t1|Technique 1]]).

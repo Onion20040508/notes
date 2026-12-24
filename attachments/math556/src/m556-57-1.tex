@@ -1,0 +1,23 @@
+%% Figure from MATH 556 notes, section 57. ADDED (not from lecture).
+\begin{tikzpicture}[>=stealth]
+    \begin{scope}
+        \draw[thick, fill=blue!4] (0,0) ellipse (3.5 and 1.9);
+        \draw[thick, fill=blue!10] (0.45,0) ellipse (2.7 and 1.45);
+        \draw[thick, fill=blue!17] (0.9,0) ellipse (1.9 and 1.02);
+        \draw[thick, fill=blue!26] (1.35,0) ellipse (1.1 and 0.6);
+        \node[font=\scriptsize] at (-2.85,0.1) {$X$};
+        \node[font=\scriptsize] at (-1.6,0.15) {$R(T)$};
+        \node[font=\scriptsize] at (-0.38,0.15) {$R(T^2)$};
+        \node[font=\scriptsize] at (1.35,0.22) {$R(T^3)$};
+        \node[font=\scriptsize] at (1.5,-0.2) {$\cdots$};
+        \fill[red!70!black] (-1.6,-0.25) circle (1.7pt) node[below, font=\scriptsize] {$y_1$};
+        \fill[red!70!black] (-0.38,-0.2) circle (1.7pt) node[below, font=\scriptsize] {$y_2$};
+    \end{scope}
+    \begin{scope}[shift={(7.6,-0.7)}]
+        \draw[thick, blue!60!black] (-2.6,0) -- (2.6,0) node[right, font=\scriptsize] {$R(T^{n+1})$};
+        \fill[red!70!black] (0,1.5) circle (1.7pt) node[above, font=\scriptsize] {$y_n$};
+        \draw[<->, densely dotted] (0,1.42) -- (0,0.06) node[midway, right, font=\scriptsize] {$\ge \frac12$};
+        \fill[blue!60!black] (-1.5,0) circle (1.7pt) node[below, font=\scriptsize] {$y_m + T y_n - T y_m$};
+        \draw[red!70!black, thick] (-1.5,0) -- (0,1.5) node[midway, left, font=\scriptsize] {$\|K y_n - K y_m\|\ $};
+    \end{scope}
+\end{tikzpicture}

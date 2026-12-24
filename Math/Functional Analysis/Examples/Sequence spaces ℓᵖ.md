@@ -41,6 +41,8 @@ For $1 \le p \le \infty$, $\ell^p$ is the space of sequences $a = (a_1, a_2, \ld
 - The transpose of the right shift on $\ell^1$ is the left shift on $\ell^\infty$; a diagonal operator on $\ell^2$ is its own transpose ([[§47 The Transpose#^ex-47-1|§47]])
 - The coordinate projections on $\ell^2$ are compact and converge strongly to the identity, which is not compact ([[§52 Compact Operators#^ex-52-4|§52]])
 - The bilateral shift on $\ell^2(\mathbb{Z})$ has the unit circle as its spectrum ([[§56 The Spectrum of the Transpose#^ex-56-2|§56]])
+- The shifts on $\ell^2$ are not of the form $I - K$ with $K$ compact ([[§57 The Fredholm Alternative#^ex-57-1|§57]])
+- The spectrum of a compact diagonal operator on $\ell^2$: its entries and $0$ ([[§58 The Spectrum of a Compact Operator#^ex-58-1|§58]])
 
 ## The completion is complete by the plan of the $\ell^p$ proof, with a diagonal candidate
 ![[§13 The Completion of a Normed Space#^rem-13-2]]
@@ -142,3 +144,9 @@ For $1 \le p \le \infty$, $\ell^p$ is the space of sequences $a = (a_1, a_2, \ld
 
 ## The bilateral shift on $\ell^2(\mathbb{Z})$ has the unit circle as its spectrum
 ![[§56 The Spectrum of the Transpose#^ex-56-2]]
+
+## The shifts on $\ell^2$ are not of the form $I - K$ with $K$ compact
+![[§57 The Fredholm Alternative#^ex-57-1]]
+
+## The spectrum of a compact diagonal operator on $\ell^2$: its entries and $0$
+![[§58 The Spectrum of a Compact Operator#^ex-58-1]]

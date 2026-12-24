@@ -223,8 +223,8 @@ The course moves through four stages of structure: pure algebra, with no topolog
     \item \textbf{Convexity}: convex sets correspond to positive homogeneous subadditive functions through the gauge; a norm is the gauge of its unit ball; in a Hilbert space a closed convex set has closest points; in a normed space bounded functionals separate closed convex sets from points, which gives Mazur's theorem and closest points in reflexive spaces.
     \item \textbf{Completeness}: limits must be produced, not assumed --- the completion, the Banach spaces $\ell^p$ and $L^p$, the convergence of orthonormal expansions, and then Baire's theorem with its consequences for maps: the open mapping, closed graph and uniform boundedness theorems.
     \item \textbf{Dimension}: what survives from finite dimensions and what fails --- only finite sums in a bare linear space, equivalence of all norms in finite dimensions, countable orthonormal bases, and operators of finite rank, whose limits are the compact operators into a Hilbert space.
-    \item \textbf{Compactness}: the unit ball of an infinite-dimensional space is not compact; weak and weak-$*$ convergence recover convergent subsequences (Helly, Eberlein), and compact operators are those that restore compactness, together with their transposes (Schauder).
-    \item \textbf{Invertibility}: when $Mx = y$ can be solved stably --- Banach's inverse mapping theorem, the Neumann series, the resolvent and the spectrum, the spectral radius, and the spectrum of the transpose.
+    \item \textbf{Compactness}: the unit ball of an infinite-dimensional space is not compact; weak and weak-$*$ convergence recover convergent subsequences (Helly, Eberlein), and compact operators are those that restore compactness, together with their transposes (Schauder); for them linear equations and spectra are as in finite dimensions (Fredholm, Riesz--Schauder).
+    \item \textbf{Invertibility}: when $Mx = y$ can be solved stably --- Banach's inverse mapping theorem, the Neumann series, the resolvent and the spectrum, the spectral radius, the spectrum of the transpose, and for compact operators the Fredholm alternative and the Riesz--Schauder theorem.
 \end{itemize}
 The line under each section heading records its stage and thread. Chapter~\ref{ch:qm} is a companion, not course material: it translates the results into the language of quantum mechanics.
 
@@ -262,7 +262,7 @@ The line under each section heading records its stage and thread. Chapter~\ref{c
     \node[box4] (k4) at (13.2,-6.15) {Baire (Thm~\ref{thm:baire}); open mapping, closed graph, uniform boundedness (Thms~\ref{thm:open-mapping}, \ref{thm:closed-graph}, \ref{thm:ubp})};
     % invertibility
     \node[lab] at (-0.3,-8.2) {Invertibility};
-    \node[box4] (i4) at (13.2,-8.2) {inverse mapping (Thm~\ref{thm:banach-inverse}); spectrum, spectral radius (Thms~\ref{thm:spectrum-compact}, \ref{thm:spectral-radius}); $\sigma(M') = \sigma(M)$ (Thm~\ref{thm:spectrum-transpose})};
+    \node[box4] (i4) at (13.2,-8.2) {inverse mapping (Thm~\ref{thm:banach-inverse}); spectrum, spectral radius (Thms~\ref{thm:spectrum-compact}, \ref{thm:spectral-radius}); $\sigma(M') = \sigma(M)$ (Thm~\ref{thm:spectrum-transpose}); $I - K$, $K$ compact (Thms~\ref{thm:fredholm}, \ref{thm:riesz-schauder})};
     % dimension
     \node[lab] at (-0.3,-10.25) {Dimension};
     \node[box] (d1) at (2.55,-10.25) {only finite sums (\S\ref{subsec:span})};
@@ -13854,7 +13854,7 @@ The spectrum of the left shift is a whole disk, and it has uncountably many eige
 \chapter{Compact Operators}\label{ch:compact}
 
 %% >>> ADDED: chapter introduction (Claude)
-\textit{Lectures 24--25.} A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm. \ref{sec:compact-integral} gives the examples that need the Arzel\`a--Ascoli theorem, integral operators with continuous kernel and the compact inclusion $C^1 \subset C$, proves that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence, and derives Ehrling's inequality for compact embeddings. \ref{sec:schauder} proves Schauder's theorem: an operator is compact if and only if its transpose is. \ref{sec:finite-rank-approx} shows that into a Hilbert space every compact operator is a limit of operators of finite rank, which fails in general Banach spaces. \ref{sec:spectrum-transpose} shows that an operator and its transpose have the same spectrum, in preparation for the spectral theory of compact operators.
+\textit{Lectures 24--27.} A matrix maps bounded sets to bounded sets of a finite-dimensional space, and there bounded sequences have convergent subsequences. On an infinite-dimensional Banach space a bounded operator need not do this; the identity does not (Theorem~\ref{thm:ball-noncompact}). The compact operators are the ones that do: they map every bounded sequence to a sequence with a convergent subsequence. They are bounded, they form a closed linear subspace of $\mathcal{L}(X, Y)$, and they stay compact when multiplied by bounded operators. \ref{sec:compact-operators} sets up the notion: precompact sets, operators of finite rank and their limits in the operator norm. \ref{sec:compact-integral} gives the examples that need the Arzel\`a--Ascoli theorem, integral operators with continuous kernel and the compact inclusion $C^1 \subset C$, proves that a compact operator turns weak convergence (Chapter~\ref{ch:weak}) into strong convergence, and derives Ehrling's inequality for compact embeddings. \ref{sec:schauder} proves Schauder's theorem: an operator is compact if and only if its transpose is. \ref{sec:finite-rank-approx} shows that into a Hilbert space every compact operator is a limit of operators of finite rank, which fails in general Banach spaces. \ref{sec:spectrum-transpose} shows that an operator and its transpose have the same spectrum. The last two sections contain the spectral theory of compact operators: by the Fredholm alternative (\ref{sec:fredholm}) the equation $x - Kx = y$ with $K$ compact behaves like a square system of linear equations, and by the Riesz--Schauder theorem (\ref{sec:riesz-schauder}) the spectrum of $K$ consists of $0$ and of eigenvalues of finite multiplicity that can accumulate only at $0$.
 %% <<< END ADDED
 
 % ============================================================================
@@ -14816,7 +14816,7 @@ This is P.~Enflo's solution of the approximation problem (Acta Math.\ 130 (1973)
 
 \roadmark{Stage: maps}{Thread: invertibility $\times$ functionals. $M$ is invertible if and only if $M'$ is, so $\sigma(M) = \sigma(M')$. The way back from $M'$ to $M$ goes through $M''$ (injective, closed range) and Hahn--Banach (onto). The parts of the spectrum need not agree: for the shifts, eigenvalues of one are residual spectrum of the other.}
 
-\textit{Lecture 25 (Thu Dec 3), third part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax \S20.1 and \S20.2. The spectral theory of compact operators (Lax \S21.2, Thm~8; not yet in these notes) compares a compact operator with its transpose, and this section supplies the comparison of the spectra.}
+\textit{Lecture 25 (Thu Dec 3), third part. Source: handwritten notes of the lecture; there is no recording. The steps that the notes leave out, and the items marked as such, are filled in. The section was checked against Lax \S20.1 and \S20.2. The spectral theory of compact operators (\ref{sec:fredholm} and \ref{sec:riesz-schauder}) compares a compact operator with its transpose as well.}
 
 \subsection{Invertibility Passes Between $M$ and $M'$}
 
@@ -15077,6 +15077,606 @@ Compared with the one-sided shifts of Example~\ref{ex:right-shift-spectrum}, the
 %% <<< END ADDED
 
 % ============================================================================
+% SECTION: THE FREDHOLM ALTERNATIVE (Lectures 26 and 27, first half)
+% Lecture 26 (2026-12-08) and Lecture 27 (2026-12-10). Source: 29 photographs of the board (Week 15, IMG 775--806), no recording.
+% Lecture 26: the question, the theorem, Lemmas 1--4, codimension, Lemmas 5.1, 5.2 and the idea of Lemma 5; Lecture 27: Lemma 5.3, Lemmas 5, 6, 7.
+% Checked against Lax 21.1 Thms 4, 5 and 21.2 Thm 8 (read in the book).
+% ============================================================================
+
+\section{The Fredholm Alternative}\label{sec:fredholm}
+
+\roadmark{Stage: maps}{Thread: compactness $\times$ invertibility. If $K$ is compact, the equation $(I - K)x = y$ behaves like a square system of linear equations: one-to-one and onto are the same, and $y$ only has to satisfy finitely many linear conditions.}
+
+\textit{Lectures 26 (Tue Dec 8) and 27 (Thu Dec 10), first half. Source: photographs of the board; there is no recording. The steps that the board leaves out, and the items marked as such, are filled in. The section was checked against Lax \S21.1 and \S21.2. In the lecture the theorem is stated first and proved through seven lemmas; here the lemmas come first and the theorem collects them.}
+
+\subsection{The Question, and the Answer for Square Matrices}
+
+The question is which $y$ make the equation $Tx = y$ solvable, that is, what the range $R(T)$ is. For a square matrix linear algebra gives a complete answer.
+
+\begin{propbox}[{{Solvability for a Square Matrix}}]\boxlabel{prop:fredholm-matrix}
+Let $T : \mathbb{R}^n \to \mathbb{R}^n$ be linear, with transpose $T'$. Then
+\begin{enumerate}[label=(\arabic*)]
+    \item $R(T) = {}^\perp N(T')$;
+    \item $N(T) = \{0\}$ if and only if $R(T) = \mathbb{R}^n$;
+    \item $\dim N(T) = \dim N(T')$.
+\end{enumerate}
+\srcline{Lecture 26}
+\end{propbox}
+
+\begin{proof}
+(1) $R(T)^\perp = N(T')$ (Theorem~\ref{thm:kernel-range}(2)), and $R(T)$ is closed, being finite-dimensional (Corollary~\ref{cor:findim-closed}). So $R(T) = {}^\perp\bigl( R(T)^\perp \bigr) = {}^\perp N(T')$ (Corollary~\ref{cor:closure-range}(1)).
+
+(2) By Theorem~\ref{thm:quotient-iso} and Theorem~\ref{thm:induced-map}(2), $n = \dim N(T) + \dim \bigl( \mathbb{R}^n / N(T) \bigr) = \dim N(T) + \dim R(T)$. So $\dim N(T) = 0$ exactly when $\dim R(T) = n$, that is, when $R(T) = \mathbb{R}^n$.
+
+(3) %% FILL-IN: the count (the board only states (3)).
+Let $r = \dim R(T)$, let $f_1, \ldots, f_r$ be a basis of $R(T)$, and extend it to a basis $f_1, \ldots, f_n$ of $\mathbb{R}^n$. A functional $\ell = \sum_k c_k \varepsilon_k$, written in the coordinate functionals $\varepsilon_k$ of this basis, vanishes on $R(T)$ exactly when $c_1 = \cdots = c_r = 0$. So $\dim N(T') = \dim R(T)^\perp = n - r$, which is $\dim N(T)$ by the count in (2).
+\end{proof}
+
+In an infinite-dimensional space all three can fail for a bounded operator: (1) when the range is not closed, (2) and (3) for the shifts on $\ell^2$ (Example~\ref{ex:fredholm-shifts} below). The goal of this section is Theorem~\ref{thm:fredholm}: they hold for $T = I - K$ with $K$ compact. Throughout the section, $X$ is a Banach space, $K \in \mathcal{C}(X, X)$ is a compact operator (Definition~\ref{def:compact-operator}), and $T = I - K$.
+
+\subsection{The Null Space and the Range of \texorpdfstring{$I - K$}{I - K}}
+
+\begin{lembox}[{{The Null Space of $I - K$ is Finite-Dimensional}}]\boxlabel{lem:fredholm-null}
+Let $X$ be a Banach space, $K \in \mathcal{C}(X, X)$ and $T = I - K$. Then $\dim N(T) < \infty$.
+\srcline{Lecture 26}
+\laxref{\S21.1, Thm~4(i)}
+\end{lembox}
+
+\begin{proof}
+$N(T)$ is a closed subspace of $X$ (Theorem~\ref{thm:induced-map}(1)), hence a Banach space. Suppose $\dim N(T) = \infty$. Then the unit ball of $N(T)$ is not precompact (Example~\ref{ex:ball-precompact}(2)): there is a sequence $\{x_n\}_{n=1}^\infty$ in $N(T)$ with $\|x_n\| < 1$ and no convergent subsequence. Since $T x_n = 0$,
+\[
+x_n = K x_n \qquad \text{for all } n .
+\]
+But $K$ is compact and $\{x_n\}$ is bounded, so $\{K x_n\}$ has a convergent subsequence (Definition~\ref{def:compact-operator}), and $\{K x_n\} = \{x_n\}$: a contradiction.
+\end{proof}
+
+\begin{lembox}[{{A Lower Bound for $I - K$ Modulo its Null Space}}]\boxlabel{lem:fredholm-lower-bound}
+Let $X$ be a Banach space, $K \in \mathcal{C}(X, X)$ and $T = I - K$. There is a constant $a > 0$ such that for all $x \in X$
+\[
+\|Tx\| \ge a \inf_{z \in N(T)} \|x - z\| = a\, \bigl\| [x] \bigr\| , \qquad [x] \in X / N(T) ,
+\]
+with the quotient norm of Theorem~\ref{thm:quotient-norm}.
+\srcline{Lecture 26}
+\laxref{\S21.1, in the proof of Thm~4(iii)}
+\end{lembox}
+
+\begin{proof}
+Suppose not. Then for every $n$ the constant $a = \frac1n$ fails: there is $x_n \in X$ with $\|T x_n\| < \frac1n \|[x_n]\|$. In particular $\|[x_n]\| > 0$, and dividing $x_n$ by $\|[x_n]\|$ we may assume
+\[
+\bigl\| [x_n] \bigr\| = \inf_{z \in N(T)} \|x_n - z\| = 1 , \qquad \|T x_n\| < \tfrac1n .
+\]
+
+\emph{Bounded representatives.} By the definition of the infimum there is $x_n' \in [x_n]$ with $\|x_n'\| \le 2$. Since $x_n' - x_n \in N(T)$, $T x_n' = T x_n$, so $\|T x_n'\| < \frac1n$.
+
+\emph{A convergent subsequence.} $\{x_n'\}$ is bounded and $K$ is compact, so there is a subsequence with $K x_{n_j}' \to z_0$ for some $z_0 \in X$. Since $T = I - K$,
+\[
+x_{n_j}' = T x_{n_j}' + K x_{n_j}' \longrightarrow 0 + z_0 = z_0 \qquad (j \to \infty) .
+\]
+$K$ is continuous, so $K x_{n_j}' \to K z_0$ as well, and by uniqueness of limits $K z_0 = z_0$, that is, $z_0 \in N(T)$.
+
+\emph{Contradiction.} As $z_0 \in N(T)$ and $[x_{n_j}'] = [x_{n_j}]$,
+\[
+\|x_{n_j}' - z_0\| \ge \inf_{z \in N(T)} \|x_{n_j}' - z\| = \bigl\| [x_{n_j}] \bigr\| = 1 \qquad \text{for every } j ,
+\]
+while the left side tends to $0$.
+\end{proof}
+
+%% >>> ADDED: remark (Claude commentary)
+\begin{rembox}[The Lower Bound and the Induced Map]\label{rem:fredholm-lower-bound}
+Let $T_0 : X / N(T) \to R(T)$, $T_0 [x] = Tx$, be the induced map of Theorem~\ref{thm:induced-map}, which is one-to-one and onto. The lemma says $\|T_0 [x]\| \ge a \|[x]\|$: the inverse $T_0^{-1} : R(T) \to X/N(T)$ is bounded, with norm at most $\frac1a$. If $R(T)$ were already known to be closed, hence a Banach space, this would follow from Banach's inverse mapping theorem (Theorem~\ref{thm:banach-inverse}). Here the order is reversed: compactness gives the bound, and the bound gives that $R(T)$ is closed.
+\end{rembox}
+%% <<< END ADDED
+
+%% >>> ADDED: lemma (not from lecture; used in the lecture's proof that R(T) is closed)
+\begin{lembox}[{{The Quotient of a Banach Space is a Banach Space}}]\boxlabel{lem:quotient-banach}
+Let $X$ be a Banach space and $Y$ a closed linear subspace. Then $X/Y$ with the quotient norm (Theorem~\ref{thm:quotient-norm}) is a Banach space.
+\srcline{not from lecture · filled in}
+\end{lembox}
+
+\begin{proof}
+Let $\{[x_n]\}$ be a Cauchy sequence in $X/Y$. Choose a subsequence with $\|[x_{n_{k+1}}] - [x_{n_k}]\| < 2^{-k}$ for $k = 1, 2, \ldots$. We choose $u_k \in [x_{n_k}]$ with $\|u_{k+1} - u_k\| < 2^{-k}$, one after the other: let $u_1 = x_{n_1}$; given $u_k$, the class $[x_{n_{k+1}}] - [u_k]$ has norm less than $2^{-k}$, so by the definition of the quotient norm it contains a vector $v$ with $\|v\| < 2^{-k}$, and $u_{k+1} = u_k + v \in [x_{n_{k+1}}]$. For $m > k$, $\|u_m - u_k\| \le \sum_{i=k}^{m-1} 2^{-i} < 2^{1-k}$, so $\{u_k\}$ is Cauchy in $X$ and converges to some $u \in X$. Then
+\[
+\bigl\| [x_{n_k}] - [u] \bigr\| = \bigl\| [u_k - u] \bigr\| \le \|u_k - u\| \to 0 .
+\]
+So the Cauchy sequence $\{[x_n]\}$ has a subsequence converging to $[u]$, and therefore converges to $[u]$ itself.
+\end{proof}
+%% <<< END ADDED
+
+\begin{lembox}[{{The Range of $I - K$ is Closed}}]\boxlabel{lem:fredholm-closed}
+Let $X$ be a Banach space, $K \in \mathcal{C}(X, X)$ and $T = I - K$. Then $R(T)$ is closed.
+\srcline{Lecture 26}
+\laxref{\S21.1, Thm~4(iii)}
+\end{lembox}
+
+\begin{proof}
+Let $x_n \in X$ with $T x_n \to y$ in $X$. \emph{What has to be shown:} $y = T x_0$ for some $x_0 \in X$.
+
+\textbf{Step 1: $\{[x_n]\}$ is Cauchy in $X/N(T)$.} By Lemma~\ref{lem:fredholm-lower-bound}, applied to $x_n - x_m$,
+\[
+\|T x_n - T x_m\| \ge a\, \bigl\| [x_n] - [x_m] \bigr\| .
+\]
+$\{T x_n\}$ converges, so it is Cauchy, and hence so is $\{[x_n]\}$.
+
+\textbf{Step 2: the limit.} $N(T)$ is closed, so $X/N(T)$ is a Banach space (Lemma~\ref{lem:quotient-banach}), and there is $x_0 \in X$ with $[x_n] \to [x_0]$. The induced map $T_0 [x] = Tx$ is well defined and bounded, with $\|T_0\| = \|T\|$ (Theorem~\ref{thm:induced-map}(2)). So $T x_n = T_0 [x_n] \to T_0 [x_0] = T x_0$, and by uniqueness of limits $y = T x_0 \in R(T)$.
+\end{proof}
+
+\subsection{One-to-One Implies Onto}
+
+\begin{lembox}[{{If $I - K$ is One-to-One, it is Onto}}]\boxlabel{lem:fredholm-injective-onto}
+Let $X$ be a Banach space, $K \in \mathcal{C}(X, X)$ and $T = I - K$. If $N(T) = \{0\}$, then $R(T) = X$.
+\srcline{Lecture 26}
+\laxref{\S21.1, Thm~5 (the case $\dim N_T = 0$)}
+\end{lembox}
+
+\begin{proof}
+Suppose $N(T) = \{0\}$ but $R(T) \subsetneq X$. Write $T^0 = I$, so $R(T^0) = X$.
+
+\textbf{Claim 1: $R(T^{n+1}) \subsetneq R(T^n)$ for every $n \ge 0$.} The inclusion holds because $T^{n+1} x = T^n (Tx)$. Suppose $R(T^{n+1}) = R(T^n)$ for some $n$, and let $z \in X$. Then $T^n z \in R(T^{n+1})$: there is $x \in X$ with $T^{n+1} x = T^n z$, that is, $T^n (Tx - z) = 0$. Since $T$ is one-to-one, so is $T^n$, and $z = Tx$. As $z \in X$ was arbitrary, $R(T) = X$, contrary to the assumption.
+
+\textbf{Claim 2: $R(T^n)$ is closed for every $n$.} For $n \ge 1$, by the binomial theorem,
+\[
+T^n = (I - K)^n = I + \sum_{j=1}^n \binom{n}{j} (-1)^j K^j = I - K_n , \qquad K_n = - \sum_{j=1}^n \binom{n}{j} (-1)^j K^j .
+\]
+Each $K^j$ is compact (Proposition~\ref{prop:compact-props}(4)), so $K_n$ is compact (Proposition~\ref{prop:compact-props}(2)), and Lemma~\ref{lem:fredholm-closed}, with $K_n$ in place of $K$, says that $R(T^n)$ is closed.
+
+\textbf{The contradiction.} We have a strictly decreasing chain of closed subspaces
+\[
+X \supsetneq R(T) \supsetneq R(T^2) \supsetneq \cdots \supsetneq R(T^n) \supsetneq R(T^{n+1}) \supsetneq \cdots .
+\]
+For each $n \ge 1$ apply Riesz's lemma (Lemma~\ref{lem:riesz}) in the normed space $R(T^n)$ to its closed proper subspace $R(T^{n+1})$: there is
+\[
+y_n \in R(T^n) , \qquad \|y_n\| = 1 , \qquad \operatorname{dist}\bigl( y_n, R(T^{n+1}) \bigr) \ge \tfrac12 .
+\]
+Let $n < m$. Since $K = I - T$,
+\[
+K y_n - K y_m = y_n - \underbrace{\bigl( y_m + T y_n - T y_m \bigr)}_{\in R(T^{n+1})} .
+\]
+Indeed $y_m \in R(T^m) \subset R(T^{n+1})$, because $m \ge n + 1$; $T y_n \in R(T^{n+1})$; and $T y_m \in R(T^{m+1}) \subset R(T^{n+1})$. Hence
+\[
+\|K y_n - K y_m\| \ge \operatorname{dist}\bigl( y_n, R(T^{n+1}) \bigr) \ge \tfrac12 \qquad \text{for all } n < m .
+\]
+So $\{K y_n\}$ has no convergent subsequence, although $\|y_n\| = 1$. This contradicts the compactness of $K$, and $R(T) = X$.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture)
+\begin{center}
+\begin{tikzpicture}[>=stealth]
+    \begin{scope}
+        \draw[thick, fill=blue!4] (0,0) ellipse (3.5 and 1.9);
+        \draw[thick, fill=blue!10] (0.45,0) ellipse (2.7 and 1.45);
+        \draw[thick, fill=blue!17] (0.9,0) ellipse (1.9 and 1.02);
+        \draw[thick, fill=blue!26] (1.35,0) ellipse (1.1 and 0.6);
+        \node[font=\scriptsize] at (-2.85,0.1) {$X$};
+        \node[font=\scriptsize] at (-1.6,0.15) {$R(T)$};
+        \node[font=\scriptsize] at (-0.38,0.15) {$R(T^2)$};
+        \node[font=\scriptsize] at (1.35,0.22) {$R(T^3)$};
+        \node[font=\scriptsize] at (1.5,-0.2) {$\cdots$};
+        \fill[red!70!black] (-1.6,-0.25) circle (1.7pt) node[below, font=\scriptsize] {$y_1$};
+        \fill[red!70!black] (-0.38,-0.2) circle (1.7pt) node[below, font=\scriptsize] {$y_2$};
+    \end{scope}
+    \begin{scope}[shift={(7.6,-0.7)}]
+        \draw[thick, blue!60!black] (-2.6,0) -- (2.6,0) node[right, font=\scriptsize] {$R(T^{n+1})$};
+        \fill[red!70!black] (0,1.5) circle (1.7pt) node[above, font=\scriptsize] {$y_n$};
+        \draw[<->, densely dotted] (0,1.42) -- (0,0.06) node[midway, right, font=\scriptsize] {$\ge \frac12$};
+        \fill[blue!60!black] (-1.5,0) circle (1.7pt) node[below, font=\scriptsize] {$y_m + T y_n - T y_m$};
+        \draw[red!70!black, thick] (-1.5,0) -- (0,1.5) node[midway, left, font=\scriptsize] {$\|K y_n - K y_m\|\ $};
+    \end{scope}
+\end{tikzpicture}
+\end{center}
+The proof of Lemma~\ref{lem:fredholm-injective-onto}. Left: if $T$ is one-to-one and not onto, the ranges of its powers form a chain that never stops, and Riesz's lemma picks a unit vector $y_n$ in each range that stays at distance at least $\frac12$ from the next one. Right: for $m > n$, $K y_n - K y_m$ joins $y_n$ to a point of $R(T^{n+1})$, so its norm is at least $\frac12$. (Not from lecture; figure added.)
+%% <<< END ADDED
+
+%% >>> ADDED: example (not from lecture)
+\begin{exbox}[{{The Shifts are Not of the Form $I - K$}}]\boxlabel{ex:fredholm-shifts}
+On $\ell^2$ the right shift $S$ is one-to-one and not onto, and the left shift $L$ is onto and not one-to-one (Example~\ref{ex:shifts-one-sided}). So for a general bounded operator neither implication of Proposition~\ref{prop:fredholm-matrix}(2) holds. Moreover $I - S$ and $I - L$ are not compact.
+\srcline{not from lecture · filled in}
+\end{exbox}
+
+\begin{proof}
+$S = I - (I - S)$ is one-to-one. If $I - S$ were compact, Lemma~\ref{lem:fredholm-injective-onto} with $K = I - S$ would give $R(S) = \ell^2$, but $R(S)$ consists of the sequences with first entry $0$. For $L = I - (I - L)$, Theorem~\ref{thm:fredholm}(2) below, with $K = I - L$, would give $N(L) = \{0\}$ from $R(L) = \ell^2$, but $L e_1 = 0$.
+\end{proof}
+%% <<< END ADDED
+
+\subsection{Codimension and Complements}
+
+\begin{defbox}[Codimension]\boxlabel{def:codimension}
+Let $X$ be a linear space and $Y$ a linear subspace of $X$. The \textbf{codimension} of $Y$ in $X$ is
+\[
+\operatorname{codim} Y = \dim (X / Y) .
+\]
+\srcline{Lecture 26}
+\end{defbox}
+
+\begin{lembox}[{{A Finite-Dimensional Subspace Has a Closed Complement}}]\boxlabel{lem:findim-complement}
+Let $X$ be a normed linear space and $N$ a finite-dimensional linear subspace of $X$ with basis $e_1, \ldots, e_n$.
+\begin{enumerate}[label=(\arabic*)]
+    \item There are $\ell_1, \ldots, \ell_n \in X'$ with $\ell_i(e_j) = 1$ for $i = j$ and $\ell_i(e_j) = 0$ for $i \neq j$.
+    \item $X_1 = {}^\perp \operatorname{span}\{\ell_1, \ldots, \ell_n\} = \{ x \in X : \ell_1(x) = \cdots = \ell_n(x) = 0 \}$ is a closed linear subspace of $X$, and $X = N \oplus X_1$: every $x \in X$ is $x = \sum_{i=1}^n \ell_i(x)\, e_i + x_1$ with a unique $x_1 \in X_1$.
+\end{enumerate}
+\srcline{Lecture 26}
+\end{lembox}
+
+\begin{proof}
+(1) %% FILL-IN: why the functionals exist.
+On $N$ let $\varepsilon_i\bigl( \sum_j a_j e_j \bigr) = a_i$. This is a linear functional on a finite-dimensional normed space, hence bounded (Proposition~\ref{prop:findim-bounded}), and by Hahn--Banach (Theorem~\ref{thm:hb-normed}) it extends to some $\ell_i \in X'$.
+
+(2) $X_1$ is a closed linear subspace (Lemma~\ref{lem:annihilator-dual-closed}). \emph{$X = N + X_1$.} For $x \in X$ let
+\[
+n_x = \sum_{i=1}^n \ell_i(x)\, e_i \in N , \qquad x_1 = x - n_x .
+\]
+Then $\ell_j(x_1) = \ell_j(x) - \sum_{i=1}^n \ell_i(x)\, \ell_j(e_i) = \ell_j(x) - \ell_j(x) = 0$ for $j = 1, \ldots, n$, so $x_1 \in X_1$. \emph{Uniqueness.} %% FILL-IN: uniqueness (stated on the board, not checked).
+If $x = \sum_j a_j e_j \in N \cap X_1$, then $a_i = \ell_i(x) = 0$ for all $i$, so $x = 0$; hence the decomposition $x = n_x + x_1$ is unique.
+\end{proof}
+
+\begin{lembox}[{{A Subspace of Finite Codimension Has a Finite-Dimensional Complement}}]\boxlabel{lem:fincodim-complement}
+Let $X$ be a linear space and $R$ a linear subspace of $X$ with $\operatorname{codim} R = n < \infty$. Then there is a linear subspace $R_1$ of $X$ with $\dim R_1 = n$ and $X = R \oplus R_1$.
+\srcline{Lecture 26}
+\end{lembox}
+
+\begin{proof}
+Let $[e_1], \ldots, [e_n]$ be a basis of $X/R$, and let $R_1 = \operatorname{span}\{e_1, \ldots, e_n\}$.
+
+\emph{$X = R + R_1$.} Let $x \in X$. Then $[x] = \sum_{j=1}^n a_j [e_j]$ for some $a_j \in \mathbb{F}$, that is, $x - \sum_j a_j e_j \in R$, and
+\[
+x = \underbrace{\sum_{j=1}^n a_j e_j}_{\in R_1} + \underbrace{\Bigl( x - \sum_{j=1}^n a_j e_j \Bigr)}_{\in R} .
+\]
+
+\emph{$R \cap R_1 = \{0\}$ and $\dim R_1 = n$.} Let $x = \sum_{j=1}^n a_j e_j \in R_1$ with $x \in R$. Then $\sum_j a_j [e_j] = [x] = [0]$, and since the $[e_j]$ form a basis, $a_j = 0$ for all $j$. So $x = 0$, which gives $R \cap R_1 = \{0\}$, and the case $x = 0$ shows that $e_1, \ldots, e_n$ are linearly independent.
+\end{proof}
+
+The algebraic part of both lemmas is the existence of a complement (Proposition~\ref{prop:complement}, Corollary~\ref{cor:complement-quotient}); what the first lemma adds is that the complement of a finite-dimensional subspace can be chosen \emph{closed}, by bounded functionals.
+
+\subsection{Null Spaces and Codimension}
+
+%% >>> ADDED: lemma (not from lecture as a statement; the lecture carries out the argument for Z = X/R(T))
+\begin{lembox}[{{A Normed Space and its Dual Have the Same Finite Dimension}}]\boxlabel{lem:dim-dual}
+Let $Z$ be a normed linear space. If one of $Z$ and $Z'$ is finite-dimensional, then so is the other, and $\dim Z = \dim Z'$.
+\srcline{Lecture 27 · filled in}
+\end{lembox}
+
+\begin{proof}
+\emph{$\dim Z = n < \infty$.} Let $e_1, \ldots, e_n$ be a basis of $Z$. As in the proof of Lemma~\ref{lem:findim-reflexive}, the coordinate functionals $\varepsilon_1, \ldots, \varepsilon_n$ form a basis of $Z'$: they are bounded (Proposition~\ref{prop:findim-bounded}), $\ell = \sum_k \ell(e_k)\, \varepsilon_k$ for every $\ell \in Z'$, and evaluating $\sum_k c_k \varepsilon_k = 0$ at $e_i$ gives $c_i = 0$. So $\dim Z' = n$.
+
+\emph{$\dim Z' < \infty$.} By the first part, applied to $Z'$, $\dim Z'' = \dim Z' < \infty$. The canonical embedding $i : Z \to Z''$ is linear and one-to-one (Proposition~\ref{prop:canonical-embedding}), so $\dim Z \le \dim Z'' < \infty$. Now the first part applies to $Z$: $\dim Z = \dim Z'$.
+\end{proof}
+%% <<< END ADDED
+
+\begin{lembox}[{{The Codimension of the Range is the Dimension of $N(T')$}}]\boxlabel{lem:codim-range}
+Let $X$ be a Banach space, $K \in \mathcal{C}(X, X)$ and $T = I - K$. Then
+\[
+\operatorname{codim} R(T) = \dim N(T') < \infty .
+\]
+\srcline{Lecture 27}
+\end{lembox}
+
+\begin{proof}
+\emph{$\dim N(T') < \infty$.} $T' = I - K'$ (Lemma~\ref{lem:transpose-shift} with $\lambda = 1$), and $K' \in \mathcal{C}(X', X')$ by Schauder's theorem (Theorem~\ref{thm:schauder}). So Lemma~\ref{lem:fredholm-null} applies to $K'$ on the Banach space $X'$.
+
+\emph{The dimensions agree.} $N(T') = R(T)^\perp$ (Theorem~\ref{thm:kernel-range}(2)). $R(T)$ is closed (Lemma~\ref{lem:fredholm-closed}), so $\bigl( X / R(T) \bigr)' \cong R(T)^\perp$ (Theorem~\ref{thm:quotient-dual}), and
+\[
+\dim \bigl( X/R(T) \bigr)' = \dim R(T)^\perp = \dim N(T') < \infty .
+\]
+By Lemma~\ref{lem:dim-dual} with $Z = X/R(T)$, $\operatorname{codim} R(T) = \dim X/R(T) = \dim \bigl( X/R(T) \bigr)' = \dim N(T')$.
+\end{proof}
+
+On the board of Lecture 26 the dualities of a closed subspace $Y$ are listed as ``$X/Y \cong {}^\perp Y'$'' and ``$X'/Y' \cong Y^\perp$''. The statements that hold, and that the proof uses, are $(X/Y)' \cong Y^\perp$, as written in Lecture 27 (Theorem~\ref{thm:quotient-dual}), and $X'/Y^\perp \cong Y'$ (Corollary~\ref{cor:subspace-dual-quotient}).
+
+\begin{lembox}[{{The Codimension of the Range is at Most the Dimension of the Null Space}}]\boxlabel{lem:codim-le-null}
+Let $X$ be a Banach space, $K \in \mathcal{C}(X, X)$ and $T = I - K$. Then $\operatorname{codim} R(T) \le \dim N(T)$.
+\srcline{Lectures 26--27}
+\end{lembox}
+
+\begin{proof}
+\emph{Idea.} The result to use is Lemma~\ref{lem:fredholm-injective-onto}, for an operator that is one-to-one. $T$ carries $X/N(T)$ one-to-one onto $R(T)$. If $N(T)$ had a smaller dimension than $X/R(T)$, a map $V$ could carry $N(T)$ one-to-one into a complement of $R(T)$ without filling it; then $T + V$ would be one-to-one and not onto.
+
+\emph{The assumption.} Suppose $n = \dim N(T) < m = \operatorname{codim} R(T)$; here $n$ and $m$ are finite by Lemmas~\ref{lem:fredholm-null} and~\ref{lem:codim-range}. By Lemmas~\ref{lem:findim-complement} and~\ref{lem:fincodim-complement} there are subspaces $X_1$ and $R_1$ with
+\[
+X = N(T) \oplus X_1 , \qquad X = R(T) \oplus R_1 , \qquad \dim R_1 = m .
+\]
+Let $e_1, \ldots, e_n$ be a basis of $N(T)$, with the functionals $\ell_1, \ldots, \ell_n \in X'$ of Lemma~\ref{lem:findim-complement}, so that $X_1 = \{ x : \ell_1(x) = \cdots = \ell_n(x) = 0 \}$, and let $x_1, \ldots, x_m$ be a basis of $R_1$.
+
+\emph{The operator $V$.} Let $V e_i = x_i$ for $i = 1, \ldots, n$, let $Vx = 0$ for $x \in X_1$, and extend $V$ linearly to $X = N(T) \oplus X_1$. Explicitly,
+\[
+Vx = \sum_{i=1}^n \ell_i(x)\, x_i , \qquad x \in X .
+\]
+%% FILL-IN: why V is bounded (the board: finite-dimensional range => compact => bounded).
+So $V$ is bounded, $\|Vx\| \le \bigl( \sum_i \|\ell_i\|\, \|x_i\| \bigr) \|x\|$, and $R(V) = \operatorname{span}\{x_1, \ldots, x_n\} \subset R_1$ is finite-dimensional. So $V$ is of finite rank, and compact (Proposition~\ref{prop:finite-rank-compact}).
+
+\emph{The operator $T_1 = T + V$.} $T_1 = I - (K - V)$, and $K - V$ is compact (Proposition~\ref{prop:compact-props}(2)).
+
+\emph{$N(T_1) = \{0\}$.} Let $T_1 x = 0$. Then
+\[
+Tx = -Vx \in R(T) \cap R_1 = \{0\} ,
+\]
+so $Tx = 0$ and $Vx = 0$. From $Vx = \sum_{i=1}^n \ell_i(x)\, x_i = 0$ and the linear independence of the $x_i$, $\ell_i(x) = 0$ for $i = 1, \ldots, n$, that is, $x \in X_1$. So $x \in N(T) \cap X_1 = \{0\}$.
+
+\emph{$R(T_1) \neq X$.} The basis vector $x_m$ of $R_1$ is not in $R(T_1)$: if $x_m = T_1 x = Tx + Vx$, then $Tx = x_m - Vx \in R(T) \cap R_1 = \{0\}$, so $x_m = Vx \in \operatorname{span}\{x_1, \ldots, x_n\}$, which is impossible since $n < m$ and $x_1, \ldots, x_m$ are linearly independent.
+
+This contradicts Lemma~\ref{lem:fredholm-injective-onto}, applied to $T_1 = I - (K - V)$: $N(T_1) = \{0\}$ implies $R(T_1) = X$. So $m \le n$.
+\end{proof}
+
+%% FIGURE (board): the idea of Lemma 5 (Lecture 26, repeated in Lecture 27)
+\begin{center}
+\begin{tikzpicture}[>=stealth]
+    \node (a) at (0,0) {$X \ \cong$}; \node[red!70!black] (n) at (1.5,0) {$N(T)$}; \node at (2.6,0) {$\oplus$}; \node[blue!60!black] (q) at (3.9,0) {$X/N(T)$};
+    \node (b) at (0,-1.7) {$X \ \cong$}; \node[red!70!black] (c) at (1.5,-1.7) {$X/R(T)$}; \node at (2.6,-1.7) {$\oplus$}; \node[blue!60!black] (r) at (3.9,-1.7) {$R(T)$};
+    \draw[->, thick, red!70!black] (n) -- node[left, font=\scriptsize] {$V$} (c);
+    \draw[->, thick, blue!60!black] (q) -- node[right, font=\scriptsize] {$T$} (r);
+\end{tikzpicture}
+\end{center}
+The board's picture of the idea: $X$ split along $T$, above, and along its range, below. $T$ maps the second summand one-to-one onto the second; $V$ is added to map the first into the first. If the first summand above is smaller than the one below, $T + V$ is one-to-one but not onto.
+
+%% >>> ADDED: remark (Claude commentary)
+\begin{rembox}[Finite-Dimensional Range and Boundedness]\label{rem:finite-rank-bounded}
+The board obtains the boundedness of $V$ from its finite-dimensional range. A linear map with finite-dimensional range need not be bounded: an unbounded linear functional is an example. Here $V$ is bounded because its coefficients $\ell_i$ are bounded functionals, which is the same as saying that the complement $X_1$ of $N(T)$ was chosen closed.
+\end{rembox}
+%% <<< END ADDED
+
+\begin{lembox}[{{The Null Space of $T$ is No Larger than that of $T'$}}]\boxlabel{lem:null-le-null-transpose}
+Let $X$ be a Banach space, $K \in \mathcal{C}(X, X)$ and $T = I - K$. Then $\dim N(T) \le \dim N(T')$.
+\srcline{Lecture 27}
+\end{lembox}
+
+\begin{proof}
+$T' = I - K'$ with $K' \in \mathcal{C}(X', X')$, as in the proof of Lemma~\ref{lem:codim-range}. Lemmas~\ref{lem:codim-range} and~\ref{lem:codim-le-null}, applied to $K'$ on the Banach space $X'$, give
+\[
+\dim N(T'') = \operatorname{codim} R(T') \le \dim N(T') .
+\]
+Let $i : X \to X''$ be the isometric embedding. By Proposition~\ref{prop:double-transpose}, $T''(i(x)) = i(Tx)$ for all $x \in X$; so $Tx = 0$ implies $T''(i(x)) = 0$, that is, $i(N(T)) \subset N(T'')$. Since $i$ is linear and one-to-one, $\dim N(T) = \dim i(N(T)) \le \dim N(T'')$, and $\dim N(T'') \le \dim N(T')$ by the first step.
+\end{proof}
+
+\subsection{The Theorem}
+
+\begin{thmbox}[{{The Fredholm Alternative}}]\boxlabel{thm:fredholm}
+Let $X$ be a Banach space, $K : X \to X$ a compact operator and $T = I - K$. Then
+\begin{enumerate}[label=(\arabic*)]
+    \item $R(T) = {}^\perp N(T')$;
+    \item $N(T) = \{0\}$ if and only if $R(T) = X$;
+    \item $\dim N(T) = \dim N(T') < \infty$.
+\end{enumerate}
+\srcline{Lectures 26--27}
+\laxref{\S21.2, Thm~8; \S21.1, Thm~5}
+\end{thmbox}
+
+\begin{proof}
+(1) $R(T)$ is closed (Lemma~\ref{lem:fredholm-closed}), and $\overline{R(T)} = {}^\perp N(T')$ (Corollary~\ref{cor:closure-range}(1)).
+
+(3) By Lemmas~\ref{lem:codim-range} and~\ref{lem:codim-le-null}, $\dim N(T') = \operatorname{codim} R(T) \le \dim N(T)$, and $\dim N(T) \le \dim N(T')$ by Lemma~\ref{lem:null-le-null-transpose}. Both are finite (Lemma~\ref{lem:fredholm-null}).
+
+(2) ($\Rightarrow$) is Lemma~\ref{lem:fredholm-injective-onto}. ($\Leftarrow$) If $R(T) = X$, then $N(T') = R(T)^\perp = \{0\}$ (Theorem~\ref{thm:kernel-range}(2)), so $\dim N(T) = \dim N(T') = 0$ by (3).
+\end{proof}
+
+%% >>> ADDED: corollary and example (not from lecture)
+The name comes from reading the theorem as a statement about the equation $x - Kx = y$.
+
+\begin{corbox}[{{Either Unique Solvability or Finitely Many Conditions}}]\boxlabel{cor:fredholm-alternative}
+Let $X$ be a Banach space and $K \in \mathcal{C}(X, X)$. Exactly one of the following holds:
+\begin{enumerate}[label=(\arabic*)]
+    \item for every $y \in X$ the equation $x - Kx = y$ has exactly one solution, and $(I - K)^{-1} \in \mathcal{L}(X, X)$;
+    \item the equation $x - Kx = 0$ has a nonzero solution. Then its solutions form a space of finite dimension $n \ge 1$, the equation $\ell - K'\ell = 0$ in $X'$ has exactly $n$ linearly independent solutions $\ell_1, \ldots, \ell_n$, and $x - Kx = y$ has a solution if and only if $\ell_1(y) = \cdots = \ell_n(y) = 0$.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\end{corbox}
+
+\begin{proof}
+Let $T = I - K$. If $N(T) = \{0\}$, then $R(T) = X$ (Theorem~\ref{thm:fredholm}(2)), so $T$ is one-to-one and onto, and its inverse is bounded (Theorem~\ref{thm:banach-inverse}): this is (1). If $N(T) \neq \{0\}$, then (1) fails, since $0$ has more than one preimage. By Theorem~\ref{thm:fredholm}(3), $n = \dim N(T) = \dim N(T')$ is finite; let $\ell_1, \ldots, \ell_n$ be a basis of $N(T')$, where $T' = I - K'$ (Lemma~\ref{lem:transpose-shift}). By Theorem~\ref{thm:fredholm}(1), $y \in R(T)$ if and only if every element of $N(T')$, equivalently every $\ell_i$, vanishes at $y$.
+\end{proof}
+
+\begin{exbox}[{{An Integral Equation of the Second Kind}}]\boxlabel{ex:fredholm-integral}
+Let $\mu \in \mathbb{F}$ and $g \in C[0,1]$, and consider the equation
+\[
+f(x) - \mu \int_0^1 x\, y\, f(y)\, dy = g(x) , \qquad f \in C[0,1] .
+\]
+\begin{enumerate}[label=(\arabic*)]
+    \item If $\mu \neq 3$, there is exactly one solution, $f(x) = g(x) + \dfrac{3 \mu}{3 - \mu}\, x \displaystyle\int_0^1 y\, g(y)\, dy$.
+    \item If $\mu = 3$, the equation is solvable if and only if $\displaystyle\int_0^1 y\, g(y)\, dy = 0$, and then the solutions are $f(x) = g(x) + c\, x$, $c \in \mathbb{F}$.
+\end{enumerate}
+\srcline{not from lecture · filled in}
+\end{exbox}
+
+\begin{proof}
+The equation is $f - Kf = g$ with $Kf(x) = \mu \int_0^1 xy f(y)\, dy$, which is compact on $C[0,1]$ (Example~\ref{ex:integral-compact}; it also has rank at most $1$). Let $\ell(f) = \int_0^1 y f(y)\, dy$, a bounded functional on $C[0,1]$; then $Kf(x) = \mu\, \ell(f)\, x$, and $\ell(x) = \int_0^1 y^2\, dy = \frac13$ for the function $f(x) = x$. If $f - Kf = g$, then $f(x) = g(x) + \mu\, \ell(f)\, x$; applying $\ell$,
+\[
+\ell(f) = \ell(g) + \tfrac{\mu}{3}\, \ell(f) , \qquad \text{that is,} \qquad \bigl( 1 - \tfrac{\mu}{3} \bigr)\, \ell(f) = \ell(g) . \tag{$\ast$}
+\]
+
+(1) If $\mu \neq 3$, then $\ell(f) = \frac{3}{3 - \mu}\, \ell(g)$, and $f$ must be the function stated. Conversely, for this $f$, $\ell(f) = \ell(g) + \frac{3\mu}{3 - \mu} \cdot \frac13\, \ell(g) = \frac{3}{3 - \mu}\, \ell(g)$, so $f(x) - \mu\, \ell(f)\, x = g(x)$.
+
+(2) If $\mu = 3$, ($\ast$) forces $\ell(g) = 0$. If $\ell(g) = 0$ and $f(x) = g(x) + c\,x$, then $\ell(f) = \frac{c}{3}$ and $f(x) - 3\, \ell(f)\, x = g(x)$; and every solution has this form, with $c = 3\, \ell(f)$.
+
+In the language of the theorem, for $\mu = 3$ the null space of $T = I - K$ is spanned by the function $x$, and $N(T')$ by $\ell$: $(T'\ell)(f) = \ell(f - Kf) = \ell(f) - 3\, \ell(f) \cdot \frac13 = 0$. Both have dimension $1$, and the condition on $g$ is $\ell(g) = 0$.
+\end{proof}
+%% <<< END ADDED
+
+% ============================================================================
+% SECTION: THE SPECTRUM OF A COMPACT OPERATOR (Lecture 27, second half)
+% Lecture 27 (2026-12-10). Source: photographs of the board (IMG 800--806); no recording. The last lecture of the course.
+% Checked against Lax 21.2 Thm 6, 20.3 Thm 5 and Example 1/Exercise 4, Ch. 28 (Definition), read in the book.
+% ============================================================================
+
+\section{The Spectrum of a Compact Operator}\label{sec:riesz-schauder}
+
+\roadmark{Stage: maps}{Thread: compactness $\times$ invertibility. Away from $0$ the spectrum of a compact operator looks like that of a matrix: eigenvalues with finite-dimensional eigenspaces, only finitely many outside any disk about $0$.}
+
+\textit{Lecture 27 (Thu Dec 10), second half; the last lecture of the course. Source: photographs of the board; there is no recording. The steps that the board leaves out, and the items marked as such, are filled in. The section was checked against Lax \S21.2, \S20.3 and the opening of Ch.~28.}
+
+\subsection{The Riesz--Schauder Theorem}
+
+The second half of the proof below uses a fact of linear algebra, which holds in any linear space.
+
+\begin{lembox}[{{Eigenvectors for Distinct Eigenvalues are Linearly Independent}}]\boxlabel{lem:eigenvectors-independent}
+Let $X$ be a linear space over $\mathbb{F}$, $K : X \to X$ a linear map, and $\lambda_1, \ldots, \lambda_n \in \mathbb{F}$ distinct. If $K x_j = \lambda_j x_j$ with $x_j \neq 0$ for $j = 1, \ldots, n$, then $x_1, \ldots, x_n$ are linearly independent.
+\srcline{Lecture 27}
+\end{lembox}
+
+\begin{proof}
+By induction on $n$. For $n = 1$ the claim is $x_1 \neq 0$. Let $n \ge 2$, assume that $x_1, \ldots, x_{n-1}$ are linearly independent, and let $\sum_{j=1}^n a_j x_j = 0$ with $a_j \in \mathbb{F}$. Applying $K$,
+\[
+0 = K \Bigl( \sum_{j=1}^n a_j x_j \Bigr) = \sum_{j=1}^n a_j \lambda_j x_j .
+\]
+Subtracting this from $\lambda_n \sum_{j=1}^n a_j x_j = 0$, the term with $j = n$ cancels:
+\[
+0 = \lambda_n \sum_{j=1}^n a_j x_j - \sum_{j=1}^n a_j \lambda_j x_j = \sum_{j=1}^{n-1} (\lambda_n - \lambda_j)\, a_j x_j .
+\]
+By the induction hypothesis $(\lambda_n - \lambda_j)\, a_j = 0$ for $j = 1, \ldots, n-1$, and $\lambda_n \neq \lambda_j$ gives $a_j = 0$. What is left is $a_n x_n = 0$ with $x_n \neq 0$, so $a_n = 0$.
+\end{proof}
+
+\begin{thmbox}[{{The Riesz--Schauder Theorem}}]\boxlabel{thm:riesz-schauder}
+Let $X$ be a Banach space over $\mathbb{C}$ and $K \in \mathcal{C}(X, X)$. Then
+\begin{enumerate}[label=(\arabic*)]
+    \item $0 \in \sigma(K)$ if $\dim X = \infty$;
+    \item $\sigma(K) \setminus \{0\} = \sigma_p(K) \setminus \{0\}$, and $\dim N(\lambda I - K) < \infty$ for every $\lambda \in \sigma_p(K) \setminus \{0\}$;
+    \item for every $a > 0$ the set $\sigma(K) \cap \{ \lambda : |\lambda| \ge a \}$ is finite. Hence $\sigma(K)$ is countable, and its only possible accumulation point is $0$.
+\end{enumerate}
+\srcline{Lecture 27}
+\laxref{\S21.2, Thm~6(i)--(ii)}
+\end{thmbox}
+
+\begin{proof}
+\textbf{(1)} Let $\dim X = \infty$ and suppose $0 \in \rho(K)$. Then $K : X \to X$ is invertible with bounded inverse $K^{-1}$ (Theorem~\ref{thm:banach-inverse}), and
+\[
+I = K K^{-1}
+\]
+is compact, as a product of a compact and a bounded operator (Proposition~\ref{prop:compact-props}(4)). So $I(B(0,1)) = B(0,1)$ is precompact (Proposition~\ref{prop:compact-equiv}), which is false in infinite dimensions (Example~\ref{ex:ball-precompact}(2)). (This is Corollary~\ref{cor:compact-no-inverse}.)
+
+\textbf{(2)} Let $\lambda \neq 0$. Then
+\[
+\lambda I - K = \lambda \Bigl( I - \frac1\lambda K \Bigr) ,
+\]
+and $\frac1\lambda K$ is compact (Proposition~\ref{prop:compact-props}(2)). Multiplication by $\lambda \neq 0$ changes neither the null space nor the range, so the Fredholm alternative (Theorem~\ref{thm:fredholm}(2) and~(3)) gives
+\[
+N(\lambda I - K) = \{0\} \iff R(\lambda I - K) = X , \qquad \dim N(\lambda I - K) < \infty .
+\]
+If $\lambda$ is not an eigenvalue, then $\lambda I - K$ is one-to-one, hence onto, and $\lambda \in \rho(K)$ (Definition~\ref{def:resolvent-set}). So every nonzero $\lambda \in \sigma(K)$ is an eigenvalue; conversely every eigenvalue lies in the spectrum.
+
+\textbf{(3)} Suppose the first claim fails: for some $a > 0$ the set $\sigma(K) \cap \{ |\lambda| \ge a \}$, which equals $\sigma_p(K) \cap \{ |\lambda| \ge a \}$ by (2), is infinite. Choose distinct $\lambda_1, \lambda_2, \ldots$ in it, and eigenvectors $x_j \neq 0$ with $K x_j = \lambda_j x_j$, $j = 1, 2, \ldots$
+
+\emph{Step 1: a strictly increasing chain.} Let $X_n = \operatorname{span}\{x_1, \ldots, x_n\}$. By Lemma~\ref{lem:eigenvectors-independent}, $x_1, \ldots, x_n$ are linearly independent for every $n$, so $X_1 \subsetneq X_2 \subsetneq X_3 \subsetneq \cdots$. Each $X_n$ is finite-dimensional, hence closed (Corollary~\ref{cor:findim-closed}). By Riesz's lemma (Lemma~\ref{lem:riesz}) in the space $X_n$, for each $n \ge 2$ there is
+\[
+y_n \in X_n , \qquad \|y_n\| = 1 , \qquad \operatorname{dist}(y_n, X_{n-1}) \ge \tfrac12 .
+\]
+
+\emph{Step 2: $K y_n - \lambda_n y_n \in X_{n-1}$.} Write $y_n = \sum_{j=1}^n b_j x_j$. Then
+%% FILL-IN: the computation (the board states the result).
+\[
+(K - \lambda_n I)\, y_n = \sum_{j=1}^n b_j (\lambda_j - \lambda_n)\, x_j = \sum_{j=1}^{n-1} b_j (\lambda_j - \lambda_n)\, x_j \in X_{n-1} ,
+\]
+and so $K \frac{y_n}{\lambda_n} - y_n = \frac{1}{\lambda_n} (K - \lambda_n I)\, y_n \in X_{n-1}$.
+
+\emph{Step 3: the images are separated.} Let $n > m \ge 2$. Then
+\[
+K \frac{y_n}{\lambda_n} - K \frac{y_m}{\lambda_m} = y_n - \underbrace{\Bigl[ y_m - \Bigl( K \frac{y_n}{\lambda_n} - y_n \Bigr) + \Bigl( K \frac{y_m}{\lambda_m} - y_m \Bigr) \Bigr]}_{\in X_{n-1}} ,
+\]
+because $y_m \in X_m \subset X_{n-1}$, the first bracket lies in $X_{n-1}$ and the second in $X_{m-1} \subset X_{n-1}$, by Step~2. Hence
+\[
+\Bigl\| K \frac{y_n}{\lambda_n} - K \frac{y_m}{\lambda_m} \Bigr\| \ge \operatorname{dist}(y_n, X_{n-1}) \ge \tfrac12 \qquad \text{for all } n > m \ge 2 ,
+\]
+and $\bigl\{ K \frac{y_n}{\lambda_n} \bigr\}$ has no convergent subsequence. But $\bigl\{ \frac{y_n}{\lambda_n} \bigr\}$ is bounded,
+\[
+\Bigl\| \frac{y_n}{\lambda_n} \Bigr\| = \frac{1}{|\lambda_n|} \le \frac1a ,
+\]
+and $K$ is compact: a contradiction. So $\sigma(K) \cap \{ |\lambda| \ge a \}$ is finite.
+
+\emph{Countable, accumulating only at $0$.} %% FILL-IN: the "i.e." of the board.
+$\sigma(K) \setminus \{0\} = \bigcup_{k=1}^\infty \bigl( \sigma(K) \cap \{ |\lambda| \ge \frac1k \} \bigr)$ is a countable union of finite sets, so $\sigma(K)$ is countable. If $\mu \neq 0$, the disk $\{ |\lambda - \mu| < \frac{|\mu|}{2} \}$ lies in $\{ |\lambda| \ge \frac{|\mu|}{2} \}$ and so contains only finitely many points of $\sigma(K)$; $\mu$ is not an accumulation point.
+\end{proof}
+
+%% >>> ADDED: figure (not from lecture; the board has a small sketch of a circle about 0)
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=1.15]
+    \begin{scope}
+        \draw[->, gray] (-2.3,0) -- (2.5,0); \draw[->, gray] (0,-1.9) -- (0,2.0);
+        \draw[dashed, red!70!black] (0,0) circle (0.75);
+        \draw[red!70!black, <->] (0,0) -- (-0.53,-0.53); \node[red!70!black, font=\scriptsize] at (-0.95,-0.85) {$|\lambda| = a$};
+        \foreach \x/\y in {1.85/0.35, -1.45/0.95, 0.75/1.35, 1.0/-0.95} \fill[blue!65!black] (\x,\y) circle (1.9pt);
+        \foreach \x/\y in {0.5/0.2, -0.35/0.42, 0.3/-0.38, -0.3/-0.12, 0.17/0.24, 0.13/-0.15, -0.12/0.1, 0.07/0.08, -0.05/-0.06} \fill[blue!65!black] (\x,\y) circle (1.2pt);
+        \node[font=\scriptsize] at (0.1,-2.25) {$\sigma(K)$, $K$ compact};
+    \end{scope}
+    \begin{scope}[shift={(6.2,0)}]
+        \fill[blue!18] (0,0) circle (1.45); \draw[thick, blue!65!black] (0,0) circle (1.45);
+        \draw[->, gray] (-2.0,0) -- (2.2,0); \draw[->, gray] (0,-1.9) -- (0,2.0);
+        \node[font=\scriptsize] at (0.1,-2.25) {$\sigma(L)$, $L$ the left shift on $\ell^2$};
+    \end{scope}
+\end{tikzpicture}
+\end{center}
+Left: the spectrum of a compact operator. Outside every disk about $0$ there are only finitely many points, all eigenvalues of finite multiplicity; infinitely many eigenvalues can only crowd at $0$. Right: without compactness the spectrum can be a whole disk, here for the left shift, every interior point an eigenvalue (Example~\ref{ex:left-shift-spectrum}). (Not from lecture; figure added.)
+%% <<< END ADDED
+
+In the board's formula for Step~3 the last bracket reads $K \frac{y_n}{\lambda_n} - y_m$; it is $K \frac{y_m}{\lambda_m} - y_m$ that lies in $X_{m-1}$.
+
+%% >>> ADDED: corollary (not from lecture)
+\begin{corbox}[{{Solvability of $\lambda x - Kx = y$ for $\lambda \neq 0$}}]\boxlabel{cor:fredholm-lambda}
+Let $X$ be a Banach space over $\mathbb{C}$, $K \in \mathcal{C}(X, X)$ and $\lambda \neq 0$. Then
+\[
+R(\lambda I - K) = {}^\perp N(\lambda I - K') \qquad \text{and} \qquad \dim N(\lambda I - K) = \dim N(\lambda I - K') < \infty .
+\]
+In particular $K$ and $K'$ have the same nonzero eigenvalues, with eigenspaces of the same dimension.
+\srcline{not from lecture · filled in}
+\end{corbox}
+
+\begin{proof}
+Let $T = I - \frac1\lambda K$, so $\lambda I - K = \lambda T$, and $T' = I - \frac1\lambda K'$, $\lambda I - K' = \lambda T'$ (Proposition~\ref{prop:transpose-props}(2)--(4)). $\frac1\lambda K$ is compact, so Theorem~\ref{thm:fredholm}(1) and~(3) apply to $T$; multiplication by $\lambda$ changes neither null spaces nor ranges. A number $\lambda \neq 0$ is an eigenvalue of $K$ or of $K'$ exactly when the corresponding null space is not $\{0\}$.
+\end{proof}
+%% <<< END ADDED
+
+\subsection{Examples}
+
+%% >>> ADDED: examples (not from lecture)
+\begin{exbox}[{{The Spectrum of a Compact Diagonal Operator}}]\boxlabel{ex:diagonal-spectrum}
+Let $d_j \in \mathbb{C}$ with $d_j \to 0$, and let $D(a_1, a_2, \ldots) = (d_1 a_1, d_2 a_2, \ldots)$ on $\ell^2$, a compact operator (Example~\ref{ex:diagonal-compact}). Then
+\[
+\sigma(D) = \{ d_1, d_2, \ldots \} \cup \{0\} , \qquad \sigma_p(D) = \{ d_1, d_2, \ldots \} ,
+\]
+and for $\lambda \neq 0$, $\dim N(\lambda I - D)$ is the number of $j$ with $d_j = \lambda$. So every sequence tending to $0$ is the sequence of eigenvalues of a compact operator, and $0$ is an eigenvalue only if some $d_j = 0$.
+\srcline{not from lecture · filled in}
+\laxref{\S20.3, Example~1 and Exercise~4}
+\end{exbox}
+
+\begin{proof}
+$(\lambda I - D) a = 0$ means $(\lambda - d_j)\, a_j = 0$ for all $j$. So $N(\lambda I - D)$ consists of the $a \in \ell^2$ with $a_j = 0$ whenever $d_j \neq \lambda$: it is $\{0\}$ if $\lambda$ is none of the $d_j$, and otherwise it is spanned by the $e_j$ with $d_j = \lambda$, which are finitely many if $\lambda \neq 0$, since $d_j \to 0$. This gives $\sigma_p(D)$ and the dimensions. By Theorem~\ref{thm:riesz-schauder}(1) and~(2), $0 \in \sigma(D)$ and the nonzero points of $\sigma(D)$ are the nonzero eigenvalues.
+\end{proof}
+
+\begin{exbox}[{{The Volterra Operator: a Spectrum Without Eigenvalues}}]\boxlabel{ex:volterra}
+On $C[0,1]$ let $Vf(x) = \displaystyle\int_0^x f(t)\, dt$. Then $V$ is compact, $V$ has no eigenvalues, and $\sigma(V) = \{0\}$.
+\srcline{not from lecture · filled in}
+\laxref{\S20.3, (15), Thm~5 (there by the spectral radius)}
+\end{exbox}
+
+\begin{proof}
+\emph{$V$ is compact.} Let $\|f_n\| \le M$ in $C[0,1]$. Then $|V f_n(x)| \le M$, and $|V f_n(x) - V f_n(x')| = \bigl| \int_{x'}^x f_n(t)\, dt \bigr| \le M\, |x - x'|$, so $\{V f_n\}$ is uniformly bounded and equicontinuous (with $\delta = \varepsilon / (M + 1)$). By the Arzel\`a--Ascoli theorem (Theorem~\ref{thm:arzela-ascoli}) a subsequence converges in $C[0,1]$.
+
+\emph{No eigenvalues.} Let $Vf = \lambda f$. By the fundamental theorem of calculus $(Vf)' = f$ and $Vf(0) = 0$. If $\lambda = 0$, then $f = (Vf)' = 0$. If $\lambda \neq 0$, then $f = \frac1\lambda Vf$ is differentiable, $f' = \frac1\lambda f$ and $f(0) = 0$; so $\bigl( e^{-x/\lambda} f(x) \bigr)' = 0$, the function $e^{-x/\lambda} f(x)$ is constant, equal to its value $0$ at $x = 0$, and $f = 0$.
+
+\emph{The spectrum.} By Theorem~\ref{thm:riesz-schauder}(2) a nonzero point of $\sigma(V)$ would be an eigenvalue, so $\sigma(V) \subset \{0\}$; and $0 \in \sigma(V)$ by (1).
+\end{proof}
+
+\begin{rembox}[What Compactness Excludes]\label{rem:riesz-schauder-contrast}
+Each part of the theorem fails for some bounded operator that is not compact. The identity of an infinite-dimensional space has $0 \in \rho(I)$ and an infinite-dimensional eigenspace for $\lambda = 1$. Multiplication by $t$ on $L^2[0,1]$ has the spectrum $[0,1]$ and no eigenvalues (Example~\ref{ex:mult-L2}). The left shift on $\ell^2$ has every $\lambda$ with $|\lambda| < 1$ as an eigenvalue (Example~\ref{ex:left-shift-spectrum}). On the other side, the theorem says nothing about the kind of the point $0$: it is an eigenvalue of a diagonal operator with some $d_j = 0$, and not an eigenvalue of the Volterra operator.
+\end{rembox}
+%% <<< END ADDED
+
+\subsection{Symmetric Operators: the Next Topic}
+
+The lecture ends with a look ahead to Lax's Chapter~28, compact symmetric operators $A : H \to H$ on a Hilbert space, those with $(Ax, y) = (x, Ay)$ for all $x, y \in H$. This is the notion of Definition~\ref{def:self-adjoint}. The board reads it for matrices.
+
+\begin{exbox}[{{Symmetric Matrices over $\mathbb{C}$}}]\boxlabel{ex:hermitian-matrix}
+Let $H = \mathbb{C}^n$ with $(x, y) = \overline{y}^{\,T} x$, and let $A$ be an $n \times n$ matrix with complex entries. Then $(Ax, y) = (x, Ay)$ for all $x, y \in \mathbb{C}^n$ if and only if $A = \overline{A}^{\,T}$.
+\srcline{Lecture 27}
+\laxref{Ch.~28, opening}
+\end{exbox}
+
+\begin{proof}
+For all $x, y \in \mathbb{C}^n$,
+\[
+(Ax, y) = \overline{y}^{\,T} A x , \qquad (x, Ay) = \overline{(Ay)}^{\,T} x = \overline{y}^{\,T}\, \overline{A}^{\,T} x .
+\]
+If $A = \overline{A}^{\,T}$, the two are equal. %% FILL-IN: the converse.
+Conversely, if they are equal for all $x$ and $y$, take $x = e_k$ and $y = e_j$: the $(j, k)$ entries of $A$ and $\overline{A}^{\,T}$ agree.
+\end{proof}
+
+The spectral theorem for compact symmetric operators, that such an operator has an orthonormal basis of eigenvectors with real eigenvalues, is the generalization of the diagonalization of these matrices (Lax, Ch.~28). It was not reached in the course.
+
+% ============================================================================
 % CHAPTER 11: FUNCTIONAL ANALYSIS AND QUANTUM MECHANICS
 % ============================================================================
 % Companion chapter, not lecture material. Started after Lecture 8 (2026-09-24);
@@ -15086,7 +15686,7 @@ Compared with the one-sided shifts of Example~\ref{ex:right-shift-spectrum}, the
 \addtocontents{toc}{\protect\addvspace{2.25em}}
 \chapter{Functional Analysis and Quantum Mechanics}\label{ch:qm}
 
-\textit{A companion chapter, not from lecture.} This chapter is a companion to the course, not part of it: nothing here was covered in lecture. Its purpose is to translate the formalism of quantum mechanics --- kets and bras, ``inserting a complete set of states,'' position eigenstates --- into the results of the preceding chapters, and to say precisely which physics statements are theorems, which need reinterpretation, and which are false as usually stated. It is written to grow: each new part of the course (operators, adjoints, spectral theory) will add a section here.
+\textit{A companion chapter, not from lecture.} This chapter is a companion to the course, not part of it: nothing here was covered in lecture. Its purpose is to translate the formalism of quantum mechanics --- kets and bras, ``inserting a complete set of states,'' position eigenstates --- into the results of the preceding chapters, and to say precisely which physics statements are theorems, which need reinterpretation, and which are false as usually stated. It uses the inner product spaces of the course; the possible additions on adjoints and spectral theory are listed at its end.
 
 \begin{rembox}[Conventions]\label{rem:conventions}
 Mathematics and physics put the conjugate on different slots of the inner product. In these notes $(x, y)$ is linear in $x$ and conjugate-linear in $y$ (Definition~\ref{def:inner-product}); Dirac's $\langle y | x \rangle$ is linear in $x$ and conjugate-linear in $y$. The dictionary, used throughout this chapter, is
@@ -15416,7 +16016,7 @@ where, as with $|x\rangle$, the continuum ``states'' are not in $L^2$ and the in
 \end{rembox}
 
 \begin{rembox}[To Be Continued]\label{rem:continued}
-Planned additions as the course proceeds: the adjoint of Definition~\ref{def:adjoint} in the physicists' notation (observables and the dagger, $\langle y | A x \rangle = \langle A^\dagger y | x \rangle$); self-adjoint and unitary operators (observables and time evolution); compact self-adjoint operators and the spectral theorem (the rigorous version of ``diagonalize the Hamiltonian''); and the precise relation between the spectrum of an operator and the measurement outcomes of the corresponding observable.
+The course ended with Lecture~27. Possible additions beyond it: the adjoint of Definition~\ref{def:adjoint} in the physicists' notation (observables and the dagger, $\langle y | A x \rangle = \langle A^\dagger y | x \rangle$); self-adjoint and unitary operators (observables and time evolution); compact self-adjoint operators and the spectral theorem (the rigorous version of ``diagonalize the Hamiltonian''); and the precise relation between the spectrum of an operator and the measurement outcomes of the corresponding observable.
 \end{rembox}
 
 % ============================================================================
@@ -16066,10 +16666,11 @@ To extract a convergent subsequence from a bounded sequence of functionals $\ell
 To prove that $M$ has a property $P$ when $M'$ has it, where $P$ is known to pass from an operator to its transpose: apply that result to $M'$ to get $P$ for $M'' = (M')' : X'' \to Y''$, and come back with $M''(i(x)) = j(Mx)$ (Proposition~\ref{prop:double-transpose}) and the fact that $i$ and $j$ are isometries. Properties that survive restriction to the closed subspace $i(X)$ transfer directly: compactness, being one-to-one, a lower bound $\|x\| \le C \|Mx\|$. Being onto does not survive, since $i(X)$ may be a proper subspace of $X''$; for it, add a Hahn--Banach argument.
 \end{rembox}
 
-\begin{exbox}[Applications (Lecture 25)]\boxlabel{ex:tech41}
+\begin{exbox}[Applications (Lectures 25 and 27)]\boxlabel{ex:tech41}
 \begin{itemize}
 \item $A'$ compact $\Rightarrow$ $A$ compact (Theorem~\ref{thm:schauder}, Step~2).
 \item $M'$ invertible $\Rightarrow$ $M$ invertible (Proposition~\ref{prop:invertible-transpose}): one-to-one and closed range from $M''$, onto by Hahn--Banach; hence $\sigma(M) = \sigma(M')$ (Theorem~\ref{thm:spectrum-transpose}).
+\item $\dim N(T) \le \dim N(T')$ for $T = I - K$, $K$ compact (Lemma~\ref{lem:null-le-null-transpose}): apply the opposite inequality to $T'$, and embed $N(T)$ in $N(T'')$ by $i$.
 \end{itemize}
 \end{exbox}
 
@@ -16086,6 +16687,34 @@ To approximate a precompact set $S$ in a Hilbert space by a finite-dimensional o
 \end{itemize}
 \end{exbox}
 
+% --------------------------------------------------------------------------
+\subsection{Technique 43: Riesz's Lemma Along a Strict Chain of Closed Subspaces}
+
+\begin{rembox}[Strategy]\label{rem:tech43}
+To contradict compactness, produce a strictly monotone chain of closed subspaces, $Z_1 \subsetneq Z_2 \subsetneq \cdots$ or $Z_1 \supsetneq Z_2 \supsetneq \cdots$, that an operator respects. Riesz's lemma gives unit vectors $y_n \in Z_n$ at distance at least $\frac12$ from the neighbouring smaller subspace. Write the difference of two images as $y_n$ minus a vector of that smaller subspace; then the images stay at mutual distance at least $\frac12$, and no subsequence converges. What has to be checked each time: the chain is strict, its members are closed, and the operator moves $y_n$ only by a vector of the smaller subspace.
+\end{rembox}
+
+\begin{exbox}[Applications (Lectures 26 and 27)]\boxlabel{ex:tech43}
+\begin{itemize}
+\item The unit ball of an infinite-dimensional space is not compact (Theorem~\ref{thm:ball-noncompact}): spans of $1, 2, 3, \ldots$ vectors, with the identity as the operator.
+\item $I - K$ one-to-one implies onto (Lemma~\ref{lem:fredholm-injective-onto}): the ranges $R(T^n)$, a decreasing chain.
+\item A compact operator has only finitely many eigenvalues with $|\lambda| \ge a$ (Theorem~\ref{thm:riesz-schauder}(3)): spans of eigenvectors, an increasing chain; the vectors $y_n / \lambda_n$ are bounded because $|\lambda_n| \ge a$.
+\end{itemize}
+\end{exbox}
+
+% --------------------------------------------------------------------------
+\subsection{Technique 44: Correct an Operator by One of Finite Rank}
+
+\begin{rembox}[Strategy]\label{rem:tech44}
+A theorem is known for operators that are one-to-one, and $T$ has a finite-dimensional null space. Split off the null space by a closed complement, $X = N(T) \oplus X_1$, with bounded coordinate functionals $\ell_i$, and add an operator of finite rank $Vx = \sum_i \ell_i(x)\, x_i$ that carries $N(T)$ one-to-one into a complement of $R(T)$. $T + V$ is one-to-one, and it stays in the class the theorem is about, because operators of finite rank are compact.
+\end{rembox}
+
+\begin{exbox}[Applications (Lecture 27)]\boxlabel{ex:tech44}
+\begin{itemize}
+\item $\operatorname{codim} R(I - K) \le \dim N(I - K)$ for $K$ compact (Lemma~\ref{lem:codim-le-null}).
+\end{itemize}
+\end{exbox}
+
 
 % ============================================================================
 % CONCORDANCE WITH LAX
@@ -16093,7 +16722,7 @@ To approximate a precompact set $S$ in a Hilbert space by a finite-dimensional o
 
 \chapter{Concordance with Lax}
 
-\textit{Not from lecture.} The course follows Lax, \emph{Functional Analysis}, Chapters 1, 3, 5, 6, 8, 10 and 15, but not always by the same route. This chapter records the differences so that the notes and the book can be read side by side: notation (Table~C.1), where the two routes diverge (C.2), which parts of the notes correspond to which parts of the book (C.3), and an index of every Lax result cited in the notes, ordered by Lax's chapter and section (C.4); within a section, items Lax does not number (definitions, displayed conditions) come first in the order the notes use them, followed by numbered results in Lax's numbering. The index is generated by \texttt{qa556.py} from the reference lines at the foot of the boxes, so it cannot drift from the notes.
+\textit{Not from lecture.} The course follows Lax, \emph{Functional Analysis}, mainly Chapters 1, 3, 5, 6, 8, 10, 15, 17 and 20--22, but not always by the same route. This chapter records the differences so that the notes and the book can be read side by side: notation (Table~C.1), where the two routes diverge (C.2), which parts of the notes correspond to which parts of the book (C.3), and an index of every Lax result cited in the notes, ordered by Lax's chapter and section (C.4); within a section, items Lax does not number (definitions, displayed conditions) come first in the order the notes use them, followed by numbered results in Lax's numbering. The index is generated by \texttt{qa556.py} from the reference lines at the foot of the boxes, so it cannot drift from the notes.
 
 \section*{C.1 Notation}
 \addcontentsline{toc}{section}{C.1 Notation}
@@ -16181,11 +16810,13 @@ Continuous $\Rightarrow$ bounded & $y_n = x_n/(n\|x_n\|)$: $\|y_n\| = 1/n$, $\|T
 \ref{sec:spectrum} The resolvent and the spectrum & \S17.1 (definition after Thm~2, Thms~3--4); \S20.1; \S32.1, \S32.3 & Lax defines the resolvent set and the spectrum for an element of a Banach algebra (\S17.1), with $\lambda I - M$ as in the lecture; for maps, invertible means one-to-one and onto, and the inverse is bounded (\S20.1, opening). For unbounded operators the same definition appears in \S32.1 (before Thm~5) and \S32.3, for self-adjoint operators in a Hilbert space. Lax does not divide the spectrum into point, continuous and residual parts (\S20.1 only distinguishes ``not one-to-one'' from ``not onto''); his \S31.4 uses the words for a different decomposition. The two multiplication examples are the lecture's; Lax's examples are shifts, Volterra operators and the Fourier transform (\S20.2--20.4). \\
 \ref{sec:spectral-theory} Elementary spectral theory & \S17.1, (4)--(5), Thms~1--4, Cor~3$'$; \S17.2, (24); \S20.2 & Lax proves these results for the elements of a Banach algebra with unit, with ``invertible'' meaning a two-sided inverse in the algebra: left and right inverses and Thm~1 (products, commuting factors), Thm~2 (perturbation of an invertible element by the geometric series, the lecture's lemma), Thm~3 (the resolvent set is open, the resolvent is analytic, there by its power series), Cor~3$'$ (the resolvent is at least the reciprocal of the distance to the spectrum), Thm~4(i) (the spectrum is closed, bounded and nonempty). The lecture proves analyticity from the first resolvent identity (Lax \S17.2, (24)) and nonemptiness by Liouville's theorem applied to $\ell\bigl( (zI - M)^{-1} \bigr)$; Lax integrates the Laurent series at $\infty$. The shifts as one-sided inverses are Lax's \S20.2. \\
 \ref{sec:spectral-radius} The spectral radius & \S17.1, (12)--(18), Thm~4(ii); \S17.2, Thm~5(iii); \S20.2, Thm~4 & The spectral radius $|\sigma(M)|$ and Gelfand's formula $|\sigma(M)| = \lim \|M^k\|^{1/k}$. The second half of the proof is Lax's: the Cauchy integral (17) for $M^n$ over a circle of radius $|\sigma(M)| + \delta$. The first half differs: Lax regroups the series of the resolvent to see that it converges for $|\zeta| > \|M^k\|^{1/k}$; the lecture uses $\lambda \in \sigma(M) \Rightarrow \lambda^n \in \sigma(M^n)$, a part of the spectral mapping theorem (\S17.2, Thm~5(iii)). Lax integrates functions with values in the Banach algebra; in these notes the integrals are taken functional by functional. The spectrum of the left shift is \S20.2, Thm~4, where it is deduced for both shifts; the division into point and continuous spectrum on the circle is the lecture's. \\
-\ref{sec:compact-operators} Compact operators & Ch.~21, opening (a)--(e); \S21.1, Definition, Thm~1, Exercise~2; \S21.2, Exercises~5 and~8 & Lax defines precompact by ``the closure is compact'' and compact maps by ``the image of the unit ball is precompact''; the lecture defines both by sequences, and the equivalences are proved in the notes. Thm~1 (i)--(v) is Proposition~\ref{prop:compact-props}(2)--(4); that a compact map is bounded is implicit in Lax. Operators of finite rank are Lax's ``degenerate'' maps (Exercise~2). A compact operator on an infinite-dimensional space is not invertible (Corollary~\ref{cor:compact-no-inverse}, HW13): \S21.2, Exercise~5, and the second sentence of Thm~6(i). A strong limit of compact operators need not be compact (Example~\ref{ex:strong-limit-not-compact}, HW13): \S21.2, Exercise~8. Thm~2(i) (restrictions) and Thm~7 (Schauder) are in \ref{sec:schauder}. Not covered: Thm~2(ii) (quotients) and the Riesz theory of $I - C$ (Thms~4--6 and~8, and Thms~4$'$--6$'$ for maps with a compact power). \\
+\ref{sec:compact-operators} Compact operators & Ch.~21, opening (a)--(e); \S21.1, Definition, Thm~1, Exercise~2; \S21.2, Exercises~5 and~8 & Lax defines precompact by ``the closure is compact'' and compact maps by ``the image of the unit ball is precompact''; the lecture defines both by sequences, and the equivalences are proved in the notes. Thm~1 (i)--(v) is Proposition~\ref{prop:compact-props}(2)--(4); that a compact map is bounded is implicit in Lax. Operators of finite rank are Lax's ``degenerate'' maps (Exercise~2). A compact operator on an infinite-dimensional space is not invertible (Corollary~\ref{cor:compact-no-inverse}, HW13): \S21.2, Exercise~5, and the second sentence of Thm~6(i). A strong limit of compact operators need not be compact (Example~\ref{ex:strong-limit-not-compact}, HW13): \S21.2, Exercise~8. Thm~2(i) (restrictions) and Thm~7 (Schauder) are in \ref{sec:schauder}. The theory of $I - C$ (Thms~4--6 and~8) is in \ref{sec:fredholm} and \ref{sec:riesz-schauder}. Not covered: Thm~2(ii) (quotients) and Thms~4$'$--6$'$ (maps with a compact power). \\
 \ref{sec:compact-integral} Integral operators, weak convergence, compact embeddings & \S15.1, Exercise~2; \S21.2, Thm~9; \S22.1, Thm~1; \S22.2, Thms~3--3$'$ & Weak convergence into strong convergence is Thm~9, whose proof is his Exercise~10. The Arzel\`a--Ascoli theorem is quoted without proof in both. The integral operator with continuous kernel is Thm~3$'$ (as a map $C \to C$; Thm~3 is $L^1 \to C$). That bounded maps preserve weak convergence (Lemma~\ref{lem:bounded-weak}) is Lax's \S15.1, Exercise~2, there with $U$ reflexive, which is not needed. Ehrling's inequality is not in Lax. \\
 \ref{sec:schauder} Schauder's theorem & \S21.1, Thm~2(i); \S21.2, Thm~7; \S22.1, Thm~1 & Schauder's theorem is Thm~7, with the same proof in both directions: Arzel\`a--Ascoli on $K = \overline{CB}$, then $C''$ restricted to $X$. Lax uses that $C''$ extends $C$ without proof (\S21.2, proof of Thm~7; \S20.1, proof of Thm~3); here it is Proposition~\ref{prop:double-transpose}. The restriction lemma is Thm~2(i), ``utterly obvious'' there. Lax quotes the Arzel\`a--Ascoli theorem for a compact Hausdorff space (\S22.1, Thm~1); the notes state it for a compact metric space. \\
 \ref{sec:finite-rank-approx} Approximation by operators of finite rank & --- & Not in Lax's Chapters 21--22 (searched for ``degenerate''): Lax proves compactness of limits of degenerate maps (\S21.1, Thm~1(v) with Exercise~2) but not the converse for a Hilbert space, nor Enflo's counterexample. For integral operators with square integrable kernel on $L^2$, the approximation by degenerate operators is in the proof of \S22.2, Thm~4. \\
 \ref{sec:spectrum-transpose} The spectrum of the transpose & \S20.1, Thm~3; \S20.2, (12), Thm~4, Exercise~2 & $\sigma(M') = \sigma(M)$ is Thm~3. Lax's proof rests on the same observation, $K$ invertible iff $K'$ invertible: the direction $K \Rightarrow K'$ by transposing $KL = LK = I$ (the lecture's HW12), and the converse through $K''$ and Hahn--Banach, as in the lecture, with the closedness of the range taken from the continuity of $L''$. The shifts are transposes of each other by (12); Lax deduces $\sigma(R) = \sigma(L)$ from Thm~3 and leaves the absence of eigenvalues of $R$ as Exercise~2. The division of $\sigma(R)$ into residual and continuous spectrum and the inclusion $\sigma_r(M) \subset \sigma_p(M')$ are not in Lax. \\
+\ref{sec:fredholm} The Fredholm alternative & \S21.1, Thm~4(i), (iii), Thm~5; \S21.2, Thm~8 & Lax proves that the index $\dim N_T - \operatorname{codim} R_T$ of $T = I - C$ is $0$ (Thm~5) and deduces the Fredholm alternative (Thm~8). The case $N_T = 0$ is the lecture's, with the same chain of ranges and Riesz's lemma. For the general case Lax passes to the quotient by the null space of a power $T^i$ whose null spaces have stopped growing (Thm~4(ii)), which gives equality at once; the lecture adds an operator of finite rank to get $\operatorname{codim} R(T) \le \dim N(T)$ and obtains the other inequality from the second transpose. The lower bound for $T$ modulo its null space is inside Lax's proof of Thm~4(iii). Not covered: Thm~4(ii). \\
+\ref{sec:riesz-schauder} The spectrum of a compact operator & \S21.2, Thm~6(i)--(ii); \S20.3, Thm~5, Example~1; Ch.~28, opening & Lax's Thm~6 (F.~Riesz), with the same proof: spans of eigenvectors and Riesz's lemma. Not covered: that the null spaces of $(C - \lambda)^k$ stop growing (in Thm~6(ii)), the estimate of the number of eigenvalues by the capacity (26), and the poles of the resolvent (Thm~6(iii)). The Volterra operator is \S20.3, Thm~5, where the spectral radius is computed; here it is an application of the theorem. The definition of a symmetric operator opens Ch.~28; the spectral theory of compact symmetric operators was not reached. \\
 Chapter~\ref{ch:qm} (companion) & --- & Dual spaces return in Lax Ch.~8. \\
 \end{longtable}
 }
@@ -16395,6 +17026,8 @@ Ch.~12, Thm~3 & Theorem~\ref{thm:alaoglu} & Alaoglu's Theorem \\
 \S20.2, (11) and the lines after it & Example~\ref{ex:shifts-one-sided} & The Shifts on $\ell^2$ Have Only One-Sided Inverses \\
 \S20.2, Thm~4 and its proof & Example~\ref{ex:left-shift-spectrum} & The Spectrum of the Left Shift on $\ell^2$ \\
 \S20.2, (12), Thm~4, Exercise~2 & Example~\ref{ex:right-shift-spectrum} & The Spectrum of the Right Shift on $\ell^2$ \\
+\S20.3, Example~1 and Exercise~4 & Example~\ref{ex:diagonal-spectrum} & The Spectrum of a Compact Diagonal Operator \\
+\S20.3, (15), Thm~5 (there by the spectral radius) & Example~\ref{ex:volterra} & The Volterra Operator: a Spectrum Without Eigenvalues \\
 Ch.~21, opening, criterion (a) (there ``precompact'' is defined by: the closure is compact) & Definition~\ref{def:precompact} & Precompact Set \\
 Ch.~21, opening, criteria (a) and (b) & Proposition~\ref{prop:precompact-criteria} & Criteria for Precompactness \\
 \S21.1, Definition (there: the image of the unit ball is precompact) & Definition~\ref{def:compact-operator} & Compact Operator \\
@@ -16403,15 +17036,22 @@ Ch.~21, opening, criteria (a) and (b) & Proposition~\ref{prop:precompact-criteri
 \S21.1, Exercise~2 (there such a map is called degenerate) & Definition~\ref{def:finite-rank} & Operator of Finite Rank \\
 \S21.1, Exercise~2 & Proposition~\ref{prop:finite-rank-compact} & Operators of Finite Rank are Compact \\
 \S21.1, Thm~2(i) & Lemma~\ref{lem:compact-restriction} & Restriction of a Compact Operator \\
+\S21.1, Thm~4(i) & Lemma~\ref{lem:fredholm-null} & The Null Space of $I - K$ is Finite-Dimensional \\
+\S21.1, in the proof of Thm~4(iii) & Lemma~\ref{lem:fredholm-lower-bound} & A Lower Bound for $I - K$ Modulo its Null Space \\
+\S21.1, Thm~4(iii) & Lemma~\ref{lem:fredholm-closed} & The Range of $I - K$ is Closed \\
+\S21.1, Thm~5 (the case $\dim N_T = 0$) & Lemma~\ref{lem:fredholm-injective-onto} & If $I - K$ is One-to-One, it is Onto \\
 \S21.2, Exercise~5 & Corollary~\ref{cor:compact-no-inverse} & A Compact Operator on an Infinite-Dimensional Space Has No Bounded Inverse \\
+\S21.2, Thm~6(i)--(ii) & Theorem~\ref{thm:riesz-schauder} & The Riesz--Schauder Theorem \\
 \S21.2, Thm~7 & Theorem~\ref{thm:schauder} & Schauder's Theorem \\
 \S21.2, Exercise~8 & Example~\ref{ex:strong-limit-not-compact} & A Strong Limit of Compact Operators Need Not be Compact \\
+\S21.2, Thm~8; \S21.1, Thm~5 & Theorem~\ref{thm:fredholm} & The Fredholm Alternative \\
 \S21.2, Thm~9 (its proof is Exercise~10(i)) & Proposition~\ref{prop:compact-weak-strong} & Compact Operators Turn Weak Convergence into Strong Convergence \\
 \S21.2, Exercise~10(ii) (the question of the converse) & Proposition~\ref{prop:weak-strong-compact} & The Converse in a Reflexive Space \\
 \S22.1, Definition (for a collection of functions on a Hausdorff space, point by point) & Definition~\ref{def:equicontinuous} & Equicontinuous Sequence \\
 \S22.1, Thm~1 (for a compact Hausdorff space; no proof there either) & Theorem~\ref{thm:arzela-ascoli} & Arzel\`a--Ascoli Theorem \\
 \S22.1, Thm~1 (for a compact Hausdorff space) & Theorem~\ref{thm:arzela-ascoli-metric} & Arzel\`a--Ascoli Theorem on a Compact Metric Space \\
 \S22.2, Thms~3 and~3$'$ & Example~\ref{ex:integral-compact} & An Integral Operator with Continuous Kernel is Compact \\
+Ch.~28, opening & Example~\ref{ex:hermitian-matrix} & Symmetric Matrices over $\mathbb{C}$ \\
 \S34.3, Thm~8 (Lax's equivalence theorem, for difference approximations of a semigroup) & Theorem~\ref{thm:lax-equivalence} & Lax Equivalence Theorem \\
 cf.\ \S7.2, before (22) & Proposition~\ref{prop:sym-lax-milgram} & Symmetric Lax--Milgram is Riesz \\
 cf.\ Ch.~31, Thm~1 (symmetric forms); \S6.3, (20) & Theorem~\ref{thm:form-operator} & Bounded Sesquilinear Forms are Bounded Operators \\

@@ -17,6 +17,7 @@ tags: [functional-analysis, hub]
 - [[§11 Normed Linear Spaces#^def-11-6|Definition §11.6: Closed Subset]]
 - [[§23 Cauchy–Schwarz and the Induced Norm#^def-23-1|Definition §23.1: Hilbert Space]]
 - [[§24 The Parallelogram Law and Jordan–von Neumann#^prop-24-1|Proposition §24.1: Parallelogram Law and Polarization]]
+- [[§25 Projection and Orthogonal Decomposition#^lem-25-1|Lemma §25.1: The Inner Product is Continuous]]
 
 ## Used in (Functional Analysis)
 - [[§25 Projection and Orthogonal Decomposition#^thm-25-4|Theorem §25.4: Orthogonal Decomposition]]

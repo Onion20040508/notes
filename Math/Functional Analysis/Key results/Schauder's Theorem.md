@@ -25,7 +25,7 @@ tags: [functional-analysis, hub]
 - [[§54 Schauder's Theorem#^lem-54-3|Lemma §54.3: Restriction of a Compact Operator]]
 
 ## Used in (Functional Analysis)
-- (not cited later in the course)
+- [[§57 The Fredholm Alternative#^lem-57-10|Lemma §57.10: The Codimension of the Range is the Dimension of N(T')]]
 
 ## Connections
 - **What it says.** For Banach spaces $X, Y$ and $A \in \mathcal{L}(X, Y)$: $A$ is compact ([[§52 Compact Operators#^def-52-2|Def. §52.2]]) if and only if its transpose $A' : Y' \to X'$ ([[§47 The Transpose#^def-47-1|Def. §47.1]]) is compact.

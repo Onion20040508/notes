@@ -17,6 +17,7 @@ tags: [functional-analysis, hub]
 - [[§53 Integral Operators, Weak Convergence and Compact Embeddings#^ex-53-2|Example §53.2: An Integral Operator with Continuous Kernel is Compact]]
 - [[§53 Integral Operators, Weak Convergence and Compact Embeddings#^ex-53-5|Example §53.5: The Inclusion C¹[0,1] hookrightarrow C[0,1] is Compact]]
 - [[§54 Schauder's Theorem#^thm-54-1|Theorem §54.1: Arzelà–Ascoli Theorem on a Compact Metric Space]]
+- [[§58 The Spectrum of a Compact Operator#^ex-58-2|Example §58.2: The Volterra Operator: a Spectrum Without Eigenvalues]]
 
 ## Connections
 - **What it says.** A sequence of continuous functions on a compact set $\Omega \subset \mathbb{R}^n$ that is uniformly bounded and equicontinuous ([[§53 Integral Operators, Weak Convergence and Compact Embeddings#^def-53-1|Def. §53.1]]) has a subsequence that converges uniformly. In other words: such a set of functions is precompact in $C(\Omega)$ ([[§52 Compact Operators#^def-52-1|Def. §52.1]]).
