@@ -4,7 +4,7 @@ discipline: physics
 courses: ["PHY 287 (UMass, M. Kandula, Fall 2023)", "PHY 306 (Stony Brook, F. Ringer, Spring 2025)", "PHY 510 (UMich, X. Mao, Fall 2026)"]
 textbooks: ["OpenStax, University Physics Vol. 2", "Schroeder, An Introduction to Thermal Physics", "Blundell & Blundell, Concepts in Thermal Physics", "Schwartz, Physics 181 Statistical Mechanics lectures", "Mao, PHY 510 notes", "Sethna, Statistical Mechanics"]
 conventions: "[[University Physics]]"
-status: "levels A and B done; level C in progress (C0–C6)"
+status: "levels A and B done; level C covers PHY 510 Units 1–3 and presentation topics (C0–C10)"
 tags: [subject, thermal-and-statistical-physics]
 ---
 # Thermal and Statistical Physics
@@ -41,6 +41,10 @@ Temperature, heat, the kinetic theory of gases and the laws of thermodynamics, t
 - [[· C4b Quantum Gases]] (★ §C4b.9)
 - [[· C5 From Microscopic Reversibility to the Master Equation]]
 - [[· C6 Random Walks, Brownian Motion and Diffusion]]
+- [[· C7 Spontaneous Symmetry Breaking and Emergence of Order]]
+- [[· C8 Landau Theory and Critical Phenomena]]
+- [[· C9 Landau Examples and Monte Carlo Sampling]]
+- [[· C10 Applications in Complex Systems and Learning]]
 
 ### How the chapters build on each other
 Arrows point from a chapter to the chapters that use it; labels count the citations from statements, derivations and *Uses:* lines. Dashed arrows are forward references.
@@ -72,6 +76,10 @@ graph TD
   C4b["C4b Quantum Gases"]
   C5["C5 From Microscopic Reversibility to the Master Equation"]
   C6["C6 Random Walks, Brownian Motion and Diffusion"]
+  C7["C7 Spontaneous Symmetry Breaking and Emergence of Order"]
+  C8["C8 Landau Theory and Critical Phenomena"]
+  C9["C9 Landau Examples and Monte Carlo Sampling"]
+  C10["C10 Applications in Complex Systems and Learning"]
   A1 -->|1| A2
   A1 -->|1| A3
   A2 -->|15| A3
@@ -148,6 +156,9 @@ graph TD
   B1 -->|4| C1
   B2 -->|5| C1
   B3 -->|2| C1
+  C4a -->|2| C10
+  C5 -->|2| C10
+  C6 -->|3| C10
   B4 -->|10| C2
   B6 -->|7| C2
   C0 -->|3| C2
@@ -181,6 +192,15 @@ graph TD
   C2 -->|2| C6
   C4a -->|2| C6
   C5 -->|9| C6
+  C0 -->|2| C7
+  C2 -->|1| C7
+  C4a -->|5| C7
+  B9 -->|9| C8
+  C4a -->|5| C8
+  C7 -->|7| C8
+  C4a -->|1| C9
+  C5 -->|3| C9
+  C8 -->|6| C9
   A2 -.->|1| A1
   A3 -.->|2| A1
   B11 -.->|1| A1
@@ -213,7 +233,5 @@ graph TD
 ```
 
 ## Planned
-Chapters without notes yet. Level C follows the chapters of Mao's PHY 510 notes.
 
-**Level C — graduate** (C0–C6 are written, above; Units 1 and 2 of PHY 510)
-Unit 3 chapters (emergence of order, fluctuations and criticality, complexity, physics of learning) as they are lectured. The density operator has its home in [[· C11 Density Matrices and Entanglement|QM C11]].
+The PHY 510 sequence through Unit 3 is indexed above. C9 collects worked applications and C10 groups the final presentations. The density operator has its home in [[· C11 Density Matrices and Entanglement|QM C11]].

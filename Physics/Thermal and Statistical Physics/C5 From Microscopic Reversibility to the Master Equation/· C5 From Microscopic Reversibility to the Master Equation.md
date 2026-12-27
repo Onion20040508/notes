@@ -9,7 +9,7 @@ tags: [chapter, thermal-and-statistical-physics]
 ← [[· C4b Quantum Gases]] · ↑ [[Thermal and Statistical Physics]] · [[· C6 Random Walks, Brownian Motion and Diffusion]] →
 
 **Builds on:** [[· B5 Kinetic Theory and Transport|B5 Kinetic Theory and Transport]] (3), [[· C0 The Arrow of Time|C0 The Arrow of Time]] (4), [[· C1 Thermodynamics after Carathéodory|C1 Thermodynamics after Carathéodory]] (4), [[· C3 Classical and Quantum Microstates|C3 Classical and Quantum Microstates]] (1), [[· C4a Entropy and Ensembles|C4a Entropy and Ensembles]] (4)
-**Used by:** [[· C6 Random Walks, Brownian Motion and Diffusion|C6 Random Walks, Brownian Motion and Diffusion]] (9)
+**Used by:** [[· C6 Random Walks, Brownian Motion and Diffusion|C6 Random Walks, Brownian Motion and Diffusion]] (9), [[· C9 Landau Examples and Monte Carlo Sampling|C9 Landau Examples and Monte Carlo Sampling]] (3), [[· C10 Applications in Complex Systems and Learning|C10 Applications in Complex Systems and Learning]] (2)
 
 Mao's Chapter 5 (Unit 2). How reversible microscopic dynamics, viewed through a part of the system, acquires memory, then a forward-time Markov description: the master equation, detailed balance and relaxation.
 

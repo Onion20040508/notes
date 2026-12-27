@@ -120,11 +120,11 @@ In [[§C4a.5 The Canonical and Grand-Canonical Ensembles|§C4a.5]] only the $p_i
 > [!remark] Remark: The route of the chapter so far
 > | input | operation | output | box |
 > | --- | --- | --- | --- |
-> | restrictions and means | maximize $H$ | $p^\ast$, $Z(\eta)$ | [[§C4a.3 Maximum Entropy and Lagrange Multipliers#^thm-c4a-3-3|Theorem §C4a.3.3]] |
-> | $p^\ast$ | count copies | $S_{\text{eq}} = k_BH_{\max}$ | [[§C4a.4 Why the Maximum Is Thermodynamic Entropy#^thm-c4a-4-6|Theorem §C4a.4.6]] |
-> | $H_{\max}(\bar A)$ | Legendre transform | $\ln Z$, $F$, $\Phi$ | [[§C4a.6 Massieu Functions and Thermodynamic Potentials|§C4a.6]] |
-> | $E_i(V)$ | move $V$ slowly | $\delta W = \sum_ip_i\,dE_i$, $p$ | [[§C4a.7 Heat, Work and the Clausius Equality#^thm-c4a-7-1|Theorem §C4a.7.1]] |
-> | a state out of equilibrium | time evolution | relaxation to $p^\ast$? | not here: Chapter C5 ([[§C5.4 Markov Dynamics and the Apparent Arrow of Time#^thm-c5-4-1|Theorem §C5.4.1]]) |
+> | restrictions and means | maximize $H$ | $p^\ast$, $Z(\eta)$ | [[§C4a.3 Maximum Entropy and Lagrange Multipliers#^thm-c4a-3-3\|Theorem §C4a.3.3]] |
+> | $p^\ast$ | count copies | $S_{\text{eq}} = k_BH_{\max}$ | [[§C4a.4 Why the Maximum Is Thermodynamic Entropy#^thm-c4a-4-6\|Theorem §C4a.4.6]] |
+> | $H_{\max}(\bar A)$ | Legendre transform | $\ln Z$, $F$, $\Phi$ | [[§C4a.6 Massieu Functions and Thermodynamic Potentials\|§C4a.6]] |
+> | $E_i(V)$ | move $V$ slowly | $\delta W = \sum_ip_i\,dE_i$, $p$ | [[§C4a.7 Heat, Work and the Clausius Equality#^thm-c4a-7-1\|Theorem §C4a.7.1]] |
+> | a state out of equilibrium | time evolution | relaxation to $p^\ast$? | not here: Chapter C5 ([[§C5.4 Markov Dynamics and the Apparent Arrow of Time#^thm-c5-4-1\|Theorem §C5.4.1]]) |
 
 ^rem-c4a-7-1
 

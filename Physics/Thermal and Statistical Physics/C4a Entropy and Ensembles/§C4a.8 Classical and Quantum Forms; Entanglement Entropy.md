@@ -106,7 +106,7 @@ Everything so far used a list of discrete microstates. Here the list is replaced
 > [!example] Example §C4a.8.2: Two Qubit Pairs with the Same Halves
 > | joint state | $\hat\rho_A$ | $S_A$ | $S_{AB}$ | entangled? |
 > | --- | --- | --- | --- | --- |
-> | Bell pair ([[§C3.4 Composite Systems and Reduced States#^ex-c3-4-3|Example §C3.4.3]]), pure | $\tfrac12\mathbb 1$ | $k_B\ln2$ | $0$ | yes |
+> | Bell pair ([[§C3.4 Composite Systems and Reduced States#^ex-c3-4-3\|Example §C3.4.3]]), pure | $\tfrac12\mathbb 1$ | $k_B\ln2$ | $0$ | yes |
 > | $\hat\rho_{AB} = \tfrac14\mathbb 1 = \tfrac12\mathbb 1\otimes\tfrac12\mathbb 1$ | $\tfrac12\mathbb 1$ | $k_B\ln2$ | $2k_B\ln2$ | no (product) |
 >
 > In both rows $\hat\rho_A$ has eigenvalues $\tfrac12, \tfrac12$, so $S_A = -k_B(2\cdot\tfrac12\ln\tfrac12) = k_B\ln2$. The second row shows that once the whole is mixed, $S_A > 0$ is no evidence of entanglement; [[§C4a.8 Classical and Quantum Forms; Entanglement Entropy#^thm-c4a-8-2|Theorem §C4a.8.2]] needs the pure whole.

@@ -48,8 +48,8 @@ The chapter's tools on four small systems: a biased coin coded in pairs, a polym
 > | --- | --- | --- |
 > | allowed lists | all $2^L$ | $L_\pm = (L \pm X/a)/2$ links each way |
 > | weights | $\prod_jq(s_j)$ | $1/\Omega(X)$, $\Omega(X) = L!/(L_+!L_-!)$ |
-> | entropy$/k_B$ | $H_{\max} = L\,h(q(+1)) = L\{\ln[2\cosh(\eta a)] - \eta a\tanh(\eta a)\} = \ln Z + \eta\bar X$ ([[§C4a.6 Massieu Functions and Thermodynamic Potentials#^thm-c4a-6-1|Theorem §C4a.6.1]]) | $\ln\Omega(X) \simeq L\,h(r)$, $r = L_+/L$ (Stirling) |
-> | $\operatorname{Var}(X)$ | $La^2\operatorname{sech}^2(\eta a) = La^2[1 - (\bar X/La)^2] = k_BT(\partial\bar X/\partial f)_T$ ([[§C4a.10 Ensembles at a Glance and Fluctuations#^thm-c4a-10-1|Theorem §C4a.10.1]]) | $0$ |
+> | entropy$/k_B$ | $H_{\max} = L\,h(q(+1)) = L\{\ln[2\cosh(\eta a)] - \eta a\tanh(\eta a)\} = \ln Z + \eta\bar X$ ([[§C4a.6 Massieu Functions and Thermodynamic Potentials#^thm-c4a-6-1\|Theorem §C4a.6.1]]) | $\ln\Omega(X) \simeq L\,h(r)$, $r = L_+/L$ (Stirling) |
+> | $\operatorname{Var}(X)$ | $La^2\operatorname{sech}^2(\eta a) = La^2[1 - (\bar X/La)^2] = k_BT(\partial\bar X/\partial f)_T$ ([[§C4a.10 Ensembles at a Glance and Fluctuations#^thm-c4a-10-1\|Theorem §C4a.10.1]]) | $0$ |
 >
 > 5. **Comparison.** At $X = \bar X$ one has $r = q(+1)$, so the entropies agree at leading order in $L$. They are not equal: at $X = 0$, $\binom{L}{L/2}$ is a single term of $\sum_k\binom Lk = 2^L$, so $\ln\binom{L}{L/2} < L\ln2 = H_{\max}(0)$.
 >

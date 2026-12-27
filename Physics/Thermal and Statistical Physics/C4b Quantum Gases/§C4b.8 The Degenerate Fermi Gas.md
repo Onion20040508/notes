@@ -104,12 +104,12 @@ Fermions respond to the same degeneracy scale in the opposite way. Exclusion for
 >
 > | | bosons | fermions |
 > | --- | --- | --- |
-> | crossover scale ($\rho_3\lambda_T^3/g_s = 1$) | $T_Q$, [[§C4b.7 Bose–Einstein Condensation#^def-c4b-7-1|Def. §C4b.7.1]] | $T_Q$, [[§C4b.7 Bose–Einstein Condensation#^def-c4b-7-1|Def. §C4b.7.1]] |
-> | low-$T$ scale | $T_c = 0.527\,T_Q$, [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-3|Theorem §C4b.7.3]] | $T_F = 1.21\,T_Q$, [[§C4b.8 The Degenerate Fermi Gas#^thm-c4b-8-1|Theorem §C4b.8.1]] |
-> | $\mu$ as $T \to 0$ | $0^-$, with $\mu \simeq -g_sk_BT/N_0$, [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-2|Theorem §C4b.7.2]] | $E_F[1 - \tfrac{\pi^2}{12}(T/T_F)^2]$, [[§C4b.9★ Low-Temperature Fermi Thermodynamics#^thm-c4b-9-2|Theorem §C4b.9.2]] |
-> | $T = 0$ energy, pressure | $0$, $0$, [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-5|Theorem §C4b.7.5]] | $\tfrac35NE_F$, $\tfrac25\rho_3E_F$, [[§C4b.8 The Degenerate Fermi Gas#^thm-c4b-8-1|Theorem §C4b.8.1]] |
-> | low-$T$ $C_V/Nk_B$ | $1.926\,(T/T_c)^{3/2}$, [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-5|Theorem §C4b.7.5]] | $\tfrac{\pi^2}2\,T/T_F$, [[§C4b.9★ Low-Temperature Fermi Thermodynamics#^thm-c4b-9-2|Theorem §C4b.9.2]] |
-> | sharp transition at $T > 0$ | at $T_c$ ($N_0/N$ nonanalytic), [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-3|Theorem §C4b.7.3]] | none: a smooth crossover |
+> | crossover scale ($\rho_3\lambda_T^3/g_s = 1$) | $T_Q$, [[§C4b.7 Bose–Einstein Condensation#^def-c4b-7-1\|Def. §C4b.7.1]] | $T_Q$, [[§C4b.7 Bose–Einstein Condensation#^def-c4b-7-1\|Def. §C4b.7.1]] |
+> | low-$T$ scale | $T_c = 0.527\,T_Q$, [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-3\|Theorem §C4b.7.3]] | $T_F = 1.21\,T_Q$, [[§C4b.8 The Degenerate Fermi Gas#^thm-c4b-8-1\|Theorem §C4b.8.1]] |
+> | $\mu$ as $T \to 0$ | $0^-$, with $\mu \simeq -g_sk_BT/N_0$, [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-2\|Theorem §C4b.7.2]] | $E_F[1 - \tfrac{\pi^2}{12}(T/T_F)^2]$, [[§C4b.9★ Low-Temperature Fermi Thermodynamics#^thm-c4b-9-2\|Theorem §C4b.9.2]] |
+> | $T = 0$ energy, pressure | $0$, $0$, [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-5\|Theorem §C4b.7.5]] | $\tfrac35NE_F$, $\tfrac25\rho_3E_F$, [[§C4b.8 The Degenerate Fermi Gas#^thm-c4b-8-1\|Theorem §C4b.8.1]] |
+> | low-$T$ $C_V/Nk_B$ | $1.926\,(T/T_c)^{3/2}$, [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-5\|Theorem §C4b.7.5]] | $\tfrac{\pi^2}2\,T/T_F$, [[§C4b.9★ Low-Temperature Fermi Thermodynamics#^thm-c4b-9-2\|Theorem §C4b.9.2]] |
+> | sharp transition at $T > 0$ | at $T_c$ ($N_0/N$ nonanalytic), [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-3\|Theorem §C4b.7.3]] | none: a smooth crossover |
 >
 > Photons are not in the table: with $\mu = 0$ and no fixed $N$ ([[§C4b.6 The Photon Gas and Black-Body Radiation#^thm-c4b-6-1|Theorem §C4b.6.1]]) there is neither a $T_c$ nor an $E_F$. Every row assumes the Setup; traps change the bosonic column ([[§C4b.7 Bose–Einstein Condensation#^ex-c4b-7-1|Example §C4b.7.1]]).
 

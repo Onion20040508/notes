@@ -6,10 +6,10 @@ chapter: C6
 tags: [chapter, thermal-and-statistical-physics]
 ---
 # C6 Random Walks, Brownian Motion and Diffusion
-← [[· C5 From Microscopic Reversibility to the Master Equation]] · ↑ [[Thermal and Statistical Physics]]
+← [[· C5 From Microscopic Reversibility to the Master Equation]] · ↑ [[Thermal and Statistical Physics]] · [[· C7 Spontaneous Symmetry Breaking and Emergence of Order]] →
 
 **Builds on:** [[· B4 Probability and Fluctuations|B4 Probability and Fluctuations]] (17), [[· B5 Kinetic Theory and Transport|B5 Kinetic Theory and Transport]] (1), [[· B8 The Classical Ideal Gas and Equipartition|B8 The Classical Ideal Gas and Equipartition]] (4), [[· C2 The Fundamental Assumption|C2 The Fundamental Assumption]] (2), [[· C4a Entropy and Ensembles|C4a Entropy and Ensembles]] (2), [[· C5 From Microscopic Reversibility to the Master Equation|C5 From Microscopic Reversibility to the Master Equation]] (9)
-**Used by:** —
+**Used by:** [[· C10 Applications in Complex Systems and Learning|C10 Applications in Complex Systems and Learning]] (3)
 
 Mao's Chapter 6 (Unit 2). Random walks and the diffusion equation, walks in an energy landscape, the Langevin equation, Einstein's relation and the frequency-dependent response of a damped oscillator.
 

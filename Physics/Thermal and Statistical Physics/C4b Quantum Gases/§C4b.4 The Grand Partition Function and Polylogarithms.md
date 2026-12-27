@@ -178,10 +178,10 @@ $\ln\Xi$ is a function of $(\beta, z, V)$, and $N$, $U$ and $p$ are its three fi
 >
 > | gas and temperature | $z$ | tool | proved in |
 > | --- | --- | --- | --- |
-> | any statistics, $T \gg T_Q$ | $z \simeq \rho_3\lambda_T^3/g_s \ll 1$ | series, [[§C4b.4 The Grand Partition Function and Polylogarithms#^thm-c4b-4-2|Theorem §C4b.4.2]] part 3 | [[§C4b.5 Massive Gases and the Classical Limit#^thm-c4b-5-1|Theorem §C4b.5.1]], [[§C4b.5 Massive Gases and the Classical Limit#^thm-c4b-5-3|Theorem §C4b.5.3]] |
-> | bosons in 3D, $T \le T_c$ | $z = 1$ in the bulk, $1 - z = O(1/N_0)$ | endpoint, part 4 | [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-2|Theorem §C4b.7.2]], [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-3|Theorem §C4b.7.3]] |
-> | fermions, $T \ll T_F$ | $\ln z \simeq T_F/T \gg 1$ | Sommerfeld, [[§C4b.9★ Low-Temperature Fermi Thermodynamics#^thm-c4b-9-1|Theorem §C4b.9.1]] | [[§C4b.9★ Low-Temperature Fermi Thermodynamics#^thm-c4b-9-2|Theorem §C4b.9.2]] |
-> | black-body photons, any $T$ | $z = 1$ | endpoint, part 4 | [[§C4b.6 The Photon Gas and Black-Body Radiation#^thm-c4b-6-1|Theorem §C4b.6.1]], [[§C4b.6 The Photon Gas and Black-Body Radiation#^thm-c4b-6-2|Theorem §C4b.6.2]] |
+> | any statistics, $T \gg T_Q$ | $z \simeq \rho_3\lambda_T^3/g_s \ll 1$ | series, [[§C4b.4 The Grand Partition Function and Polylogarithms#^thm-c4b-4-2\|Theorem §C4b.4.2]] part 3 | [[§C4b.5 Massive Gases and the Classical Limit#^thm-c4b-5-1\|Theorem §C4b.5.1]], [[§C4b.5 Massive Gases and the Classical Limit#^thm-c4b-5-3\|Theorem §C4b.5.3]] |
+> | bosons in 3D, $T \le T_c$ | $z = 1$ in the bulk, $1 - z = O(1/N_0)$ | endpoint, part 4 | [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-2\|Theorem §C4b.7.2]], [[§C4b.7 Bose–Einstein Condensation#^thm-c4b-7-3\|Theorem §C4b.7.3]] |
+> | fermions, $T \ll T_F$ | $\ln z \simeq T_F/T \gg 1$ | Sommerfeld, [[§C4b.9★ Low-Temperature Fermi Thermodynamics#^thm-c4b-9-1\|Theorem §C4b.9.1]] | [[§C4b.9★ Low-Temperature Fermi Thermodynamics#^thm-c4b-9-2\|Theorem §C4b.9.2]] |
+> | black-body photons, any $T$ | $z = 1$ | endpoint, part 4 | [[§C4b.6 The Photon Gas and Black-Body Radiation#^thm-c4b-6-1\|Theorem §C4b.6.1]], [[§C4b.6 The Photon Gas and Black-Body Radiation#^thm-c4b-6-2\|Theorem §C4b.6.2]] |
 >
 > At other temperatures $z$ is the root of the number equation of [[§C4b.4 The Grand Partition Function and Polylogarithms#^thm-c4b-4-3|Theorem §C4b.4.3]], unique because $N$ increases with $z$ (part 2: $z\partial_zG_\nu = G_{\nu-1} > 0$). The limit must be taken at fixed density: at fixed $\mu > 0$, $T \to \infty$ sends $z = e^{\mu/k_BT} \to 1$, not to the dilute $z \to 0$.
 

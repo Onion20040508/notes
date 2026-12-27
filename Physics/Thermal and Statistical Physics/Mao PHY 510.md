@@ -8,7 +8,7 @@ Conventions of level C of [[Thermal and Statistical Physics]], as in Mao's PHY 5
 
 | Item | Level C (Mao's notes) | Elsewhere |
 | --- | --- | --- |
-| Inexact differential | $\delta Q$, $\delta W$ ([[§C1.1 Systems, Equilibrium and the First Two Laws#^cau-c1-1-3\|§C1.1, Caution on d and δ]]) | levels A, B: $đQ$, $đW$ |
+| Inexact differential | $\delta Q$, $\delta W$ ([[§C1.1 Systems, Equilibrium and the First Two Laws#^cau-c1-1-3\|§C1.1, Caution on d and δ]]) | levels A, B: $\text{đ}Q$, $\text{đ}W$ |
 | Sign of work | $\delta W$ is work done **on** the system: $dU = \delta Q + \delta W$ ([[§C1.1 Systems, Equilibrium and the First Two Laws#^pr-c1-1-4\|Principle §C1.1.4]]; signs at [[§C1.1 Systems, Equilibrium and the First Two Laws#^cau-c1-1-2\|§C1.1, Caution: Sign of the work, and of the bar]]) | levels A, B: $\Delta U = Q - W$ with $W$ by the system; PS1 official solutions also use by-the-system in places |
 | Pressure | $p$ | PS statements: $P$ |
 | Generalized forces | $\delta W_{\text{rev}} = \sum_iY_i\,dX_i$, gas: $Y = -p$ ([[§C1.2 The Equilibrium Manifold and the Heat One-Form#^def-c1-2-2\|Def. §C1.2.2]]) | level B: $X\,dx$ with work by the system |
@@ -43,3 +43,9 @@ Conventions of level C of [[Thermal and Statistical Physics]], as in Mao's PHY 5
 | Random walk | step $\pm a$ per tick $\Delta t$ with probabilities $q_\pm$; drift $u$, diffusion coefficient $D = a^2/(2\Delta t)$ | level B: $D$ from a random walk, $\ell^2/2\tau$ |
 | Langevin | $m\ddot x = -\gamma\dot x - U' + \zeta$, $\tau_m = m/\gamma$, mobility $\mu = 1/\gamma$ (not the chemical potential) | level B: same model |
 | Susceptibility | $\chi(\omega) = 1/(K - m\omega^2 - i\gamma\omega)$ with time dependence $e^{-i\omega t}$; $\chi = \chi' + i\chi''$ | WO B: driven oscillator with $e^{+i\omega t}$ (sign of the imaginary part flips) |
+| Ising magnet | $s_i=\pm1$, $m=M/N$, $z$ nearest neighbors. Each bond enters once. $h$ has units of energy. | [[§C8.1 Bragg–Williams Theory of the Ising Magnet\|§C8.1]] |
+| Scalar Landau theory | $r=a(T-T_c)$, quartic coefficient $u/4$, gradient coefficient $\kappa/2$. PS9 P2 adds $g\phi^6/6$. | [[§C8.2 The Scalar Landau Functional\|§C8.2]] |
+| Complex field | PS9 P3 uses $r\lvert\psi\rvert^2+u\lvert\psi\rvert^4/2$. Recompute factors before comparing with the real field. | [[§C9.1 Heat Capacity, Tricriticality and the XY Model\|§C9.1]] |
+| Nematic tensor | $Q=\langle vv^{\mathsf T}\rangle-I/d$. Reversal of the molecular axis leaves $Q$ invariant. | [[§C7.5 Nematic Order and the Alignment Tensor\|§C7.5]] |
+| Critical scaling | $t=(T-T_c)/T_c$ in scaling laws. The heat-capacity calculation in PS9 P1 uses the dimensional difference $T-T_c$. | [[§C8.11 Scaling Relations and Universality\|§C8.11]] |
+| Metropolis time | $J=k_B=1$ in PS9 simulations. A sweep counts $N$ attempts, including rejections. $U,M$ are extensive. | [[§C9.3 Ising Simulations on a Ring and a Torus\|§C9.3]] |
